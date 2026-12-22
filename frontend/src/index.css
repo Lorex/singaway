@@ -1,0 +1,1571 @@
+:root {
+  --bg-canvas: #f6f3ec;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efeae0;
+  --ink-primary: #141b24;
+  --ink-secondary: #4a5565;
+  --ink-muted: #6e7785;
+  --border-hairline: #e2dcd1;
+  --border-strong: #cfc6b6;
+  --accent-vermilion: #d44828;
+  --accent-vermilion-hover: #b83a1e;
+  --accent-sky: #1e547a;
+  --accent-sky-soft: #e9f1f6;
+  --accent-emerald: #1b7a56;
+  --accent-emerald-soft: #e7f4ee;
+  --accent-amber: #a8640b;
+  --accent-amber-soft: #fbf2e1;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-card: 0 2px 10px rgba(20, 27, 36, 0.04);
+  --shadow-panel: 0 8px 28px rgba(20, 27, 36, 0.06);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-canvas);
+  background-image: radial-gradient(circle at 12% 0%, rgba(30, 84, 122, 0.05), transparent 42%),
+    radial-gradient(circle at 88% 8%, rgba(212, 72, 40, 0.04), transparent 36%);
+  color: var(--ink-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding-bottom: 64px;
+}
+
+/* Header */
+.site-header {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--ink-primary);
+  color: #fff;
+  display: grid;
+  place-items: center;
+}
+
+.brand-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.brand-title span {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--accent-vermilion);
+  margin-left: 6px;
+}
+
+.brand-subtitle {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.provider-switcher {
+  display: inline-flex;
+  background: var(--bg-subtle);
+  padding: 4px;
+  border-radius: 999px;
+  border: 1px solid var(--border-hairline);
+}
+
+.provider-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: transparent;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out);
+}
+
+.provider-pill:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.provider-pill.is-active {
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  box-shadow: 0 1px 3px rgba(20, 27, 36, 0.08);
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ink-muted);
+}
+
+.provider-pill.is-active.is-live .status-dot {
+  background: var(--accent-emerald);
+}
+
+.provider-pill.is-active.is-mock .status-dot {
+  background: var(--accent-amber);
+}
+
+/* Main container */
+.main-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 24px 0;
+}
+
+.hero-headline {
+  margin-bottom: 20px;
+}
+
+.hero-headline h1 {
+  margin: 0 0 6px;
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.hero-headline p {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.94rem;
+}
+
+/* Search Panel */
+.search-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-panel);
+}
+
+.search-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.segmented-control {
+  display: inline-flex;
+  background: var(--bg-subtle);
+  padding: 3px;
+  border-radius: 999px;
+}
+
+.segment-btn {
+  border: 0;
+  background: transparent;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out);
+}
+
+.segment-btn.is-active {
+  background: var(--ink-primary);
+  color: #fff;
+}
+
+.search-meta-selects {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.inline-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
+.inline-select select {
+  border: 0;
+  background: transparent;
+  outline: none;
+  cursor: pointer;
+}
+
+.search-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.route-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 8px;
+  align-items: end;
+}
+
+.date-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 8px;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-bottom: 5px;
+  letter-spacing: 0.02em;
+}
+
+.airport-field {
+  position: relative;
+}
+
+.airport-input-box,
+.date-input-box {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.airport-input-box:focus-within,
+.airport-input-box.is-open,
+.date-input-box:focus-within {
+  border-color: var(--accent-sky);
+  box-shadow: 0 0 0 3px rgba(30, 84, 122, 0.12);
+}
+
+.iata-pill {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--accent-sky);
+  background: var(--accent-sky-soft);
+  padding: 2px 6px;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+
+.airport-text-input {
+  border: 0;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  background: transparent;
+}
+
+.airport-input-icon,
+.date-icon {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+.date-input-box input {
+  border: 0;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  background: transparent;
+}
+
+.swap-btn {
+  height: 46px;
+  width: 38px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.25s var(--ease-out);
+}
+
+.swap-btn:hover {
+  background: var(--border-hairline);
+  color: var(--ink-primary);
+  transform: rotate(180deg);
+}
+
+.airport-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 30px rgba(20, 27, 36, 0.14);
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.airport-dropdown-empty {
+  padding: 12px 10px;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+.airport-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.airport-option.is-active {
+  background: var(--accent-sky-soft);
+}
+
+.airport-option-pin {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+.airport-option-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.airport-option-city {
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.airport-option-name {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.airport-option-code {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--accent-sky);
+  letter-spacing: 0.04em;
+}
+
+.search-submit-btn {
+  height: 46px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--accent-vermilion);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.94rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s, transform 0.15s var(--ease-out);
+}
+
+.search-submit-btn:hover:not(:disabled) {
+  background: var(--accent-vermilion-hover);
+  transform: translateY(-1px);
+}
+
+.search-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.quick-routes {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border-hairline);
+}
+
+.quick-routes-label {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-right: 4px;
+}
+
+.quick-chip {
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-canvas);
+  color: var(--ink-secondary);
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+}
+
+.quick-chip:hover {
+  border-color: var(--accent-sky);
+  color: var(--accent-sky);
+  background: var(--accent-sky-soft);
+}
+
+/* Banners */
+.error-banner {
+  margin-top: 20px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid #ecc2b8;
+  background: #fdf1ee;
+  color: #8f2a14;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.error-content {
+  flex: 1;
+  min-width: 220px;
+}
+
+.error-content strong {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.error-content p {
+  margin: 2px 0 0;
+  font-size: 0.84rem;
+}
+
+.error-fallback-btn {
+  border: 1px solid #d44828;
+  background: #fff;
+  color: #b83a1e;
+  border-radius: var(--radius-sm);
+  padding: 7px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.outbound-banner {
+  margin-top: 20px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  background: var(--ink-primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.outbound-banner-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.88rem;
+}
+
+.step-pill {
+  background: var(--accent-vermilion);
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.outbound-banner-price {
+  color: #f4d6ce;
+  font-weight: 700;
+}
+
+.back-outbound-btn {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* Insights Strip */
+.results-section {
+  margin-top: 22px;
+}
+
+.insights-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px 20px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.insights-main {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.insights-lowest {
+  display: flex;
+  flex-direction: column;
+}
+
+.insights-caption {
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.insights-price {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.level-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.level-low {
+  background: var(--accent-emerald-soft);
+  color: var(--accent-emerald);
+}
+
+.level-typical {
+  background: var(--accent-sky-soft);
+  color: var(--accent-sky);
+}
+
+.level-high {
+  background: var(--accent-amber-soft);
+  color: var(--accent-amber);
+}
+
+.price-range-widget {
+  min-width: 190px;
+}
+
+.price-range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  margin-bottom: 5px;
+}
+
+.price-range-track {
+  position: relative;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--border-hairline);
+}
+
+.price-range-typical {
+  position: absolute;
+  left: 24%;
+  right: 24%;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent-emerald), var(--accent-sky), var(--accent-amber));
+  opacity: 0.55;
+}
+
+.price-range-marker {
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--ink-primary);
+  border: 2px solid #fff;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.insights-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.insights-count {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.source-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.source-badge.is-live {
+  background: var(--accent-emerald-soft);
+  color: var(--accent-emerald);
+}
+
+.source-badge.is-cached {
+  background: var(--accent-sky-soft);
+  color: var(--accent-sky);
+}
+
+.source-badge.is-mock {
+  background: var(--accent-amber-soft);
+  color: var(--accent-amber);
+}
+
+.notice-line {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+/* Results Layout */
+.results-layout {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+/* Filter Sidebar */
+.filter-sidebar {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+  position: sticky;
+  top: 20px;
+}
+
+.filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.filter-header h2 {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 700;
+}
+
+.filter-reset-btn {
+  border: 0;
+  background: transparent;
+  color: var(--accent-sky);
+  font-size: 0.78rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.filter-group {
+  padding-top: 14px;
+  margin-top: 14px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.filter-group h3 {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.filter-group-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.filter-group-head h3 {
+  margin: 0;
+}
+
+.filter-price-value {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.stop-options,
+.airline-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-radio,
+.filter-checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.checkbox-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.airline-filter-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.airline-filter-price {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+.price-slider {
+  width: 100%;
+  accent-color: var(--accent-sky);
+}
+
+.price-slider-bounds {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  margin-top: 4px;
+}
+
+/* Sort Toolbar */
+.sort-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.sort-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.sort-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sort-pill {
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.sort-pill.is-active {
+  border-color: var(--ink-primary);
+  background: var(--ink-primary);
+  color: #fff;
+}
+
+/* Flight Cards (Boarding Pass) */
+.flight-cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.flight-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  opacity: 0;
+  animation: cardReveal 0.35s var(--ease-out) forwards;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.flight-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: 0 6px 20px rgba(20, 27, 36, 0.06);
+}
+
+.flight-card.is-best {
+  border-color: rgba(27, 122, 86, 0.35);
+}
+
+.flight-card-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 210px;
+}
+
+.flight-itinerary {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.airline-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.airline-logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: var(--bg-canvas);
+  padding: 2px;
+}
+
+.airline-monogram {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: var(--accent-sky-soft);
+  color: var(--accent-sky);
+  display: grid;
+  place-items: center;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.airline-info {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.airline-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.flight-numbers {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.best-tag {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--accent-emerald-soft);
+  color: var(--accent-emerald);
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.timeline-row {
+  display: grid;
+  grid-template-columns: auto minmax(120px, 1fr) auto;
+  gap: 16px;
+  align-items: center;
+}
+
+.time-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.time-block-end {
+  text-align: right;
+}
+
+.time-large {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.day-offset {
+  font-size: 0.65rem;
+  color: var(--accent-vermilion);
+  margin-left: 2px;
+  font-weight: 700;
+}
+
+.airport-code {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  letter-spacing: 0.05em;
+  margin-top: 2px;
+}
+
+.track-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.duration-text {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.track-line {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--ink-muted);
+}
+
+.track-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ink-primary);
+  flex-shrink: 0;
+}
+
+.track-dash {
+  flex: 1;
+  height: 1px;
+  background: var(--border-strong);
+}
+
+.track-stop-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-vermilion);
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.track-plane {
+  color: var(--accent-sky);
+  flex-shrink: 0;
+}
+
+.stops-text {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--accent-amber);
+}
+
+.stops-text.is-direct {
+  color: var(--accent-emerald);
+}
+
+.flight-footer-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ghost-link-btn {
+  border: 0;
+  background: transparent;
+  color: var(--accent-sky);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 2px 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.carbon-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.carbon-tag.is-green {
+  color: var(--accent-emerald);
+  font-weight: 600;
+}
+
+/* Boarding-Pass Right Stub */
+.flight-price-stub {
+  border-left: 1px dashed var(--border-strong);
+  padding: 18px 18px;
+  background: #fcfaf6;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.price-stack {
+  text-align: right;
+}
+
+.price-label {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.price-figure {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--ink-primary);
+  letter-spacing: -0.02em;
+}
+
+.stub-primary-btn,
+.stub-secondary-btn {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.stub-primary-btn {
+  border: 0;
+  background: var(--ink-primary);
+  color: #fff;
+}
+
+.stub-primary-btn:hover {
+  background: var(--accent-sky);
+}
+
+.stub-primary-btn.is-open {
+  background: var(--accent-sky);
+}
+
+.stub-secondary-btn {
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+}
+
+.stub-secondary-btn:hover {
+  border-color: var(--accent-sky);
+  color: var(--accent-sky);
+}
+
+/* Drawers */
+.flight-details-drawer {
+  border-top: 1px solid var(--border-hairline);
+  padding: 16px 20px;
+  background: var(--bg-canvas);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.segment-row {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: 14px;
+}
+
+.segment-times {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  border-right: 2px solid var(--accent-sky);
+  padding-right: 10px;
+}
+
+.segment-dur {
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.segment-route {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.84rem;
+}
+
+.segment-meta {
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+}
+
+.segment-extensions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.ext-chip {
+  font-size: 0.72rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: var(--ink-secondary);
+}
+
+.layover-bar {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-amber-soft);
+  color: var(--accent-amber);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.overnight-badge {
+  background: var(--accent-vermilion);
+  color: #fff;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+}
+
+/* Booking Comparison Drawer */
+.booking-compare-drawer {
+  border-top: 1px dashed var(--border-strong);
+  padding: 16px 20px;
+  background: #f8fbfe;
+}
+
+.booking-compare-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.booking-compare-header h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.mini-cache-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: var(--accent-sky-soft);
+  color: var(--accent-sky);
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.booking-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.booking-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+}
+
+.booking-vendor-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.88rem;
+}
+
+.vendor-type-tag,
+.lowest-tag,
+.separate-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.vendor-type-tag {
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+}
+
+.vendor-type-tag.is-airline {
+  background: var(--accent-sky-soft);
+  color: var(--accent-sky);
+}
+
+.lowest-tag {
+  background: var(--accent-emerald-soft);
+  color: var(--accent-emerald);
+}
+
+.separate-tag {
+  background: var(--accent-amber-soft);
+  color: var(--accent-amber);
+}
+
+.booking-baggage {
+  margin-top: 3px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.booking-cta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.booking-price {
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.go-book-btn {
+  border: 1px solid var(--accent-vermilion);
+  background: var(--accent-vermilion);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.go-book-btn:hover:not(:disabled) {
+  background: var(--accent-vermilion-hover);
+}
+
+.go-book-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.booking-loading,
+.booking-error,
+.booking-empty {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+}
+
+.text-link {
+  color: var(--accent-sky);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Loading & Empty States */
+.loading-state {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@keyframes shimmer {
+  0% { opacity: 0.55; }
+  50% { opacity: 1; }
+  100% { opacity: 0.55; }
+}
+
+.skeleton-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  animation: shimmer 1.2s ease-in-out infinite;
+}
+
+.skeleton-line {
+  height: 14px;
+  border-radius: 6px;
+  background: var(--bg-subtle);
+}
+
+.skeleton-line.short { width: 28%; }
+.skeleton-line.medium { width: 52%; }
+.skeleton-line.long { width: 82%; height: 22px; }
+
+.welcome-empty-state {
+  margin-top: 24px;
+  padding: 24px;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border-strong);
+  background: rgba(255, 255, 255, 0.55);
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.welcome-icon {
+  color: var(--accent-sky);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.welcome-empty-state h2 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.welcome-empty-state p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.empty-state-box {
+  padding: 36px 20px;
+  text-align: center;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  color: var(--ink-secondary);
+}
+
+.spin {
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .search-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .results-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-sidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 680px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .route-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .swap-btn {
+    width: 100%;
+    height: 36px;
+  }
+
+  .flight-card-main {
+    grid-template-columns: 1fr;
+  }
+
+  .flight-price-stub {
+    border-left: 0;
+    border-top: 1px dashed var(--border-strong);
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .price-stack {
+    text-align: left;
+  }
+
+  .stub-primary-btn,
+  .stub-secondary-btn {
+    width: auto;
+    white-space: nowrap;
+  }
+}
