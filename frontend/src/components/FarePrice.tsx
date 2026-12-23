@@ -7,6 +7,7 @@ interface Props {
   currency: string;
   adults: number;
   standalone?: boolean;
+  lowest?: boolean;
 }
 
 export function fareFormula({ price, currency, adults }: Props) {
@@ -17,8 +18,9 @@ export function fareFormula({ price, currency, adults }: Props) {
 }
 
 export function FarePrice(props: Props) {
-  const { price, currency, standalone } = props;
+  const { price, currency, standalone, lowest } = props;
   const formula = fareFormula(props);
+  const hint = lowest ? '本段最低價' : undefined;
   const { open, anchor, tip, description } = useTip<HTMLElement, HTMLSpanElement>(!!formula);
 
   return (
@@ -27,13 +29,14 @@ export function FarePrice(props: Props) {
         ref={anchor}
         aria-describedby={description}
         tabIndex={standalone && formula ? 0 : undefined}
-        aria-label={formula || undefined}
+        title={!formula ? hint : undefined}
+        aria-label={formula ? [hint, formula].filter(Boolean).join('，') : undefined}
       >
         {formatPrice(price, currency)}
       </strong>
       {open && (
         <span {...tip} className="popover fare-tooltip">
-          {formula}
+          {hint && <b>{hint} </b>}{formula}
         </span>
       )}
     </>

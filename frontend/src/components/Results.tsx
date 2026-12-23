@@ -362,7 +362,6 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                           <AreaStatus
                             {...progress}
                             both={wideEnds[i].origin && wideEnds[i].destination}
-                            found={data?.offers}
                           />
                         )
                       }

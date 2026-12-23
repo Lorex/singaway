@@ -27,13 +27,13 @@
 
 ## 如何核對報價
 
-以 BR 184 和 BR 195 的一組來回報價為例，最低價平台只列出 1 件隨身行李，另一平台列出第 1 件託運免費，搜尋結果另有去程 2 件免費的共用資訊。這三筆資料適用範圍不同。航班詳情只顯示最低價平台列出的條件，若票種不明，依長榮各票種的額度顯示「1–2 × 23 kg」供參考。另一平台若明列首件免費，且對照表能確認每件上限，就可顯示「1 × 23 kg」並標註「參考」。其他平台的條件仍可在「方案與費用」查看。
+以 BR 184 和 BR 195 的一組來回報價為例，最低價平台只列出 1 件隨身行李，另一平台列出第 1 件託運免費，搜尋結果另有去程 2 件免費的共用資訊。這三筆資料適用範圍不同。航班詳情只顯示最低價平台列出的條件，若票種不明，依長榮各票種的額度顯示「1–2 × 23 kg」供參考。另一平台若明列首件免費，且對照表能確認每件上限，就可顯示「1 × 23 kg」。其他平台的條件仍可在「方案與費用」查看。
 
 若日後接入新的票規來源，應以該供應商的報價識別碼核對航段、旅客和票價條件。只對上班號、日期、艙等或金額時，不能用另一張票的資料補足缺漏。平台另收的服務費也須與票規中的退改費分列。
 
 ## 票種不明時如何判讀
 
-以台北往返沖繩為例，[日本越洋航空 NU 302](https://www.jal.co.jp/tw/zhtw/offers/okinawa-jta/index.html) 在桃園與那霸間的經濟艙託運規定為 2 件、每件 23 公斤。依 [JTA 國際運送條款第 11 條](https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_jp_20260130.pdf#page=17)，手提行李與個人物品各 1 件，合計 10 公斤。[華航 CI 123](https://www.china-airlines.com/tw/zh/itinerary-booking/ticket-information/fare-family/economy-class) 的亞洲短程經濟艙特惠、基本為 1 件，標準、靈活為 2 件，各限 23 公斤。若平台僅提供手提件數，畫面會在華航回程顯示「1–2 × 23 kg」與「參考」，並列出各票種的件數。跨航司開票仍須核對實際機票。
+以台北往返沖繩為例，[日本越洋航空 NU 302](https://www.jal.co.jp/tw/zhtw/offers/okinawa-jta/index.html) 在桃園與那霸間的經濟艙託運規定為 2 件、每件 23 公斤。依 [JTA 國際運送條款第 11 條](https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_jp_20260130.pdf#page=17)，手提行李與個人物品各 1 件，合計 10 公斤。[華航 CI 123](https://www.china-airlines.com/tw/zh/itinerary-booking/ticket-information/fare-family/economy-class) 的亞洲短程經濟艙特惠、基本為 1 件，標準、靈活為 2 件，各限 23 公斤。若平台僅提供手提件數，畫面會在華航回程顯示「1–2 × 23 kg」，並列出各票種的件數。跨航司開票仍須核對實際機票。
 
 [日本航空國內線](https://www.jal.co.jp/jp/en/dom/baggage/checked/) 的託運按總重計算，國際機票內的國內航段則依國際票規。若報價只有件數而無法確認適用票規，保留件數，不換算為公斤數。[日航手提限制](https://www.jal.co.jp/jp/en/dom/boarding_attention/)還須依機型座位數確認尺寸。
 

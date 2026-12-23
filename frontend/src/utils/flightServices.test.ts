@@ -3,6 +3,7 @@ import { it } from 'node:test';
 import {
   flightServices,
   isPoor,
+  segmentServices,
   serviceKinds,
   servicesByFlight,
   serviceText,
@@ -86,7 +87,7 @@ it('shows terminals only from supplied values', () => {
 });
 
 it('marks only below-average conditions', () => {
-  for (const text of ['椅距 74 公分（較窄）', '不含', '無（參考）', '需加購', '不供餐', '不可退票'])
+  for (const text of ['椅距 74 公分（較窄）', '不含', '無', '需加購', '不供餐', '不可退票'])
     assert.equal(isPoor(text), true, text);
   for (const text of ['椅距 79 公分（一般）', '付費 Wi-Fi', '未提供', '1 × 23 kg', '免費選位', '無憂飛'])
     assert.equal(isPoor(text), false, text);
@@ -118,7 +119,23 @@ it('distinguishes seat types and recognizes their icons before and after transla
   }
 });
 
-it('moves identical translated services and legroom to the shared row only', () => {
+it('keeps common amenities on each detail row and separates offer-only terms', () => {
+  const { flights, shared } = segmentServices({
+    extensions: ['No refunds', 'Free Wi-Fi'],
+    segments: [
+      { flightNumber: 'A', extensions: ['Free Wi-Fi', 'In-seat USB outlet'], legroom: '31 in' },
+      { flightNumber: 'B', extensions: ['USB outlet'], legroom: '31 in' },
+    ],
+    layovers: [],
+  });
+  assert.deepEqual(flights.map((items) => items.map((item) => item.text)), [
+    ['椅距 31 英吋', '座椅 USB 插座', '免費 Wi-Fi'],
+    ['椅距 31 英吋', '座椅 USB 插座'],
+  ]);
+  assert.deepEqual(shared.map((item) => item.text), ['不可退票']);
+});
+
+it('groups identical translated services and legroom in the compact preview', () => {
   const { shared, flights } = servicesByFlight({
     extensions: ['Free Wi-Fi'],
     segments: [

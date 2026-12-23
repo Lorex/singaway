@@ -58,7 +58,7 @@ export function comparisonBaggage(
       fee: checked.checked ? '' : reference.fee,
       carry: baggageText(ticket.carry || common.carry, currency),
       checked: baggageText(checked.checked, currency).replace(
-        /^(?:最低票種)?不含(?:免費)?託運行李(?=$|（參考）$)/,
+        /^(?:最低票種)?不含(?:免費)?託運行李$/,
         '不含',
       ),
       weight: checked.weight,
@@ -86,10 +86,10 @@ export function comparisonBaggage(
     託運行李: field('checked'),
     託運限重: field('weight'),
     託運費: field('bagFee'),
-    隨身行李參考: field('cabin'),
-    個人物品參考: field('personal'),
-    託運尺寸參考: field('size'),
-    首件費用參考: field('fee'),
+    隨身行李上限: field('cabin'),
+    個人物品: field('personal'),
+    託運尺寸: field('size'),
+    首件費用: field('fee'),
   };
 }
 

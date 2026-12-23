@@ -9,44 +9,49 @@ interface Props {
   adults: number;
 }
 
-export function AirportComparison({ value, total, currency, adults }: Props) {
-  const routes = routeComparison(value ?? null);
-  const merged = routes && total === routes.selected.price;
-  const totalPrice = <FarePrice standalone price={total} currency={currency} adults={adults} />;
-  const totalRow = <div className="total">全程參考總價{totalPrice}</div>;
-  if (!routes) return totalRow;
-
-  // Both bars use the same zero baseline and compare only the two route minima.
-  const { selected, alternative, switchToSave, savingRoute, savings } = routes;
-  const maximum = Math.max(selected.price, alternative.price);
+function RouteName({ name }: { name: string }) {
   return (
-    <>
-      {!merged && totalRow}
-      <div className="airport-totals" role="group" aria-label="兩張單程最低合計">
-        {!merged && <span>兩張單程最低合計</span>}
-        {[selected, alternative].map((route, index) => (
-          <div key={index} className="route-fare">
-            <div className="route-caption">
-              <span className="route-name">
-                {index === 0 && <b>{merged ? '已選' : '所選走法'}</b>}
-                {route.name.split(/(?<=[、，])/).map((part, i) => <span key={i}>{part}</span>)}
-              </span>
-              {merged && index === 0 ? (
-                <span className="route-total" role="group" aria-label="全程參考總價">{totalPrice}</span>
-              ) : (
-                <b>{merged && <small>最低 </small>}{formatPrice(route.price, currency)}</b>
-              )}
-            </div>
-            <div className="route-bar" aria-hidden="true">
-              <span style={{ width: (route.price / maximum) * 100 + '%' }} />
-            </div>
-          </div>
-        ))}
-        <p className="route-savings">
-          <span>{switchToSave && '改'}{savingRoute}</span>
-          <strong>省 {formatPrice(savings, currency)}</strong>
-        </p>
+    <span className="route-name">
+      {name.split(/(?<=[、，])/).map((part, i) => <span key={i}>{part}</span>)}
+    </span>
+  );
+}
+
+/** Reads like a bill: the total, the other route, then the difference. */
+export function AirportComparison({ value, total, currency, adults }: Props) {
+  const routes = routeComparison(value ?? null, total);
+  const maximum = routes ? Math.max(routes.selected.price, routes.alternative.price) : 0;
+  // Both bars start from zero.
+  const bar = (price: number) => (
+    <div className="route-bar" aria-hidden="true">
+      <span style={{ width: (price / maximum) * 100 + '%' }} />
+    </div>
+  );
+  return (
+    <div className="fare-bill">
+      <div className="route-fare">
+        <div className="fare-line">
+          <b>全程參考總價</b>
+          <FarePrice standalone price={total} currency={currency} adults={adults} />
+        </div>
+        {routes && <RouteName name={routes.selected.name} />}
+        {routes && bar(routes.selected.price)}
       </div>
-    </>
+      {routes && (
+        <>
+          <div className="route-fare other">
+            <div className="fare-line">
+              <RouteName name={routes.alternative.name} />
+              <strong>{formatPrice(routes.alternative.price, currency)}</strong>
+            </div>
+            {bar(routes.alternative.price)}
+          </div>
+          <div className={routes.dearer ? 'fare-line fare-gap dearer' : 'fare-line fare-gap'}>
+            <RouteName name={routes.against} />
+            <strong>{routes.dearer ? '貴' : '省'} {formatPrice(routes.gap, currency)}</strong>
+          </div>
+        </>
+      )}
+    </div>
   );
 }

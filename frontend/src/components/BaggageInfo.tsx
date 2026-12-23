@@ -25,9 +25,12 @@ export function BaggageInfo({
   status?: string;
 }) {
   const details = referenceFields(guide);
-  const { hand, hold, reference } = compactBaggage(carry, checked, guide);
+  const { hand, hold } = compactBaggage(carry, checked, guide);
   const checkedLabel = checked ? hold : status;
-  const others = faresWithBags(checked, guide);
+  // One line for each fare that has its own allowance.
+  const fares = checked.startsWith('依票種含')
+    ? (cabinAllowance(guide)?.detail ?? [])
+    : faresWithBags(checked, guide);
   const rows = [
     {
       icon: Backpack,
@@ -47,13 +50,12 @@ export function BaggageInfo({
       title: '託運行李',
       value: checkedLabel,
       detail: hold !== '不含' && details.size,
-      terms: others
-        ? [others, details.fee && '加購首件 ' + details.fee].filter(Boolean).join('。')
-        : checked.startsWith('依票種含')
-        ? cabinAllowance(guide)?.detail
+      fares,
+      terms: fares.length
+        ? !checked.startsWith('依票種含') && details.fee && '加購首件 ' + details.fee
         : checked
           ? (['需加購', '依航段', '未提供'].includes(hold) || checked.includes('、')) &&
-            checked.replace('（參考）', '')
+            checked
           : [details.fee && '首件 ' + details.fee, guide?.secondBag && '第二件 ' + guide.secondBag]
               .filter(Boolean)
               .join(' · '),
@@ -61,21 +63,24 @@ export function BaggageInfo({
   ];
   return (
     <section className="bag-info">
-      <strong>
-        {title}
-        {reference && <small>參考</small>}
-      </strong>
-      {rows.map(({ icon: Icon, title, value, detail, terms }) => (
+      <strong>{title}</strong>
+      {rows.map(({ icon: Icon, title, value, detail, fares, terms }) => (
         <div className="bag-rule" key={title}>
           <Icon size={15} aria-hidden="true" />
           <span>{title}</span>
           <b className={isPoor(value) ? 'is-poor' : undefined}>{value}</b>
           {detail && <small>{detail}</small>}
+          {fares?.map(({ name, allowance }) => (
+            <small className="bag-fare" key={name}>
+              <span>{name}</span>
+              {allowance && <span>{allowance}</span>}
+            </small>
+          ))}
           {terms && <small>{terms}</small>}
         </div>
       ))}
       {guide?.marketingMismatch && (
-        <p>平台銷售班號不同，以上參考額度以實際票面為準。</p>
+        <p>平台銷售班號不同，以上額度以實際票面為準。</p>
       )}
       {guide?.notes && <p>{guide.notes}</p>}
     </section>

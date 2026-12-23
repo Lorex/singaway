@@ -1,35 +1,52 @@
 import type { FlightSegment } from '../types/flight';
 import { terminalLabel, terminalName } from '../utils/flightServices';
+import { shortAirport } from '../utils/places';
 import { useOperations } from './FlightOperations';
 
-/** Keep the code and terminal on the same baseline, including a change of terminals. */
-export function AirportCode({
-  segment,
-  arrival = false,
-  onward,
-}: {
+function useTerminalInfo(segment: FlightSegment, arrival: boolean) {
+  const { terminal, terminalPending } = useOperations();
+  const entry = terminal(segment, arrival);
+  const label = !entry && terminalPending(segment) ? '…' : terminalLabel(entry?.terminal);
+  const note = entry?.usual ? '（常用航廈，請以當日公告為準）' : '';
+  return {
+    code: arrival ? segment.destinationCode : segment.originCode,
+    label: label === '未提供' ? '' : label,
+    name: label && label !== '未提供' && label !== '…' ? terminalName(label) : '',
+    title: (arrival ? '抵達' : '出發') + terminalName(label) + note,
+  };
+}
+
+export function AirportCode({ segment, arrival = false }: {
   segment: FlightSegment;
   arrival?: boolean;
-  onward?: FlightSegment;
 }) {
-  const { terminal, terminalPending } = useOperations();
-  function at(s: FlightSegment, inbound: boolean) {
-    const entry = terminal(s, inbound);
-    const label = !entry && terminalPending(s) ? '…' : terminalLabel(entry?.terminal);
-    const note = entry?.usual ? '（常用航廈，請以當日公告為準）' : '';
-    return {
-      label: label === '未提供' ? '' : label,
-      title: (inbound ? '抵達' : '出發') + terminalName(label) + note,
-    };
-  }
-  const code = arrival ? segment.destinationCode : segment.originCode;
-  const first = at(segment, arrival);
-  const next = onward && at(onward, false);
-  const change = next && next.label && next.label !== first.label;
-  const title = next ? first.title + '、' + next.title : first.title;
+  const { code, label, title } = useTerminalInfo(segment, arrival);
   return (
     <span role="group" className="airport-code" title={title} aria-label={code + ' ' + title}>
-      {code}{first.label && ' ' + first.label}{change && (first.label ? ' → ' : ' 轉乘 ') + next.label}
+      {code}{label && ' ' + label}
+    </span>
+  );
+}
+
+function airportLabel(code: string) {
+  const name = shortAirport(code);
+  return name === code ? code : name + '（' + code + '）';
+}
+
+export function ConnectionAirports({ incoming, outgoing }: {
+  incoming: FlightSegment;
+  outgoing: FlightSegment;
+}) {
+  const from = useTerminalInfo(incoming, true);
+  const to = useTerminalInfo(outgoing, false);
+  const title = from.code + ' ' + from.title + '、' + to.code + ' ' + to.title;
+  const change = from.code !== to.code;
+  return (
+    <span className="connection-place" title={title}>
+      <span>{airportLabel(from.code)}{change && ' → ' + airportLabel(to.code)}</span>
+      {!change && from.name && to.name && from.name !== to.name && (
+        <span>{from.name} → {to.name}</span>
+      )}
     </span>
   );
 }

@@ -34,14 +34,13 @@ const guide: BaggageGuide = {
 it('keeps pieces, combined limits and paid add-ons distinct in compact labels', () => {
   const display = compactBaggage(
     '含 1 件隨身行李',
-    '含 1 件免費託運行李，每件 23 kg（參考）',
+    '含 1 件免費託運行李，每件 23 kg',
     guide,
   );
   assert.equal(display.hand, '1 × 7 kg');
   assert.equal(display.hold, '1 × 23 kg');
-  assert.equal(display.reference, true);
   assert.equal(compactBaggage('', '託運總重 15 kg').hold, '15 kg');
-  assert.equal(compactBaggage('', '含 2 件免費託運行李，總重 30 kg（參考）').hold, '2 件共 30 kg');
+  assert.equal(compactBaggage('', '含 2 件免費託運行李，總重 30 kg').hold, '2 件共 30 kg');
   assert.equal(compactBaggage('', '第 1 件託運行李（20 kg） 另付 TWD 900').hold, '需加購');
   assert.equal(compactBaggage('不含隨身行李', '不含託運行李', guide).hand, '不含');
   assert.equal(compactBaggage('含 1 件隨身行李 8 kg', '', guide).hand, '1 × 8 kg');
@@ -155,19 +154,23 @@ it('states no checked bag when the lowest fare has none, and names the fares tha
     checkedAllowance(fareTerms({ ...ticket, baggagePrices }), g, { ...ticket, optionTitle }).checked;
   const unknown = lookup(uo);
   assert.equal(compactBaggage('', unknown, uo).hold, '不含');
-  assert.equal(faresWithBags(unknown, uo), '隨心飛含 1 × 20 kg，無憂飛含 1 × 32 kg');
+  assert.deepEqual(faresWithBags(unknown, uo), [
+    { name: '隨心飛', allowance: '1 × 20 kg' }, { name: '無憂飛', allowance: '1 × 32 kg' },
+  ]);
   // A named fare or the seller's own terms decide on their own.
   assert.equal(compactBaggage('', lookup(uo, [], 'Essential'), uo).hold, '1 × 20 kg');
-  assert.equal(faresWithBags(lookup(uo, [], 'Ultra Lite'), uo), '');
+  assert.deepEqual(faresWithBags(lookup(uo, [], 'Ultra Lite'), uo), []);
   const seller = baggageText(lookup(uo, ['1st checked bag free']), 'TWD');
   assert.equal(compactBaggage('', seller, uo).hold, '1 件');
   // Nothing published is still unknown.
   assert.equal(compactBaggage('', lookup({ ...uo, rules: [] })).hold, '未提供');
   const promo = { ...uo, rules: uo.rules.slice(0, 1) };
-  assert.equal(faresWithBags(lookup(promo), promo), '其他票種請核對票面');
+  assert.deepEqual(faresWithBags(lookup(promo), promo), [{ name: '其他票種請核對票面' }]);
   // With one name for each fare known, its translations are left out.
   const named = { ...uo, verifiedFamilies: ['Ultra Lite', 'Essential', 'Max'] };
-  assert.equal(faresWithBags(unknown, named), 'Essential含 1 × 20 kg，Max含 1 × 32 kg');
+  assert.deepEqual(faresWithBags(unknown, named), [
+    { name: 'Essential', allowance: '1 × 20 kg' }, { name: 'Max', allowance: '1 × 32 kg' },
+  ]);
   const classes = { ...uo, rules: [uo.rules[0], { ...rule('RBD Y/B', 1, 23), rbd: true }] };
-  assert.equal(faresWithBags(lookup(classes), classes), '訂位艙等 Y/B含 1 × 23 kg');
+  assert.deepEqual(faresWithBags(lookup(classes), classes), [{ name: '訂位艙等 Y/B', allowance: '1 × 23 kg' }]);
 });

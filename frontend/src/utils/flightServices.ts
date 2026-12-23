@@ -155,8 +155,8 @@ const rank = ({ kinds }: { kinds: ServiceKind[] }) => {
   return i < 0 ? comfort.length : i;
 };
 
-/** Separate common and itinerary-wide services from the differences between flights. */
-export function servicesByFlight(offer: Parameters<typeof flightServices>[0]) {
+/** Keep each segment intact for the detail rows. Only offer-level items go in shared. */
+export function segmentServices(offer: Parameters<typeof flightServices>[0]) {
   const list = (extensions: string[], segment: Partial<FlightSegment>) =>
     flightServices({
       extensions,
@@ -168,6 +168,12 @@ export function servicesByFlight(offer: Parameters<typeof flightServices>[0]) {
   const flights = offer.segments.map((segment) => list([], segment));
   const listed = new Set(flights.flat().map((item) => item.text));
   const shared = list(offer.extensions, {}).filter((item) => !listed.has(item.text));
+  return { flights, shared };
+}
+
+/** The compact icon preview lists services common to all segments just once. */
+export function servicesByFlight(offer: Parameters<typeof flightServices>[0]) {
+  const { flights, shared } = segmentServices(offer);
   if (flights.length < 2) return { flights, shared };
   const common = flights[0].filter(({ text }) =>
     flights.every((items) => items.some((item) => item.text === text)),

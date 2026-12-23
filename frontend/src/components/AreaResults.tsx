@@ -98,7 +98,7 @@ export function AirportChips({
       aria-label={end === 'origin' ? '出發機場' : '抵達機場'}
     >
       <button type="button" aria-pressed={!value} onClick={() => onChange('')}>
-        {end === 'origin' ? '全部出發地' : '全部目的地'}
+        <b>全部</b>
       </button>
       {buttons}
     </div>
@@ -115,15 +115,14 @@ export function AreaStatus({
   remaining,
   capped,
   both,
-  found = [],
   retry,
 }: AreaProgress & {
   both: boolean;
-  found?: FlightOffer[];
   retry: () => void;
 }) {
   const unit = both ? ' 條航線' : ' 座機場';
-  const served = new Set(found.map((o) => Object.values(flownRoute(o)).join())).size;
+  const incomplete = !!remaining?.size && (!failure || capped);
+  if (!closer && !waiting && !failure && !incomplete) return null;
   return (
     <p className="area-status" role="status">
       {closer ? (
@@ -139,9 +138,9 @@ export function AreaStatus({
         </>
       ) : (
         <>
-          {done < total ? `已查 ${done}／${total}${unit}` : `${total}${unit}全部查完`}
-          {served > 0 && `，${served}${both ? ' 條' : ' 座'}有航班`}
-          {!!remaining?.size && (!failure || capped) && (
+          已查 {done}／{total}
+          {unit}
+          {incomplete && (
             <>。{capped && '已達 60 次上限，'}還有 {remaining.size} 條航線未查完，可點機場補查{!failure && '。'}</>
           )}
           {failure && (

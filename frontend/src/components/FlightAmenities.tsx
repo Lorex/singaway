@@ -1,10 +1,8 @@
-import { Fragment } from 'react';
 import { HoverInfo } from './HoverInfo';
 import { Armchair, Luggage, MonitorPlay, Plug, Smartphone, Utensils, Wifi } from 'lucide-react';
 import type { FlightOffer } from '../types/flight';
 import { cabinSummary } from '../utils/cabin';
 import { isPoor, servicesByFlight, type ServiceKind } from '../utils/flightServices';
-import { formatDurationCompact } from '../utils/format';
 
 export const serviceIcons = {
   meal: Utensils,
@@ -35,7 +33,7 @@ function ServiceList({ items }: { items: Service[] }) {
 }
 
 export function FlightAmenities({ offer, name }: { offer: FlightOffer; name: string }) {
-  const { segments, layovers } = offer;
+  const { segments } = offer;
   const { flights, shared } = servicesByFlight(offer);
   const items = [...flights.flat(), ...shared];
   const kinds = (Object.keys(serviceIcons) as ServiceKind[]).filter((kind) =>
@@ -59,29 +57,18 @@ export function FlightAmenities({ offer, name }: { offer: FlightOffer; name: str
           </>
         ) : (
           <>
-            {flights.some((items) => items.length > 0) && segments.map((segment, i) => {
-              const stop = layovers[i];
-              return (
-                <Fragment key={i}>
-                  <section>
-                    <strong className="leg-tag">第 {i + 1} 段</strong>
-                    {flights[i].length ? (
-                      <ServiceList items={flights[i]} />
-                    ) : (
-                      <p>{shared.length ? '僅列全程共通服務' : '未提供服務資訊'}</p>
-                    )}
-                  </section>
-                  {i < segments.length - 1 && (
-                    <div className="amenity-layover">
-                      {segment.destinationCode} 轉機
-                      {!!stop?.durationMinutes && ' ' + formatDurationCompact(stop.durationMinutes)}
-                    </div>
-                  )}
-                </Fragment>
-              );
-            })}
+            {flights.some((items) => items.length > 0) && flights.map((items, i) => (
+              <section key={i}>
+                <strong className="leg-tag">第 {i + 1} 段</strong>
+                {items.length ? (
+                  <ServiceList items={items} />
+                ) : (
+                  <p>{shared.length ? '僅列全程共通服務' : '未提供服務資訊'}</p>
+                )}
+              </section>
+            ))}
             {!!shared.length && (
-              <section className="amenity-shared">
+              <section>
                 <strong className="leg-tag">全程</strong>
                 <ServiceList items={shared} />
               </section>

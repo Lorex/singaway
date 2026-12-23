@@ -1,9 +1,7 @@
-import { formatFlightNumber, formatOperation } from '../utils/operations';
-import { Fragment, useEffect } from 'react';
+import { formatFlightNumber, formatOperation, type Operation } from '../utils/operations';
+import { useEffect } from 'react';
 import {
-  ArrowRight,
   BaggageClaim,
-  Calculator,
   Clock3,
   Luggage,
   Plane,
@@ -15,10 +13,10 @@ import { BaggageInfo } from './BaggageInfo';
 import { SpecialBaggage } from './SpecialBaggage';
 import { baggageSummary } from '../utils/baggage';
 import { cabinSummary } from '../utils/cabin';
-import { AirportCode } from './AirportCode';
-import { isPoor, servicesByFlight } from '../utils/flightServices';
+import { AirportCode, ConnectionAirports } from './AirportCode';
+import { isPoor, segmentServices } from '../utils/flightServices';
 import { serviceIcons } from './FlightAmenities';
-import type { FlightOffer } from '../types/flight';
+import type { FlightOffer, FlightSegment } from '../types/flight';
 import {
   extractTime,
   formatDurationCompact,
@@ -33,7 +31,7 @@ import { evaluateInternalLayover } from '../utils/timelineValidation';
 function LocalTime({ start, value }: { start: string; value: string }) {
   const offset = getDayOffset(start, value);
   return (
-    <time>
+    <time dateTime={value}>
       {extractTime(value)}
       {offset !== 0 && (
         <sup>
@@ -45,75 +43,56 @@ function LocalTime({ start, value }: { start: string; value: string }) {
   );
 }
 
-function AirportStop({ offer, index }: { offer: FlightOffer; index: number }) {
-  const prev = offer.segments[index - 1];
-  const next = offer.segments[index];
-  const layover = offer.layovers[index - 1];
-  const transfer = Boolean(prev && next);
-  const change = transfer && prev.destinationCode !== next.originCode;
-  const code = prev ? prev.destinationCode : next.originCode;
-  const name = prev ? prev.destinationName : next.originName;
-  const { lookup } = useOperations();
-  const incoming = prev && lookup(prev)?.arrival;
-  const outgoing = next && lookup(next)?.departure;
-  const start = offer.segments[0].departureTime;
-  const tight = layover && evaluateInternalLayover(layover).severity === 'warning';
+function AirportStop({ segment, start, operation, arrival = false }: {
+  segment: FlightSegment;
+  start: string;
+  operation?: Operation;
+  arrival?: boolean;
+}) {
+  const movement = arrival ? operation?.arrival : operation?.departure;
+  const code = arrival ? segment.destinationCode : segment.originCode;
+  const name = arrival ? segment.destinationName : segment.originName;
+  const notes = [
+    movement?.gate && (arrival ? '抵達門 ' : '登機門 ') + movement.gate,
+    arrival && movement?.belt && '行李轉盤 ' + movement.belt,
+  ].filter(Boolean);
 
   return (
-    <li className={transfer ? 'route-stop transfer' : 'route-stop'}>
+    <div className="route-stop" role="group" aria-label={arrival ? '抵達' : '出發'}>
       <strong className="stop-time">
-        {prev && <LocalTime start={start} value={prev.arrivalTime} />}
-        {transfer && <ArrowRight size={14} aria-label="轉機後出發" />}
-        {next && <LocalTime start={start} value={next.departureTime} />}
+        <LocalTime start={start} value={arrival ? segment.arrivalTime : segment.departureTime} />
       </strong>
-      <span className="route-track" aria-hidden="true" />
-      <span className="stop-airport">
-        <b>
-          <AirportCode
-            segment={prev ?? next}
-            arrival={!!prev}
-            onward={transfer && !change ? next : undefined}
-          />
-        </b>{' '}
-        {name !== code && name}
-        {change && (
-          <>
-            <br />
-            <b>
-              → <AirportCode segment={next} />
-            </b>{' '}
-            {next.originName}
-          </>
-        )}
+      {name !== code && <b>{name}</b>}
+      <AirportCode segment={segment} arrival={arrival} />
+      {!!notes.length && <span className="stop-ops">{notes.join(' · ')}</span>}
+    </div>
+  );
+}
+
+function Connection({ offer, index }: { offer: FlightOffer; index: number }) {
+  const incoming = offer.segments[index];
+  const outgoing = offer.segments[index + 1];
+  const layover = offer.layovers[index];
+  const change = incoming.destinationCode !== outgoing.originCode;
+  const tight = layover && evaluateInternalLayover(layover).severity === 'warning';
+  return (
+    <div className={tight || change ? 'stop-wait urgent' : 'stop-wait'}>
+      <span>
+        <Clock3 size={15} aria-hidden="true" />
+        {layover?.overnight && '過夜'}
+        {change ? '換機場' : '轉機'}
+        {layover && ' ' + formatDurationCompact(layover.durationMinutes)}
+        {tight && '・時間緊迫'}
       </span>
-      {(incoming?.gate || outgoing?.gate || incoming?.belt) && (
-        <span className="stop-ops">
-          {[
-            incoming?.gate && '抵達門 ' + incoming.gate,
-            incoming?.belt && '行李轉盤 ' + incoming.belt,
-            outgoing?.gate && '登機門 ' + outgoing.gate,
-          ]
-            .filter(Boolean)
-            .join(' · ')}
-        </span>
-      )}
-      {transfer && (
-        <span className={tight || change ? 'stop-wait urgent' : 'stop-wait'}>
-          <Clock3 size={14} aria-hidden="true" />
-          {layover?.overnight && '過夜'}
-          {change ? '換機場' : '轉機'}
-          {layover && ' ' + formatDurationCompact(layover.durationMinutes)}
-          {tight && '・時間緊迫'}
-        </span>
-      )}
-    </li>
+      <ConnectionAirports incoming={incoming} outgoing={outgoing} />
+    </div>
   );
 }
 
 function Baggage({ offer }: { offer: FlightOffer }) {
   const { quotes, loading, error, direction, leg } = useBookingQuotes(offer, true);
   const { carry, checked, guide } = baggageSummary(offer, quotes, direction, leg);
-  const { hand, hold, reference } = compactBaggage(carry, checked, guide);
+  const { hand, hold } = compactBaggage(carry, checked, guide);
   const status = loading ? '查詢中…' : error ? '票規查詢失敗' : '未提供';
   const checkedLabel = checked ? hold : status;
   return (
@@ -141,76 +120,7 @@ function Baggage({ offer }: { offer: FlightOffer }) {
         <BaggageClaim size={16} aria-hidden="true" />
         託運 <b className={isPoor(checkedLabel) ? 'is-poor' : undefined}>{checkedLabel}</b>
       </span>
-      {reference && <small>參考</small>}
     </HoverInfo>
-  );
-}
-
-function FlightServices({ offer, formula }: { offer: FlightOffer; formula: string }) {
-  const { segments } = offer;
-  const { lookup, inspect } = useOperations();
-  useEffect(() => {
-    if (offer.provider !== 'serpapi') return;
-    inspect(offer, true);
-    return () => inspect(offer, false);
-  }, [offer, inspect]);
-  const { flights, shared } = servicesByFlight(offer);
-  const connecting = segments.length > 1;
-  const cabins = segments.map((s) => cabinSummary([s]));
-  const planes = segments.map((s) => lookup(s)?.aircraft || s.airplane);
-  const commonCabin = connecting && cabins.every((c) => c === cabins[0]);
-  const commonPlane = connecting && planes.every((p) => p === planes[0]);
-  const features = (items: typeof shared) =>
-    items.map(({ text, kinds }) => {
-      if (isBaggageRule(text)) return null;
-      const Icon = serviceIcons[kinds[0]];
-      return (
-        <span key={text} className={isPoor(text) ? 'is-poor' : undefined}>
-          {Icon && <Icon size={16} aria-hidden="true" />}
-          {text}
-        </span>
-      );
-    });
-  return (
-    <div className="route-services">
-      <div className="route-fare-row">
-        <Baggage offer={offer} />
-        {formula && (
-          <span className="fare-formula">
-            <Calculator size={16} aria-hidden="true" />
-            {formula}
-          </span>
-        )}
-      </div>
-      {(commonCabin || (commonPlane && planes[0]) || features(shared).some(Boolean)) && (
-        <div className="leg-services">
-          {connecting && <b className="leg-tag">全程</b>}
-          <div>
-            {commonCabin && <span><TicketsPlane size={16} />{cabins[0]}</span>}
-            {commonPlane && planes[0] && <span><Plane size={16} />{planes[0]}</span>}
-            {features(shared)}
-          </div>
-        </div>
-      )}
-      {segments.map((s, i) => {
-        const op = lookup(s);
-        const info = op && formatOperation(op);
-        const plane = !commonPlane && planes[i];
-        const items = features(flights[i]);
-        if (commonCabin && !plane && !info && !items.some(Boolean)) return null;
-        return (
-          <div className="leg-services" key={i}>
-            {connecting && <b className="leg-tag">第 {i + 1} 段</b>}
-            <div>
-              {!commonCabin && <span><TicketsPlane size={16} />{cabins[i]}</span>}
-              {plane && <span><Plane size={16} />{plane}</span>}
-              {items}
-              {info && <span>{info}</span>}
-            </div>
-          </div>
-        );
-      })}
-    </div>
   );
 }
 
@@ -232,7 +142,7 @@ function FlightNumbers({
   segment,
   showAirline,
 }: {
-  segment: FlightOffer['segments'][number];
+  segment: FlightSegment;
   showAirline: boolean;
 }) {
   const { codeshares, marketing } = useOperations().numbers(segment);
@@ -246,31 +156,97 @@ function FlightNumbers({
   );
 }
 
-export function FlightDetails({ offer, formula }: { offer: FlightOffer; formula: string }) {
+type Service = ReturnType<typeof segmentServices>['shared'][number];
+
+function ServiceItems({ items }: { items: Service[] }) {
+  return items.map(({ text, kinds }) => {
+    const Icon = serviceIcons[kinds[0]];
+    return (
+      <span key={text} className={isPoor(text) ? 'is-poor' : undefined}>
+        {Icon && <Icon size={16} aria-hidden="true" />}
+        {text}
+      </span>
+    );
+  });
+}
+
+function FlightDetailContent({ offer }: { offer: FlightOffer }) {
   const { segments } = offer;
-  if (!segments.length) return null;
+  const { lookup, inspect } = useOperations();
+  useEffect(() => {
+    if (offer.provider !== 'serpapi') return;
+    inspect(offer, true);
+    return () => inspect(offer, false);
+  }, [offer, inspect]);
+
+  const { flights, shared } = segmentServices(offer);
+  const connecting = segments.length > 1;
+  const start = segments[0].departureTime;
+  const visible = (items: Service[]) => items.filter(({ text }) => !isBaggageRule(text));
+  const common = visible(shared);
+
+  return (
+    <>
+      <ol className="flight-route" aria-label="航班路線">
+        {segments.map((segment, i) => {
+          const op = lookup(segment);
+          const plane = op?.aircraft || segment.airplane;
+          const info = op && formatOperation(op);
+          const services = visible(connecting ? flights[i] : [...flights[i], ...shared]);
+          return (
+            <li key={i}>
+              <div className="route-flight">
+                <div className="route-heading">
+                  {connecting && <b className="leg-tag">第 {i + 1} 段</b>}
+                  <FlightNumbers segment={segment} showAirline={offer.airlines.length > 1} />
+                </div>
+                <div className="route-path">
+                  <AirportStop segment={segment} start={start} operation={op} />
+                  <div className="route-duration">
+                    {formatDurationCompact(segment.durationMinutes)}
+                    <span className="route-track" aria-hidden="true"><Plane size={17} /></span>
+                  </div>
+                  <AirportStop segment={segment} start={start} operation={op} arrival />
+                </div>
+                <div className="leg-services">
+                  <div className="service-items">
+                    <span><TicketsPlane size={16} aria-hidden="true" />{cabinSummary([segment])}</span>
+                    {plane && <span><Plane size={16} aria-hidden="true" />{plane}</span>}
+                  </div>
+                  {!!services.length && (
+                    <div className="service-items"><ServiceItems items={services} /></div>
+                  )}
+                  {info && <span className="flight-status">{info}</span>}
+                </div>
+              </div>
+              {i < segments.length - 1 && <Connection offer={offer} index={i} />}
+            </li>
+          );
+        })}
+      </ol>
+      <div className="route-bags">
+        <div className="route-allowance">
+          {connecting && !!common.length && (
+            <div className="service-items">
+              <b className="leg-tag">全程</b>
+              <ServiceItems items={common} />
+            </div>
+          )}
+          <Baggage offer={offer} />
+        </div>
+        {offer.provider === 'serpapi' && <SpecialBaggage offer={offer} />}
+      </div>
+    </>
+  );
+}
+
+export function FlightDetails({ offer }: { offer: FlightOffer }) {
+  if (!offer.segments.length) return null;
   return (
     <div className="dk-detail-drawer">
-      <ol
-        className={segments.length <= 2 ? 'flight-route short-route' : 'flight-route'}
-        aria-label="航班路線"
-      >
-        <AirportStop offer={offer} index={0} />
-        {segments.map((seg, i) => (
-          <Fragment key={i}>
-            <li className="route-flight">
-              <FlightNumbers segment={seg} showAirline={offer.airlines.length > 1} />
-              <span className="route-track" aria-hidden="true">
-                <Plane size={17} />
-              </span>
-              <span>{formatDurationCompact(seg.durationMinutes)}</span>
-            </li>
-            <AirportStop offer={offer} index={i + 1} />
-          </Fragment>
-        ))}
-      </ol>
-      <FlightServices offer={offer} formula={formula} />
-      {offer.provider === 'serpapi' && <SpecialBaggage offer={offer} />}
+      <div className="route-services">
+        <FlightDetailContent offer={offer} />
+      </div>
     </div>
   );
 }

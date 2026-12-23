@@ -107,7 +107,7 @@ function SummaryFlight({ segment, compact, mixed }: {
   const { lookup } = useOperations();
   const plane = (lookup(segment)?.aircraft || segment.airplane)?.trim().replace(/^(Airbus|Boeing)\s+/i, '');
   return (
-    <>
+    <span className="track-flight">
       <Endpoint segment={segment} compact={compact} />
       {!compact && (
         <span className="track-row summary-carrier">
@@ -120,7 +120,7 @@ function SummaryFlight({ segment, compact, mixed }: {
         </span>
       )}
       <Endpoint segment={segment} compact={compact} arrival />
-    </>
+    </span>
   );
 }
 

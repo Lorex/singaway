@@ -141,15 +141,15 @@ it('fills a known per-piece weight without claiming a checked bag from the gener
       { ...quotes, options: [{ ...base, price: 10, baggagePrices, optionTitle }] },
     );
   assert.equal(get(['1 free carry-on']).checked, '');
-  assert.equal(get(['1st checked bag free']).checked, '含 1 件免費託運行李，每件 23 kg（參考）');
-  assert.equal(get(['2 free checked bags']).checked, '含 2 件免費託運行李，每件 23 kg（參考）');
+  assert.equal(get(['1st checked bag free']).checked, '含 1 件免費託運行李，每件 23 kg');
+  assert.equal(get(['2 free checked bags']).checked, '含 2 件免費託運行李，每件 23 kg');
   assert.equal(get(['No checked bags'], 'Basic').checked, '不含託運行李');
   assert.equal(get(['1st checked bag: 900'], 'Basic').checked, '第 1 件託運行李 另付 TWD 900');
   assert.equal(
     get(['1 free checked bag 20 kg each'], 'Basic').checked,
     '免費託運 1 件，每件 20 kg',
   );
-  assert.equal(get([], 'Economy Basic').checked, '含 1 件免費託運行李，每件 23 kg（參考）');
+  assert.equal(get([], 'Economy Basic').checked, '含 1 件免費託運行李，每件 23 kg');
   assert.equal(get([], 'Basic+').checked, '');
   assert.equal(get(['1st checked bag free'], 'Up').checked, '第 1 件託運免費');
 });
@@ -185,7 +185,7 @@ it('matches BR 198 separately from a Japanese domestic connection in a multi-cit
     guides,
     ticket,
   );
-  assert.equal(comparison.託運限重, '第 1 段 每件 23 kg（參考） ／ 第 2 段 未提供');
+  assert.equal(comparison.託運限重, '第 1 段 每件 23 kg ／ 第 2 段 未提供');
 });
 
 it('keeps CI 121 cabin references when Expedia markets the selected return as JL 5133', () => {

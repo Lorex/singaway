@@ -63,7 +63,7 @@ export function compareAirports(out: Side, back: Side) {
   const open = total(alternate);
   return {
     there, same, chosenDifferent, other: alternate?.route ?? (chosenDifferent ? home : undefined),
-    round, open, difference: round === null || open === null ? null : open - round,
+    round, open,
   };
 }
 
@@ -89,22 +89,18 @@ export function describeRoutes(there: Route, other: Route) {
   };
 }
 
-/** Compare like-for-like minima, keeping the actual fare out of the savings calculation. */
-export function routeComparison(value: ReturnType<typeof compareAirports>) {
-  if (!value?.other || value.round === null || value.open === null || !value.difference) return null;
-  const { there, same, other, chosenDifferent, round, open, difference } = value;
-  const names = describeRoutes(there, other);
-  const regular = { name: names.regular, price: round };
-  const alternate = { name: names.alternate, price: open };
-  const cheaper = difference < 0 ? other : same;
-  const savingRoute = same.origin === other.origin ? '回' + shortAirport(cheaper.destination)
-    : '從' + shortAirport(cheaper.origin) +
-      (same.destination === other.destination ? '回程' : '回' + shortAirport(cheaper.destination));
+/** Compare what the chosen flights cost with the cheapest fare of the other route. */
+export function routeComparison(value: ReturnType<typeof compareAirports>, total: number | null) {
+  if (!value?.other || total === null) return null;
+  const { there, other, chosenDifferent, round, open } = value;
+  const price = chosenDifferent ? round : open;
+  if (price === null || price === total) return null;
+  const { regular, alternate } = describeRoutes(there, other);
   return {
-    selected: chosenDifferent ? alternate : regular,
-    alternative: chosenDifferent ? regular : alternate,
-    switchToSave: chosenDifferent !== (difference < 0),
-    savingRoute,
-    savings: Math.abs(difference),
+    selected: { name: chosenDifferent ? alternate : regular, price: total },
+    alternative: { name: chosenDifferent ? regular : alternate, price },
+    dearer: total > price,
+    against: '比' + (chosenDifferent ? '同點來回' : alternate),
+    gap: Math.abs(total - price),
   };
 }

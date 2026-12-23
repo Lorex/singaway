@@ -99,12 +99,14 @@ export function cabinAllowance(guide?: BaggageGuide) {
   };
   const groups = new Map<string, string[]>();
   for (const rule of rules) {
-    const value = [rule.pieces && rule.pieces + ' 件', weightLabel(rule)].filter(Boolean).join('，');
+    const kg = rule.totalKg ?? rule.kgEach;
+    const value = compact(rule.pieces ?? undefined, kg ? kg + ' kg' : undefined, !!rule.totalKg);
     groups.set(value, [...(groups.get(value) ?? []), fareName(rule)]);
   }
-  const detail = Array.from(groups, ([value, families]) => families.join('、') + ' ' + value).join(
-    '；',
-  );
+  const detail = Array.from(groups, ([allowance, families]) => ({
+    name: families.join('、'),
+    allowance,
+  }));
   const uniform = all.every((r) => sameAllowance(r, all[0]));
   const kg = all[0].kgEach;
   const pooled = all.every((r) => r.totalKg);
@@ -122,11 +124,16 @@ export function cabinAllowance(guide?: BaggageGuide) {
   };
 }
 
-const LOWEST_FARE_EXCLUDED = '最低票種不含託運行李（參考）';
+const LOWEST_FARE_EXCLUDED = '最低票種不含託運行李';
+
+export interface FareAllowance {
+  name: string;
+  allowance?: string;
+}
 
 /** The fares that do include a checked bag, when only the lowest fare is known to have none. */
-export function faresWithBags(checked: string, guide?: BaggageGuide) {
-  if (checked !== LOWEST_FARE_EXCLUDED || !guide) return '';
+export function faresWithBags(checked: string, guide?: BaggageGuide): FareAllowance[] {
+  if (checked !== LOWEST_FARE_EXCLUDED || !guide) return [];
   // A fare can be listed under several names. The complete set has one for each.
   const known = guide.rules.filter((r) => guide.verifiedFamilies?.includes(r.family));
   const groups = new Map<string, string[]>();
@@ -136,13 +143,13 @@ export function faresWithBags(checked: string, guide?: BaggageGuide) {
     const allowance = compact(rule.pieces ?? undefined, kg ? kg + ' kg' : undefined, !!rule.totalKg);
     groups.set(allowance, [...(groups.get(allowance) ?? []), fareName(rule)]);
   }
-  if (!groups.size) return '其他票種請核對票面';
+  if (!groups.size) return [{ name: '其他票種請核對票面' }];
   return Array.from(groups, ([allowance, names]) => {
     // Published names often come in pairs. Drop the English ones when each has a Chinese name.
     const local = names.filter((name) => /\p{Script=Han}/u.test(name));
     const shown = local.length * 2 === names.length ? local : names;
-    return shown.join('、') + (allowance === '未提供' ? '有含' : '含 ' + allowance);
-  }).join('，');
+    return { name: shown.join('、'), allowance: allowance === '未提供' ? '已含' : allowance };
+  });
 }
 
 export function checkedAllowance(terms: Terms, guide?: QuoteGuide, ticket?: BookingTicket) {
@@ -158,7 +165,7 @@ export function checkedAllowance(terms: Terms, guide?: QuoteGuide, ticket?: Book
         return {
           checked:
             without === guide.rules.length && guide.verifiedFamilies?.length
-              ? '不含託運行李（參考）'
+              ? '不含託運行李'
               : LOWEST_FARE_EXCLUDED,
           weight: '',
           bagFee: '',
@@ -170,9 +177,8 @@ export function checkedAllowance(terms: Terms, guide?: QuoteGuide, ticket?: Book
         checked:
           (range.uniform ? '含 ' : '依票種含 ') +
           (range.pieces ? range.pieces + ' 件免費託運行李' : '託運行李') +
-          (weight && '，' + weight) +
-          '（參考）',
-        weight: weight && weight + '（參考）',
+          (weight && '，' + weight),
+        weight,
         bagFee: '',
       };
     }
@@ -184,8 +190,8 @@ export function checkedAllowance(terms: Terms, guide?: QuoteGuide, ticket?: Book
           ? '含 ' + rule.pieces + ' 件免費託運行李'
           : '含託運行李';
     return {
-      checked: included + (weight ? '，' + weight : '') + '（參考）',
-      weight: weight && weight + '（參考）',
+      checked: included + (weight ? '，' + weight : ''),
+      weight,
       bagFee: '',
     };
   }
@@ -205,8 +211,8 @@ export function checkedAllowance(terms: Terms, guide?: QuoteGuide, ticket?: Book
   }
   return {
     ...original,
-    checked: ['含 ' + count + ' 件免費託運行李，' + weight + '（參考）', ...extras].join(' / '),
-    weight: weight + '（參考）',
+    checked: ['含 ' + count + ' 件免費託運行李，' + weight, ...extras].join(' / '),
+    weight,
   };
 }
 
@@ -294,6 +300,5 @@ export function compactBaggage(carry: string, checked: string, guide?: BaggageGu
         ? range[1] + (rangeWeight ? ' × ' + rangeWeight : ' 件')
         : (rangeWeight ?? '依票種')
       : hold,
-    reference: !!useKg || (!carry && hand !== '未提供') || checked.includes('（參考）'),
   };
 }

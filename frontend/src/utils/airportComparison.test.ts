@@ -38,7 +38,6 @@ it('compares group minima for the selected airports even when both selections co
   const result = compareAirports(out, back)!;
   assert.equal(result.round, 7500);
   assert.equal(result.open, 7000);
-  assert.equal(result.difference, -500);
   assert.deepEqual(result.other, { origin: 'KIX', destination: 'TPE' });
 });
 
@@ -51,13 +50,12 @@ it('accepts separate cabin classes with the same party and refuses mixed party s
 
 it('does not estimate a missing side or a missing fare, even when a selection has a price', () => {
   assert.equal(compareAirports({ ...out, offers: undefined }, back)?.round, null);
-  assert.equal(compareAirports(out, { ...back, offers: [] })?.difference, null);
+  assert.equal(compareAirports(out, { ...back, offers: [] })?.round, null);
   for (const item of [{ ...regular, price: null }, { ...regular, currency: 'JPY' },
     flight('NRT', 'TPE', 1500, '2027-02-11')]) {
     const result = compareAirports(out, { ...back, offers: [item, alternate] })!;
     assert.equal(result.round, null);
     assert.equal(result.open, 7000);
-    assert.equal(result.difference, null);
   }
 });
 
@@ -66,7 +64,7 @@ it('applies the same time, stop, airline and budget filters to each candidate', 
     { slot: '08:30-12:00' as const }, { airline: 'B' },
     { limit: { min: null, max: 2000 } },
   ]) {
-    assert.equal(compareAirports(out, { ...back, filter: { ...filter, ...extra } })?.difference, null);
+    assert.equal(compareAirports(out, { ...back, filter: { ...filter, ...extra } })?.open, null);
   }
   assert.equal(compareAirports(out, { ...back, filter: { ...filter, stops: 'direct' },
     offers: [regular, { ...alternate, stops: 1 }] })?.open, null);
@@ -81,7 +79,8 @@ it('chooses an alternative at the foreign end only, in both directions', () => {
     { ...out, offers: [inbound], selected: inbound },
     { ...back, offers: [home, flight('TPE', 'KIX', 3200), flight('KHH', 'KIX', 200)], selected: home },
   );
-  assert.equal(comparison?.difference, 700);
+  assert.equal(comparison?.round, 4500);
+  assert.equal(comparison?.open, 5200);
   assert.equal(comparison?.other?.destination, 'KIX');
 });
 
@@ -105,7 +104,8 @@ it('compares from the same departure airport when both ends are in Japan', () =>
     { ...out, offers: [there], selected: there },
     { ...back, offers: [home, flight('CTS', 'NRT', 2900), flight('KIX', 'FUK', 300)], selected: home },
   );
-  assert.equal(comparison?.difference, -600);
+  assert.equal(comparison?.round, 6500);
+  assert.equal(comparison?.open, 5900);
   assert.deepEqual(comparison?.other, { origin: 'CTS', destination: 'NRT' });
 });
 
@@ -117,29 +117,29 @@ it('names the trip by its real airports', () => {
   assert.equal(name('OKJ', 'KHH').alternate, '大阪關西進、岡山出，回高雄');
 });
 
-it('identifies the selected route and the cheaper airport independently of the selected fare', () => {
-  for (const selected of [regular, alternate]) {
-    for (const price of [3000, 4000]) {
-      const result = routeComparison(compareAirports(out, {
-        ...back, selected: { ...selected, price: 9000 }, offers: [regular, { ...alternate, price }],
-      }))!;
-      assert.equal(result.selected.price, selected === regular ? 7500 : 4000 + price);
-      assert.equal(result.alternative.price, selected === regular ? 4000 + price : 7500);
-      assert.equal(result.savings, 500);
-      assert.equal(result.savingRoute, price < 3500 ? '從大阪關西回程' : '從東京成田回程');
-      assert.equal(result.switchToSave, selected === regular ? price < 3500 : price > 3500);
-    }
-  }
+it('compares the chosen total with the cheapest fare of the other route', () => {
+  const chosen = (selected: FlightOffer, total: number | null) =>
+    routeComparison(compareAirports(out, { ...back, selected }), total);
+  const cheap = chosen(alternate, 7000)!;
+  assert.deepEqual([cheap.dearer, cheap.gap, cheap.against], [false, 500, '比同點來回']);
+  // A dear flight on the cheaper route still costs more than the other route.
+  const dear = chosen(alternate, 13000)!;
+  assert.deepEqual([dear.dearer, dear.gap, dear.against], [true, 5500, '比同點來回']);
+  assert.deepEqual([dear.selected.price, dear.alternative.price], [13000, 7500]);
+  // A return from the same airport is compared with the cheapest other airport.
+  const same = chosen(regular, 7500)!;
+  assert.deepEqual([same.dearer, same.gap, same.against], [true, 2500, '比東京成田進、福岡出']);
+  assert.equal(chosen(regular, 4800)?.dearer, false);
+  assert.equal(chosen(alternate, 7500), null);
+  assert.equal(chosen(alternate, null), null);
 });
 
-it('names changes to either or both endpoints and omits tied or missing comparisons', () => {
-  const compare = (origin: string, price: number | null) => {
-    const selected = flight(origin, 'KHH', price);
-    return routeComparison(compareAirports(out, { ...back, selected, offers: [regular, selected] }));
+it('names changes to either or both endpoints and omits missing comparisons', () => {
+  const compare = (origin: string, total: number, offers = [regular]) => {
+    const selected = flight(origin, 'KHH', 2700);
+    return routeComparison(compareAirports(out, { ...back, selected, offers }), total);
   };
-  assert.equal(compare('NRT', 2700)?.savingRoute, '回高雄');
-  assert.equal(compare('KIX', 2700)?.savingRoute, '從大阪關西回高雄');
-  assert.equal(compare('KIX', 4200)?.savingRoute, '從東京成田回桃園');
-  assert.equal(compare('KIX', 3500), null);
-  assert.equal(compare('KIX', null), null);
+  assert.equal(compare('NRT', 6700)?.selected.name, '桃園 → 東京成田 → 高雄');
+  assert.equal(compare('KIX', 6700)?.selected.name, '東京成田進、大阪關西出，回高雄');
+  assert.equal(compare('KIX', 6700, []), null);
 });

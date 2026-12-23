@@ -1,5 +1,5 @@
 import { AirportCode } from './AirportCode';
-import { fareFormula } from './FarePrice';
+import { FarePrice } from './FarePrice';
 import { useRef, useState } from 'react';
 import { MoonStar, Star, Check, ChevronDown, ChevronUp } from 'lucide-react';
 import { FlightAmenities } from './FlightAmenities';
@@ -7,6 +7,7 @@ import { FlightDetails } from './FlightDetails';
 import { evaluateLegGap } from '../utils/timelineValidation';
 import type { FlightOffer } from '../types/flight';
 import { shortAirport } from '../utils/places';
+import { formatFlightNumber } from '../utils/operations';
 import {
   extractTime,
   formatDurationCompact,
@@ -87,10 +88,9 @@ export function FlightCard({
   const dayOffset =
     firstSeg && lastSeg ? getDayOffset(firstSeg.departureTime, lastSeg.arrivalTime) : 0;
 
-  const flightNumbers = offer.segments
-    .map((s) => s.flightNumber)
-    .filter(Boolean)
-    .join('/');
+  const numbers = offer.segments.map((s) => s.flightNumber).filter(Boolean);
+  const flightNumbers = numbers.join('/');
+  const compactNumbers = offer.airlines.length > 1 || numbers.length > 2;
 
   const name = offer.airlines.map(shortAirlineName).join(' / ');
   const fare = formatPrice(offer.price, offer.currency);
@@ -117,6 +117,19 @@ export function FlightCard({
             <span className="dk-airline-name" title={offer.airlines.join(' / ')}>
               {name || flightNumbers}
             </span>
+            {name && flightNumbers && (
+              <span className="carrier-numbers" title={flightNumbers}>
+                {formatFlightNumber(numbers[0])}
+                {numbers.length > 1 && (
+                  <>
+                    {!compactNumbers && (
+                      <span className="next-number"> / {formatFlightNumber(numbers[1])}</span>
+                    )}
+                    <span className="more-numbers"> +{numbers.length - 1}</span>
+                  </>
+                )}
+              </span>
+            )}
             {offer.starKey && (
               <button
                 type="button"
@@ -160,8 +173,8 @@ export function FlightCard({
           </small>
         </div>
       </div>
-      <span className={lowest ? 'price lowest' : 'price'} title={lowest ? '本段最低價' : undefined}>
-        <strong>{fare}</strong>
+      <span className={lowest ? 'price lowest' : 'price'}>
+        <FarePrice standalone lowest={lowest} price={offer.price} currency={offer.currency} adults={adults} />
       </span>
       <button
         className="choose"
@@ -195,12 +208,7 @@ export function FlightCard({
         詳情{detailsOpen ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
       </button>
       {gap && gap.severity !== 'ok' && <div className={'gap ' + gap.severity}>{gap.message}</div>}
-      {detailsOpen && (
-        <FlightDetails
-          offer={offer}
-          formula={fareFormula({ price: offer.price, currency: offer.currency, adults })}
-        />
-      )}
+      {detailsOpen && <FlightDetails offer={offer} />}
     </article>
   );
 }
