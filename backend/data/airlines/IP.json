@@ -1,0 +1,230 @@
+{
+  "iata": "IP",
+  "name": "Pelita Air",
+  "nameEn": "Pelita Air",
+  "country": "ID",
+  "website": "https://www.pelita-air.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://corporate.pelita-air.com/services/regular-flight?tab=service",
+    "https://corporate.pelita-air.com/services/regular-flight?tab=rates-fees",
+    "https://corporate.pelita-air.com/services/regular-flight?tab=wheelchair-services",
+    "https://corporate.pelita-air.com/images/regular/Baggage_Rate.pdf",
+    "https://www.traveloka.com/en-my/flight/airline/pelita-air.IP"
+  ],
+  "notes": "印尼國家石油（Pertamina）旗下航空，定期航線使用 A320，只賣經濟艙。國際線只有雅加達－新加坡。規則取自企業官網的 Regular Flight 頁與 2026 年 12 月 7 日生效的超重費率表；訂票官網有存取驗證，沒有讀取。官網的 20 公斤額度沒有區分國內外，但訂票平台（第三方資料）說新加坡線基本票價不含託運，出票前應確認票面。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://corporate.pelita-air.com/services/regular-flight?tab=service",
+      "quote": "Pelita Air provides a free baggage allowance of 20 kg per passenger. Each baggage item must not exceed 32 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "SG"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "source": "https://corporate.pelita-air.com/services/regular-flight?tab=service",
+      "quote": "Pelita Air provides a free baggage allowance of 20 kg per passenger. Each baggage item must not exceed 32 kg."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "source": "https://corporate.pelita-air.com/services/regular-flight?tab=service",
+      "quote": "1 (one) main cabin baggage with a maximum weight of 7 kg and maximum dimensions of 56 x 36 x 23 cm (for A320 aircraft)."
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "title": "雅加達－新加坡的託運額度要看票面",
+      "text": "官網寫每位旅客免費託運 20 公斤，沒有排除國際線；但訂票平台 Traveloka 說雅加達－新加坡的基本票價不含免費託運，要另外加購。兩邊說法不同，出發前請以電子機票上的行李額度為準。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "SG"
+      ],
+      "source": "https://www.traveloka.com/en-my/flight/airline/pelita-air.IP",
+      "quote": "On international routes such as Jakarta–Singapore, no free checked baggage allowance is included in the base fare."
+    },
+    {
+      "category": "overweight",
+      "title": "單件上限 32 公斤",
+      "text": "每件託運行李不得超過 32 公斤，超過就要拆成多件，每件最多 32 公斤。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://corporate.pelita-air.com/services/regular-flight?tab=service",
+      "quote": "If it exceeds this limit, it must be divided into multiple pieces with a maximum of 32 kg per item.",
+      "kg": 32
+    },
+    {
+      "category": "extra_piece",
+      "title": "國內線超重費",
+      "text": "超出免費額度的部分按公斤計費，已含 11% 稅，只適用點對點航班。費率依航線而定，例如雅加達－峇里島每公斤 50,000 印尼盾、雅加達－泗水 41,000、雅加達－棉蘭 63,000。這是 2026 年 12 月 7 日起生效的費率。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://corporate.pelita-air.com/images/regular/Baggage_Rate.pdf",
+      "quote": "Excess Baggage Rate … Effective 7 December 2026",
+      "fee": "每公斤 IDR 30,000–78,000"
+    },
+    {
+      "category": "extra_piece",
+      "title": "新加坡線超重費",
+      "text": "雅加達飛新加坡每超重 1 公斤收 75,000 印尼盾，新加坡飛雅加達每公斤收新幣 10 元。2026 年 12 月 7 日起適用。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "SG"
+      ],
+      "source": "https://corporate.pelita-air.com/images/regular/Baggage_Rate.pdf",
+      "quote": "CGK - SIN IDR 75,000 … SIN - CGK SGD 10",
+      "fee": "每公斤 IDR 75,000／SGD 10"
+    },
+    {
+      "category": "sports",
+      "title": "運動器材計入免費額度",
+      "text": "運動器材算在免費託運額度內，超出才收超重費。單車、高爾夫球具、潛水裝備每件最重 32 公斤。單車尺寸上限 177×23×102 公分，要放氣並裝箱或裝袋；球袋最多 14 支球桿；氧氣瓶不能帶。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://corporate.pelita-air.com/services/regular-flight?tab=service",
+      "quote": "These items are included in the free baggage allowance based on the passenger’s fare class.",
+      "kg": 32
+    },
+    {
+      "category": "sports",
+      "title": "衝浪板",
+      "text": "衝浪板最長 227 公分、最重 32 公斤，要裝在專用板袋，重量計入免費託運額度。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://corporate.pelita-air.com/services/regular-flight?tab=service",
+      "quote": "Surfing Board: Max 32 kg, Max length 227 cm. Must be packed in a recognized surfboard bag",
+      "kg": 32
+    },
+    {
+      "category": "instrument",
+      "title": "樂器與攝影器材",
+      "text": "樂器和媒體器材屬於需特別處理的行李，重量算在免費託運額度內，超出部分收超重費。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://corporate.pelita-air.com/services/regular-flight?tab=service",
+      "quote": "Special handling baggage refers to items requiring special treatment such as sports equipment, musical instruments, or media equipment."
+    },
+    {
+      "category": "infant",
+      "title": "嬰兒車能否帶上機要先確認",
+      "text": "官網服務頁把可登機尺寸的嬰兒車列為 1 件免費的額外隨身物品，費用頁卻寫嬰兒車不得帶上機，建議先向航空公司確認。官網沒有寫嬰兒是否有託運額度。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://corporate.pelita-air.com/services/regular-flight?tab=service",
+      "quote": "passengers are allowed to bring 1 (one) extra free item such as: … Cabin-size baby stroller"
+    },
+    {
+      "category": "mobility",
+      "title": "國內線輪椅服務免費",
+      "text": "國內線的機場輪椅服務免費，最好在訂票時預約。摺疊輪椅或助行器可以當作免費的額外隨身物品。自帶輪椅要提供規格，使用鋰電池的更要事先告知。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://corporate.pelita-air.com/services/regular-flight?tab=wheelchair-services",
+      "quote": "Wheelchair service is complimentary for all domestic flights."
+    },
+    {
+      "category": "mobility",
+      "title": "新加坡線輪椅服務收費",
+      "text": "國際線的輪椅服務由地勤公司收取人力費，雅加達出發約 800,000 印尼盾，新加坡出發約新幣 66 元。自帶輪椅但需要人員協助時也要付費，只能在出發機場的客服櫃檯付款。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "SG"
+      ],
+      "source": "https://corporate.pelita-air.com/services/regular-flight?tab=wheelchair-services",
+      "quote": "Wheelchair service fees on international flights are charged as a man-power fee by the handling company",
+      "fee": "約 IDR 800,000／SGD 66"
+    }
+  ],
+  "gaps": [
+    "新加坡線有矛盾：官方頁面寫每位旅客 20 公斤且沒有排除國際線，Traveloka 等第三方說國際線基本票價不含託運。依規則採官方說法，並加上提醒。",
+    "嬰兒車有矛盾：Service 頁把可登機尺寸的嬰兒車列為可帶物品，費用頁卻寫「Strollers are not allowed on board the aircraft」。",
+    "查不到嬰兒是否有託運額度、一般託運行李的尺寸上限與超大費。",
+    "查不到官方的行動電源與鋰電池規定。",
+    "訂票官網（www.pelita-air.com）有存取驗證，依規定未繞過，無法核對預購行李價格與票價規則頁。",
+    "官網寫特殊行李依「passenger’s fare class」計入免費額度，但沒有列出任何依票種區分的額度，因此仍以一般規定的 20 公斤標示。"
+  ]
+}

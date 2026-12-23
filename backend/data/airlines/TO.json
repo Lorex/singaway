@@ -1,0 +1,339 @@
+{
+ "iata": "TO",
+ "name": "法國泛航航空",
+ "nameEn": "Transavia France",
+ "country": "FR",
+ "website": "https://www.transavia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+  "https://partner.transavia.com/fr/-/media/Files/Terms_and_conditions_2026/Les_conditions_gnrales_de_transport_Transavia_FR_102026.pdf",
+  "https://partner.transavia.com/en-EU/conditions/conditions-of-carriage/",
+  "https://partner.transavia.com/en-EU/service/special-luggage/",
+  "https://www.transavia.com/help/en-eu/search-and-book/basic-smart-plus-max-fare",
+  "https://news.transavia.com/en/new-smart-option-package-with-cabin-luggage/",
+  "https://news.transavia.com/en/transavia-introduces-new-policy-for-luggage-on-board/",
+  "https://www.opodo.fr/vol/compagnie-aerienne/TO/transavia-france/"
+ ],
+ "notes": "四個票種的額度取自泛航 2026 年 10 月版運送條款，英文版與法文版都核對過。條款寫明適用泛航法國（TO）航班，且以法文版為準。條款沒有依航線區分票種額度，因此套用到全航網，含法國國內線。Basic 與 Smart 不含託運，Plus 含 20 公斤，Max 含 30 公斤。運動器材重量取自官方合作夥伴網站，頁面沒有標示日期。部分加購資訊為第三方資料，已在該條註明。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Smart",
+    "Plus",
+    "Max"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "All hold baggage is subject to a surcharge."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "All hold baggage is subject to a surcharge."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "Included in the Plus fare: … 20 kg hold baggage",
+   "maxCm": [
+    70,
+    60,
+    30
+   ],
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Max"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 30,
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "Included in the Max fare: … 30 kg hold baggage",
+   "maxCm": [
+    70,
+    60,
+    30
+   ],
+   "notes": "單件不得超過 32 公斤。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 10,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "1 piece of hand luggage of max. 40x 30 x 20 cm including handles and wheels … under the seat in front of you. The total weight may not exceed 10 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart",
+    "Max"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "1 cabin bag of max. 55 x 40 x 25 cm … The total weight of the cabin bag and hand luggage may not exceed 10 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購大型手提行李",
+   "text": "Basic 與 Plus 可加購 1 件放行李櫃的大型手提行李（55×40×25 公分），名額有限。與座位下小包合計不得超過 10 公斤。2024 年公告的起價為單程 10 歐元，實際價格以訂票時為準。",
+   "pieces": 1,
+   "kg": 10,
+   "fee": "單程 EUR 10 起（2024 年公告）",
+   "source": "https://news.transavia.com/en/transavia-introduces-new-policy-for-luggage-on-board/",
+   "quote": "The starting price for taking a piece of cabin luggage of up to 10 kilos is 10 euros per single journey."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購託運行李",
+   "text": "票價不含託運時可另外加購，可選 15 至 30 公斤，也可加購多件。線上加購比機場便宜。（第三方資料）",
+   "source": "https://www.opodo.fr/vol/compagnie-aerienne/TO/transavia-france/",
+   "quote": "Il est possible de choisir entre différentes franchises allant de 15 à 30 kg."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "kg": 32,
+   "title": "託運重量上限",
+   "text": "託運行李單件不得超過 32 公斤，每位旅客合計上限 50 公斤（不含特殊行李）。部分航線的合計上限不同，以官網公告為準。超出者可能加收費用。",
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "the maximum weight of the baggage (not including special baggage) per passenger is 50 kg … The maximum allowed weight per baggage item is 32 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "託運尺寸與件數上限",
+   "text": "託運行李每件上限 70×60×30 公分，每位旅客最多 5 件。超過尺寸或件數可能加收費用。",
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "A maximum amount of five pieces of baggage per passenger is allowed (max. 70 x 60 x 30 cm)"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "帶幼兒的家庭",
+   "text": "帶幼兒同行的家庭可免費託運 10 公斤行李。（第三方資料，訂票前請向航空公司確認）",
+   "kg": 10,
+   "source": "https://www.opodo.fr/vol/compagnie-aerienne/TO/transavia-france/",
+   "quote": "donne cependant la possibilité aux familles voyageant avec un enfant en bas âge d'enregistrer gratuitement 10 kg de bagages"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與電子菸",
+   "text": "行動電源、手機與電子菸不得放在上方行李櫃，須放在座位下的手提行李、座椅口袋或隨身攜帶。機上禁止用行動電源替裝置充電，也禁止替行動電源充電。",
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "It is prohibited for passengers to store mobile phones, power banks and e-cigarettes in the overhead compartments."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材",
+   "text": "運動器材須另外加購。高爾夫、滑雪、潛水與釣魚用具每組上限 15 公斤，衝浪板等水上運動用具與自行車每件上限 32 公斤。桅杆與板類長度不得超過 3.6 公尺。價格以訂票時為準。",
+   "source": "https://partner.transavia.com/en-EU/service/special-luggage/",
+   "quote": "Your golfing equipment may weigh up to 15 kg … Your bike may weigh up to 32 kg."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "樂器原則上放貨艙。連保護套 25×117×38 公分、10 公斤以內者，在空間許可時可帶進客艙，並算作 1 件手提行李。也可加買座位放置，上限 110×44×55 公分、20 公斤；大提琴另有規定，請洽客服。",
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "Musical instruments that are no larger than 25 x 117 x 38 cm (including protective cover) and weigh no more than 10 kg may be transported in the cabin"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅",
+   "text": "輪椅尺寸不得超過 113×121×85 公分，並有重量限制，訂票時請向客服確認。須在起飛前至少 48 小時告知，並在起飛前至少 2.5 小時報到。電動輪椅另有條件。",
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "The measurements of your wheelchair must not exceed 113 x 121 x 85 cm."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "kg": 8,
+   "title": "寵物",
+   "text": "只收滿 3 個月的狗與貓，部分航線不收。帶進客艙時，連軟式提籠不得超過 8 公斤。",
+   "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+   "quote": "the weight of the pet including the flexible pet carrier must not exceed eight kg"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "Smart 票種的手提空間有限",
+   "text": "Smart 票種含 1 件座位下小包、1 件放行李櫃的大型手提行李與優先登機。客艙行李櫃空間有限，這個票種可能售完。",
+   "families": [
+    "Smart"
+   ],
+   "source": "https://news.transavia.com/en/new-smart-option-package-with-cabin-luggage/",
+   "quote": "Smart may sell out as a package, as there is a limited number of spaces available for cabin luggage in the cabin overhead bins."
+  }
+ ],
+ "gaps": [
+  "transavia.com 主站說明頁回應 403，沒有直接讀到；改以可正常開啟的官方 2026 年 10 月版條款 PDF 為準，票種額度與說明頁的搜尋摘要一致。",
+  "Max 票種的大型手提行李，2026 年 3 月版條款與說明頁寫「保證」可進客艙，10 月版改為「可放客艙」，因此刪除保證上機的說法。",
+  "條款說部分航線的託運合計上限不是 50 公斤，但航線清單只在主站公布，沒有讀到。",
+  "查不到現行的機場超重費、超件費與託運加購價格。",
+  "官方合作夥伴網站列有運動器材與寵物運費，但頁面沒有標示日期，寵物客艙上限（10 公斤）也與現行條款（8 公斤）不同，因此沒有採用其價格。",
+  "嬰兒 10 公斤託運與嬰兒車的官方規定沒有查到，前者只有第三方資料。",
+  "查不到會員加額與行動電源的容量、數量上限。"
+ ]
+}

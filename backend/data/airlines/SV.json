@@ -1,0 +1,583 @@
+{
+ "iata": "SV",
+ "name": "沙烏地阿拉伯航空",
+ "nameEn": "Saudia",
+ "country": "SA",
+ "website": "https://www.saudia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://bagfacts.com/airlines/saudia/",
+  "https://flightselects.com/airlines/saudia/",
+  "https://airlinesbaggage.com/saudi-arabian-airlines-baggage-allowance-fees/",
+  "https://baggagepolicies.com/saudi-airlines-baggage-policy-2026-rules-fees-updates/",
+  "https://www.alternativeairlines.com/saudia",
+  "https://bagfacts.com/power-bank-rules-by-airline/",
+  "https://bagfacts.com/pets-in-cabin-by-airline/"
+ ],
+ "notes": "第三方資料：官網各頁顯示防機器人驗證，未能開啟。經濟艙額度以 BagFacts 在 2026-11-07 查官網訂票頁（吉達飛達曼、杜拜、倫敦）的結果為準，推用到其他航線；商務與頭等艙依 2026 年 11 月更新的第三方整理。官方稱經濟艙為 Guest Class，頭等艙只有 First Flex 一種票價。第三方指 Guest Basic 依航線為 1 或 2 件，實際額度以機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Basic",
+    "Semi Flex",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Basic",
+    "Semi Flex",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Guest Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "Guest Saver with no checked bag, Guest Basic with 1 piece and Guest Semi Flex and Flex with 2, on flights from Jeddah to Dammam, Dubai and London."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Guest Basic",
+    "Economy Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "Guest Saver with no checked bag, Guest Basic with 1 piece and Guest Semi Flex and Flex with 2, on flights from Jeddah to Dammam, Dubai and London."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Semi Flex",
+    "Guest Semi Flex",
+    "Economy Semi Flex",
+    "Semi-Flex",
+    "Guest Semi-Flex",
+    "Economy Semi-Flex",
+    "Flex",
+    "Guest Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "Guest Saver with no checked bag, Guest Basic with 1 piece and Guest Semi Flex and Flex with 2, on flights from Jeddah to Dammam, Dubai and London."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Guest Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "pieces": 0,
+   "notes": "北美航線不一定販售 Saver。",
+   "source": "https://www.alternativeairlines.com/saudia",
+   "quote": "Passengers flying with a Saver fare in Economy are not permitted any checked baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Guest Basic",
+    "Economy Basic",
+    "Semi Flex",
+    "Guest Semi Flex",
+    "Economy Semi Flex",
+    "Semi-Flex",
+    "Guest Semi-Flex",
+    "Economy Semi-Flex",
+    "Flex",
+    "Guest Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.alternativeairlines.com/saudia",
+   "quote": "Flights to/from North America have a checked baggage allowance of 2 x checked bags across all Economy fares.",
+   "notes": "僅此一個第三方來源明列北美航線；另一來源只說 Guest Basic 依航線為 1 或 2 件。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Basic",
+    "Business Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://airlinesbaggage.com/saudi-arabian-airlines-baggage-allowance-fees/",
+   "quote": "Business: 1 piece of 32 kg on Business Basic, 2 pieces of 32 kg on Semi Flex and Flex."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Semi Flex",
+    "Semi-Flex",
+    "Business Semi Flex",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://airlinesbaggage.com/saudi-arabian-airlines-baggage-allowance-fees/",
+   "quote": "Business: 1 piece of 32 kg on Business Basic, 2 pieces of 32 kg on Semi Flex and Flex."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://airlinesbaggage.com/saudi-arabian-airlines-baggage-allowance-fees/",
+   "quote": "First: 2 pieces of 32 kg each."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "Guest Class: one hand bag or briefcase of up to 7 kg and 56 × 45 × 25 cm, free on every fare."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 21,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "手提袋 1 件最多 12 公斤；公事包 1 件最多 9 公斤、45×35×20 公分。",
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "First and Business: a hand bag of up to 12 kg (56 × 45 × 25 cm) and a briefcase of up to 9 kg (45 × 35 × 20 cm)."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 21,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "手提袋 1 件最多 12 公斤；公事包 1 件最多 9 公斤、45×35×20 公分。",
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "First and Business: a hand bag of up to 12 kg (56 × 45 × 25 cm) and a briefcase of up to 9 kg (45 × 35 × 20 cm)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "SA"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "personalPieces": 0,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "From the USA or Canada to Saudi Arabia, every class gets one carry-on item only, up to 16 lb and 45 in in total."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "SA"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "personalPieces": 0,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "From the USA or Canada to Saudi Arabia, every class gets one carry-on item only, up to 16 lb and 45 in in total."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "SA"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "personalPieces": 0,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "From the USA or Canada to Saudi Arabia, every class gets one carry-on item only, up to 16 lb and 45 in in total."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒車與嬰兒提籃",
+   "text": "嬰兒車或嬰兒提籃可當作免費個人物品，在手提行李之外攜帶。不占位嬰兒不能加購託運行李。",
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "One personal item on top of the hand baggage, such as a coat, a tablet, a handbag, a pushchair or baby cradle"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件重量上限與超重",
+   "text": "經濟艙每件 23 公斤，商務艙與頭等艙 32 公斤。部分航班可在官網或 App 付費，把經濟艙單件提高到 32 公斤。超過 32 公斤原則上須走貨運。",
+   "kg": 32,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "On saudia.com or the app you can pay to raise a bag’s weight to 32 kg, on selected flights. A piece over 32 kg goes as cargo."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線超大行李費",
+   "text": "國際線行李三邊合計超過 158 公分要付超大費；超過 300 公分或 32 公斤須走貨運。",
+   "maxLinearCm": 300,
+   "fee": "158–205 公分 USD 100；205–300 公分 USD 167",
+   "source": "https://flightselects.com/airlines/saudia/",
+   "quote": "USD 100 (158–205 cm) or USD 167 (205–300 cm); SAR 100 / SAR 200 domestic."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "SA"
+   ],
+   "scope": "domestic",
+   "title": "國內線超大行李費",
+   "text": "沙烏地國內線行李三邊合計超過 158 公分要付超大費；超過 300 公分或 32 公斤須走貨運。",
+   "maxLinearCm": 300,
+   "fee": "158–205 公分 SAR 100；205–300 公分 SAR 200",
+   "source": "https://flightselects.com/airlines/saudia/",
+   "quote": "USD 100 (158–205 cm) or USD 167 (205–300 cm); SAR 100 / SAR 200 domestic."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購託運行李",
+   "text": "經濟艙加購每件最多 23 公斤、三邊合計 158 公分。部分航線在官網或 App 先買最多省 30%。加購後不能退改，未搭機則作廢；價格依航線而定。",
+   "kg": 23,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "Bought ahead on saudia.com or the app, extra baggage is up to 30% off, on some routes only; otherwise you pay at the airport."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材",
+   "text": "高爾夫球具、滑雪與潛水裝備在 158 公分及重量限制內，可算入免費託運額度；超大時依超大行李費收費，並須使用防護箱包裝。",
+   "source": "https://baggagepolicies.com/saudi-airlines-baggage-policy-2026-rules-fees-updates/",
+   "quote": "Sports equipment including golf clubs, skis, and scuba gear is accepted as checked baggage within your standard allowance if it falls within the 158 cm size limit."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "樂器須裝入硬殼保護箱託運，重量算入免費託運額度，超出部分收超額費。帶上機須視客艙空間並由航空公司決定。",
+   "source": "https://baggagepolicies.com/saudi-airlines-baggage-policy-2026-rules-fees-updates/",
+   "quote": "Musical instruments are accepted as checked baggage when properly packed in a hard protective case."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源",
+   "text": "每人最多 2 個行動電源，只能放手提行李，不能託運。100 Wh 以下可直接帶，100–160 Wh 須事先取得航空公司同意。機上不能替行動電源充電，也不能用它替其他裝置充電。",
+   "source": "https://flightselects.com/airlines/saudia/",
+   "quote": "Up to 100 Wh is allowed without approval; 100–160 Wh needs approval from the airline."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "AlFursan 會員加額",
+   "text": "AlFursan 銀卡與金卡會員可多託運 1 件：經濟艙 23 公斤，商務艙與頭等艙 32 公斤。另有來源稱銀卡的加額只限國內線，請先確認。",
+   "pieces": 1,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "AlFursan Silver and Gold members get one extra piece: 23 kg in Guest Class, 32 kg in Business and First."
+  },
+  {
+   "category": "route",
+   "from": [
+    "RUH"
+   ],
+   "to": [
+    "JFK",
+    "IAD",
+    "LAX",
+    "YYZ"
+   ],
+   "scope": "all",
+   "title": "利雅德飛美加須封膜",
+   "text": "從利雅德飛往紐約、華盛頓、洛杉磯與多倫多，託運行李報到前須以安全封膜包裝。",
+   "oneWay": true,
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "From Riyadh to New York, Washington, Los Angeles and Toronto, checked bags must be sealed in safe wrap."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "GB"
+   ],
+   "scope": "all",
+   "title": "美英航線電子產品",
+   "text": "往返美國與英國的航班會檢查所有手提行李與電子裝置，無法開機的裝置不能帶上機，請先充飽電。",
+   "source": "https://bagfacts.com/airlines/saudia/",
+   "quote": "A device that can’t be switched on isn’t allowed on board, so charge them fully before you fly."
+  },
+  {
+   "category": "other",
+   "from": [
+    "MED"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "滲滲泉水",
+   "text": "從麥地那出發的旅客可免費託運 1 箱原廠密封的滲滲泉水，最多 5 公升。須單獨託運，不能放進行李箱。另有來源稱吉達出發也適用。",
+   "oneWay": true,
+   "pieces": 1,
+   "source": "https://baggagepolicies.com/saudi-airlines-baggage-policy-2026-rules-fees-updates/",
+   "quote": "Saudia accepts one complimentary Zamzam water package (one gallon / maximum 5 liters, factory-sealed) for passengers departing from Prince Mohammed bin Abdulaziz Airport in Madinah."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅、輔具與腎友額度",
+   "text": "輪椅與行動輔具免費託運且不占額度。從沙烏地出發的腎衰竭病患，出示器官移植中心證件可另免費託運 8 件，每件最多 32 公斤。",
+   "source": "https://baggagepolicies.com/saudi-airlines-baggage-policy-2026-rules-fees-updates/",
+   "quote": "Eight additional free pieces up to 32 kg each, on all classes, for flights departing from Saudi Arabia."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "貓可帶進客艙，連籠最多 5 公斤，籠子不超過 52.5×32.5×40 公分；狗只能放貨艙。訂位時須先告知。往返美加不適用此收費，請洽航空公司。",
+   "kg": 5,
+   "fee": "客艙 USD 100；貨艙 USD 300",
+   "source": "https://bagfacts.com/pets-in-cabin-by-airline/",
+   "quote": "It costs USD 100 in the cabin or USD 300 in the hold, on domestic and international flights except to and from the USA and Canada.",
+   "except": [
+    "US",
+    "CA"
+   ]
+  }
+ ],
+ "gaps": [
+  "官網品牌票價與行李頁遭防機器人驗證擋下，未繞過；所有額度都未能核對官網原文，複核時網路搜尋額度也已用完。",
+  "國內線 Flex：搜尋引擎的官網摘要稱經濟艙與商務艙各 1 件，BagFacts 查訂票頁則為 Semi Flex、Flex 2 件；採用後者。",
+  "Guest Semi Flex：baggagepolicies.com 稱 1 件，BagFacts 與 airlinesbaggage.com 稱 2 件；採用 2 件。",
+  "Business Basic：兩個來源為 1 件，alternativeairlines.com 稱國際線（含北美）各票種都是 2 件，BagFacts 查到的航班也是 2 件但未註明票種；採較低的 1 件。",
+  "北美線 Guest Basic 為 2 件只見於 alternativeairlines.com，頁面未標日期；其他來源只說依航線為 1 或 2 件。",
+  "baggagepolicies.com 稱部分區域線 2 件額度改為每件 20 公斤，未列航線，無法核實，未採用。",
+  "單件 32–45 公斤不可分割物品：BagFacts 稱可能以超大費收運且上限 205 公分，其他來源稱超過 32 公斤或 300 公分須走貨運。",
+  "airlinesbaggage.com 稱商務與頭等艙手提為 2 件各 7 公斤，與另兩個來源的 12 加 9 公斤不符。",
+  "國內線超件費：官網搜尋摘要出現每件 SAR 138 與舊頁 SAR 73.5，未能確認現行金額；國際線未公布價目。",
+  "嬰兒是否有免費託運額度查不到。",
+  "AlFursan 加額：BagFacts 稱銀卡、金卡都多 1 件，baggagepolicies.com 稱國際線只限 Elite、Elite Plus；採 BagFacts。",
+  "經濟艙 23 至 32 公斤的超重費金額查不到。"
+ ]
+}

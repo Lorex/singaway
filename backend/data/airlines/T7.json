@@ -1,0 +1,225 @@
+{
+ "iata": "T7",
+ "name": "Twin Jet",
+ "nameEn": "Twin Jet",
+ "country": "FR",
+ "website": "https://www.twinjet.fr",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.twinjet.fr/fr/article/19/faq",
+  "https://www.twinjet.fr/fr/article/1/bagages",
+  "https://www.twinjet.fr/fr/article/154/conditions-speciales",
+  "https://www.twinjet.fr/fr/article/24/conditions-generales-de-transport",
+  "https://www.twinjet.fr/fr/article/29/restrictions-bagages",
+  "https://www.twinjet.fr/fr/article/3/transport-des-animaux",
+  "https://www.twinjet.fr/fr/article/144/marchandises-dangereuses",
+  "https://www.twinjet.fr/"
+ ],
+ "notes": "法國區域航空，以 Beechcraft 1900D 飛法國國內與米蘭等短程航線。所有機票都含 1 件託運行李，官網未區分票種或國內外航線，允許重量以機票所載為準。超額行李的費用要電洽航空公司（+33 4 42 90 12 14）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.twinjet.fr/fr/article/19/faq",
+   "quote": "Vous pouvez voyager avec un bagage en soute dont la somme des dimensions (L, l, h) n’excède pas 158 cm pour un poids maximal de 20 KG. Cette prestation est incluse dans le tarif de votre billet."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.twinjet.fr/fr/article/1/bagages",
+   "quote": "1 bagage (55 cm x 40 cm x 20 cm maxi, poignées et roulettes comprises) et 1 accessoire… L'ensemble de votre bagage cabine et de votre accessoire peut peser jusqu'à 10 kg maximum."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒車免費託運",
+   "text": "折疊式嬰兒車可以免費託運。飛行途中需要的嬰兒食品不受液體限制。",
+   "pieces": 1,
+   "source": "https://www.twinjet.fr/fr/article/19/faq",
+   "quote": "Oui, vous pouvez transporter gratuitement une poussette pliable en soute."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重或超大行李先電洽",
+   "text": "行李的重量或尺寸超過額度時，要先打電話給航空公司並付額外費用。官網沒有公布金額。",
+   "source": "https://www.twinjet.fr/fr/article/154/conditions-speciales",
+   "quote": "Vous voyagez avec des bagages qui dépassent le poids et/ou les dimensions autorisés par la compagnie, merci de contacter TWIN JET au +33(0)442 90 12 14"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超件行李",
+   "text": "超過免費額度的行李要另外付費。官網沒有公布金額，請先向航空公司查詢。",
+   "source": "https://www.twinjet.fr/fr/article/24/conditions-generales-de-transport",
+   "quote": "Le Passager doit payer un supplément pour le transport des Bagages excédant la franchise, aux Tarifs et conditions prévues par le Transporteur et disponibles auprès de lui, sur demande."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "自行車、滑雪與衝浪裝備",
+   "text": "自行車、衝浪板、風帆板、滑雪、潛水與高爾夫裝備屬於超大行李，要在訂位時申請，並裝入合適的箱袋。官網提醒可能另有限制，費用請電洽。",
+   "source": "https://www.twinjet.fr/fr/article/1/bagages",
+   "quote": "Une demande de transport de bagages hors format doit être faite au moment de la réservation du voyage."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "官網要求易碎的樂器隨身帶進客艙。若超出手提尺寸，要先告知航空公司並取得同意，可能另外收費。",
+   "source": "https://www.twinjet.fr/fr/article/24/conditions-generales-de-transport",
+   "quote": "instruments de musique fragiles… ne peuvent être acceptés au transport en cabine que si le Transporteur en a été dûment averti au préalable et en a accordé l'autorisation."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "手提行李可能改放貨艙",
+   "text": "航空公司可能在登機門收走手提行李改放貨艙，下機時在機邊歸還。證件、藥品與電子產品請先取出隨身帶。",
+   "source": "https://www.twinjet.fr/fr/article/29/restrictions-bagages",
+   "quote": "Il est possible que votre bagage cabine soit prélevé en porte d’embarquement pour être transporté en soute. Il vous sera restitué au pied de l'avion."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "鋰電池與備用電池",
+   "text": "單獨攜帶的備用鋰電池，以及超過 160 Wh 的鋰電池，都不能放託運行李。",
+   "source": "https://www.twinjet.fr/fr/article/29/restrictions-bagages",
+   "quote": "Les piles et batteries au lithium, si leur puissance est supérieure à 160 Wh ou si il s´agit de batteries supplémentaires de rechange (transportées seules, hors d´un appareil)."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "智慧行李箱",
+   "text": "內建鋰電池的行李箱必須能拆下電池，電池要帶進客艙，到達前不能裝回。無法拆下的不收，只用鈕扣型鋰電池的不在此限。",
+   "source": "https://www.twinjet.fr/fr/article/29/restrictions-bagages",
+   "quote": "La batterie au lithium soit impérativement transportée en cabine par le passager."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "小型寵物只能進客艙",
+   "text": "寵物須在 6 公斤以下，裝在密閉軟袋裡進客艙，提袋上限 55 × 40 × 20 公分。硬殼籠與貨艙運送都不收，要先預約並付費。",
+   "kg": 6,
+   "source": "https://www.twinjet.fr/fr/article/3/transport-des-animaux",
+   "quote": "les animaux familiers (dont le poids est inférieur à 6kg) sont admis en cabine… Le transport d'animaux n'est pas possible en soute."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與導盲犬",
+   "text": "輪椅列為超大行李，要在訂位時提出運送申請。視障或肢體障礙旅客的導盲犬可免費同行，不計入行李額度。",
+   "source": "https://www.twinjet.fr/fr/article/24/conditions-generales-de-transport",
+   "quote": "Les chiens-guides ainsi que leur caisse et leur nourriture… sont transportés gratuitement, en sus de la franchise de bagage normale"
+  }
+ ],
+ "gaps": [
+  "官網未公布超重、超件、超大與寵物費用，也沒有單件重量上限。",
+  "行動電源的瓦時與件數上限未列明。",
+  "不占位嬰兒的託運額度未說明。",
+  "寵物袋尺寸：寵物頁寫 55 × 40 × 20 公分，運送條款寫三邊合計 110 公分，採前者。",
+  "官網把輪椅與嬰兒車都列在需申請的超大行李，FAQ 則寫折疊嬰兒車免費；輪椅是否收費未說明。"
+ ]
+}

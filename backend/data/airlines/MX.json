@@ -1,0 +1,304 @@
+{
+ "iata": "MX",
+ "name": "Breeze Airways",
+ "nameEn": "Breeze Airways",
+ "country": "US",
+ "website": "https://www.flybreeze.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flybreeze.com/llms.txt",
+  "https://upgradedpoints.com/travel/airlines/breeze-airways-baggage-fees/"
+ ],
+ "notes": "國內線與國際線用同一套票種。No Flex、Nice、Nicer 為經濟艙，Nicest 含 Breeze Ascent 頭等艙座位。票種與件數取自官網公開的 llms.txt。官網行李頁擋住自動讀取，因此每件 50 磅、62 英吋、手提與個人物品尺寸，以及超重、超大和加購費用都是第三方資料（Upgraded Points，2026-05-21 更新），請以官網為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "No Flex",
+    "Nice",
+    "Nicer"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Nicest"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "No Flex",
+    "No Flex Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "No Flex — Base fare. All add-ons purchased separately."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Nice",
+    "Nice Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "Nice — Includes carry-on bag plus change and cancellation flexibility."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Nicer",
+    "Nicer Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "Nicer — Includes Extra Legroom seat, carry-on bag, one checked bag, and change/cancel flexibility."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Nicest",
+    "Nicest Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "Nicest — Includes Breeze Ascent (first class) seat, carry-on bag, two checked bags, and change/cancel flexibility."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "No Flex",
+    "No Flex Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    20
+   ],
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "Carry-on bag: Included with Nice, Nicer, and Nicest bundles. Available for purchase with No Flex fares."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Nice",
+    "Nice Bundle",
+    "Nicer",
+    "Nicer Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    61,
+    36,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    20
+   ],
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "Carry-on bag: Included with Nice, Nicer, and Nicest bundles."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Nicest",
+    "Nicest Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    61,
+    36,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    20
+   ],
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "Carry-on bag: Included with Nice, Nicer, and Nicest bundles."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "任何票種最多可加購 3 件託運行李。金額依航線而定，以官網行李價格頁查詢結果為準。",
+   "fee": "第三方資料：第 1 件 USD 35–41、第 2 件 USD 45、第 3 件 USD 50",
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "Up to three checked bags may be purchased with any fare."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "No Flex 加購手提行李",
+   "text": "No Flex 票只含 1 件可放入座位下方的個人物品，要帶上層置物櫃的手提行李須另外付費。",
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "Carry-on bags can be purchased separately with No Flex fares."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李",
+   "text": "第三方資料：每件超過 50 磅（約 23 公斤）要付超重費，超過 99 磅（約 45 公斤）不收。",
+   "fee": "51–71 磅 USD 20、71–99 磅 USD 50",
+   "source": "https://upgradedpoints.com/travel/airlines/breeze-airways-baggage-fees/",
+   "quote": "51 to 71 Pounds: $20; 71 to 99 Pounds: $50"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "第三方資料：三邊和 63 至 80 英吋（約 160 至 203 公分）要付超大費，超過 80 英吋不收。",
+   "fee": "USD 50",
+   "source": "https://upgradedpoints.com/travel/airlines/breeze-airways-baggage-fees/",
+   "quote": "Oversized fee (63 to 80 linear inches:) $50"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車、安全座椅與抱嬰",
+   "text": "第三方資料：每位可免費託運 1 台嬰兒車與 1 張安全座椅，報到櫃檯或登機門都能辦理。抱在腿上的嬰兒沒有自己的手提額度，媽媽包計入大人的額度。",
+   "source": "https://upgradedpoints.com/travel/airlines/breeze-airways-baggage-fees/",
+   "quote": "1 stroller and 1 car seat can be checked into the hold at the check-in desk or gate free of charge."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美軍現役人員",
+   "text": "第三方資料：美軍現役人員可免費帶 1 件手提行李並託運 2 件行李。",
+   "source": "https://upgradedpoints.com/travel/airlines/breeze-airways-baggage-fees/",
+   "quote": "Active-duty military personnel are permitted 2 checked bags and 1 carry-on free of charge."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員套裝升級",
+   "text": "Breezy Rewards 會員達到 Breezy 1 以上可獲免費升級到 Nicer，Breezy 2 以上另可升級到 Nicest，行李額度隨升級後的套裝計算。",
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "Breezy 1 (15,000–29,999 points) — 25% bonus points, free Nicer upgrade, Zone 1 boarding"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "狗和貓可以帶進客艙。費用與籠子尺寸請向 Breeze 確認。",
+   "source": "https://www.flybreeze.com/llms.txt",
+   "quote": "Pets are welcome in the cabin (dogs and cats)."
+  }
+ ],
+ "gaps": [
+  "flybreeze.com 的行李價格、套裝、客服說明與運送條款 PDF 都回應 403，未繞過；搜尋額度也已用完，無法取得官網頁面的搜尋摘要。覆核時重新讀取 llms.txt 與第三方頁面，內容相符。",
+  "每件 23 公斤與 158 公分、手提 61×36×25 公分與 35 磅、個人物品 43×33×20 公分，官網原文未能核對，取自第三方。該網站的票種說明已過時（寫 Nice 不含手提），票種內容改採官網 llms.txt。舊參考資料中另一來源把手提尺寸寫成 56×36×23 公分。",
+  "運動器材、樂器、行動電源、寵物費用與國際線差異沒有查到可核對的內容。",
+  "舊資料把 Nicest 放在經濟艙；官網現在寫明含頭等艙座位，已改列頭等艙，並補上 No Flex 與 Nice。舊資料的來源頁已無法讀取。"
+ ]
+}

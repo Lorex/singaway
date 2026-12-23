@@ -1,0 +1,300 @@
+{
+  "iata": "7P",
+  "name": "Air Panama",
+  "nameEn": "Air Panama",
+  "country": "PA",
+  "website": "https://www.airpanama.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+    "https://www.airpanama.com/en/tarifas",
+    "https://www.airpanama.com/en/viajando-con-mascotas",
+    "https://www.airpanama.com/en/politicas/contrato-de-transporte",
+    "https://www.airpanama.com/en/preguntas-frecuentes",
+    "https://www.airpanama.com/en/destinos"
+  ],
+  "notes": "與 Copa 航空（中文也稱巴拿馬航空，代碼 CM）是不同公司。目前定期航線只有巴拿馬國內線（巴拿馬市、David、Changuinola、Colón Island、Chitré），聖荷西等其他航點為包機。只有經濟艙。行李頁列出 Premier、Plus、Classic、Basic 四種票價；現行票價頁只賣 Basic、Plus、Premier。行李表未區分國內與國際線。ITBMS 為巴拿馬銷售稅。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Classic",
+        "Plus",
+        "Premier"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Econo Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "scope": "all",
+      "source": "https://www.airpanama.com/en/tarifas",
+      "quote": "BASIC: you can check baggage in the hold for an additional cost."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "scope": "all",
+      "kgEach": 18,
+      "maxLinearCm": 158,
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "1 bag 18 kg (39.6lbs)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "scope": "all",
+      "kgEach": 18,
+      "maxLinearCm": 158,
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "1 bag 18 kg (39.6lbs)."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premier"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 2,
+      "scope": "all",
+      "kgEach": 18,
+      "maxLinearCm": 158,
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "2 bags 18 kg c/u - 39.6 lbs."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 6,
+      "maxCm": [
+        43,
+        34,
+        17
+      ],
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "Passenger can take a carry-on luggage up to a maximum weigh of 6 kg. The size must not exceed the following dimensions: 17” x 13.5” x 6.5”."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李",
+      "text": "抱在腿上的嬰兒（0–23 個月）沒有行李額度，大人可多帶 1 件嬰兒用品上機，例如媽媽包，或 7 公斤以內的傘式折疊嬰兒車。其他用品要託運，超過大人額度時每件加收 25 美元。",
+      "fee": "USD 25／件（超過額度時）",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "Compact foldable stroller (umbrella style), maximum weight 7 kg."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "Classic、Plus、Premier 可加購 1 件 18 公斤行李，每件 35 美元加稅。Basic 第 1 件在行李政策頁寫 25 美元、票價頁寫 35 美元，另加稅，請以訂位時顯示的金額為準。加購行李視艙位安排，可能改由下一班運送。",
+      "fee": "USD 35／件；Basic 第 1 件 USD 25 或 35（官網兩頁不同），另加 ITBMS",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "US$35.00 per additional bag (18 kg each - 39.6 lbs). Maximum 1 additional bag."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "託運行李超過 18 公斤時，每公斤加收 5 美元，單件最重 25 公斤，超過只能以貨運寄送。",
+      "kg": 25,
+      "fee": "USD 5／公斤",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "a surcharge of US$5.00 per additional kilogram will be applied as long as it does not exceed 25 kg per bag."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸",
+      "text": "一般託運行李三邊合計上限為 158 公分。",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "The maximum weight allowed is 18 kg per bag with a maximum dimension of 158 linear cm (62 linear inches)."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "有輪登機箱不可帶上機",
+      "text": "有輪子的登機箱不可帶進客艙，必須在櫃檯託運。安全帽、球拍、球棒與大型雨傘也不可手提。",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "Carry-on bags with wheels are not permitted in the cabin and must be checked at the counter."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材不計入行李額度，一律付費託運，上限 23 公斤、三邊合計 110 英吋（約 279 公分）、長度 85 英吋（約 216 公分）。自行車 16 吋以下算小型，超過算大型，每班最多 5 輛，訂位時要先預約。",
+      "kg": 23,
+      "fee": "小型 USD 25、大型 USD 50，另加 ITBMS",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "In all cases, it must not exceed 110 linear inches, or a maximum weight of 23 kg, as long as its length is no greater than 85 inches."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "衝浪板",
+      "text": "每人最多 2 塊衝浪板，每塊上限 7 英尺（約 213 公分）、10 公斤，要裝在同一個保護套並拆下尾舵。訂位時須先通知，沒有空間時改由下一班運送。",
+      "fee": "第 1 塊 USD 25、第 2 塊 USD 15，另加 ITBMS",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "Only up to 2 surfboards will be accepted, packed in the same protective cover and with the fin removed."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器不計入行李額度，一律付費託運，需用專用琴盒，長度上限 85 英吋（約 216 公分）。18 公斤且三邊合計 110 英吋以內算中型，超過算大型。80 公斤以內也可另買 Plus 票價座位放置。",
+      "fee": "中型 USD 25、大型 USD 75，另加 ITBMS",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "All instruments must be registered as checked baggage and the corresponding charges will be charged (they are not part of the franchise)."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用鋰電池",
+      "text": "備用鋰電池只能放手提行李，並逐顆做好防短路保護。鋰離子電池每顆上限 160Wh，鋰金屬電池官網寫上限 100Wh，備用電池最多 2 顆。",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "Only spare lithium batteries are allowed in carry-on luggage, which must be individually protected to prevent short circuits."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "自備輪椅可使用到機門口，再免費放進行李艙。攜帶電動輪椅或代步車須在起飛 48 小時前通知航空公司，並先拆下電池、做好防短路保護。",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "If you have a wheelchair, it can be used up to the door of the plane, and will be placed in the luggage compartment, free of charge."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "犬貓以貨艙運送，不計入行李額度，每人限 1 隻，須滿 4 個月，短鼻品種不收。費用依含籠重量計算，最重 45 公斤。只有情緒支持犬與服務犬可進客艙。",
+      "fee": "10 公斤以內 USD 20；11–25 公斤 USD 30；25–45 公斤 USD 50",
+      "source": "https://www.airpanama.com/en/viajando-con-mascotas",
+      "quote": "The transportation of pets in the cargo hold is not included in the passenger's baggage allowance."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "相機與家電",
+      "text": "家電（電視、微波爐、咖啡機等）只能以貨運寄送。相機、攝影機與空拍機屬特殊物品，小型 25 美元，超過 20 英吋或 5 公斤的大型器材 50 美元。",
+      "fee": "小型 USD 25、大型 USD 50",
+      "source": "https://www.airpanama.com/en/politicas/politica-de-equipaje",
+      "quote": "If the cameras are large in size, only lithium batteries will be allowed in the cabin."
+    }
+  ],
+  "gaps": [
+    "Basic 加購：行李政策頁寫第 1 件 25 美元、第 2 件 35 美元；票價頁寫 35 美元且最多加購 1 件。兩頁不一致，也都沒有標示日期，已在加購條目並列。",
+    "Classic 只出現在行李政策頁，現行票價頁沒有列出；額度與 Plus 相同，不影響最低額度。",
+    "官網未說明除 6 公斤手提行李外，能否再帶 1 件個人物品。",
+    "官網沒有行動電源的專門規定，只有備用鋰電池的一般規則。"
+  ]
+}

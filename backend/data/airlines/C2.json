@@ -1,0 +1,233 @@
+{
+  "iata": "C2",
+  "name": "CEIBA Intercontinental",
+  "nameEn": "CEIBA Intercontinental",
+  "country": "GQ",
+  "website": "https://ceibaintercontinentalairlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://ceibaintercontinentalairlines.com/baggage",
+    "https://book-cel.crane.aero/ibe/availability?tripType=ONE_WAY&depPort=SSG&arrPort=BSG&departureDate=11.01.2027&adult=1&child=0&infant=0&lang=en",
+    "https://ceibaintercontinentalairlines.com/help",
+    "https://ceibaintercontinentalairlines.com/restricted-items",
+    "https://ceibaintercontinentalairlines.com/terms-of-carriage",
+    "https://ceibaintercontinentalairlines.com/book",
+    "https://en.wikipedia.org/wiki/CEIBA_Intercontinental",
+    "https://ceibaintercontinentalairlines.com/baggage-claims"
+  ],
+  "notes": "赤道幾內亞國營航空，代碼 C2（ICAO CEL）。國際線額度取自官網行李頁，該頁標明適用國際線。國內線額度取自官方訂位網站的票價條件，已核對馬拉博往巴塔與蒙戈莫的 2027 年 1 月航班：經濟艙 ECONOMY PROMOTIONAL、SEMI FLEX、FLEX 額度相同，商務艙 BUSINESS SEMI FLEX、FLEX 額度相同。訂位網站目前販售馬拉博、巴塔、蒙戈莫、杜阿拉與洛美。手提行李只說以量測框檢查，未公布重量與尺寸。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://ceibaintercontinentalairlines.com/baggage",
+      "quote": "Standard allowance: 2 bags of 23 kg each in economy, 2 bags of 32 kg each in business."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "GQ"
+      ],
+      "to": [
+        "GQ"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://book-cel.crane.aero/ibe/availability?tripType=ONE_WAY&depPort=SSG&arrPort=BSG&departureDate=11.01.2027&adult=1&child=0&infant=0&lang=en",
+      "quote": "1x23 kg checked bagage included for domestic and 2x23kg for international"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "source": "https://ceibaintercontinentalairlines.com/baggage",
+      "quote": "Standard allowance: 2 bags of 23 kg each in economy, 2 bags of 32 kg each in business."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "GQ"
+      ],
+      "to": [
+        "GQ"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://book-cel.crane.aero/ibe/availability?tripType=ONE_WAY&depPort=SSG&arrPort=BSG&departureDate=11.01.2027&adult=1&child=0&infant=0&lang=en",
+      "quote": "2x23 kg checked bagage included for domestic and 3x23kg for international"
+    }
+  ],
+  "carry": [],
+  "special": [
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線商務艙額度說法不一",
+      "text": "官網行李頁寫國際線商務艙可託運 2 件、每件 32 公斤；訂位網站在國內線票價條件中則寫國際線為 3 件、每件 23 公斤。出發前請以機票所載額度為準，或向航空公司確認。",
+      "source": "https://book-cel.crane.aero/ibe/availability?tripType=ONE_WAY&depPort=SSG&arrPort=BSG&departureDate=11.01.2027&adult=1&child=0&infant=0&lang=en",
+      "quote": "2x23 kg checked bagage included for domestic and 3x23kg for international"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒用品與手提嬰兒床",
+      "text": "攜帶手提嬰兒床時，寢具、尿布、奶瓶與旅途所需食物可免費攜帶，合計不得超過 12 公斤。",
+      "source": "https://ceibaintercontinentalairlines.com/baggage",
+      "quote": "may be carried free provided the total weight does not exceed 12 kg."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與拐杖",
+      "text": "需要輔具行動的旅客可攜帶一台可完全折疊的輪椅及／或一副拐杖。",
+      "source": "https://ceibaintercontinentalairlines.com/baggage",
+      "quote": "A fully collapsible wheelchair and/or a pair of crutches are accepted when the passenger depends on them."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李與提前購買折扣",
+      "text": "超額行李費依目的地、地區與機型而定，官網未公布價目。起飛前至少 72 小時在指定售票處購買，可享 9 折。",
+      "source": "https://ceibaintercontinentalairlines.com/baggage",
+      "quote": "All baggage rates have a 10% discount if purchased at least 72 hours before departure at designated sales offices."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李超過量測框須託運",
+      "text": "報到時會用 C2 量測框檢查手提行李的重量與尺寸，超過限制的行李必須託運。",
+      "source": "https://ceibaintercontinentalairlines.com/baggage",
+      "quote": "Weight and size are verified with C2 baggage moulds/sizers at check-in. All baggage exceeding the unchecked limit must be checked in."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Ceiba Mile 會員加額",
+      "text": "Ceiba Mile 的 Burgundy 會員在官網訂位，可多帶 10 公斤或 1 件行李；銀卡、金卡與白金卡依各級權益辦理。",
+      "source": "https://ceibaintercontinentalairlines.com/help",
+      "quote": "Additional baggage allowance of 10 kg or an extra piece for Burgundy members"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "刀具、工具與球棒類",
+      "text": "刀刃超過 6 公分的刀具與剪刀、工具、球棒、高爾夫球桿、曲棍球桿等都列為禁限物品，不得帶進客艙。官網對能否託運的說明不一致，攜帶球具前請先向航空公司確認。",
+      "source": "https://ceibaintercontinentalairlines.com/restricted-items",
+      "quote": "Baseball, cricket and softball bats, golf clubs, hockey sticks, billiard cues"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "危險物品",
+      "text": "第 1 至 9 類危險物品未經航空公司核准，不得放入託運或手提行李，也不得隨身攜帶。",
+      "source": "https://ceibaintercontinentalairlines.com/restricted-items",
+      "quote": "HAZMAT classes 1 to 9 are not accepted as cabin, checked baggage or on the person unless Ceiba approves them."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行李延誤追查",
+      "text": "行李延誤時，航空公司從事件發生日起最多追查 21 天；逾期仍未找到，請聯絡客服中心。",
+      "source": "https://ceibaintercontinentalairlines.com/baggage-claims",
+      "quote": "The total allowed tracing period is 21 days from the date of incident."
+    }
+  ],
+  "gaps": [
+    "國內線額度有矛盾：官網常見問答未分航線，寫經濟艙 2 件 23 公斤、商務艙 2 件 32 公斤；訂位網站的國內線票價條件寫經濟艙 1 件 23 公斤、商務艙 2 件 23 公斤。採用訂位網站，因為它明確區分國內線與國際線。",
+    "國際線商務艙額度有矛盾：行李頁寫 2 件 32 公斤，訂位網站的國內線票價條件附帶寫國際線 3 件 23 公斤。馬拉博往洛美、杜阿拉的航班頁沒有顯示行李說明，因此採用標明適用國際線的行李頁。",
+    "手提行李的件數、重量、尺寸與個人物品規定未公布，carry 留空。",
+    "託運行李每件尺寸上限未公布。",
+    "超件、超重與超大行李的價目，以及單件重量上限未公布。",
+    "嬰兒託運額度、嬰兒車、運動器材、樂器與行動電源的專屬規定查無。",
+    "禁限物品頁一方面說清單物品不得放入手提或託運行李，另一方面標題只限制客艙與管制區，球具、工具能否託運不明。"
+  ]
+}

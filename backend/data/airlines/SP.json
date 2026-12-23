@@ -1,0 +1,282 @@
+{
+  "iata": "SP",
+  "name": "SATA Air Açores",
+  "nameEn": "SATA Air Açores",
+  "country": "PT",
+  "website": "https://www.azoresairlines.pt",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+    "https://www.azoresairlines.pt/en/information/baggage/carry-on-baggage",
+    "https://www.azoresairlines.pt/en/information/fares",
+    "https://www.azoresairlines.pt/en/information/baggage/prepaid-extra-baggage",
+    "https://www.azoresairlines.pt/en/information/baggage/sporting-equipment",
+    "https://www.azoresairlines.pt/en/information/prohibited-articles",
+    "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets",
+    "https://www.azoresairlines.pt/en/information/special-services/mobility-and-wheelchair-assistance",
+    "https://www.azoresairlines.pt/en/babies-and-children-on-board",
+    "https://www.azoresairlines.pt/en/imagine/benefits",
+    "https://cdn.azoresairlines.pt/sites/default/files/2026-09/Condicoes_gerais_de_transporte_EN_sep26.pdf"
+  ],
+  "notes": "適用 SATA Air Açores（SP）亞速爾群島島際航線，採計重制且只有經濟艙，Azores Fare、Discount、Smart、Value 票種額度相同。與 Azores Airlines（S4）共用官網；同一行程含 S4 航段時，全程適用 S4 規定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "PDL",
+        "TER",
+        "HOR",
+        "PIX",
+        "SMA",
+        "FLW",
+        "CVU",
+        "SJZ",
+        "GRW"
+      ],
+      "to": [
+        "PDL",
+        "TER",
+        "HOR",
+        "PIX",
+        "SMA",
+        "FLW",
+        "CVU",
+        "SJZ",
+        "GRW"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "SATA Air Açores. Checked baggage allowance per fare. Deductibles applied to inter-island routes. Economy Class | 23 kg (50 lb)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://www.azoresairlines.pt/en/information/baggage/carry-on-baggage",
+      "quote": "Economy Class | 1 | 55x40x20 cm | 1 | 40×30×15 cm | 8 Kg (17 lbs)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "kg": 10,
+      "title": "嬰兒託運額度",
+      "text": "未滿 2 歲嬰兒可託運 10 公斤行李。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Babies | 10 kg (22 lb)"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與安全座椅免費",
+      "text": "2 歲以下嬰兒的嬰兒車或提籃、兒童安全座椅可免費託運。11 歲以下兒童作為行動輔具使用的推車也免費。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "a baby stroller/carry cot or toddler car seat is free of charge up to 2 years of age"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "kg": 32,
+      "fee": "33 至 45 公斤重件每件 70 歐元",
+      "title": "單件上限",
+      "text": "一般託運行李單件最重 32 公斤，超過只能走貨運。樂器、運動器材與託運寵物的單件上限為 45 公斤，33 至 45 公斤者另收重件費。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Volumes above 32 kg (70 lbs) can only proceed as cargo."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "機場每公斤 6 歐元；預購每 5 公斤 20 歐元",
+      "title": "超重費與預購",
+      "text": "超過免費重量按公斤收費。最晚在起飛前 48 小時預購較便宜，以 5 公斤為單位，每人最多加購 30 公斤。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Excess weight | 6 EUR / kg"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "kg": 10,
+      "title": "運動器材加額 10 公斤",
+      "text": "釣具、自行車、衝浪板、獨木舟與馬術裝備，除一般額度外可再多帶 10 公斤，須單獨包裝。未預訂時視航班空間受理。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/sporting-equipment",
+      "quote": "Additional allowance of 10 kg (22 lbs) on SATA Air Açores flights."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "kg": 15,
+      "title": "高爾夫、潛水、飛行傘加額 15 公斤",
+      "text": "高爾夫球具、潛水或溪降裝備、滑翔翼與飛行傘，除一般額度外可再多帶 15 公斤，須單獨包裝。氣瓶必須是空瓶。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/sporting-equipment",
+      "quote": "Additional allowance of 15 kg (33 lbs) on SATA Air Açores flights."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "kg": 45,
+      "title": "樂器",
+      "text": "55 × 40 × 20 公分、8 公斤以內的樂器可手提；超過時須以硬殼箱託運，或加購座位。託運單件最重 45 公斤。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/carry-on-baggage",
+      "quote": "as long as they do not exceed the stipulated dimensions (55x40x20cm / total 115cm (45 inches)) and weight (8kg/17lb)"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能隨身，不可託運。行動電源每人最多 2 個，每個不得超過 100 Wh。100 至 160 Wh 的其他備用電池最多 2 顆，須先取得同意。機上禁止為行動電源充電，也不得用它為其他裝置充電。",
+      "source": "https://www.azoresairlines.pt/en/information/prohibited-articles",
+      "quote": "Passengers may carry two power banks each. Power banks with a capacity exceeding 100 Wh are not permitted."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "kg": 10,
+      "title": "GOLDSKY 會員加額",
+      "text": "SATA IMAGINE GOLDSKY 會員可多託運 10 公斤行李。",
+      "source": "https://www.azoresairlines.pt/en/imagine/benefits",
+      "quote": "10 kg more than the baggage allowance on SATA Air Açores regular flights"
+    },
+    {
+      "category": "student",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "kg": 10,
+      "title": "學生加額",
+      "text": "12 至 26 歲學生往返住家與學校，可多託運 10 公斤行李。須持學生票，或在報到時出示學生證或在學證明。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "you will have an additional baggage allowance of 10 kg (22 lbs) (inter-island routes) on flights operated by SATA Air Açores"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "與 Azores Airlines 轉乘",
+      "text": "同一行程同時搭乘 Azores Airlines（S4）與 SATA Air Açores（SP）時，全程適用 Azores Airlines 的行李規定。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "On trips involving flights operated by SATA Air Açores and Azores Airlines, Azores Airlines rules apply."
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "螺旋槳機的輪椅尺寸",
+      "text": "輪椅與輔具可免費載運，不占行李額度。Q200 與 Q400 機型的輪椅尺寸上限為 142 × 114 × 114 公分，最重 200 公斤。",
+      "source": "https://www.azoresairlines.pt/en/information/special-services/mobility-and-wheelchair-assistance",
+      "quote": "SATA Air Açores’ Bombardier Q200 and Bombardier Q400 NextGen fleet"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "客艙每件 35 歐元",
+      "title": "寵物",
+      "text": "連同提袋 8 公斤以內的寵物可帶進客艙，須先預訂，軟袋上限 40 × 35 × 21 公分。更大的寵物須託運，容器上限 100 × 78 × 69 公分。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Pets traveling in the cabin until 8 kg | 35 EUR per item"
+    }
+  ],
+  "gaps": [
+    "官網沒有公布一般託運行李的長寬高合計上限。",
+    "官網的 SP 額度表只標示適用島際航線，SP 飛航馬德拉等其他航線的額度未能確認。",
+    "託運行李頁的 45 公斤上限只列樂器與寵物，運送條款另列 SP 的運動器材。"
+  ]
+}

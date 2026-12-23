@@ -8,23 +8,37 @@ function normalize(value: string) {
   return value.normalize('NFKC').trim().toLowerCase().replace(/\s+/g, ' ');
 }
 
-function matchingRule(guide: BaggageGuide, title = '') {
+function byFamily<T extends { family: string; rbd?: boolean }>(
+  rules: T[],
+  cabin: BaggageGuide['cabin'],
+  title = '',
+) {
   const name = normalize(title);
-  const prefix = guide.cabin.replace('_', ' ');
+  const prefix = cabin.replace('_', ' ');
   const short = name.startsWith(prefix + ' ') ? name.slice(prefix.length + 1) : name;
-  const matches = guide.rules.filter(({ family }) => {
+  const matches = rules.filter(({ family, rbd }) => {
     const key = normalize(family);
-    return key !== '*' && (key === name || key === short);
+    return !rbd && key !== '*' && (key === name || key === short);
   });
-  const candidates = matches.length ? matches : guide.rules.filter((r) => r.family === '*');
+  return matches.length ? matches : rules.filter((r) => r.family === '*');
+}
+
+const sameAllowance = (a: Rule, b: Rule) =>
+  a.pieces === b.pieces && a.kgEach === b.kgEach && a.totalKg === b.totalKg;
+
+function matchingRule(guide: BaggageGuide, title = '') {
+  const candidates = byFamily(guide.rules, guide.cabin, title);
   const [first] = candidates;
-  if (
-    first &&
-    candidates.every(
-      (r) => r.pieces === first.pieces && r.kgEach === first.kgEach && r.totalKg === first.totalKg,
-    )
-  )
-    return first;
+  if (first && candidates.every((r) => sameAllowance(r, first))) return first;
+}
+
+// Cabin baggage can depend on the fare too. Without a fare name keep the shared limits.
+function withFareCarry(guide: QuoteGuide, title?: string): QuoteGuide {
+  if (!guide.carryRules || !title) return guide;
+  const [match, ...others] = byFamily(guide.carryRules, guide.cabin, title);
+  if (!match || others.some((r) => r.family !== match.family)) return guide;
+  const { family, ...limits } = match;
+  return { ...guide, ...limits, carryRules: undefined };
 }
 
 export type QuoteGuide = BaggageGuide & { marketingMismatch?: boolean };
@@ -42,7 +56,7 @@ export function eligibleGuide(guide?: QuoteGuide, ticket?: BookingTicket): Quote
       }
     } else if (flights.some((n) => !n.startsWith(guide.carrier))) return;
   }
-  return guide;
+  return withFareCarry(guide, ticket?.optionTitle);
 }
 
 // A paid add-on or a missing allowance is never evidence of a free checked bag.
@@ -66,27 +80,45 @@ function weightLabel(rule: Rule) {
   return '';
 }
 
-// Only use the lower bound when the complete published family list is accounted for.
-export function familyFloor(guide?: BaggageGuide) {
+/** The name that a passenger knows. A booking class is only printed on the ticket. */
+const fareName = ({ family, rbd }: Rule) => (rbd ? family.replace(/^RBD\s*/i, '訂位艙等 ') : family);
+
+// Searches give the cabin, not the booking class. When every fare sold in the cabin is
+// known, the cabin itself has an allowance: one value, or the range between its fares.
+export function cabinAllowance(guide?: BaggageGuide) {
   const names = guide?.verifiedFamilies;
   if (!guide || !names?.length) return;
-  const groups = new Map<number, string[]>();
-  const kg = guide.rules[0]?.kgEach;
-  if (!kg || guide.rules.some((r) => !r.pieces || r.kgEach !== kg || r.totalKg)) return;
-  for (const name of names) {
-    const rule = guide.rules.find((r) => r.family === name);
-    if (!rule?.pieces) return;
-    groups.set(rule.pieces, [...(groups.get(rule.pieces) ?? []), name]);
+  const rules = names.map((name) => guide.rules.find((r) => r.family === name));
+  if (!rules.every((r): r is Rule => !!r)) return;
+  // Another listed fare below or above the known set means that the set is out of date.
+  const all = guide.rules;
+  if (all.some((r) => r.pieces === 0)) return;
+  const span = (values: number[]) => {
+    const [low, high] = [Math.min(...values), Math.max(...values)];
+    return low === high ? String(low) : low + '–' + high;
+  };
+  const groups = new Map<string, string[]>();
+  for (const rule of rules) {
+    const value = [rule.pieces && rule.pieces + ' 件', weightLabel(rule)].filter(Boolean).join('，');
+    groups.set(value, [...(groups.get(value) ?? []), fareName(rule)]);
   }
-  const pieces = Math.min(...groups.keys());
-  if (guide.rules.some((r) => r.pieces! < pieces)) return;
+  const detail = Array.from(groups, ([value, families]) => families.join('、') + ' ' + value).join(
+    '；',
+  );
+  const uniform = all.every((r) => sameAllowance(r, all[0]));
+  const kg = all[0].kgEach;
+  const pooled = all.every((r) => r.totalKg);
+  if (pooled) {
+    return { pieces: undefined, kg: span(all.map((r) => r.totalKg!)), total: true, uniform, detail };
+  }
+  // Pieces and pooled weights have no common scale.
+  if (all.some((r) => r.totalKg || !r.pieces)) return;
   return {
-    pieces,
-    kg,
-    detail: Array.from(
-      groups,
-      ([count, families]) => families.join('、') + ' ' + count + ' 件',
-    ).join('，'),
+    pieces: span(all.map((r) => r.pieces!)),
+    kg: kg && all.every((r) => r.kgEach === kg) ? String(kg) : undefined,
+    total: false,
+    uniform,
+    detail,
   };
 }
 
@@ -95,12 +127,14 @@ const LOWEST_FARE_EXCLUDED = '最低票種不含託運行李（參考）';
 /** The fares that do include a checked bag, when only the lowest fare is known to have none. */
 export function faresWithBags(checked: string, guide?: BaggageGuide) {
   if (checked !== LOWEST_FARE_EXCLUDED || !guide) return '';
+  // A fare can be listed under several names. The complete set has one for each.
+  const known = guide.rules.filter((r) => guide.verifiedFamilies?.includes(r.family));
   const groups = new Map<string, string[]>();
-  for (const rule of guide.rules) {
+  for (const rule of known.some((r) => r.pieces !== 0) ? known : guide.rules) {
     if (rule.pieces === 0) continue;
     const kg = rule.totalKg ?? rule.kgEach;
     const allowance = compact(rule.pieces ?? undefined, kg ? kg + ' kg' : undefined, !!rule.totalKg);
-    groups.set(allowance, [...(groups.get(allowance) ?? []), rule.family]);
+    groups.set(allowance, [...(groups.get(allowance) ?? []), fareName(rule)]);
   }
   if (!groups.size) return '其他票種請核對票面';
   return Array.from(groups, ([allowance, names]) => {
@@ -119,15 +153,26 @@ export function checkedAllowance(terms: Terms, guide?: QuoteGuide, ticket?: Book
   const rule = guide.marketingMismatch ? undefined : matchingRule(guide, ticket?.optionTitle);
   if (!terms.checked) {
     if (!rule) {
-      const floor = familyFloor(guide);
-      if (!floor)
-        return guide.rules.some((r) => r.pieces === 0)
-          ? { checked: LOWEST_FARE_EXCLUDED, weight: '', bagFee: '' }
-          : original;
-      const weight = '每件 ' + floor.kg + ' kg（參考）';
+      const without = guide.rules.filter((r) => r.pieces === 0).length;
+      if (without)
+        return {
+          checked:
+            without === guide.rules.length && guide.verifiedFamilies?.length
+              ? '不含託運行李（參考）'
+              : LOWEST_FARE_EXCLUDED,
+          weight: '',
+          bagFee: '',
+        };
+      const range = cabinAllowance(guide);
+      if (!range) return original;
+      const weight = range.kg ? (range.total ? '總重 ' : '每件 ') + range.kg + ' kg' : '';
       return {
-        checked: '至少含 ' + floor.pieces + ' 件免費託運行李，' + weight,
-        weight,
+        checked:
+          (range.uniform ? '含 ' : '依票種含 ') +
+          (range.pieces ? range.pieces + ' 件免費託運行李' : '託運行李') +
+          (weight && '，' + weight) +
+          '（參考）',
+        weight: weight && weight + '（參考）',
         bagFee: '',
       };
     }
@@ -206,7 +251,7 @@ function compact(count?: number, kg?: string, total = false) {
 
 function weight(text: string) {
   return text
-    .match(/\d+(?:[.,]\d+)?\s*(?:kg|公斤|千克|磅|lbs?)/i)?.[0]
+    .match(/(?:\d+–)?\d+(?:[.,]\d+)?\s*(?:kg|公斤|千克|磅|lbs?)/i)?.[0]
     .replace(/\s*(kg|公斤|千克)/i, ' kg');
 }
 
@@ -225,7 +270,7 @@ export function compactBaggage(carry: string, checked: string, guide?: BaggageGu
   const standard = guide?.carryKgEach ?? guide?.carryTotalKg;
   const canUse = !!(count || carryWeight || guide?.carryPieces || guide?.carryIncluded === 'yes');
   const sameCount = !count || !guide?.carryPieces || guide.carryPieces === count;
-  const restriction = excluded(carry);
+  const restriction = excluded(carry) ?? (!carry && guide?.carryPieces === 0 ? '無' : undefined);
   const useKg = !restriction && canUse && sameCount && !carryWeight && standard;
   const summary = compact(
     count ?? (canUse && !carryWeight ? guide?.carryPieces : undefined),
@@ -234,15 +279,21 @@ export function compactBaggage(carry: string, checked: string, guide?: BaggageGu
   );
   const hand = restriction ?? (summary === 'N/A' && carry === '含隨身行李' ? '已含' : summary);
   const included = checked.split(/、第\s*[2-9]\s*件/)[0];
+  const range = included.match(/^依票種含 (?:(\d+(?:–\d+)?) 件)?/);
   const checkedCount =
     Number(included.match(/(?:含|免費|託運|^|第)\s*(\d+)\s*件/)?.[1]) || undefined;
   const hold = included.includes(' ／ ')
     ? '依航段'
     : (excluded(included) ??
       compact(checkedCount, weight(included), /總重|合計|combined|total/i.test(included)));
+  const rangeWeight = weight(included);
   return {
     hand,
-    hold: included.startsWith('至少含') ? '至少 ' + hold : hold,
+    hold: range
+      ? range[1]
+        ? range[1] + (rangeWeight ? ' × ' + rangeWeight : ' 件')
+        : (rangeWeight ?? '依票種')
+      : hold,
     reference: !!useKg || (!carry && hand !== 'N/A') || checked.includes('（參考）'),
   };
 }

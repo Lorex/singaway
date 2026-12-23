@@ -1,0 +1,249 @@
+{
+  "iata": "RN",
+  "name": "史瓦帝尼航空",
+  "nameEn": "Eswatini Air",
+  "country": "SZ",
+  "website": "https://eswatiniair.co.sz",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://eswatiniair.co.sz/wp-content/uploads/2026/09/Baggage-Rules-Eswatini-Air.pdf",
+    "https://eswatiniair.co.sz/wp-content/uploads/2026/08/RN-CONDITIONS-OF-CARRIAGE.pdf",
+    "https://eswatiniair.co.sz/special-service-request/",
+    "https://eswatiniair.co.sz/travel-tips-information/",
+    "https://eswatiniair.co.sz/faqs/",
+    "https://eswatiniair.co.sz/baggage-rules/",
+    "https://eswatiniair.co.sz/fleet/",
+    "https://eswatiniair.co.sz/eagle-miles/",
+    "https://en.wikipedia.org/wiki/Eswatini_Air"
+  ],
+  "notes": "代碼 RN 由官網文件（RN Conditions of Carriage、RN ADM Policy）確認。適用全部航線，官網說明只有經濟艙，各票價額度相同，採計件制。主要依 2026 年 9 月版行李規則 PDF。機隊為 2 架 50 人座 ERJ-145，手提行李可能在登機時改放貨艙。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://eswatiniair.co.sz/special-service-request/",
+      "quote": "Passengers are allowed 1 piece at 23kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://eswatiniair.co.sz/wp-content/uploads/2026/09/Baggage-Rules-Eswatini-Air.pdf",
+      "quote": "The maximum weight allowed is 8kg, and maximum dimensions per piece should be 56cm x 36cm x 23cm ... 1 piece plus 1 slimline laptop bag.",
+      "notes": "個人物品為 1 個薄型筆電包。40x30x15 公分以內的手提包視為隨身衣物，不計件，但須能放進前方座位下。"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "免費額度為 1 件 23 公斤，超出的行李按件收費，買了不退。超額行李能否同機運送視艙位而定。費用以每位旅客計算，沒有家庭優惠價。",
+      "fee": "每件 SZL 320",
+      "source": "https://eswatiniair.co.sz/special-service-request/",
+      "quote": "Additional bag : SZL 320 per bag"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "單件超過 23 公斤按公斤計費，最重不得超過 32 公斤，否則須分裝成另一件。",
+      "kg": 32,
+      "fee": "每公斤 SZL 30",
+      "source": "https://eswatiniair.co.sz/special-service-request/",
+      "quote": "Excess weight: SZL 30 per kg. The maximum permitted weight for a heavy bag should not exceed: 32 kg"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材須事先預訂，單獨包裝成 1 件且不超過 15 公斤，可在行李額度之外攜帶，按件收處理費。官網說只帶手提行李的旅客不收費，有託運行李者要收費。包裝內不可放衣物等個人物品。",
+      "kg": 15,
+      "fee": "每件 SZL 260",
+      "source": "https://eswatiniair.co.sz/special-service-request/",
+      "quote": "A handling fee applies to sporting equipment. Fee: SZL 260 per item"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大運動器材",
+      "text": "超過 190x75x65 公分的運動器材不能當託運行李，須改走貨運。衝浪板等長型器材最長 2 公尺。",
+      "source": "https://eswatiniair.co.sz/wp-content/uploads/2026/09/Baggage-Rules-Eswatini-Air.pdf",
+      "quote": "Individual sports equipment exceeding the dimensions of 190cm x 75cm x 65cm cannot be transported as checked baggage but as cargo."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器只能託運",
+      "text": "吉他、小提琴、大提琴等樂器不能帶進客艙，只能託運並計入免費額度，超重照超額行李收費。樂器須裝在硬殼箱內，並在起飛前 72 小時安排。",
+      "source": "https://eswatiniair.co.sz/wp-content/uploads/2026/09/Baggage-Rules-Eswatini-Air.pdf",
+      "quote": "are not permitted in the aircraft cabin and are accepted only as Checked Baggage for placement in the hold compartment."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "行動電源與鋰電池不可放進託運行李，手提行李被改放貨艙時也要先取出。容量上限 100Wh，飛行途中不可連接充電。",
+      "source": "https://eswatiniair.co.sz/wp-content/uploads/2026/09/Baggage-Rules-Eswatini-Air.pdf",
+      "quote": "The maximum capacity for the Lithium batteries and power banks shall not exceed 100Wh. However, during the flight, these devices shall not be connected for charging."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與嬰兒床",
+      "text": "嬰兒床或嬰兒車要在機上使用時，不得超過 8 公斤，超過就直接放貨艙；超過 20 公斤則收取超額行李費。不占位嬰兒沒有自己的手提行李額度。",
+      "source": "https://eswatiniair.co.sz/faqs/",
+      "quote": "if the passenger requests to use it on the aircraft it must not exceed a maximum weight of 8kg. If the allowance exceeds 8kg it will be put directly inside the cargo hold."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單獨旅行的兒童",
+      "text": "單獨旅行的兒童享有與成人相同的行李額度。",
+      "source": "https://eswatiniair.co.sz/travel-tips-information/",
+      "quote": "Children travelling alone are entitled to the full adult baggage allowance"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與醫療輔具",
+      "text": "行動不便旅客可免費攜帶 1 台輪椅，最重 32 公斤，須在出發前 48 小時預訂並告知輪椅類型。拐杖、小型洗腎機與義肢等輔具也免費。",
+      "kg": 32,
+      "source": "https://eswatiniair.co.sz/wp-content/uploads/2026/09/Baggage-Rules-Eswatini-Air.pdf",
+      "quote": "Passengers with reduced mobility may carry free of charge one wheelchair maximum weight of 32 kg"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "登機時改放貨艙",
+      "text": "座位上方行李櫃空間不足或手提行李過大時，會在登機口改放貨艙，抵達後在飛機旁領取。貴重物品、鋰電池與行動電源須先取出。",
+      "source": "https://eswatiniair.co.sz/wp-content/uploads/2026/09/Baggage-Rules-Eswatini-Air.pdf",
+      "quote": "If overhead bins fill up, your bag may be moved to be Sky-Checked."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "獵槍與彈藥",
+      "text": "只接受獵槍與運動用槍，須申報並以託運行李運送，彈藥不得超過 15 公斤；裝卸費在機場直接付給地勤代理。此規定出自較舊的常見問題頁，請先向航空公司確認。",
+      "fee": "每個槍袋裝機 SZL 400、卸機 SZL 400",
+      "source": "https://eswatiniair.co.sz/faqs/",
+      "quote": "at a handling fee of SZL400 for loading and an additional SZL400 for offloading per gun/rifle bag"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物與服務犬",
+      "text": "只接受貓和部分犬種，須事先取得航空公司同意。寵物連同提籠與飼料不計入免費行李額度，照超額行李收費。導盲犬等服務犬可免費帶進客艙。",
+      "source": "https://eswatiniair.co.sz/wp-content/uploads/2026/08/RN-CONDITIONS-OF-CARRIAGE.pdf",
+      "quote": "shall not be included in the free baggage allowance of the Passenger, but rather, will constitute excess baggage, for which the Passenger shall pay the applicable rate"
+    }
+  ],
+  "gaps": [
+    "手提重量矛盾：常見問題頁（2023 年）寫 7 公斤，2026 年行李規則 PDF 寫 8 公斤，取 8 公斤",
+    "手提尺寸矛盾：同一份 PDF 前段寫 56x36x23 公分，後段寫 52x40x23 公分；取前段的標準規定",
+    "超重費矛盾：常見問題頁寫每公斤 SZL 25，2026 年特殊服務頁寫 SZL 30，取較新的 SZL 30",
+    "託運行李的三邊總和上限官網未說明",
+    "嬰兒的託運額度查不到",
+    "里程計畫可用里程支付超額行李，但沒有會員額外行李額度；頁面提到商務艙貴賓室，但沒有商務艙座位",
+    "運動器材規定矛盾：常見問題頁說計入免費額度、超出收 SZL 320，2026 年特殊服務頁與行李規則 PDF 說在額度之外、每件 SZL 260，取較新的"
+  ]
+}

@@ -1,0 +1,314 @@
+{
+ "iata": "E9",
+ "name": "Iberojet",
+ "nameEn": "Iberojet",
+ "country": "ES",
+ "website": "https://www.iberojet.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.iberojet.com/en/rate-condition",
+  "https://www.iberojet.com/en/allowed-baggage",
+  "https://www.iberojet.com/es/equipaje-permitido",
+  "https://www.iberojet.com/es/equipaje-no-permitido",
+  "https://www.iberojet.com/es/guia-pasajero",
+  "https://www.iberojet.com/es/condiciones-contrato",
+  "https://www.iberojet.com/es/servicios-iberojet",
+  "https://www.iberojet.com/es/nuestra-flota",
+  "https://www.iberojet.com/es/sobre-nosotros"
+ ],
+ "notes": "原名 Evelop，兼營定期、包機與代飛。適用 Iberojet 自營航班的 Basic、Economic、Flex 票種；含轉機的訂位賣 Economic / Standard，同樣含 1 件 23 公斤。Turista Comfort、Turista+ 是付費服務組合，不影響行李額度。轉乘他航時依實際承運航空規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economic",
+    "Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.iberojet.com/en/rate-condition",
+   "scope": "all",
+   "quote": "Checked bag (up to 23 kg) 1 piece 1 piece",
+   "notes": "官網票種表的託運行李欄只有 Economic 與 Flex 標示 1 piece，Basic 欄空白。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economic",
+    "Flex",
+    "Standard",
+    "Economic / Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.iberojet.com/en/rate-condition",
+   "quote": "Checked bag (up to 23 kg) 1 piece 1 piece",
+   "scope": "all"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    35,
+    30,
+    20
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.iberojet.com/en/allowed-baggage",
+   "quote": "you can bring one cabin bag and one personal item. The combined weight of both items must not exceed 10 kg."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "title": "嬰兒行李",
+   "text": "未滿 2 歲嬰兒沒有託運行李額度，但可帶 1 件 10 公斤以內的手提行李，另可免費攜帶 1 台折疊式嬰兒車。",
+   "source": "https://www.iberojet.com/es/guia-pasajero",
+   "quote": "Incluye una pieza de equipaje de cabina de hasta 10 kg y un cochecito plegable sin recargo."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 32,
+   "fee": "機場超重每公斤 10 歐元或 13 美元",
+   "title": "超重與單件上限",
+   "text": "每件託運行李標準限重 23 公斤，付費可提高到 32 公斤。單件超過 32 公斤不收。",
+   "source": "https://www.iberojet.com/en/allowed-baggage",
+   "quote": "Weight per bag 23 kg Can be increased to 32 kg for an additional fee."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "maxLinearCm": 158,
+   "fee": "機場 150 歐元或 180 美元",
+   "title": "超大行李",
+   "text": "託運行李長寬高合計超過 158 公分時算超大行李，任一邊不得超過 200 公分，限重 23 公斤，付費可到 32 公斤。須在出發前填特殊需求表單取得同意。",
+   "source": "https://www.iberojet.com/es/equipaje-permitido",
+   "quote": "El equipaje que supere los 158 cm (alto + ancho + largo) se considera especial"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 23,
+   "fee": "23 公斤：第 1 件線上 100 歐元，第 2、3 件各 150 歐元，機場每件 170 歐元；15 公斤：線上 80、機場 110 歐元；32 公斤：線上 180、機場 200 歐元",
+   "title": "加購託運行李（一般航線）",
+   "text": "可線上或在機場加購 23 公斤託運行李，線上較便宜；也有 15 公斤與 32 公斤可選。起飛前 72 小時內線上加購，每件另加 10 歐元或 10 美元。每位旅客最多加購 4 件 23 公斤行李。",
+   "source": "https://www.iberojet.com/es/equipaje-permitido",
+   "quote": "Primera maleta facturada de 23 kg. 100 € | $120 USD | 170 € | $200 USD",
+   "except": [
+    "CR",
+    "SV",
+    "HN",
+    "QRO"
+   ]
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "ES"
+   ],
+   "to": [
+    "CR",
+    "SV"
+   ],
+   "kg": 23,
+   "fee": "23 公斤：線上第 1、2、3 件 80、100、140 歐元，機場每件 160 歐元；15 公斤：線上 65、機場 90 歐元；32 公斤：線上 150、機場 170 歐元",
+   "title": "加購：哥斯大黎加、薩爾瓦多",
+   "text": "西班牙往返哥斯大黎加、薩爾瓦多的航線，加購託運行李的價格較低。",
+   "source": "https://www.iberojet.com/es/equipaje-permitido",
+   "quote": "Primera maleta facturada de 23 kg. 80 € | $100 USD | 160 € | $190 USD"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "ES"
+   ],
+   "to": [
+    "HN",
+    "QRO"
+   ],
+   "kg": 23,
+   "fee": "23 公斤：線上第 1 件 130 歐元，第 2、3 件各 180 歐元，機場每件 200 歐元；15 公斤：線上 100、機場 120 歐元；32 公斤：線上 200、機場 220 歐元",
+   "title": "加購：宏都拉斯、克雷塔羅",
+   "text": "西班牙往返宏都拉斯，以及馬德里往返墨西哥克雷塔羅的航線，加購託運行李的價格較高。",
+   "source": "https://www.iberojet.com/es/equipaje-permitido",
+   "quote": "Primera maleta facturada de 23 kg. 130 € | $148 USD | 200 € | $230 USD"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材限重 23 公斤，付費可到 32 公斤，部分器材另收費，出發前須填表取得同意。1 組高爾夫球具（12 支球桿與 1 雙球鞋）可計入託運額度。",
+   "source": "https://www.iberojet.com/es/equipaje-permitido",
+   "quote": "Conjunto de golf: Incluido en la franquicia de equipaje"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "客艙 30 歐元或 40 美元；託運 150 歐元或 180 美元",
+   "title": "樂器",
+   "text": "56 × 45 × 25 公分以內的樂器可免費取代手提行李；若在手提行李之外多帶一件，須另外付費。超過 158 公分或 23 公斤時，依超大或超重行李處理。",
+   "source": "https://www.iberojet.com/es/equipaje-permitido",
+   "quote": "Cabina gratuita 56 × 45 × 25 cm Como sustituto del equipaje de mano."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池只能隨身，不可託運。行動電源每人最多 2 個、每個 100 Wh 以內。100 至 160 Wh 備用電池最多 2 顆，須先取得同意。飛行中不得充電，也不得用來為其他裝置充電。",
+   "source": "https://www.iberojet.com/es/equipaje-no-permitido",
+   "quote": "Se admiten como máximo dos powerbanks de hasta 100 Wh por persona."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動滑板車與平衡車",
+   "text": "電動滑板車、平衡車、電動獨輪車等自平衡載具一律禁止攜帶，手提或託運都不行。",
+   "source": "https://www.iberojet.com/es/equipaje-no-permitido",
+   "quote": "Patinetes eléctricos, airwheels, hoverboards, Segways y otros dispositivos de autoequilibrio con batería."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "內建電池的智慧行李箱，託運前須取出鋰電池並隨身攜帶。電池無法拆卸的不可託運；若電池又超過 2.7 Wh（或鋰含量 0.3 公克），連手提也不行。",
+   "source": "https://www.iberojet.com/es/equipaje-no-permitido",
+   "quote": "Si la batería no es extraíble y supera los 2,7 Wh —o 0,3 g de litio—, el equipaje está prohibido."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "DO",
+    "CR"
+   ],
+   "title": "多明尼加、哥斯大黎加粉狀物限制",
+   "text": "往返多明尼加或哥斯大黎加的航班，350 公克以上的粉狀物不可帶進客艙。處方藥品、嬰兒奶粉，以及裝在密封安全袋內的免稅品除外。",
+   "source": "https://www.iberojet.com/es/equipaje-no-permitido",
+   "quote": "las sustancias en polvo de 350 g o más no están permitidas en cabina"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "每位旅客可免費攜帶最多 2 件行動輔具（手動或電動輪椅、助行器、拐杖等），不占行李額度。使用可溢漏濕電池的輔具不收。需要協助時，請在出發前至少 48 小時申請。",
+   "source": "https://www.iberojet.com/es/guia-pasajero",
+   "quote": "Puedes llevar hasta dos equipos de movilidad por pasajero sin coste adicional, además de tu franquicia de equipaje."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "客艙 150 歐元或 180 美元；託運 250 歐元或 305 美元",
+   "title": "貓狗寵物",
+   "text": "只收貓狗，短吻品種不收，須在出發前至少 72 小時申請。連同提籠 10 公斤以內可帶進客艙，提籠上限 50 × 25 × 40 公分且三邊合計 115 公分，超過須託運。往返美國、英國的航班不收寵物；往返模里西斯只有從該島出發時可申請客艙。",
+   "source": "https://www.iberojet.com/es/guia-pasajero",
+   "quote": "Hasta 10 kg entre la mascota y el transportín."
+  }
+ ],
+ "gaps": [
+  "官網機隊頁列有設商務艙的 A330-900neo，但票種頁沒有商務艙，查不到商務艙行李額度。",
+  "100 Wh 以下備用電池：官網頁面與鋰電池圖表寫最多 2 個，危險品 PDF 寫最多 20 顆，採較嚴的 2 個。",
+  "官網未列各項運動器材的個別費用。",
+  "旅行社套裝票的行李額度未公布，須看訂位內容。"
+ ]
+}

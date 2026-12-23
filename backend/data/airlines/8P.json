@@ -1,0 +1,333 @@
+{
+ "iata": "8P",
+ "name": "太平洋海岸航空",
+ "nameEn": "Pacific Coastal Airlines",
+ "country": "CA",
+ "website": "https://www.pacificcoastal.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.pacificcoastal.com/baggage/",
+  "https://www.pacificcoastal.com/carry-on/",
+  "https://www.pacificcoastal.com/fares/",
+  "https://www.pacificcoastal.com/fare-terms-conditions/",
+  "https://www.pacificcoastal.com/equipment/",
+  "https://www.pacificcoastal.com/musical-instruments/",
+  "https://www.pacificcoastal.com/car-seats-strollers/",
+  "https://www.pacificcoastal.com/pet-travel/",
+  "https://www.pacificcoastal.com/wp-content/uploads/2026/04/PCA_DomesticScheduledPassengerTariff_Effective14APR2026.pdf",
+  "https://www.pacificcoastal.com/interline-ws-and-pca/",
+  "https://www.pacificcoastal.com/air-canada-interline/"
+ ],
+ "notes": "加拿大卑詩省區域航空，全為經濟艙國內線。託運額度依票種而定，Basic 與 Bravo 不含免費託運。QuikPass 為預付儲值帳戶票種。費用為含 GST 的加幣價格，預付指起飛 24 小時前付清。與加拿大航空、西捷航空聯程時，全程託運規定依開票時選定的航空公司，不一定是本公司的規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Bravo",
+    "Classic",
+    "Encore",
+    "QuikPass Classic",
+    "QuikPass Encore"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Basic Fare",
+    "Bravo",
+    "Bravo Fare"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.pacificcoastal.com/fare-terms-conditions/",
+   "quote": "Bravo Fare … Checked Baggage Fees: Prepaid: 1st piece = $36.75, 2nd piece = $57.75"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Classic Fare",
+    "QuikPass Classic",
+    "QuikPass Classic Fare"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.pacificcoastal.com/fare-terms-conditions/",
+   "quote": "Classic Fare … Prepaid: 1st piece = Free, 2nd piece = $57.75, 3rd or overweight/sized = $105.00"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Encore",
+    "Encore Fare",
+    "QuikPass Encore",
+    "QuikPass Encore Fare"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.pacificcoastal.com/fare-terms-conditions/",
+   "quote": "Encore Fare … Prepaid: 1st piece = Free, 2nd piece = Free, 3rd or overweight/sized = $105.00"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 10,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.pacificcoastal.com/carry-on/",
+   "quote": "limited to two pieces: one (1) Standard Article … and one (1) personal item; 9\" x 15.5\" x 21.5\" (23cm x 40cm x 55cm) 22lbs 10kgs"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李加購與超件費",
+   "text": "Basic、Bravo 第 1 件與 Basic、Bravo、Classic 第 2 件須付費，第 3 件所有票種都要付費。每人最多託運 3 件。起飛前 24 小時內或報到時付款較貴。",
+   "fee": "第 1 件 CAD 36.75（報到 47.25）；第 2 件 CAD 57.75（報到 68.25）；第 3 件 CAD 105（報到 115.50）",
+   "source": "https://www.pacificcoastal.com/baggage/",
+   "quote": "The maximum number of checked baggage items that will be accepted for all fare classes is three"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李與單件上限",
+   "text": "單件超過 50 磅（23 公斤）即為超重，須付超重費。單件超過 70 磅（約 32 公斤）不收，大型託運寵物除外。",
+   "kg": 32,
+   "fee": "CAD 105（報到時付 CAD 115.50）",
+   "source": "https://www.pacificcoastal.com/baggage/",
+   "quote": "does not accept single checked bags exceeding 70lbs (except for large checked pets)"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊總和超過 158 公分須付超大費，最大 254 公分，再大就不收。自行車箱、衝浪板與立槳板另有規定。",
+   "maxLinearCm": 254,
+   "fee": "CAD 105（報到時付 CAD 115.50）",
+   "source": "https://www.pacificcoastal.com/wp-content/uploads/2026/04/PCA_DomesticScheduledPassengerTariff_Effective14APR2026.pdf",
+   "quote": "having dimensions greater than 100 inches (254 centimetres) will not be accepted for transportation"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰幼兒用品免費託運",
+   "text": "每名嬰兒或兒童可在旅客託運額度外免費帶 2 件用品，從嬰兒車、汽車座椅或增高座椅、遊戲床各 1 件中選。汽車座椅、增高座椅與嬰兒車也可帶到機邊交運。",
+   "pieces": 2,
+   "source": "https://www.pacificcoastal.com/car-seats-strollers/",
+   "quote": "permits a maximum of two (2) of the following infant/child equipment items free of charge"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪、高爾夫、冰球與釣具",
+   "text": "依一般託運行李計件收費，免收超大費，但超過 50 磅（23 公斤）須付超重費；冰球裝備與釣具組合合計不得超過 50 磅。滑雪板加一個雪靴袋、冰球袋加兩支球桿，各算 1 件。",
+   "kg": 23,
+   "source": "https://www.pacificcoastal.com/equipment/",
+   "quote": "If these items exceed the maximum checked baggage dimensions, the oversize fee will be waived."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車與衝浪板、立槳板",
+   "text": "自行車、衝浪板與立槳板收固定費用，連同包裝不得超過 70 磅（約 32 公斤）。衝浪板與立槳板連同板袋最長 86 吋，且每班數量有限，建議訂票後立即申請。",
+   "kg": 32,
+   "fee": "每程 CAD 105",
+   "source": "https://www.pacificcoastal.com/equipment/",
+   "quote": "The fixed fee for surfboards and paddleboards is $105.00 per direction."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器符合手提尺寸時可計入手提額度。吉他必須託運。託運樂器計入託運額度，連箱最長 86 吋（約 218 公分），超過 50 磅（23 公斤）須付超重費，建議使用硬殼箱。",
+   "source": "https://www.pacificcoastal.com/musical-instruments/",
+   "quote": "If instruments exceed the maximum checked baggage dimensions, the oversize fee will be waived."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池",
+   "text": "備用鋰電池不可放入託運行李，須放在手提行李或隨身攜帶。裝在裝置內的鋰電池才可託運。",
+   "source": "https://www.pacificcoastal.com/baggage/",
+   "quote": "Loose lithium batteries need to be in carry-on baggage, or on a passenger."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不收電動自行車與電動滑板車",
+   "text": "電動自行車、電動滑板車與電動平衡車因電池超過限制，手提與託運都不收。",
+   "source": "https://www.pacificcoastal.com/equipment/",
+   "quote": "cannot accept e-bikes, e-scooters, and e-hoverboards for travel on any of our flights"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加拿大現役與退役軍人",
+   "text": "加拿大現役或退役軍人出示指定證件，可免費託運 2 件行李，每件不超過 23 公斤、三邊總和 158 公分。超重或超大仍須付費，同行配偶與家屬不適用。",
+   "pieces": 2,
+   "kg": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.pacificcoastal.com/baggage/",
+   "quote": "can check-in two checked bags, up to 50lbs and/or 62” linear dimensions each, at no additional charge"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具免費託運",
+   "text": "行動輔具與其他身心障礙輔具免費託運，不占行李額度。單件最重 63.5 公斤、寬 129 公分、高 132 公分，仍須視機型貨艙門大小而定。輪椅無法放在客艙。",
+   "kg": 63.5,
+   "source": "https://www.pacificcoastal.com/wp-content/uploads/2026/04/PCA_DomesticScheduledPassengerTariff_Effective14APR2026.pdf",
+   "quote": "mobility aids weighing up to 140 pounds (63.5 kilograms) and not exceeding a width of 51 inches (129 centimetres) and a height of 52 inches (132 centimetres)"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機邊寄放手提行李",
+   "text": "飛機上方置物櫃與座位下空間較小，較大的手提行李可在登機前放上機邊推車，下機時在機梯旁取回。易碎或貴重物品須帶進客艙，不要放在推車上。",
+   "source": "https://www.pacificcoastal.com/carry-on/",
+   "quote": "Due to the smaller dimensions of overhead storage and under seat space, passengers may place larger carry-on items on a planeside cart before boarding."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙可帶小型犬、貓、兔或鳥，寵物加籠子最多 10 公斤，並占手提額度，須先向客服訂位。託運寵物另外收費，每年 12 月 15 日至 1 月 6 日停收。含加拿大航空或西捷航空航段的行程不收寵物。",
+   "fee": "客艙 CAD 52.50／籠／單程；託運 CAD 105",
+   "source": "https://www.pacificcoastal.com/pet-travel/",
+   "quote": "accepts small pets for travel in the cabin for a fee of $52.50/kennel, each way"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "轉機行李",
+   "text": "本公司航班之間轉機可直掛行李，但不會把行李轉交其他航空公司。在溫哥華機場主航廈與南航廈之間轉機，須先提領行李，搭免費接駁車後重新託運。",
+   "source": "https://www.pacificcoastal.com/air-canada-interline/",
+   "quote": "Passengers connecting between YVR’s Main and South terminals must collect their checked baggage before changing terminals."
+  }
+ ],
+ "gaps": [
+  "官網未提到行動電源的瓦時與數量上限，只有備用鋰電池須手提的原則；160 瓦時與 2 顆備用電池的上限是針對攜帶式氧氣機。",
+  "聯程頁只說行李費由首段報到的航空公司收取；運價規章則寫由開票航空公司選定全程適用的規定，實際額度以電子機票為準。",
+  "樂器超大費不一致：官網樂器頁寫免收超大費，運價規章寫三邊總和超過 158 公分適用超額行李費，因此文字不寫是否免收。"
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "iata": "6J",
+ "name": "Solaseed Air",
+ "nameEn": "Solaseed Air",
+ "country": "JP",
+ "website": "https://www.solaseedair.jp",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.solaseedair.jp/baggage/checked/",
+  "https://www.solaseedair.jp/baggage/inflight/",
+  "https://faq.solaseedair.jp/jp/detail?site=SZBVMMJD&id=28",
+  "https://www.solaseedair.jp/service/assist/walking.html",
+  "https://www.solaseedair.jp/fare/fees/",
+  "https://www.solaseedair.jp/baggage/sport/",
+  "https://www.solaseedair.jp/baggage/attention/",
+  "https://www.solaseedair.jp/info/2026/12/202711.html",
+  "https://faq.solaseedair.jp/jp/detail?site=SZBVMMJD&id=17",
+  "https://www.solaseedair.jp/fare/price/",
+  "https://www.solaseedair.jp/en/fare/price/",
+  "https://www.solaseedair.jp/solaseedair-service-revision/",
+  "https://www.solaseedair.jp/corporate/rules.html",
+  "https://www.solaseedair.jp/en/baggage/checked/",
+  "https://www.solaseedair.jp/baggage/instrument/",
+  "https://www.solaseedair.jp/baggage/pet/"
+ ],
+ "notes": "全機經濟艙，只飛日本國內線。額度適用 2026-05-19 起搭乘的航班，舊制為合計 20 公斤不限件數。旅行社套裝票價只有 1 件。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Early Bird Saver",
+    "Last Minute Saver",
+    "Limited Special Saver",
+    "Youth Saver",
+    "Senior Saver",
+    "Standard",
+    "Caregiver Saver",
+    "Island Saver",
+    "Shareholder's Discount"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Early Bird Saver",
+    "アーリーソラバリュー",
+    "Last Minute Saver",
+    "ソラバリュー",
+    "Limited Special Saver",
+    "ソラシドスペシャル",
+    "Youth Saver",
+    "予約ができるヤング割",
+    "Senior Saver",
+    "予約ができるシニア割",
+    "Standard",
+    "スタンダード",
+    "Caregiver Saver",
+    "介護割引",
+    "Island Saver",
+    "ソラ島割",
+    "Shareholder's Discount",
+    "株主優待割引運賃"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.solaseedair.jp/baggage/checked/",
+   "quote": "2個まで 個人包括旅行運賃・包括旅行割引運賃は1個までとなります。 1個あたり23㎏まで無料"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Individual Inclusive Tour Fares",
+    "個人包括旅行運賃",
+    "Inclusive Tour Discount Fare",
+    "包括旅行割引運賃"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "旅行社套裝行程（含 Solaseed 自家機加酒「ソラシド＋」）用的票價，不單獨販售。",
+   "source": "https://www.solaseedair.jp/baggage/checked/",
+   "quote": "個人包括旅行運賃・包括旅行割引運賃は1個までとなります。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.solaseedair.jp/baggage/inflight/",
+   "quote": "お一人様合計10kgまで（手荷物+身の回り品の総重量） 3辺の和が115cm以内（55cm×40cm×25cm以内）"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "嬰兒車",
+   "text": "嬰兒車免費託運。折疊後小於手提行李尺寸才能帶上機，這時除了 1 件個人物品，不能再帶其他手提行李。",
+   "scope": "domestic",
+   "source": "https://faq.solaseedair.jp/jp/detail?site=SZBVMMJD&id=28",
+   "quote": "規定サイズを上回る場合は、預入手荷物として無料でお預かりいたします。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "不占位嬰兒的行李",
+   "text": "未滿 2 歲、不占位的嬰兒沒有自己的託運額度，行李併入同行大人的額度計算。",
+   "scope": "domestic",
+   "source": "https://www.solaseedair.jp/corporate/rules.html",
+   "quote": "座席を使用しない幼児については、前項に規定する無料手荷物許容量の適用は受けず、当該幼児の手荷物は、同伴する旅客の手荷物とみなします。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "輪椅",
+   "text": "自用輪椅免費託運，可用到登機口附近再交給地勤。電動輪椅要事先告知尺寸與電池種類。",
+   "scope": "domestic",
+   "source": "https://www.solaseedair.jp/service/assist/walking.html",
+   "quote": "お客様の車いすは、搭乗手続き時に預入手荷物として無料でお預かりします。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超件費",
+   "text": "超過免費件數時，每件收 5,500 日圓。同時超件、超重或超尺寸，費用會累加。每人最多託運 20 件。",
+   "scope": "domestic",
+   "fee": "每件 JPY 5,500",
+   "source": "https://www.solaseedair.jp/baggage/checked/",
+   "quote": "許容量以上1個あたり：5,500円"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件超過 23 至 32 公斤收 1,100 日圓，超過 32 至 45 公斤收 5,500 日圓（那霸－石垣另有較低費率）。超過 45 公斤不收。單件超過 32 公斤或總重超過 100 公斤要事先詢問。",
+   "scope": "domestic",
+   "kg": 45,
+   "fee": "JPY 1,100（32 公斤內）／JPY 5,500（45 公斤內）",
+   "source": "https://www.solaseedair.jp/baggage/checked/",
+   "quote": "1個あたりの重量が45㎏超"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "OKA"
+   ],
+   "to": [
+    "ISG"
+   ],
+   "title": "那霸－石垣超重費",
+   "text": "那霸－石垣航線的超重費較低：單件超過 23 至 32 公斤收 500 日圓，超過 32 至 45 公斤收 4,400 日圓。",
+   "scope": "domestic",
+   "kg": 45,
+   "fee": "JPY 500（32 公斤內）／JPY 4,400（45 公斤內）",
+   "source": "https://www.solaseedair.jp/fare/fees/",
+   "quote": "沖縄（那覇）-石垣線 500円 4,400円"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分時，每件收 5,500 日圓，最大 292 公分。超過 203 公分可能無法收運，請先詢問客服。",
+   "scope": "domestic",
+   "maxLinearCm": 292,
+   "fee": "每件 JPY 5,500",
+   "source": "https://www.solaseedair.jp/baggage/checked/",
+   "quote": "許容量以上292㎝以下：5,500円"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "運動器材",
+   "text": "自行車、衝浪板、高爾夫球袋、滑雪板等可託運並計入件數。三邊合計 158 到 292 公分不收超尺寸費，但超重與超件仍要付費。超過 203 公分請先詢問。",
+   "scope": "domestic",
+   "maxLinearCm": 292,
+   "source": "https://www.solaseedair.jp/baggage/sport/",
+   "quote": "158cm超～292cm以下 サイズ超過料金の適用なし"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "樂器",
+   "text": "琴盒三邊合計 115 公分以內可帶上機。託運時 203 公分以內不收超尺寸費。更大的樂器可加購座位帶上機，低音提琴只能託運且要事先預約。",
+   "scope": "domestic",
+   "maxLinearCm": 203,
+   "fee": "加購座位每席 JPY 13,750（那霸－石垣 JPY 8,580）",
+   "source": "https://www.solaseedair.jp/baggage/checked/",
+   "quote": "楽器をお預けになる場合、3辺（縦・横・高さ）の合計が203cmまで無料でお預かりいたします。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "行動電源（2026 年底前）",
+   "text": "每個 160 Wh 以下、合計最多 2 個，只能隨身攜帶，不可託運。機上請放在手邊，不要放上方置物櫃。",
+   "scope": "domestic",
+   "source": "https://www.solaseedair.jp/baggage/attention/",
+   "quote": "100Whを超え160Wh以下のもの 予備電池（100Whを超え 160Wh以下）との合計2個まで 可 不可"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "行動電源上限降為 100 Wh",
+   "text": "2027 年 1 月 1 日（日本時間）起，可帶上機的行動電源上限從 160 Wh 降為 100 Wh，合計最多 2 個。",
+   "scope": "domestic",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.solaseedair.jp/info/2026/12/202711.html",
+   "quote": "2027年1月1日（日本時間）ご搭乗分から：100Wh以下"
+  },
+  {
+   "category": "member",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "Solaseed Smile Club 會員加額",
+   "text": "Solaseed Smile Club 會員本人可免費託運 3 件，每件 23 公斤。訂位時必須已登入會員，事後登記或到櫃檯申報可能不適用。旅行社套裝票價仍只有 1 件。",
+   "scope": "domestic",
+   "pieces": 3,
+   "kg": 23,
+   "source": "https://www.solaseedair.jp/baggage/checked/",
+   "quote": "1個あたり23kgまでのお手荷物を3個まで無料でお預かりいたします。"
+  },
+  {
+   "category": "other",
+   "from": [
+    "HND"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "羽田機場託運截止時間",
+   "text": "羽田機場出發的航班，行李最晚要在起飛前 30 分鐘交運。",
+   "scope": "domestic",
+   "oneWay": true,
+   "source": "https://www.solaseedair.jp/baggage/checked/",
+   "quote": "羽田空港出発便のみ、手荷物のお預けは出発時刻の30分前です。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "寵物",
+   "text": "犬、貓、兔、鳥等只能付費託運，不能帶進客艙。費用含籠子租借。未滿 4 個月的寵物不收，短鼻犬種每年 5 月到 10 月不收。",
+   "scope": "domestic",
+   "fee": "每籠 JPY 6,600（那霸－石垣 JPY 4,400）",
+   "source": "https://www.solaseedair.jp/fare/fees/",
+   "quote": "1ケージあたり・ペットケージ貸出代を含んでおります。"
+  }
+ ],
+ "gaps": [
+  "哩程兌換機票（特典航空券）的額度，官網沒有單獨列出。"
+ ]
+}

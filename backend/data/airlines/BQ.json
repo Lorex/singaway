@@ -1,0 +1,391 @@
+{
+ "iata": "BQ",
+ "name": "SkyAlps 航空",
+ "nameEn": "SkyAlps",
+ "country": "IT",
+ "website": "https://www.skyalps.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.skyalps.com/en/plan-your-trip/booking/baggage-allowance/",
+  "https://www.skyalps.com/en/plan-your-trip/booking/fares/",
+  "https://www.skyalps.com/en/support/faq/",
+  "https://www.skyalps.com/en/plan-your-trip/good-to-know/pso-flights/",
+  "https://www.skyalps.com/en/plan-your-trip/special-requests/families-and-children/",
+  "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+  "https://www.skyalps.com/en/policies/general-conditions-of-sale-and-carriage/",
+  "https://www.skyalps.com/en/flight-offers/flight-offers/crotone-italy/",
+  "https://www.skyalps.com/en/plan-your-trip/special-requests/accessible-travel/",
+  "https://en.wikipedia.org/wiki/SkyAlps"
+ ],
+ "notes": "適用 SkyAlps 自營定期航班，全機經濟艙。託運行李每件上限 15 公斤，低於多數航空公司。克羅托內－羅馬的公共服務航線（PSO）另有資格限定的 CONT-TERRITORIAL 票種。代碼 BQ 依維基百科（第三方資料）核對。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Sky Light",
+    "Sky Classic",
+    "Sky Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Sky Light",
+    "Sky Classic",
+    "Sky Flex",
+    "CONT-TERRITORIAL"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Sky Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.skyalps.com/en/support/faq/",
+   "quote": "SKY LIGHT : One personal item; 1 hand luggage max. 8kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Sky Classic",
+    "Sky Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.skyalps.com/en/plan-your-trip/booking/fares/",
+   "quote": "SKY CLASSIC / SKY FLEX: Checked Baggage 1 x 15kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Sky Light"
+   ],
+   "from": [
+    "CRV"
+   ],
+   "to": [
+    "FCO"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.skyalps.com/en/support/faq/",
+   "quote": "SKY LIGHT : One personal item; 1 hand luggage max. 8kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Sky Classic",
+    "Sky Flex"
+   ],
+   "from": [
+    "CRV"
+   ],
+   "to": [
+    "FCO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.skyalps.com/en/plan-your-trip/booking/fares/",
+   "quote": "SKY CLASSIC / SKY FLEX: Checked Baggage 1 x 15kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "CONT-TERRITORIAL"
+   ],
+   "from": [
+    "CRV"
+   ],
+   "to": [
+    "FCO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    100,
+    80,
+    50
+   ],
+   "notes": "PSO 優惠票，須符合居民、學生等資格",
+   "source": "https://www.skyalps.com/en/plan-your-trip/good-to-know/pso-flights/",
+   "quote": "1 checked luggage piece of max 20kg per passenger (max. measurements: 100 x 50 x 80cm)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.skyalps.com/en/plan-your-trip/booking/baggage-allowance/",
+   "quote": "The maximum size of hand luggage is 55 x 40 x 23 cm and the maximum permitted weight is 8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Sky Light",
+    "Sky Classic",
+    "Sky Flex"
+   ],
+   "from": [
+    "CRV"
+   ],
+   "to": [
+    "FCO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.skyalps.com/en/plan-your-trip/booking/baggage-allowance/",
+   "quote": "The maximum size of hand luggage is 55 x 40 x 23 cm and the maximum permitted weight is 8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "CONT-TERRITORIAL"
+   ],
+   "from": [
+    "CRV"
+   ],
+   "to": [
+    "FCO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "source": "https://www.skyalps.com/en/plan-your-trip/good-to-know/pso-flights/",
+   "quote": "1 hand luggage piece of max. 10kg per passenger (max. measurements: 55 x 40 x 23cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李",
+   "text": "未滿 2 歲嬰兒的機票不含託運行李。同行大人可多帶 1 件手提裝嬰兒用品，可以是小型登機箱或折疊嬰兒車。4 歲以下幼兒的折疊嬰兒車可推到登機梯旁，再交給地勤放進貨艙。",
+   "source": "https://www.skyalps.com/en/plan-your-trip/special-requests/families-and-children/",
+   "quote": "The parent or accompanying adult is entitled to an additional carry-on item for transporting the child’s belongings, regardless of the fare booked."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "可加購 15 公斤託運行李，每件 44 歐元，在官網或透過客服購買，不可退費。",
+   "kg": 15,
+   "fee": "每件 44 歐元",
+   "source": "https://www.skyalps.com/en/support/faq/",
+   "quote": "It is possible to book an additional 15kg baggage item. The extra baggage costs € 44.00 per piece"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "託運行李超過 15 公斤時，超出 1 至 5 公斤收 33 歐元，超出 6 至 17 公斤收 44 歐元。",
+   "fee": "33 歐元或 44 歐元",
+   "source": "https://www.skyalps.com/en/plan-your-trip/booking/baggage-allowance/",
+   "quote": "from 1kg to 5 kg extra passengers will have to pay 33,00€, and from 6kg to 17kg extra they will have to pay 44,00€"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "託運行李長寬高合計不得超過 158 公分。運動器材與樂器另有尺寸規定，須先登記；官網沒有公布一般行李超過尺寸的費用。",
+   "maxLinearCm": 158,
+   "source": "https://www.skyalps.com/en/plan-your-trip/booking/baggage-allowance/",
+   "quote": "The sum of the length, width, and height must not exceed 158 cm."
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "LGW"
+   ],
+   "title": "倫敦航線超重費",
+   "text": "往返倫敦的航班，託運行李超重一律收 44 歐元，不分超出幾公斤。",
+   "fee": "44 歐元",
+   "source": "https://www.skyalps.com/en/plan-your-trip/booking/baggage-allowance/",
+   "quote": "with the exception of flights to London, for which passengers will have to pay a flat fee of 44,00€ for the excess weight"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李不符規定",
+   "text": "手提行李超過 55x40x23 公分或 8 公斤時改為託運，收 44 歐元。個人物品超過 40x30x20 公分時當成手提行李，同樣收 44 歐元。同行旅客不能合併計算額度。",
+   "fee": "44 歐元",
+   "source": "https://www.skyalps.com/en/plan-your-trip/booking/baggage-allowance/",
+   "quote": "Hand luggage that exceeds the dimensions and/or weight will be counted as checked-in luggage for which a fee of €44.00 will be charged"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "每件 55 歐元，每班名額有限，不可退費。高爾夫球具 15 公斤、三邊合計 220 公分；滑雪或單板裝備合計 12 公斤、長 200 公分；自行車 15 公斤、三邊合計 280 公分。電動自行車禁止運送。",
+   "fee": "每件 55 歐元",
+   "source": "https://www.skyalps.com/en/plan-your-trip/booking/baggage-allowance/",
+   "quote": "Sports equipment luggage costs 55,00 €; weight and dimensions may vary depending on the item carried."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "55x35x25 公分且 8 公斤以內、裝在硬盒的樂器，可免費取代手提行李。較大的（52x40x135 公分、35 公斤以內）須在 48 小時前向客服加購座位，也可自負風險託運。",
+   "source": "https://www.skyalps.com/en/plan-your-trip/booking/baggage-allowance/",
+   "quote": "All musical instruments whose sum of dimensions (55 cm height, 35 cm width, 25 cm thickness) and whose maximum weight is 8 kg can be carried free of charge in a hard case instead of hand luggage"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池與行動電源",
+   "text": "鋰電池、行動電源、電子菸，以及由鋰電池供電的電子裝置，都不可放進託運行李。電動自行車、滑板車等鋰電池代步工具一律禁止運送。",
+   "source": "https://www.skyalps.com/en/policies/general-conditions-of-sale-and-carriage/",
+   "quote": "the following is not allowed in Checked Baggage: lithium batteries, matches, lighters, pipes and cigars, electronic cigarettes, power banks"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "無人機與懸浮滑板",
+   "text": "無人機與懸浮滑板不可帶上飛機，手提和託運都不行。",
+   "source": "https://www.skyalps.com/en/support/faq/",
+   "quote": "Devices such as drones or hoverboards are not allowed in either carry-on or checked baggage."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只能進客艙，含提袋 8 公斤以內，每航班 22 歐元。每班最多 2 隻、每人 1 隻，提袋上限 45x23x45 或 45x42x20 公分。往返英國的航班不接受寵物。",
+   "kg": 8,
+   "fee": "每航班 22 歐元",
+   "source": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+   "quote": "Animal transport costs 22,00 Euro per flight . ... Pets are NOT allowed on flights to and from the United Kingdom ."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動輪椅",
+   "text": "電動輪椅必須使用經核准可空運的乾電池才收。電動輪椅、氧氣設備等醫療輔具能否攜帶，須先聯絡客服確認。",
+   "source": "https://www.skyalps.com/en/policies/general-conditions-of-sale-and-carriage/",
+   "quote": "The Carriage of electrical wheelchairs is permitted, provided they have a dry cell battery approved for air carriage."
+  }
+ ],
+ "gaps": [
+  "行動電源的容量與數量上限，官網只轉介義大利民航局 ENAC，沒有自訂數字。",
+  "運動器材重量上限，行李頁依項目為 12 或 15 公斤，FAQ 寫約 12 公斤，採行李頁。",
+  "PSO 頁未說明優惠票是否另可帶個人物品。",
+  "一般託運行李超過 158 公分的費用與單件重量絕對上限，官網沒有寫明；超重費率只列到超出 17 公斤。"
+ ]
+}

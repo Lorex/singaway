@@ -1,0 +1,380 @@
+{
+ "iata": "FD",
+ "name": "泰國亞洲航空",
+ "nameEn": "Thai AirAsia",
+ "country": "TH",
+ "website": "https://www.airasia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airasia.com/aa/about-us/en/gb/fares.html",
+  "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+  "https://support.airasia.com/s/article/AirAsia-Flights-Value-Pack-Lite?language=en_GB",
+  "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+  "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+  "https://www.airasia.com/aa/pdf/about-us/fee-charges-fd.pdf",
+  "https://www.airasia.com/aa/pdf/baggage/fd-dangerous-goods.pdf",
+  "https://support.airasia.com/s/article/Value-Pack-Bundle-of-Add-Ons?language=en_GB",
+  "https://support.airasia.com/s/article/Premium-Flex-en?language=en_GB",
+  "https://support.airasia.com/s/article/Xtra-Carry-On-Cabin-Baggage-Upgrade?language=en_GB",
+  "https://support.airasia.com/s/article/Checked-Baggage-Allowance-50kg-60kg?language=en_GB",
+  "https://support.airasia.com/s/article/flying-with-sports-items-on-airasia-flights?language=en_GB",
+  "https://support.airasia.com/s/article/How-will-my-wheelchair-mobility-device-be-transported?language=en_GB"
+ ],
+ "notes": "只適用 FD 營運的航班，機隊為 A320／A321 單一經濟艙，不含亞航長程（D7、XJ）的 Premium Flatbed。託運採計重制，套票內的額度不限件數，單件最重 32 公斤。Low Fare 不含託運。費用取自 2026 年 12 月更新的 FD 收費表，為上限價，實際依航線與日期浮動。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Low Fare",
+    "Value Pack Lite",
+    "Value Pack",
+    "Premium Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Low Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.airasia.com/aa/about-us/en/gb/fares.html",
+   "quote": "Checked baggage | Low Fare: Available for a fee | Value Pack Lite: 15kg (Domestic) 20kg (International)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "notes": "不限件數，單件最重 32 公斤",
+   "source": "https://support.airasia.com/s/article/AirAsia-Flights-Value-Pack-Lite?language=en_GB",
+   "quote": "20kg - applicable to all international flights and QZ domestic flight only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack",
+    "Premium Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "notes": "不限件數，單件最重 32 公斤",
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Value Pack & Premium Flex 20kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Low Fare"
+   ],
+   "from": [
+    "TH"
+   ],
+   "to": [
+    "TH"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.airasia.com/aa/about-us/en/gb/fares.html",
+   "quote": "Checked baggage | Low Fare: Available for a fee | Value Pack Lite: 15kg (Domestic) 20kg (International)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack Lite"
+   ],
+   "from": [
+    "TH"
+   ],
+   "to": [
+    "TH"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "notes": "不限件數，單件最重 32 公斤",
+   "source": "https://support.airasia.com/s/article/AirAsia-Flights-Value-Pack-Lite?language=en_GB",
+   "quote": "15kg - Applicable to domestic flights operated by AK, FD, KT and Z2."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack",
+    "Premium Flex"
+   ],
+   "from": [
+    "TH"
+   ],
+   "to": [
+    "TH"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "notes": "不限件數，單件最重 32 公斤",
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Value Pack & Premium Flex 20kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "source": "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+   "quote": "maximum of two (2) pieces of cabin baggage ... combined total weight of no more than 7kg ... (up to 56cm x 36cm x 23cm) and one small personal item ... (up to 40cm x 30cm x 10cm)",
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "totalIncludesPersonal": true
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "TH"
+   ],
+   "to": [
+    "TH"
+   ],
+   "title": "加購託運：泰國國內線",
+   "text": "可預購 15 至 60 公斤，最晚起飛前 2 小時。收費上限：15 公斤 624、20 公斤 663、25 公斤 845、30 公斤 1,326 泰銖。機場臨櫃首 20 公斤 1,000 泰銖。",
+   "scope": "domestic",
+   "fee": "THB 624–2,904（每人每航段，上限價）",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-fd.pdf",
+   "quote": "Domestic Route - Baggage (FD) ... 15 KG 20 KG 25 KG 30 KG ... THB 624.00 663.00 845.00 1,326.00"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運：國際線",
+   "text": "可預購 20 至 60 公斤，最晚起飛前 2 小時。訂票時加購的收費上限：20 公斤 2,125、25 公斤 2,725、30 公斤 3,413 泰銖。機場臨櫃首 20 公斤 2,800 泰銖。50、60 公斤不適用馬爾地夫與孟加拉航線。",
+   "scope": "international",
+   "fee": "THB 2,125–9,263（每人每航段，上限價）",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-fd.pdf",
+   "quote": "International Route - Baggage (FD) ... During Initial Booking ... THB 2,125.00 2,725.00 3,413.00 5,700.00 7,413.00 9,263.00"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "超出已購額度的部分按公斤收費，國內線每公斤 300 泰銖，國際線每公斤 840 泰銖，以出發機場為準。任何單件超過 32 公斤一律不收。",
+   "kg": 32,
+   "fee": "THB 300／kg（國內）、840／kg（國際）",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-fd.pdf",
+   "quote": "Excess Baggage (Per KG) ... Domestic Route THB 1,000.00 800.00 300.00 ... International Route THB** 2,800.00 2,240.00 840.00"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "每件託運行李上限 119 x 81 x 119 公分、32 公斤。",
+   "kg": 32,
+   "source": "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+   "quote": "MAXIMUM DIMENSION PER BAG 119cm (H) x 81cm (W) x 119cm (L) MAXIMUM WEIGHT PER BAG 32kg"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "合併託運額度",
+   "text": "同一訂位代號、同行程並一起辦理報到的旅客，可以合併使用託運額度，單件仍不得超過 32 公斤。",
+   "source": "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+   "quote": "The pooling or sharing of checked baggage allowances is permitted ... travelling on the same itinerary (booking number)"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提超重與 Xtra Carry-On",
+   "text": "預購 Xtra Carry-On 後，兩件手提合計可到 14 公斤，單件最重 10 公斤。未預購者只能在櫃檯加購最多 3 公斤。在登機門超重時，每超出 7 公斤收一次費，國內線 1,200、國際線 3,360 泰銖。",
+   "kg": 14,
+   "fee": "登機門 THB 1,200（國內）／3,360（國際）",
+   "source": "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+   "quote": "One gate baggage fee applies for every 7 kg of excess cabin baggage weight."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "2 歲以下嬰兒沒有手提與託運額度。同行嬰幼兒使用的嬰兒車可免費託運，並可用到登機門。摺疊後符合手提尺寸與重量的嬰兒車可帶進客艙。滿 2 歲兒童手提額度與成人相同。",
+   "source": "https://support.airasia.com/s/article/Traveling-with-an-infant-or-a-child-on-a-flight?language=en_GB",
+   "quote": "There are no baggage allowances for infants but baby strollers/buggies/prams can be carried free of charge as checked baggage"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與助行器",
+   "text": "旅客本人使用的輪椅、拐杖與助行器免費託運。電動輪椅須在報到時託運，上限 85 公斤、140 x 140 x 100 公分，並在起飛前 48 小時提出申請。可拆鋰電池須帶進客艙，單顆不超過 300 Wh，兩顆則每顆不超過 160 Wh。",
+   "source": "https://support.airasia.com/s/article/How-will-my-wheelchair-mobility-device-be-transported?language=en_GB",
+   "quote": "Maximum weight: 85kg. Maximum dimension: 140cm x 140cm x 100cm ... Must not exceed 300Wh for a single-battery mobility aid OR must not exceed 160Wh each for a dual-battery"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫、衝浪板、腳踏車、滑雪與含氣瓶的潛水裝備須買運動器材額度，不能與一般託運額度合併，單件上限 32 公斤，衝浪板最長 277 公分。預購 20 公斤上限價為國內線 770、國際線 1,670 泰銖。其他器材算一般託運。免費託運衝浪板只限往返澳洲的航班。",
+   "fee": "THB 770（國內 20kg）／1,670（國際 20kg）",
+   "source": "https://support.airasia.com/s/article/flying-with-sports-items-on-airasia-flights?language=en_GB",
+   "quote": "only the following sports items are accepted under this allowance ... Golf, Surfboards, Bicycles, Ski/Snowboard, Diving Equipment ... only if it includes a diving tank"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "符合手提尺寸且在 7 公斤內的樂器可免費帶上機。較大的樂器可買額外座位，上限 75 公斤，A320 為 75.8 x 38.2 x 42 公分、A321 為 76.9 x 38.6 x 41.1 公分，每班最多 4 件；也可用託運額度，但有損壞風險。",
+   "source": "https://support.airasia.com/s/article/Can-I-bring-musical-instruments-on-board-en?language=en_GB",
+   "quote": "weight of musical instruments does not exceed 75 kg ... A320: 75.8cm (H) x 38.2cm (L) x 42.0cm (W)"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源每人最多 2 個、每個不超過 100 Wh，只能手提。須單獨包裝，放在前方椅袋或座位下的包內，不可放頭頂置物櫃。機上不得使用或充電。",
+   "pieces": 2,
+   "source": "https://www.airasia.com/aa/pdf/baggage/fd-dangerous-goods.pdf",
+   "quote": "Maximum of two (02) power banks per passenger. Must not be recharged or used in ﬂight on board the aircraft ... must not be stored in overhead compartments"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用電池與智慧行李箱",
+   "text": "備用電池只能手提，須個別防短路；每顆不超過 100 Wh，每人最多 18 顆，100 至 160 Wh 最多 2 顆且須事先取得航空公司同意。智慧行李箱的電池若不可拆，超過 2.7 Wh 就禁止攜帶；可拆者須拆下帶進客艙。",
+   "source": "https://www.airasia.com/aa/pdf/baggage/fd-dangerous-goods.pdf",
+   "quote": "Each person is limited to a maximum of 18 spare batteries. Spare batteries are permitted in carry-on baggage only"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "平衡車與電動載具",
+   "text": "懸浮滑板、電動獨輪車、賽格威等自平衡電動載具，手提與託運都不收。",
+   "source": "https://support.airasia.com/s/article/Travelling-with-fresh-frozen-oversized-or-fragile-goods?language=en_GB",
+   "quote": "Hoverboards, air wheels, solo wheels, segways and balance wheels ... These are not permitted as both cabin baggage and checked baggage onboard."
+  }
+ ],
+ "gaps": [
+  "說明中心寫飛達卡有免費託運，但細則只列吉隆坡—達卡 30 公斤，未提曼谷—達卡，故 FD 不另列例外。",
+  "備用電池數量矛盾：集團頁寫 20 顆，FD 專用危險品文件（2026 年 12 月版）寫 18 顆，採 FD 文件。",
+  "舊資料只列部分國際線並缺 Low Fare 與國內線，已補齊。訂票平台可能不顯示套票名稱。",
+  "FD 收費表寫每人可免費託運 1 件 15 公斤衝浪板，未註明航線；運動器材頁與免費衝浪板頁都限往返澳洲，FD 目前是否適用無法確認，不列為一般額度。",
+  "Value Pack Lite 國際線額度：官網宣傳頁寫只有 D7 為 20 公斤、其餘 15 公斤；2026/10/29 更新的說明中心與票種比較頁都寫國際線 20、國內線 15 公斤，採後者。"
+ ]
+}

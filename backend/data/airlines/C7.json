@@ -1,0 +1,221 @@
+{
+  "iata": "C7",
+  "name": "肉桂航空",
+  "nameEn": "Cinnamon Air",
+  "country": "LK",
+  "website": "https://www.cinnamonair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.cinnamonair.com/pre-flight/baggage/",
+    "https://www.cinnamonair.com/terms-conditions/",
+    "https://www.cinnamonair.com/pre-flight/useful-information/",
+    "https://www.cinnamonair.com/about-us/faq/",
+    "https://www.cinnamonair.com/schedules-fares/winter/"
+  ],
+  "notes": "斯里蘭卡國內線，由 Saffron Aviation 營運，使用 8 人座 Cessna Grand Caravan（部分為水陸兩用機），只有單一艙等。託運額度依運送條款僅適用定期航班，包機另議。因載重限制，行李可能改由較晚航班或地面運輸送達。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "LK"
+      ],
+      "to": [
+        "LK"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "maxCm": [
+        120,
+        68,
+        36
+      ],
+      "notes": "單件也不得超過 23 公斤；僅適用定期航班。",
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "The checked-in baggage allowance is 23kg per passenger."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "LK"
+      ],
+      "to": [
+        "LK"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "notes": "機艙空間小，登機前後須把手提行李交給機組員放置。",
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "The Passenger may take aboard one carry—on bag with a maximum weight of 5kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "託運行李超過 23 公斤的部分，每公斤收費 15 美元，並視剩餘空間決定是否收運。",
+      "fee": "每公斤 USD 15",
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "an excess baggage rate of— US$ 15.00 per kg will be charged for baggage exceeding the regular allowance of 23 kg."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "任何一件託運行李都不得超過 23 公斤。",
+      "kg": 23,
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "no one (l) piece of baggage shall be in excess of 23 kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件尺寸上限",
+      "text": "託運行李尺寸不得超過長 120、寬 68、高 36 公分。",
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "Baggage size should not exceed Length 120 cm , Width 68 cm , Height 36 cm."
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行李可能與旅客分開運送",
+      "text": "飛機載重有限，行李可能改由較晚航班或地面運輸送達，抵達後數小時才能領取；離境旅客的行李也可能提前數小時或前一晚收取。",
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "Baggage may have to be sent by a later flight or through secured ground transportation provided by Cinnamon Air, due to weight restrictions on the aircraft."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不載運動物",
+      "text": "機艙未加壓，寵物及其他活體動物一律不得登機。",
+      "source": "https://www.cinnamonair.com/pre-flight/useful-information/",
+      "quote": "we cannot permit live animals on board."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "禁止攜帶的物品",
+      "text": "爆裂物、槍枝彈藥及其擬真複製品、防身或武術器材、帶刀刃工具、壓縮氣體容器與易燃物，手提與託運都不能帶。",
+      "source": "https://www.cinnamonair.com/pre-flight/useful-information/",
+      "quote": "we have restricted the carriage of following items in carry-on luggage or in checked luggage on board Cinnamon Air aircraft"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "打火機與火柴",
+      "text": "運送條款禁止把打火機、火柴、壓縮氣體及腐蝕性物品帶上飛機或放入行李。",
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "compressed gases, corrosives, lighters or matches"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "貴重與易碎物品",
+      "text": "珠寶、重要文件、筆電及必要藥品須隨身攜帶。易碎品可以收運，但損壞風險由旅客自行承擔。",
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "These types of articles or any essential medical supplements must be carried on the Aircraft by the Passenger."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒搭乘條件",
+      "text": "出生滿 15 天至 2 歲的嬰兒與家長同座，票價為成人的 20%；出生未滿 15 天不得搭乘。官網未說明嬰兒是否有託運額度。",
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "20%of the adult fare payable by any Passenger shall be charged for an infant … and such infant will be allocated the same seat as the parent/guardian."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "特殊需求旅客",
+      "text": "因各起降點設施有限，通常無法接待有特殊需求的旅客，購票前須先聯絡航空公司確認能否搭乘。",
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "Passengers with special needs are required to contact Cinnamon Air for confirmation of acceptance prior to purchasing tickets."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "體重超過 110 公斤須購買兩個座位",
+      "text": "旅客體重超過 110 公斤時，須在訂位時購買兩個座位，否則可能被拒絕登機。",
+      "source": "https://www.cinnamonair.com/terms-conditions/",
+      "quote": "Passengers who are more than one hundred and ten (110) kgs of physical weight are required to pay for two (2) seats"
+    }
+  ],
+  "gaps": [
+    "官網未說明嬰兒是否有託運額度，也未說明嬰兒車與輪椅的處理方式。",
+    "官網未列運動器材、樂器與行動電源的規定。",
+    "手提行李只公布重量，未公布尺寸；也未提到個人物品。"
+  ]
+}

@@ -1,0 +1,482 @@
+{
+ "iata": "BT",
+ "name": "波羅的海航空",
+ "nameEn": "airBaltic",
+ "country": "LV",
+ "website": "https://www.airbaltic.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airbaltic.com/en/baggage/checked-baggage",
+  "https://www.airbaltic.com/en/baggage/cabin-baggage",
+  "https://www.airbaltic.com/en/baggage/special-baggage",
+  "https://www.airbaltic.com/en/baggage/sports-equipment",
+  "https://www.airbaltic.com/en/baggage/baggage-restrictions",
+  "https://www.airbaltic.com/en/before-you-fly/ticket-types",
+  "https://www.airbaltic.com/en/before-you-fly/travelling-with-infants",
+  "https://www.airbaltic.com/en/assisted-travel/travelling-with-pets"
+ ],
+ "notes": "適用全程由 airBaltic 營運的定期航班，不分航線。Business 與 Business EXPERIENCE 託運、手提額度相同；Economy FLEX 為 2 件合計 46 公斤，單件上限 32 公斤。行程含他航營運航段時，託運額度依 IATA 302 號決議的主要承運人決定；包機另有規定。託運費用依航線浮動。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy MINI",
+    "Economy BASIC",
+    "Economy CLASSIC",
+    "Economy FLEX"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy MINI",
+    "MINI",
+    "Economy BASIC",
+    "BASIC"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.airbaltic.com/en/baggage/checked-baggage",
+   "quote": "checked baggage is not included in the baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy CLASSIC",
+    "CLASSIC"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    50,
+    80
+   ],
+   "maxLinearCm": 230,
+   "source": "https://www.airbaltic.com/en/baggage/checked-baggage",
+   "quote": "1 bag (100 x 50 x 80 cm) with a max. weight of 23 kg per bag."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy FLEX",
+    "FLEX"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 46,
+   "maxCm": [
+    100,
+    50,
+    80
+   ],
+   "maxLinearCm": 230,
+   "notes": "2 件合計 46 公斤，單件不得超過 32 公斤。",
+   "source": "https://www.airbaltic.com/en/baggage/checked-baggage",
+   "quote": "2 bags (100 x 50 x 80 cm each). The max. total weight is 46 kg for all bags, with a max. weight of 32 kg per bag."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 46,
+   "maxCm": [
+    100,
+    50,
+    80
+   ],
+   "maxLinearCm": 230,
+   "notes": "2 件合計 46 公斤，單件不得超過 32 公斤。",
+   "source": "https://www.airbaltic.com/en/baggage/checked-baggage",
+   "quote": "2 bags (100 x 50 x 80 cm each). The max. total weight is 46 kg for all bags, with a max. weight of 32 kg per bag."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy MINI",
+    "MINI"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 8,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.airbaltic.com/en/baggage/cabin-baggage",
+   "quote": "Total weight: up to 8 kg. The bag must fit under the seat in front of you."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy BASIC",
+    "BASIC",
+    "Economy CLASSIC",
+    "CLASSIC",
+    "Economy FLEX",
+    "FLEX"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.airbaltic.com/en/baggage/cabin-baggage",
+   "quote": "The total combined weight of the cabin bag and the personal item cannot exceed 8 kg for travellers holding Economy BASIC, Economy CLASSIC or Economy FLEX tickets."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 24,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.airbaltic.com/en/before-you-fly/ticket-types",
+   "quote": "2 cabin bags + 1 personal item (24 kg total)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度與嬰兒車",
+   "text": "嬰兒可免費託運 1 件 10 公斤以內的行李，可與一位同行大人合併計重；另可免費託運 1 件可完全折疊的嬰兒車、手提嬰兒床或安全座椅。嬰兒沒有手提額度，但不影響同行大人的額度。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.airbaltic.com/en/baggage/checked-baggage",
+   "quote": "Infants may travel with one piece of checked baggage of up to 10 kg free of charge."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "託運行李單件超過 23 公斤，機場收 60 歐元超重費，按件計算，不是按公斤。單件最重 32 公斤。在官網隨機票加購的價格依航線浮動。",
+   "kg": 32,
+   "fee": "機場每件單程 60 歐元",
+   "source": "https://www.airbaltic.com/en/baggage/checked-baggage",
+   "quote": "At the airport, the heavy baggage fee will be €60 per direction. This fee is applied per bag, not per kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "任一邊超過 100 x 50 x 80 公分就算超大。三邊合計 230 公分以內，預購 50 歐元、機場 75 歐元；超過 230 公分一律 75 歐元。23 至 32 公斤的超大行李收 135 歐元。均為每件單程價格。",
+   "fee": "每件單程 50 至 135 歐元",
+   "source": "https://www.airbaltic.com/en/baggage/checked-baggage",
+   "quote": "If any dimension exceeds 100 × 50 × 80 cm, but the total sum of dimensions does not exceed 230 cm"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "23 公斤託運行李在官網隨機票買，每件單程 24.99 歐元起；訂票後線上加購 34.99 歐元起，機場櫃檯 75 歐元。手提行李不合規定而在登機門改託運，也收 75 歐元。實際價格依航線與件數浮動。",
+   "fee": "每件單程 24.99 歐元起，機場 75 歐元",
+   "source": "https://www.airbaltic.com/en/before-you-fly/ticket-types",
+   "quote": "From €24.99 per bag (23 kg), per direction when booked with tickets on airBaltic.com"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提超重與升級 12 公斤",
+   "text": "經濟艙可付費把手提總重提高到 12 公斤，件數與尺寸不變。手提行李超過票種的尺寸或重量，機場收 40 歐元；若必須改託運則收 75 歐元。",
+   "fee": "機場手提超限 40 歐元",
+   "source": "https://www.airbaltic.com/en/baggage/cabin-baggage",
+   "quote": "you can upgrade your cabin baggage allowance from 8 kg to 12 kg for an additional fee"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "單車、高爾夫、滑雪、潛水、衝浪等器材按組收費：隨機票加購 39.99 歐元起（單車 44.99、高爾夫 49.99 歐元），機場 75 歐元。每組上限 23 公斤、單車 25 公斤；超重另收 60 歐元，最重 32 公斤。高爾夫球具須洽客服中心或票務櫃檯購買。電動單車即使拆下電池也不收。",
+   "kg": 23,
+   "fee": "每組單程 39.99 歐元起，機場 75 歐元",
+   "source": "https://www.airbaltic.com/en/baggage/sports-equipment",
+   "quote": "The maximum weight allowance for each set of sports equipment is 23 kg ( Bicycles till 25 kg)."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "商務艙免費運動器材",
+   "text": "商務艙旅客與 airBaltic Club VIP 會員可免費託運 1 組運動器材。",
+   "cabins": [
+    "business"
+   ],
+   "pieces": 1,
+   "source": "https://www.airbaltic.com/en/baggage/sports-equipment",
+   "quote": "Business class ticket holders and airBaltic Club VIP members can transport one set of sports equipment free of charge."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "小型樂器帶上機",
+   "text": "不需另占座位的小型樂器可付 60 歐元當額外手提行李，每人限 1 件、8 公斤，樂器盒長度上限 80 公分。尺寸超過 55 x 40 x 23 公分時，即使是唯一的手提行李也要付費。",
+   "pieces": 1,
+   "kg": 8,
+   "fee": "每件單程 60 歐元",
+   "source": "https://www.airbaltic.com/en/baggage/special-baggage",
+   "quote": "the maximum allowed case length is 80 cm"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "大型樂器占位",
+   "text": "大提琴、吉他等大型樂器須另買占位機票才能帶進客艙，單件上限 32 公斤。只能向票務櫃檯或旅行社連同成人票購買，在官網買的占位票不被接受。",
+   "kg": 32,
+   "source": "https://www.airbaltic.com/en/baggage/special-baggage",
+   "quote": "The maximum weight of each item may not exceed 32 kg and the overall dimensions are limited to"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，每個上限 100 Wh，只能手提，不可託運，機上不可用來充電。超過 100 Wh 一律不准上機。",
+   "source": "https://www.airbaltic.com/en/baggage/baggage-restrictions",
+   "quote": "Each passenger may carry up to 2 power banks, each with a capacity of up to 100 Wh."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池",
+   "text": "備用鋰電池只能手提。100 Wh 以下每人最多 20 顆；100 至 160 Wh 須事先取得航空公司同意，最多 2 顆。每顆都要個別包好防止短路。",
+   "source": "https://www.airbaltic.com/en/baggage/baggage-restrictions",
+   "quote": "Each passenger may carry up to 20 such spare batteries in total."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員額外行李額度",
+   "text": "VIP 會員搭商務艙可託運 4 件、Economy FLEX 3 件；Executive 會員搭商務艙 3 件、Economy FLEX 2 件，每件 23 公斤。CLASSIC、BASIC、MINI 票沒有額外託運額度。手提總重方面，VIP 不分艙等為 24 公斤，Executive 搭經濟艙為 12 公斤。",
+   "source": "https://www.airbaltic.com/en/baggage/checked-baggage",
+   "quote": "with a BUSINESS or Business EXPERIENCE ticket – 4 pieces with a max. weight of 23 kg per bag."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "旅客行動所需的輪椅可免費託運，須在出發前至少 48 小時告知航空公司。",
+   "source": "https://www.airbaltic.com/en/baggage/special-baggage",
+   "quote": "A wheelchair is transported without any additional charge if it is required for the mobility of a passenger."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貓狗同行",
+   "text": "只收貓狗，須事先確認名額。客艙連籠上限 8 公斤，籠子最大 55 x 40 x 23 公分，每籠單程 70 歐元。貨艙 32 公斤以內 130 歐元，33 至 75 公斤 220 歐元；往返阿姆斯特丹上限 39 公斤。",
+   "fee": "客艙 70 歐元；貨艙 130 或 220 歐元",
+   "source": "https://www.airbaltic.com/en/assisted-travel/travelling-with-pets",
+   "quote": "€70 per crate per direction on airBaltic flights"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "GB",
+    "IE",
+    "IS",
+    "AE"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "英國、愛爾蘭、冰島、阿聯寵物限制",
+   "text": "飛往英國、愛爾蘭、冰島與阿聯的航班，寵物不能進客艙也不能當託運行李，只能走貨運。從這些國家出發時不能進客艙，只能託運；從倫敦蓋威克與都柏林出發則一律走貨運。",
+   "source": "https://www.airbaltic.com/en/assisted-travel/travelling-with-pets",
+   "quote": "On flights to the UK, Ireland, Iceland and the UAE: animals are not allowed in the cabin or hold as checked-in baggage."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "RIX"
+   ],
+   "to": [
+    "TLV"
+   ],
+   "title": "特拉維夫航線寵物不能託運",
+   "text": "里加往返特拉維夫的航班，2027 年 3 月 31 日前寵物不能放貨艙託運，小型貓狗仍可帶進客艙。",
+   "source": "https://www.airbaltic.com/en/assisted-travel/travelling-with-pets",
+   "quote": "until 31 March 2027, animals are not allowed in the cargo hold as checked baggage."
+  },
+  {
+   "category": "route",
+   "from": [
+    "RIX"
+   ],
+   "to": [
+    "RAK",
+    "AGA"
+   ],
+   "title": "摩洛哥航線禁帶無人機",
+   "text": "里加往返馬拉喀什與阿加迪爾的航班，禁止攜帶無人機、槍枝與武器，手提與託運都不行。",
+   "source": "https://www.airbaltic.com/en/baggage/cabin-baggage",
+   "quote": "On Riga-Marrakesh-Riga and Riga-Agadir-Riga flights, transporting drones, firearms and weapons is not allowed."
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單車裝箱規定放寬",
+   "text": "2027 年 1 月 1 日起，單車若裝在單車專用箱內，就不必拆踏板或放掉輪胎的氣。",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.airbaltic.com/en/baggage/sports-equipment",
+   "quote": "From 1st January 2027: If bicycle is packed in a bicycle box, you won't need to remove the pedals or let air out of the tyres."
+  }
+ ],
+ "gaps": [
+  "託運與超重的線上價格依航線浮動，官網只公布起價，沒有各航線價目表。"
+ ]
+}

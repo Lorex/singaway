@@ -1,0 +1,350 @@
+{
+  "iata": "PX",
+  "name": "紐幾內亞航空",
+  "nameEn": "Air Niugini",
+  "country": "PG",
+  "website": "https://www.airniugini.com.pg",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airniugini.com.pg/en-au/travel-information/baggage/baggage-allowance/",
+    "https://www.airniugini.com.pg/en-pg/book/fare-types/",
+    "https://www.airniugini.com.pg/help/frequently-asked-questions/",
+    "https://www.airniugini.com.pg/en-au/travel-information/baggage/excess-baggage/",
+    "https://www.airniugini.com.pg/en-au/travel-information/baggage/prepaid-baggage/",
+    "https://www.airniugini.com.pg/en-au/travel-information/baggage/special-items/",
+    "https://www.airniugini.com.pg/en-au/travel-information/baggage/dangerous-goods/",
+    "https://www.airniugini.com.pg/travel-information/baggage/baggage-awareness-notice/",
+    "https://www.airniugini.com.pg/conditions-of-carriage"
+  ],
+  "notes": "適用紐幾內亞航空自營航班的一般成人，不含會員加額。託運採計重制，票價表列出的各票種額度相同：國內線經濟艙 16、商務艙 20 公斤；國際線經濟艙 30、商務艙 40 公斤。北美聯程改用計件制，但官網表格的經濟艙與商務艙數字疑似對調，因此不列入一般額度，另見特殊規則。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "PG"
+      ],
+      "to": [
+        "PG"
+      ],
+      "scope": "domestic",
+      "totalKg": 16,
+      "maxLinearCm": 158,
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/baggage-allowance/",
+      "quote": "Domestic Economy Class / Domestic Business Class: Standard 16Kg 20Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "PG"
+      ],
+      "to": [
+        "PG"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/baggage-allowance/",
+      "quote": "Domestic Economy Class / Domestic Business Class: Standard 16Kg 20Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "US",
+        "CA"
+      ],
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/baggage-allowance/",
+      "quote": "All Other International Routes: Economy Class / Business Class: Standard 30Kg 40Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "US",
+        "CA"
+      ],
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/baggage-allowance/",
+      "quote": "All Other International Routes: Economy Class / Business Class: Standard 30Kg 40Kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "personalPieces": 1,
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/excess-baggage/",
+      "quote": "You’re allowed one piece of carry-on luggage and one personal item (e.g., handbag, laptop bag). Carry-on weight is generally limited to 7kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "personalPieces": 1,
+      "notes": "票種頁另寫商務艙 2 件、合計 14 公斤以下，與較新的 FAQ 每人 7 公斤矛盾，這裡採較嚴的規定。件數與個人物品見超重行李頁。",
+      "source": "https://www.airniugini.com.pg/help/frequently-asked-questions/",
+      "quote": "Cabin (carry-on) baggage is limited to 7 kgs (13lbs) per person. This applies to both Economy & Business class passengers."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒託運額度與嬰兒車",
+      "text": "未滿 2 歲嬰兒在國內線與國際線均可託運 10 公斤，另可帶 1 件折疊式嬰兒車、嬰兒提籃或汽車安全座椅。客艙有空間時才能帶上機。",
+      "kg": 10,
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/baggage-allowance/",
+      "quote": "Papua New Guinea (Domestic) 10 kg checked baggage; International Routes 10 kg checked baggage."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "指定運動器材加 15 公斤",
+      "text": "高爾夫球具、潛水裝備、釣具、衝浪板、滑雪或單板滑雪裝備、自行車，可在原有託運額度外再加 15 公斤。國內線與國際線的自營航班都適用，單件不得超過 32 公斤，超出部分按超重費計算。",
+      "kg": 15,
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/baggage-allowance/",
+      "quote": "will be entitled to an additional 15kg checked baggage allowance above their standard checked baggage entitlement"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件上限 32 公斤",
+      "text": "每件託運行李不得超過 32 公斤，超過須重新分裝或改以貨運寄送。",
+      "kg": 32,
+      "source": "https://www.airniugini.com.pg/travel-information/baggage/baggage-awareness-notice/",
+      "quote": "Any bag or box weighing more than 32kg must be repacked or sent as cargo."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "超過 158 公分視為超大",
+      "text": "託運行李長、寬、高合計超過 158 公分通常視為超大行李，可能加收費用並需特別處理。運動器材或樂器等大型物品，部分可能須改走貨運。",
+      "maxLinearCm": 158,
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/excess-baggage/",
+      "quote": "typically 158cm in combined length, width, and height"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "預購行李",
+      "text": "可預購 5 至 45 公斤，以 5 公斤為單位，比在機場付同樣重量的超重費省 20%。最晚須在起飛前 3 小時購買，僅限自營航班，不可退費或轉讓。",
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/prepaid-baggage/",
+      "quote": "blocks of five kilograms with a minimum of 5 kgs and a maximum of 45 kgs per passenger ... ensures you save 20%"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "機場超重費",
+      "text": "託運行李超過額度時，會依目的地的費率計算超重費，須先付清才會發登機證。各航線每公斤費率可在官網的超重行李計算器查詢。",
+      "source": "https://www.airniugini.com.pg/help/frequently-asked-questions/",
+      "quote": "Charges for excess baggage will depend on your destination."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "行動電源與備用電池",
+      "text": "行動電源與鋰電池不超過 100 Wh 才能攜帶，必須隨身帶上客艙，不可託運。超過 100 Wh 一律禁止。電子菸也不可託運，須放在身上，不可放進手提行李。",
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/dangerous-goods/",
+      "quote": "Lithium Batteries and Powerbanks Exceeding 100Wh [Forbidden for Carriage]"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "電動平衡車與內建鋰電池行李箱",
+      "text": "電動平衡車，以及內建鋰電池超過 0.3 公克鋰金屬或 2.7 Wh 的行李箱，都不可攜帶。",
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/dangerous-goods/",
+      "quote": "Self-balancing devices and baggage with installed lithium batteries exceeding 0.3 lithium metal or 2.7 Wh"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "樂器",
+      "text": "小提琴、長笛等小型樂器放得進置物櫃或座位下方時可帶上機。吉他、大提琴等較大樂器可能須託運或加購座位；低音提琴等超大樂器請事先聯絡航空公司，可能須改走貨運。",
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/special-items/",
+      "quote": "Small instruments (e.g., violins, flutes) can be carried on board if they fit in the overhead bin or under the seat."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "輪椅與拐杖",
+      "text": "需要使用輔具的旅客，可另外攜帶 1 台可完全折疊的輪椅和／或 1 副拐杖，國內線與國際線都適用。",
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/baggage-allowance/",
+      "quote": "A fully collapsible wheelchair and/or a pair of crutches if the passenger is dependent on them"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "會員託運額度",
+      "text": "會員的託運總額度較高，依等級不同：國內線經濟艙 20 至 30 公斤、商務艙 25 至 40 公斤；國際線經濟艙最高 50 公斤、商務艙最高 60 公斤。國際線銀卡額度與一般旅客相同。",
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/baggage-allowance/",
+      "quote": "Platinum Frequent Flyer 50Kg 60Kg"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "國際線與國內線銜接",
+      "text": "國際線抵達巴布亞紐幾內亞後，同一天直接轉乘國內線，全程適用國際線託運額度。行李額度頁另寫，24 小時內或下一個自營航班日銜接也適用，國內線轉國際線亦同。訂位須列明航班編號；中途停留時，各航段分別計算。",
+      "source": "https://www.airniugini.com.pg/help/frequently-asked-questions/",
+      "quote": "International passengers who travel to a domestic port in direct transit on the same day ... will be entitled to an international baggage allowance for their entire journey."
+    },
+    {
+      "category": "route",
+      "from": [
+        "PG"
+      ],
+      "to": [
+        "US",
+        "CA"
+      ],
+      "scope": "international",
+      "title": "往返北美的聯程行程",
+      "text": "往返北美採計件制，每人 2 件，兩件尺寸合計不超過 270 公分，單件不超過 158 公分。官網目前寫經濟艙每件 32 公斤、商務艙每件 23 公斤，兩艙疑似寫反，請以機票上的額度為準。不占位嬰兒可託運 1 件 10 公斤、三邊合計 115 公分內的行李。",
+      "pieces": 2,
+      "source": "https://www.airniugini.com.pg/en-au/travel-information/baggage/baggage-allowance/",
+      "quote": "Economy 2 pieces, 32 kg each ... Business 2 pieces, 23 kg each (same dimensional restrictions as Business Class)."
+    }
+  ],
+  "gaps": [
+    "北美計件額度：官網表格寫經濟艙 2 件各 32 公斤、商務艙 2 件各 23 公斤，疑似兩艙對調，未列入 checked。紐幾內亞航空沒有自營北美航線。",
+    "商務艙手提：票種頁（2026-04 更新）寫 2 件、合計 14 公斤以下，FAQ（2026-05 更新）寫兩艙都是每人 7 公斤，採 FAQ。",
+    "官網沒有寫手提行李與個人物品的尺寸上限，也沒說明 7 公斤是否包含個人物品。",
+    "超重行李頁寫經濟艙通常每件 23 公斤、1 至 2 件，與行李額度表及票種頁的計重制矛盾，採後兩者。",
+    "FAQ 寫潛水旅客國際線為 23 加 15 公斤，與現行國際線 30 公斤加運動器材 15 公斤不符，採行李額度頁。",
+    "超重費與預購行李的各航線費率只在互動計算器顯示，未收錄金額。"
+  ]
+}

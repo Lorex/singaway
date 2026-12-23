@@ -1,0 +1,582 @@
+{
+  "iata": "RO",
+  "name": "羅馬尼亞航空",
+  "nameEn": "TAROM",
+  "country": "RO",
+  "website": "https://www.tarom.ro",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.tarom.ro/en/baggage/bagaje-de-cala",
+    "https://www.tarom.ro/en/baggage/bagaje-de-mana",
+    "https://www.tarom.ro/rezerva/familii-de-tarife",
+    "https://www.tarom.ro/en/baggage/excedent-de-bagaje",
+    "https://www.tarom.ro/en/baggage/bagaje-speciale",
+    "https://www.tarom.ro/informatii-pasageri/bagaje/bunuri-interzise-si-restrictionate/bunuri-restrictionate",
+    "https://www.tarom.ro/oferta-tineri-seniori",
+    "https://www.tarom.ro/tarife-studentesti"
+  ],
+  "notes": "適用 TAROM 自營航班。官網票種表分為國內線、歐洲線、安曼／開羅／貝魯特線與伊斯坦堡線，其他國際線以歐洲線額度列出。國內線票種表沒有商務艙。共掛班號航班依實際承運公司規定，免費額度以機票所載為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Promo Light",
+        "Economy Promo",
+        "Economy Saver",
+        "Economy Optim",
+        "Economy Flex"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Promo Light",
+        "Economy Promo",
+        "Economy Light",
+        "Economy Saver",
+        "Economy Optim",
+        "Economy Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Semiflex",
+        "Business Fullyflex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Promo Light",
+        "Promo Light"
+      ],
+      "from": [
+        "RO"
+      ],
+      "to": [
+        "RO"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.tarom.ro/en/baggage/bagaje-de-cala",
+      "quote": "The LIGHT fare does not include checked baggage in the price of the ticket."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Promo",
+        "Promo",
+        "Economy Saver",
+        "Saver",
+        "Economy Optim",
+        "Optim",
+        "Economy Flex",
+        "Flex"
+      ],
+      "from": [
+        "RO"
+      ],
+      "to": [
+        "RO"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.tarom.ro/rezerva/familii-de-tarife",
+      "quote": "Zboruri Interne: ECONOMY PROMO / SAVER / OPTIM / FLEX – Bagaj de cală: 1 x 23 kg max."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Promo Light",
+        "Promo Light",
+        "Economy Light",
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.tarom.ro/en/baggage/bagaje-de-cala",
+      "quote": "The LIGHT fare does not include checked baggage in the price of the ticket."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Promo",
+        "Promo",
+        "Economy Saver",
+        "Saver",
+        "Economy Optim",
+        "Optim",
+        "Economy Flex",
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.tarom.ro/rezerva/familii-de-tarife",
+      "quote": "Zboruri din/spre Europa: ECONOMY PROMO / SAVER / OPTIM / FLEX – Bagaj de cală: 1 x 23 kg max."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Promo Light",
+        "Promo Light",
+        "Economy Light",
+        "Light"
+      ],
+      "from": [
+        "AMM",
+        "CAI",
+        "BEY"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.tarom.ro/en/baggage/bagaje-de-cala",
+      "quote": "Economy Class (LIGHT): No checked baggage included"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Promo",
+        "Promo",
+        "Economy Saver",
+        "Saver"
+      ],
+      "from": [
+        "AMM",
+        "CAI",
+        "BEY"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.tarom.ro/rezerva/familii-de-tarife",
+      "quote": "Zboruri din/spre Amman, Cairo, Beirut: ECONOMY PROMO / SAVER – Bagaj de cală: 1 x 23 kg max."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Optim",
+        "Optim",
+        "Economy Flex",
+        "Flex"
+      ],
+      "from": [
+        "AMM",
+        "CAI",
+        "BEY"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.tarom.ro/rezerva/familii-de-tarife",
+      "quote": "Zboruri din/spre Amman, Cairo, Beirut: ECONOMY OPTIM / FLEX – Bagaj de cală: 2 x 23 kg max."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Promo Light",
+        "Promo Light",
+        "Economy Light",
+        "Light"
+      ],
+      "from": [
+        "IST",
+        "SAW"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "AMM",
+        "CAI",
+        "BEY"
+      ],
+      "pieces": 0,
+      "source": "https://www.tarom.ro/en/baggage/bagaje-de-cala",
+      "quote": "The LIGHT fare does not include checked baggage in the price of the ticket."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Promo",
+        "Promo"
+      ],
+      "from": [
+        "IST",
+        "SAW"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "AMM",
+        "CAI",
+        "BEY"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.tarom.ro/rezerva/familii-de-tarife",
+      "quote": "Zboruri din/spre Istanbul: ECONOMY PROMO – Bagaj de cală: 1 x 23 kg max."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Saver",
+        "Saver",
+        "Economy Optim",
+        "Optim",
+        "Economy Flex",
+        "Flex"
+      ],
+      "from": [
+        "IST",
+        "SAW"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "AMM",
+        "CAI",
+        "BEY"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.tarom.ro/rezerva/familii-de-tarife",
+      "quote": "Zboruri din/spre Istanbul: ECONOMY SAVER / OPTIM / FLEX – Bagaj de cală: 2 x 23 kg max."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Semiflex",
+        "Semiflex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.tarom.ro/rezerva/familii-de-tarife",
+      "quote": "BUSINESS SEMIFLEX – Bagaj de cală: 1 x 32 kg max."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Fullyflex",
+        "Fullyflex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.tarom.ro/rezerva/familii-de-tarife",
+      "quote": "BUSINESS FULLYFLEX – Bagaj de cală: 2 x 32 kg max."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 8,
+      "totalIncludesPersonal": true,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "此為波音客機尺寸。ATR 72 客機限 35×30×20 公分。",
+      "source": "https://www.tarom.ro/en/baggage/bagaje-de-mana",
+      "quote": "8 Kg (18lb) total. Includes cabin baggage and a personal item. Boeing Aircraft 55 x 40 x 20 cm. Maximum 115cm"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 8,
+      "totalIncludesPersonal": true,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "此為波音客機尺寸。ATR 72 客機限 35×30×20 公分。",
+      "source": "https://www.tarom.ro/en/baggage/bagaje-de-mana",
+      "quote": "8 Kg (18lb) total. Includes cabin baggage and a personal item. Boeing Aircraft 55 x 40 x 20 cm. Maximum 115cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "ATR 72 手提與託運限制",
+      "text": "ATR 72 螺旋槳客機的手提行李限 35×30×20 公分，三邊合計 85 公分，比波音客機小。每人最多託運 3 件，波音 737 為 10 件。",
+      "source": "https://www.tarom.ro/en/baggage/bagaje-de-mana",
+      "quote": "ATR 72 Aircraft Dimensions: 35 x 30 x 20 cm (length x width x height). Maximum 85cm / 33.46in."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度與嬰兒車",
+      "text": "不占位嬰兒可託運 1 件 10 公斤、三邊合計 115 公分以內的行李，另可免費託運 1 台折疊式嬰兒車。",
+      "pieces": 1,
+      "kg": 10,
+      "maxLinearCm": 115,
+      "source": "https://www.tarom.ro/en/baggage/bagaje-de-cala",
+      "quote": "1 piece (max 10kg, max 115cm) + one collapsible stroller (valid for both classes)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購與超件費",
+      "text": "標準件為 23 公斤、158 公分以內。加購第 1 件若在起飛前 48 小時完成付款可享優惠價，第 2 件起費用較高。第 1 區為羅馬尼亞國內，第 2 區為歐洲與中東，第 3 區為其他地區。",
+      "fee": "第 1/2/3 區首件 60/75/145 歐元，提前 48 小時 40/55/105 歐元，再加件 85/95/160 歐元",
+      "source": "https://www.tarom.ro/en/baggage/excedent-de-bagaje",
+      "quote": "1st additional standard piece in Economy Cabin 60 | 75 | 145; confirmed payment up to 48 hours before 40 | 55 | 105; Any other 85 | 95 | 160"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "單件超過 23 公斤、未達 32 公斤加收超重費，23 至 24 公斤之間的零頭不計。超過 32 公斤只能走貨運。同行旅客的件數可合併，重量不能合併。",
+      "kg": 32,
+      "fee": "第 1/2/3 區每件 50/100/200 歐元",
+      "source": "https://www.tarom.ro/en/baggage/excedent-de-bagaje",
+      "quote": "PLUS Overweight over 23kg – up to 32kg 50 | 100 | 200; Over 32kg cargo"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李費",
+      "text": "三邊合計超過 158 公分加收超大費，並須取得 TAROM 同意。超過 203 公分只能走貨運。超件、超重與超大費會累計收取。",
+      "maxLinearCm": 203,
+      "fee": "第 1/2/3 區每件 50/100/200 歐元",
+      "source": "https://www.tarom.ro/en/baggage/excedent-de-bagaje",
+      "quote": "PLUS Oversized (sum of 3 dimensions) over > 158cm 50 | 100 | 200; Over 203cm cargo"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滑雪、高爾夫與釣魚用具",
+      "text": "23 公斤、210 公分以內的滑雪、高爾夫或釣魚用具不計入免費額度，須另外付費。ATR 客機上超過 180 公分的器材須先取得同意。滑雪用具在官方促銷期間可免費，須在起飛前 48 小時開立憑證。",
+      "kg": 23,
+      "maxLinearCm": 210,
+      "fee": "第 1/2/3 區 30/40/90 歐元",
+      "source": "https://www.tarom.ro/en/baggage/bagaje-speciale",
+      "quote": "GOLF/FISHING Equipment up to 23kg and a maximum size of 210cm: Zone 1: 30 EUR Zone 2: 40 EUR Zone 3: 90 EUR"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車與其他運動器材",
+      "text": "自行車須妥善包裝，不接受電動自行車，ATR 客機須先取得同意。23 公斤內但超過 158 公分的器材，以及 32 公斤內的衝浪板、潛水或風帆器材，都要另外付費，後者不能上 ATR 客機。23 公斤、158 公分以內的器材視為一般託運行李。",
+      "fee": "第 1/2/3 區：自行車 50/100/200、23 公斤內超長器材 80/90/150、32 公斤內器材 100/200/400 歐元",
+      "source": "https://www.tarom.ro/en/baggage/bagaje-speciale",
+      "quote": "Bicycle (ELECTRIC BICYCLES ARE NOT ACCEPTED) Zone 1: 50 EUR Zone 2: 100 EUR Zone 3: 200 EUR"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源與備用電池只能隨身攜帶。100 瓦時以內每人最多 2 顆，報到時須申報。100 至 160 瓦時須事先核准，最多 2 顆。超過 160 瓦時禁止攜帶。",
+      "source": "https://www.tarom.ro/informatii-pasageri/bagaje/bunuri-interzise-si-restrictionate/bunuri-restrictionate",
+      "quote": "Sunt permise maximum 2 baterii Li-ion per pasager (cu o capacitate de până la 100 Wh); Bateriile cu o capacitate mai mare de 160 Wh sunt interzise la transport"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "天合聯盟會員加額",
+      "text": "天合聯盟 Elite Plus 與 Elite 會員可多託運 1 件，經濟艙 23 公斤，商務艙 32 公斤。",
+      "pieces": 1,
+      "source": "https://www.tarom.ro/en/baggage/bagaje-de-cala",
+      "quote": "Frequent Flyer SkyTeam members (Elite Plus/Elite) Business: + 1 standard piece (max 32kg) Economy: + 1 standard piece (max 23kg)"
+    },
+    {
+      "category": "worker",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "海員票價",
+      "text": "使用海員專用票價的旅客，經濟艙可託運 2 件 23 公斤，商務艙可託運 2 件 32 公斤。",
+      "pieces": 2,
+      "source": "https://www.tarom.ro/en/baggage/bagaje-de-cala",
+      "quote": "Sailors (dedicated rates) Business: max 2 standard pieces (max 32kg each) Economy: max 2 standard pieces (max 23kg each)"
+    },
+    {
+      "category": "student",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "學生與青年票價",
+      "text": "學生票價的第 1 件加購託運行李有優惠，須透過 TAROM 票務櫃檯或客服購買並出示證明。12 至 26 歲青年票價與 65 歲以上長者票價含 1 件託運行李。",
+      "source": "https://www.tarom.ro/tarife-studentesti",
+      "quote": "preț special pentru primul bagaj suplimentar de cală"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物不計入免費額度。連籠 8 公斤以內可進客艙，75 公斤以內可放貨艙。協助犬與行動不便旅客同行時免費。",
+      "fee": "客艙第 1/2/3 區 50/90/150 歐元，貨艙 60/110/220 歐元",
+      "source": "https://www.tarom.ro/en/baggage/bagaje-speciale",
+      "quote": "Animals weighing less than 8 kg, including cage and carried in passenger cabin Zone 1: 50 EUR Zone 2: 90 EUR Zone 3: 150 EUR"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與行動輔具",
+      "text": "行動不便旅客的輪椅與行動輔具免費運送。可拆式電池須在報到前拆下，做好絕緣後隨身攜帶，單顆上限 300 瓦時，雙電池裝置每顆上限 160 瓦時。",
+      "source": "https://www.tarom.ro/en/baggage/bagaje-speciale",
+      "quote": "Wheelchairs/ Mobility aids All Zones: Free"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "獵槍與彈藥",
+      "text": "運動或狩獵用槍枝與彈藥不計入免費額度，槍箱與彈藥箱合計為 1 件收費一次，並須遵守目的地與轉機國法規。",
+      "fee": "第 1/2/3 區 50/100/200 歐元，國內線接 TAROM 國際線時國內段免費",
+      "source": "https://www.tarom.ro/en/baggage/bagaje-speciale",
+      "quote": "Weapons (for hunting or sport) and ammunition Zone 1: 50 EUR Zone 2: 100 EUR Zone 3: 200 EUR"
+    }
+  ],
+  "gaps": [
+    "官網行李頁沒有樂器規定。",
+    "英文託運頁的總則寫商務艙最多 2 件，票種表寫 Business Semiflex 只有 1 件 32 公斤，採用票種表。",
+    "特殊行李頁把滑雪與高爾夫用具限為 210 公分，超件費頁卻寫一般行李超過 203 公分只能走貨運，兩者適用品項不同。",
+    "官網國內線票種表沒有商務艙，因此國內線商務艙託運額度留空。"
+  ]
+}

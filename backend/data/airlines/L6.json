@@ -1,0 +1,167 @@
+{
+  "iata": "L6",
+  "name": "茅利塔尼亞航空",
+  "nameEn": "Mauritania Airlines",
+  "country": "MR",
+  "website": "https://www.mauritaniaairlines.mr",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.mauritaniaairlines.mr/index.php/franchises-bagages",
+    "https://www.mauritaniaairlines.mr/",
+    "https://www.mauritaniaairlines.mr/index.php/vols/reseau-de-la-compagnie",
+    "https://www.mauritaniaairlines.mr/index.php/promotions/nos-meilleures-offres",
+    "https://www.mauritaniaairlines.mr/index.php/informations-utiles",
+    "https://www.alternativeairlines.com/mauritania-airlines-international"
+  ],
+  "notes": "適用茅利塔尼亞航空自營航班。國際線自 2017 年 11 月 1 日起採計件制，國內線採計重制，官網只分艙等，未列票種差異。官網沒有手提行李規定，手提資料取自訂票平台 Alternative Airlines（第三方資料），請向航空公司確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://www.mauritaniaairlines.mr/index.php/franchises-bagages",
+      "quote": "une franchise de 3 bagages, chacun de 23 kg, pour les passagers voyageant en cabine Affaires et 2 bagages, chacun de 23 Kg, pour les passagers voyageant en cabine Economie"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 3,
+      "kgEach": 23,
+      "source": "https://www.mauritaniaairlines.mr/index.php/franchises-bagages",
+      "quote": "une franchise de 3 bagages, chacun de 23 kg, pour les passagers voyageant en cabine Affaires et 2 bagages, chacun de 23 Kg, pour les passagers voyageant en cabine Economie"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MR"
+      ],
+      "to": [
+        "MR"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://www.mauritaniaairlines.mr/index.php/franchises-bagages",
+      "quote": "Pour les vols domestiques, une franchise de 30 Kg pour les passagers qui voyagent en cabine Affaires et 20 kg pour les passagers qui voyagent en cabine Economie."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MR"
+      ],
+      "to": [
+        "MR"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "source": "https://www.mauritaniaairlines.mr/index.php/franchises-bagages",
+      "quote": "Pour les vols domestiques, une franchise de 30 Kg pour les passagers qui voyagent en cabine Affaires et 20 kg pour les passagers qui voyagent en cabine Economie."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        53,
+        35,
+        20
+      ],
+      "notes": "第三方資料，官網未公布。",
+      "source": "https://www.alternativeairlines.com/mauritania-airlines-international",
+      "quote": "Passengers will be permitted one piece of cabin baggage at a maximum weight of 7kg / 15lbs and overall dimensions of 53 x 35 x 20cm"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        53,
+        35,
+        20
+      ],
+      "notes": "第三方資料，官網未公布。",
+      "source": "https://www.alternativeairlines.com/mauritania-airlines-international",
+      "quote": "Passengers will be permitted one piece of cabin baggage at a maximum weight of 7kg / 15lbs and overall dimensions of 53 x 35 x 20cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "託運行李超過免費額度須另外付費，費用依航線而定，官網未公布金額。",
+      "source": "https://www.mauritaniaairlines.mr/index.php/franchises-bagages",
+      "quote": "Pour l'enregistrement des bagages supplémentaire, des frais seront appliqués en fonction de votre itinéraire."
+    }
+  ],
+  "gaps": [
+    "官網未公布手提行李規則。第三方平台把手提與託運的標題寫反，數字未能與官方核對。",
+    "官網未公布嬰兒額度、單件與尺寸上限、超重、超大、運動器材、樂器、寵物與行動電源規則。",
+    "官網的危險物品與安全措施頁面（法、英文）目前只有標題，沒有內容。",
+    "會員計畫 TASSOUFRA 入口網站封鎖自動存取，未能確認會員是否有行李加額。"
+  ]
+}

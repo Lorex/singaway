@@ -1,0 +1,323 @@
+{
+  "iata": "HV",
+  "name": "泛航航空",
+  "nameEn": "Transavia",
+  "country": "NL",
+  "website": "https://www.transavia.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+    "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+    "https://partner.transavia.com/en-EU/conditions/conditions-of-carriage/",
+    "https://partner.transavia.com/nl-NL/voorwaarden/vervoersvoorwaarden/",
+    "https://partner.transavia.com/nl-NL/partner-worden/algemene-voorwaarden-groepsreis/"
+  ],
+  "notes": "單一經濟艙廉航。運送契約（2026 年 10 月版）的票價條件適用所有 Transavia 航班，包含荷蘭 HV 與法國 TO 班號，未按航線區分額度。託運採總重制，Plus 為 20 公斤、Max 為 30 公斤，可分裝數件，單件上限 32 公斤。隨身包與手提行李合計 10 公斤。團體訂位的報價只含 1 件座位下隨身包。契約未列加購與超重費用。部分航線的託運總重上限可能不同，須查官網。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Smart",
+        "Plus",
+        "Max"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Smart"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "Voor alle ruimbagage geldt een toeslag."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "maxCm": [
+        70,
+        60,
+        30
+      ],
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "Inbegrepen in het Plus tarief is: ... 20 kg ruimbagage"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Max"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "maxCm": [
+        70,
+        60,
+        30
+      ],
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "Inbegrepen in het Max tarief is: ... 30 kg ruimbagage"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 10,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "1 stuk handbagage van max. 40 x 30 x 20 cm inclusief handgrepen en wieltjes ... Het totale gewicht mag niet meer zijn dan 10 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart",
+        "Max"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 10,
+      "totalIncludesPersonal": true,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "1 cabinebage van max. 55 x 40 x 25 cm ... Het totale gewicht van de cabinebagage en handbagage mag niet meer zijn dan 10 kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒座位與汽車安全座椅",
+      "text": "未滿 2 歲嬰兒可坐在成人腿上，不必另買機票；要單獨占位須買一般成人票價，並自備核准的汽車安全座椅。運送契約沒有寫嬰兒的託運額度與嬰兒車規定，請訂票前向航空公司確認。",
+      "source": "https://partner.transavia.com/eu/-/media/Files/Terms_and_conditions_2026/General_Conditions_Transavia_EN_102026.pdf",
+      "quote": "in order to allocate a seat to a baby it is necessary to purchase a separate ticket for the baby ... It is required to bring an approved car seat."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提行李",
+      "text": "Basic 與 Plus 票只含座位下的隨身包。要帶 55×40×25 公分的手提行李須加購，每人限 1 件，數量依機型而定，售完為止。不符規定或多出的隨身行李會按件收費，並改放貨艙。",
+      "families": [
+        "Basic",
+        "Plus"
+      ],
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "Een passagier heeft de mogelijkheid om (bij voldoende ruimte) 1 stuk cabinebagage bij te boeken."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "託運行李須在訂票時選擇件數與總重。每人最多 5 件，合計 50 公斤，特殊行李另計。部分航線的總重上限可能不同。",
+      "pieces": 5,
+      "kg": 50,
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "Per passagier is maximaal 5 stuks ruimbagage toegestaan (max. 70 x 60 x 30 cm) en het maximum toegestane gewicht aan ruimbagage ... per passagier is 50 kilo."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李單件上限",
+      "text": "每件託運行李不得超過 32 公斤。總重超過購買額度時，機場會另外收費。",
+      "kg": 32,
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "Het maximaal toegestane gewicht per bagagestuk is 32 kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸上限",
+      "text": "每件託運行李上限為 70×60×30 公分，超過時可能另外收費。",
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "maximaal 5 stuks ruimbagage toegestaan (max. 70 x 60 x 30 cm)"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "腳踏車、衝浪板、高爾夫球具、滑雪板、潛水裝備等不論尺寸都算特殊行李，須另外預訂並可能收費，不能用一般託運額度抵用。",
+      "source": "https://partner.transavia.com/nl-NL/voorwaarden/vervoersvoorwaarden/",
+      "quote": "Sportmaterialen (golftassen, duikuitrusting, surfplanken, kitesurfuitrusting, deltavliegers, ski's, etc.) wordt altijd beschouwd als speciale bagage, ongeacht de afmetingen."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "團體訂位的高爾夫與滑雪器材",
+      "text": "團體訂位可加購高爾夫球袋或冬季運動器材，每套上限 15 公斤。高爾夫球袋含球桿與 1 雙球鞋；滑雪組含 1 對雪板、雪靴、雪杖與安全帽。數量有限，須先登記。",
+      "kg": 15,
+      "source": "https://partner.transavia.com/nl-NL/partner-worden/algemene-voorwaarden-groepsreis/",
+      "quote": "Je mag één golftas inclusief clubs en één paar schoenen meenemen per passagier, met een maximaal gewicht van 15kg."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器原則上放貨艙。含保護套不超過 117×38×25 公分且 10 公斤以內的樂器，在客艙有空間時可帶上機，但每人仍只能帶 1 件隨身行李。也可加購一個座位，物品上限 110×55×44 公分、20 公斤；大提琴另有規定。",
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "Alleen muziekinstrumenten die niet groter zijn dan 25 x 117 x 38 cm (inclusief beschermhoes) en een gewicht hebben van maximaal 10 kg kunnen in de cabine worden vervoerd"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "行動電源、手機與電子菸不可放頭頂置物櫃，要放在座位下的隨身包、椅背袋或帶在身上。機上不可用行動電源替裝置充電，也不可替行動電源充電。",
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "Het is verboden voor passagiers om mobiele telefoons, powerbanks en e-sigaretten in de bagagevakken boven de stoelen op te bergen."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子菸",
+      "text": "電子菸不可託運，只能帶進客艙，並須防止誤啟動，全程關機，不可使用或充電。吸氣自動啟動的裝置禁止上機。",
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "Elektronische e-sigaretten met automatische trekfunctie zijn verboden aan boord van Transavia-vliegtuigen."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "輪椅尺寸上限為 113×121×85 公分，另有重量限制。需要輪椅協助或攜帶製氧機時，建議在起飛前至少 48 小時告知，並在起飛前至少 2.5 小時報到。電動輪椅與代步車須先聯絡客服確認條件。",
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "De grootte van uw rolstoel mogen de maximaal toegestane afmetingen van 113 x 121 x 85 cm niet overschrijden."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "只收滿 3 個月的貓狗，須事先取得同意，並備妥寵物護照與晶片。客艙寵物連同提袋上限 8 公斤；多數短鼻犬貓只能進客艙。部分航線不收寵物。導盲犬等工作犬免費。",
+      "kg": 8,
+      "source": "https://partner.transavia.com/nl/-/media/Files/Terms_and_conditions_2026/Algemene_Vervoersvoorwaarden_Transavia_NL_102026.pdf",
+      "quote": "het gewicht van het huisdier inclusief de draagtas niet meer dan 8kg mag bedragen"
+    }
+  ],
+  "gaps": [
+    "主網站 www.transavia.com 封鎖自動讀取，搜尋額度也已用完；改用官方夥伴站的運送契約與團體條款核實。",
+    "舊資料只收荷蘭往返歐洲航線；契約載明票價條件適用所有 Transavia 航班，已擴大為全航線，並補上隨身行李與特殊規則。",
+    "託運尺寸：2026 年 10 月版 PDF 為 70×60×30 公分，2026 年 3 月版荷文網頁為三邊和 165 公分，採較新的 PDF。",
+    "加購、超重、超大、運動器材與寵物的費用只公布在主網站，未能取得。",
+    "契約指部分航線的託運總重上限不同，但未列出航線。",
+    "行動電源的容量與數量上限，契約未寫明。",
+    "契約未寫嬰兒的託運額度，也未寫嬰兒車是否免費，嬰兒規則只收座位與安全座椅。",
+    "電子菸：契約託運條款允許可用開關完全停用的自動啟動裝置，機上行為條款則禁止吸氣自動啟動的電子菸，採較嚴格的寫法。",
+    "運動器材不論尺寸都算特殊行李，這句出自 2026 年 3 月版荷文網頁；10 月版 PDF 仍把這類器材列為特殊行李，但沒有「不論尺寸」的文字。"
+  ]
+}

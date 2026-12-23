@@ -1,0 +1,221 @@
+{
+  "iata": "7V",
+  "name": "Federal Air",
+  "nameEn": "Federal Airlines (FedAir)",
+  "country": "ZA",
+  "website": "https://fedair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://fedair.com/app/uploads/2026/04/2026-Agent-Manual-V8-30.04.2026_c.pdf",
+    "https://fedair.com/fly-with-us/baggage/",
+    "https://fedair.com/fly-with-us/dangerous-goods/",
+    "https://booking.fedair.com/about-us/baggage",
+    "https://fedair.com/fly-with-us/frequently-asked-questions/",
+    "https://fedair.com/about-us/our-aircraft/",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=7V"
+  ],
+  "notes": "南非狩獵區接駁航空，以約翰尼斯堡與克魯格（MQP）往返各保護區跑道為主。額度取自官網行李頁與 2026 年旅行社手冊第 8 版（2026-04-30 生效），適用所有接駁航班，包機另議。票種分標準票與 X-Class；X-Class 是可帶大型硬殼箱的加價票種，並非不同客艙，每班限 4 位。多數航班使用小型機，行李須軟質並受載重平衡限制。經由 Federal Air 代訂的 fastjet 或 Airlink 航段，行李規則依實際承運航空。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "X-Class"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxCm": [
+        60,
+        40,
+        30
+      ],
+      "source": "https://fedair.com/app/uploads/2026/04/2026-Agent-Manual-V8-30.04.2026_c.pdf",
+      "quote": "1x Checked bag: up to 20 kg … Hard shell bag max size 40cm W x 30cm H x 60cm L"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "X-Class"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://fedair.com/app/uploads/2026/04/2026-Agent-Manual-V8-30.04.2026_c.pdf",
+      "quote": "X-Class passengers are permitted one large hard-shell checked bag with a maximum weight of 32kg (70lbs). The total external dimensions of the bag may not exceed 158cm"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "source": "https://fedair.com/fly-with-us/baggage/",
+      "quote": "entitled to one free piece of checked luggage and one small carry on item … Maximum hand luggage is 5kg/11lbs"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "軟質行李要求",
+      "text": "行李艙空間小，標準票的託運行李最好使用四面皆軟、有一面平底的軟質袋或行李袋。只有硬殼箱的旅客可在機場貴賓室加購軟質行李袋，每個 400 南非幣。",
+      "fee": "R400／個",
+      "source": "https://fedair.com/app/uploads/2026/04/2026-Agent-Manual-V8-30.04.2026_c.pdf",
+      "quote": "Preferably soft (all-sides) luggage/duffle bags with ONE flat side. We offer soft sided bags which can be purchased at our lounge at an additional cost of R400 per bag."
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "X-Class 硬殼大箱票種",
+      "text": "需要攜帶大型硬殼箱時可購買 X-Class，可託運 1 件 32 公斤、三邊合計 158 公分（通常為 78×50×30 公分）的行李。每班 4 個名額，先訂先得，仍受載重平衡限制；由標準票升級須在起飛 72 小時前重新訂位，72 小時內須經營運部門核准。",
+      "pieces": 1,
+      "kg": 32,
+      "source": "https://fedair.com/app/uploads/2026/04/2026-Agent-Manual-V8-30.04.2026_c.pdf",
+      "quote": "Only four (4) X-Class seats are available per flight."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "託運超過 20 公斤須事先預訂。超出未滿 10 公斤收 800 南非幣，超出 10 至 20 公斤收 1,500 南非幣，超出 20 公斤以上則安排貨物座位，收 2,000 南非幣，最多 40 公斤。能否載運仍受飛機載重平衡限制，不保證接受。",
+      "fee": "R800／R1,500／R2,000",
+      "source": "https://fedair.com/app/uploads/2026/04/2026-Agent-Manual-V8-30.04.2026_c.pdf",
+      "quote": "For less than 10kg extra luggage, there will be an R800 surcharge … between 10kg and 20kg of extra baggage the surcharge is R1500, for more than 20kg we would allocate a freight seat for R2,000 (up to max of 40kg)"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "標準票尺寸與重量上限",
+      "text": "標準票託運行李每件不得超過 60×40×30 公分。超過限制的行李無法裝載，也不能放在腿上帶進客艙。攝影與拍片器材的重量也計入 20 公斤額度。",
+      "source": "https://fedair.com/fly-with-us/baggage/",
+      "quote": "maximum luggage size per piece is 40cm (16 inches) wide x 30cm (12 inches) high x 60cm (24 inches) long … Oversized luggage CANNOT be carried on your lap."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "免費行李寄放",
+      "text": "訂購來回行程的旅客，可在約翰尼斯堡（JNB）與克魯格姆普馬蘭加（MQP）機場的 Federal Air 設施免費寄放無法帶上飛機的行李。寄放的行李由旅客自行負責。",
+      "source": "https://fedair.com/fly-with-us/baggage/",
+      "quote": "We do provide a COMPLIMENTARY LUGGAGE STORING FACILITY at Johannesburg and Kruger (provided guests are booked on a return basis)."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "未滿 2 歲的嬰兒可託運 1 件最多 10 公斤的行李。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://fedair.com/app/uploads/2026/04/2026-Agent-Manual-V8-30.04.2026_c.pdf",
+      "quote": "Infants are permitted to travel with 1 bag of maximum 10kgs of checked in luggage allowance."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具與輪椅",
+      "text": "行動輔具原則上免費載運，須事先預訂告知；額外器材總重超過 15 公斤時可能收費，上限 2,000 南非幣。手動輪椅可載運，但部分機型的貨艙放不下摺疊輪椅，訂位時請先確認尺寸。",
+      "fee": "超過 15 公斤時最高 R2,000",
+      "source": "https://fedair.com/app/uploads/2026/04/2026-Agent-Manual-V8-30.04.2026_c.pdf",
+      "quote": "we will endeavour to accommodate and carry mobility aids free of charges, however should the total weight of the extra equipment exceed 15kg, extra charges may become necessary, limited to a maximum of R2,000"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "禁止攜帶槍械與危險物品",
+      "text": "禁止攜帶槍械、彈藥、煙火、易燃液體與固體、壓縮氣體（含潛水氣瓶）、腐蝕性物質及溼式電池。",
+      "source": "https://fedair.com/fly-with-us/dangerous-goods/",
+      "quote": "Firearms and explosives, handguns, automatic weapons, munitions, ammunitions including blank cartridges … Corrosives such as mercury, acids, alkalis and wet-cell batteries"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "骨灰攜帶",
+      "text": "不接受遺體運送。骨灰可放在手提行李內攜帶，須以合適容器妥善包裝，並附死亡證明與火化證明影本。",
+      "source": "https://fedair.com/app/uploads/2026/04/2026-Agent-Manual-V8-30.04.2026_c.pdf",
+      "quote": "the carriage of ashes is permitted provided a copy of the death certificate and the cremations certificate accompanies them"
+    }
+  ],
+  "gaps": [
+    "官網未公布手提行李尺寸上限，也未說明手提之外是否可另帶個人物品。",
+    "官網與手冊未說明行動電源、鋰電池、運動器材、樂器、嬰兒車與寵物的規則。",
+    "舊版訂位網站的行李頁寫超出 10 公斤以上一律收 2,000 南非幣並增加 40 公斤額度，與 2026 年手冊的分級收費不同，採用手冊。",
+    "官網運送條款頁標示修訂中，無完整條款可查。"
+  ]
+}

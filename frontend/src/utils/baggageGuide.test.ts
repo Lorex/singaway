@@ -62,7 +62,7 @@ it('does not substitute a total weight or conflicting limit for an individual ba
   assert.equal(eligibleGuide(guide, { ...ticket, marketedAs: ['CX 123'] }), undefined);
 });
 
-it('shows a verified minimum only for a complete fare family set and defers to explicit seller terms', () => {
+it('shows the range of a cabin only for a complete fare family set and defers to explicit seller terms', () => {
   const verifiedFamilies = ['特惠', '基本', '標準', '靈活'];
   const ci = {
     ...guide,
@@ -82,16 +82,54 @@ it('shows a verified minimum only for a complete fare family set and defers to e
     const data = checkedAllowance(terms, g, { ...quote, optionTitle });
     return compactBaggage('含 1 件隨身行李', baggageText(data.checked, quote.currency), g).hold;
   };
-  assert.equal(lookup(), '至少 1 × 23 kg');
+  assert.equal(lookup(), '1–2 × 23 kg');
   assert.equal(lookup([], '標準'), '2 × 23 kg');
   assert.equal(lookup(['1st checked bag free']), '1 × 23 kg');
   assert.equal(lookup(['No free checked bags']), '無');
   assert.equal(lookup(['1st checked bag: 100']), '另購');
   assert.equal(lookup([], undefined, { ...ci, rules: ci.rules.slice(1) }), 'N/A');
-  assert.equal(
-    lookup([], undefined, { ...ci, rules: ci.rules.map((r, i) => (i ? r : { ...r, pieces: 0 })) }),
-    '無',
-  );
+  const zero = ci.rules.map((r, i) => (i ? r : { ...r, pieces: 0, kgEach: null! }));
+  assert.equal(lookup([], undefined, { ...ci, rules: zero }), '無');
+});
+
+it('answers by cabin alone for uniform, pooled, booking-class and mixed allowances', () => {
+  const hold = (rules: BaggageGuide['rules'], optionTitle?: string) => {
+    const g = { ...guide, rules, verifiedFamilies: rules.map((r) => r.family) };
+    const terms = fareTerms(ticket);
+    return compactBaggage('', checkedAllowance(terms, g, { ...ticket, optionTitle }).checked, g).hold;
+  };
+  const rule = (family: string, pieces: number | null, kgEach: number | null, totalKg: number | null) => ({
+    family,
+    pieces,
+    kgEach,
+    totalKg,
+  });
+  assert.equal(hold([rule('A', 2, 23, null), rule('B', 2, 23, null)]), '2 × 23 kg');
+  assert.equal(hold([rule('A', null, null, 20), rule('B', null, null, 30)]), '20–30 kg');
+  assert.equal(hold([rule('A', 0, null, null), rule('B', null, null, 20)]), '無');
+  assert.equal(hold([rule('A', 0, null, null), rule('B', 0, null, null)]), '無');
+  assert.equal(hold([rule('A', 1, 23, null), rule('B', 2, 32, null)]), '1–2 件');
+  assert.equal(hold([rule('A', 1, 23, null), rule('B', null, null, 30)]), 'N/A');
+  const classes = [
+    { ...rule('Y', 2, 23, null), rbd: true },
+    { ...rule('V', 1, 23, null), rbd: true },
+  ];
+  // "Y" is a booking class here, so a seller's fare called Y must not select it.
+  assert.equal(hold(classes, 'Y'), '1–2 × 23 kg');
+});
+
+it('selects cabin baggage by fare name and otherwise keeps only the shared limits', () => {
+  const g: BaggageGuide = {
+    ...guide,
+    carryPieces: undefined,
+    carryRules: [
+      { family: 'Basic', carryPieces: 0, personalPieces: 1 },
+      { family: 'Plus', carryPieces: 1, carryKgEach: 10, personalPieces: 1 },
+    ],
+  };
+  assert.equal(eligibleGuide(g, { ...ticket, optionTitle: 'Economy Basic' })?.carryPieces, 0);
+  assert.equal(eligibleGuide(g, { ...ticket, optionTitle: 'Plus' })?.carryKgEach, 10);
+  assert.equal(eligibleGuide(g, { ...ticket, optionTitle: 'Other' })?.carryPieces, undefined);
 });
 
 it('states no checked bag when the lowest fare has none, and names the fares that include one', () => {
@@ -127,4 +165,9 @@ it('states no checked bag when the lowest fare has none, and names the fares tha
   assert.equal(compactBaggage('', lookup({ ...uo, rules: [] })).hold, 'N/A');
   const promo = { ...uo, rules: uo.rules.slice(0, 1) };
   assert.equal(faresWithBags(lookup(promo), promo), '其他票種請核對票面');
+  // With one name for each fare known, its translations are left out.
+  const named = { ...uo, verifiedFamilies: ['Ultra Lite', 'Essential', 'Max'] };
+  assert.equal(faresWithBags(unknown, named), 'Essential含 1 × 20 kg，Max含 1 × 32 kg');
+  const classes = { ...uo, rules: [uo.rules[0], { ...rule('RBD Y/B', 1, 23), rbd: true }] };
+  assert.equal(faresWithBags(lookup(classes), classes), '訂位艙等 Y/B含 1 × 23 kg');
 });

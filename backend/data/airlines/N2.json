@@ -1,0 +1,251 @@
+{
+ "iata": "N2",
+ "name": "Aero Contractors 航空",
+ "nameEn": "Aero Contractors",
+ "country": "NG",
+ "website": "https://flyaero.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flyaero.com/guide/",
+  "https://flyaero.com/carriage/",
+  "https://flyaero.com/",
+  "https://flyaero.com/destination/",
+  "https://www.alternativeairlines.com/aero-contractors",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=N2"
+ ],
+ "notes": "IATA 代碼查詢確認代碼為 N2。官網目前只列奈及利亞國內航點，因此額度只列國內線。官網只說有免費額度，沒有公布成人的託運與手提數字；這裡的成人額度全部是第三方資料（訂票平台 Alternative Airlines，該頁部分內容寫於 2022 年），出發前請以機票標示為準。嬰兒、寵物與禁限物品規則來自官網。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://www.alternativeairlines.com/aero-contractors",
+   "quote": "Aero Contractors passengers are allowed to take 30kg in Business class and 20kg in Economy class."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://www.alternativeairlines.com/aero-contractors",
+   "quote": "Aero Contractors passengers are allowed to take 30kg in Business class and 20kg in Economy class."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    45,
+    33,
+    20
+   ],
+   "source": "https://www.alternativeairlines.com/aero-contractors",
+   "quote": "one piece of hand luggage that doesn't exceed more than 6kg and 45cm x 33cm x 20cm baggage dimensions"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    45,
+    33,
+    20
+   ],
+   "source": "https://www.alternativeairlines.com/aero-contractors",
+   "quote": "one piece of hand luggage that doesn't exceed more than 6kg and 45cm x 33cm x 20cm baggage dimensions"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李、推車與汽車座椅",
+   "text": "嬰兒有 10 公斤託運額度，另可免費託運 1 件可完全折疊的嬰兒車或嬰兒汽車座椅。",
+   "kg": 10,
+   "source": "https://flyaero.com/guide/",
+   "quote": "Infants receive a 10kg checked baggage allowance. One fully collapsible stroller or infant car seat can be checked in free of charge."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李須付費",
+   "text": "行李超過免費額度須付費，費率須向航空公司詢問，官網沒有公布金額。",
+   "source": "https://flyaero.com/carriage/",
+   "quote": "You will be required to pay a charge for carriage of Baggage in excess of the free Baggage allowance. These rates are available from us upon request."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與特殊協助",
+   "text": "需要輪椅或報到、登機協助的旅客，須在訂位時提出或事先通知航空公司。",
+   "source": "https://flyaero.com/",
+   "quote": "Prior booking or notification is required to arrange support such as wheelchairs and help during check-in, boarding, and departure."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物只能放貨艙",
+   "text": "寵物須裝在符合 IATA 規定的籠子或報到時認可的容器內，由貨艙運送。只有特殊情況且同班旅客都不反對時，才可能帶進客艙。",
+   "source": "https://flyaero.com/carriage/",
+   "quote": "We do not carry animals in the cabin of our aircraft on any of our flights. We however transport pets when properly secured in an IATA approved Kennel"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "武器與獵獲物不得放入行李",
+   "text": "槍械、彈藥、魚類與狩獵戰利品都不得放入行李。古董槍械可否託運由航空公司決定，不得帶進客艙。",
+   "source": "https://flyaero.com/carriage/",
+   "quote": "You must not include in your Baggage … firearms or ammunition; Fish, game or hunting trophies."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尖銳物品不得帶進客艙",
+   "text": "刀、剪刀、刀片、針筒等尖銳物品不能帶進客艙，是否接受託運由航空公司決定。",
+   "source": "https://flyaero.com/carriage/",
+   "quote": "may be accepted as Checked Baggage, at our discretion, but will not be permitted in the cabin of the aircraft"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貴重物品與電子產品不得託運",
+   "text": "現金、珠寶、鑰匙、相機、電腦、個人電子裝置、藥品與旅行證件不得放在託運行李中。",
+   "source": "https://flyaero.com/carriage/",
+   "quote": "You must not include in Checked Baggage money, jewellery, precious metals, keys cameras, computers, personal electronic devices"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提液體限制",
+   "text": "手提液體每件不得超過 100 毫升，並應裝在透明可重複密封的袋子內。",
+   "source": "https://flyaero.com/guide/",
+   "quote": "Liquids must not exceed 100ml and should fit in a transparent resealable bag."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "易腐物品包裝",
+   "text": "攜帶易腐物品須使用堅固的硬殼容器，並在報到時告知；包裝不合規定者不予載運。",
+   "source": "https://flyaero.com/guide/",
+   "quote": "Improperly packaged items will not be accepted."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李放不下須改託運",
+   "text": "手提行李須能放入前方座椅下或客艙置物櫃；放不下、過重或有安全疑慮時，必須改為託運。官網沒有公布尺寸與重量數字。",
+   "source": "https://flyaero.com/carriage/",
+   "quote": "If your Baggage cannot be stored in this manner, or is of excessive weight, or is considered unsafe for any reason, it must be carried as Checked Baggage."
+  }
+ ],
+ "gaps": [
+  "官網沒有公布成人託運與手提額度；官方訂位系統（book-flyaero.crane.aero）以安全機制封鎖查詢，未能核對。成人額度為第三方資料。",
+  "票種名稱及各票種額度是否相同，沒有官方資料可以確認。",
+  "超額行李費率、單件重量與尺寸上限、運動器材、樂器與行動電源，官網都沒有公布，條款僅表示可向航空公司詢問。",
+  "官網沒有說明目前是否販售商務艙，商務艙的額度與艙等資訊只有第三方資料。2022 年的第三方頁面提到迦納阿克拉航線停飛，官網目前沒有列出國際航點。"
+ ]
+}

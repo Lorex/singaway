@@ -1,0 +1,195 @@
+{
+  "iata": "3J",
+  "name": "朱巴航空",
+  "nameEn": "Jubba Airways",
+  "country": "KE",
+  "website": "https://www.jubbaairways.com",
+  "status": "active",
+  "sources": [
+    "https://booking.jubbaairways.com/assets/cms/i18nMessages.json",
+    "https://booking.jubbaairways.com/assets/cms/airlineData.json",
+    "https://booking.jubbaairways.com/assets/cms/configSettings.json",
+    "https://www.jubbaairways.com/info-restriction.html",
+    "https://www.jubbaairways.com/info-excess-baggage.html",
+    "https://www.jubbaairways.com/info-travel-tips.html",
+    "https://www.jubbaairways.com/info-facilities.html",
+    "https://www.jubbaairways.com/info-travel-classes.html",
+    "https://www.jubbaairways.com/schedules.html",
+    "https://www.jubbaairways.com/about.html",
+    "https://en.wikipedia.org/wiki/Jubba_Airways"
+  ],
+  "notes": "代碼 3J 由官方訂位系統確認。官網的超額行李頁只有假文，沒有行李規則；額度取自官方訂位系統的票種說明。訂位系統只販售經濟艙，三種票種 STANDARD ECONOMY、PREMIUM ECONOMY、PREMIUM ECONOMY FLEX 都含託運 30 公斤與手提 7 公斤。PREMIUM ECONOMY 是經濟艙票種，不是豪華經濟艙。限制物品表參照美國聯邦航空總署的清單。總部在奈洛比，2015 年與 Daallo Airlines 合組控股公司，兩家仍以各自品牌與代碼營運。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "source": "https://booking.jubbaairways.com/assets/cms/i18nMessages.json",
+      "quote": "30KG Checked Bag"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 7,
+      "source": "https://booking.jubbaairways.com/assets/cms/i18nMessages.json",
+      "quote": "7KG Carry On"
+    }
+  ],
+  "special": [
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "行動電源、充電手機殼與備用鋰電池只能放手提行李，不可託運。",
+      "source": "https://www.jubbaairways.com/info-restriction.html",
+      "quote": "Batteries, lithium: Power Banks, cell phone battery charging cases, rechargeable and non-rechargeable lithium batteries … Checked Bag: not acceptable; Carry On: acceptable"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子菸",
+      "text": "電子菸與霧化器只能放手提行李，不可託運。",
+      "source": "https://www.jubbaairways.com/info-restriction.html",
+      "quote": "Electronic cigarettes, vaping devices … Checked Bag: not acceptable; Carry On: acceptable"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輪椅與代步車",
+      "text": "電動輪椅與代步車須託運，不可帶進客艙，乾電池、濕式電池與裝有鋰電池的一般機型都適用。可折疊、鋰電池可拆的機型，拆下的電池要放手提行李。",
+      "source": "https://www.jubbaairways.com/info-restriction.html",
+      "quote": "Wheelchairs and mobility devices with lithium ion batteries, normal design, battery installed … Checked Bag: acceptable; Carry On: not acceptable"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "攜帶式製氧機與氧氣瓶",
+      "text": "攜帶式製氧機（POC）可以手提或託運。壓縮或液態氧氣瓶，包括醫療用氧氣，手提與託運都不可攜帶。",
+      "source": "https://www.jubbaairways.com/info-restriction.html",
+      "quote": "Portable oxygen concentrators (POCs) … acceptable; Oxygen (compressed or liquid) Medical oxygen, recreational oxygen … not acceptable"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "潛水氣瓶與露營爐具",
+      "text": "加壓的潛水氣瓶手提與託運都不可攜帶。露營爐與燃料瓶須完全清除燃料，才可以手提或託運。官網沒有公布其他運動器材的規定。",
+      "source": "https://www.jubbaairways.com/info-restriction.html",
+      "quote": "Air tanks, pressurized (include scuba and scba) … not acceptable; Camping stoves and fuel bottles completely purged of fuel … acceptable"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "完全禁止的危險物品",
+      "text": "煙火、信號彈、易燃液體與燃料、易燃油漆、防熊噴霧、壓縮氧氣瓶、加壓潛水氣瓶與隨處可擦的火柴，手提與託運都不可攜帶。",
+      "source": "https://www.jubbaairways.com/info-restriction.html",
+      "quote": "Fireworks … Signal flares and road flares … Flammable fuels and liquids … Checked Bag: not acceptable; Carry On: not acceptable"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "酒類",
+      "text": "未開封的零售包裝酒類，酒精濃度超過 24% 到 70% 可以手提或託運，超過 70% 一律不可攜帶。",
+      "source": "https://www.jubbaairways.com/info-restriction.html",
+      "quote": "In unopened retail packaging, containing more than 24% but not more than 70% alcohol by volume (up to 140 proof)"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "貴重物品不要託運",
+      "text": "必要藥品、貴重物品、旅行證件、鑰匙與現金請隨身攜帶，不要放進託運行李。",
+      "source": "https://www.jubbaairways.com/info-travel-tips.html",
+      "quote": "Do not place the following items in your checked luggage: Required medication, Valuables, Travel documents, Keys, Currency"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機行李直掛",
+      "text": "搭乘 Jubba Airways 轉機的旅客，託運行李會直接轉到下一段航班，不必重新託運。",
+      "source": "https://www.jubbaairways.com/info-facilities.html",
+      "quote": "ensuring that checked baggage is transferred to the connecting flight without passengers having to re-check their luggage"
+    }
+  ],
+  "gaps": [
+    "官網超額行李頁（info-excess-baggage.html）是假文，沒有超重、超件費率，也沒有單件重量或尺寸上限。",
+    "訂位系統只寫 30KG Checked Bag 與 7KG Carry On，沒有說明件數，因此按總重計，未填件數與尺寸。",
+    "訂位系統另有 PREMIUM BUSINESS 票種代碼，官網也提到商務艙，但開放販售的艙等只有經濟艙，查不到商務艙額度。",
+    "第三方說法互相矛盾：Expedia 列經濟艙託運 20 公斤，seatmaps.com 列託運 23 公斤、手提 10 公斤，皆與官方訂位系統不符，未採用。",
+    "查不到嬰兒額度、運動器材的額度與費用、樂器與寵物規定。",
+    "總部依官網填 KE（奈洛比），部分資料來源列為索馬利亞的航空公司。",
+    "官網限制物品表對無人機、電動滑板車與內建鋰電池的行李箱只寫 See Details，沒有列出內容。"
+  ],
+  "checkedOn": "2026-12-23"
+}

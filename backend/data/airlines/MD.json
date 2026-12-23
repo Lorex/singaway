@@ -1,0 +1,45 @@
+{
+ "iata": "MD",
+ "name": "馬達加斯加航空",
+ "nameEn": "Air Madagascar",
+ "country": "MG",
+ "website": "https://airmadagascar.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "special": [],
+ "checked": [],
+ "sources": [
+  "https://www.kayak.com/Madagascar-Airlines.MD.airline.html",
+  "https://www.alternativeairlines.com/air-madagascar",
+  "https://www.alternativeairlines.com/tsaradia",
+  "https://fr.wikipedia.org/wiki/Madagascar_Airlines",
+  "https://en.wikipedia.org/wiki/Madagascar_Airlines"
+ ],
+ "notes": "2021 至 2026 年間名為 Madagascar Airlines，2026 年 10 月 31 日起改回 Air Madagascar，代碼仍是 MD。目前以 ATR 72 飛國內線為主，另有聖瑪麗島往留尼旺的班次，長程線自 2023 年 11 月停飛。官網有瀏覽器驗證，未能取得官方行李頁。這裡只有經濟艙手提尺寸，屬第三方資料。託運額度只找到改組前的舊資料，因此留空，請以機票或官網為準。",
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "maxLinearCm": 115,
+   "notes": "第三方資料，非官網。45 英吋即三邊總和 115 公分，另兩個訂票平台頁面也寫 115 公分。件數與重量上限未能確認。",
+   "source": "https://www.kayak.com/Madagascar-Airlines.MD.airline.html",
+   "quote": "On board Air Madagascar flights, cabin baggage should not exceed 45in."
+  }
+ ],
+ "gaps": [
+  "官網 airmadagascar.com 回應 403 驗證頁，核對時重試仍無法讀取，舊網址 madagascarairlines.com 與 tsaradia.com 都轉到同一頁。搜尋工具額度已用完，無法改查官網摘要。",
+  "託運額度未收錄。Alternative Airlines 的 Air Madagascar 頁仍列出已停飛的長程線與 A340，國內線一處寫 20 公斤、另一處寫 2 件 23 公斤，自相矛盾。",
+  "Alternative Airlines 的 Tsaradia 頁寫 Légèreté 不含託運，Liberté、Découverte、Coup de cœur 與 Rosé 含 1 件 20 公斤，Privilège 含 1 件 30 公斤。Tsaradia 已於 2023 年併入，無法確認這些票種是否仍適用，因此未收錄。",
+  "手提重量說法不一：Alternative Airlines 的 Air Madagascar 頁寫國內線經濟艙 8 公斤，Tsaradia 頁寫 Loisirs 5 公斤、Privilège 10 公斤。",
+  "目前的票種與艙等、嬰兒、超重、超大、超件費、運動器材、樂器與行動電源規則都沒有查到官方資料。"
+ ]
+}

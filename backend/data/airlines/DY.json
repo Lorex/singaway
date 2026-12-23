@@ -1,0 +1,388 @@
+{
+ "iata": "DY",
+ "name": "挪威航空",
+ "nameEn": "Norwegian Air Shuttle",
+ "country": "NO",
+ "website": "https://www.norwegian.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.norwegian.com/en/travel-info/baggage/checked-baggage/",
+  "https://www.norwegian.com/us/travel-info/baggage/checked-baggage/",
+  "https://www.norwegian.com/us/travel-info/baggage/hand-baggage/",
+  "https://www.norwegian.com/en/booking/helpful-booking-info/ticket-types/",
+  "https://media.uk.norwegian.com/pressreleases/norwegian-implements-new-hand-baggage-policy-2964112",
+  "https://www.norwegian.com/en/travel-info/travelling-with-children/baggage/",
+  "https://www.norwegian.com/en/booking/helpful-booking-info/optional-service-charges/",
+  "https://www.norwegian.com/en/travel-info/baggage/sports-equipment/",
+  "https://www.norwegian.com/en/travel-info/baggage/musical-instruments/",
+  "https://www.norwegian.com/us/travel-info/baggage/batteries-on-board/",
+  "https://www.norwegian.com/en/travel-info/baggage/travelling-with-pets/",
+  "https://www.norwegian.com/us/travel-info/interline/"
+ ],
+ "notes": "適用挪威航空自營航班，全機只有經濟艙。官網以票種區分額度，沒有另列國內線規則，故國內與國際線同列。norwegian.com 對自動讀取顯示驗證頁，除新聞稿外，內容依搜尋引擎對官網頁面的摘要整理，部分 quote 是摘要轉述。費用以歐元頁為準，其他市場的金額不同。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "LowFare",
+    "LowFare+",
+    "Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "LowFare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.norwegian.com/en/travel-info/baggage/checked-baggage/",
+   "quote": "LowFare: No bags included, LowFare+: 1 x 23 kg, Flex: 2 x 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "LowFare+"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    250,
+    112,
+    79
+   ],
+   "maxLinearCm": 300,
+   "source": "https://www.norwegian.com/en/travel-info/baggage/checked-baggage/",
+   "quote": "LowFare: No bags included, LowFare+: 1 x 23 kg, Flex: 2 x 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    250,
+    112,
+    79
+   ],
+   "maxLinearCm": 300,
+   "source": "https://www.norwegian.com/en/travel-info/baggage/checked-baggage/",
+   "quote": "LowFare: No bags included, LowFare+: 1 x 23 kg, Flex: 2 x 23 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "LowFare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalKg": 10,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://media.uk.norwegian.com/pressreleases/norwegian-implements-new-hand-baggage-policy-2964112",
+   "quote": "Passengers with LowFare tickets can now only bring one underseat bag. … The maximum weight of the underseat bag is 10 kilos."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "LowFare+"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://media.uk.norwegian.com/pressreleases/norwegian-implements-new-hand-baggage-policy-2964112",
+   "quote": "LowFare+ ticket can bring one overhead cabin bag … in addition to the underseat bag. The maximum combined weight is 10 kilos."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 15,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://media.uk.norwegian.com/pressreleases/norwegian-implements-new-hand-baggage-policy-2964112",
+   "quote": "can bring one overhead cabin bag … in addition to the underseat bag. The maximum combined weight is 15 kilos."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲的嬰兒票含 5 公斤託運行李，可併入大人的行李或另裝一件。嬰兒票沒有手提行李額度，但可帶適量的嬰兒食品與配方奶上機。",
+   "kg": 5,
+   "source": "https://www.norwegian.com/en/travel-info/travelling-with-children/baggage/",
+   "quote": "Infants under 2 get 5 kg of checked baggage included"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與安全座椅",
+   "text": "每位孩童可免費託運 1 台嬰兒車和 1 張兒童安全座椅，所有票種都適用。",
+   "source": "https://www.norwegian.com/en/travel-info/travelling-with-children/baggage/",
+   "quote": "1 stroller and 1 child car seat included in all ticket types"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "各票種都可加購託運行李，線上最晚在起飛前 4 小時辦理，在機場購買的價格另計。價格依航線與購買管道而定，第二件起較貴，實際金額以訂票或 My Travels 顯示為準。",
+   "fee": "線上第一件：國內線 17.90–21.90 EUR，國際線 20.90–45.90 EUR",
+   "source": "https://www.norwegian.com/en/booking/helpful-booking-info/optional-service-charges/",
+   "quote": "17.90 - 21.90 EUR domestic and 20.90 - 45.90 EUR international"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "LowFare 加購登機箱",
+   "text": "LowFare 只含一件座位下小包，登機箱要另外加購。加購後，小包與登機箱合計上限為 10 公斤。",
+   "kg": 10,
+   "source": "https://www.norwegian.com/us/travel-info/baggage/hand-baggage/",
+   "quote": "total weight of underseat bag and overhead cabin bag 10 kg; max 55 x 40 x 23 cm"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "單件超過 23 公斤要按公斤付超重費。每件不得超過 32 公斤或低於 2 公斤，每人託運總重不得超過 74 公斤。",
+   "kg": 32,
+   "fee": "每公斤每航段 15 EUR",
+   "source": "https://www.norwegian.com/en/travel-info/baggage/checked-baggage/",
+   "quote": "Each bag must not be heavier than 32 kg or lighter than 2 kg. Your total amount of checked bags cannot weigh more than 74 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "託運物品三邊合計不得超過 300 公分，最大尺寸為 250×79×112 公分。",
+   "source": "https://www.norwegian.com/en/travel-info/baggage/sports-equipment/",
+   "quote": "total measurement of 300 cm (length + height + width - 250 x 79 x 112 cm)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "滑雪板、高爾夫球具、自行車等運動器材須另外付費，按件、按單程計算。超過 23 公斤時加收超重費，單件不得超過 32 公斤。",
+   "fee": "線上 40–45 EUR，機場 50–65 EUR",
+   "source": "https://www.norwegian.com/en/travel-info/baggage/sports-equipment/",
+   "quote": "40-45 EUR (online) 50-65 EUR (airport)"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器帶進客艙",
+   "text": "90×35×20 公分以內的樂器可算在手提額度內帶上機。更大的樂器要加購座位，上限為 140×46×30 公分，須在起飛前至少 48 小時向客服中心訂位。",
+   "source": "https://www.norwegian.com/en/travel-info/baggage/musical-instruments/",
+   "quote": "The booking must be made through our Contact Centre at least 48 hours before departure"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運樂器",
+   "text": "小於 90×75×55 公分的樂器可算在託運額度內。更大的樂器不必預訂，到機場付費託運即可，但低音提琴除外。超過 23 公斤要按公斤加收費用。",
+   "fee": "大型樂器每件單程 50–65 EUR",
+   "source": "https://www.norwegian.com/en/travel-info/baggage/musical-instruments/",
+   "quote": "A musical instrument charge of 50-65 EUR per item applies on all flights, each way"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池只能手提，每人最多 2 個行動電源，須放在前方座椅下或椅背袋，機上不得使用。100 Wh 以下的備用電池每人最多 20 個，超過 100 至 160 Wh 最多 2 個，超過 160 Wh 禁止攜帶。",
+   "source": "https://www.norwegian.com/us/travel-info/baggage/batteries-on-board/",
+   "quote": "Each passenger is permitted a maximum of two power banks. … power banks cannot be used on board."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "小型貓狗可帶進客艙，寵物加提籠合計不得超過 8 公斤，提籠上限為 43×31×20 公分。須另外付費，每班航班名額有限。",
+   "kg": 8,
+   "fee": "每隻單程線上 55–75 EUR，機場 60–85 EUR",
+   "source": "https://www.norwegian.com/en/travel-info/baggage/travelling-with-pets/",
+   "quote": "The container and pet(s) must not exceed 8 kg in total gross weight."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物放貨艙",
+   "text": "貨艙寵物籠上限為 125×81×86 公分，沒有重量上限。只有部分航線提供，主要是申根與歐盟境內（愛爾蘭、冰島除外）；往返斯瓦巴只收狗。",
+   "source": "https://www.norwegian.com/en/travel-info/baggage/travelling-with-pets/",
+   "quote": "Maximum crate size is 125 x 81 x 86 cm (L x W x H)"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "DXB",
+    "DWC"
+   ],
+   "title": "杜拜航線手提限重較低",
+   "text": "往返杜拜的航班因機上重量限制，手提行李上限降為 8 公斤。",
+   "kg": 8,
+   "source": "https://www.norwegian.com/us/travel-info/baggage/hand-baggage/",
+   "quote": "Dubai flights: The limit drops to 8 kg because of weight restrictions on board these flights"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "與合作航空聯程",
+   "text": "行程由其他航空公司的航班開始時，適用該航空公司的行李規則。由挪威航空開始時，Flex 為 2 件託運；由 Widerøe 開始時，常見為 1 件 23 公斤，視機票而定。",
+   "source": "https://www.norwegian.com/us/travel-info/interline/",
+   "quote": "if your journey begins with Norwegian, our rule of 2 checked bags applies"
+  }
+ ],
+ "gaps": [
+  "norwegian.com 與 agent.norwegian.com 回傳機器人驗證頁，未繞過。除 2020 年新聞稿有開啟全文外，其餘取自搜尋引擎對官網頁面的摘要。",
+  "官網沒有單獨說明國內線額度，本檔依全航網通用的票種表套用。",
+  "座位下小包尺寸在舊頁有 40×30×15 公分的寫法，採現行手提行李頁的 40×30×20 公分。",
+  "杜拜航線 8 公斤是否同時適用 Flex，摘要未寫明，故只列為特殊規則，沒有改動手提主規則。",
+  "運動器材與樂器的重量門檻，英國舊頁寫 20 公斤，現行頁寫 23 公斤，採現行頁。",
+  "貨艙寵物費用在歐元頁與客艙費用相同，疑似誤植，未填入。",
+  "查不到輔具與醫療器材、Norwegian Reward 會員加額的規則。",
+  "舊資料只限挪威往返 11 國，本檔依官網票種表擴為全航網並補上國內線。",
+  "超過 100 至 160 Wh 的電池是否須事先同意，官網兩頁說法不一：電池頁只寫最多 2 個，限制物品頁寫須取得同意。",
+  "加購費的歐元頁在搜尋結果中標示約一年前更新，金額可能已調整。"
+ ]
+}

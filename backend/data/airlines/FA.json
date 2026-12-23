@@ -1,0 +1,379 @@
+{
+ "iata": "FA",
+ "name": "飛薩菲爾航空",
+ "nameEn": "FlySafair",
+ "country": "ZA",
+ "website": "https://www.flysafair.co.za",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flysafair.co.za/fares",
+  "https://www.flysafair.co.za/travel-tools/extras/luggage-policy",
+  "https://www.flysafair.co.za/travel-tools/travel-management-information/flysafair-on-the-gds",
+  "https://flysafair.zendesk.com/hc/en-us/articles/209442405-Fares-Lite-Standard-Business-Class",
+  "https://flysafair.zendesk.com/hc/en-us/articles/203205531-Luggage",
+  "https://flysafair.zendesk.com/hc/en-us/articles/203205571-Add-on-services",
+  "https://flysafair.zendesk.com/hc/en-us/articles/25712893681052-Lithium-Batteries-and-Power-Banks",
+  "https://flysafair.zendesk.com/hc/en-us/articles/29531907280540-Updates-to-FlySafair-Service-Fees-and-Ancillary-Pricing",
+  "https://flysafair.zendesk.com/hc/en-us/articles/203138482-Sports-equipment"
+ ],
+ "notes": "票種表未區分國內線與區域國際線，兩者採同一額度。機上是單一艙等；官網稱 Business（Business Class）的票是經濟艙座位加空中間位，因此經濟艙與商務艙都列出同一額度。Value 與 Flexi 是旅行社訂位系統專用票種。費用採 2026 年 8 月 19 日起的新價。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Standard",
+    "Business",
+    "Value",
+    "Flexi"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Lite Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flysafair.co.za/fares",
+   "quote": "Lite: Checked Luggage R185 per 20kg bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Standard Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://www.flysafair.co.za/fares",
+   "quote": "The Standard Fare comes complete with 20kgs of checked-in luggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Business",
+    "Business Class",
+    "Premium"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://www.flysafair.co.za/fares",
+   "quote": "the Business Fare includes two checked bags of up to 23kg, and any other special equipment like musical instruments or sporting goods"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Value Fares",
+    "Flexi",
+    "Flexi Fares"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "notes": "旅行社訂位系統票種，官網未寫件數上限，依一般規定以 1 件計",
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://www.flysafair.co.za/travel-tools/travel-management-information/flysafair-on-the-gds",
+   "quote": "Value Fares ... The fares all include 23kg of checked luggage. Flexi Fares ... include 23kg of luggage"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business",
+    "Business Class",
+    "Premium"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://flysafair.zendesk.com/hc/en-us/articles/209442405-Fares-Lite-Standard-Business-Class",
+   "quote": "Business Class: 23kg bag included; Extra checked luggage 23kg bag included"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "source": "https://www.flysafair.co.za/travel-tools/extras/luggage-policy",
+   "quote": "Your carry-on bag should not weigh more than 7kg ... 56cm x 36cm x 23cm. In addition, you may also bring one personal item ... should not exceed 40cm x 15cm x 20cm",
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    15,
+    20
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "source": "https://www.flysafair.co.za/travel-tools/extras/luggage-policy",
+   "quote": "Your carry-on bag should not weigh more than 7kg ... 56cm x 36cm x 23cm. In addition, you may also bring one personal item ... should not exceed 40cm x 15cm x 20cm",
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    15,
+    20
+   ]
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "Lite 票首件 20 公斤行李線上 185 蘭特、機場 375 蘭特。已有託運行李的旅客可再加購 1 件 20 公斤，線上與機場都是 250 蘭特。",
+   "pieces": 1,
+   "kg": 20,
+   "fee": "ZAR 185（線上）／375（機場）；第 2 件 250",
+   "source": "https://www.flysafair.co.za/travel-tools/extras/luggage-policy",
+   "quote": "A single 20kg checked-in bag will cost you R185 when purchased online ... at the airport for R375 per bag"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "加購與 Standard 票的託運行李每件上限 20 公斤，超過時在機場每件收 250 蘭特固定費用；Business 票每件上限為 23 公斤。單件超過 32 公斤須改走貨運，運費自付，不保證同班機。",
+   "kg": 32,
+   "fee": "ZAR 250／件",
+   "source": "https://www.flysafair.co.za/travel-tools/extras/luggage-policy",
+   "quote": "Bags that are over 20kgs will be charged a fixed heavy luggage fee of R250 per piece at the airport ... Any bag over 32kg will have to be transported as cargo."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尺寸與外形限制",
+   "text": "一般託運行李上限 90 x 75 x 43 公分。報到櫃檯不收圓形、沒有平面或帶長背帶的行李，須先在機場包膜，費用約 90 蘭特。",
+   "fee": "包膜約 ZAR 90",
+   "source": "https://www.flysafair.co.za/travel-tools/extras/luggage-policy",
+   "quote": "Round or irregular-shaped bags will not be allowed at check-in counters; and Bags with longs straps will not be allowed at check-in counters."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提超重或超大",
+   "text": "手提超過 7 公斤或尺寸過大時須改託運，官網行李頁列每件 375 蘭特。",
+   "fee": "ZAR 375／件",
+   "source": "https://www.flysafair.co.za/travel-tools/extras/luggage-policy",
+   "quote": "any carry-on bag weighing above 7kg will be charged an extra R375 at the airport"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "腳踏車、高爾夫、滑雪、潛水裝備等每件每航段 285 蘭特，上限 32 公斤、250 x 80 x 75 公分，超過 32 公斤只能走貨運。衝浪板最長 2.5 公尺。Business 票含 1 件。腳踏車須拆裝入箱，並在起飛前 90 分鐘完成報到。",
+   "kg": 32,
+   "fee": "ZAR 285／件／航段",
+   "source": "https://www.flysafair.co.za/travel-tools/extras/luggage-policy",
+   "quote": "Sports equipment will be charged at R285.00 per item per person per flight and is limited to 32kg ... 250 x 80 x 75 cm"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "放得進手提量測框的樂器可當手提。吉他等中型樂器須在報到時付費，再於登機門交給地勤放入貨艙。大提琴、擴大機等大型樂器要買運動器材額度。建議用硬殼箱，航空公司不負損壞責任。",
+   "fee": "ZAR 285（特殊器材）",
+   "source": "https://flysafair.zendesk.com/hc/en-us/articles/207790605-Travelling-with-Musical-Instruments",
+   "quote": "If your instrument fits inside the hand luggage sizing cage at the check-in counter, you may take it into the cabin as hand luggage"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與兒童用品",
+   "text": "3 歲以下兒童可免費攜帶嬰兒車與汽車安全座椅，可用到機門邊再收入貨艙。嬰兒票沒有正式手提額度，但家長可帶一個大小適中的尿布包。旅行嬰兒床算託運行李。",
+   "source": "https://flysafair.zendesk.com/hc/en-us/articles/203596851-Travelling-with-Infants",
+   "quote": "children under the age of 3 years are welcome to bring along a pram and/or car seat which we will gladly take along free of charge"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "旅客自己的輪椅或輔具免費託運，須在 48 小時前申請，電動輔具為 72 小時前。電動輔具上限 136 公斤、寬 114、高 86 公分。拆下的鋰電池須帶進客艙，單顆不超過 300 Wh，兩顆則每顆不超過 160 Wh。",
+   "source": "https://flysafair.zendesk.com/hc/en-us/articles/206158899-Special-Passenger-Assistance",
+   "quote": "A passenger's own wheelchair or mobility aid will be carried free of charge and stowed in the aircraft hold"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池只能手提。行動電源每人最多 2 個，每個不超過 100 Wh，機上不得充電，起降與滑行時不得使用。備用鋰電池最多 18 顆；100 至 160 Wh 最多 2 顆，且須事先取得同意。",
+   "pieces": 2,
+   "source": "https://flysafair.zendesk.com/hc/en-us/articles/25712893681052-Lithium-Batteries-and-Power-Banks",
+   "quote": "Lithium-ion power banks must not exceed 100Wh per power bank ... A maximum of two power banks per passenger is permitted."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "獵槍與彈藥",
+   "text": "只有 Standard 或 Business（舊稱 Premium）票可加購，限指定南非國內線，布隆泉、胡德斯普魯特與蘭塞里亞機場不提供。須在 72 小時前於官網預訂，只收運動或狩獵用步槍與霰彈槍，彈藥連彈殼上限 5 公斤。",
+   "fee": "ZAR 1,265",
+   "source": "https://flysafair.zendesk.com/hc/en-us/articles/360018746019-Carriage-of-Firearms",
+   "quote": "This service must be booked at least 72 hours prior to travel ... only available when booking a Standard or Premium fare",
+   "scope": "domestic"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客機不收寵物，貓狗可另外委託合作貨運商 BidAir Cargo PetLounge 運送。服務犬經 48 小時前核准後可免費同行。",
+   "source": "https://flysafair.zendesk.com/hc/en-us/articles/203230211-Travelling-with-pets",
+   "quote": "this service is only available for cats and dogs. We do not transport any other animals."
+  }
+ ],
+ "gaps": [
+  "Business 件數：文字寫 2 件 23 公斤，比較表分列「託運」與「額外託運」各含 1 件 23 公斤，合計一致，採 2 件。",
+  "旅行社訂位頁的 Value／Flexi 23 公斤與官網 Standard 20 公斤不同；該頁列的起價偏舊，現行是否仍販售無法確認。",
+  "機場加購首件：附加服務表仍寫 350 蘭特，調價公告與行李頁為 375 蘭特，採後者。手提超重收費也有 250 與 375 兩種說法。",
+  "手提厚度多數頁面為 23 公分，說明中心一處寫 25 公分，採 23 公分。運送條款全文未能取得。",
+  "舊資料限南非國內線且缺 Business 票，已補上並擴及區域國際線；官網未另列國際線額度。",
+  "說明中心文章直接開啟時被驗證頁擋下，內容以同日取得的官方說明中心公開資料核對；票種表、行李頁與旅行社頁已重新開啟確認。"
+ ]
+}

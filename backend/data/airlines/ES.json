@@ -1,0 +1,454 @@
+{
+  "iata": "ES",
+  "name": "埃斯特拉航空",
+  "nameEn": "Estelar Latinoamérica",
+  "country": "VE",
+  "website": "https://www.flyestelar.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-de-equipaje",
+    "https://www.flyestelar.com/guia-del-viajero/tarifas/tarifas-nacionales",
+    "https://www.flyestelar.com/guia-del-viajero/tarifas/tarifas-internacionales",
+    "https://www.flyestelar.com/guia-del-viajero/articulos/priority",
+    "https://www.flyestelar.com/guia-del-viajero/articulos/mascotas",
+    "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-especiales",
+    "https://www.flyestelar.com/guia-del-viajero/articulos/faq"
+  ],
+  "notes": "適用委內瑞拉國內線與委內瑞拉—馬德里航線。官網票價頁以票價代碼區分額度，同名「Económica」會有不同件數，所以本檔依代碼分列。馬德里線的 Estelar Priority（Y）含優先報到與登機，官網沒有說明是獨立客艙，因此歸在經濟艙。官網另列巴拿馬的寵物與兒童服務費，但訂位選單沒有巴拿馬，也沒有公布該線行李額度。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD K/O/S/G/H/B/M/N",
+        "Promoción",
+        "RBD R"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD X",
+        "RBD N/W",
+        "RBD M/G/H/B",
+        "Promo",
+        "Estelar Priority"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "families": [
+        "RBD K/O/S/G/H/B/M/N"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "rbd": true,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "maxLinearCm": 158,
+      "source": "https://www.flyestelar.com/guia-del-viajero/tarifas/tarifas-nacionales",
+      "quote": "Tarifa K… Equipaje: 1 PC de 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "families": [
+        "Promoción"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "maxLinearCm": 158,
+      "source": "https://www.flyestelar.com/guia-del-viajero/tarifas/tarifas-nacionales",
+      "quote": "Tarifa U, Promoción… Equipaje: 1 PC de 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "families": [
+        "RBD R"
+      ],
+      "pieces": 0,
+      "rbd": true,
+      "source": "https://www.flyestelar.com/guia-del-viajero/tarifas/tarifas-nacionales",
+      "quote": "Tarifa R, Economica… Equipaje: 1 Pieza personal de 3 Kg; Equipaje de mano: 1 PC de 8 kg",
+      "notes": "只含 1 件 3 公斤個人物品與 1 件 8 公斤手提，沒有免費託運。"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "ES"
+      ],
+      "scope": "international",
+      "families": [
+        "RBD X"
+      ],
+      "pieces": 0,
+      "rbd": true,
+      "notes": "票價條件只列 1 件 10 公斤手提，沒有託運項目，因此記為不含託運。",
+      "source": "https://www.flyestelar.com/guia-del-viajero/tarifas/tarifas-internacionales",
+      "quote": "Tarifa X, Economica… Equipaje de mano: 1 PC 10 Kg de mano"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "ES"
+      ],
+      "scope": "international",
+      "families": [
+        "RBD N/W"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "rbd": true,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "maxLinearCm": 158,
+      "source": "https://www.flyestelar.com/guia-del-viajero/tarifas/tarifas-internacionales",
+      "quote": "Tarifa N… Equipaje: 1 PCS 23 KG C/U"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "ES"
+      ],
+      "scope": "international",
+      "families": [
+        "RBD M/G/H/B"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "rbd": true,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "maxLinearCm": 158,
+      "source": "https://www.flyestelar.com/guia-del-viajero/tarifas/tarifas-internacionales",
+      "quote": "Tarifa M… Equipaje: 2 PCS 23 KG C/U"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "ES"
+      ],
+      "scope": "international",
+      "families": [
+        "Promo"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "maxLinearCm": 158,
+      "source": "https://www.flyestelar.com/guia-del-viajero/tarifas/tarifas-internacionales",
+      "quote": "Tarifa L, Promo… Equipaje: 2 PCS 23 KG C/U"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "ES"
+      ],
+      "scope": "international",
+      "families": [
+        "Estelar Priority",
+        "Priority"
+      ],
+      "pieces": 3,
+      "kgEach": 23,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "maxLinearCm": 158,
+      "source": "https://www.flyestelar.com/guia-del-viajero/tarifas/tarifas-internacionales",
+      "quote": "Tarifa Y, Estelar Priority… Equipaje: 3 PCS 23 KG C/U, Equipaje prioritario",
+      "notes": "Priority 說明頁曾公告 12 月 12 日至 2026 年 1 月 16 日限 2 件；旺季出發前請再確認。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "families": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-de-equipaje",
+      "quote": "En vuelos Nacionales: 1 equipaje de mano de hasta 8Kg. … 40 cm de largo + 55 cm de alto + 20 cm de ancho = 115 centímetros lineales."
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "ES"
+      ],
+      "scope": "international",
+      "families": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-de-equipaje",
+      "quote": "Madrid: 1 equipaje de mano de hasta 10Kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "title": "國內線加購行李",
+      "text": "國內線可加購託運行李，每件 23 公斤以內收 20 美元，能否載運依飛機載重與平衡而定。",
+      "fee": "USD 20／件",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-de-equipaje",
+      "quote": "Pieza adicional de hasta 23 Kg, USD 20"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "ES"
+      ],
+      "scope": "international",
+      "title": "馬德里航線加購行李",
+      "text": "馬德里航線可加購託運行李，每件 23 公斤以內收 120 美元或 120 歐元，能否載運依飛機載重與平衡而定。",
+      "fee": "USD 120／EUR 120／件",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-de-equipaje",
+      "quote": "Pieza adicional de hasta 23 Kg, USD 120/EUR 120"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "title": "國內線超重費",
+      "text": "國內線行李超重時，每公斤收公布基本票價的 1% 加稅，能否載運依飛機載重而定。",
+      "fee": "基本票價 1% 加稅／公斤",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-de-equipaje",
+      "quote": "1% sobre la tarifa Base publicada más impuesto, por kilo adicional"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "ES"
+      ],
+      "scope": "international",
+      "title": "馬德里航線超重費",
+      "text": "馬德里航線行李超重時，每公斤收 12 美元或 12 歐元，能否載運依飛機載重而定。",
+      "fee": "USD 12／EUR 12／公斤",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-de-equipaje",
+      "quote": "Madrid: USD 12/EUR 12, por kilo adicional"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "超重行李上限",
+      "text": "超重部分按公斤收費，官網註明最多接受 30 公斤，且能否載運依飛機載重與平衡而定。官網沒有說明 30 公斤是單件重量或超出的重量。",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-de-equipaje",
+      "quote": "El máximo de kilos permitido por equipaje adicional es de 30 kilos."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "客艙寵物",
+      "text": "只收貓狗，每位旅客 1 隻，須先在訂位中確認，不收危險犬種。含軟式提籠最重 10 公斤，提籠上限 40×30×30 公分，全程不得離籠。",
+      "kg": 10,
+      "fee": "國內線 USD 20；馬德里航線從卡拉卡斯出發 USD 100、從馬德里出發 EUR 100",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/mascotas",
+      "quote": "El peso máximo permitido es de 10kg, incluyendo el kennel blando"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "託運寵物",
+      "text": "只收貓狗，每位旅客 1 隻，須先在訂位中確認並使用硬式籠。含籠最重 30 公斤，短吻品種與危險犬種不可託運。",
+      "kg": 30,
+      "fee": "國內線 USD 40；馬德里航線從卡拉卡斯出發 USD 180、從馬德里出發 EUR 180",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/mascotas",
+      "quote": "El peso máximo permitido es de 30 kg, incluyendo en su peso el kennel."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "輪椅與醫療輔具",
+      "text": "經許可的輪椅、行動輔具與呼吸輔助設備不計入免費行李額度。電動輪椅須先斷開電池、保護電極並固定電池，請在起飛至少 24 小時前告知航空公司。",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-especiales",
+      "quote": "aparatos de asistencia respiratoria autorizados, que no formen parte de su equipaje libre permitido"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "不接受託運的物品",
+      "text": "易碎品、易腐品、現金、珠寶、銀器、有價證券、商業文件與樣品不接受託運，須放在手提行李並自行承擔風險。",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-de-equipaje",
+      "quote": "no acepta como equipaje registrado … los artículos frágiles, perecederos, el dinero, las joyas"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "武器與危險物品",
+      "text": "客艙與託運行李都不接受武器、爆裂物與危險物品。",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/faq",
+      "quote": "prohibición del transporte o porte de Armas, Explosivos, Mercancías Peligrosas"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "乾冰與運動用彈藥",
+      "text": "乾冰每人最多 2 公斤，須事先告知航空公司。運動用彈藥只能託運，且須取得航空公司許可。",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/servicios-de-equipaje",
+      "quote": "Hielo seco en cantidades que no excedan los dos (2) kilogramos por pasajero. Se debe notificar a la línea aérea."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒座椅與嬰兒行李",
+      "text": "嬰兒須由大人抱坐，機上不可使用嬰兒座椅。官網只說嬰兒適用現行行李政策，沒有公布件數與重量，請先向航空公司確認。",
+      "source": "https://www.flyestelar.com/guia-del-viajero/articulos/faq",
+      "quote": "Los infantes deben viajar sobre el regazo de los padres o tutores. Los asientos de bebés no están permitidos a bordo del avión."
+    }
+  ],
+  "gaps": [
+    "國際線行李頁寫馬德里 2 件 23 公斤，票價頁則依代碼分為 0 至 3 件；採較細的票價頁。票價代碼 X 沒有託運項目，依此記為 0 件。",
+    "Priority 說明頁寫手提 8 公斤，並註明「12 月 12 日至 2026 年 1 月 16 日」限 2 件託運；行李頁與票價頁寫手提 10 公斤、3 件託運。該限制看來是上一季的，採後者。",
+    "國內線行李頁寫一律 1 件 23 公斤，票價代碼 R 只含 3 公斤個人物品與 8 公斤手提，採票價頁。其他票價能否另帶個人物品，官網沒有說明。",
+    "嬰兒只寫「適用現行嬰兒行李政策」，沒有額度；嬰兒車、運動器材、樂器、行動電源與超大件收費都查不到。",
+    "超重說明的 30 公斤上限沒有說清楚是單件或超出重量；加購行李段落另寫上限 23 公斤。",
+    "巴拿馬航線沒有公布行李額度。"
+  ]
+}

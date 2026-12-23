@@ -1,0 +1,562 @@
+{
+ "iata": "BW",
+ "name": "加勒比航空",
+ "nameEn": "Caribbean Airlines",
+ "country": "TT",
+ "website": "https://www.caribbean-airlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+  "https://www.caribbean-airlines.com/#/reservations/branded-fares",
+  "https://www.caribbean-airlines.com/#/customer-service-information/charges-and-changes",
+  "https://www.caribbean-airlines.com/#/baggage/carry-on",
+  "https://www.caribbean-airlines.com/#/baggage/sporting-and-musical-items",
+  "https://www.caribbean-airlines.com/#/baggage/restricted-items",
+  "https://www.caribbean-airlines.com/#/baggage/baggage-embargo",
+  "https://www.caribbean-airlines.com/#/requests-and-special-assistance/traveling-with-live-animals"
+ ],
+ "notes": "千里達及托巴哥國籍航空。國際線依票種（Lite、Classic、Flex、Biz、Biz Flex）決定件數，2026 年 7 月 8 日起購票適用新的加購費率。千里達與托巴哥之間的國內線一律含 1 件。往返巴拿馬的期間限定包機只賣 Classic、Premium Economy 與 Biz Flex。與 Air Caraïbes 的跨大西洋共掛班號行程，免費件數相同，但加購費不同。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Biz",
+    "Biz Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Biz Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Economy Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.caribbean-airlines.com/#/reservations/branded-fares",
+   "quote": "Lite: 1 Personal Bag, 1 Carry-On (10kg/22lbs), 0 Checked bags"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.caribbean-airlines.com/#/reservations/branded-fares",
+   "quote": "Classic: 1 Checked bag (23kg/50lbs)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.caribbean-airlines.com/#/reservations/branded-fares",
+   "quote": "Flex: 2 Checked bags (23kg/50lbs)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TT"
+   ],
+   "to": [
+    "TT"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "scope": "domestic",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Each passenger occupying a seat is entitled to 1 checked bag free of charge."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TT"
+   ],
+   "to": [
+    "PA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.caribbean-airlines.com/#/reservations/branded-fares",
+   "quote": "Premium Economy: 2 Checked bags (23kg/50lbs)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Biz"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.caribbean-airlines.com/#/reservations/branded-fares",
+   "quote": "Biz: 2 Checked bags (23kg/50lbs)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Biz Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.caribbean-airlines.com/#/reservations/branded-fares",
+   "quote": "Biz Flex: 3 Checked bags (23kg/50lbs)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic"
+   ],
+   "from": [
+    "TT"
+   ],
+   "to": [
+    "PA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.caribbean-airlines.com/#/customer-service-information/charges-and-changes",
+   "quote": "Our limited charter flights to Panama offer Economy — Classic, Premium Economy | Business — Biz Flex."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Biz Flex"
+   ],
+   "from": [
+    "TT"
+   ],
+   "to": [
+    "PA"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.caribbean-airlines.com/#/customer-service-information/charges-and-changes",
+   "quote": "Our limited charter flights to Panama offer Economy — Classic, Premium Economy | Business — Biz Flex."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    35,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    15
+   ],
+   "source": "https://www.caribbean-airlines.com/#/baggage/carry-on",
+   "quote": "Max. Size L 22” x W 14” x H 9” (56cm x 35cm x 23cm); Max. Weight 10 kg/22lb"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    35,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    15
+   ],
+   "source": "https://www.caribbean-airlines.com/#/baggage/carry-on",
+   "quote": "Max. Size L 22” x W 14” x H 9” (56cm x 35cm x 23cm); Max. Weight 10 kg/22lb"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TT"
+   ],
+   "to": [
+    "PA"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    35,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    15
+   ],
+   "source": "https://www.caribbean-airlines.com/#/baggage/carry-on",
+   "quote": "Max. Size L 22” x W 14” x H 9” (56cm x 35cm x 23cm); Max. Weight 10 kg/22lb"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不占位嬰兒的手提與嬰兒用品",
+   "text": "不占位嬰兒可帶 1 件 10 公斤以內的手提行李，另可免費攜帶或託運 1 件可完全摺疊的嬰兒推車、提籃或汽車安全座椅；帶進客艙要看當班空間。",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Lap infants are allowed one (1) carry-on bag up to 10kg."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "占位嬰兒的託運額度",
+   "text": "有購買座位的嬰兒，免費託運件數與所購票種相同（Lite 不含託運），另可免費攜帶或託運 1 件可完全摺疊的嬰兒推車、提籃或汽車安全座椅。",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Infants occupying a seat... will be allowed the free checked baggage allowance of the branded fare purchased"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線加購託運費",
+   "text": "國際線加購按單程計費。起飛前 24 小時以前購買的費用依淡旺季而定：Lite 第 1 件 35／40 美元，Lite 與 Classic 第 2 件 45／50 美元。24 小時內購買每件加 5 美元。需付費的第 3、4 件每件 175 美元。旺季為 1/1–1/7、7/1–9/7、11/23–12/31。",
+   "fee": "第 1 件 USD 35–45；第 2 件 USD 45–55；第 3、4 件各 USD 175",
+   "scope": "international",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Save USD $5 per checked bag when purchased more than 24 hours before departure."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TT"
+   ],
+   "to": [
+    "TT"
+   ],
+   "title": "千里達與托巴哥國內線超額費",
+   "text": "千里達與托巴哥之間的國內線，第 2 件起及超重行李以每公斤 3 千里達元計費，在機場支付。",
+   "fee": "TTD 3.00／公斤",
+   "scope": "domestic",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Excess baggage is subject to applicable fees, payable at the airport (POS or TAB), at a rate of TTD $3.00 per kilogram."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "託運行李超過 23 公斤、未滿 32 公斤，每件加收 75 美元，並視艙位空間收運。超過 32 公斤不收，須改走貨運。超重、超大與超件費會累加。",
+   "fee": "USD 75／EUR 69／CAD 106",
+   "scope": "international",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Baggage weighing more than 70 lbs. (32 kg) will not be accepted at check-in."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費與尺寸上限",
+   "text": "三邊總和超過 157 公分、未滿 292 公分的行李，每件加收 75 美元，視空間收運；超過 292 公分不收。",
+   "fee": "USD 75／EUR 69／CAD 106",
+   "scope": "international",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Oversized Bag (More than 157 cm but less than 292 cm linear dimensions (L+W+H)) USD75 / EUR69 / CAD106"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機門加收的手提行李費",
+   "text": "超出免費手提件數的行李在登機門收運時，11 公斤以內每件 100 美元；另超過 11 公斤、未滿 23 公斤加 50 美元，三邊總和超過 114 公分再加 50 美元。跨大西洋聯程各項均為 120 美元。",
+   "fee": "USD 100；超重、超大各 USD 50",
+   "scope": "international",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Extra Gate Bag (Up to 11 kgs.) USD100 / EUR90 / CAD140; Overweight Gate Bag (More than 11 kgs but less than 23 kgs.) USD50"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電視",
+   "text": "32 吋以下、23 公斤且三邊總和 157 公分以內的電視可算入免費託運件數。超出者上限為 32 公斤、三邊總和 292 公分、長度 191 公分，並加收超重或超大費；再超過只能走貨運。須連箱量測。",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Televisions up to 32 inches (measured diagonally) not exceeding weight of 23kg / 50lb and linear dimensions (L+W+H) of 157cm / 62in may form part of your free checked baggage allowance."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "與 Air Caraïbes 跨大西洋聯程的費用",
+   "text": "含跨大西洋共掛班號航段的行程適用另一套費率：Lite 第 1、2 件與 Classic 第 2 件各 120 美元，第 3、4 件各 175 美元；超重、超大各 120 美元。聯程只在第一個出發地收費。",
+   "fee": "USD 120–175",
+   "scope": "international",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Codeshare Travel / applies to any itinerary including transatlantic/ codeshare flights"
+  },
+  {
+   "category": "route",
+   "from": [
+    "GD"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "格瑞那達往返北美的行李限制期",
+   "text": "往返格瑞那達與美國、加拿大，每年 6/1–9/30、12/1–12/31 與 1/1–1/31 不收超件、超重、超大行李與紙箱，只能走貨運。",
+   "source": "https://www.caribbean-airlines.com/#/baggage/baggage-embargo",
+   "quote": "excess baggage pieces, excess weight or boxes will not be accepted when checking in for flights to/from Grenada and North America"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "多數運動器材在 23 公斤、三邊總和 157 公分內，可算入免費託運件數，衝浪板除外。超大者視空間以超額行李收運。滑翔翼、獨木舟、風浪板與風帆板不收。",
+   "source": "https://www.caribbean-airlines.com/#/baggage/sporting-and-musical-items",
+   "quote": "with the exception of surfboards"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器在 23 公斤、三邊總和 157 公分內，可算入免費託運件數；吉他與小提琴須裝硬盒。鋼鼓只收高音鼓（tenor pan）。",
+   "source": "https://www.caribbean-airlines.com/#/baggage/sporting-and-musical-items",
+   "quote": "Steel pans (only tenor pans are permitted)"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人最多 2 個，每個不得超過 100Wh，只能手提，須個別防短路，機上不可充電，也不可用來替其他裝置充電。超過 100Wh、160Wh 以內的備用鋰電池最多 2 顆，須經航空公司同意。",
+   "source": "https://www.caribbean-airlines.com/#/baggage/restricted-items",
+   "quote": "No more than two (2) power banks may be carried per person... Power banks must not exceed 100Wh."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "電池不可拆卸的智慧行李箱不收。電池可拆卸者可手提或託運；託運時須先取出電池，由旅客帶進客艙。",
+   "source": "https://www.caribbean-airlines.com/#/baggage/restricted-items",
+   "quote": "Smart luggage with non-removable batteries is NOT permitted."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員 Classic 票種第 2 件免費",
+   "text": "Caribbean Miles 白金、金、銀級會員購買 Classic 票種，第 2 件託運免費。不適用共掛班號航班。",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Caribbean Miles members at Platinum, Gold, and Silver tier levels"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "學生 Classic 票種第 2 件免費",
+   "text": "持有效學生證的大專院校學生，在加勒比海地區內前往認可大學就讀並購買 Classic 票種時，第 2 件託運免費。不適用千里達與托巴哥國內線及共掛班號航班。",
+   "scope": "international",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Tertiary-level students travelling within the Caribbean (with valid student ID) to attend approved universities."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貓狗託運",
+   "text": "貓狗只能託運，須在訂位時且最遲 72 小時前告知。連籠上限 32 公斤，不算入免費託運額度。國際線單程 150 美元（加拿大出發 230 加元），國內線每公斤 3 千里達元。",
+   "fee": "USD 150／CAD 230；國內線 TTD 3.00／公斤",
+   "source": "https://www.caribbean-airlines.com/#/requests-and-special-assistance/traveling-with-live-animals",
+   "quote": "Pets do not count as part of the baggage allowance."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具",
+   "text": "輪椅、拐杖、助行器等輔具不計入手提額度，視客艙空間放置，否則免費託運。",
+   "source": "https://www.caribbean-airlines.com/#/baggage/checked-baggage",
+   "quote": "Mobility aids may be carried in the aircraft cabin subject to space or will be checked in as a free item."
+  }
+ ],
+ "gaps": [
+  "官網另有一頁 shopping_paths.html 寫不占位嬰兒可託運 1 件 23 公斤，現行託運頁未列此額度，採現行託運頁。",
+  "新費率生效日在同一頁內不一致：分頁標題寫 2026 年 7 月 8 日起，舊費率說明寫 7 月 1 日前購票；正文與分頁均採 7 月 8 日。",
+  "官網同一頁的混合票種規則：經濟艙多航段且票種不同時，以最長航段的額度為準。",
+  "超大行李：託運頁允許付費收運至 292 公分，運動器材與樂器頁則說除運動器材與樂器外不收超大行李。採託運頁。",
+  "千里達與托巴哥國內線的官網費用表只列 Economy Flexible，沒有商務艙的託運額度。"
+ ]
+}

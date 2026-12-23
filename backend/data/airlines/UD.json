@@ -1,0 +1,122 @@
+{
+  "iata": "UD",
+  "name": "UR Airlines",
+  "nameEn": "UR Airlines",
+  "country": "IQ",
+  "website": "https://urairlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://urairlines.com/regulations/",
+    "https://urairlines.com/ar/regulations/",
+    "https://urairlines.com/",
+    "https://www.iraqinews.com/iraq/iraqs-ur-airlines-launches-direct-baghdad-london-flights/"
+  ],
+  "notes": "官網規定頁（2026 年 5 月更新）只列一種額度：託運 25 公斤、手提 7 公斤，不分艙等、票種與航線。官網未列艙等，第三方平台稱該公司只有經濟艙，因此只寫經濟艙。部分航班可能由其他航空公司代飛，行李規則以機票所列為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 25,
+      "source": "https://urairlines.com/regulations/",
+      "quote": "Passengers are permitted a baggage allowance of 25 kg for storage in the aircraft hold."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 7,
+      "source": "https://urairlines.com/regulations/",
+      "quote": "Passengers are allowed 7 kg for in-flight baggage."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李費",
+      "text": "託運超過 25 公斤的部分按公斤收費，從巴格達或其他機場出發的費率相同。",
+      "fee": "每公斤 10 美元",
+      "source": "https://urairlines.com/regulations/",
+      "quote": "$10 per additional kilogram for flights departing from Baghdad International Airport. - $10 per additional kilogram for flights departing from other airports."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提液體限制",
+      "text": "手提行李中的液體、凝膠、膏狀物與噴霧，每瓶不得超過 100 毫升，容器超過 100 毫升時即使沒裝滿也不行。所有容器須裝入可重複密封的透明袋受檢。",
+      "source": "https://urairlines.com/regulations/",
+      "quote": "Containers larger than 100 ml are not permitted, even if partially filled."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒食品與藥品",
+      "text": "嬰兒食品與藥品不受手提液體 100 毫升限制，攜帶藥品可能須出示有效處方箋。",
+      "source": "https://urairlines.com/regulations/",
+      "quote": "Baby food and medications are exempt from these restrictions."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場輪椅服務",
+      "text": "需要機場輪椅協助的旅客須付費，在機場報到櫃檯繳交。官網未說明自備輪椅的託運規定。",
+      "fee": "35 美元",
+      "source": "https://urairlines.com/regulations/",
+      "quote": "Passengers requiring wheelchair assistance will be charged a fee of $35, payable at the airport check-in counter."
+    }
+  ],
+  "gaps": [
+    "官網英文與阿拉伯文規定頁已由第二位核對者重新開啟比對，兩個版本數字一致。",
+    "官網沒有託運件數、單件重量上限、託運與手提尺寸，也沒有嬰兒與兒童託運額度、運動器材、樂器、行動電源與超大行李規定。",
+    "官網未說明有哪些艙等。只有經濟艙的說法出自第三方平台。",
+    "搜尋摘要顯示訂票平台 Sindibad 列超重費每公斤 5 或 7 美元，與官網的 10 美元不同，已採官網。"
+  ]
+}

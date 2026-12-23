@@ -1,0 +1,911 @@
+{
+ "iata": "VA",
+ "name": "維珍澳洲航空",
+ "nameEn": "Virgin Australia",
+ "country": "AU",
+ "website": "https://www.virginaustralia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+  "https://www.virginaustralia.com/au/en/travel-info/baggage/carry-on-baggage/",
+  "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/fare-types/domestic-fares/",
+  "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/fare-types/international-fares/",
+  "https://www.virginaustralia.com/au/en/travel-info/baggage/airline-partners/",
+  "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/qatar-airways-partnership/",
+  "https://www.virginaustralia.com/au/en/travel-info/specific-travel/children/",
+  "https://www.virginaustralia.com/au/en/travel-info/baggage/oversized-fragile-items/",
+  "https://www.virginaustralia.com/au/en/travel-info/baggage/batteries/",
+  "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/pets-in-cabin/"
+ ],
+ "notes": "自營航班包括澳洲國內線，以及往返峇里島、斐濟、皇后鎮、薩摩亞與萬那杜的國際短程線。其他國際線由合作夥伴飛行，額度適用於票號 795 開頭、由維珍澳洲開立的機票：杜哈線（VA1–29）由卡達航空飛行，日本、紐西蘭其他城市、美國、加拿大與亞洲由各夥伴飛行。手提行李一律依實際飛行的航空公司規定。表列額度為非會員，會員加額另列。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Choice",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Choice",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Economy Lite"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Lite fare: Non-members & Red Velocity Frequent Flyers: No checked baggage included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Choice",
+    "Economy Choice",
+    "Flex",
+    "Economy Flex",
+    "Economy Reward"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 140,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Choice and Flex fare: Non-members & Red Velocity Frequent Flyers: 1 × 23kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 140,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Business fare: Non-members & Red Velocity Frequent Flyers: 2 × 32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Economy Lite"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "pieces": 0,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Lite fare: Non-members & Red Velocity Frequent Flyers: No checked baggage included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Choice",
+    "Economy Choice",
+    "Flex",
+    "Economy Flex",
+    "Economy Reward"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 140,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Choice and Flex fare: Non-members & Red Velocity Frequent Flyers: 1 × 23kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 140,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Business fare: Non-members & Red Velocity Frequent Flyers: 2 × 32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Choice",
+    "Economy Choice"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@MIDDLE_EAST",
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@SOUTH_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@NORTHEAST_ASIA",
+    "@CENTRAL_ASIA",
+    "@CAUCASUS"
+   ],
+   "totalKg": 25,
+   "maxLinearCm": 158,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/qatar-airways-partnership/",
+   "quote": "Economy: Choice 25kg | Economy: Flex 30kg | Business 40kg; The maximum dimensions per bag should not exceed 158cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@MIDDLE_EAST",
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@SOUTH_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@NORTHEAST_ASIA",
+    "@CENTRAL_ASIA",
+    "@CAUCASUS"
+   ],
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/qatar-airways-partnership/",
+   "quote": "Economy: Choice 25kg | Economy: Flex 30kg | Business 40kg; The maximum dimensions per bag should not exceed 158cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@MIDDLE_EAST",
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@SOUTH_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@NORTHEAST_ASIA",
+    "@CENTRAL_ASIA",
+    "@CAUCASUS"
+   ],
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/qatar-airways-partnership/",
+   "quote": "Economy: Choice 25kg | Economy: Flex 30kg | Business 40kg; The maximum dimensions per bag should not exceed 158cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Choice",
+    "Economy Choice",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/qatar-airways-partnership/",
+   "quote": "The Americas: Economy (Choice or Flex) 1 bag not exceeding 23kg; Business 2 bags not exceeding 32kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/qatar-airways-partnership/",
+   "quote": "The Americas: Economy (Choice or Flex) 1 bag not exceeding 23kg; Business 2 bags not exceeding 32kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Choice",
+    "Economy Choice",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "JP"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 140,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/airline-partners/",
+   "quote": "All Nippon Airways operated flights: Choice: 1 x 23kg; Flex: 1 x 23kg; Business: 2 x 32kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "JP"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 140,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/airline-partners/",
+   "quote": "All Nippon Airways operated flights: Choice: 1 x 23kg; Flex: 1 x 23kg; Business: 2 x 32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Choice",
+    "Economy Choice",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/airline-partners/",
+   "quote": "Air New Zealand Operated Flights: Choice: 1 x 23kg; Flex: 1 x 23kg; Business: 3 x 23kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/airline-partners/",
+   "quote": "Air New Zealand Operated Flights: Choice: 1 x 23kg; Flex: 1 x 23kg; Business: 3 x 23kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    33,
+    20
+   ],
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/carry-on-baggage/",
+   "quote": "One standard bag 8kg total weight, Maximum dimensions: L56cm x W36cm x H23cm; Plus, a personal item L45cm × W33cm × H20cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 14,
+   "maxCm": [
+    48,
+    34,
+    23
+   ],
+   "notes": "只帶 1 件標準包時，尺寸上限為 56 × 36 × 23 公分、8 公斤。",
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    33,
+    20
+   ],
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/carry-on-baggage/",
+   "quote": "Two small bags: Cannot exceed a combined weight of 14kg, with no single bag over 8kg. L48cm x W34cm x H23cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    33,
+    20
+   ],
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/carry-on-baggage/",
+   "quote": "One standard bag 8kg total weight, Maximum dimensions: L56cm x W36cm x H23cm; Plus, a personal item L45cm × W33cm × H20cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "pieces": 2,
+   "totalKg": 14,
+   "maxCm": [
+    48,
+    34,
+    23
+   ],
+   "notes": "只帶 1 件標準包時，尺寸上限為 56 × 36 × 23 公分、8 公斤。",
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    33,
+    20
+   ],
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/carry-on-baggage/",
+   "quote": "Two small bags: Cannot exceed a combined weight of 14kg, with no single bag over 8kg. L48cm x W34cm x H23cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@MIDDLE_EAST",
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@CENTRAL_ASIA",
+    "@CAUCASUS",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    50,
+    37,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/qatar-airways-partnership/",
+   "quote": "Economy (Choice or Flex) 7kg total (1 piece max.)* Max dimensions - 50cm x 37cm x 25cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@MIDDLE_EAST",
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@CENTRAL_ASIA",
+    "@CAUCASUS",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 2,
+   "totalKg": 15,
+   "maxCm": [
+    50,
+    37,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/qatar-airways-partnership/",
+   "quote": "Business 15kg total (2 pieces max.)* Max dimensions - 50cm x 37cm x 25cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@NORTHEAST_ASIA"
+   ],
+   "pieces": 1,
+   "totalKg": 7,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/fare-types/international-fares/",
+   "quote": "Asia: Carry-on baggage | Choice, Flex 7kg total (1 pieces max.) | Business 14kg total (2 pieces max.)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@NORTHEAST_ASIA"
+   ],
+   "pieces": 2,
+   "totalKg": 14,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/fare-types/international-fares/",
+   "quote": "Asia: Carry-on baggage | Choice, Flex 7kg total (1 pieces max.) | Business 14kg total (2 pieces max.)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "JP",
+    "NZ",
+    "US",
+    "CA"
+   ],
+   "pieces": 2,
+   "totalKg": 7,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/fare-types/international-fares/",
+   "quote": "Carry-on baggage | 7kg total (2 pieces max.)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "JP",
+    "NZ",
+    "CA"
+   ],
+   "pieces": 2,
+   "totalKg": 14,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/fare-types/international-fares/",
+   "quote": "Carry-on baggage | Business 14kg total (2 pieces max.)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "US"
+   ],
+   "pieces": 2,
+   "totalKg": 7,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/fare-types/international-fares/",
+   "quote": "United States of America (operated by United Airlines) Carry-on baggage | 7kg total (2 pieces max.)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與兒童免費用品",
+   "text": "抱在腿上的嬰兒可免費託運 3 件用品，例如嬰兒車、攜帶床、汽車座椅，其中 1 件可以是 23 公斤行李箱。嬰兒占位時，行李箱在 3 件用品之外另計。同行大人買 Lite 票時不含行李箱。2 至 11 歲兒童可免費託運 2 件用品。",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/specific-travel/children/",
+   "quote": "If you're travelling with an infant, you may check in a 23kg bag as part of your special item baggage allowance (except where you are flying on an Economy Lite fare)."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "抱嬰旅客的手提加額",
+   "text": "大人抱嬰兒同行可多帶 1 件小型個人物品，尺寸上限 45 × 33 × 20 公分。8 公斤以內、收合後不超過 56 × 36 × 23 公分的嬰兒車可代替手提行李帶上機，超過尺寸可在登機門免費託運。",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/specific-travel/children/",
+   "quote": "Adults travelling with an infant on their lap may bring one additional small personal item free of charge."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "title": "國內線加購託運行李",
+   "text": "每件上限 23 公斤、按航段計費。抵達機場前購買 67 至 107 澳幣，機場購買 120 至 170 澳幣。行前最多加購 2 件，更多件數須到機場詢問，不保證收運。",
+   "scope": "domestic",
+   "fee": "AUD 67–107（行前）；AUD 120–170（機場）",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Pre-purchase additional baggage: From $67 to $107; Additional baggage at the airport: From $120 to $170"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "title": "國際短程線加購託運行李",
+   "text": "只有 Lite 票可以加購，Choice、Flex 與商務艙不能加購。從澳洲出發，每件 23 公斤：訂票時線上買 87 澳幣，訂票後線上買 107 澳幣，客服購買 112 至 122 澳幣，機場 170 澳幣，機場加購不保證收運。",
+   "scope": "international",
+   "oneWay": true,
+   "fee": "AUD 87–170／件",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Guests travelling on Choice, Flex, and Business fares are not able to purchase additional checked baggage ... Online (time of flight booking): AUD 87; At the Airport: AUD 170"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@MIDDLE_EAST",
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "title": "經杜哈航線的超額行李",
+   "text": "卡達航空代飛的 VA1 至 VA29 不能預先加購，超額部分在機場計費且不保證收運。計重航線每公斤 30 至 60 美元；往返美洲每加一件 255 美元，經濟艙加一件 32 公斤為 330 美元。單件一律不得超過 32 公斤。",
+   "fee": "USD 30–60／公斤；美洲 USD 255–330／件",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/qatar-airways-partnership/",
+   "quote": "At this time, additional checked baggage cannot be purchased or added to your booking ... Extra bag weighing no more than 23kg USD 255; Extra bag weighing no more than 32kg USD 330"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU",
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "title": "單件超重費",
+   "text": "單件超過 23 公斤、32 公斤以內要在機場付超重費：國內線每件 65 澳幣；國際短程線從澳洲出發 110 澳幣，從紐西蘭出發 110 紐幣。超過 32 公斤只能走貨運。商務艙額度本身就是每件 32 公斤。",
+   "fee": "AUD 65（國內）；AUD／NZD 110（國際短程）",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Overweight baggage fee: $65 per piece; Departing Australia: AUD 110; Departing New Zealand: NZD 110"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU",
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "title": "託運行李尺寸上限 140 公分",
+   "text": "維珍澳洲自營航班的託運行李長寬高合計不得超過 140 公分，比多數航空公司的 158 公分小。大型物品如衝浪板或自行車可以收，B737 上長度上限 3 公尺，單件不得超過 32 公斤。",
+   "maxLinearCm": 140,
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Make sure your bags fit within the maximum total linear dimension: (Length + Width + Height) = 140cm (55in)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU",
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "title": "運動器材",
+   "text": "一件運動器材算一件託運行李，沒有專用免費額度，超過 23 公斤加收超重費，上限 32 公斤。自行車須裝入專用箱，機場售價 25 澳幣；衝浪板、滑雪板與釣竿須有保護套或硬管。",
+   "fee": "自行車箱 AUD 25",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/oversized-fragile-items/",
+   "quote": "Each item of sports equipment represents one piece of checked baggage."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU",
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "title": "樂器",
+   "text": "不超過 85 × 34 × 23 公分的樂器可算作一件手提行李，重量計入手提額度。更大的樂器要託運，或為吉他、大提琴另購座位，須聯絡客服辦理。",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/carry-on-baggage/",
+   "quote": "Small musical instruments may be brought onboard as part of your carry-on baggage allowance if they fit within the size limit L85cm × W34cm × H23cm."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "只能隨身攜帶，每人最多 2 個行動電源、20 顆備用電池，其中超過 100 Wh 的備用電池最多 2 顆。2026 年底前行動電源上限 160 Wh，超過 100 Wh 須在報到時申報。機上不可使用或充電，也不可放在座位上方置物櫃。",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/batteries/",
+   "quote": "Total of only two (2) power banks per person is permitted. Travel before 1 January 2027: Up to 160Wh per power bank."
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "2027 年起行動電源上限 100 Wh",
+   "text": "2027 年 1 月 1 日起搭機，超過 100 Wh 的行動電源一律不准攜帶，仍限每人 2 個；備用電池總數由 20 顆降為 18 顆。",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/batteries/",
+   "quote": "From 1 January 2027, Power banks must be 100Wh or less. You can carry up to two power banks per person, plus up to 18 spare batteries in total."
+  },
+  {
+   "category": "member",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU",
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "title": "Velocity 會員託運加額",
+   "text": "自營航班的 Choice 與 Flex：銀卡、金卡共 2 件 23 公斤，白金 3 件 23 公斤，白金 Plus 5 件 32 公斤。商務艙：白金 3 件、白金 Plus 5 件，每件 32 公斤。Lite 票不適用。",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/",
+   "quote": "Silver & Gold: 2 × 23kg; Platinum: 3 × 23kg; Platinum Plus: 5 × 32kg"
+  },
+  {
+   "category": "member",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU",
+    "DPS",
+    "FJ",
+    "ZQN",
+    "WS",
+    "VU"
+   ],
+   "title": "Economy X 與金卡以上手提加額",
+   "text": "坐 Economy X，或持 Velocity 金卡以上，手提可帶兩小件合計 14 公斤，單件不超過 8 公斤、48 × 34 × 23 公分，另加 1 件個人物品。",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/carry-on-baggage/",
+   "quote": "Business Class, Velocity Gold, Platinum or Platinum Plus members, and those seated in Economy X ... (up to 14kg combined weight)"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "title": "Alliance 與 Link 代飛航班手提限制",
+   "text": "由 Alliance Airlines 或 Link Airways 代飛的航班，不分艙等與會員等級，手提都只適用經濟艙額度，也就是 1 件 8 公斤加 1 件個人物品。",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/carry-on-baggage/",
+   "quote": "Guests travelling on flights operated by Alliance Airlines or Link Airways ... will receive the Economy carry-on allowance, regardless of cabin or Velocity status."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "個人使用的輪椅與行動輔具免費託運，不占行李額度。B737 每班最多收 4 台電動輪椅，每台不超過高 84、寬 100、長 125 公分。",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/baggage/oversized-fragile-items/",
+   "quote": "Wheelchairs/mobility aids are carried free of charge when required for personal use by guests who are travelling."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "title": "小型貓狗可進客艙",
+   "text": "目前開放墨爾本、黃金海岸、陽光海岸、阿德雷德與凱恩斯，每人可帶 1 隻貓或狗進客艙，連提籠上限 8 公斤，提籠不超過 44 × 28 × 28 公分。須在起飛 72 小時前致電客服預訂並付費，不影響原本的手提額度。",
+   "scope": "domestic",
+   "source": "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/pets-in-cabin/",
+   "quote": "Be a small cat or dog weighing no more than 8 kg including their carrier. Not exceed our maximum carrier dimensions 44cm L x 28cm W x 28cm H."
+  }
+ ],
+ "gaps": [
+  "國際短程商務艙手提：手提行李頁寫 14 公斤，國際票種頁寫 8 公斤。採用手提行李專頁。",
+  "卡達航空代飛的商務艙手提：合作頁寫 15 公斤，國際票種頁寫 14 公斤。採用合作頁。",
+  "往返非洲與南美經杜哈：合作頁把非洲列為計重、美洲列為計件，夥伴頁的超額費率表則把非洲也列為計件。採用合作頁。",
+  "往返亞洲、紐西蘭、日本、美國與加拿大的夥伴航班，國際票種頁只列手提件數與重量，沒有尺寸。",
+  "官網頁面未載明寵物進客艙的票價，只說明購買時顯示。",
+  "合作頁頁尾的促銷註記寫 Economy Choice 不含託運行李，與同頁額度表的 25 公斤矛盾，採用額度表。",
+  "美國由聯合航空、加拿大由加拿大航空飛行的機票，官網夥伴頁只列件數與重量，158 公分取自卡達合作頁的美洲規則與加拿大航空收費說明。",
+  "新加坡航空代飛的亞洲航線，官網沒有列出託運尺寸上限，以卡達合作頁的亞洲規則 158 公分填寫。",
+  "官網票種頁的日本航線只列 Choice 與 Business，夥伴頁另列 Flex，兩者額度相同。",
+  "夥伴共掛的太平洋島國航線（例如新喀里多尼亞、索羅門群島），官網沒有列出額度。"
+ ]
+}

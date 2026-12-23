@@ -1,0 +1,399 @@
+{
+  "iata": "TM",
+  "name": "莫三比克航空",
+  "nameEn": "LAM Mozambique Airlines",
+  "country": "MZ",
+  "website": "https://www.lam.co.mz",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/bagagem-de-porao",
+    "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/excesso-de-bagagem",
+    "https://www2.lam.co.mz/content/download/263325/file/LAM%20-%20Excesso%20Bagagem.pdf",
+    "https://www.lam.co.mz/en/travel-information/baggage/checked-luggage",
+    "https://www.lam.co.mz/en/travel-information/baggage/hand-luggage",
+    "https://www.lam.co.mz/en/travel-information/baggage/live-animals",
+    "https://www.lam.co.mz/en/travel-information/baggage/wheelchairs",
+    "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/equipamentos-desportivos",
+    "https://www.lam.co.mz/en/servico-ao-cliente/faq-s/luggage2",
+    "https://atta.travel/resource/lam-prohibits-fresh-food-in-hand-luggage-and-aircraft-cabin.html",
+    "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/bagagem-de-cabine",
+    "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/geral",
+    "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/armas-e-municoes"
+  ],
+  "notes": "官網葡萄牙文頁列出的新版行李政策改採計件制，經濟艙與商務艙各 1 件；英文頁仍保留部分舊版計重制說明，兩者公斤數相同。手提限制依機型不同，本檔手提欄位採各機型都適用的較嚴格數字。官網未列票種差異，訂位選單雖有頭等艙選項，但沒有頭等艙額度。官網目前部分頁面已改用 AirMozambique 名稱。生鮮食品禁帶客艙一項為第三方資料（ATTA 轉述 2026-01-08 公告）。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MZ"
+      ],
+      "to": [
+        "MZ"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        90,
+        55,
+        30
+      ],
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/bagagem-de-porao",
+      "quote": "CLASSE ECONÓMICA: Uma Mala de até 23kg com as seguintes dimensões : 90 x 55 x 30"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/excesso-de-bagagem",
+      "quote": "Classe Económica: uma peça de até 23 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MZ"
+      ],
+      "to": [
+        "MZ"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxCm": [
+        90,
+        55,
+        30
+      ],
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/bagagem-de-porao",
+      "quote": "CLASSE EXECUTIVA: Uma Mala de até 32kg com as seguintes dimensões: 90 x 55 x 30."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/excesso-de-bagagem",
+      "quote": "Classe Executiva: uma peça de até 32 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        40,
+        35,
+        22
+      ],
+      "notes": "此為 Q400 與 EMB145 的限制；搭乘波音 737-700 可到 7 公斤、52 x 35 x 22 公分。",
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/bagagem-de-porao",
+      "quote": "BOEING 737-700: PESO MAX: 7Kg | DIMENSÃO: 35 x 52 x 22- Q400 & EMB145: PESO MAX: 5Kg | DIMENSÃO: 35 x 40 x 22"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        40,
+        35,
+        22
+      ],
+      "notes": "此為 Q400 與 EMB145 的限制；搭乘波音 737-700 可到 7 公斤、52 x 35 x 22 公分。",
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/bagagem-de-porao",
+      "quote": "BOEING 737-700: PESO MAX: 7Kg | DIMENSÃO: 35 x 52 x 22- Q400 & EMB145: PESO MAX: 5Kg | DIMENSÃO: 35 x 40 x 22"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李依機型不同",
+      "text": "波音 737-700 手提上限為 7 公斤、52 x 35 x 22 公分；Q400 與 EMB145 為 5 公斤、40 x 35 x 22 公分。手提行李頁另列 Embraer 190 為 7 公斤、55 x 40 x 20 公分。",
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/bagagem-de-porao",
+      "quote": "BOEING 737-700: PESO MAX: 7Kg | DIMENSÃO: 35 x 52 x 22- Q400 & EMB145: PESO MAX: 5Kg | DIMENSÃO: 35 x 40 x 22"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "嬰兒可託運 1 件 10 公斤行李，嬰兒車不計入；24 個月以下嬰兒可免費帶一台嬰兒車、推車或折疊式提籃。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/bagagem-de-porao",
+      "quote": "BEBÉ//INFANT | 1 PC x 10 Kg … sem incluir o carrinho de bebé"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童託運額度",
+      "text": "2 至 11 歲兒童的免費託運額度與成人相同。",
+      "source": "https://www.lam.co.mz/en/travel-information/baggage/checked-luggage",
+      "quote": "A bagagem permitida gratuita para crianças (CHD) obedece aos mesmos padrões que a dos adultos."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國內線加購行李",
+      "text": "國內線可在起飛前 24 小時以前預購 1 件，或在機場加購最多 3 件。費用依航線與第幾件計算，金額取自官方超額行李費率表。",
+      "fee": "第 1 件 MZN 3,000–4,000；第 2 件 MZN 3,500–4,500；第 3 件 MZN 4,000–5,000",
+      "scope": "domestic",
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/bagagem-de-porao",
+      "quote": "compra antecipada de 01 mala extra, até 24 horas antes da partida do voo, bem como a compra de até 03 volumes adicionais no aeroporto"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國內線超重費",
+      "text": "國內線單件行李超過免費重量時，依航線收取超重費。",
+      "fee": "MZN 3,000–4,000，依航線",
+      "scope": "domestic",
+      "source": "https://www2.lam.co.mz/content/download/263325/file/LAM%20-%20Excesso%20Bagagem.pdf",
+      "quote": "EXCESSO DE PESO (HEAVY BAG) … NAMPULA – BEIRA MZN 3,500; NACALA MZN 3,000; MAPUTO MZN 4,000"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材費",
+      "text": "運動器材按重量收費，分為 15、23、32 公斤以內三級。",
+      "fee": "國內線 MZN 1,800／3,000／3,000；國際線 USD 30／50／70",
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/equipamentos-desportivos",
+      "quote": "Sporting Equipment | Domestic MZN1800 | MZN3000 | MZN3000 … International USD30.00 | USD50.00 | USD70.00"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器費",
+      "text": "樂器作為特殊行李按重量收費，分為 15、23、32 公斤以內三級，費率與運動器材相同。",
+      "fee": "國內線 MZN 1,800／3,000／3,000；國際線 USD 30／50／70",
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/equipamentos-desportivos",
+      "quote": "Musical Equipment … Up to 15kg | Up to 23kg | Up to 32kg … International USD30.00 | USD50.00 | USD70.00"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "釣竿免費託運",
+      "text": "可免費託運 1 包釣竿，最多 4 支、合計不超過 5 公斤，不得裝有捲線器。",
+      "pieces": 1,
+      "kg": 5,
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/equipamentos-desportivos",
+      "quote": "1 package containing an accumulation of 4 fishing rods / rods without the respective reels / reels is authorized, provided that it does not exceed 5 kg"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "自行車通常以空運貨物寄送。要當作行李託運時，須拆下車輪並固定在車架上，輪胎也要放氣。",
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/geral",
+      "quote": "As bicicletas costumam ser transportadas como carga aérea. O seu transporte como bagagem estará sujeito à remoção das rodas … sendo que os pneus serão esvaziados."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "尺寸特殊的行李",
+      "text": "要帶尺寸特殊的行李，須在訂位時先與航空公司談妥，由訂位部門安排承運並計算超額費用。官網未公布尺寸門檻與費率。",
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/geral",
+      "quote": "Os passageiros que pretendem transportar bagagens de dimensões invulgares deverão chegar a um acordo aquando da sua reserva"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Flamingo 會員加額",
+      "text": "含免費額度在內，商務艙會員可託運 2 件各 32 公斤。經濟艙的 Plus、Silver 與 Visa 金卡、白金卡會員為 1 件 32 公斤，Classic、Blue 與 Visa 一般卡會員為 1 件 28 公斤。",
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/bagagem-de-porao",
+      "quote": "CABINE EXECUTIVA | 2 PC x 32 Kg | 2 PC x 32 Kg … CABINE ECONÓMICA | 1 PC x 32 Kg | 1 PC x 28 Kg"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機至計件制國家",
+      "text": "舊版頁面寫明，轉乘目的地採計件制的航班時，頭等與商務艙為 2 件各 32 公斤，經濟艙為 2 件各 23 公斤；每件三邊合計不超過 158 公分，經濟艙兩件合計不超過 273 公分。原文語意不清，請以機票所列為準。",
+      "source": "https://www.lam.co.mz/en/travel-information/baggage/checked-luggage",
+      "quote": "Classe Y: 2 peças que não ultrapassam 158 cm no total … e 23 kg por unidade, considerando ainda que a soma das 2 peças não ultrapassará 273 cm."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "連籠 5 公斤以內的小型寵物可付費帶進客艙，籠子上限長 50、高 25 公分。較重的寵物放貨艙並按重量收費，籠子上限 130 x 68 x 60 公分。請至少在起飛前 24 小時通知，每班最多接受 3 隻。",
+      "fee": "客艙：國內線 MZN 1,800、國際線 USD 30；貨艙（15／23／32 公斤以內）：國內線 MZN 1,800／3,000／3,000、國際線 USD 30／50／70",
+      "source": "https://www.lam.co.mz/en/travel-information/baggage/live-animals",
+      "quote": "Altura -25 cm Comprimento -50 cm Peso -5 kg (gaiola + animal)"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輪椅電池",
+      "text": "使用防漏電池的電動輪椅可以載運，電池須斷電、端子須絕緣並固定在輪椅上；濕式電池原則上不接受，須經 LAM 安全部門事先核准。",
+      "source": "https://www.lam.co.mz/en/travel-information/baggage/wheelchairs",
+      "quote": "The battery must be disconnected and terminals should be isolated to avoid short circuits."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "生鮮食品不得帶進客艙",
+      "text": "2026 年 1 月起，水果、蔬菜、肉類、魚類等生鮮食品不得放在手提行李或帶進客艙，可改為託運或以貨運寄送。",
+      "source": "https://atta.travel/resource/lam-prohibits-fresh-food-in-hand-luggage-and-aircraft-cabin.html",
+      "quote": "fresh food products are no longer permitted in hand luggage or in the aircraft cabin across its network"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "槍枝與彈藥只能託運，槍枝須退出子彈並妥善包裝，旅客要備妥持槍證件。每人上限 5 公斤，不得與他人合併計算，並計入免費託運額度。",
+      "kg": 5,
+      "source": "https://www.lam.co.mz/pt/informacoes-de-viagem/bagagem/armas-e-municoes",
+      "quote": "não podendo ser transportadas se o peso total ultrapassar os 5 kg por passageiro"
+    }
+  ],
+  "gaps": [
+    "Q400 手提重量互相矛盾：託運行李新版頁與手提行李頁寫 5 公斤，FAQ 寫 7 公斤；本檔採 5 公斤。",
+    "手提尺寸互相矛盾：手提行李頁列 Q400 為 55x30x20 公分、一般上限三邊合計 115 公分，與新版頁的 40x35x22 公分不同；本檔採新版頁。",
+    "90x55x30 公分的託運尺寸在介紹國內線改制的段落列出，國際線是否適用未說明，因此國際線不填尺寸。",
+    "官網超重與超件費表只有國內線，查不到國際線費率。",
+    "查不到超大行李費與單件重量絕對上限。",
+    "官網沒有行動電源與鋰電池專門規定，只泛稱防漏電池須先洽詢。",
+    "新版政策只寫「1 月起」、未寫年份；第三方文件顯示為 2022 年 1 月。",
+    "轉機至計件制國家的原文寫「不採用計件制」，後面卻列出計件額度，前後不一致。"
+  ]
+}

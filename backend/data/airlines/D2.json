@@ -1,0 +1,548 @@
+{
+  "iata": "D2",
+  "name": "謝韋爾航空",
+  "nameEn": "Severstal Air Company",
+  "country": "RU",
+  "website": "https://severstal-avia.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+    "https://severstal-avia.ru/en/informacziya/bagazh-i-ruchnaya-klad/",
+    "https://severstal-avia.ru/bronirovanie-i-upravlenie/tarify-i-usloviya/",
+    "https://severstal-avia.ru/upload/severstal/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BB%D0%B8%D1%82%D0%B8%D0%B5%D0%B2%D1%8B%D1%85_%D0%B0%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%BE%D0%B2.pdf?20260414"
+  ],
+  "notes": "俄羅斯切列波韋茨的區域航空。經濟艙 Light 與 Standard 的託運額度依航線為 15 或 20 公斤，Promo 不含託運。其他票種與優惠票（льготные тарифы）的額度和 Light、Standard 相同。加購與超重費為官網價，切列波韋茨以外機場另收代理手續費。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "Light",
+        "Standard"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "ПРОМО"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "ПРОМО Код тарифа YW, YV, YK: Недоступно"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "ЛАЙТ",
+        "Standard",
+        "СТАНДАРТ",
+        "Discounted fares",
+        "Льготные тарифы"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "ЛАЙТ И СТАНДАРТ: 1 место до 20 кг, сумма сторон не более 203 см"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 30,
+      "maxLinearCm": 203,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "БИЗНЕС: 2 места общим весом до 30 кг, габариты каждого не должны превышать 203 см"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "ПРОМО"
+      ],
+      "from": [
+        "CEE"
+      ],
+      "to": [
+        "AER",
+        "MRV",
+        "VUS",
+        "KGD",
+        "MCX",
+        "ULV"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "ПРОМО Код тарифа YW, YV, YK: Недоступно"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "ЛАЙТ",
+        "Standard",
+        "СТАНДАРТ",
+        "Discounted fares",
+        "Льготные тарифы"
+      ],
+      "from": [
+        "CEE"
+      ],
+      "to": [
+        "AER",
+        "MRV",
+        "VUS",
+        "KGD",
+        "MCX",
+        "ULV"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 203,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Череповец – Сочи / Минеральные Воды / Великий Устюг / Калининград (с 25.10.2026) / Махачкала / Ульяновск – Череповец: 1 место до 15 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "ПРОМО"
+      ],
+      "from": [
+        "KLF",
+        "UCT"
+      ],
+      "to": [
+        "AER"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "ПРОМО Код тарифа YW, YV, YK: Недоступно"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "ЛАЙТ",
+        "Standard",
+        "СТАНДАРТ",
+        "Discounted fares",
+        "Льготные тарифы"
+      ],
+      "from": [
+        "KLF",
+        "UCT"
+      ],
+      "to": [
+        "AER"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 203,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Калуга/Ухта – Сочи – Ухта / Калуга: 1 место до 15 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "ПРОМО"
+      ],
+      "from": [
+        "UCT"
+      ],
+      "to": [
+        "MRV"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "ПРОМО Код тарифа YW, YV, YK: Недоступно"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "ЛАЙТ",
+        "Standard",
+        "СТАНДАРТ",
+        "Discounted fares",
+        "Льготные тарифы"
+      ],
+      "from": [
+        "UCT"
+      ],
+      "to": [
+        "MRV"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 203,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Ухта - Минеральные Воды - Ухта: 1 место до 15 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "ПРОМО"
+      ],
+      "from": [
+        "ULV"
+      ],
+      "to": [
+        "MCX"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "ПРОМО Код тарифа YW, YV, YK: Недоступно"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "ЛАЙТ",
+        "Standard",
+        "СТАНДАРТ",
+        "Discounted fares",
+        "Льготные тарифы"
+      ],
+      "from": [
+        "ULV"
+      ],
+      "to": [
+        "MCX"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 203,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Ульяновск – Махачкала – Ульяновск: 1 место до 15 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "ПРОМО"
+      ],
+      "from": [
+        "PES"
+      ],
+      "to": [
+        "AER",
+        "MRV",
+        "MCX"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "ПРОМО Код тарифа YW, YV, YK: Недоступно"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "ЛАЙТ",
+        "Standard",
+        "СТАНДАРТ",
+        "Discounted fares",
+        "Льготные тарифы"
+      ],
+      "from": [
+        "PES"
+      ],
+      "to": [
+        "AER",
+        "MRV",
+        "MCX"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 203,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Петрозаводск – Сочи/Минеральные Воды / Махачкала – Петрозаводск: 1 место до 15 кг"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        55,
+        40,
+        20
+      ],
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Вес не более 8 кг. Габариты не более 55*40*20 см"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        55,
+        40,
+        20
+      ],
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Вес не более 8 кг. Габариты не более 55*40*20 см"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與嬰兒車",
+      "text": "未滿 2 歲不占位的嬰兒沒有免費託運額度。未滿 12 歲兒童的嬰兒車、提籃與固定裝置可額外免費託運。",
+      "pieces": 0,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Дети до 2 лет: Недоступно"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "2 至 12 歲兒童",
+      "text": "Light、Standard 與優惠票的 2 至 12 歲兒童，所有航線都只能託運 1 件 10 公斤，少於成人。商務艙兒童為 2 件合計 20 公斤。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Дети от 2 до 12 лет: 1 место до 10 кг; БИЗНЕС 2 места общим весом до 20 кг"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "超過票面額度但不超過 30 公斤加收 2,500 盧布。30 至 50 公斤須事先同意，經濟艙 5,000 盧布、商務艙 3,500 盧布。超過 50 公斤不收。",
+      "kg": 50,
+      "fee": "2,500–5,000 RUB",
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Багаж, вес одного места которого превышает 50 кг, к перевозке не принимается"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊和超過 203 公分須事先同意，且不適用免費額度。經濟艙加收 2,500 盧布，商務艙 2,000 盧布；同時超重又超大為 4,000 盧布。",
+      "maxLinearCm": 203,
+      "fee": "2,000–4,000 RUB",
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Превышение габаритов свыше 203 см в 3-х измерениях"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "每加購 1 件 20 公斤以內的行李為 3,500 盧布，Promo 票從第 1 件起算。加購件不能和免費額度合併計重。",
+      "kg": 20,
+      "fee": "3,500 RUB／件",
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "3500 ₽ 1-е и последующие места весом не более 20 кг"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "滑雪、曲棍球器材、自行車等計入免費託運額度，超出時按加購行李收費，須事先向航空公司確認。",
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Спортивный инвентарь можно провезти бесплатно, если вместе с остальным багажом он укладывается в норму"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "冬季雪具優惠",
+      "text": "2026 年 10 月 1 日至 2027 年 4 月 30 日搭乘定期航班的 Standard 票旅客，可額外免費託運 1 套滑雪、單板滑雪或曲棍球器材。",
+      "pieces": 1,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "В период перелета с 1 октября 2026 года по 30 апреля 2027 года перевозка 1 комплекта",
+      "families": [
+        "Standard",
+        "СТАНДАРТ"
+      ]
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器在 8 公斤、55×40×20 公分內可當手提。較大的可加買座位，限 80 公斤、110×40×30 公分，須在售票處與機票同時購買。放貨艙則按一般託運規定並須事先確認。",
+      "kg": 80,
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "вес инструмента не должен превышать 80 кг с габаритами не более 110×40×30 см"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池與行動電源",
+      "text": "行動電源與備用電池只能放手提。100 瓦時以內可直接攜帶，100 至 160 瓦時須航空公司同意，超過 160 瓦時禁止。機上不得替行動電源充電，滑行與起降時不得用來供電，也不得放在座位上方的行李櫃。",
+      "source": "https://severstal-avia.ru/upload/severstal/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BB%D0%B8%D1%82%D0%B8%D0%B5%D0%B2%D1%8B%D1%85_%D0%B0%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%BE%D0%B2.pdf?20260414",
+      "quote": "запрещается перевозка зарядных устройств в ручной клади на верхних полках салона"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動代步工具",
+      "text": "電動滑板車、平衡車、獨輪車等裝有鋰電池的代步工具不得託運或手提。拆下電池後車體可託運，電池不超過 160 瓦時可放手提。",
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Запрещена перевозка в качестве зарегистрированного багажа и ручной клади малогабаритных средств для личного передвижения, работающих на литиевых батареях"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "旅客自用輪椅免費託運。裝有電池且超過 32 公斤的大型電動輪椅須事先向航空公司確認。",
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "Принимаются к перевозке бесплатно, если используется пассажиром"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提行李",
+      "text": "可用 2,000 盧布加購第 2 件手提行李，限 8 公斤、55×40×20 公分。",
+      "fee": "2,000 RUB",
+      "source": "https://severstal-avia.ru/informacziya/bagazh-i-ruchnaya-klad/",
+      "quote": "2-е место ручной клади до 8 кг с габаритами не более 55*40*20 см"
+    }
+  ],
+  "gaps": [
+    "切列波韋茨—加里寧格勒自 2026-10-25 起由 20 公斤降為 15 公斤，已採用現行的 15 公斤。",
+    "官網以航線清單分列 15 與 20 公斤，未列出的航線以 20 公斤為預設，實際以機票標示為準。",
+    "商務艙 2 至 12 歲兒童：行李頁寫 2 件合計 20 公斤，票價頁的備註寫各航線 10 公斤，採用行李頁。",
+    "客艙與託運寵物的規定未在行李頁或加購服務頁載明。"
+  ]
+}

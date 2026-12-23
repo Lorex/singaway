@@ -1,0 +1,222 @@
+{
+  "iata": "2W",
+  "name": "World2Fly",
+  "nameEn": "World2Fly",
+  "country": "ES",
+  "website": "https://www.w2fly.es",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.w2fly.es/en-en/viaje/informacion-interes/condiciones-tarifas",
+    "https://www.w2fly.es/en-en/flight/luggage",
+    "https://www.w2fly.es/es-es/viaje/equipaje",
+    "https://www.w2fly.es/en-en/carriage-conditions",
+    "https://www.w2fly.es/en-en/flight/passengers/children-infants",
+    "https://www.w2fly.es/es-es/viaje/pasajeros/ninos-bebes",
+    "https://www.w2fly.es/es-es/viaje/informacion-interes/dispositivos-electronicos",
+    "https://www.w2fly.es/en-en/news/w2fly-experiences-vip-premium-family-fast-fly",
+    "https://en.wikipedia.org/wiki/World2Fly"
+  ],
+  "notes": "官網 w2fly.es 需人機驗證，未能直接開啟頁面；規則取自搜尋引擎對官網頁面的摘要，只有摘要明確引述的文字才填 quote。第二輪核對時同樣無法開啟官網，數字尚未經原頁複核，請以機票標示為準。適用 World2Fly 自營航班直接銷售的 Basic、Plus、Flex 票種；旅行社套裝票的額度可能不同。官網只列出經濟艙票種。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Plus",
+        "Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "source": "https://www.w2fly.es/en-en/viaje/informacion-interes/condiciones-tarifas"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Plus",
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.w2fly.es/en-en/viaje/informacion-interes/condiciones-tarifas",
+      "quote": "1 piece (23kg)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        35,
+        20,
+        20
+      ],
+      "source": "https://www.w2fly.es/es-es/viaje/equipaje",
+      "quote": "un solo elemento adicional de dimensiones inferiores a 35 x 20 x 20 cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kg": 10,
+      "title": "嬰兒同行額外手提",
+      "text": "帶嬰兒同行的旅客可多帶 1 件手提行李，限重 10 公斤，尺寸上限 55 × 35 × 25 公分。",
+      "source": "https://www.w2fly.es/en-en/flight/passengers/children-infants",
+      "quote": "Passengers travelling with infants are also allowed an additional hand baggage weighing up to 10 Kg"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車可推到登機門",
+      "text": "嬰兒車先在報到櫃檯辦理託運並掛上行李條，可以推到登機門再交給地勤，抵達後到行李提領區領取。",
+      "source": "https://www.w2fly.es/es-es/viaje/pasajeros/ninos-bebes",
+      "quote": "World2Fly permite a los pasajeros llevar el carrito del bebé y entregarlo justo en la puerta de embarque"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "kg": 27,
+      "title": "超重與單件上限",
+      "text": "每件託運行李標準限重 23 公斤，可在機場付費提高到 27 公斤。單件超過 27 公斤不收。",
+      "source": "https://www.w2fly.es/en-en/carriage-conditions"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "maxLinearCm": 158,
+      "title": "超大行李",
+      "text": "託運行李長寬高合計上限 158 公分，把手、口袋和輪子都要算入。超過時視為特殊行李，須由航空公司評估並另行收費。",
+      "source": "https://www.w2fly.es/en-en/flight/luggage"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "可在訂位中加購託運行李，能否加購視申請時的艙位空間而定。",
+      "source": "https://www.w2fly.es/en-en/flight/luggage"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材須包裝成單件託運，限重 23 公斤，付費可提高到 27 公斤。運動器材不含在免費額度內，須另外付費；高爾夫球具組例外，可計入額度。",
+      "source": "https://www.w2fly.es/en-en/flight/luggage"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器託運",
+      "text": "樂器在 158 公分與 23 公斤以內時，可取代 1 件免費託運行李，不另收費。超過時依特殊行李處理。",
+      "source": "https://www.w2fly.es/en-en/flight/luggage"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用鋰電池",
+      "text": "備用鋰電池不可託運，必須隨身帶進客艙。裝在筆電、相機或手機內的電池可隨裝置託運，但裝置要關機並妥善保護。損壞、有瑕疵或遭召回的裝置禁止上機。",
+      "source": "https://www.w2fly.es/es-es/viaje/informacion-interes/dispositivos-electronicos",
+      "quote": "las pilas y baterías de litio de repuesto no pueden facturarse y tienen que ir contigo en la cabina"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購 VIP Fly、Premium Fly",
+      "text": "加購 VIP Fly 或 Premium Fly 服務，可多帶 1 件託運行李；加購 Family Fly 則是多帶 1 件手提行李。這些是付費服務，不是票種。",
+      "source": "https://www.w2fly.es/en-en/news/w2fly-experiences-vip-premium-family-fast-fly",
+      "quote": "The extra luggage is a hold bag on VIP Fly and Premium Fly, whilst on Family Fly it's a piece of hand luggage"
+    }
+  ],
+  "gaps": [
+    "官網有 Cloudflare 人機驗證（回應 403），兩輪都未開啟原頁，所有內容依第一輪的搜尋摘要整理，第二輪無法獨立複核。沒有 quote 的規則（Basic 不含託運、158 公分、超重 27 公斤、超大、加購、運動器材、樂器）尤其需要人工確認。",
+    "Flex 額度：2025-11-03 前開立的舊票為 2 件 23 公斤，現行表為 1 件。",
+    "運送條款寫手提尺寸 50 × 40 × 25 公分，行李頁為 55 × 40 × 23 公分，採行李頁。",
+    "查不到加購行李、超重與運動器材的金額。",
+    "官網未說明嬰兒是否有託運額度，也未說明嬰兒車是否免費。",
+    "查不到行動電源的 Wh 與數量上限。",
+    "葡萄牙子公司 World2Fly Portugal 的規則是否相同未能確認。"
+  ]
+}

@@ -1,0 +1,711 @@
+{
+ "iata": "OB",
+ "name": "玻利維亞航空",
+ "nameEn": "Boliviana de Aviación",
+ "country": "BO",
+ "website": "https://www.boa.bo",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+  "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+  "https://www.boa.bo/Contenido/menores-ninos-y-bebes-1buqu69x-REST_WORLD",
+  "https://www.boa.bo/Contenido/asistencia-especial-wwe73c5o-REST_WORLD",
+  "https://www.boa.bo/Contenido/mascotas-a-bordo-76a4eozf-REST_WORLD",
+  "https://www.boa.bo/Contenido/contrato-de-transporte-e23qbsmh-REST_WORLD",
+  "https://www.boa.bo/Contenido/clase-business-fo1dsghc-REST_WORLD",
+  "https://en.wikipedia.org/wiki/Boliviana_de_Aviaci%C3%B3n",
+  "https://www.boa.bo/Contenido/nuestros-destinos-42nbeju0-REST_WORLD"
+ ],
+ "notes": "採用 2025-07-24 起實施的新票價結構，額度依票種與航線決定。國內線只賣經濟艙，Economy Basic 不含託運。國際線分成南美洲、美國與西班牙三組。商務艙設在 A330-200。Business Basic 的件數與手提重量依訂位條件而異，表列為較低值。從美國出發的跨航空公司聯程，適用第一段航空公司的規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Economy Standard",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Basic",
+    "Business Basic 3PC",
+    "Business Standard",
+    "Business Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Basic",
+    "Business Standard",
+    "Business Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic"
+   ],
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "BO"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Within Bolivia, ECONOMY BASIC: No baggage included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Standard"
+   ],
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "BO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Within Bolivia, ECONOMY STANDARD: 1 PC Hold luggage (up to 23kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex"
+   ],
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "BO"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Within Bolivia, ECONOMY FLEX: 2 PC Hold luggage (up to 23kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Economy Standard"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Travel to/from South America, ECONOMY BASIC / STANDARD: 1 PC Hold luggage (up to 23kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Travel to/from South America, ECONOMY FLEX: 2 PC Hold Luggage (up to 23kg each)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Economy Standard"
+   ],
+   "from": [
+    "US",
+    "ES"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Trips to/from United States / Spain, ECONOMY BASIC / STANDARD: 2 PC Hold Luggage (up to 23kg each)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex"
+   ],
+   "from": [
+    "US",
+    "ES"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Trips to/from United States / Spain, ECONOMY FLEX: 3 PC Hold Luggage (up to 23kg each)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Basic"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "部分訂位條件為 3 件。",
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "BUSINESS BASIC: 2 or 3 PCs Hold luggage depending on conditions (up to 23kg each)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Basic 3PC"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "BUSINESS BASIC: 2 or 3 PCs Hold luggage depending on conditions (up to 23kg each)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Standard",
+    "Business Flex"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 4,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "BUSINESS STANDARD / FLEX: 4 PC Hold Luggage (up to 23kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Basic"
+   ],
+   "from": [
+    "US",
+    "ES"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Trips to/from United States / Spain, BUSINESS BASIC: 3 PC Hold Luggage (up to 23kg each)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Standard",
+    "Business Flex"
+   ],
+   "from": [
+    "US",
+    "ES"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 4,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "BUSINESS STANDARD / FLEX: 4 PC Hold Luggage (up to 23kg)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Economy Standard",
+    "Economy Flex"
+   ],
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "BO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Within Bolivia: 1 Personal item, 1 Hand luggage (7 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Economy Standard"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Travel to/from South America, ECONOMY BASIC / STANDARD: 1 Hand luggage (7 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Travel to/from South America, ECONOMY FLEX: 1 Hand luggage (10 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Economy Standard",
+    "Economy Flex"
+   ],
+   "from": [
+    "US",
+    "ES"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "Trips to/from United States / Spain: 1 Personal item, 1 Hand luggage (10 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Basic"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "部分訂位條件為 12 公斤。",
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "BUSINESS BASIC: 1 Hand luggage (10 or 12 kg, depending on conditions)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Standard",
+    "Business Flex"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "1 Hand luggage (12 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Basic"
+   ],
+   "from": [
+    "US",
+    "ES"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "部分訂位條件為 12 公斤。",
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "BUSINESS BASIC: 1 Hand luggage (10 or 12 kg, depending on conditions)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Standard",
+    "Business Flex"
+   ],
+   "from": [
+    "US",
+    "ES"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.boa.bo/Contenido/nuestras-tarifas-ultimo-ys1bksq2-REST_WORLD",
+   "quote": "1 Hand luggage (12 kg)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與嬰兒用品",
+   "text": "嬰兒車可免費託運，也可用到登機門再交付；國際線抵達後在行李轉盤領取。另可帶 1 袋嬰兒途中需要的食物與用品。",
+   "source": "https://www.boa.bo/Contenido/menores-ninos-y-bebes-1buqu69x-REST_WORLD",
+   "quote": "you can weigh the stroller with the rest of your baggage for free"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "託運行李超過 23 公斤、32 公斤以內要付超重費。國內線以往返科維哈（Cobija）較貴。從西班牙出發以同額歐元計價，皆未含稅。",
+   "source": "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+   "quote": "Excess baggage applies when the weight exceeds 23 kg and up to 32 kg.",
+   "kg": 32,
+   "fee": "國內線 BOB 70（科維哈 150）；南美洲 USD 35；美國 USD 70；西班牙 USD 90"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "BO"
+   ],
+   "title": "國內線加購託運",
+   "text": "超過票價內含件數時可加購，預付比出發當天在機場付便宜。以下為在玻利維亞付款的未稅價，境外付款以美元計。",
+   "source": "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+   "quote": "Within Bolivia 85.- 100.-; To/from Cobija 245.- 290.-",
+   "fee": "每件預付／機場：BOB 85／100；往返科維哈 BOB 245／290"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線加購託運",
+   "text": "件數連同票價內含的一起算，例如票價含 1 件、想帶 2 件時，要付第 2 件的價格；第 4 件起比照第 3 件。以下為預付的未稅價，出發當天在機場付每件多 5–20 元。從西班牙出發以同額歐元計價。",
+   "source": "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+   "quote": "Bolivia to South America 35.- 65.- 90.-; Bolivia to the United States 70.- 120.- 160.-; Bolivia to Spain 90.- 130.- 170.-",
+   "scope": "international",
+   "fee": "第 1／2／3 件：南美洲 USD 35／65／90；美國 70／120／160；西班牙 90／130／170"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "每件託運行李的三邊和不得超過 158 公分。電視只收 42 吋以下並須使用原廠包裝，更大的要走貨運。",
+   "source": "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+   "quote": "The maximum allowed size per piece is 158 cm (62 linear inches)",
+   "maxLinearCm": 158
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "滑雪、高爾夫、潛水、釣魚、衝浪與腳踏車等器材可計入免費託運額度，超重或超大另外收費。須妥善包裝並簽免責書。裝有馬達或電池的器材不收。",
+   "source": "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+   "quote": "may be included in your checked baggage allowance. In case of excess weight or oversize, it will charge you the corresponding amount."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器可在手提限制內帶上機，也可加購同艙等座位放置，上限 75 公斤。託運須用堅固外殼並簽免責書，上限 45 公斤、三邊和 157 公分。",
+   "source": "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+   "quote": "The maximum weight is 75 kg/165 lb ... Maximum accepted weight 45 kg/100 lb. Maximum allowable dimensions 62 linear inches (157 cm)."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "CRJ-200 手提尺寸縮小",
+   "text": "由 CRJ-200 小型機執飛時，手提行李與個人物品的尺寸上限都縮小為 30×25×20 公分，超過就會改放貨艙，並可能另外收費。",
+   "source": "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+   "quote": "Bombardier CRJ-200 aircraft, maximum dimensions: 20 x 30 x 25 cm (height, length, width), including wheels and handles."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與醫療器材",
+   "text": "輪椅、拐杖等輔具免費運送，可要求在機門口領回。自備攜帶式製氧機須在 48 小時前申請並附 10 天內的醫師證明。攜帶式透析機手提上限 18 公斤，託運上限 45 公斤，且須先取下鋰電池。",
+   "source": "https://www.boa.bo/Contenido/asistencia-especial-wwe73c5o-REST_WORLD",
+   "quote": "these will be transported at no additional cost in the cargo box and will be delivered to you once you disembark"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動滑板車與液體",
+   "text": "電動滑板、滑板車與平衡車不可手提或託運，只能走貨運。國際線手提液體每瓶不超過 100 毫升，並放入透明袋。",
+   "source": "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+   "quote": "none of these transport devices can be loaded on Boliviana de Aviación as carry-on or checked baggage"
+  },
+  {
+   "category": "route",
+   "from": [
+    "ES"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "西班牙出發的行李外形限制",
+   "text": "2025-12-12 起，從西班牙出發的航班限制收運外形不規則的行李、軟布包袱，以及圓形或球形的軟塑膠袋。",
+   "source": "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+   "quote": "flights departing from Spain will be subject to a restriction on accepting irregularly shaped baggage",
+   "oneWay": true
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "跨航空公司聯程",
+   "text": "從美國出發的跨航空公司聯程，行李規則與費用依第一段的航空公司。從馬德里以外城市出發的聯程，也可能依第一段航空公司的條件另外收費。",
+   "source": "https://www.boa.bo/Contenido/equipaje-ipixdy6l-REST_WORLD",
+   "quote": "For itineraries originating in the United States under an interline agreement, the baggage policies of the airline operating the first segment will apply"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙收 3 個月以上的貓狗，飛美國須滿 6 個月。連同軟籠上限 10 公斤、36×33×25 公分，須事先預約，商務艙不收。超過限制的改放貨艙並依重量計費。",
+   "source": "https://www.boa.bo/Contenido/mascotas-a-bordo-76a4eozf-REST_WORLD",
+   "quote": "Maximum allowed weight is 10kg, including the carrier.",
+   "fee": "客艙預付每航段：國內線 BOB 130（科維哈 360）；南美洲 USD 80；美國 USD 150；西班牙 USD 200"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "透析機的鋰電池",
+   "text": "託運攜帶式透析機時，要先取下鋰電池並分開存放。官網沒有列出行動電源與備用鋰電池的規定，請先向航空公司確認。",
+   "source": "https://www.boa.bo/Contenido/asistencia-especial-wwe73c5o-REST_WORLD",
+   "quote": "If you transport the machine in the luggage box, remove the lithium batteries and keep them separate in your luggage."
+  }
+ ],
+ "gaps": [
+  "官網沒有行動電源與備用鋰電池的手提規定，只列出電池屬危險物品。",
+  "官網目的地頁列有古巴哈瓦那，但票價頁只列國內、南美洲、美國與西班牙，往返古巴的額度查不到，未收錄。",
+  "Business Basic 何時為 2 件或 3 件、手提 10 或 12 公斤，官網只寫依條件而定。",
+  "官網沒有寫不占位嬰兒的託運件數，也沒有公布超大行李費。Elévate 會員的行李加額未查到。",
+  "第三方網站仍寫國內線含 20 公斤、南美洲 23 或 30 公斤，與官網新票價不符，採官網。"
+ ]
+}

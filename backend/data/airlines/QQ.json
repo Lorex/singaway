@@ -1,0 +1,252 @@
+{
+  "iata": "QQ",
+  "name": "聯盟航空（澳洲）",
+  "nameEn": "Alliance Airlines",
+  "country": "AU",
+  "website": "https://www.allianceairlines.com.au",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.allianceairlines.com.au/when-we-fly/before-you-fly",
+    "https://www.allianceairlines.com.au/faqs",
+    "https://www.allianceairlines.com.au/when-we-fly/travelling-with-infants",
+    "https://www.allianceairlines.com.au/when-we-fly/dangerous-goods-travelling-safely",
+    "https://www.allianceairlines.com.au/when-we-fly/dangerous-goods-batteries",
+    "https://www.allianceairlines.com.au/terms-conditions/"
+  ],
+  "notes": "以礦區通勤包機（FIFO）與替其他航空公司代飛為主，自營定期航班不多：官網票價欄列出阿得雷德—奧林匹克壩與布里斯本—莫蘭巴，訂位選單另有伯斯、卡拉薩、峇里島。本檔只適用 QQ 班號的定期航班，單一經濟艙，Discount、Saver、Flexi 三種票額度相同。包機與礦區通勤航班由包機方決定額度；以維珍澳洲等他社班號銷售的航班，另依售票航空公司的規定。金額為澳幣。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "source": "https://www.allianceairlines.com.au/when-we-fly/before-you-fly",
+      "quote": "Embraer 190 | Economy Class | 20kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        48,
+        34,
+        23
+      ],
+      "source": "https://www.allianceairlines.com.au/when-we-fly/before-you-fly",
+      "quote": "one piece of cabin baggage not exceeding 23 cm width x 34 cm height x 48 cm length; and not exceeding a total weight of 7kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒用品可託運 3 件",
+      "text": "不占位嬰兒最多可託運 3 件嬰兒用品，例如嬰兒車、折疊嬰兒床、安全座椅、嬰兒提籃。同行大人可另外免費手提嬰兒奶水、食品與濕紙巾等必需品。",
+      "pieces": 3,
+      "source": "https://www.allianceairlines.com.au/when-we-fly/travelling-with-infants",
+      "quote": "Up to 3 Special infant items"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "ADL"
+      ],
+      "to": [
+        "OLP"
+      ],
+      "scope": "all",
+      "title": "奧林匹克壩航線嬰兒用品限 2 件",
+      "text": "阿得雷德與奧林匹克壩之間因機型限制，嬰兒用品最多託運 2 件。",
+      "pieces": 2,
+      "source": "https://www.allianceairlines.com.au/when-we-fly/travelling-with-infants",
+      "quote": "Adelaide to Olympic Dam (v.v) is limited to two special Infant items due to aircraft type."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "加件每件 35 澳幣",
+      "text": "額外行李每件 35 澳幣，最重 20 公斤，以單程計。有空間才收運，可能不與旅客同班機或同日抵達，須自行到機場領取。",
+      "fee": "AUD 35／件（單程）",
+      "kg": 20,
+      "source": "https://www.allianceairlines.com.au/when-we-fly/before-you-fly",
+      "quote": "The rate is $35 per additional piece, up to 20kg, subject to space availability."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件上限 32 公斤",
+      "text": "單件超過 32 公斤不收為託運行李，須改走貨運。免費額度為 20 公斤，超過時可能加收每件 35 澳幣，視空間收運；部分機場的重量上限更低。",
+      "kg": 32,
+      "source": "https://www.allianceairlines.com.au/terms-conditions/",
+      "quote": "Individual items of Baggage exceeding 32 kgs will not be accepted for carriage as checked Baggage."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件三邊合計上限 158 公分",
+      "text": "託運行李長、寬、高合計不得超過 158 公分，超過尺寸或重量上限者，報到時不收運。",
+      "maxLinearCm": 158,
+      "source": "https://www.allianceairlines.com.au/when-we-fly/before-you-fly",
+      "quote": "must not exceed the total linear dimensions (width plus height plus length) of 158cm"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "大型運動器材須事先核准",
+      "text": "大型運動器材須在出發前告知並取得航空公司同意，有空間才收運，並依規定收費。",
+      "source": "https://www.allianceairlines.com.au/terms-conditions/",
+      "quote": "Any large sporting equipment, musical instruments or other large items must be advised to us in advance of travel"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "大型樂器須事先核准",
+      "text": "大型樂器須在出發前告知並取得航空公司同意，有空間才收運，並依規定收費；包裝不當可能被拒收。",
+      "source": "https://www.allianceairlines.com.au/terms-conditions/",
+      "quote": "Any large sporting equipment, musical instruments or other large items must be advised to us in advance of travel"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "行動電源最多 2 個",
+      "text": "每人最多帶 2 個行動電源，只能手提，每個不超過 160Wh，超過 100Wh 須事先核准，機上禁止使用。其他備用電池須個別防短路，也只能手提。",
+      "source": "https://www.allianceairlines.com.au/when-we-fly/dangerous-goods-batteries",
+      "quote": "Total of 2 (two) devices not exceeding 160 Wh. Use in cabin is forbidden."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "輪椅與輔具免費託運",
+      "text": "輪椅與輔具免費託運，最重 120 公斤。尺寸上限：Fokker 70/100 為高 65、寬 100、長 125 公分；E190 為高 71、寬 74、長 125 公分。電動輔具須事先申請核准。",
+      "kg": 120,
+      "source": "https://www.allianceairlines.com.au/when-we-fly/dangerous-goods-travelling-safely",
+      "quote": "Operator Approval is required before travelling with a battery powered mobility aid."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "電動腳踏車、滑板車與電動滑板",
+      "text": "車體只能託運，鋰電池須拆下手提且不超過 160Wh；電池超過 160Wh 的電動車具不可手提或託運。",
+      "source": "https://www.allianceairlines.com.au/when-we-fly/dangerous-goods-travelling-safely",
+      "quote": "Electric bikes, scooters and skateboards that batteries exceed 160Wh are prohibited in checked or cabin luggage."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "酒類與彈藥",
+      "text": "酒精濃度超過 24% 至 70% 的酒類每人最多 5 公升，超過 70% 不可攜帶。彈藥須事先核准，只能託運，每人毛重最多 5 公斤。",
+      "source": "https://www.allianceairlines.com.au/when-we-fly/dangerous-goods-travelling-safely",
+      "quote": "You are not carrying more than 5 Litres (limit is per person)."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "包機與礦區通勤航班另有規定",
+      "text": "包機與礦區通勤（FIFO）航班的託運額度由航空公司與包機客戶商定，旅客應向雇主、差旅窗口或包機主辦單位確認。",
+      "source": "https://www.allianceairlines.com.au/when-we-fly/before-you-fly",
+      "quote": "All checked baggage allowances on Alliance Airlines FIFO flights are determined in consultation with the client."
+    }
+  ],
+  "gaps": [
+    "官網只寫 20 公斤，未說明可否分成多件；加件費以件計，因此多件是否收費請向航空公司確認。",
+    "票種說明段仍列 Fokker 50 手提 5 公斤，但行李段與機隊頁只有 Fokker 70/100 與 E190，視為舊資料未收錄。",
+    "超過 20 公斤但未滿 32 公斤的單件怎麼處理，官網說法不一：常見問題頁寫超出免費重量每件收 35 澳幣，行李頁則寫超過重量上限者報到時不收運。",
+    "備用電池總數，電池頁寫 100Wh 以下鋰電池 15 個，危險品頁寫合計 20 個。"
+  ]
+}

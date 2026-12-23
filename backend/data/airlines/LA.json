@@ -1,0 +1,1514 @@
+{
+ "iata": "LA",
+ "name": "南美航空",
+ "nameEn": "LATAM Airlines",
+ "country": "CL",
+ "website": "https://www.latamairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.latamairlines.com/py/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-internacional",
+  "https://www.latamairlines.com/us/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-internacional",
+  "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+  "https://www.latamairlines.com/cl/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+  "https://www.latamairlines.com/br/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-domestico",
+  "https://www.latamairlines.com/br/pt/central-ajuda/perguntas/bagagem/incluido/dimensoes-peso",
+  "https://www.latamairlines.com/ec/es/centro-ayuda/preguntas/necesidades-especiales/bebes-ninos/equipaje-menores",
+  "https://www.latamairlines.com/us/en/experience/prepare-your-trip/baggage/interline-fees",
+  "https://www.latamairlines.com/es/pt/central-ajuda/perguntas/bagagem/especial/equipamento-esportivo",
+  "https://www.latamairlines.com/fr/fr/centre-assistance/questions/bagage/speciaux/instruments-de-musique",
+  "https://www.latamairlines.com/us/en/experience/prepare-your-trip/baggage/restricted-prohibited",
+  "https://www.latamairlines.com/mx/es/centro-ayuda/preguntas/necesidades-especiales/asistencia-especial/silla-ruedas-propia",
+  "https://www.latamairlines.com/br/pt/central-ajuda/perguntas/bagagem/incluido/beneficios-clientes-latam-pass",
+  "https://www.latamairlines.com/us/en/experience/prepare-your-trip/pets-transportation/cabin",
+  "https://s205.q4cdn.com/986550758/files/doc_financials/2025/ar/D2-20-F-Ingl-s-LATAM-12-2025-5.pdf",
+  "https://pontospravoar.com/latam-reduz-franquia-de-bagagem-despachada/",
+  "https://pontospravoar.com/latam-proibe-uso-de-power-banks-durante-voos/",
+  "https://www.melhoresdestinos.com.br/bagagem-de-mao-latam.html",
+  "https://travellote.com/baggage/latam/",
+  "https://www.alternativeairlines.com/latam-airlines"
+ ],
+ "notes": "官網對自動讀取回應 403，額度取自搜尋引擎對官網頁面的摘要，未能逐字對照原頁；箱子尺寸與巴西國內線豪經為第三方資料。經濟艙 Basic、Light 不含託運，Standard、Full 含 1 件；豪經 1 件；商務艙 Standard 1 件、Full 2 件，每件 23 公斤。離島等特殊票種、中美洲與加勒比海航線可能不同，請以機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light",
+    "Standard",
+    "Full"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Standard",
+    "Full"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Full"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.latamairlines.com/us/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-internacional",
+   "quote": "A Basic não inclui mala pequena de 12 kg nem a de 23 kg em voos internacionais"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.latamairlines.com/py/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-internacional",
+   "quote": "la de bodega de 23 kg tiene costo extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/py/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-internacional",
+   "quote": "en Standard y Full la bodega de 23 kg va incluida"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/py/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-internacional",
+   "quote": "En Premium Economy Standard y Full, la maleta de mano es de 16 kg y la de bodega de 23 kg va incluida, 1 pieza en cada caso"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/py/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-internacional",
+   "quote": "En Premium Business Standard, la bodega incluye 1 pieza de 23 kg, y en Full son 2 piezas"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Full"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/py/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-internacional",
+   "quote": "En Premium Business Standard, la bodega incluye 1 pieza de 23 kg, y en Full son 2 piezas"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light"
+   ],
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Basic: el equipaje de mano de 12 kg y el de bodega de 23 kg tienen costo extra. Light: El de bodega de 23 kg tiene costo extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/cl/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Standard y Full incluyen bodega de 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Economy Standard/Full: equipaje de mano de 16 kg y una pieza de bodega de 23 kg incluidos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard"
+   ],
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Business: Standard incluye una pieza de bodega de 23 kg y Full incluye dos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Full"
+   ],
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Business: Standard incluye una pieza de bodega de 23 kg y Full incluye dos"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Basic: el equipaje de mano de 12 kg y el de bodega de 23 kg tienen costo extra. Light: El de bodega de 23 kg tiene costo extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/cl/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Standard y Full incluyen bodega de 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Economy Standard/Full: equipaje de mano de 16 kg y una pieza de bodega de 23 kg incluidos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Business: Standard incluye una pieza de bodega de 23 kg y Full incluye dos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Full"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Business: Standard incluye una pieza de bodega de 23 kg y Full incluye dos"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light"
+   ],
+   "from": [
+    "CO"
+   ],
+   "to": [
+    "CO"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Basic: el equipaje de mano de 12 kg y el de bodega de 23 kg tienen costo extra. Light: El de bodega de 23 kg tiene costo extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "CO"
+   ],
+   "to": [
+    "CO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/cl/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Standard y Full incluyen bodega de 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "CO"
+   ],
+   "to": [
+    "CO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Economy Standard/Full: equipaje de mano de 16 kg y una pieza de bodega de 23 kg incluidos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard"
+   ],
+   "from": [
+    "CO"
+   ],
+   "to": [
+    "CO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Business: Standard incluye una pieza de bodega de 23 kg y Full incluye dos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Full"
+   ],
+   "from": [
+    "CO"
+   ],
+   "to": [
+    "CO"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Business: Standard incluye una pieza de bodega de 23 kg y Full incluye dos"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light"
+   ],
+   "from": [
+    "EC"
+   ],
+   "to": [
+    "EC"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Basic: el equipaje de mano de 12 kg y el de bodega de 23 kg tienen costo extra. Light: El de bodega de 23 kg tiene costo extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "EC"
+   ],
+   "to": [
+    "EC"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/cl/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Standard y Full incluyen bodega de 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "EC"
+   ],
+   "to": [
+    "EC"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Economy Standard/Full: equipaje de mano de 16 kg y una pieza de bodega de 23 kg incluidos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard"
+   ],
+   "from": [
+    "EC"
+   ],
+   "to": [
+    "EC"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Business: Standard incluye una pieza de bodega de 23 kg y Full incluye dos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Full"
+   ],
+   "from": [
+    "EC"
+   ],
+   "to": [
+    "EC"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Business: Standard incluye una pieza de bodega de 23 kg y Full incluye dos"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "BR"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.latamairlines.com/br/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-domestico",
+   "quote": "a tarifa Light inclui mala pequena de até 12 kg, mas a bagagem despachada de 23 kg tem custo extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "BR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.latamairlines.com/br/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-domestico",
+   "quote": "Tarifas Standard e Full: Incluem uma mala de 23 kg na Economy"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "BR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "第三方資料（2023 年 1 月，當時票種稱 Plus、Top），巴西國內線豪經的現行表格未能在官網核實。",
+   "source": "https://pontospravoar.com/latam-reduz-franquia-de-bagagem-despachada/",
+   "quote": "nova franquia passou a ser de 1 bagagem despachada de até 23 quilos"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/us/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-internacional",
+   "quote": "A Basic não inclui mala pequena de 12 kg nem a de 23 kg em voos internacionais"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/us/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-internacional",
+   "quote": "A mala pequena de até 12 kg é cobrada na Light e incluída na Standard e na Full"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/us/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-internacional",
+   "quote": "A Basic não inclui mala pequena de 12 kg nem a de 23 kg em voos internacionais"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/py/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-internacional",
+   "quote": "en Light la maleta de mano de 12 kg es de 1 pieza"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/us/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-internacional",
+   "quote": "A mala pequena de até 12 kg é cobrada na Light e incluída na Standard e na Full"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/py/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-internacional",
+   "quote": "En Premium Economy Standard y Full, la maleta de mano es de 16 kg y la de bodega de 23 kg va incluida, 1 pieza en cada caso"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/us/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-internacional",
+   "quote": "Premium Business: A Standard inclui 1 mala de 23 kg e a Full inclui 2, ambas com mala pequena de 16 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "摘要只寫 2 件，沒有寫每件重量；其他航線為每件 16 公斤。箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/py/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-internacional",
+   "quote": "los vuelos entre Sudamérica y África, o entre Sudamérica y Oceanía, dan 2 equipajes de cabina en Premium Business"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Basic: un bolso o mochila pequeña. El equipaje de mano de 12 kg y el de bodega de 23 kg tienen costo extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Full"
+   ],
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Light: bolso pequeño y equipaje de mano de 12 kg incluidos"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Economy Standard/Full: equipaje de mano de 16 kg y una pieza de bodega de 23 kg incluidos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Para Premium Economy y Premium Business, las tablas de esa página coinciden con las internacionales"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Basic: un bolso o mochila pequeña. El equipaje de mano de 12 kg y el de bodega de 23 kg tienen costo extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Full"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Light: bolso pequeño y equipaje de mano de 12 kg incluidos"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Economy Standard/Full: equipaje de mano de 16 kg y una pieza de bodega de 23 kg incluidos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Para Premium Economy y Premium Business, las tablas de esa página coinciden con las internacionales"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "CO"
+   ],
+   "to": [
+    "CO"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Basic: un bolso o mochila pequeña. El equipaje de mano de 12 kg y el de bodega de 23 kg tienen costo extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Full"
+   ],
+   "from": [
+    "CO"
+   ],
+   "to": [
+    "CO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Light: bolso pequeño y equipaje de mano de 12 kg incluidos"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "CO"
+   ],
+   "to": [
+    "CO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Economy Standard/Full: equipaje de mano de 16 kg y una pieza de bodega de 23 kg incluidos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "CO"
+   ],
+   "to": [
+    "CO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Para Premium Economy y Premium Business, las tablas de esa página coinciden con las internacionales"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "EC"
+   ],
+   "to": [
+    "EC"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Basic: un bolso o mochila pequeña. El equipaje de mano de 12 kg y el de bodega de 23 kg tienen costo extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Full"
+   ],
+   "from": [
+    "EC"
+   ],
+   "to": [
+    "EC"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Light: bolso pequeño y equipaje de mano de 12 kg incluidos"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "EC"
+   ],
+   "to": [
+    "EC"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Premium Economy Standard/Full: equipaje de mano de 16 kg y una pieza de bodega de 23 kg incluidos"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Full"
+   ],
+   "from": [
+    "EC"
+   ],
+   "to": [
+    "EC"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/co/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+   "quote": "Para Premium Economy y Premium Business, las tablas de esa página coinciden con las internacionales"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "BR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "件數與限重為官網頁面的搜尋摘要，箱子尺寸為第三方資料。",
+   "source": "https://www.latamairlines.com/br/pt/central-ajuda/perguntas/compras/assistencia/tarifas-passagem-domestico",
+   "quote": "a tarifa Light inclui mala pequena de até 12 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "BR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 16,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "第三方資料（2023 年 6 月），巴西國內線豪經未能在官網核實。",
+   "source": "https://www.melhoresdestinos.com.br/bagagem-de-mao-latam.html",
+   "quote": "16 kg nas cabines Premium Business ou Premium Economy"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "未滿 2 歲且不占位的嬰兒，可多帶 1 個 45×35×20 公分以內的小包，另可免費帶折疊式嬰兒車、攜帶式搖籃或合格汽車座椅，客艙放不下時免費託運。嬰兒票不含託運行李，需要時可用同行成人名義加購。",
+   "source": "https://www.latamairlines.com/ec/es/centro-ayuda/preguntas/necesidades-especiales/bebes-ninos/equipaje-menores",
+   "quote": "La tarifa infante no incluye equipaje de bodega"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超過 23 公斤的行李（一般航線）",
+   "text": "單件超過 23 公斤要付超重費，多數航線單件最重 45 公斤，再重就不能搭載，須改洽 LATAM Cargo。",
+   "source": "https://www.latamairlines.com/br/pt/central-ajuda/perguntas/bagagem/incluido/dimensoes-peso",
+   "quote": "Para os demais destinos, o excesso pode chegar a 45 kg por peça"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "AR",
+    "AW",
+    "CU",
+    "@EUROPE",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS",
+    "ZA",
+    "VE"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤的航線",
+   "text": "起訖或經停阿根廷、阿魯巴、古巴、歐洲、大洋洲、南非或委內瑞拉的航班，單件最重 32 公斤，超過 23 公斤的部分要付超重費。官網不同頁面的地點清單略有出入，其中一頁沒有列出古巴。",
+   "source": "https://www.latamairlines.com/br/pt/central-ajuda/perguntas/bagagem/incluido/dimensoes-peso",
+   "quote": "o excesso permitido vai até 32 kg por peça, mediante taxa extra"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李尺寸上限",
+   "text": "每件長寬高合計以 158 公分為限，超過要付超大費，最大 300 公分。加購件數、超重與超大費分開計算，會累加收取。",
+   "maxLinearCm": 300,
+   "source": "https://www.latamairlines.com/br/pt/central-ajuda/perguntas/bagagem/incluido/dimensoes-peso",
+   "quote": "com excesso de dimensão de até 300 cm lineares, mediante pagamento extra"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "票價不含託運或件數不夠時可加購，價格依購買時間、票種、季節與航線變動。第 1 件的參考價為哥倫比亞 55,000 披索、厄瓜多與祕魯 20 美元。金額是官網參考價，未標示生效日，以付款時為準。",
+   "fee": "參考價：哥倫比亞 COP 55,000；厄瓜多、祕魯 USD 20",
+   "source": "https://www.latamairlines.com/us/en/experience/prepare-your-trip/baggage/interline-fees",
+   "quote": "precios de primera maleta extra de COP 55.000 en Colombia y US$ 20 en Ecuador y Perú"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與腳踏車",
+   "text": "運動器材以特殊行李付費託運，依航線收固定費用，最重 45 公斤、長寬高合計 300 公分以內；單件上限 32 公斤的航線依該上限。腳踏車須無馬達並妥善包裝，輪胎洩氣、拆下踏板、把手固定於側面，電動腳踏車不收。",
+   "source": "https://www.latamairlines.com/es/pt/central-ajuda/perguntas/bagagem/especial/equipamento-esportivo",
+   "quote": "O peso permitido é de até 45 kg, com no máximo 300 cm lineares"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器符合手提尺寸與重量時可帶上機，否則以特殊行李付費託運。大提琴、低音號、低音提琴與大鼓須用硬殼箱包裝。",
+   "source": "https://www.latamairlines.com/fr/fr/centre-assistance/questions/bagage/speciaux/instruments-de-musique",
+   "quote": "Violoncelo, tuba, contrabaixo e bumbo precisam ir em estojo rígido"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能隨身攜帶，不可託運，每人最多 2 個，每個不超過 100 Wh。須放在前方座椅口袋或隨身小包，不可放上方置物櫃。手提行李在登機門改託運時須先取出。機上不可使用或充電（禁用與收納細節取自第三方報導，2026 年 5 月）。",
+   "source": "https://www.latamairlines.com/us/en/experience/prepare-your-trip/baggage/restricted-prohibited",
+   "quote": "limiting the number of power banks allowed on board to a maximum of 2 per passenger, each with a capacity of up to 100 Wh"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自備輪椅",
+   "text": "自備輪椅免費運送，不占行李額度，請在起飛前 48 小時聯絡航空公司。鋰電池輪椅限 1 顆 300 Wh 以內，或 2 顆各 160 Wh 以內。",
+   "source": "https://www.latamairlines.com/mx/es/centro-ayuda/preguntas/necesidades-especiales/asistencia-especial/silla-ruedas-propia",
+   "quote": "puedes transportarla si usa una batería que no supere los 300 Wh o 2 baterías no superen los 160 Wh cada una"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "LATAM Pass 會員加額",
+   "text": "LATAM Pass 的 Platinum、Black、Black Signature 會員可多免費託運 1 件 23 公斤。官網列出的適用票種為 Light、Plus、Top，不含 Basic。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.latamairlines.com/br/pt/central-ajuda/perguntas/bagagem/incluido/beneficios-clientes-latam-pass",
+   "quote": "Clientes Platinum, Black e Black Signature podem levar 1 bagagem despachada adicional de 23 kg sem custo"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客艙寵物",
+   "text": "LATAM 自營航班每人可帶 1 隻寵物進客艙，限經濟艙（每班最多 5 隻）與豪華經濟艙（每班 1 隻），Premium Business 不收。寵物籠不可有輪子，最大 36×33×19 公分，須能放進前方座位下。",
+   "source": "https://www.latamairlines.com/us/en/experience/prepare-your-trip/pets-transportation/cabin",
+   "quote": "only available in the Premium Economy (1 pet per flight) and Economy (up to 5 per flight) cabins"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "豪華經濟艙專用置物櫃",
+   "text": "A320 系列客機的豪華經濟艙設有專用的手提行李上方置物櫃，中間座位不售出。",
+   "cabins": [
+    "premium_economy"
+   ],
+   "source": "https://s205.q4cdn.com/986550758/files/doc_financials/2025/ar/D2-20-F-Ingl-s-LATAM-12-2025-5.pdf",
+   "quote": "an exclusive overhead bin for carry-on luggage and a blocked middle seat"
+  }
+ ],
+ "gaps": [
+  "官網各國站對直接讀取回應 403，依規定停止嘗試。quote 是搜尋引擎對官網頁面的摘要文字，不保證與原頁逐字相同；這批摘要是整理 LATAM 其他代碼時取得，本次已對照，但搜尋額度用盡，未能重新查詢。",
+  "國際線 Light 是否含 12 公斤手提有矛盾：官網一張南美洲以外航線的表列為加購，另一頁與英文頁列為包含。南美洲內採包含，其他國際線的 Light 手提未列。",
+  "摘要說國際線額度頁不適用巴西出發與中美洲、加勒比海航線，這些航線的專屬表格未取得，暫沿用一般國際線額度。",
+  "官網稱 Basic 不在巴西出發的航線販售，但規則仍列為所有國際線；巴西出發的實際最低票種可能是 Light，兩者託運都是 0 件。",
+  "官網部分頁面仍寫手提 10 公斤與舊票種名稱 Plus、Top，這裡採 12 公斤與 Standard、Full。國際線頁另寫隨身小包可達 10 公斤，但只見於一頁，未列入規則。",
+  "國內線（智利、祕魯、哥倫比亞、厄瓜多）與巴西國內線的 Standard 手提，摘要沒有逐一列出，因此未列；巴西的 Full 也未列。",
+  "智利、祕魯、哥倫比亞、厄瓜多國內線額度出自集團共用頁，未逐國核對；復活節島、加拉巴哥等離島特殊票種未查到。",
+  "國內線列有 Premium Business，但各國國內線是否實際販售未能確認；巴西國內線沒有查到，未列商務艙。",
+  "超重、超大與運動器材的各航線現行費用未取得；巴西幣參考價以 2021 年匯率計算，已過時，未列。",
+  "會員加額是否適用巴西國內線較低等級，第三方說法較寬（2021、2024 年），未能核實，採官網列出的等級。"
+ ]
+}

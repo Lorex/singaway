@@ -1,0 +1,217 @@
+{
+  "iata": "IR",
+  "name": "伊朗航空",
+  "nameEn": "Iran Air",
+  "country": "IR",
+  "website": "https://www.iranair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.iranair.com/en/destination-rules",
+    "https://www.iranair.com/en/faq",
+    "https://airlinesbaggage.com/iran-air-baggage-allowance-fees/",
+    "https://www.alternativeairlines.com/iran-air",
+    "https://en.wikipedia.org/wiki/Iran_Air"
+  ],
+  "notes": "官網網域在查詢當日無法解析，未能開啟原頁。國際線額度與手提規定為第三方資料，取自 airlinesbaggage.com（標示 2026-11-21 更新，手提規定註明引自官網）。嬰兒額度與單件上限取自官網頁面的搜尋摘要。託運額度依訂位代碼區分，來源沒有寫艙等，本檔依慣例把 Q、M、O、V 列為經濟艙，C、J 列為商務艙（Homa）。來源未列 Y 等其他代碼，實際額度可能更高，請以機票記載為準。國內線額度查不到。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Q/M/O"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "rbd": true,
+      "source": "https://airlinesbaggage.com/iran-air-baggage-allowance-fees/",
+      "quote": "Fare classes Q, M and O: 20 kg. Fare class V: 25 kg. Fare class C: 30 kg. Fare class J: 35 kg.",
+      "notes": "第三方資料；艙等由訂位代碼慣例推定，來源未寫明。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD V"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 25,
+      "rbd": true,
+      "source": "https://airlinesbaggage.com/iran-air-baggage-allowance-fees/",
+      "quote": "Fare classes Q, M and O: 20 kg. Fare class V: 25 kg. Fare class C: 30 kg. Fare class J: 35 kg.",
+      "notes": "第三方資料；艙等由訂位代碼慣例推定，來源未寫明。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "RBD C"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "rbd": true,
+      "source": "https://airlinesbaggage.com/iran-air-baggage-allowance-fees/",
+      "quote": "Fare classes Q, M and O: 20 kg. Fare class V: 25 kg. Fare class C: 30 kg. Fare class J: 35 kg.",
+      "notes": "第三方資料；艙等由訂位代碼慣例推定，來源未寫明。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "RBD J"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 35,
+      "rbd": true,
+      "source": "https://airlinesbaggage.com/iran-air-baggage-allowance-fees/",
+      "quote": "Fare classes Q, M and O: 20 kg. Fare class V: 25 kg. Fare class C: 30 kg. Fare class J: 35 kg.",
+      "notes": "第三方資料；艙等由訂位代碼慣例推定，來源未寫明。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        56,
+        45,
+        25
+      ],
+      "source": "https://airlinesbaggage.com/iran-air-baggage-allowance-fees/",
+      "quote": "Economy: 5 kg. Homa (Business): 7 kg. Maximum size: 56 cm length, 45 cm width and 25 cm height."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        45,
+        25
+      ],
+      "source": "https://airlinesbaggage.com/iran-air-baggage-allowance-fees/",
+      "quote": "Economy: 5 kg. Homa (Business): 7 kg. Maximum size: 56 cm length, 45 cm width and 25 cm height."
+    }
+  ],
+  "special": [
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童託運額度",
+      "text": "國際線兒童的免費託運額度與成人相同，依機票的訂位代碼計算。",
+      "scope": "international",
+      "source": "https://airlinesbaggage.com/iran-air-baggage-allowance-fees/",
+      "quote": "the free checked baggage allowance depends on the fare class of your ticket (adults and children)"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度與嬰兒車",
+      "text": "國際線支付成人票價 10% 的嬰兒可託運 1 件 10 公斤行李，另可帶 1 台折疊式嬰兒車，各艙等相同。",
+      "scope": "international",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://www.iranair.com/en/destination-rules",
+      "quote": "infants paying 10% of the total fare get a 10-kilogram piece plus a collapsible stroller, regardless of class（搜尋摘要）"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 23 公斤",
+      "text": "不論機票的免費額度多少，每件託運行李不得超過 23 公斤。額度超過 23 公斤時，請分裝成多件。",
+      "kg": 23,
+      "source": "https://www.iranair.com/en/faq",
+      "quote": "pieces are capped at 23 kg regardless of the free allowance on the ticket（搜尋摘要）"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李",
+      "text": "超過免費額度的行李要另外付費，金額請向航空公司查詢。",
+      "source": "https://airlinesbaggage.com/iran-air-baggage-allowance-fees/",
+      "quote": "Baggage over the free allowance is charged."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "特殊行李",
+      "text": "運動器材、樂器與寵物適用另外的特殊行李規定，可能加收費用，出發前請先聯絡航空公司。",
+      "source": "https://airlinesbaggage.com/iran-air-baggage-allowance-fees/",
+      "quote": "Sports equipment, musical instruments, pets and other special items follow Iran Air’s own special baggage rules, and extra charges can apply."
+    }
+  ],
+  "gaps": [
+    "官網 iranair.com 無法解析網域；iranair.at 與 iranair.se 雖可開啟，但不是航空公司的官方網站，未採用。規則只能靠搜尋摘要與第三方資料。",
+    "Alternative Airlines 寫經濟艙 30 公斤、Homa 艙 40 公斤、手提 5 公斤且 50×30×20 公分，與採用的來源不同；該頁未標日期，因此採用標示 2026-11-21 更新的來源。",
+    "來源只列 6 個訂位代碼，沒有全額經濟艙 Y 等其他代碼，無法確認經濟艙與商務艙額度已列全，未填 familySets。",
+    "國內線託運額度查不到。",
+    "查不到超大行李、超額費率與行動電源規定。",
+    "嬰兒 10 公斤與單件 23 公斤上限只有搜尋摘要，複核時官網仍打不開，未能再次核對原文。"
+  ]
+}

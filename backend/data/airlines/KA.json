@@ -1,0 +1,544 @@
+{
+  "iata": "KA",
+  "name": "游牧航空",
+  "nameEn": "Aero Nomad Airlines",
+  "country": "KG",
+  "website": "https://aeronomad.kg",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://aeronomad.kg/en/information/baggageandluggage",
+    "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+    "https://aeronomad.kg/media/luggage_info/icons/3.png",
+    "https://aeronomad.kg/media/pdfofer/%D0%9E%D0%A1%D0%9D%D0%9E%D0%92%D0%9D%D0%AB%D0%95%20%D0%A3%D0%A1%D0%9B%D0%9E%D0%92%D0%98%D0%AF%20%D0%94%D0%9E%D0%93%D0%9E%D0%92%D0%9E%D0%A0%D0%90%20%D0%9F%D0%95%D0%A0%D0%95%D0%92%D0%9E%D0%97%D0%9A%D0%98%20%D0%9F%D0%90%D0%A1%D0%A1%D0%90%D0%96%D0%98%D0%A0%D0%9E%D0%92%20%D0%98%20%D0%91%D0%90%D0%93%D0%90%D0%96%D0%90%20%D0%9E%D0%A1%D0%9E%D0%9E%20%D0%90%D0%AD%D0%A0%D0%9E%20%D0%9D%D0%9E%D0%9C%D0%90%D0%94%20%D0%AD%D0%98%CC%86%D0%A0%D0%9B%D0%90%D0%98%CC%86%D0%9D%D0%A1_ru.pdf",
+    "https://aeronomad.kg/ru/information/tripwithkids",
+    "https://aeronomad.kg/ru/information/flightschedule",
+    "https://aeronomad.kg/ru/information/tripwithpets",
+    "https://aeronomad.kg/ru/information/prm",
+    "https://aeronomad.kg/ru/aboutus/faq",
+    "https://en.wikipedia.org/wiki/Aero_Nomad_Airlines",
+    "https://aeronomad.kg/media/luggage_info/icons/%D0%A0%D0%A3.png",
+    "https://aeronomad.kg/api/v1/ours-client/faq-sections/detail/38/"
+  ],
+  "notes": "代碼 KA 已由官網航班表（KA503 等）與訂位系統確認，KA 原屬已停業的國泰港龍。官網的行李表是圖片，按航線列出，本檔只記錄表上有的航點。票種 Lite、Standard、Premium 只在德里與國內線標示名稱。官網只提到經濟艙。每件託運不得超過 30 公斤。比什凱克機場在本資料以 BSZ 表示（舊代碼 FRU）。中文名為意譯。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Standard"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "30 公斤方案",
+        "40 公斤方案"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Standard",
+        "Premium"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BSZ",
+        "OSS"
+      ],
+      "to": [
+        "VKO",
+        "SVO",
+        "DME",
+        "ZIA",
+        "SGC",
+        "OVB"
+      ],
+      "totalKg": 20,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "maxLinearCm": 203,
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "Moscow, Surgut, Novosibirsk | Adult 20 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BSZ",
+        "OSS"
+      ],
+      "to": [
+        "PQC",
+        "CXR"
+      ],
+      "totalKg": 20,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "maxLinearCm": 203,
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "Phu Quoc, Nha Trang | Adult 20 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BSZ",
+        "OSS"
+      ],
+      "to": [
+        "ISB",
+        "LHE"
+      ],
+      "totalKg": 27,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "maxLinearCm": 203,
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "Islamabad, Lahore | Adult 27 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Лайт"
+      ],
+      "from": [
+        "BSZ",
+        "OSS"
+      ],
+      "to": [
+        "DEL"
+      ],
+      "totalKg": 30,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "maxLinearCm": 203,
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "*Delhi | Lite 30 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Стандарт"
+      ],
+      "from": [
+        "BSZ",
+        "OSS"
+      ],
+      "to": [
+        "DEL"
+      ],
+      "totalKg": 40,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "maxLinearCm": 203,
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "*Delhi | Standard 40 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "30 公斤方案"
+      ],
+      "from": [
+        "BSZ",
+        "OSS"
+      ],
+      "to": [
+        "URC"
+      ],
+      "rbd": true,
+      "notes": "官網列出 30 與 40 公斤兩種額度，沒有標示票種名稱。",
+      "totalKg": 30,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "maxLinearCm": 203,
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "Urumqi | Adult 30 kg / 40 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "40 公斤方案"
+      ],
+      "from": [
+        "BSZ",
+        "OSS"
+      ],
+      "to": [
+        "URC"
+      ],
+      "rbd": true,
+      "notes": "官網列出 30 與 40 公斤兩種額度，沒有標示票種名稱。",
+      "totalKg": 40,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "maxLinearCm": 203,
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "Urumqi | Adult 30 kg / 40 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Лайт",
+        "Standard",
+        "Стандарт",
+        "Premium",
+        "Премиум"
+      ],
+      "from": [
+        "BSZ"
+      ],
+      "to": [
+        "OSS"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "maxLinearCm": 203,
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "Osh, Bishkek | Lite, Standard, Premium | Adult 15 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BSZ",
+        "OSS"
+      ],
+      "to": [
+        "VKO",
+        "SVO",
+        "DME",
+        "ZIA",
+        "SGC",
+        "OVB",
+        "PQC",
+        "CXR"
+      ],
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalKg": 2,
+      "notes": "個人物品三邊合計不超過 92 公分。",
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "Moscow, Surgut, Novosibirsk 5 kg; Phu Quoc, Nha Trang 5 kg | Hand baggage (55*40*20cm, 115 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BSZ",
+        "OSS"
+      ],
+      "to": [
+        "DEL",
+        "ISB",
+        "LHE",
+        "URC"
+      ],
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalKg": 2,
+      "notes": "個人物品三邊合計不超過 92 公分。",
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "Delhi 7 kg; Islamabad, Lahore 7 kg; Urumqi 7 kg | Hand baggage (55*40*20cm, 115 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BSZ"
+      ],
+      "to": [
+        "OSS"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalKg": 2,
+      "notes": "個人物品三邊合計不超過 92 公分。",
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "Osh, Bishkek 5 kg | Hand baggage (55*40*20cm, 115 cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線嬰兒額度",
+      "text": "國際線未滿 2 歲、不占位的嬰兒可託運 10 公斤，另可手提 5 公斤，手提限途中需要的食品、尿布、衣物等用品。",
+      "scope": "international",
+      "kg": 10,
+      "source": "https://aeronomad.kg/ru/information/tripwithkids",
+      "quote": "зарегистрированный багаж — до 10 кг; ручная кладь — до 5 кг"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "KG"
+      ],
+      "to": [
+        "KG"
+      ],
+      "title": "國內線嬰兒額度",
+      "text": "國內線不占位的嬰兒只能手提 5 公斤，沒有託運額度。",
+      "scope": "domestic",
+      "source": "https://aeronomad.kg/ru/information/tripwithkids",
+      "quote": "разрешается только ручная кладь — до 5 кг; провоз зарегистрированного багажа не предусмотрен"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒推車與提籃",
+      "text": "未滿 2 歲嬰兒的提籃，以及 5 歲以下兒童的輕便折疊推車，可在免費額度外放貨艙運送，並可使用到機門口。運送合約另限制折疊後三邊合計 118 公分（55×40×23 公分）。",
+      "source": "https://aeronomad.kg/en/information/baggageandluggage",
+      "quote": "Детская люлька-колыбелька для ребенка до двух лет; Детская легкая складная коляска для ребенка до пяти лет"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運上限 30 公斤",
+      "text": "不論額度多少，每件託運行李都不得超過 30 公斤。額度為 40 公斤時須分成多件。",
+      "kg": 30,
+      "source": "https://aeronomad.kg/en/information/baggageandluggage",
+      "quote": "ни при каких условиях вес одного места багажа не должна превышать 30 кг"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運尺寸上限",
+      "text": "每件託運行李上限 50×50×103 公分，三邊合計不得超過 203 公分。",
+      "maxLinearCm": 203,
+      "source": "https://aeronomad.kg/media/luggage_info/icons/ENG.png",
+      "quote": "Checked baggage (50*50*103 cm, total of three dimensions not more than 203 cm)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線超重行李費",
+      "text": "超重按公斤計費，起飛 24 小時前在官網預購較便宜。未預訂的超重行李，在艙位不足時可能拒收。",
+      "scope": "international",
+      "fee": "每公斤：莫斯科、蘇爾古特、烏魯木齊預購 USD 4、機場 USD 5；德里、伊斯蘭馬巴德預購 USD 6、機場 USD 7",
+      "source": "https://aeronomad.kg/media/luggage_info/icons/3.png",
+      "quote": "Russian Federation (Moscow, Surgut) 4 $ / 5 $; Delhi/Islamabad 6 $ / 7 $; Urumqi 4 $ / 5 $"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "BSZ"
+      ],
+      "to": [
+        "OSS"
+      ],
+      "title": "國內線超重行李費",
+      "text": "比什凱克與奧什之間超重按公斤計費，起飛 24 小時前在官網預購較便宜。",
+      "scope": "domestic",
+      "fee": "每公斤預購 130 索姆、機場 150 索姆",
+      "source": "https://aeronomad.kg/media/luggage_info/icons/3.png",
+      "quote": "Osh: 130 som in advance, 150 som at check-in per 1 kg"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "自行車須折疊並妥善包裝、拆下踏板、輪胎放氣，按加購行李收費。",
+      "source": "https://aeronomad.kg/api/v1/ours-client/faq-sections/detail/37/",
+      "quote": "Велосипед принимается к перевозке в сложенном виде и оплачивается как дополнительный багаж"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滑雪與曲棍球裝備",
+      "text": "沒有其他託運行李時，1 套滑雪板或單板裝備可算在免費額度內，重量與尺寸不得超過額度。曲棍球裝備按超重行李辦理，建議裝成一袋。",
+      "pieces": 1,
+      "source": "https://aeronomad.kg/api/v1/ours-client/faq-sections/detail/41/",
+      "quote": "Спортивное снаряжение (одно место) входит в норму бесплатного провоза багажа … если у пассажира отсутствует основной оплаченный багаж"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "釣竿與球拍",
+      "text": "釣竿只能託運，須裝進硬筒或專用竿袋。網球拍放得進 55×40×20 公分、且手提總重不超過上限時，可以帶進客艙。",
+      "source": "https://aeronomad.kg/api/v1/ours-client/faq-sections/detail/38/",
+      "quote": "Только в багаже. Упакуйте в жёсткий тубус или специальный чехол для удочек."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "行動電源限 100Wh 以內，只能手提，不可託運。機上禁止使用，須放在座位下或前方椅背口袋。筆電也只能手提。超過 160Wh 的鋰電池不可託運。",
+      "source": "https://aeronomad.kg/en/information/baggageandluggage",
+      "quote": "Внешние аккумуляторы (Power Bank) мощностью до 100 Вт/ч (их запрещено сдавать в багаж)"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動滑板車",
+      "text": "電動滑板車電池超過 100Wh 或不可拆時，手提與託運都不收。電池可拆且在 100Wh 以內時，車身可託運，電池須隨身攜帶。",
+      "source": "https://aeronomad.kg/api/v1/ours-client/faq-sections/detail/35/",
+      "quote": "Батарея мощнее 100 Вт·ч (большинство именно такие). Аккумулятор несъёмный"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "旅客自用輪椅可免費運送，不計入託運額度，可使用到登機前。須在訂位時或起飛 48 小時前告知，電動輪椅要先取得航空公司同意。",
+      "source": "https://aeronomad.kg/ru/information/prm",
+      "quote": "Собственная кресло-коляска перевозится бесплатно сверх установленной нормы зарегистрированного багажа"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物須事先徵得同意，不可使用免費行李額度。客艙限連籠 8 公斤、45×30×25 公分，更重的放貨艙，50 公斤以上走貨運。",
+      "fee": "客艙 USD 65–80、國內 2,400 索姆；貨艙每公斤 USD 8–10、國內 300 索姆",
+      "source": "https://aeronomad.kg/ru/information/tripwithpets",
+      "quote": "вес контейнера не должен превышать 8кг. Перевозка животных весом тяжелее 8кг осуществляется в багажном отделении"
+    }
+  ],
+  "gaps": [
+    "官網行李表沒有塔什干，但航班表有比什凱克往返塔什干的 KA708 等航班，額度無從確認，未填。加爾各答與其他包機航點也沒有額度。",
+    "烏魯木齊列出 30 與 40 公斤兩種額度，沒有標示對應票種。德里旁的星號在表上沒有說明。",
+    "莫斯科、伊斯蘭馬巴德、拉合爾與越南航線沒有標示票種名稱，表上各航線只有單一額度，因此視為所有票種相同。",
+    "嬰兒推車的免費年齡，行李頁寫 5 歲以下，常見問題寫 2 歲以下，採用行李頁。118 公分的尺寸限制只見於運送合約。",
+    "運送合約另允許 2 公斤以內、三邊合計 92 公分的個人物品，沒有寫明件數。",
+    "客艙寵物籠官網寫 45×30×25 公分「或三邊合計 126 公分」，兩者不相符。",
+    "電動滑板車在常見問題可有條件託運，但禁運圖表標示鋰電池代步工具一律不收，出發前須向航空公司確認。",
+    "超重費表沒有列新西伯利亞、拉合爾與越南。查不到樂器規定與會員加額。",
+    "國際線票種表沒有 Premium，無法確認是否販售及其額度。",
+    "常見問題一律寫手提 5 公斤，行李表則為德里、伊斯蘭馬巴德、拉合爾、烏魯木齊 7 公斤，採用行李表。"
+  ]
+}

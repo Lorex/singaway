@@ -1,0 +1,676 @@
+{
+ "iata": "G5",
+ "name": "華夏航空",
+ "nameEn": "China Express Airlines",
+ "country": "CN",
+ "website": "https://www.chinaexpressair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.chinaexpressair.com/",
+  "https://www.chinaexpressair.com/help/tvl/luggage/718.html",
+  "https://www.chinaexpressair.com/help/tvl/luggage/717.html",
+  "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+  "https://www.chinaexpressair.com/help/tkt/passengerNotice/3069.html",
+  "https://www.chinaexpressair.com/help/tkt/passengerNotice/3074.html",
+  "https://www.chinaexpressair.com/help/tkt/cabinPriceFee/2889.html",
+  "https://www.chinaexpressair.com/help/tvl/zengzhifuwu/2787.html",
+  "https://www.chinaexpressair.com/help/tvl/zengzhifuwu/2786.html"
+ ],
+ "notes": "適用華夏航空實際承運的航班。國內線經濟艙依訂位艙等分 0、10、20 公斤，購票頁面顯示不同時以購票頁面為準。國際及地區航線自 2024 年 2 月 1 日出票起採計件制，中國內地往返日本、韓國另有較高額度，美洲及其他特殊航線未公布。運輸總條件採 2026 年 10 月 31 日起的版本。國際線銷售規定另載明免費行李額以系統顯示為準。國際線託運每件單邊不得超過 100 公分。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/D/T/J/W/N",
+    "RBD H/M/G/S/L/Q/E/R/O",
+    "华夏尊享",
+    "RBD V/X/P/K/U"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/D/T/J/W/N"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/718.html",
+   "quote": "B/I/Y/D/T 20KG；J/W 20KG；N 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD H/M/G/S/L/Q/E/R/O"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/718.html",
+   "quote": "H/M/G/S/L/Q/E 10KG；R 10KG；O 10KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "华夏尊享",
+    "華夏尊享"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.chinaexpressair.com/help/tvl/zengzhifuwu/2787.html",
+   "quote": "产品舱位：Z舱；享10KG托运行李额。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD V/X/P/K/U"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/718.html",
+   "quote": "V/X/P/K 0KG；U 0KG"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.chinaexpressair.com/help/tkt/passengerNotice/3069.html",
+   "quote": "持超级经济舱（B/I）及经济舱（Y/D/T）票价的旅客，免费托运行李额为20KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.chinaexpressair.com/help/tkt/passengerNotice/3069.html",
+   "quote": "持公务舱（C/A）票价的旅客，免费托运行李额为30KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "JP",
+    "KR",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "经济舱 1件 23公斤（50磅） 158厘米（62英寸）(单边最大不超过100厘米)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "JP",
+    "KR",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "超级经济舱 1件 32公斤（70磅） 158厘米（62英寸）(单边最大不超过100厘米)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "JP",
+    "KR",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "公务舱 2件 32公斤（70磅） 158厘米（62英寸）(单边最大不超过100厘米)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "中国（港澳台地区除外）与日本、韩国之间的双向航线 经济舱 2件 23公斤（50磅）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "中国（港澳台地区除外）与日本、韩国之间的双向航线 超级经济舱 2件 23公斤（50磅）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "中国（港澳台地区除外）与日本、韩国之间的双向航线 公务舱 2件 32公斤（70磅）"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/717.html",
+   "quote": "超级经济舱/经济舱 一件，重量不超过8公斤（单件行李尺寸不得超过20×30×40厘米）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/717.html",
+   "quote": "超级经济舱/经济舱 一件，重量不超过8公斤（单件行李尺寸不得超过20×30×40厘米）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    35,
+    20
+   ],
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/717.html",
+   "quote": "公务舱 两件，每件重量不超过8公斤（单件行李尺寸不得超过20×35×55厘米）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    35,
+    20
+   ],
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "经济舱 1件 8公斤（18磅） 每件非托运行李的体积均不得超过20×35×55厘米"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    35,
+    20
+   ],
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "超级经济舱 1件 8公斤（18磅） 每件非托运行李的体积均不得超过20×35×55厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    35,
+    20
+   ],
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "公务舱 1件 8公斤（18磅） 每件非托运行李的体积均不得超过20×35×55厘米"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "持嬰兒票的旅客沒有免費行李額，但可免費攜帶 1 輛符合手提尺寸的嬰兒車，或免費託運 1 輛符合託運尺寸的嬰兒車。",
+   "source": "https://www.chinaexpressair.com/help/tkt/passengerNotice/3069.html",
+   "quote": "持婴儿票的旅客，无免费行李额，可免费携带一件符合华夏航空非托运行李尺寸标准的婴儿车，或免费托运一部符合托运行李尺寸标准的婴儿车"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線手提超尺寸登機口收費",
+   "text": "經濟艙與超級經濟艙手提超過 20×30×40 公分但不超過 20×35×55 公分時，須在登機口付費，且條件允許才能帶上機，否則改為託運。",
+   "fee": "CNY 200／件",
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/717.html",
+   "quote": "登机口按逾重行李登机口收费标准（200元/件）收取费用后，方可办理非托运行李运输"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線託運單件上限",
+   "text": "國內線每件託運行李不得超過 50 公斤，尺寸不得超過 40×60×100 公分，超過不予託運。",
+   "source": "https://www.chinaexpressair.com/help/tkt/passengerNotice/3069.html",
+   "quote": "托运行李的重量每件不能超过50公斤，体积不能超过40×60×100厘米，超过上述重量、体积限制的行李，不予托运"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線託運單件上限",
+   "text": "國際及地區航線每件不得超過 32 公斤，三邊合計須在 60 至 200 公分之間，單邊不超過 100 公分，超過無法託運。",
+   "source": "https://www.chinaexpressair.com/help/tkt/passengerNotice/3074.html",
+   "quote": "最大尺寸不得超过200厘米或78英寸（单边最大不超过100厘米），包括滑轮和把手。托运行李单件最大重量不得超过32公斤或70磅"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線加購與逾重費",
+   "text": "國內線可在官網、小程式、客服或訂票平台先買 5 至 40 公斤行李額，比機場櫃檯按公斤計費便宜。",
+   "fee": "線上 20 公斤依航程 CNY 180／220／255；機場櫃檯 CNY 10／13／15 每公斤",
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/718.html",
+   "quote": "（线上）0-800公里 5KG 45、20KG 180；(线下)机场值机柜台 10元/公斤、13元/公斤、15元/公斤"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "JP",
+    "KR",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "title": "國際線超限費",
+   "text": "日本、韓國與美洲以外的國際及地區航線按件收費，超件、超重、超尺寸會疊加計算。",
+   "fee": "超件第 1 件 CNY 800／USD 116、第 2 件起 1,200／174；超過 23 至 28 公斤 300／44、超過 28 至 32 公斤 700／102；超過 158 至 200 公分 1,000／145",
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "超件 第一件 800/件；第二件及更多 1200/件；超重 300、700；超尺寸 1000"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "scope": "international",
+   "title": "日本、韓國航線超限費",
+   "text": "中國內地往返日本、韓國的超件、超重費率較高，同時超出多項會疊加計算。",
+   "fee": "超件第 1 件 CNY 1,200／USD 174、第 2 件起 2,000／291；超過 23 至 28 公斤 600／87、超過 28 至 32 公斤 1,100／160；超過 158 至 200 公分 1,000／145",
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/1956.html",
+   "quote": "超件 第一件 1200/件；第二件及更多 2000/件；超重 600、1100；超尺寸 1000"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "通程與聯程航班",
+   "text": "通程航班及華夏聯程航班由華夏航空實際承運的航段，經濟艙與超級經濟艙一律有 20 公斤免費託運額。",
+   "kg": 20,
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/718.html",
+   "quote": "通程航班及华夏联程航班由华夏航空实际承运航段所有超级经济舱/经济舱舱位对应的免费托运行李额为20KG"
+  },
+  {
+   "category": "other",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "軍人、消防員與身心障礙旅客",
+   "text": "現役與退休軍人、消防救援人員、傷殘軍警及身心障礙旅客出示有效證件後，國內線經濟艙與超級經濟艙均有 20 公斤託運額，公務艙為 30 公斤。",
+   "source": "https://www.chinaexpressair.com/help/tvl/luggage/718.html",
+   "quote": "超级经济舱/经济舱均按20KG免费托运行李额保障，公务舱均按30KG免费托运行李额保障"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與自行車",
+   "text": "高爾夫球包、滑雪板、釣竿、自行車等只能託運，計入免費行李額，三邊合計不得超過 200 公分；國際線單件不超過 32 公斤。只收無動力自行車。",
+   "source": "https://www.chinaexpressair.com/help/tkt/passengerNotice/3074.html",
+   "quote": "高尔夫球包、滑雪板、单板滑雪板、钓鱼竿、船桨等不得作为随身行李携带，只能作为托运行李运输"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "C909 與 CRJ900 機型限制",
+   "text": "搭乘 C909 或 CRJ900 時，自行車、高爾夫球具、樂器等特殊行李除三邊合計不超過 200 公分外，任一邊也不得超過 100 公分。",
+   "source": "https://www.chinaexpressair.com/help/tkt/passengerNotice/3069.html",
+   "quote": "针对华夏航空C909、CRJ900机型，特殊行李的长宽高三边之和不得超过200cm，且单边不得超过100cm"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器計入免費行李額，須用硬箱或抗壓容器包裝，三邊合計不超過 200 公分。符合手提尺寸者可帶上機，超過者可申請占座。",
+   "source": "https://www.chinaexpressair.com/help/tkt/passengerNotice/3069.html",
+   "quote": "作为行李托运，计入免费行李额内，超出免费行李额的部分，按照华夏航空逾重/超限行李费计算"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "每人最多 2 個行動電源，只能隨身攜帶，不可放進行李架。超過 100Wh 至 160Wh 須經同意，超過 160Wh 禁止。境內航班禁止攜帶無 3C 標識或已召回的產品，機上不得使用或充電。",
+   "source": "https://www.chinaexpressair.com/",
+   "quote": "每人最多可携带两个充电宝。备用锂电池（含充电宝）不得放置在客舱行李架中。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與助行器",
+   "text": "旅客自用的輪椅或助行器可免費運送，不計入行李額。電動輪椅須託運並符合鋰電池規定。",
+   "source": "https://www.chinaexpressair.com/help/tkt/passengerNotice/3069.html",
+   "quote": "旅客自用的轮椅/助行器可以免费运输而不计算在免费行李额内"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "華夏航空不收寵物作為手提或託運行李，須透過貨運代理以貨物運送，建議至少在起飛 48 小時前聯繫。",
+   "source": "https://www.chinaexpressair.com/help/tkt/passengerNotice/3069.html",
+   "quote": "华夏航空不以托运行李、非托运行李等客运方式运输活体小动物。小动物必须按照货物运输方式在货舱内运输。"
+  }
+ ],
+ "gaps": [
+  "國際運輸總條件仍列有計重制（公務艙 30 公斤、經濟艙 20 公斤），但行李服務須知寫明在飛國際及地區航線如無例外統一採計件制，本資料採計件制。",
+  "美洲及其他特殊航線的額度官網未列。",
+  "國際額度與費率表為圖片，經目視判讀。",
+  "會員權益頁須登入才能查看，會員加額無法確認。",
+  "國內運輸總條件只列部分訂位艙等，J/W/N/R/O/Z/U 的額度依行李服務須知。"
+ ]
+}

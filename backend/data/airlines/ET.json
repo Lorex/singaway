@@ -1,0 +1,438 @@
+{
+ "iata": "ET",
+ "name": "衣索比亞航空",
+ "nameEn": "Ethiopian Airlines",
+ "country": "ET",
+ "website": "https://www.ethiopianairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.ethiopianairlines.com/information/baggage-information/free-baggage-allowance",
+  "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/baggage-charge-for-offline-market-jul2509fe3336-8977-4f89-8039-baefbd92e37a.pdf",
+  "https://www.ethiopianairlines.com/us/information/essential-information/optional-service-charges",
+  "https://www.ethiopianairlines.com/information/baggage-information/baggage-calculator",
+  "https://www.ethiopianairlines.com/in/information/baggage-information/carry-on-baggage",
+  "https://www.ethiopianairlines.com/information/baggage-information/extra-baggage",
+  "https://www.ethiopianairlines.com/information/rules-and-regulations/conditions-of-carriage",
+  "https://www.ethiopianairlines.com/us/information/baggage-information/special-baggage",
+  "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
+  "https://www.ethiopianairlines.com/travel-update",
+  "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/terms-and-conditions-excess-baggage-new.pdf",
+  "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/checked-baggage-policy-for-departures-from-china.pdf?sfvrsn=a4221333_1",
+  "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/tips-for-travelers-to-us-and-canada.pdf"
+ ],
+ "notes": "國際線以計件為主，非洲、歐洲往返巴林、馬斯開特、杜哈的經濟艙改為計重。商務艙（Cloud Nine）官網寫 3 件各 23 公斤或 2 件各 32 公斤，資料採 3 件 23 公斤。官網的額度只分艙等，沒有依票種區分。行程含其他航空公司，或進出美國、加拿大時，可能適用另一家的規則，以機票所列為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.ethiopianairlines.com/information/baggage-information/free-baggage-allowance",
+   "quote": "If you are travelling in Economy class, 2 pieces 23kg each and C-9 3 pieces 23kg each Or 2 pieces of 32kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@EUROPE"
+   ],
+   "to": [
+    "BH",
+    "OM",
+    "QA"
+   ],
+   "totalKg": 46,
+   "source": "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/baggage-charge-for-offline-market-jul2509fe3336-8977-4f89-8039-baefbd92e37a.pdf",
+   "quote": "Between Africa & BAH/MCT/DOH: 46KG weight; Between Europe & BAH/MCT/DOH: 46KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ET"
+   ],
+   "to": [
+    "ET"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://www.ethiopianairlines.com/information/baggage-information/baggage-calculator",
+   "quote": "Checked Baggage (20KG Economy & 30KG Business) 20KG checked baggage allowance on domestic flights!"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.ethiopianairlines.com/us/information/essential-information/optional-service-charges",
+   "quote": "Business Class (Cloud-9): Piece 3; Weight per piece 23kg (50Lb); Total Dimension (L+W+H) 158cm (62In)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ET"
+   ],
+   "to": [
+    "ET"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://www.ethiopianairlines.com/information/baggage-information/baggage-calculator",
+   "quote": "Business class perk: 30KG baggage allowance on domestic flights"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.ethiopianairlines.com/in/information/baggage-information/carry-on-baggage",
+   "quote": "1 piece of hand luggage with a maximum weight of 7 kg and a maximum dimensions equal to 23 x 40 x 55 (cm)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.ethiopianairlines.com/in/information/baggage-information/carry-on-baggage",
+   "quote": "Business class passengers with Ethiopian Airlines are allowed 2 pieces of hand luggage, each weighing a maximum of 7 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ET"
+   ],
+   "to": [
+    "ET"
+   ],
+   "scope": "domestic",
+   "totalKg": 7,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "source": "https://www.ethiopianairlines.com/information/baggage-information/baggage-calculator",
+   "quote": "Carry on Baggage (7KG) 7KG carry-on baggage allowance on domestic flights."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "嬰兒可託運 1 件行李，計件航線限重 23 公斤，計重航線限重 10 公斤。另可免費帶 1 台嬰兒車與 1 張嬰兒汽車座椅。官方 2025 年 7 月的額度表則一律寫 10 公斤，出發前請向航空公司確認。",
+   "source": "https://www.ethiopianairlines.com/information/baggage-information/free-baggage-allowance",
+   "quote": "one checked baggage item for their infant, weighing either 10 kg (Weight System) or 23 kg (Piece System). In addition to this, one baby stroller and one baby car seat are permitted free of charge.",
+   "pieces": 1
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超重",
+   "text": "單件託運行李最重 32 公斤，超過不收。經濟艙在免費件數內的行李若超過 23 公斤但未滿 32 公斤，美國站公告每件收 100 美元，其他航線費用不同。",
+   "kg": 32,
+   "fee": "USD 100",
+   "source": "https://www.ethiopianairlines.com/us/information/essential-information/optional-service-charges",
+   "quote": "weighs more than 23 kgs and less than 32 kgs (51–70 lbs), the excess baggage charge will be USD 100.00 per bag"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "一般託運行李三邊合計超過 158 公分不能以託運行李收運，必須改走貨運。運動器材與平面電視另有規定。",
+   "source": "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/terms-and-conditions-excess-baggage-new.pdf",
+   "quote": "Any checked baggage with total dimensions exceeding 158 cm (62 inches) shall not be accepted as checked baggage and must instead be shipped as cargo or freight."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國航線加購行李",
+   "text": "美國華盛頓、紐約 JFK、紐華克、芝加哥往返阿迪斯阿貝巴及以遠，每多 1 件 23 公斤以內、158 公分以內的行李收 225 美元。前往阿斯瑪拉為 275 美元。",
+   "fee": "USD 225（阿斯瑪拉 USD 275）",
+   "source": "https://www.ethiopianairlines.com/us/information/essential-information/optional-service-charges",
+   "quote": "USD 225.00 will apply for each additional piece (bag) weighing up to 23 kgs (50 lbs)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "其他航線超件費（聯程行程）",
+   "text": "2025 年 7 月起的聯程行李費表（不含北美）：23 公斤以內每多 1 件，非洲區內 280 美元，非洲往返中東 250 美元，歐洲往返非洲或中東 250 歐元，亞洲往返非洲或中東 350 美元。巴林、馬斯開特、杜哈往返非洲每公斤 12 美元，往返歐洲每公斤 15 歐元。",
+   "fee": "USD 250–350／件，EUR 250–300／件",
+   "source": "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/baggage-charge-for-offline-market-jul2509fe3336-8977-4f89-8039-baefbd92e37a.pdf",
+   "quote": "this excess baggage charge is applicable for Offline route where ET is MSC except any North America offline Route"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "線上加購行李",
+   "text": "可在官網或 App 加購，每人最多 6 件，限全程由衣索比亞航空執飛的行程。在阿迪斯阿貝巴轉機時按全程收一次費用，停留則各段分開計費。買後不能退費、改航線或轉給他人。",
+   "source": "https://www.ethiopianairlines.com/information/baggage-information/extra-baggage",
+   "quote": "Note: maximum quantity per passenger is 6."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "只帶 1 件託運行李時，158 公分、32 公斤以內的運動器材可當第 2 件免費託運。超出免費額度但在 280 公分以內，每件收費：潛水、曲棍球、網球 80 美元，滑雪、高爾夫、腳踏車 100 美元，衝浪板、獨木舟 200 美元。更長的須走貨運。203 至 280 公分及國內線須預先通知。",
+   "fee": "USD 80–200",
+   "source": "https://www.ethiopianairlines.com/us/information/baggage-information/special-baggage",
+   "quote": "Any sports equipment that exceeds the allotted free baggage allowance but remains within the size and weight limits (280 cm or 110 inches) shall pay a special baggage charge (sport equipment) only."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器連同外盒不超過 23 × 40 × 55 公分時可當手提行李。大提琴、低音提琴等大型樂器可另購座位帶上機，須預先訂位，重量不計入託運額度。",
+   "source": "https://www.ethiopianairlines.com/us/information/baggage-information/special-baggage",
+   "quote": "permitted to be carried in cabin as a carry-on baggage so long as the dimension of the instrument (inside or outside of its package) do not exceed the carry-on dimension standard"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "需要輔具的旅客，除手提行李外，可另外免費攜帶折疊式輪椅、拐杖、支架或義肢。能否放客艙視空間而定，放不下時改放貨艙。",
+   "source": "https://www.ethiopianairlines.com/in/information/baggage-information/carry-on-baggage",
+   "quote": "passengers may carry a fully collapsible wheelchair and/or a pair of crutches, and /or braces or other prosthetic device for the passenger use"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人最多 2 個，每個不得超過 100 Wh，只能放手提，不能託運。機上全程禁止使用或充電，須隨身攜帶或放在前方座位下，不能放進頭頂行李櫃。",
+   "source": "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
+   "quote": "Only 2 per person. Must not be recharged or use to recharge other device on board the aircraft. Power bank exceeding 100Wh is not accepted"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "大容量電池與電動代步工具",
+   "text": "超過 100 Wh 但不超過 160 Wh 的備用鋰電池（不含行動電源）最多 2 個，須先取得航空公司同意並放手提。電動滑板、平衡車等非輔具的鋰電池代步工具，不論是否裝電池都不能手提或託運。",
+   "source": "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
+   "quote": "Lithium-ion: Exceeding 100Wh but not exceeding 160Wh ... Maximum of 2 spare. ... Approval shall be secured"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "ShebaMiles 會員依等級加額，計件航線最多可多 2 件 23 公斤（白金卡），計重航線最多多 32 公斤。星空聯盟金卡可多 1 件，計重航線多 20 公斤。",
+   "source": "https://www.ethiopianairlines.com/us/information/essential-information/optional-service-charges",
+   "quote": "Sheba Miles Platinum, Gold, Silver, Blue and Star Gold members receive additional allowance in addition to the normal baggage allowance."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "商務艙可改為 2 件 32 公斤",
+   "text": "商務艙的託運額度，官網列為 3 件各 23 公斤，或 2 件各 32 公斤。官方早年的美加航線說明只列 2 件 32 公斤，請以機票所列為準。",
+   "source": "https://www.ethiopianairlines.com/information/baggage-information/free-baggage-allowance",
+   "quote": "C-9, 3 pieces 23kg each Or 2 pieces of 32kg"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "ET"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內線接國際線",
+   "text": "衣索比亞國內線與國際線開在同一張機票時，國內段適用國際線的免費託運額度與超件費。",
+   "source": "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/baggage-charge-for-offline-market-jul2509fe3336-8977-4f89-8039-baefbd92e37a.pdf",
+   "quote": "DOMESTIC-INCONJUCTION WITH INTERNATIONAL TICKETS: Will take the International Allowance"
+  },
+  {
+   "category": "route",
+   "from": [
+    "IAD"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "華盛頓出發限加購 2 件",
+   "text": "從華盛頓出發的航班，每人最多加購 2 件超額行李，託運總數以 4 件為限。加購的行李以候補方式收運，不一定與旅客同班抵達。",
+   "oneWay": true,
+   "source": "https://www.ethiopianairlines.com/information/baggage-information/free-baggage-allowance",
+   "quote": "temporarily limited excess baggage to a maximum of 2 per passenger making the total number of accepted checked baggage 4 per passenger"
+  },
+  {
+   "category": "route",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "中國出發的行李限制",
+   "text": "從中國出發時，只收一般標準行李，不能把商業物品當託運行李，也不能代他人攜帶。旅客須簽署行李歸屬確認書。",
+   "oneWay": true,
+   "source": "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/checked-baggage-policy-for-departures-from-china.pdf?sfvrsn=a4221333_1",
+   "quote": "Commercial items cannot be packed as checked baggage."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只有狗貓可進客艙，連同籠子不超過 8 公斤，籠子不超過 55 × 40 × 20 公分，須預訂。超過者走貨艙，上限 45 公斤。寵物一律另收費，不計入免費額度，短鼻犬貓不收。",
+   "fee": "國際線客艙 USD 150，貨艙 USD 370–500；國內線客艙 USD 100；ADD 出發往美國 USD 300–500",
+   "source": "https://www.ethiopianairlines.com/us/information/essential-information/optional-service-charges",
+   "quote": "From ADD to US points: Cabin USD 300, Hold USD 500; between any ET international online points: 150 USD per direction"
+  }
+ ],
+ "gaps": [
+  "行李計算器需要通過真人驗證，沒有查詢，無法逐航線核對計件或計重。官網只說部分航線採計重制，目前只找到巴林、馬斯開特、杜哈往返非洲與歐洲的明文。",
+  "經濟艙 46 公斤的計重例外取自 2025-07-09 起的額度表，該表標題為 offline market，適用由衣索比亞航空主導的聯程行程。官網通則只說部分航線採計重制、沒有列出航線，因此推定直營航線（例如阿迪斯阿貝巴往返杜哈）也適用，尚無直接明文。",
+  "商務艙額度官網寫 3 件 23 公斤或 2 件 32 公斤，未說明何時適用哪一種。2024 年的美加說明 PDF 只寫 2 件 32 公斤，現行美國站費用頁寫 3 件 23 公斤，採後者。",
+  "個人物品重量官網互相矛盾：手提行李頁寫 5 公斤，免費託運頁 FAQ 寫 3 公斤。採手提行李專頁的 5 公斤，舊資料的 3 公斤已改正。官網沒有個人物品的尺寸。",
+  "嬰兒額度互相矛盾：免費託運頁寫計件 23 公斤、計重 10 公斤，2025 年 7 月額度表只寫 10 公斤。",
+  "官網行李頁沒有依票種列出不同託運額度，未能確認訂票時的票種方案是否影響件數。",
+  "國內線商務艙手提只寫 7 公斤，沒有寫件數。"
+ ]
+}

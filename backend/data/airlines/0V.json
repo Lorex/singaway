@@ -1,0 +1,406 @@
+{
+ "iata": "0V",
+ "name": "越南航空服務公司（VASCO）",
+ "nameEn": "VASCO (Vietnam Air Services Company)",
+ "country": "VN",
+ "website": "https://www.vasco.com.vn",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "http://www.vasco.com.vn/question/baggage-information.html",
+  "https://www.vasco.com.vn/en/question/baggage-information.html",
+  "https://www.vasco.com.vn/en/services/transportation-flight.html",
+  "https://www.vasco.com.vn/en/mua-ve",
+  "https://www.vietnamairlines.com/vn/en/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-eco",
+  "https://www.vietnamairlines.com/vn/vi/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-eco",
+  "https://www.vietnamairlines.com/vn/vi/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-pre",
+  "https://www.vietnamairlines.com/vn/vi/travel-information/baggage/baggage-allowance-hand-baggage",
+  "https://www.vietnamairlines.com/vn/en/travel-information/baggage/excess-baggage/excess-baggage-fee-at-airport",
+  "https://www.vietnamairlines.com/tw/en/travel-information/baggage/special-baggage/sports-equipments/goft-and-other-sport-fee",
+  "https://www.vietnamairlines.com/tw/en/travel-information/baggage/special-baggage/cabin-baggage",
+  "https://www.vietnamairlines.com/tw/en/travel-information/baggage/special-baggage/wheelchairs-strollers",
+  "https://www.vietnamairlines.com/vn/en/travel-information/baggage/restricted-baggage/pin-lithium",
+  "https://www.vietnamairlines.com/vn/vi/travel-information/baggage/restricted-baggage/ordor-baggage",
+  "https://www.vietnamairlines.com/vn/en/travel-information/baggage/baggage-allowance-checked-baggage",
+  "https://www.vietnamairlines.com/vn/en/travel-information/baggage/restricted-baggage/portable-electronic-devices",
+  "https://www.vietnamairlines.com/vn/en/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-pre",
+  "https://www.vietnamairlines.com/vn/en/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-buz"
+ ],
+ "notes": "越南航空旗下的區域航空，以 ATR72 飛越南國內線，官網購票會轉到越南航空網站，所以票種與額度採越南航空國內線的 ATR72 規則：手提限 7 公斤，豪華經濟艙託運 1 件 23 公斤。VASCO 自家越南文頁面是 2019 年 8 月起的舊版，數字不同，本檔不採用。只飛國內線，沒有商務艙資料。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "Economy Classic",
+    "Economy Lite",
+    "Economy Super Lite"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "Phổ thông linh hoạt"
+   ],
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.vietnamairlines.com/vn/en/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-eco",
+   "quote": "Economy flex: Checked baggage: 1 piece (23kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Phổ thông tiêu chuẩn"
+   ],
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.vietnamairlines.com/vn/en/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-eco",
+   "quote": "Economy classic: Checked baggage: 1 piece (23kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Lite",
+    "Phổ thông tiết kiệm"
+   ],
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.vietnamairlines.com/vn/en/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-eco",
+   "quote": "Economy lite: Checked baggage: 1 piece (23kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Super Lite",
+    "Phổ thông siêu tiết kiệm"
+   ],
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "notes": "票種頁只列手提、未列託運，其他三種票都載明 1 件 23 公斤。",
+   "source": "https://www.vietnamairlines.com/vn/en/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-eco",
+   "quote": "Economy super lite: Carry on baggage: 1 piece (10kg) and 1 accessory. ... For flights operated with ATR72 aircraft, the carry-on baggage allowance is 7kg."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "ATR72 班機專用額度，低於越南航空其他機型的 32 公斤。",
+   "source": "https://www.vietnamairlines.com/vn/en/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-pre",
+   "quote": "For flights operated with ATR72 aircraft, the carry-on baggage allowance is 7kg and the checked baggage allowance is 1 piece (23kg)."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.vietnamairlines.com/vn/en/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-eco",
+   "quote": "1 piece (10kg) and 1 accessory. ... For flights operated with ATR72 aircraft, the carry-on baggage allowance is 7kg.",
+   "notes": "7 公斤為手提與隨身配件合計。尺寸取自 VASCO 官網行李頁。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.vietnamairlines.com/vn/en/buy-tickets-other-products/fare-conditions/fare-types/fare-DOM-pre",
+   "quote": "For flights operated with ATR72 aircraft, the carry-on baggage allowance is 7kg",
+   "notes": "7 公斤為手提與隨身配件合計。尺寸取自 VASCO 官網行李頁。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲、不占位的嬰兒，機票含託運額度時可託運 1 件 10 公斤行李，三邊合計 115 公分以內，另可帶一台折疊嬰兒車。機票不含託運額度時，只能帶折疊嬰兒車。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "scope": "domestic",
+   "source": "https://www.vietnamairlines.com/vn/en/travel-information/baggage/baggage-allowance-checked-baggage",
+   "quote": "Other itineraries: 1 piece up to 10 kg + 1 foldable stroller. Tickets without a free checked baggage allowance: 1 foldable stroller only."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童隨身行李",
+   "text": "未滿 2 歲可帶 1 件 3 公斤以內的嬰兒用品與一台可放入置物櫃的折疊嬰兒車；滿 2 歲的兒童也可帶一台折疊嬰兒車。置物櫃放不下時免費改為託運。",
+   "source": "https://www.vietnamairlines.com/vn/vi/travel-information/baggage/baggage-allowance-hand-baggage",
+   "quote": "Trẻ dưới 02 tuổi được mang 01 kiện hành lý không vượt quá 3kg (bao gồm đồ ăn, bỉm sữa) và 01 xe đẩy/xe nôi gấp lại được"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "title": "機場超件費",
+   "text": "國內線每加 1 件 23 公斤、158 公分以內的行李收 600,000 越南盾，旺季（如 2027 年 1、2 月）起飛的航班收 800,000 越南盾，稅費另計。適用 2026 年 12 月 10 日起購買。",
+   "pieces": 1,
+   "kg": 23,
+   "fee": "VND 600,000–800,000／件",
+   "scope": "domestic",
+   "source": "https://www.vietnamairlines.com/vn/en/travel-information/baggage/excess-baggage/excess-baggage-fee-at-airport",
+   "quote": "For baggage purchased from 10/12/2026 ... VND 800,000; Flights departing during other periods: VND 600,000"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "title": "超重與單件上限",
+   "text": "單件 23 至 32 公斤要收超重費，國內線 800,000 越南盾，旺季 1,050,000 越南盾，稅費另計。VASCO 規定單件最重 32 公斤。",
+   "kg": 32,
+   "fee": "VND 800,000–1,050,000／件",
+   "scope": "domestic",
+   "source": "https://www.vietnamairlines.com/vn/en/travel-information/baggage/excess-baggage/excess-baggage-fee-at-airport",
+   "quote": "An overweight piece of baggage is a piece weighing from 23kg to 32kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "title": "超大行李",
+   "text": "單件三邊合計超過 158 公分、在 203 公分以內要收超大費，國內線 800,000 越南盾，旺季 1,050,000 越南盾，稅費另計。同時超重又超大時，兩種費用都要付。",
+   "maxLinearCm": 203,
+   "fee": "VND 800,000–1,050,000／件",
+   "scope": "domestic",
+   "source": "https://www.vietnamairlines.com/vn/en/travel-information/baggage/excess-baggage/excess-baggage-fee-at-airport",
+   "quote": "For baggage purchased from 10/12/2026 ... VND 1,050,000; Flights departing during other periods: VND 800,000"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "title": "高爾夫球具",
+   "text": "除 Economy Super Lite 票種外，可在行李額度外免費託運一組 23 公斤以內的球具，不限尺寸；超過 23 公斤要付超重費。這是越南航空的國內線規定，搭 VASCO 班機前請先向航空公司確認。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.vietnamairlines.com/tw/en/travel-information/baggage/special-baggage/sports-equipments/goft-and-other-sport-fee",
+   "quote": "01 golf set weighing 23kg or less (no size limit) free of charge ... For fully domestic itineraries in Vietnam, applicable to all booking classes except for A, P, G",
+   "scope": "domestic"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "其他運動器材",
+   "text": "計入免費託運額度。23 公斤以內且三邊合計 203 公分以內不收超大費；超出件數、重量或尺寸時，依超件、超重或大型行李費率收費。這是越南航空的規定，頁面沒有點名 VASCO。",
+   "source": "https://www.vietnamairlines.com/tw/en/travel-information/baggage/special-baggage/sports-equipments/goft-and-other-sport-fee",
+   "quote": "Weight of 23kg or less and total 3-dimension length of 203cm or less: To be counted towards free baggage allowance; ... No oversize fee applies."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器等物品加購座位",
+   "text": "易碎或貴重物品可加購相鄰座位放置，每個座位限 40 公斤，ATR72 的尺寸上限為 40×50×95 公分。費用是成人票價全額加上附加費。",
+   "kg": 40,
+   "source": "https://www.vietnamairlines.com/tw/en/travel-information/baggage/special-baggage/cabin-baggage",
+   "quote": "For aircraft ATR72: 40cm x 50cm x 95cm."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "行動電源每人最多 2 個，單顆 100Wh 以內，只能手提，要放在看得到的地方，飛行途中不可使用或充電。100Wh 以內的備用電池最多 10 顆，100 至 160Wh 的最多 2 顆，都不可託運。",
+   "source": "https://www.vietnamairlines.com/vn/en/travel-information/baggage/restricted-baggage/pin-lithium",
+   "quote": "Power bank | Allowed Up to 02 batteries/passenger | Not allowed"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "ATR72 不收有氣味的行李",
+   "text": "ATR72 班機不接受託運魚露、榴槤等有氣味的物品，也不建議隨身攜帶。VASCO 使用 ATR72 飛行。",
+   "source": "https://www.vietnamairlines.com/vn/vi/travel-information/baggage/restricted-baggage/ordor-baggage",
+   "quote": "Không áp dụng vận chuyển hành lý có mùi đối với những chuyến bay khai thác bằng ATR72."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與嬰兒車免費運送",
+   "text": "旅客自用輪椅與折疊嬰兒車可免費運送。",
+   "source": "https://www.vietnamairlines.com/tw/en/travel-information/baggage/special-baggage/wheelchairs-strollers",
+   "quote": "Vietnam Airlines provides free-of-charge transport of baby foldable strollers or wheelchairs/trolleys."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源不可放置物櫃",
+   "text": "行動電源不可留在手提行李內或座位上方置物櫃，要放在前方椅袋或身邊。發現冒煙、發燙等異狀時，須立即通知機組人員。",
+   "source": "https://www.vietnamairlines.com/vn/en/travel-information/baggage/restricted-baggage/portable-electronic-devices",
+   "quote": "Do not leave power banks in your hand baggage or the overhead baggage compartment."
+  },
+  {
+   "category": "member",
+   "from": [
+    "VN"
+   ],
+   "to": [
+    "VN"
+   ],
+   "scope": "domestic",
+   "title": "會員加額",
+   "text": "越南航空營運的航班，蓮花里程鈦金卡、金卡與天合聯盟菁英、超級精英會員加 1 件 23 公斤，白金卡與百萬里程會員加 2 件各 23 公斤。頁面沒有說明 VASCO 執飛的班機是否適用，請先確認。",
+   "source": "https://www.vietnamairlines.com/vn/en/travel-information/baggage/baggage-allowance-checked-baggage",
+   "quote": "Lotusmiles and SkyTeam members receive additional checked baggage allowance on flights operated by Vietnam Airlines"
+  }
+ ],
+ "gaps": [
+  "VASCO 官網說法互相不一致，也與越南航空不同：英文頁寫經濟艙 1 件、商務艙 2 件，每件手提 7 公斤；越南文頁（2019 年 8 月起）寫手提含配件合計 12 公斤、豪華經濟艙託運 32 公斤；越南航空現行國內票種頁寫 ATR72 手提 7 公斤、豪華經濟艙託運 23 公斤。此處採越南航空現行版。",
+  "Economy Super Lite 不含託運，是依票種頁只列手提判定，頁面沒有明寫；VASCO 2019 年舊頁則不分票種都寫 23 公斤。",
+  "超件、超重、超大費用採越南航空網站，VASCO 2019 年舊頁各寫 600,000 越南盾。",
+  "VASCO 官網沒有會員加額、運動器材與樂器規則；高爾夫球具、運動器材、加購座位與會員加額引用越南航空網站，頁面沒有點名 VASCO。",
+  "越南航空國內線商務艙票種頁寫 1 件 32 公斤，沒有提到 ATR72；VASCO 英文頁只提到商務艙手提 2 件。無法確認 ATR72 班機有沒有販售商務艙，因此未列。",
+  "越南航空一般額度頁寫國內線豪華經濟艙 32 公斤，沒有註明 ATR72 例外；此處採票種頁的 23 公斤。",
+  "100 至 160Wh 的行動電源：鋰電池頁寫不可攜帶，隨身電子設備頁寫最多 2 個，此處採較嚴格的鋰電池頁。"
+ ]
+}

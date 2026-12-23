@@ -1,0 +1,324 @@
+{
+  "iata": "MO",
+  "name": "Calm Air",
+  "nameEn": "Calm Air",
+  "country": "CA",
+  "website": "https://www.calmair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.calmair.com/before-you-fly/baggage/checked",
+    "https://www.calmair.com/before-you-fly/baggage/carry-on",
+    "https://www.calmair.com/fly-calm-air/branded-fares",
+    "https://www.calmair.com/before-you-fly/baggage/valet-service",
+    "https://www.calmair.com/before-you-fly/special-items/sports-equipment",
+    "https://www.calmair.com/before-you-fly/special-items/musical-instruments",
+    "https://www.calmair.com/before-you-fly/special-items/pet-travel",
+    "https://www.calmair.com/special-offers/family-travel-plan",
+    "https://www.calmair.com/uploads/public/Tariffs/2026/Scheduled%20Domestic/Calm%20Air%20Domestic%20Tariff%20Scheduled%20Service%20-%20Amend%2015%20-%20July%2020,%202026.pdf"
+  ],
+  "notes": "加拿大曼尼托巴省與努納武特地區的區域航空，只有國內線與經濟艙。額度依官網與 2026-07-20 生效的國內線運價規章第 15 次修訂，兩者一致。費用為加元含稅，按每人每航段計。共掛班號航班依規章適用機票上所示航空公司的行李規則。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "FLY",
+        "FLYflex",
+        "FLYplus",
+        "SOAR"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "FLY"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.calmair.com/uploads/public/Tariffs/2026/Scheduled%20Domestic/Calm%20Air%20Domestic%20Tariff%20Scheduled%20Service%20-%20Amend%2015%20-%20July%2020,%202026.pdf",
+      "quote": "FLY $26.25 $52.50"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FLYflex"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.calmair.com/uploads/public/Tariffs/2026/Scheduled%20Domestic/Calm%20Air%20Domestic%20Tariff%20Scheduled%20Service%20-%20Amend%2015%20-%20July%2020,%202026.pdf",
+      "quote": "FLYflex Free $52.50"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FLYplus"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.calmair.com/uploads/public/Tariffs/2026/Scheduled%20Domestic/Calm%20Air%20Domestic%20Tariff%20Scheduled%20Service%20-%20Amend%2015%20-%20July%2020,%202026.pdf",
+      "quote": "FLYplus Free Free"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SOAR"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.calmair.com/uploads/public/Tariffs/2026/Scheduled%20Domestic/Calm%20Air%20Domestic%20Tariff%20Scheduled%20Service%20-%20Amend%2015%20-%20July%2020,%202026.pdf",
+      "quote": "SOAR Free Free"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 9,
+      "maxCm": [
+        40,
+        30,
+        25
+      ],
+      "source": "https://www.calmair.com/before-you-fly/baggage/carry-on",
+      "quote": "2 pieces; Max. Combined Weight 20 lbs; 10\" x 16\" x 12\" (25cm x 40cm x 30cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "付費託運與超件",
+      "text": "FLY 票第 1 件 26.25 加元、第 2 件 52.50 加元；FLYflex 票第 2 件 52.50 加元。第 3 件起每件 105 加元，最多再加 3 件，其餘要走貨運。費用含稅，按每人每航段計。",
+      "fee": "CAD 26.25–105／件／航段",
+      "source": "https://www.calmair.com/before-you-fly/baggage/checked",
+      "quote": "A maximum of (three) 3 excess pieces per passenger, will be accepted in addition to the checked baggage allowance"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "超重費與單件 32 公斤上限",
+      "text": "單件 51 至 70 磅（23 至 32 公斤）收超重費 105 加元。單件超過 32 公斤不收託運，要改走貨運。",
+      "kg": 32,
+      "fee": "CAD 105／件／航段",
+      "source": "https://www.calmair.com/before-you-fly/baggage/checked",
+      "quote": "Overweight Bag (51-70 lbs) $105.00"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "超大費與尺寸上限",
+      "text": "長寬高合計 62 至 115 英吋（158 至 292 公分）的行李收超大費 105 加元。合計超過 292 公分或單邊長超過 203 公分，要改走貨運。",
+      "fee": "CAD 105／件／航段",
+      "source": "https://www.calmair.com/before-you-fly/baggage/checked",
+      "quote": "115 inches (292 cm) in total linear dimensions or 80 inches (203 cm) in length will not be accepted as checked baggage"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "嬰幼兒推車與安全座椅免費",
+      "text": "嬰兒與兒童可免費託運安全座椅和嬰兒車。未滿 2 歲、由大人抱著的嬰兒免票。",
+      "source": "https://www.calmair.com/uploads/public/Tariffs/2026/Scheduled%20Domestic/Calm%20Air%20Domestic%20Tariff%20Scheduled%20Service%20-%20Amend%2015%20-%20July%2020,%202026.pdf",
+      "quote": "An infant will be permitted to check in a car seat and stroller at no additional charge."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "運動器材",
+      "text": "冰球裝備（含最多 2 支球桿）、滑雪板、雪板、高爾夫球具、釣具、弓箭各算 1 件託運行李，依票種收費，應以硬殼容器包裝。釣具不收超大費。",
+      "source": "https://www.calmair.com/before-you-fly/special-items/sports-equipment",
+      "quote": "Sports equipment will be accepted as part of your checked baggage allowance"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "腳踏車與大型器材",
+      "text": "腳踏車當超額行李，每航段 105 加元，視機上空間承運，並須簽免責單。獨木舟、輕艇、滑翔翼、撐竿、風浪板等不收託運，要走貨運。",
+      "fee": "CAD 105／航段",
+      "source": "https://www.calmair.com/before-you-fly/special-items/sports-equipment",
+      "quote": "Fee of $105.00 CAD (includes applicable taxes) will be collected for all bicycles"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "樂器",
+      "text": "樂器可當手提、Valet 或託運行李，須符合各自的尺寸與重量限制。交運時應裝硬殼箱，否則要簽免責標籤。價值超過約 2,800 加元的樂器要改走貨運並申報價值。",
+      "source": "https://www.calmair.com/before-you-fly/special-items/musical-instruments",
+      "quote": "Musical instruments may be carried onboard providing they meet Calm Air’s carry-on size and weight requirements."
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "Valet 機邊交運",
+      "text": "曼尼托巴省部分航班可把 1 件行李留到登機前才交運，下機立即取回，尺寸上限 9 × 16 × 21.5 英吋。這件算在託運額度內，不占手提額度。邱吉爾以北的站點沒有這項服務。",
+      "source": "https://www.calmair.com/before-you-fly/baggage/valet-service",
+      "quote": "A Valet bag counts towards a customer's checked baggage allowance but does not affect their carry-on baggage allowance."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "轉機行李",
+      "text": "與 Canadian North 聯程時，行李可直掛到目的地。轉搭加拿大航空等其他航空時，旅客要自行提領行李，再到下一家航空櫃檯辦理託運。",
+      "source": "https://www.calmair.com/before-you-fly/baggage/checked",
+      "quote": "When travelling with other airlines, including Air Canada, passengers will need to collect their baggage and check in with the next carrier."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "輔具免費",
+      "text": "行動輔具與其他輔助器材在一般額度外免費優先載運。座位少於 60 席的飛機可能因艙門或重量限制，無法承運電動輪椅、代步車或硬骨架輪椅。",
+      "source": "https://www.calmair.com/uploads/public/Tariffs/2026/Scheduled%20Domestic/Calm%20Air%20Domestic%20Tariff%20Scheduled%20Service%20-%20Amend%2015%20-%20July%2020,%202026.pdf",
+      "quote": "free of charge, in addition to the regular baggage allowance, and as priority baggage, mobility aids"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "電子菸與製氧機備用電池",
+      "text": "電子菸只能手提，不可託運。可攜式製氧機的備用電池也要放手提行李，並做好防短路包裝。官網沒有另寫行動電源的規定。",
+      "source": "https://www.calmair.com/before-you-fly/baggage/carry-on",
+      "quote": "Electronic cigarettes or vaporizers are not permitted in checked baggage and must be carried on."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "槍枝和彈藥只能託運並須申報，槍枝要退彈並放進上鎖硬箱。每個槍箱最多 2 支步槍，算 1 件託運行李。彈藥每人最多 5 公斤，須與槍枝分開包裝。",
+      "source": "https://www.calmair.com/before-you-fly/special-items/sports-equipment",
+      "quote": "Must not weigh more than 5kg (11lbs) per passenger."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "寵物",
+      "text": "客艙小型寵物單程 78.75 加元，連籠最重 20 磅（9 公斤），籠子算手提行李。託運寵物連籠 70 磅以內 78.75 加元，超過則 157.50 加元，並占用託運額度。須在 48 小時前預約。",
+      "fee": "CAD 78.75–157.50／單程",
+      "source": "https://www.calmair.com/before-you-fly/special-items/pet-travel",
+      "quote": "A pet kennel is considered carry-on baggage and is subject to a one-way charge of $78.75."
+    },
+    {
+      "category": "other",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "家庭旅遊方案不含託運",
+      "text": "3 人以上同行的 Family Travel Plan 優惠票只能由訂位中心訂購，票價不含免費託運，需要時另外付費。",
+      "source": "https://www.calmair.com/special-offers/family-travel-plan",
+      "quote": "Baggage is available for purchase as this offer does not include a free baggage allowance."
+    }
+  ],
+  "gaps": [
+    "查不到行動電源與一般備用鋰電池的規定，規章只提到製氧機的備用電池。",
+    "學生票、努納武特受益人票（Beneficiary Fare）與喪親優惠的頁面沒有寫行李額度，本檔沒有單獨列出。",
+    "手提尺寸標為「Max Combined Dimensions」，官網沒有說明是每件還是兩件合計，本檔當作每件上限。",
+    "超件費的件次說法不一：票種頁寫 105 加元適用第 4、5 件，行李頁與規章則列 3 件超件都收 105 加元。本檔採用後者，合計最多 5 件兩邊一致。"
+  ]
+}

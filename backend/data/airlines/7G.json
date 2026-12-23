@@ -1,0 +1,413 @@
+{
+ "iata": "7G",
+ "name": "星悅航空",
+ "nameEn": "STARFLYER",
+ "country": "JP",
+ "website": "https://www.starflyer.jp",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.starflyer.jp/checkin/check-in-luggage.html",
+  "https://www.starflyer.jp/checkin/carry-on-luggage.html",
+  "https://www.starflyer.jp/int_jp/checkin/check-in-luggage.html",
+  "https://www.starflyer.jp/int_jp/checkin/carry-on-luggage.html",
+  "https://faq.starflyer.jp/web/detail.aspx?id=40&isCrawler=1",
+  "https://faq.starflyer.jp/int_jp/detail.aspx?id=289&a=102&isCrawler=1",
+  "https://faq.starflyer.jp/int_jp/detail.aspx?id=334&a=102&isCrawler=1",
+  "https://www.starflyer.jp/news/2025/new_boarding/fare/",
+  "https://www.starflyer.jp/fare/fare_list/",
+  "https://www.starflyer.jp/en/fare/fare_list/",
+  "https://www.starflyer.jp/int_jp/fare/",
+  "https://www.starflyer.jp/mileage/mileage-vega/service.html",
+  "https://www.starflyer.jp/checkin/caution-restriction02.html",
+  "https://www.starflyer.jp/int_jp/news/2026/news_20261210_info.html",
+  "https://www.pref.fukuoka.lg.jp/press-release/kitakyushu-starflyer-taipei20260316.html",
+  "https://www.starflyer.jp/checkin/pet.html"
+ ],
+ "notes": "全機經濟艙。國內線額度適用 2026-05-19 起搭乘的航班，旅行社套裝票價只有 1 件。國際線目前只有北九州－台北（桃園），2026-09-02 復航；中部－台北停飛中。國際線票種 STARUNIVERSE、STARPLANET、STARCOMET 額度相同。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard fare",
+    "Roundtrip fare",
+    "STAR",
+    "SORATABI",
+    "STAR Youth",
+    "STAR Senior",
+    "Shareholder's Benefit Discount",
+    "介護割引運賃",
+    "Fly JAPAN Value Fare",
+    "STAR LIMITED"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard fare",
+    "普通運賃",
+    "Roundtrip fare",
+    "往復割",
+    "STAR",
+    "SORATABI",
+    "そら旅",
+    "STAR Youth",
+    "スターユース",
+    "STAR Senior",
+    "スターシニア",
+    "Shareholder's Benefit Discount",
+    "株主優待割引運賃",
+    "介護割引運賃",
+    "Fly JAPAN Value Fare",
+    "STAR LIMITED",
+    "スタービジネスフレックス"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.starflyer.jp/checkin/check-in-luggage.html",
+   "quote": "1個あたり23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "個人包括旅行運賃",
+    "包括旅行割引運賃"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "旅行社套裝行程用的票價，不單獨販售。",
+   "source": "https://www.starflyer.jp/checkin/check-in-luggage.html",
+   "quote": "個人包括旅行運賃・包括旅行割引運賃は1個まで"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "maxLinearCm": 203,
+   "notes": "不限件數，單件上限 32 公斤。",
+   "source": "https://www.starflyer.jp/int_jp/checkin/check-in-luggage.html",
+   "quote": "お一人様30kgまで無料※2 個数 | 個数制限なし※3"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.starflyer.jp/checkin/carry-on-luggage.html",
+   "quote": "お一人様につき、身の回り品を含め10kgまで"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "source": "https://www.starflyer.jp/int_jp/checkin/carry-on-luggage.html",
+   "quote": "身の回り品（ハンドバッグ・カメラ・傘など）のほか、以下の条件の手荷物1個となります。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰幼兒託運",
+   "text": "未滿 2 歲且不占位的嬰兒，可在同行大人的 30 公斤之外，再免費託運 10 公斤。占位的嬰兒與 2 到 11 歲兒童額度與大人相同。",
+   "scope": "international",
+   "kg": 10,
+   "source": "https://faq.starflyer.jp/int_jp/detail.aspx?id=334&a=102&isCrawler=1",
+   "quote": "同行する大人の無料手荷物許容量（30kg）に加え、追加10kgまで無料でお預かりいたします。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與安全座椅",
+   "text": "嬰兒車與安全座椅可免費託運，國際線不占行李額度。國內線的嬰兒車折疊後在手提行李尺寸內，也可以帶上機。",
+   "source": "https://www.starflyer.jp/int_jp/checkin/check-in-luggage.html",
+   "quote": "お子様が使用される折りたたみ式ベビーカー・幼児用ゆりかご・チャイルドシートは手荷物許容量内に含めず、無料でお預かりいたします。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "輪椅",
+   "text": "輪椅免費託運，不能帶進客艙。電動輪椅須在訂位時告知尺寸、重量與電池種類。",
+   "scope": "domestic",
+   "source": "https://www.starflyer.jp/checkin/child.html",
+   "quote": "車いす（付属部品等も）は無料でお預かりいたします。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線超件費",
+   "text": "超過免費件數時，每件收 5,500 日圓。同時超件、超重或超尺寸，費用會累加。",
+   "scope": "domestic",
+   "fee": "每件 JPY 5,500",
+   "source": "https://www.starflyer.jp/checkin/check-in-luggage.html",
+   "quote": "許容量以上1個あたり5,500円"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重費",
+   "text": "超過 30 公斤的部分按公斤收費，日本出發與台北出發費率不同。總重超過 100 公斤不收。",
+   "scope": "international",
+   "fee": "日本出發每公斤 JPY 1,000；台北出發每公斤 TWD 300",
+   "source": "https://www.starflyer.jp/int_jp/checkin/check-in-luggage.html",
+   "quote": "日本発 | 1,000円/1kg | 台北（桃園）発 | TWD 300/1kg"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線超重費",
+   "text": "單件超過 23 至 32 公斤收 1,100 日圓，超過 32 至 45 公斤收 5,500 日圓，超過 45 公斤不收。單件超過 32 公斤或總重超過 100 公斤，要事先詢問。",
+   "scope": "domestic",
+   "kg": 45,
+   "fee": "JPY 1,100（32 公斤內）／JPY 5,500（45 公斤內）",
+   "source": "https://www.starflyer.jp/checkin/check-in-luggage.html",
+   "quote": "1個あたりの重量が45kg越えの手荷物はお預かりできません。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線單件上限",
+   "text": "國際線單件最重 32 公斤，付超重費也不能超過。",
+   "scope": "international",
+   "kg": 32,
+   "source": "https://www.starflyer.jp/int_jp/checkin/check-in-luggage.html",
+   "quote": "1個あたりの重量32kg総重量100kgを超える場合はお預かりできません。"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線超大行李",
+   "text": "三邊合計超過 158 公分時，每件收 5,500 日圓，最大 292 公分。超過 203 公分可能無法收運，請先詢問。",
+   "scope": "domestic",
+   "maxLinearCm": 292,
+   "fee": "每件 JPY 5,500",
+   "source": "https://www.starflyer.jp/checkin/check-in-luggage.html",
+   "quote": "許容量以上292cm以下5,500円"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超大行李",
+   "text": "三邊合計以 203 公分為限。超過時要事先聯絡客服，貨艙空間不足可能無法收運。",
+   "scope": "international",
+   "maxLinearCm": 203,
+   "source": "https://www.starflyer.jp/int_jp/checkin/check-in-luggage.html",
+   "quote": "3辺の合計が203cmを超える大きな手荷物をお預けになる場合は、事前にSF CALL CENTER（国際線予約・案内センター）までご連絡ください。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線運動器材",
+   "text": "自行車、高爾夫球袋、滑雪板與衝浪板可託運。三邊合計 158 到 292 公分不收超尺寸費，但超重與超件仍要付費。",
+   "scope": "domestic",
+   "maxLinearCm": 292,
+   "source": "https://www.starflyer.jp/checkin/bicycle.html",
+   "quote": "158cm超〜292cm以下 | 預け入れ可能（サイズ超過料金適用なし）"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線樂器",
+   "text": "琴盒在 55 × 40 × 25 公分以內可帶上機。更大的樂器要託運，或在訂位時加購座位帶上機。航空公司已停止提供託運用的保護箱，請自行包裝。",
+   "scope": "domestic",
+   "source": "https://www.starflyer.jp/checkin/instrument.html",
+   "quote": "機内へ持ち込む場合は、別途座席の購入が必要です（「座席占有手荷物料金」）。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源（2026 年底前）",
+   "text": "每人最多 2 個，每個 160 Wh 以下，只能隨身攜帶。不可託運、不可放上方置物櫃，機上不可使用或充電。端子要做防短路保護，沒有標示容量的不能攜帶。",
+   "source": "https://www.starflyer.jp/checkin/caution-restriction02.html",
+   "quote": "モバイルバッテリーはワット時定格量が160Wh以下のものであれば、お一人様合計2個まで機内お持ち込みが可能です。お預けはできません。"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源上限降為 100 Wh",
+   "text": "2027 年 1 月 1 日（日本時間）起，國內線與國際線可攜帶的行動電源上限從 160 Wh 降為 100 Wh，仍以每人 2 個為限。",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.starflyer.jp/int_jp/news/2026/news_20261210_info.html",
+   "quote": "【変更前】 160Wh 【変更後】 100Wh"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "VEGA 與 ALTAIR 會員加額",
+   "text": "國內線 VEGA、ALTAIR 會員可多託運 1 件 23 公斤，合計 3 件；使用旅行社套裝票價時合計 2 件。國際線 VEGA 會員合計 40 公斤，ALTAIR 會員合計 35 公斤。",
+   "source": "https://www.starflyer.jp/mileage/mileage-vega/service.html",
+   "quote": "無料手荷物許容量（通常）+10Kg＝合計40Kgまで無料でお預りいたします。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "國內線全線可付費讓小型犬貓同機，籠子須在 75 × 43 × 55 公分以內，也可付費託運到貨艙。國際線不接受寵物，協助犬除外，須事先聯絡客服。",
+   "fee": "國內線每段：同機每隻 JPY 50,000；貨艙託運每籠 JPY 6,600",
+   "source": "https://www.starflyer.jp/checkin/pet/flywithpet/",
+   "quote": "指定のサイズのケージ（高さ75cm×横幅43cm×長さ55cm以内）に入る小型の犬及び猫"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線樂器",
+   "text": "想把樂器帶上機，要在訂位時告知客服，可能需另外付費，低音提琴等大型樂器不能帶上機。託運時計入 30 公斤額度，超過要付超重費。",
+   "source": "https://www.starflyer.jp/int_jp/checkin/instrument.html",
+   "quote": "楽器を機内へお持ち込みいただく場合は、別途料金が必要となる場合もございます。"
+  }
+ ],
+ "gaps": [
+  "舊資料只列 Fly JAPAN Value Fare，已補上其他國內線票種與國際線。",
+  "票價新聞稿的額度表沒有列介護割引、STAR LIMITED 與 Fly JAPAN Value Fare。託運頁只排除套裝票價，因此填 2 件。",
+  "官網英文手提頁寫國內線 1 件 10 公斤，日文頁寫手提加個人物品共 2 件 10 公斤。採較完整的日文頁。",
+  "國際線運動器材沒有專頁規定。"
+ ]
+}

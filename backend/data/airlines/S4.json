@@ -1,0 +1,439 @@
+{
+  "iata": "S4",
+  "name": "亞速爾航空",
+  "nameEn": "Azores Airlines",
+  "country": "PT",
+  "website": "https://www.azoresairlines.pt",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+    "https://www.azoresairlines.pt/en/information/baggage/carry-on-baggage",
+    "https://www.azoresairlines.pt/en/information/fares",
+    "https://www.azoresairlines.pt/en/information/baggage/prepaid-extra-baggage",
+    "https://www.azoresairlines.pt/en/information/baggage/sporting-equipment",
+    "https://www.azoresairlines.pt/en/information/prohibited-articles",
+    "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets",
+    "https://www.azoresairlines.pt/en/information/special-services/mobility-and-wheelchair-assistance",
+    "https://www.azoresairlines.pt/en/babies-and-children-on-board",
+    "https://www.azoresairlines.pt/en/imagine/benefits",
+    "https://cdn.azoresairlines.pt/sites/default/files/2026-09/Condicoes_gerais_de_transporte_EN_sep26.pdf"
+  ],
+  "notes": "適用 Azores Airlines（S4）自營航班，國內與國際航線同一套額度。Comfort Class 對應商務艙。Simple 票種不適用聯程或共掛班號航班。包機、共掛與他航承運航段可能另有規定。超額費用為 2025-08-06 後開票、2025-10-26 後搭乘的現行價。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Simple",
+        "Basic",
+        "Flex",
+        "Top"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Comfort Light",
+        "Comfort Plus"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Simple",
+        "Economy Simple"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Simple | No checked baggage allowance"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Economy Basic",
+        "Flex",
+        "Economy Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Flex | 1 piece with total weight 23 kg (50 lb); Basic | 1 piece with total weight 23 kg (50 lb)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Top",
+        "Economy Top"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Top | 2 pieces with total weight 46 kg (100 lb) (2) maximum weight per piece 23 kg (50 lb)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Comfort Light",
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Light | 2 pieces with total weight 46 kg (100 lb) (2) maximum weight per piece 23 kg (50 lb)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Comfort Plus",
+        "Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Plus | 2 pieces with total weight 64 kg (141 lb) (1) maximum weight per piece 32 kg (70 lb)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://www.azoresairlines.pt/en/information/baggage/carry-on-baggage",
+      "quote": "Economy Class | 1 | 55x40x20 cm | 1 | 40×30×15 cm | 8 Kg (17 lbs)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Comfort Light",
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://www.azoresairlines.pt/en/information/baggage/carry-on-baggage",
+      "quote": "Comfort Light Class | 1 | 55x40x20 cm | 1 | 40×30×15 cm | 8 Kg (17 lbs)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Comfort Plus",
+        "Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 15,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://www.azoresairlines.pt/en/information/baggage/carry-on-baggage",
+      "quote": "Comfort Plus Class | 1 | 55x40x20 cm | 1 | 40×30×15 cm | 15 Kg* (33 lbs)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kg": 23,
+      "title": "嬰兒託運額度",
+      "text": "未滿 2 歲嬰兒可託運 1 件 23 公斤行李，但大人持 Simple 票種時沒有這項額度。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Babies | 1 piece with maximum weight 23 kg (50 lb), except on Simple"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與安全座椅免費",
+      "text": "2 歲以下嬰兒的嬰兒車或提籃、兒童安全座椅可免費託運。11 歲以下兒童作為行動輔具使用的推車也免費。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "a baby stroller/carry cot or toddler car seat is free of charge up to 2 years of age"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "kg": 32,
+      "fee": "葡國境內 65 歐元；歐洲、非洲 75 歐元；美加 135 歐元、185 美元或 245 加幣（每件）",
+      "title": "超重與單件上限",
+      "text": "單件超過 23 公斤要付超重費，最重 32 公斤，再重只能走貨運。樂器與託運寵物的單件上限為 45 公斤。同時超件又超重時，兩筆費用都要付。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Volumes above 32 kg (70 lbs) can only proceed as cargo."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "機場／預購每件：葡國境內 60／55 歐元；歐洲 75／70 歐元；非洲機場 75 歐元；美加 125／120 歐元（機場 175 美元或 235 加幣）",
+      "title": "超件費與預購",
+      "text": "超過免費件數須付超件費。最晚在起飛前 48 小時預購較便宜，每人最多加購 3 件 23 公斤。非洲、共掛與聯程航班不能預購，特塞拉島及里斯本往返奧克蘭的航班也暫停預購。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "Extra baggage item (according to passenger’s bag allowance) | 60 EUR per item"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "自行車、衝浪板每件：葡國境內 40、歐洲與非洲 45、美加 80 歐元",
+      "title": "運動器材",
+      "text": "運動器材可計入免費託運額度，超出額度時依項目收費，單件最重 32 公斤。所有器材都要事先預訂並取得確認，未預訂會收較高費用。自行車尺寸上限為 240 × 60 × 100 公分。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "all sports equipment presented at check-in for boarding require pre-booking and/or confirmation"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "kg": 45,
+      "title": "樂器",
+      "text": "55 × 40 × 20 公分、8 公斤以內的樂器可手提；超過時須以硬殼箱託運，或加購座位。託運樂器可計入免費額度，單件最重 45 公斤，須事先預訂。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/carry-on-baggage",
+      "quote": "as long as they do not exceed the stipulated dimensions (55x40x20cm / total 115cm (45 inches)) and weight (8kg/17lb)"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能隨身，不可託運。行動電源每人最多 2 個，每個不得超過 100 Wh。100 至 160 Wh 的其他備用電池最多 2 顆，須先取得同意。機上禁止為行動電源充電，也不得用它為其他裝置充電。",
+      "source": "https://www.azoresairlines.pt/en/information/prohibited-articles",
+      "quote": "Passengers may carry two power banks each. Power banks with a capacity exceeding 100 Wh are not permitted."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kg": 23,
+      "title": "GOLDSKY 會員加額",
+      "text": "SATA IMAGINE GOLDSKY 會員可多託運 1 件 23 公斤行李，Simple 票種不適用。",
+      "source": "https://www.azoresairlines.pt/en/imagine/benefits",
+      "quote": "an additional volume with a maximum weight of 23 kg on Azores Airlines regular flights (Except Simple fares)"
+    },
+    {
+      "category": "student",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kg": 23,
+      "families": [
+        "Basic",
+        "Flex"
+      ],
+      "title": "學生加額",
+      "text": "12 至 26 歲學生往返住家與學校，持 Basic 或 Flex 票種可多託運 1 件 23 公斤行李，須出示學生證明。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "you will have an additional baggage allowance of one piece up to 23 kg (50 lbs) (applicable if you are traveling with a BASIC or FLEX fare)"
+    },
+    {
+      "category": "route",
+      "from": [
+        "PT"
+      ],
+      "to": [
+        "PT"
+      ],
+      "pieces": 1,
+      "kg": 23,
+      "families": [
+        "Basic",
+        "Flex"
+      ],
+      "scope": "domestic",
+      "title": "亞速爾居民加額",
+      "text": "符合居民資格的旅客往返葡萄牙本土或馬德拉與亞速爾群島，持 Basic 或 Flex 票種可多託運 1 件 23 公斤行李。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "have an additional baggage allowance of one piece up to 23 kg on flights operated by Azores Airlines"
+    },
+    {
+      "category": "route",
+      "from": [
+        "BOS"
+      ],
+      "to": [
+        "RAI",
+        "TER"
+      ],
+      "oneWay": true,
+      "title": "波士頓航線暫停受理超額行李",
+      "text": "2026 年 12 月 1 日至 2027 年 1 月 14 日，波士頓飛普拉亞（維德角，含經蓬塔德爾加達）與特塞拉島的航班，暫停受理超額行李申請。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/checked-baggage",
+      "quote": "are suspended from December 1, 2026 to January 14, 2027"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "與 SATA Air Açores 轉乘",
+      "text": "同一行程同時搭乘 Azores Airlines（S4）與 SATA Air Açores（SP）時，全程適用 Azores Airlines 的行李規定。Comfort Plus 旅客轉乘 SP 航段時，手提行李上限為 13 公斤。",
+      "source": "https://www.azoresairlines.pt/en/information/baggage/carry-on-baggage",
+      "quote": "passengers traveling in Comfort class can carry up to 13 kg on SATA Air Açores connections"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與行動輔具",
+      "text": "輪椅、拐杖與助行器可免費載運，不占行李額度。輪椅尺寸上限為 150 × 140 × 119 公分，最重 200 公斤，最晚須在起飛前 48 小時提出。",
+      "source": "https://www.azoresairlines.pt/en/information/special-services/mobility-and-wheelchair-assistance",
+      "quote": "you will be able to bring them free of charge in addition to the standard baggage allowance"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "連同提袋 8 公斤以內的寵物可帶進客艙，須先預訂並付費，軟袋上限 40 × 35 × 21 公分，且不能再帶其他個人物品。往返美加的航班客艙只收貓狗，且除協助犬外不收託運寵物。",
+      "source": "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets",
+      "quote": "Small pets up to 8 kg can be transported in the aircraft cabin",
+      "fee": "客艙每件：葡國境內 45 歐元；歐洲、非洲 75 歐元；美加 145 歐元、170 美元或 240 加幣"
+    }
+  ],
+  "gaps": [
+    "官網與運送條款都沒有公布一般託運行李的長寬高合計上限。",
+    "運動器材頁的收費（例如葡國境內自行車 25 歐元）低於託運行李頁（40 歐元），採註明適用日期的託運行李頁。",
+    "美加線託運寵物：兩個官網頁面都說不收，但開始日期與協助犬例外的寫法不同。"
+  ]
+}

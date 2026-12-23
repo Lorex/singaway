@@ -1,0 +1,378 @@
+{
+ "iata": "OA",
+ "name": "奧林匹克航空",
+ "nameEn": "Olympic Air",
+ "country": "GR",
+ "website": "https://www.olympicair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/baggage-allowances/",
+  "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/baggage-info/",
+  "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/hand-luggage-and-essentials/",
+  "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/fares-and-classes/compare-classes/",
+  "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/extra-baggage/",
+  "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/special-baggage/",
+  "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/dangerous-goods/",
+  "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/special-assistance/travelling-with-pets/",
+  "https://www.atr-aircraft.com/wp-content/uploads/2025/10/2025.10.07-Aegean-PR-EN.pdf",
+  "https://fr.about.aegeanair.com/-/media/aboutaegean/travel-agents/q,-a-,as-25-05-20/aegean_new-fares_en-leaflet_b2b_for-web.pdf?la=fr"
+ ],
+ "notes": "愛琴海航空（A3）的子公司，以 ATR 螺旋槳客機飛希臘國內線與鄰近國際線，票種與愛琴海航空相同。官網拒絕自動存取，本檔內容取自搜尋引擎對官網頁面的摘錄，未能開啟原頁逐字核對。Light、Flex 不含託運，另有愛琴海航空的官方票種說明 PDF 佐證。手提尺寸採螺旋槳機的 55 × 40 × 23 公分；由空中巴士執飛的航班為 56 × 45 × 25 公分。官網提到沙烏地阿拉伯航線的託運規定不同，因此本檔的託運額度不含該國航線。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Flex",
+    "Family",
+    "ComfortFlex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Flex",
+    "Family"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "SA"
+   ],
+   "pieces": 0,
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/baggage-allowances/",
+   "quote": "Baggage policy on aircraft DH8 -100 and ATR: Economy Light, Flex & Family 0 pieces"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ComfortFlex",
+    "Saver"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "SA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/baggage-allowances/",
+   "quote": "Economy ComfortFlex & Saver 1 piece up to 23kg free of charge"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "SA"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/baggage-info/",
+   "quote": "Business - 2 pieces up to 32kg each"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/hand-luggage-and-essentials/",
+   "quote": "Light fare: one piece on board, 1 carry-on bag up to 8kg ... or 1 personal item (women's/men's handbag or a thin laptop case)",
+   "personalPieces": 0
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "ComfortFlex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/fares-and-classes/compare-classes/",
+   "quote": "2 pieces 1 carry-on bag up to 8kg AND 1 personal item"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 13,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/fares-and-classes/compare-classes/",
+   "quote": "2 pieces 1 carry-on bag up to 13kg AND 1 personal item"
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Light 票價只能帶 1 件上機",
+   "text": "Light 票價只能帶 1 件上機，可選 8 公斤以內的手提行李，或 1 個放在前方座位下的個人物品，兩者不能同時帶。客艙空間不足時，手提會在登機時免費改為託運。",
+   "families": [
+    "Light"
+   ],
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/hand-luggage-and-essentials/",
+   "quote": "If you're traveling in Economy (Light Fare) and there is no available cabin storage space, you will need to check in your carry-on bag free of charge at boarding."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李",
+   "text": "未滿 2 歲的嬰兒可帶 1 件 6 公斤以內、55 × 40 × 23 公分的手提行李，放置食品與衛生用品，另可帶 1 台折疊式嬰兒車。",
+   "kg": 6,
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/hand-luggage-and-essentials/",
+   "quote": "For infants (0-2 years of age) you are also allowed one hand baggage up to 6 kilos maximum dimensions 55x40x23cm ... as well as one collapsible stroller."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童嬰兒車",
+   "text": "2 歲以上兒童行程中需要時，不分票種都可免費攜帶 1 台折疊式嬰兒車。",
+   "fee": "免費",
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/baggage-allowances/",
+   "quote": "Children over 2 years old may travel with 1 collapsible stroller free of charge, regardless of fare type, when required for their journey."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "GR"
+   ],
+   "to": [
+    "GR"
+   ],
+   "title": "國內線加購託運行李",
+   "text": "國內線可加購 23 公斤以內的託運行李，提前付款最便宜，機場櫃檯次之，登機門最貴。開票後透過客服加購，每人另收 EUR 8 服務費。",
+   "fee": "預付 EUR 10–30；機場 EUR 20–37；登機門 EUR 40",
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/extra-baggage/",
+   "quote": "Domestic flights: Up to 23Kg, 10€ - 30€ prepayment, 20€ - 37€ at the airport, 40€ at the gate",
+   "scope": "domestic"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李與單件上限",
+   "text": "託運行李超過 23 公斤、在 32 公斤以內屬於超重，須另外付費。加購的行李同時超重時會收兩筆費用。超過 32 公斤只能以貨運寄送。",
+   "kg": 32,
+   "fee": "預付：國內線加收 EUR 10–40；國際線加收 EUR 20–65",
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/extra-baggage/",
+   "quote": "Any checked baggage weighing over 23kg and up to 32kg is considered overweight."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "託運行李三邊合計超過 158 公分時，即使在 32 公斤以內，也會按特殊行李收費。費用依重量與長度分成小型、中型、大型三級。",
+   "fee": "小型（15 公斤或 140 公分以內）EUR 35；中型（15–32 公斤或 141–200 公分）EUR 55；大型（超過 200 公分）EUR 80",
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/baggage-info/",
+   "quote": "Baggage weighing up to 32kg, but exceeding the dimensions of 158 cm (62 inches), will be charged as special baggage. Baggage exceeding 32kg can only be accepted as cargo.",
+   "maxLinearCm": 158
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "ATR 客機的長度限制",
+   "text": "由 ATR 客機執飛的航班，每件特殊器材的長度不得超過 170 公分。",
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/special-baggage/",
+   "quote": "Each item of Special equipment may not exceed 1.70m in length for flights operated by ATR aircraft."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材的件數與尺寸在票價額度內時，可以抵用免費託運額度，否則按件收費。單件超過 32 公斤只能走貨運。自行車不接受電動款，每人行李、寵物與器材合計最多 5 件。",
+   "kg": 32,
+   "fee": "自行車 EUR 55 或 70；滑雪用具 EUR 50 或 70；高爾夫用具國內 EUR 35、國際 EUR 45",
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/special-baggage/",
+   "quote": "Sports equipment is considered part of the free per person baggage allowance as long as the number of items and relevant dimensions do not exceed the baggage allowance relevant to your fare and class."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器可以託運或手提，都必須裝在硬殼保護箱內。託運時適用特殊行李的規定與收費。",
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/special-baggage/",
+   "quote": "In all instances, the instrument must be carried in a safety case (hard case)."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人只能帶 1 個 100 Wh 以內的行動電源，限放手提行李。機上不能用它幫裝置充電，也不能用機上電源幫它充電。",
+   "pieces": 1,
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/dangerous-goods/",
+   "quote": "1 power bank per passenger up to 100 Whs; allowed only in carry-on baggage, not permitted in checked baggage"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "Miles+Bonus 金卡與星空聯盟金卡會員，不分票種都可多免費託運 1 件行李。",
+   "pieces": 1,
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/baggage-allowances/",
+   "quote": "Miles+Bonus Gold Members and Star Alliance Gold Members have the right to carry free of charge, one additional piece of baggage."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "每人可帶 1 隻犬或貓進客艙，連籠不得超過 8 公斤。DH8-100 與 ATR 客機的籠子上限為 40 × 25 × 25 公分。帶嬰兒同行的旅客不能帶寵物進客艙。",
+   "kg": 8,
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/special-assistance/travelling-with-pets/",
+   "quote": "The permitted weight for a pet, combined with its container, should not exceed eight (8) kilos."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Family 票價加購半價",
+   "text": "Family 票價不含免費託運，但預先加購託運行李時，費用是 Light 票價加購費的 5 折。",
+   "families": [
+    "Family"
+   ],
+   "source": "https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/baggage/extra-baggage/",
+   "quote": "Pre-purchased additional baggage when traveling under Family fare has a 50% discount compared with baggage added under Light fare."
+  }
+ ],
+ "gaps": [
+  "官網對自動存取回應 403，本檔引文來自搜尋引擎摘錄，部分為摘要文字，日後應以瀏覽器開啟原頁核對。",
+  "愛琴海航空的舊版票種比較頁列出 Flex 含 1 件 23 公斤，奧林匹克航空的元件頁也有類似內容；本檔採奧林匹克航空行李頁的 Light、Flex 為 0 件。",
+  "商務艙手提：票種比較頁寫手提加個人物品，商務艙頁寫兩者擇一，本檔採票種比較頁。",
+  "商務艙託運額度的官網表格只列 A320/A321，螺旋槳機航班是否販售商務艙未能確認。",
+  "國際線加購託運行李的費用未能取得。搜尋摘要提到往返沙烏地阿拉伯為經濟艙 1 件 30 公斤、商務艙 2 件各 20 公斤，但該頁新舊不明，且奧林匹克航空的機隊不飛該國，因此沒有列入規則。",
+  "Family、Saver 與 Business Basic 票價的手提件數查不到明確文字，因此沒有列出。Saver 是否公開販售不明，未放入票種組合。",
+  "Business Basic 的託運額度只在愛琴海航空比較表的摘錄看到與 Business 相同，欄位對齊不清楚。",
+  "嬰兒是否有免費託運額度、輪椅等輔具的規定，沒有查到奧林匹克航空的官方文字。",
+  "Dash 8 客機是否仍在機隊中，官方新聞稿沒有提到。"
+ ]
+}

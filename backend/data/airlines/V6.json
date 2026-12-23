@@ -1,0 +1,135 @@
+{
+  "iata": "V6",
+  "name": "VI Airlink",
+  "nameEn": "VI Airlink",
+  "country": "VG",
+  "website": "https://viairlink.com",
+  "status": "unknown",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://viairlink.com/services",
+    "https://viairlink.com/travelers-guide/dangerous-goods",
+    "https://viairlink.com/ourfleet",
+    "https://www.alternativeairlines.com/vi-airlink",
+    "https://en.wikipedia.org/wiki/VI_Airlink"
+  ],
+  "notes": "官網服務頁寫除週一、週三外每天有托托拉與安地卡直飛班機，也經營包機與醫療後送，但該頁最後更新於 2018 年 11 月，無法確認目前是否仍有定期客運。免費託運 20 公斤與手提 5 公斤為第三方資料（Alternative Airlines 訂票平台），官網沒有公布額度。機隊為 Cessna 402C、Beech A100 與 Beech 1900C 小型機，沒有區分艙等。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 20,
+      "source": "https://www.alternativeairlines.com/vi-airlink",
+      "quote": "The checked baggage allowance for Vi Airlink passengers is 20kg, which is included in the cost of the ticket.",
+      "notes": "第三方資料（訂票平台），沒有更新日期。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 5,
+      "source": "https://www.alternativeairlines.com/vi-airlink",
+      "quote": "Vi Airlink passengers are permitted a hand baggage allowance of 5kg which is included in the cost of the ticket.",
+      "notes": "第三方資料（訂票平台），沒有更新日期。"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒沒有行李額度",
+      "text": "嬰兒沒有免費行李額度。這是訂票平台在手提行李段落列出的資料，官網沒有相關說明。",
+      "source": "https://www.alternativeairlines.com/vi-airlink",
+      "quote": "There is no baggage allowance for infants."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李",
+      "text": "超過免費額度的行李可另外付費加購。訂票平台沒有列出金額，請先向航空公司確認。",
+      "source": "https://www.alternativeairlines.com/vi-airlink",
+      "quote": "Extra baggage can then be purchased at an additional cost."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "每位旅客可免費託運 1 台輪椅，折疊式與電動輪椅都接受，但須能裝進飛機。機上空間有限，建議事先告知。使用濕式電池的輪椅須拆下電池、將端子絕緣，並裝入堅固的包裝。",
+      "source": "https://viairlink.com/travelers-guide/dangerous-goods",
+      "quote": "One wheelchair per passenger will be accepted and transported at no additional charge."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "藥品、盥洗用品與酒類",
+      "text": "託運或手提行李可放少量藥品、盥洗用品與酒類，上限為 2 公升或 2 公斤。酒精純度超過 140 proof 的酒類禁止攜帶。",
+      "source": "https://viairlink.com/travelers-guide/dangerous-goods",
+      "quote": "alcoholic beverages may be carried in checked or cabin baggage (maximum 2 litres or 2 kg)"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "禁止攜帶的危險物品",
+      "text": "壓縮氣體、腐蝕物與濕式電池、爆裂物、易燃物、毒物、放射性物質與防身噴霧都不能放入手提或託運行李。槍械不得帶進客艙。",
+      "source": "https://viairlink.com/travelers-guide/dangerous-goods",
+      "quote": "No corrosives: e.g. acids, alkaline, mercury and wet cell batteries… Firearms are not permitted in the cabin."
+    }
+  ],
+  "gaps": [
+    "目前是否有定期客運無法確認：官網服務頁為 2018 年內容，維基百科列有安地卡與阿內加達航線但沒有近期佐證。",
+    "免費額度只有訂票平台資料，沒有註明更新日期，該頁最新的消息停在 2017 年，可能已過時。",
+    "查不到行李尺寸、單件重量上限、超件費金額、運動器材、樂器與行動電源規定。",
+    "官網危險品頁最後更新於 2015 年，沒有鋰電池內容。"
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "iata": "P5",
+  "name": "Wingo",
+  "nameEn": "Wingo",
+  "country": "CO",
+  "website": "https://www.wingo.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.wingo.com/centro-de-ayuda/politicas/politica-de-equipaje",
+    "https://www.wingo.com/centro-de-ayuda/equipaje/equipaje-desde-hacia-Mexico",
+    "https://www.wingo.com/centro-de-ayuda/equipaje/equipaje-rutas-desde-hacia-Venezuela",
+    "https://www.wingo.com/centro-de-ayuda/equipaje/equipaje-especial",
+    "https://www.wingo.com/centro-de-ayuda/equipaje/equipaje-para-adultos-viajando-con-ninos-o-infantes",
+    "https://www.wingo.com/centro-de-ayuda/viajar-con-mascotas",
+    "https://www.wingo.com/centro-de-ayuda/politicas/pasajeros-con-necesidades-especiales",
+    "https://www.wingo.com/centro-de-ayuda/servicios-opcionales/tarifas-GO",
+    "https://storage.googleapis.com/wingo-cms-019757c6c2/Listado_precios_WEB_83b2d16db0/Listado_precios_WEB_83b2d16db0.pdf"
+  ],
+  "notes": "哥倫比亞低成本航空（Aero República 旗下品牌），只有經濟艙。Go Basic、Go Standard、Go Plus、Go Extra 四種票價在哥倫比亞國內線與國際線通用；從坎昆出發的 Go Plus／Go Extra 託運上限為 25 公斤。委內瑞拉航線自 2025-11-14 起比照一般規則，舊票才保留免費託運。加購價目表為官網現行連結的 PDF，檔案日期 2025-05-08。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Go Basic",
+        "Go Standard",
+        "Go Plus",
+        "Go Extra"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Go Basic",
+        "Go Standard"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "scope": "all",
+      "source": "https://www.wingo.com/centro-de-ayuda/politicas/politica-de-equipaje",
+      "quote": "Las tarifas GO PLUS y GO EXTRA ya incluyen la primera maleta de 23kg en bodega."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Go Plus",
+        "Go Extra"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "scope": "all",
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.wingo.com/centro-de-ayuda/politicas/politica-de-equipaje",
+      "quote": "Las tarifas GO PLUS y GO EXTRA ya incluyen la primera maleta de 23kg en bodega."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Go Basic",
+        "Go Standard"
+      ],
+      "from": [
+        "CUN"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "oneWay": true,
+      "scope": "all",
+      "source": "https://www.wingo.com/centro-de-ayuda/equipaje/equipaje-desde-hacia-Mexico",
+      "quote": "La tarifa GO Basic incluye: 1 Morral o cartera de 40x35x25cm lineales (alto x largo x ancho)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Go Plus",
+        "Go Extra"
+      ],
+      "from": [
+        "CUN"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "oneWay": true,
+      "scope": "all",
+      "kgEach": 25,
+      "source": "https://www.wingo.com/centro-de-ayuda/equipaje/equipaje-desde-hacia-Mexico",
+      "quote": "1 equipaje en bodega de hasta 25 kg para vuelos originando en CUN o de hasta 23 kg y 158 cm lineales para vuelos originando en Colombia"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Go Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        35,
+        25
+      ],
+      "source": "https://www.wingo.com/centro-de-ayuda/politicas/politica-de-equipaje",
+      "quote": "El artículo personal puede ser un morral pequeño o una cartera de 40x35x25cm lineales (alto x largo x ancho)."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Go Standard",
+        "Go Plus",
+        "Go Extra"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        55,
+        45,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        35,
+        25
+      ],
+      "source": "https://www.wingo.com/centro-de-ayuda/politicas/politica-de-equipaje",
+      "quote": "Las tarifas Go Standard, Go Plus y Go Extra incluyen un equipaje de mano de 12kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "2 歲以下嬰兒行李",
+      "text": "嬰兒沒有託運行李額度，同行大人可多帶 1 件嬰兒用品（例如媽媽包），上限 10 公斤、40×35×25 公分。三邊合計 115 公分以內的嬰兒汽車座椅與嬰兒提籃也可免費帶上機。",
+      "source": "https://www.wingo.com/centro-de-ayuda/equipaje/equipaje-para-adultos-viajando-con-ninos-o-infantes",
+      "quote": "otro artículo personal como una pañalera de máximo 10 kg y de dimensiones 40x35x25 cm lineales (alto x largo x ancho), por cada infante."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車免費",
+      "text": "帶 6 歲以下兒童同行的大人可免費攜帶 1 台嬰兒車，推到登機門後再送進貨艙。",
+      "source": "https://www.wingo.com/centro-de-ayuda/politicas/politica-de-equipaje",
+      "quote": "Los adultos que viajan con menores de 6 años podrán transportar un coche sin costo adicional."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李（國際線）",
+      "text": "每人最多託運 3 件，每件 23 公斤、三邊合計 158 公分。官網預購起價為第 1 件 25、第 2 件 20、第 3 件 30 美元；機場購買起價為 77、80、85 美元。實際價格依航線與購買時間而異。",
+      "scope": "international",
+      "fee": "官網預購 USD 25／20／30 起；機場 USD 77／80／85 起",
+      "source": "https://storage.googleapis.com/wingo-cms-019757c6c2/Listado_precios_WEB_83b2d16db0/Listado_precios_WEB_83b2d16db0.pdf",
+      "quote": "Primera maleta"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "title": "加購託運行李（哥倫比亞國內線）",
+      "text": "每人最多託運 3 件，每件 23 公斤。官網預購起價為第 1 件 50,000、第 2 與第 3 件各 20,000 哥倫比亞披索；機場購買起價為 150,000 與各 140,000 披索。",
+      "scope": "domestic",
+      "fee": "官網預購 COP 50,000／20,000／20,000 起；機場 COP 150,000／140,000／140,000 起",
+      "source": "https://storage.googleapis.com/wingo-cms-019757c6c2/Listado_precios_WEB_83b2d16db0/Listado_precios_WEB_83b2d16db0.pdf",
+      "quote": "Destinos dentro de"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過 23 公斤按公斤收費",
+      "text": "託運行李超過 23 公斤時，超出部分按公斤加價。每件含超重最多 32 公斤。23 公斤額度只能放在 1 件行李，不能拆成多件。",
+      "kg": 32,
+      "source": "https://www.wingo.com/centro-de-ayuda/politicas/politica-de-equipaje",
+      "quote": "El peso máximo permitido por maleta, incluyendo el exceso, es de hasta 32 kg."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "30×45×110 公分以內可取代個人物品免費帶上機，也可付費放在客艙置物櫃，付費攜帶時上限 10 公斤，外袋不可為硬殼。較大的器材要付費託運，上限 32 公斤、三邊合計 319 公分。往返哈瓦那不提供運動器材託運。",
+      "fee": "客艙：國際線 USD 50 起、國內線 COP 65,000 起（官網預購）",
+      "source": "https://www.wingo.com/centro-de-ayuda/equipaje/equipaje-especial",
+      "quote": "su peso no debe exceder los 32 kg y 319 cm lineales."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "30×45×110 公分以內可取代個人物品免費帶上機，或付費放在客艙置物櫃，付費攜帶時上限 10 公斤，琴盒不可為硬殼。較大的樂器要付費託運，上限 32 公斤、三邊合計 319 公分。往返哈瓦那不提供樂器託運。",
+      "fee": "客艙：國際線 USD 50 起、國內線 COP 65,000 起（官網預購）",
+      "source": "https://www.wingo.com/centro-de-ayuda/equipaje/equipaje-especial",
+      "quote": "Las medidas máximas permitidas son 32 kg de peso y 319 cm lineales (suma de altura, largo y ancho)."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "每人最多 2 個行動電源，每個上限 100Wh，不可託運，也不可放在客艙上方置物櫃，要放在前方座椅下或椅背袋的可見處。加油、滑行、起飛、進場與降落期間禁止用來充電。",
+      "source": "https://www.wingo.com/centro-de-ayuda/politicas/politica-de-equipaje",
+      "quote": "se permite un máximo de dos (2) baterías externas portátiles o bancos de energía por pasajero. Capacidad máxima de cada una: 100Wh*."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用鋰電池與智慧行李箱",
+      "text": "備用鋰電池只能帶進客艙，每人最多 20 顆、每顆上限 100Wh，超過數量須先取得航空公司同意。智慧行李箱的電池要拆下，比照行動電源隨身攜帶。不收使用鋰電池的電動滑板車等代步工具。",
+      "source": "https://www.wingo.com/centro-de-ayuda/politicas/politica-de-equipaje",
+      "quote": "El máximo de estas baterías es de 20 unidades y su potencia máxima 100Wh*"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "帶輪個人物品與免稅品",
+      "text": "個人物品不可有輪子，否則視為 12 公斤登機箱收費。免稅店與購物袋也算 1 件個人物品，登機前要收進原本的個人物品內，否則加收登機箱費用。",
+      "source": "https://www.wingo.com/centro-de-ayuda/politicas/politica-de-equipaje",
+      "quote": "El artículo personal no debe tener ruedas, debe viajar a la mano (cartera) o en la espalda (morral)."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "自備輪椅可免費攜帶或託運，須在起飛 48 小時前向航空公司登記。電動輪椅也可免費託運，但必須先拆下電池並另外包裝，做好防短路保護。",
+      "source": "https://www.wingo.com/centro-de-ayuda/politicas/pasajeros-con-necesidades-especiales",
+      "quote": "podrá ser transportada como equipaje de bodega, sin costo y siempre y cuando las baterías hayan sido removidas de la silla."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物只能進客艙",
+      "text": "每人可付費帶 1 隻犬或貓進客艙，含軟式提籠上限 10 公斤、43×33×25 公分，不提供貨艙運送。往返阿魯巴、庫拉索與哈瓦那不受理寵物。",
+      "fee": "國際線 USD 60 起；國內線 COP 70,000 起",
+      "source": "https://www.wingo.com/centro-de-ayuda/viajar-con-mascotas",
+      "quote": "Debe ir dentro del guacal y este no debe sobrepasar los 10 kg, ni medir más de 33 cm de ancho, 43 cm de largo y 25 cm de alto."
+    },
+    {
+      "category": "route",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "委內瑞拉航線舊票",
+      "text": "2025-11-14 以前購買的委內瑞拉航線機票，仍可免費託運 1 件 23 公斤行李；之後購買的機票依票種計算。",
+      "source": "https://www.wingo.com/centro-de-ayuda/equipaje/equipaje-rutas-desde-hacia-Venezuela",
+      "quote": "podrás viajar con 1 equipaje en bodega de 23 Kg. sin costo."
+    }
+  ],
+  "gaps": [
+    "個人物品重量：行李政策頁只要求符合尺寸，「equipaje-incluido」頁的部分版面寫上限 10 公斤，因不確定是否現行，未填重量。",
+    "墨西哥頁面只寫明坎昆（CUN）出發為 25 公斤，墨西哥其他機場是否相同未說明，暫依 23 公斤的一般規則。同頁引言提到「Go Premium」，但票種清單為 Go Extra，以清單為準。",
+    "超重每公斤費率未在公開價目表列出。",
+    "加購價目表 PDF 檔案日期為 2025-05-08，未標示生效期間；價格均為起價。",
+    "加購價目表寫國際線第 1 件 25 美元起，委內瑞拉航線頁寫 20 美元起，兩處不同，採價目表。"
+  ]
+}

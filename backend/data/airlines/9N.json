@@ -1,0 +1,465 @@
+{
+ "iata": "9N",
+ "name": "熱帶航空（貝里斯）",
+ "nameEn": "Tropic Air",
+ "country": "BZ",
+ "website": "https://www.tropicair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.tropicair.com/baggage-policy/",
+  "https://www.tropicair.com/fares/",
+  "https://www.tropicair.com/travelling-with-children/",
+  "https://www.tropicair.com/travelling-with-pets/",
+  "https://www.tropicair.com/firearm-travel-policy/",
+  "https://skyrewards.tropicair.com/",
+  "https://www.tropicair.com/conditions-of-carriage/",
+  "https://en.wikipedia.org/wiki/Tropic_Air"
+ ],
+ "notes": "貝里斯航空公司，使用小型飛機，只有經濟艙。票價分三個市場：進出貝里斯國際機場（BZE）的國內線、不經 BZE 的國內線、國際線。Lite 只在部分航線販售。Business 是國內線票價名稱，不是商務艙。代碼 9N 依維基百科引用的 IATA 查詢結果，屬第三方資料。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Everyday",
+    "Flexi",
+    "Flexi Plus"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Local",
+    "Business"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Everyday",
+    "Flexi",
+    "Flexi Plus"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite"
+   ],
+   "from": [
+    "BZE"
+   ],
+   "to": [
+    "BZ"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.tropicair.com/fares/",
+   "quote": "Lite does not include complimentary checked baggage or itinerary changes."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Everyday"
+   ],
+   "from": [
+    "BZE"
+   ],
+   "to": [
+    "BZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 22.7,
+   "maxCm": [
+    76,
+    46,
+    34
+   ],
+   "maxLinearCm": 157,
+   "source": "https://www.tropicair.com/fares/",
+   "quote": "Everyday (BZE-DOMESTIC ITINERARY): One (1) free checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi"
+   ],
+   "from": [
+    "BZE"
+   ],
+   "to": [
+    "BZ"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 22.7,
+   "maxCm": [
+    76,
+    46,
+    34
+   ],
+   "maxLinearCm": 157,
+   "source": "https://www.tropicair.com/fares/",
+   "quote": "Flexi (BZE-DOMESTIC ITINERARY): Two (2) free checked bags"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi Plus"
+   ],
+   "from": [
+    "BZE"
+   ],
+   "to": [
+    "BZ"
+   ],
+   "scope": "domestic",
+   "pieces": 3,
+   "kgEach": 22.7,
+   "maxCm": [
+    76,
+    46,
+    34
+   ],
+   "maxLinearCm": 157,
+   "source": "https://www.tropicair.com/fares/",
+   "quote": "Flexi Plus (BZE-DOMESTIC ITINERARY): Three (3) complimentary checked bags"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Local"
+   ],
+   "from": [
+    "BZ"
+   ],
+   "to": [
+    "BZ"
+   ],
+   "scope": "domestic",
+   "except": [
+    "BZE"
+   ],
+   "pieces": 1,
+   "kgEach": 22.7,
+   "maxCm": [
+    76,
+    46,
+    34
+   ],
+   "maxLinearCm": 157,
+   "source": "https://www.tropicair.com/fares/",
+   "quote": "Local: One (1) free checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Business"
+   ],
+   "from": [
+    "BZ"
+   ],
+   "to": [
+    "BZ"
+   ],
+   "scope": "domestic",
+   "except": [
+    "BZE"
+   ],
+   "pieces": 2,
+   "kgEach": 22.7,
+   "maxCm": [
+    76,
+    46,
+    34
+   ],
+   "maxLinearCm": 157,
+   "source": "https://www.tropicair.com/fares/",
+   "quote": "Business: Two (2) free checked bags"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Everyday"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 22.7,
+   "maxCm": [
+    76,
+    46,
+    34
+   ],
+   "maxLinearCm": 157,
+   "source": "https://www.tropicair.com/fares/",
+   "quote": "Everyday (INTERNATIONAL ITINERARY): One (1) free checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 22.7,
+   "maxCm": [
+    76,
+    46,
+    34
+   ],
+   "maxLinearCm": 157,
+   "source": "https://www.tropicair.com/baggage-policy/",
+   "quote": "INTERNATIONAL ITINERARIES（圖表）Free Checked Bags: EVERYDAY 1, FLEXI 1, FLEXI PLUS 2"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 22.7,
+   "maxCm": [
+    76,
+    46,
+    34
+   ],
+   "maxLinearCm": 157,
+   "source": "https://www.tropicair.com/baggage-policy/",
+   "quote": "INTERNATIONAL ITINERARIES（圖表）Free Checked Bags: EVERYDAY 1, FLEXI 1, FLEXI PLUS 2"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 2,
+   "personalKg": 6.8,
+   "personalCm": [
+    46,
+    35,
+    26
+   ],
+   "source": "https://www.tropicair.com/baggage-policy/",
+   "quote": "All fares include up to two (2) personal items, provided the combined size does not exceed … 18 inches (46 cm) … 14 inches (35 cm) … 10 inches (26 cm) … 15 pounds (6.8kg)",
+   "notes": "2 件個人物品合計不得超過此尺寸與 6.8 公斤，飛行中須放在腿上。"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "隨身物品須能放在腿上",
+   "text": "所有票價最多可帶 2 件個人物品，2 件合計不得超過 46×35×26 公分、6.8 公斤，飛行中要能放在腿上。超過就要託運，並算入託運額度，可能需付費。",
+   "source": "https://www.tropicair.com/baggage-policy/",
+   "quote": "All personal items combined must fit within the size and must be able to fit comfortably on the passenger’s lap during the flight."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊總和超過 157 公分的行李，部分航班可能不收。航空公司可視空間運送、改由後續航班運送或以貨物處理，可能加收費用。",
+   "maxLinearCm": 157,
+   "source": "https://www.tropicair.com/baggage-policy/",
+   "quote": "baggage exceeding 62 linear inches (157 cm) may not be accepted on certain flights."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購與超額行李",
+   "text": "票價允許時可加購託運行李，超出額度須付超額行李費，視飛機載重與空間接受。即使已付費，也可能改由後續航班運送。官網沒有公布金額。",
+   "source": "https://www.tropicair.com/baggage-policy/",
+   "quote": "Payment of additional baggage fees does not guarantee transport on the same flight if aircraft weight or cargo limitations prevent acceptance."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲且不占位的嬰兒沒有託運額度，嬰兒用品須算入同行成人的額度。",
+   "pieces": 0,
+   "source": "https://www.tropicair.com/travelling-with-children/",
+   "quote": "infants (children under the age of 2 who do not occupy a seat) do not qualify for a checked baggage allowance."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車免費託運",
+   "text": "每位嬰兒或兒童可免費託運 1 台嬰兒車，可在櫃檯或登機門交運。汽車座椅、提籃、遊戲床與第 2 台嬰兒車算一般行李並收費。",
+   "pieces": 1,
+   "source": "https://www.tropicair.com/travelling-with-children/",
+   "quote": "Tropic Air permits 1 stroller per infant or child to be carried for FREE."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與醫療輔具",
+   "text": "輪椅、行動輔具與必要醫療設備免費，不算入行李額度。部分電動輪椅可能放不進飛機，請先聯絡航空公司。客艙有空間時可攜帶拐杖、助行器與 CPAP 呼吸器。",
+   "source": "https://www.tropicair.com/baggage-policy/",
+   "quote": "Wheelchairs, mobility aids, and medically necessary devices are accepted free of charge and do not count toward your baggage allowance."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材可能要事先核准並加收費用，請在出發前聯絡航空公司。",
+   "source": "https://www.tropicair.com/baggage-policy/",
+   "quote": "Sporting equipment, musical instruments, oversized baggage, fragile items … may require advance approval and may be subject to additional fees"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器可能要事先核准並加收費用，請在出發前聯絡航空公司。",
+   "source": "https://www.tropicair.com/baggage-policy/",
+   "quote": "Sporting equipment, musical instruments, oversized baggage, fragile items … may require advance approval and may be subject to additional fees"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Sky Rewards 會員加額",
+   "text": "Premier 會員可多託運 1 件行李，Elite 會員可多託運 2 件，均免費。",
+   "source": "https://skyrewards.tropicair.com/",
+   "quote": "PREMIER: 1 free additional checked bag (for a total of 2 FREE); ELITE: 2 free additional checked bags (for a total of 3 FREE)"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "在 BZE 轉乘其他航空公司",
+   "text": "加購託運行李並在貝里斯國際機場（BZE）轉乘其他航空公司的旅客，請至少預留 3 小時。加購或超額行李可能由較晚的航班運送。",
+   "source": "https://www.tropicair.com/baggage-policy/",
+   "quote": "are strongly encouraged to allow a minimum connection time of three (3) hours."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "槍枝只能託運，須退彈、裝入上鎖硬殼箱，並在報到時申報。彈藥也只能託運，須裝在彈藥專用容器內，可與槍枝放在同一個上鎖箱。",
+   "source": "https://www.tropicair.com/firearm-travel-policy/",
+   "quote": "Firearms must be transported in or as a checked baggage only; they are not allowed as personal items."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "小型寵物進客艙",
+   "text": "每位旅客可帶 1 隻貓或狗。15 磅（約 6.8 公斤）以內的寵物須裝在能放在腿上的提籠內，不占用個人物品額度。國際線不收超過 15 磅的寵物，包機除外。",
+   "fee": "進出 BZE 每航班 20 貝里斯幣；其他國內線 10 貝里斯幣",
+   "kg": 6.8,
+   "source": "https://www.tropicair.com/travelling-with-pets/",
+   "quote": "Pets or Service Animals 15lbs and Under: Must be transported in an approved carrier that fits securely on the passenger’s lap."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "BZ"
+   ],
+   "to": [
+    "BZ"
+   ],
+   "scope": "domestic",
+   "title": "大型寵物",
+   "text": "國內線可載運超過 15 磅（約 6.8 公斤）的貓狗，須關在籠內並固定於客艙最後一排。旅客須為寵物購買同班機 3 個全額票座位。",
+   "source": "https://www.tropicair.com/travelling-with-pets/",
+   "quote": "Passenger must purchase three full-fare seats on the same flight to accommodate the pet/service animal safely."
+  }
+ ],
+ "gaps": [
+  "國際線 Flexi 件數矛盾：行李頁與票價頁的兩張圖表都寫 1 件，票價頁文字寫 2 件。採圖表的 1 件。",
+  "運送條款寫個人物品限 1 件小手提包或背包，與行李頁、票價頁及圖表的 2 件不同，採行李頁的 2 件。",
+  "票價頁把 Lite 放在 BZE 國內線與國際線共用的章節，但國際線圖表沒有 Lite，因此只列在 BZE 國內線。",
+  "官網沒有公布加購、超件、超重與超大行李費，也沒有單件重量上限的例外說明。",
+  "行動電源與鋰電池沒有專門說明，只要求遵守危險品規定。",
+  "官網沒有標示 IATA 代碼，9N 依第三方資料。"
+ ]
+}

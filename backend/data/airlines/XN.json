@@ -1,0 +1,293 @@
+{
+  "iata": "XN",
+  "name": "墨西哥人航空",
+  "nameEn": "Mexicana de Aviación",
+  "country": "MX",
+  "website": "https://mexicana.gob.mx",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://mexicana.gob.mx/terminosCondiciones",
+    "https://mexicana.gob.mx/paraMiVuelo?seccion=beneficios-equipaje",
+    "https://mexicana.gob.mx/serviciosAdicionales",
+    "https://mexicana.gob.mx/contrato",
+    "https://mexicana.gob.mx/mascotas",
+    "https://mexicana.gob.mx/preguntasFrecuentes",
+    "https://mexicana.gob.mx/comunicados"
+  ],
+  "notes": "2023 年復航的墨西哥國營航空（Aerolínea del Estado Mexicano）。官網的行李額度表只寫國內線，只有經濟艙，票種為 Ligera、Práctica、Total。官網「運送契約」頁仍用舊票種名 La Quiero、Es Para Mí、Me La Merezco，訂位艙等與託運額度都和新票種一一對應，因此列為別名。額度以較新的條款頁為準，費用都含稅。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Ligera",
+        "Práctica",
+        "Total"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Ligera",
+        "La Quiero"
+      ],
+      "from": [
+        "MX"
+      ],
+      "to": [
+        "MX"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "LIGERA L, V, G No incluye equipaje documentado"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Práctica",
+        "Practica",
+        "Es Para Mí",
+        "Es Para Mi"
+      ],
+      "from": [
+        "MX"
+      ],
+      "to": [
+        "MX"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 25,
+      "maxLinearCm": 158,
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "PRACTICA N, S, K, Q, M 1 pieza de hasta 25 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Total",
+        "Me La Merezco"
+      ],
+      "from": [
+        "MX"
+      ],
+      "to": [
+        "MX"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 25,
+      "maxLinearCm": 158,
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "TOTAL H, B, Y 2 piezas de hasta 25 kg cada una"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MX"
+      ],
+      "to": [
+        "MX"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 10,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        55,
+        35,
+        25
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "El peso combinado del equipaje de mano y del artículo personal no deberá exceder de 10 kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒用品",
+      "text": "每名未滿 2 歲嬰兒可免費攜帶嬰兒車、媽媽包、嬰兒提籃其中 2 件。第二名嬰兒須購票占位，並享有該票種的行李額度。",
+      "pieces": 2,
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "por cada infante podrá transportarse sin cargo adicional hasta dos (2) de los siguientes artículos"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購與超件費",
+      "text": "國內線可加購每件 25 公斤以內的行李：第 1 件 909 披索，第 2、3 件每件 1,350 披索。每人最多託運 3 件（含票價內的件數）。機場櫃檯付款，價格含稅。",
+      "fee": "第 1 件 MXN 909；第 2、3 件每件 MXN 1,350",
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "Primera maleta adicional hasta 25 kgs. $909.00 por pieza. Segunda y tercera maleta adicional hasta 25 kgs. $1,350.00 por pieza."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費",
+      "text": "國內線託運行李超重時，每超過 1 公斤收 149 披索，最多可超重 7 公斤（單件合計不超過 32 公斤）。能否載運視機上空間決定。",
+      "fee": "每公斤 MXN 149",
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "Exceso de equipaje documentado $149.00 por kilogramo excedente (hasta 7 kgs.).",
+      "kg": 32
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸上限",
+      "text": "每件託運行李的長、寬、高合計不可超過 158 公分，含輪子與把手。超過時須付費，並視機上空間決定能否載運。",
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "Dimensión máxima de 158 cm lineales (largo + ancho + alto), incluyendo ruedas, asas y accesorios fijos."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "自行車、高爾夫球具、衝浪板、滑雪板、潛水裝備、釣竿、球拍等不含在免費額度內，國內線每件收 920 披索。須妥善包裝，每件不超過 32 公斤、三邊合計 300 公分，並視機上空間載運。",
+      "kg": 32,
+      "fee": "每件 MXN 920",
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "No exceder 32 kg por pieza ni 300 cm lineales (largo + ancho + alto)."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器不含在免費額度內，國內線每件收 920 披索，帶上機也要付費。放得進置物櫃或座位下的可帶上機；其餘須裝硬殼箱或適當包裝託運，每件不超過 32 公斤、三邊合計 300 公分。",
+      "kg": 32,
+      "fee": "每件 MXN 920",
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "Dicho servicio no forma parte de la franquicia de equipaje incluida en la familia tarifaria contratada."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "行動電源、備用或散裝鋰電池只能手提，不可託運。鋰離子電池每顆不超過 100 Wh，鋰金屬電池每顆含鋰量不超過 2 公克。",
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "Está prohibido transportar en equipaje documentado baterías de litio sueltas, baterías externas (power bank) o baterías de repuesto."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具與製氧機",
+      "text": "可攜帶拐杖、腋下拐、助行器、手動輪椅，以及電池可拆的電動輪椅（100 至 160 Wh，須事先告知）。可攜式製氧機須為美國 FAA 核可機型，只能手提，並附 20 天內的診斷證明；不收氧氣瓶。",
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "Silla de ruedas eléctrica (batería removible de hasta 100 a 160 Wh)."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "客艙只收貓狗，連同提籠不超過 9 公斤，提籠上限 40×30×20 公分，每人 1 隻、每班最多 3 隻。託運的寵物連同籠子上限 45 公斤。兩者都要另外付費。",
+      "source": "https://mexicana.gob.mx/mascotas",
+      "quote": "El peso combinado de tu mascota y su transportadora no debe superar los 9 kg. Medidas de la transportadora: Máximo 40 cm de largo × 30 cm de ancho × 20 cm de alto.",
+      "fee": "客艙 MXN 880 起；託運 MXN 791.20 起"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "酒類",
+      "text": "酒類只能託運，每人最多 5 公升。須為原廠未開封包裝並有標示，酒精濃度超過 24%、不超過 70%。手工自釀酒不收。",
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "La cantidad total no sea mayor a 5 litros por Pasajero."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "生鮮食品與乾冰",
+      "text": "生鮮食品只能託運並須妥善包裝，肉類、海鮮、乳酪等每項上限 4 公斤或 4 公升。保冷用乾冰每人上限 2.5 公斤。",
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "La cantidad máxima por artículo que se permite como equipaje documentado es de 4 kg o 4 litros"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉搭其他航空",
+      "text": "接續其他航空公司的航班時，行李規定要直接向該航空公司確認。",
+      "source": "https://mexicana.gob.mx/terminosCondiciones",
+      "quote": "deberá consultar directamente con dicho transportista las políticas aplicables respecto al equipaje"
+    }
+  ],
+  "gaps": [
+    "Total 票種的託運件數：條款頁與運送契約頁都寫 2 件各 25 公斤；「Para mi vuelo」頁的比較表只有「1 件 25 公斤」一列。採條款頁的 2 件。",
+    "手提尺寸：條款頁與常見問答寫 55×35×25 公分，運送契約頁寫 55×40×25 公分；運送契約頁另寫 Total（舊名 Me La Merezco）的手提與個人物品合計可到 15 公斤。以條款頁的 55×35×25 公分、10 公斤為準。",
+    "個人物品尺寸：條款頁寫 55×35×25 公分，與手提行李相同；運送契約頁寫 45×35×20 公分，且物品須放得進前方座位下。",
+    "客艙寵物提籠高度：條款頁寫 22 公分，寵物頁寫 20 公分，採較嚴格的 20 公分。",
+    "官網只公布國內線額度，沒有國際線額度。"
+  ]
+}

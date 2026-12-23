@@ -1,0 +1,1631 @@
+{
+ "iata": "DL",
+ "name": "達美航空",
+ "nameEn": "Delta Air Lines",
+ "country": "US",
+ "website": "https://www.delta.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.delta.com/us/en/baggage/overview",
+  "https://www.delta.com/us/en/flight-deals/premium-cabin-flight-deals",
+  "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+  "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+  "https://pro.delta.com/content/agency/apac/en/news/news-archive/2026/june-2026/new-premium-basic-options-for-your-program.html",
+  "https://cdn.flowcode.com/prodassets/Product-Travel-Experience-Individual-Charts.pdf?ts=1783463696&fce_id=b77a4534-0cd0-4690-9c0c-f27d7bcb56c7",
+  "https://www.delta.com/us/en/baggage/checked-baggage/excess-overweight-baggage",
+  "https://www.delta.com/us/en/baggage/carry-on-baggage",
+  "https://www.delta.com/us/en/baggage/checked-baggage/embargoes-restrictions",
+  "https://www.delta.com/us/en/baggage/checked-baggage/medallion-baggage-allowance",
+  "https://www.delta.com/us/en/baggage/special-items/children-infant-items",
+  "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+  "https://www.delta.com/us/en/baggage/special-items/musical-instruments",
+  "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/battery-or-fuel-powered"
+ ],
+ "notes": "適用一般旅客，不含會員、聯名卡與軍人優惠。Delta Comfort 是加大腿部空間的經濟座位，歸在經濟艙。國際線經濟艙額度取自達美優惠頁的分區收費表，並依官網歷次漲價紀錄更新；表中未提到的航線請以機票記載為準。Basic 票種通常比 Classic 少 1 件免費託運。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Basic",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Delta Premium Select Basic",
+    "Delta Premium Select Classic",
+    "Delta Premium Select Extra"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Basic Business",
+    "Delta One Classic",
+    "Delta One Extra"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Delta First Basic",
+    "Delta First Classic",
+    "Delta First Extra"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/baggage/overview",
+   "quote": "$45 USD For your first standard checked bag under 50 lbs. (23 kg), each way"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "CA",
+    "MX"
+   ],
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flight-deals",
+   "quote": "between the United States and Canada, the Caribbean (excluding Cuba), or Mexico, there is a $45 USD fee for first checked bag",
+   "notes": "加拿大往返墨西哥另見漲價紀錄，首件同為 45 美元。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@CARIBBEAN",
+    "GF",
+    "GY",
+    "SR"
+   ],
+   "except": [
+    "CU"
+   ],
+   "pieces": 0,
+   "notes": "達美把法屬圭亞那、蓋亞那、蘇利南歸在加勒比海區。",
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flight-deals",
+   "quote": "between the United States and Canada, the Caribbean (excluding Cuba), or Mexico, there is a $45 USD fee for first checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "BZ",
+    "CR",
+    "GT",
+    "HN",
+    "NI"
+   ],
+   "pieces": 0,
+   "notes": "2026/4/8 起開票首件漲為 45 美元。",
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "Central America (excluding El Salvador and Panama)... $35 USD fee for first checked bag and $45 USD fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "MX"
+   ],
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "Unites States and Canada to/from Mexico | Ticketed before April 8, 2026 | Increased fees for the 1st bag from $35 to $45"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "ELH",
+    "GGT",
+    "MHH"
+   ],
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "United States and Canada to/from ELH, GGT or MHH | Ticketed before April 8, 2026 | Increased fees for the 1st bag from $35 to $45"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "except": [
+    "CU"
+   ],
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "Mexico to/from Caribbean, Central America, Panama or Mexico | Ticketed before April 8, 2026 | Increased fees for the 1st bag from $35 to $45"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "PA"
+   ],
+   "to": [
+    "@CARIBBEAN",
+    "BZ",
+    "CR",
+    "GT",
+    "HN",
+    "NI",
+    "SV"
+   ],
+   "except": [
+    "CU"
+   ],
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "Panama to/from Caribbean, Central America or Mexico | Ticketed before April 8, 2026 | Increased fees for the 1st bag from $35 to $45"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "SV",
+    "PA"
+   ],
+   "pieces": 0,
+   "notes": "分區表寫首件只對 Basic Economy 收費；2026/4/8 起開票，收費由 35 漲為 45 美元。",
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "between the United States and El Salvador or Panama, $35 USD fee for first checked bag (Basic Economy only) and $45 USD fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "SV",
+    "PA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "notes": "分區表寫首件只對 Basic Economy 收費；2026/4/8 起開票，收費由 35 漲為 45 美元。",
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "between the United States and El Salvador or Panama, $35 USD fee for first checked bag (Basic Economy only) and $45 USD fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "CU"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "notes": "2025/11/7 起開票適用。",
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "United States to/from Cuba ... Reduced fees for the 1st bag from $35 to $0; Increased fees for the 2nd bag from $45 to $80"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "CO",
+    "EC",
+    "BR",
+    "CL",
+    "PE",
+    "PY",
+    "UY"
+   ],
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "United States/Canada to/from Columbia or Ecuador: Increased fees for the 1st bag from $45 to $70 (Delta Main Basic only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "CO",
+    "EC",
+    "BR",
+    "CL",
+    "PE",
+    "PY",
+    "UY"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "United States/Canada to/from Columbia or Ecuador: Increased fees for the 1st bag from $45 to $70 (Delta Main Basic only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "AR",
+    "BO",
+    "VE"
+   ],
+   "pieces": 0,
+   "notes": "Basic 首件收費；2026/6/24 起開票，第二件漲為 100 美元。",
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "South America (excluding ...) on a Main Cabin fare, no fee for first checked bag and $60 USD fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "AR",
+    "BO",
+    "VE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "notes": "Basic 首件收費；2026/6/24 起開票，第二件漲為 100 美元。",
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "South America (excluding ...) on a Main Cabin fare, no fee for first checked bag and $60 USD fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "@EUROPE",
+    "AM",
+    "AZ",
+    "GE"
+   ],
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "For travel between United States and Europe, $75 USD fee or 70 EUR fee for first checked bag (Basic Economy only) and $100 USD fee or 85 EUR fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "@EUROPE",
+    "AM",
+    "AZ",
+    "GE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "For travel between United States and Europe, $75 USD fee or 70 EUR fee for first checked bag (Basic Economy only) and $100 USD fee or 85 EUR fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "JP"
+   ],
+   "pieces": 0,
+   "notes": "2025/6/26 起開票，第二件對所有經濟艙票種收費。",
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "Increased fees for 1st checked bag from $75 to $85 (Delta Main Basic only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "JP"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "notes": "2025/6/26 起開票，第二件對所有經濟艙票種收費。",
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "Increased fees for 1st checked bag from $75 to $85 (Delta Main Basic only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "CN"
+   ],
+   "pieces": 0,
+   "notes": "2026/6/24 起開票適用。",
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "United States/Canada/Mexico to/from China: Increased fees for 1st checked bag from $0 to $85 (Delta Main Basic only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "CN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "notes": "2026/6/24 起開票適用。",
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "United States/Canada/Mexico to/from China: Increased fees for 1st checked bag from $0 to $85 (Delta Main Basic only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "HK",
+    "KR",
+    "MN",
+    "TW",
+    "@SOUTHEAST_ASIA",
+    "GU",
+    "MP",
+    "PW"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "United States and Asia (excluding Australia, New Zealand, China, Fiji, and Papua New Guinea), no fee for first checked bag and $100 USD fee for second checked bag (Basic Economy only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "HK",
+    "KR",
+    "MN",
+    "TW",
+    "@SOUTHEAST_ASIA",
+    "GU",
+    "MP",
+    "PW"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "United States and Asia (excluding Australia, New Zealand, China, Fiji, and Papua New Guinea), no fee for first checked bag and $100 USD fee for second checked bag (Basic Economy only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "AU",
+    "NZ",
+    "FJ",
+    "PG"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "Australia, New Zealand, China, Fiji, or Papua New Guinea, no fee for first checked bag and $100 USD fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "PF"
+   ],
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "United States and French Polynesia, $60 USD fee or 50 EUR fee for first checked bag (Basic Economy only) and $100 USD fee or 85 EUR fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "PF"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "United States and French Polynesia, $60 USD fee or 50 EUR fee for first checked bag (Basic Economy only) and $100 USD fee or 85 EUR fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@MIDDLE_EAST",
+    "EG",
+    "LY",
+    "SD",
+    "IN",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "IL",
+    "GH",
+    "SN",
+    "NG",
+    "ZA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "Africa (excluding Algeria, Morocco, and Tunisia), the Middle East or India, no fee for first checked bag and $100 USD fee for second checked bag (Basic Economy Only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@MIDDLE_EAST",
+    "EG",
+    "LY",
+    "SD",
+    "IN",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "IL",
+    "GH",
+    "SN",
+    "NG",
+    "ZA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "Africa (excluding Algeria, Morocco, and Tunisia), the Middle East or India, no fee for first checked bag and $100 USD fee for second checked bag (Basic Economy Only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "IL"
+   ],
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "United States and Israel, $60 USD fee for first checked bag (Basic Economy only) and $100 USD fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "IL"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "United States and Israel, $60 USD fee for first checked bag (Basic Economy only) and $100 USD fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "SN",
+    "GH",
+    "NG",
+    "ZA"
+   ],
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "Senegal, Ghana, Nigeria, South Africa: 1st bag (Delta Main Basic only) from $0 to $75; 2nd bag (Delta Main and above) from $0 to $100"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "SN",
+    "GH",
+    "NG",
+    "ZA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+   "quote": "Senegal, Ghana, Nigeria, South Africa: 1st bag (Delta Main Basic only) from $0 to $75; 2nd bag (Delta Main and above) from $0 to $100"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "oneWay": true,
+   "pieces": 0,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "From the United States to Algeria, Morocco, or Tunisia, $75 USD fee for first checked bag (Basic Economy only) and $100 USD fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "From the United States to Algeria, Morocco, or Tunisia, $75 USD fee for first checked bag (Basic Economy only) and $100 USD fee for second checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Delta Main Basic",
+    "Delta Comfort Basic",
+    "Main Basic",
+    "Comfort Basic",
+    "Basic Economy",
+    "Delta Main Classic",
+    "Delta Main Extra",
+    "Delta Comfort Classic",
+    "Delta Comfort Extra",
+    "Main Classic",
+    "Main Extra",
+    "Comfort Classic",
+    "Comfort Extra",
+    "Delta Main",
+    "Delta Comfort",
+    "Main Cabin",
+    "Delta Comfort+"
+   ],
+   "from": [
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "US"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/flight-deals/premium-cabin-flights/premium-cabin-flight-deals",
+   "quote": "From Algeria, Morocco, or Tunisia to the United States, no fee for first checked bag and $100 USD fee or 85 EUR fee for second checked bag"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Delta Premium Select Basic",
+    "Premium Select Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://cdn.flowcode.com/prodassets/Product-Travel-Experience-Individual-Charts.pdf?ts=1783463696&fce_id=b77a4534-0cd0-4690-9c0c-f27d7bcb56c7",
+   "quote": "Premium Select Basic ... Check 1st bag free"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Delta Premium Select Classic",
+    "Delta Premium Select Extra",
+    "Premium Select Classic",
+    "Premium Select Extra",
+    "Delta Premium Select"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://cdn.flowcode.com/prodassets/Product-Travel-Experience-Individual-Charts.pdf?ts=1783463696&fce_id=b77a4534-0cd0-4690-9c0c-f27d7bcb56c7",
+   "quote": "Premium Select Classic ... Check 2 bags free"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Basic Business"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 157,
+   "source": "https://cdn.flowcode.com/prodassets/Product-Travel-Experience-Individual-Charts.pdf?ts=1783463696&fce_id=b77a4534-0cd0-4690-9c0c-f27d7bcb56c7",
+   "quote": "Basic Business ... Check 1st bag free"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Delta One Classic",
+    "Delta One Extra",
+    "Delta One"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 157,
+   "source": "https://cdn.flowcode.com/prodassets/Product-Travel-Experience-Individual-Charts.pdf?ts=1783463696&fce_id=b77a4534-0cd0-4690-9c0c-f27d7bcb56c7",
+   "quote": "Delta One Classic ... Check 2 bags free"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Delta First Basic",
+    "First Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 157,
+   "source": "https://cdn.flowcode.com/prodassets/Product-Travel-Experience-Individual-Charts.pdf?ts=1783463696&fce_id=b77a4534-0cd0-4690-9c0c-f27d7bcb56c7",
+   "quote": "First Basic ... Check 1st bag free"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Delta First Classic",
+    "Delta First Extra",
+    "First Classic",
+    "First Extra",
+    "Delta First"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 157,
+   "source": "https://cdn.flowcode.com/prodassets/Product-Travel-Experience-Individual-Charts.pdf?ts=1783463696&fce_id=b77a4534-0cd0-4690-9c0c-f27d7bcb56c7",
+   "quote": "First Classic ... Check 2 bags free"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Delta First Basic",
+    "First Basic",
+    "Delta First Classic",
+    "Delta First Extra",
+    "First Classic",
+    "First Extra",
+    "Delta First"
+   ],
+   "from": [
+    "EYW"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/baggage/overview",
+   "quote": "All passengers traveling to or from Key West, Florida are limited to one checked bag. This supersedes all exceptions."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Delta Premium Select Basic",
+    "Premium Select Basic",
+    "Delta Premium Select Classic",
+    "Delta Premium Select Extra",
+    "Premium Select Classic",
+    "Premium Select Extra",
+    "Delta Premium Select"
+   ],
+   "from": [
+    "EYW"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/baggage/overview",
+   "quote": "All passengers traveling to or from Key West, Florida are limited to one checked bag. This supersedes all exceptions."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Basic Business",
+    "Delta One Classic",
+    "Delta One Extra",
+    "Delta One"
+   ],
+   "from": [
+    "EYW"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 157,
+   "source": "https://www.delta.com/us/en/baggage/overview",
+   "quote": "All passengers traveling to or from Key West, Florida are limited to one checked bag. This supersedes all exceptions."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    23
+   ],
+   "maxLinearCm": 114,
+   "personalPieces": 1,
+   "source": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "quote": "Each passenger flying with Delta can bring 1 carry-on bag and 1 personal item free of charge ... 22” x 14” x 9” (56 cm x 35 cm x 23 cm)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    23
+   ],
+   "maxLinearCm": 114,
+   "personalPieces": 1,
+   "source": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "quote": "Each passenger flying with Delta can bring 1 carry-on bag and 1 personal item free of charge ... 22” x 14” x 9” (56 cm x 35 cm x 23 cm)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    23
+   ],
+   "maxLinearCm": 114,
+   "personalPieces": 1,
+   "source": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "quote": "Each passenger flying with Delta can bring 1 carry-on bag and 1 personal item free of charge ... 22” x 14” x 9” (56 cm x 35 cm x 23 cm)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    23
+   ],
+   "maxLinearCm": 114,
+   "personalPieces": 1,
+   "source": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "quote": "Each passenger flying with Delta can bring 1 carry-on bag and 1 personal item free of charge ... 22” x 14” x 9” (56 cm x 35 cm x 23 cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰幼兒託運額度",
+   "text": "票價為成人 10% 的國際線嬰幼兒可託運 1 件 10 公斤、三邊合計 45 英吋（約 114 公分）以內的行李，另加 1 台可折疊嬰兒車。跨大西洋與拉丁美洲線的 Main Basic 手抱嬰兒沒有這項額度，未開票的嬰兒也沒有。",
+   "pieces": 1,
+   "kg": 10,
+   "scope": "international",
+   "source": "https://www.delta.com/us/en/baggage/special-items/children-infant-items",
+   "quote": "one checked bag up to 20 lbs. (10kg) with a maximum outside dimension of 45 inches, plus one checked fully collapsible stroller"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與兒童安全座椅",
+   "text": "嬰兒車和兒童安全座椅免費託運，不占大人或小孩的行李額度，可在報到櫃檯或登機門交運。折疊嬰兒床與拖車則要計入託運件數。",
+   "source": "https://www.delta.com/us/en/baggage/special-items/children-infant-items",
+   "quote": "we don't charge any fees for traveling with strollers or child-restraint seats"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US",
+    "CA",
+    "MX",
+    "@CARIBBEAN"
+   ],
+   "title": "美國境內與北美加購託運",
+   "text": "美國國內線，以及美國往返加拿大、墨西哥、加勒比海（古巴除外），Delta Main 與 Comfort 第一件 45 美元、第二件 55 美元；第 3 至 10 件每件 200 美元。以單程計。",
+   "fee": "USD 45／55／200",
+   "source": "https://www.delta.com/us/en/baggage/overview",
+   "quote": "$45 USD For your first standard checked bag ... $55 USD For your second standard checked bag"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超件費",
+   "text": "第 3 至 10 件：美洲往返歐洲、北非每件 285 美元（自加拿大出發 330 加幣、自歐洲出發 240 歐元），亞洲及多數其他國際線每件 200 美元。達美主線每人最多 10 件，Delta Connection 最多 4 件。",
+   "fee": "USD 200–285／件",
+   "scope": "international",
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/excess-overweight-baggage",
+   "quote": "North / Central / South America – Europe / North Africa: Bags 3-10: $285 USD/ $330 CAD/ €240 EUR* each"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "23–32 公斤多數航線每件加收 100 美元，32–45 公斤加收 200 美元，45.36 公斤以上不收。往返歐洲、北非、澳洲、紐西蘭、南非與阿聯的行李，單件超過 32 公斤一律不收。",
+   "kg": 45,
+   "fee": "USD 100–200",
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/excess-overweight-baggage",
+   "quote": "51-70 lbs.: $100 USD/CAD*; 71-<100 lbs.: $200 USD/CAD*; ≥100 lbs. (45.36 kg) are not permitted"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "三邊總和超過 157 公分要付超大費：美加境內 200 美元、美洲往返歐洲與北非 300 美元、亞洲線 175 美元、美加往返拉丁美洲 150 美元。超過 203 公分不收。超件、超重、超大分開計費。",
+   "maxLinearCm": 203,
+   "fee": "USD 100–300",
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/excess-overweight-baggage",
+   "quote": "63-80” (161-203 cm): $200 USD/CAD* > 80” (203 cm) are not permitted"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "腳踏車、高爾夫球具、滑雪板與衝浪板比照一般託運行李計件，超過 23 公斤才加收超重費。三邊總和不得超過 292 公分，重量須低於 45 公斤；滑雪板袋和靴袋合重計算。",
+   "maxLinearCm": 292,
+   "source": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "quote": "Overweight baggage fees apply to bags that exceed 50 lbs and bags cannot exceed 115 linear in/292 cm"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小提琴、吉他等放得進行李櫃的樂器可當作手提行李。託運時連同箱子不得超過 75 公斤、三邊總和 381 公分，也可以另外買一個座位。往返英國不適用。",
+   "kg": 75,
+   "maxLinearCm": 381,
+   "source": "https://www.delta.com/us/en/baggage/special-items/musical-instruments",
+   "quote": "does not exceed 150 inches (381 cm), and provided the weight, including the case, does not exceed 165lbs (75 kg)"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人最多 2 顆、每顆不超過 100 Wh，只能手提，不可放上方行李櫃，也不可在機上充電，滑行與起降時不可用來充電。其他備用鋰電池也須手提，100–160 Wh 限 2 顆，合計上限 20 顆。",
+   "source": "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/battery-or-fuel-powered",
+   "quote": "No more than two power banks may be carried per person, and they may not exceed an aggregate total of 100 Wh each"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電池不可拆的智慧行李箱",
+   "text": "內建鋰電池無法拆下的智慧行李箱，手提和託運都不收。",
+   "source": "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/battery-or-fuel-powered",
+   "quote": "Delta Air Lines does not accept smart bags with non-removable lithium batteries"
+  },
+  {
+   "category": "route",
+   "from": [
+    "EYW"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "基韋斯特限託運 1 件",
+   "text": "往返佛州基韋斯特（EYW）的旅客一律限託運 1 件，任何艙等或會員資格都不例外。",
+   "pieces": 1,
+   "source": "https://www.delta.com/us/en/baggage/overview",
+   "quote": "All passengers traveling to or from Key West, Florida are limited to one checked bag. This supersedes all exceptions."
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "ACC",
+    "LOS",
+    "HAV",
+    "BR",
+    "MX",
+    "CL"
+   ],
+   "title": "拉丁美洲與非洲航點的件數限制",
+   "text": "部分航點限制件數，且每件不超過 32 公斤、157 公分。阿克拉、拉哥斯全年最多 4 件；哈瓦那全年 3 件，12/15 至 1/15 為 2 件。往返巴西、墨西哥、智利不收紙箱。",
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/embargoes-restrictions",
+   "quote": "Boxes are NOT permitted to/from Brazil, Mexico, and Chile at any time of the year."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Delta Connection 支線機限制",
+   "text": "50 個座位以下的 Delta Connection 班機，客艙只能帶個人物品，較大的手提行李會在登機門免費掛牌放入貨艙，下機時領回。Delta Connection 每人最多託運 4 件；往返墨西哥的支線機不收超件、超重或超大行李。",
+   "source": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "quote": "Passengers traveling on Delta Connection flights with 50 seats or less are permitted to carry personal items onboard the aircraft"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Medallion 會員與聯名卡加額",
+   "text": "Medallion 會員搭 Main 或 Comfort 時，美加境內可免費託運 1 至 3 件，其他國際線比艙等額度多 1 件；Premium Select、First 與 Delta One 共 3 件。天合聯盟菁英與指定聯名卡會員首件免費，聯名卡主卡人搭美國國內線第二件也免費。",
+   "source": "https://www.delta.com/us/en/baggage/checked-baggage/medallion-baggage-allowance",
+   "quote": "your first checked bag fee is waived with Delta Medallion Status or as a SkyTeam® Elite & Elite Plus Member"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客艙寵物",
+   "text": "小型貓狗可裝在提籠放前座下，單程費用美加境內 150 美元，國際線 200 美元。帶寵物時，提籠之外只能再帶 1 件手提行李或 1 件個人物品。",
+   "fee": "USD 150／200",
+   "source": "https://www.delta.com/us/en/pet-travel/overview",
+   "quote": "In addition to the kennel, you are permitted to bring 1 personal item or 1 carry-on item on board the aircraft."
+  }
+ ],
+ "gaps": [
+  "國際線經濟艙分區表來自官網一個較早的優惠頁（國內線仍寫 35/45 美元），件數已用官網漲價紀錄校正；官網行李計算機擋自動瀏覽，未能逐線核對。",
+  "官網以「Basic Economy」說明首件收費，Delta Comfort Basic 是依產品比較表「Usually One Fewer」歸在同一組。",
+  "薩爾瓦多與巴拿馬：分區表寫首件只對 Basic 收費，2026/4/8 漲價紀錄未註明限 Basic，兩者不一致，採分區表。",
+  "加拿大往返亞洲（中日除外）、中東、中美洲及巴哈馬三機場以外的加勒比海，墨西哥往返亞洲（中日除外）與中東，以及不經上述地區的兩地之間，經濟艙額度官網未明列，未收錄。",
+  "Premium Select、Delta One、Delta First 的 Basic 票種自 2026/7/8 起分階段上架，不是每條航線都有賣。",
+  "手提個人物品沒有公布尺寸，只說須放得進前方座位下。",
+  "南亞除印度外，官網分區表未提及，未收錄。澳門不在達美的行李分區名單，已移除。"
+ ]
+}

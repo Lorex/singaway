@@ -1,0 +1,338 @@
+{
+ "iata": "CM",
+ "name": "巴拿馬航空",
+ "nameEn": "Copa Airlines",
+ "country": "PA",
+ "website": "https://www.copaair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://help.copaair.com/hc/en-us/articles/360051189074-What-are-the-fare-classes-Copa-Airlines-offers",
+  "https://help.copaair.com/hc/en-us/articles/36313181600791-Portable-External-Batteries-Power-Banks",
+  "https://help.copaair.com/hc/en-us/articles/31677288994071-Can-I-travel-with-a-baby-stroller-on-Copa-Airlines",
+  "https://help.copaair.com/hc/en-us/articles/360051190394-Can-I-buy-an-extra-seat-on-Copa-Airlines",
+  "https://help.copaair.com/hc/en-us/articles/360051190614-Can-I-check-home-appliances",
+  "https://help.copaair.com/hc/en-us/articles/360051188834-Can-I-check-in-my-bags-in-advance",
+  "https://help.copaair.com/hc/en-us/articles/360051949233-Can-I-take-my-medications-with-me",
+  "https://bagfacts.com/airlines/copa-airlines/"
+ ],
+ "notes": "票種額度、行動電源等取自官方說明中心。官網行李頁拒絕存取，尺寸、超重、超大、超件與寵物規則採第三方資料（BagFacts，標明 2026-11-04 對照官網），各條已註明。官方票種頁沒有區分航線，因此套用所有航線，包括巴拿馬國內線。行程含多種票種時，第三方資料指以額度最少的票種為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Economy Classic",
+    "Economy Full"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://help.copaair.com/hc/en-us/articles/360051189074-What-are-the-fare-classes-Copa-Airlines-offers",
+   "quote": "Fees apply to the first and second checked bags of 23 kg each."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "158 公分上限為第三方資料（BagFacts，2026-11-04 查核）。",
+   "source": "https://help.copaair.com/hc/en-us/articles/360051189074-What-are-the-fare-classes-Copa-Airlines-offers",
+   "quote": "includes one 10 kg carry-on bag and one 23 kg checked bag."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Full",
+    "Full"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "158 公分上限為第三方資料（BagFacts，2026-11-04 查核）。",
+   "source": "https://help.copaair.com/hc/en-us/articles/360051189074-What-are-the-fare-classes-Copa-Airlines-offers",
+   "quote": "includes one 10 kg carry-on bag and two checked bags of 23 kg each."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "158 公分上限為第三方資料（BagFacts，2026-11-04 查核）。",
+   "source": "https://help.copaair.com/hc/en-us/articles/360051189074-What-are-the-fare-classes-Copa-Airlines-offers",
+   "quote": "includes one 10 kg carry-on bag and two checked bags of 32 kg each."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    36,
+    26
+   ],
+   "maxLinearCm": 118,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "notes": "尺寸與個人物品為第三方資料（BagFacts，2026-11-04 查核），件數與重量為官網資料。",
+   "source": "https://help.copaair.com/hc/en-us/articles/360051189074-What-are-the-fare-classes-Copa-Airlines-offers",
+   "quote": "includes one 10 kg carry-on bag."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    36,
+    26
+   ],
+   "maxLinearCm": 118,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "notes": "尺寸與個人物品為第三方資料（BagFacts，2026-11-04 查核），件數與重量為官網資料。",
+   "source": "https://help.copaair.com/hc/en-us/articles/360051189074-What-are-the-fare-classes-Copa-Airlines-offers",
+   "quote": "includes one 10 kg carry-on bag and two checked bags of 32 kg each."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車免費",
+   "text": "帶嬰兒同行可免費攜帶嬰兒車。嬰兒本身的託運額度請以官網嬰兒行李頁為準。",
+   "source": "https://help.copaair.com/hc/en-us/articles/31677288994071-Can-I-travel-with-a-baby-stroller-on-Copa-Airlines",
+   "quote": "Yes, you can travel with a stroller at no additional cost."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "第三方資料：單件 24 至 32 公斤加收 100 美元，33 至 45 公斤加收 200 美元；巴拿馬國內線為 30 與 60 美元。超過 45 公斤須改走貨運。",
+   "kg": 45,
+   "fee": "國際線 100 或 200 美元；國內線 30 或 60 美元",
+   "source": "https://bagfacts.com/airlines/copa-airlines/",
+   "quote": "A bag of 24–32 kg costs USD 100 extra and 33–45 kg USD 200 (USD 30 and 60 on domestic flights)."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "第三方資料：三邊合計上限 158 公分，不含輪子。159 至 294 公分加收 150 美元，更大的須改走貨運。",
+   "maxLinearCm": 294,
+   "fee": "每件 150 美元",
+   "source": "https://bagfacts.com/airlines/copa-airlines/",
+   "quote": "Bags of 159–294 cm cost USD 150 extra; anything larger must go as cargo."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購與超件費",
+   "text": "Economy Basic 的託運行李要另外付費。第三方資料：第 1 件約 65 至 70 美元、第 2 件約 85 至 90 美元，第 3 件起每件約 160 至 165 美元，依航線不同。網路報到時預付比機場便宜。",
+   "fee": "第 1 件約 65–70 美元，第 2 件約 85–90 美元",
+   "source": "https://bagfacts.com/airlines/copa-airlines/",
+   "quote": "About USD 85–90 on Economy Basic, by route"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，每個上限 100 Wh，須標示容量，只能帶進客艙並放在前方座位下或椅袋，不可放頭頂置物櫃。滑行與起降時須關機，機上不可替行動電源充電。",
+   "source": "https://help.copaair.com/hc/en-us/articles/36313181600791-Portable-External-Batteries-Power-Banks",
+   "quote": "Do not store them in overhead compartments, inside baggage placed in those compartments or in checked baggage."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱電池",
+   "text": "智慧行李箱的鋰電池必須拆下，並依行動電源的規定帶進客艙。",
+   "source": "https://help.copaair.com/hc/en-us/articles/36313181600791-Portable-External-Batteries-Power-Banks",
+   "quote": "and transported under the same conditions as portable power banks."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "藥品與針劑",
+   "text": "藥品可放手提行李帶上機，須附醫師處方。針筒與安瓿要保留原包裝，並在報到櫃檯出示處方。手提行李若在登機門改放貨艙，請先自行取出藥品。",
+   "source": "https://help.copaair.com/hc/en-us/articles/360051949233-Can-I-take-my-medications-with-me",
+   "quote": "you can bring your medication on board in your carry-on baggage, along with your prescription."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "特殊物品加買座位",
+   "text": "需要占位的特殊物品可加買座位帶進客艙，重量不得超過 175 磅（約 79 公斤），且須妥善包裝。座位按成人票全額計價，只能向售票處或客服中心購買。加買座位會多一份託運額度，手提額度不會加倍。",
+   "kg": 79,
+   "fee": "該航段成人票價的 100%",
+   "source": "https://help.copaair.com/hc/en-us/articles/360051190394-Can-I-buy-an-extra-seat-on-Copa-Airlines",
+   "quote": "It must be properly packaged so that it does not pose a risk to other passengers."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "家電託運",
+   "text": "巴拿馬航空不把家電視為行李，但旅客簽署免責書後可能同意運送。",
+   "source": "https://help.copaair.com/hc/en-us/articles/360051190614-Can-I-check-home-appliances",
+   "quote": "Copa Airlines does not consider household appliances to be baggage."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "過夜轉機要重新託運",
+   "text": "行程含 24 小時以上的過夜轉機時，須在轉機機場的海關領取行李，再於同一機場重新託運。行李最早在起飛前 4 小時開始收。",
+   "source": "https://help.copaair.com/hc/en-us/articles/360051188834-Can-I-check-in-my-bags-in-advance",
+   "quote": "If your itinerary includes an overnight layover of"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客艙寵物",
+   "text": "第三方資料：寵物可進客艙，每航班 125 美元，巴拿馬城往返達維德為 25 美元。寵物連籠上限 10 公斤，籠子最大 45.7 x 28 x 28 公分。",
+   "kg": 10,
+   "fee": "每航班 125 美元；巴拿馬城—達維德 25 美元",
+   "source": "https://bagfacts.com/airlines/copa-airlines/",
+   "quote": "In the cabin, USD 125 per flight (USD 25 Panama City–David), carrier up to 45.7 × 28 × 28 cm, 10 kg with the carrier"
+  }
+ ],
+ "gaps": [
+  "www.copaair.com 全站回應 401，行李、票種比較與特殊協助頁都讀不到；說明中心內容由其公開 JSON 讀取。",
+  "查不到運動器材、樂器與嬰兒託運件數的官方規則。",
+  "舊資料註記委內瑞拉等航線有特例，官方說明中心沒有提到，無法確認，未列例外。",
+  "超重、超大、超件、寵物費用與尺寸只有第三方資料，無法與官網原頁核對。",
+  "兩家第三方對 Economy Basic 首件費用說法不同：BagFacts 約 65 至 70 美元，Travel Lote 為 30 美元起，採較新的 BagFacts。",
+  "會員額外託運額度查不到官方數字。"
+ ]
+}

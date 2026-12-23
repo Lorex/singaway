@@ -1,0 +1,558 @@
+{
+  "iata": "8B",
+  "name": "TransNusa",
+  "nameEn": "TransNusa",
+  "country": "ID",
+  "website": "https://www.transnusa.co.id",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+    "https://www.transnusa.co.id/en/products/baggage",
+    "https://www.transnusa.co.id/en/terms-and-conditions/conditions-of-carriage",
+    "https://www.transnusa.co.id/pdf/5-0067_AN_TAM_III_2026-GDS-Extra-Seat-Policy.pdf",
+    "https://www.transnusa.co.id/en/news/power-bank-rules-for-flights-in-2026-two-units-carryon-only-no-charging",
+    "https://www.transnusa.co.id/en/news/transnusa-introduces-highfrequency-jakartasingapore-schedule-with-launch-of-fourth-daily-flight"
+  ],
+  "notes": "票種額度取自官網 General Fare Rules（檔案建立於 2026 年 9 月 18 日，仍是官網目前連結的版本）。經濟艙有 SEAT、SEAT PLUS、FLEXI PRO 三種；PREMIUM PLUS 是官方稱為 cabin product 的高價產品，這裡對應為豪華經濟艙。額度採計重制，PREMIUM PLUS 為 2 件。萬鴉老往返廣州、上海、深圳的 SEAT 只有 15 公斤。單件重量和尺寸上限取自運送條款。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "SEAT",
+        "SEAT PLUS",
+        "FLEXI PRO"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "PREMIUM PLUS"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "SEAT"
+      ],
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "SEAT | Domestic | Free Baggage Allowance | 20 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SEAT PLUS"
+      ],
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 25,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "SEAT PLUS | Domestic | Free Baggage Allowance | 25 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FLEXI PRO"
+      ],
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "FLEXI PRO | Domestic | Free Baggage Allowance | 30 Kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "PREMIUM PLUS"
+      ],
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "PREMIUM PLUS | Domestic | Free Baggage Allowance | 40 Kg (20 Kg x 2 pieces)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SEAT"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "SEAT | International | Free Baggage Allowance | 20 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SEAT PLUS"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 25,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "SEAT PLUS | International | Free Baggage Allowance | 25 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FLEXI PRO"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "FLEXI PRO | International | Free Baggage Allowance | 30 Kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "PREMIUM PLUS"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "PREMIUM PLUS | International | Free Baggage Allowance | 40 Kg (20 Kg x 2 pieces)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SEAT"
+      ],
+      "from": [
+        "MDC"
+      ],
+      "to": [
+        "CAN",
+        "PVG",
+        "SZX"
+      ],
+      "scope": "international",
+      "totalKg": 15,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "15 Kg (MDC-CAN-MDC) 15 Kg (MDC-PVG-MDC) 15 Kg (MDC-SZX-MDC)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SEAT PLUS"
+      ],
+      "from": [
+        "MDC"
+      ],
+      "to": [
+        "CAN",
+        "PVG",
+        "SZX"
+      ],
+      "scope": "international",
+      "totalKg": 25,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "SEAT PLUS | International | Free Baggage Allowance | 25 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FLEXI PRO"
+      ],
+      "from": [
+        "MDC"
+      ],
+      "to": [
+        "CAN",
+        "PVG",
+        "SZX"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "FLEXI PRO | International | Free Baggage Allowance | 30 Kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "PREMIUM PLUS"
+      ],
+      "from": [
+        "MDC"
+      ],
+      "to": [
+        "CAN"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 35,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "35 Kg (MDC-CAN-MDC), 2 pieces"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://www.transnusa.co.id/en/terms-and-conditions/conditions-of-carriage",
+      "quote": "The total permitted weight for the two (2) pieces must not exceed 7kg."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "PREMIUM PLUS"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://www.transnusa.co.id/pdf/flight-rule-en_rev1.pdf",
+      "quote": "Hand Baggage: PREMIUM PLUS – Maximum 10 Kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "title": "部分國內航線可能只有 15 公斤",
+      "text": "官網行李頁寫免費託運為 15 至 20 公斤，依航線和機型而定，峇里島出發的短程國內線頁面也這樣寫；票價規則表則寫國內線 SEAT 票種為 20 公斤。搭這類航線請以票面標示為準。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://www.transnusa.co.id/en/products/baggage",
+      "quote": "Each passenger is entitled to free baggage of 15kg - 20kg without additional charges according to the route and type of aircraft."
+    },
+    {
+      "category": "infant",
+      "title": "嬰兒沒有託運額度",
+      "text": "嬰兒沒有免費託運和隨身行李額度，但嬰兒車可以免費託運。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.transnusa.co.id/en/terms-and-conditions/conditions-of-carriage",
+      "quote": "There is no baggage allowance for infants, although a pram/buggy will be carried free of charge."
+    },
+    {
+      "category": "overweight",
+      "title": "單件上限 32 公斤",
+      "text": "任何一件託運行李都不能超過 32 公斤，輔具不在此限。同一訂位的旅客可以合用託運額度，但沒有搭機的人的額度不能轉給別人。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.transnusa.co.id/en/terms-and-conditions/conditions-of-carriage",
+      "quote": "the Carrier will not accept any individual item exceeding 32 kg",
+      "kg": 32
+    },
+    {
+      "category": "oversize",
+      "title": "單件尺寸上限",
+      "text": "單件託運行李的高不得超過 81 公分、寬和深各不得超過 119 公分，超過的不收。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.transnusa.co.id/en/terms-and-conditions/conditions-of-carriage",
+      "quote": "combined dimensions of more than 81cm height, 119cm wide and 119cm depth"
+    },
+    {
+      "category": "extra_piece",
+      "title": "預購託運行李",
+      "text": "可在免費額度外預購 4 至 40 公斤，國內線最少 10 公斤、國際線最少 4 公斤。例如雅加達－峇里島 10 公斤 209,000 印尼盾，雅加達－新加坡 10 公斤 259,000 印尼盾。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.transnusa.co.id/en/products/baggage",
+      "quote": "Minimum 10kg for domestic flights and 4kg for international flights.",
+      "fee": "例：CGK–DPS 10 公斤 IDR 209,000；CGK–SIN 10 公斤 IDR 259,000"
+    },
+    {
+      "category": "extra_piece",
+      "title": "國內線櫃檯超重費",
+      "text": "在機場櫃檯付超重費按公斤計算，多數國內航線每公斤 50,000 印尼盾，雅加達－日惹 40,000，峇里島－萬鴉老 70,000。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://www.transnusa.co.id/en/products/baggage",
+      "quote": "Check-in Counter Price EBT / Per 1 Kg",
+      "fee": "每公斤 IDR 40,000–70,000"
+    },
+    {
+      "category": "extra_piece",
+      "title": "國際線櫃檯超重費",
+      "text": "國際線在機場櫃檯以 5 公斤為單位收費，印尼出發依航線收 450,000 至 900,000 印尼盾，例如雅加達－新加坡 450,000、雅加達－廣州 900,000。回程以當地貨幣計價。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.transnusa.co.id/en/products/baggage",
+      "quote": "International flights: Check-in Counter Price EBT / Per 5 Kg",
+      "scope": "international",
+      "fee": "每 5 公斤 IDR 450,000–900,000"
+    },
+    {
+      "category": "sports",
+      "title": "運動器材另外收費",
+      "text": "高爾夫球具、單車、潛水裝備和衝浪板要另外付費託運，每件最多 25 公斤。國內線 100,000 印尼盾，印尼東部航線 200,000，馬來西亞和新加坡 300,000，泰國 350,000，廣州和伯斯 500,000。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.transnusa.co.id/en/products/baggage",
+      "quote": "Sport equipment may be carried in the hold of the aircraft upon payment of the fee",
+      "kg": 25,
+      "fee": "IDR 100,000–500,000"
+    },
+    {
+      "category": "aircraft",
+      "title": "衝浪板長度依機型限制",
+      "text": "A320 可收 227 公分以內的衝浪板，每班最多 10 片；C909 只收 170 公分以內，每班最多 2 片。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.transnusa.co.id/en/products/baggage",
+      "quote": "A 320 Not exceeding 227 cm 10 Pcs; Comac C909 Not exceeding 170 cm 2 Pcs"
+    },
+    {
+      "category": "instrument",
+      "title": "大型樂器可加購座位",
+      "text": "超過手提尺寸的樂器只要在 75 公斤以內，加購一個座位就能帶進客艙。加購座位以成人票價全額計費，航空公司說明每筆訂位最多加購 2 個。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.transnusa.co.id/en/terms-and-conditions/conditions-of-carriage",
+      "quote": "provided it is within 75kg may be carried in the cabin if a seat for it has been purchased"
+    },
+    {
+      "category": "mobility",
+      "title": "輔具免費運送",
+      "text": "旅途中自用的輪椅、助行器和行動輔具免費運送，最重 85 公斤；部分國際航線的輪椅會收費。輔具要能通過 140×140×100 公分的貨艙門。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.transnusa.co.id/en/terms-and-conditions/conditions-of-carriage",
+      "quote": "mobility devices (maximum weight allowed is 85 kg), and walking aids are carried at no additional charge",
+      "kg": 85
+    },
+    {
+      "category": "battery",
+      "title": "行動電源最多 2 個，機上不能充電",
+      "text": "每人最多帶 2 個行動電源，只能隨身，不能託運，端子要做防短路保護。100 Wh 以下可直接攜帶，100 至 160 Wh 要在報到時申報並經航空公司同意，超過 160 Wh 禁止。機上不能替行動電源充電，也不建議用它替其他裝置充電。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.transnusa.co.id/en/news/power-bank-rules-for-flights-in-2026-two-units-carryon-only-no-charging",
+      "quote": "two units per person, cabin only, and no recharging once you are on board"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子菸與危險物品不能帶",
+      "text": "運送條款把電子菸列為不得放入行李的物品，同時禁止的還有噴漆、丁烷氣、打火機補充罐、裝滿氣的潛水氣瓶、油漆、火柴、磁性物質等。鹽、沙、爽身粉這類無機粉末也可能依當地規定不得帶上機。",
+      "source": "https://www.transnusa.co.id/en/terms-and-conditions/conditions-of-carriage",
+      "quote": "oxidizing materials (such as bleaches), electronic cigarettes."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機的超重費要在起點付清",
+      "text": "搭乘轉機聯程時，兩段航程的超重費和其他相關費用都要在出發地一次付清。",
+      "source": "https://www.transnusa.co.id/en/terms-and-conditions/conditions-of-carriage",
+      "quote": "Excess baggage and/or any other relevant fees payable must be paid for both sectors at the point of origin."
+    }
+  ],
+  "gaps": [
+    "國內線 SEAT 的額度有矛盾：行李頁與部分航線頁寫國內線 15 至 20 公斤（依航線與機型），票價規則表（2026 年 9 月）寫國內線 20 公斤，只有萬鴉老－中國三條航線為 15 公斤。採用票價規則表。",
+    "PREMIUM PLUS 的艙等歸類不明確：官網新聞稿稱為 cabin product，票價規則表列為 Premium Seats，第三方 Traveloka 則說全機只有經濟艙。這裡對應為豪華經濟艙。",
+    "PREMIUM PLUS 隨身行李官方只寫最多 10 公斤，件數與尺寸套用一般隨身規定。",
+    "萬鴉老－上海、深圳的 PREMIUM PLUS 沒有例外註記，套用一般的 2 件各 20 公斤。",
+    "樂器加購座位的行李額度有矛盾：運送條款說沒有額外額度，2026 年 GDS 加購座位政策說每個座位都有額度。",
+    "訂位系統頁面拒絕存取，未能核對實際售票畫面。",
+    "樂器沒有手提尺寸內的個別規定，也查不到超大行李的收費；運送條款只寫超過尺寸不收。"
+  ]
+}

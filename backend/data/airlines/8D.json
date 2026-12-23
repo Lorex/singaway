@@ -1,0 +1,324 @@
+{
+  "iata": "8D",
+  "name": "FitsAir",
+  "nameEn": "FitsAir",
+  "country": "LK",
+  "website": "https://fitsair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://fitsair.com/baggage/",
+    "https://fitsair.com/types-of-fares/",
+    "https://fitsair.com/terms-and-conditions-of-carriage/",
+    "https://fitsair.com/faqs/",
+    "https://fitsair.com/business-class/",
+    "https://fitsair.com/need-to-know/",
+    "https://fitsair.com/wheelchair-ambulift-services/",
+    "https://fitsair.com/flight-schedule-new/"
+  ],
+  "notes": "斯里蘭卡低成本航空，以可倫坡為樞紐。2026／27 冬季班表有阿美達巴德、清奈（2026-12-15 起）、達卡、杜拜與馬列。票種與額度取自官網 2026 年 4 月更新的圖表：Economy Promo、Economy Basic、Economy Classic 與 Business Class。Economy Promo 的託運額度依各次促銷而定，沒有固定數字，須看訂位確認單，因此經濟艙未填 familySets；其餘票種介於 0 與 30 公斤之間。官網說另有國內線，但沒有公布行李規則。",
+  "familySets": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Basic",
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://fitsair.com/types-of-fares/",
+      "quote": "Economy Basic: Check-In Luggage – Not Allowed（官網票種圖表）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Classic",
+        "Classic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://fitsair.com/types-of-fares/",
+      "quote": "Economy Classic: Check-In Luggage – 2 pieces (total weight of 30 kg)（官網票種圖表）"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 3,
+      "totalKg": 50,
+      "maxLinearCm": 158,
+      "source": "https://fitsair.com/types-of-fares/",
+      "quote": "Business Class: Check-In Luggage – 3 pieces (total weight of 50 kg)（官網票種圖表）"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "totalIncludesPersonal": true,
+      "maxLinearCm": 111,
+      "source": "https://fitsair.com/baggage/",
+      "quote": "All FitsAir passengers are allowed to carry 7 kg hand carry baggage which includes any handbag or laptop."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 10,
+      "totalIncludesPersonal": true,
+      "maxLinearCm": 111,
+      "source": "https://fitsair.com/baggage/",
+      "quote": "Business Class: Hand Baggage – 2 pieces (total weight of 10 kg)（官網票種圖表）"
+    }
+  ],
+  "special": [
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Economy Promo 託運額度依促銷而定",
+      "text": "Economy Promo 票種是否含託運行李、含多少公斤，依各次促銷規定，請以訂位確認單為準；隨身行李仍為 1 件 7 公斤。",
+      "source": "https://fitsair.com/types-of-fares/",
+      "quote": "Economy Promo: Check-In Luggage – Subject to Promo（官網票種圖表）"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒只有隨身額度",
+      "text": "嬰兒沒有託運額度。經濟艙嬰兒可帶 5 公斤隨身行李，商務艙為 7 公斤。",
+      "source": "https://fitsair.com/terms-and-conditions-of-carriage/",
+      "quote": "For infants, a hand luggage allowance of 5kg for Economy class and 7kg for Business Class is granted. No other luggage allowance is provided for infants."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件須低於 30 公斤",
+      "text": "每件託運行李須低於 30 公斤，長寬高合計須小於 158 公分。",
+      "source": "https://fitsair.com/terms-and-conditions-of-carriage/",
+      "quote": "Each piece of baggage must weigh less than 30kg and must not exceed the maximum size dimensions.",
+      "kg": 30
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過件數費",
+      "text": "託運行李超過允許的件數時，每多 1 件在報到時收 50 美元，成人與兒童相同。",
+      "source": "https://fitsair.com/baggage/",
+      "quote": "If you exceed the permitted number of pieces, an additional USD 50 per extra piece will be charged at check-in.",
+      "fee": "每件 USD 50"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "託運行李超過免費重量時在機場收費，費率依出發地與目的地而定。清奈尚未列在費率表中。",
+      "source": "https://fitsair.com/baggage/",
+      "quote": "Any baggage exceeding your allowance at the airport will be charged",
+      "fee": "可倫坡往各站、各站（杜拜除外）往可倫坡 USD 16；杜拜往可倫坡 USD 20；其他航點之間 USD 28–30（官網未標示計費單位）"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購加購行李",
+      "text": "可在起飛 24 小時前於官網、客服中心或票務處預購額外行李，最多 2 件、20 公斤，每份行程限購一次。",
+      "source": "https://fitsair.com/baggage/",
+      "quote": "Must be purchased at least 24 hours before departure",
+      "fee": "行李頁未列費率；常見問答列市區票務處每 15 公斤 USD 90"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李與電視另收處理費",
+      "text": "超大行李與電視不含在免費額度內，只在機場受理；重量超過額度時，還要另付超重費。電視不得超過 55 吋。行動或醫療輔具與嬰兒車免收超大費。",
+      "source": "https://fitsair.com/baggage/",
+      "quote": "Charge for any oversized baggage | USD 60",
+      "fee": "超大行李 USD 60；電視 29 吋以下 USD 60、29–50 吋 USD 100"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材計入行李額度",
+      "text": "運動器材沒有額外免費額度，超出託運額度時按超重行李收費。",
+      "source": "https://fitsair.com/baggage/",
+      "quote": "Kindly note sports equipment is included in excess baggage calculations."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源最多 2 個",
+      "text": "每人最多可在隨身行李中帶 2 個行動電源，單顆上限 100Wh；100–160Wh 須事先取得同意，超過 160Wh 不可帶上機。",
+      "source": "https://fitsair.com/terms-and-conditions-of-carriage/",
+      "quote": "Passengers may carry a maximum of 2 power banks in their cabin baggage. Each power bank must not exceed 100Wh."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅服務須預約付費",
+      "text": "輪椅與登機升降車服務須在起飛至少 48 小時前向客服預約，並依航線收費。輔具免收超大行李費。",
+      "source": "https://fitsair.com/faqs/",
+      "quote": "Wheelchair Services are currently available for Non-Medical Slow walkers and offered at a cost",
+      "fee": "來回：可倫坡－杜拜 USD 110、可倫坡－馬列 USD 40、可倫坡－達卡 USD 10"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不載運寵物",
+      "text": "活體寵物不可搭乘。",
+      "source": "https://fitsair.com/need-to-know/",
+      "quote": "we kindly ask that live pets not travel on board for their comfort, safety and wellbeing"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "付費升等商務艙的行李額度",
+      "text": "付費升等商務艙的權益包含隨身行李額度提高為 10 公斤；若在機上升等，則不會增加行李額度。",
+      "source": "https://fitsair.com/business-class/",
+      "quote": "will not include additional baggage allowances or reduced change or cancellation fees, if upgraded inflight"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "過大又不宜託運的物品",
+      "text": "超過隨身限制、但不適合託運的物品，須在報到前告知、取得同意並付費，才可能帶進客艙。",
+      "source": "https://fitsair.com/terms-and-conditions-of-carriage/",
+      "quote": "we have agreed with you to carry it in the aircraft cabin, and (c) you have paid us the extra charge stipulated by us for this service"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "衛星電話與壓縮氣體等不可攜帶",
+      "text": "衛星電話（尤其飛往印度）、裝有壓縮氣體的容器、有刃工具、易燃物、槍械彈藥及其仿製品，都列為限制物品，隨身與託運皆受限。",
+      "source": "https://fitsair.com/need-to-know/",
+      "quote": "we have restricted the carriage of following items in carry-on luggage or in checked luggage … Satellite phones – especially to India"
+    }
+  ],
+  "gaps": [
+    "官網把 Economy Promo 列為經濟艙票種，託運額度只寫「依促銷」，沒有數字，因此經濟艙無法列全，未填 familySets。已知最低是 Economy Basic 的 0 件，固定額度最高是 Economy Classic 的 30 公斤。",
+    "嬰兒託運額度互相矛盾：行李頁與運輸條件都說沒有託運額度，常見問答卻寫 5 公斤；採前者。",
+    "單件上限互相矛盾：行李頁與運輸條件為低於 30 公斤，常見問答寫 32 公斤；採前者。",
+    "行李頁文字寫最多 2 件託運，票種圖表的商務艙為 3 件；商務艙採圖表。",
+    "機場超重費表沒有標示計費單位；常見問答另寫機場每公斤 USD 10，與表內金額不符。",
+    "運輸條件另有拉合爾－吉隆坡的特別額度，但冬季班表已沒有這兩站，未收錄。",
+    "官網沒有樂器規則，也沒有國內線行李規則；清奈未列在超重費率表。",
+    "官網對超大行李的說法不一：一處說重量計入託運總重，一處說不含在免費額度內。50–55 吋電視的費用未列。"
+  ]
+}

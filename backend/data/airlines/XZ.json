@@ -1,0 +1,339 @@
+{
+ "iata": "XZ",
+ "name": "義大利空中航空",
+ "nameEn": "Aeroitalia",
+ "country": "IT",
+ "website": "https://www.aeroitalia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://help.aeroitalia.com/en/article/266/bundles",
+  "https://help.aeroitalia.com/en/article/196/baggage",
+  "https://help.aeroitalia.com/en/article/191/how-to-transport-a-stroller",
+  "https://help.aeroitalia.com/en/article/161/sports-equipment",
+  "https://help.aeroitalia.com/en/article/171/musical-instruments",
+  "https://help.aeroitalia.com/en/article/181/pets",
+  "https://help.aeroitalia.com/en/article/131/general-terms-and-routes",
+  "https://help.aeroitalia.com/en/article/246/passengers-with-reduced-mobility",
+  "https://help.aeroitalia.com/en/article/416/dangerous-goods",
+  "https://www.aeroitalia.com/docs/Aeroitalia-Carta-dei-Servizi-2026.pdf",
+  "https://help.aeroitalia.com/en/article/206/categories-and-acquisition-methods"
+ ],
+ "notes": "單一艙等的義大利航空公司，以 Basic、Classic、Biz 三種組合票販售，國內與國際線相同。2025-06-19 以後購買的 Classic 不再含託運行李。往返薩丁尼亞的居民優惠票額度較高，另列於航線例外。中文名稱為意譯，官網沒有中文名。包機航班依合約。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Classic",
+    "Biz"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://help.aeroitalia.com/en/article/266/bundles",
+   "quote": "BASIC: Small cabin baggage 40x30x20 cm; Free of charge online check-in"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://help.aeroitalia.com/en/article/266/bundles",
+   "quote": "1x23 kg checked-in baggage (for tickets purchased until 18 June 2025); Large cabin bag 55x40x20 cm (for tickets purchased from 19 June 2025 onwards)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Biz"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxCm": [
+    80,
+    50,
+    30
+   ],
+   "source": "https://help.aeroitalia.com/en/article/266/bundles",
+   "quote": "BIZ … 1x32 kg checked-in baggage"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 10,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://help.aeroitalia.com/en/article/196/baggage",
+   "quote": "Regardless of the fare family you book all tickets have one small cabin baggage of 40x30x20 cm included."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Biz"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 10,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://help.aeroitalia.com/en/article/266/bundles",
+   "quote": "Large cabin baggage 55x40x20 cm/10kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "from": [
+    "FCO",
+    "LIN"
+   ],
+   "to": [
+    "CAG",
+    "OLB"
+   ],
+   "title": "薩丁尼亞居民優惠票",
+   "text": "羅馬 FCO、米蘭 LIN 往返卡利亞里、奧爾比亞的領土連續性票價，居民與同等資格旅客含 1 件 23 公斤託運、1 件小包與 1 件手提（合計上限 10 公斤）。冬季因公出差的非居民只含小包與手提。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://help.aeroitalia.com/en/article/131/general-terms-and-routes",
+   "quote": "One hold baggage delivered at check-in weighing no more than 23kg."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "未滿 2 歲嬰兒可免費託運 1 輛嬰兒車，或 1 件 2 公斤、40x30x20 公分以內的行李，二選一。2 至 5 歲兒童也可免費託運嬰兒車。客艙不接受嬰兒安全座椅。",
+   "source": "https://help.aeroitalia.com/en/article/191/how-to-transport-a-stroller",
+   "quote": "For infants (under 2 years of age) you can transport, free of charge, a stroller of one or more parts or a 2 kg hold baggage"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "每位旅客最多可付費託運 4 件，每件 23 或 32 公斤、80x50x30 公分以內。可在起飛 3 小時前於線上或客服加購，也可在機場購買。不同旅客的重量不能合併計算。",
+   "pieces": 4,
+   "source": "https://help.aeroitalia.com/en/article/196/baggage",
+   "quote": "Each passenger can transport, for a fee, up to 4 pieces of checked-in baggage of 23 kg/piece or 32 kg/piece"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Basic 加購大型手提",
+   "text": "Basic 只含 1 件小包，可加購含優先登機的大型手提行李 1 件，55x40x20 公分、10 公斤以內。可在線上、客服或機場購買，價格依購買時間與管道而異。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Basic"
+   ],
+   "source": "https://help.aeroitalia.com/en/article/196/baggage",
+   "quote": "You can also book large cabin baggage of 55x40x20 cm/10kg and priority boarding package."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機門超規手提另收費",
+   "text": "在登機門才發現手提行李超過重量或尺寸，或 Basic 旅客未購買優先登機卻帶大型手提，行李會改送貨艙並收取處理費。若因客滿放不下而改託運則不收費。",
+   "source": "https://help.aeroitalia.com/en/article/196/baggage",
+   "quote": "it will have to be placed in the hold and will be subject to a charge for urgent luggage-handling"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "託運行李超過 23 公斤須付超重費，單件超過 32 公斤不接受託運。",
+   "kg": 32,
+   "source": "https://www.aeroitalia.com/docs/Aeroitalia-Carta-dei-Servizi-2026.pdf",
+   "quote": "Baggage weighing more than 32 kg is not permitted in the hold."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李尺寸",
+   "text": "託運行李每件上限 80x50x30 公分。體積較大的物品須另外加購大型行李服務，只能透過客服或在機場辦理。",
+   "source": "https://help.aeroitalia.com/en/article/196/baggage",
+   "quote": "up to 4 pieces of checked-in baggage of 23 kg/piece or 32 kg/piece, dimensions 80x50x30 cm"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "ATR 與 E145 機型尺寸較小",
+   "text": "由 ATR 或 E145 執飛的航班，運動器材三邊合計上限為 158 公分。ATR 與類似機型也不收滑翔翼、飛行傘、撐竿等大型器材。",
+   "maxLinearCm": 158,
+   "source": "https://help.aeroitalia.com/en/article/161/sports-equipment",
+   "quote": "For flights operated with ATR or E145 the maximum dimensions allowed are 158 cm linear."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與單車",
+   "text": "滑雪、高爾夫、潛水、衝浪等器材需另購服務，單件上限 23 公斤、三邊合計 250 公分。單車須裝袋或裝箱，並轉正車把、拆下踏板與前輪、輪胎放氣。衝浪板數量有限，大型器材須先洽客服。",
+   "kg": 23,
+   "source": "https://help.aeroitalia.com/en/article/161/sports-equipment",
+   "quote": "The sports equipment should not exceed 23 kg.",
+   "maxLinearCm": 250
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "55x40x20 公分、10 公斤以內的樂器可代替大型手提行李；想另外多帶則須購買樂器服務。更大的樂器可加購座位（上限 75 公斤），或以 23 公斤、三邊 158 公分以內託運。",
+   "fee": "樂器客艙服務每航段 EUR 50",
+   "source": "https://www.aeroitalia.com/docs/Aeroitalia-Carta-dei-Servizi-2026.pdf",
+   "quote": "they must purchase the Musical Instrument service at a cost of 50 euros/segment"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池",
+   "text": "備用電池只能隨身，並須個別防止短路。每顆上限 100 Wh；100 至 160 Wh 須事先經航空公司核准，每人最多 2 顆。",
+   "source": "https://www.aeroitalia.com/docs/Aeroitalia-Carta-dei-Servizi-2026.pdf",
+   "quote": "Each passenger may carry a maximum of two (2) individually protected spare batteries with a capacity between 100 and 160 Wh."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "每人可免費運送最多 2 件行動輔具。需要輪椅協助須在起飛 48 小時前申請；使用非密封（可溢漏）電池的電動輪椅不接受運送。",
+   "source": "https://www.aeroitalia.com/docs/Aeroitalia-Carta-dei-Servizi-2026.pdf",
+   "quote": "You may transport up to two mobility aids (e.g., wheelchair and walker) free of charge."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客艙寵物",
+   "text": "犬、貓、兔、雪貂等小型寵物可付費進客艙，連同提籠上限 10 公斤，提籠 46x31x25 公分以內，每人 1 籠，每班最多 6 隻，寵物須滿 12 週。",
+   "kg": 10,
+   "source": "https://help.aeroitalia.com/en/article/181/pets",
+   "quote": "small-sized animals- cats, dogs, small rodents, pet rabbits, ferrets of up to 10 kg (including the cage or soft-sided carrier)"
+  }
+ ],
+ "gaps": [
+  "官網費用表與運送條款頁顯示驗證頁，未讀取，因此加購行李、超重與運動器材的金額從缺。",
+  "官網另有西西里領土連續性票價，條件頁無法讀取，未收錄。",
+  "嬰兒車能否帶進客艙說法不一：說明中心寫摺疊後符合手提尺寸可以，2026 年服務憲章寫不可以。",
+  "說明中心未寫小型隨身行李的重量，10 公斤上限取自 2026 年服務憲章。",
+  "官網沒有單獨說明行動電源的數量上限。"
+ ]
+}

@@ -1,0 +1,704 @@
+{
+  "iata": "IX",
+  "name": "印度快運航空",
+  "nameEn": "Air India Express",
+  "country": "IN",
+  "website": "https://www.airindiaexpress.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+    "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/fees-and-charges.pdf",
+    "https://www.airindiaexpress.com/support/faqs/baggage",
+    "https://www.airindiaexpress.com/support/faqs/special-guests",
+    "https://www.airindiaexpress.com/tnc",
+    "https://www.airindiaexpress.com/deals/student",
+    "https://www.airindiaexpress.com/support/faqs/in-flight",
+    "https://www.airindiaexpress.com/products-and-services/carry-on-xtra",
+    "https://www.airindiaexpress.com/products-and-services/international-connections-baggage",
+    "https://www.airindiaexpress.com/support/faqs/maharaja-club",
+    "https://www.airindiaexpress.com/products-and-services/xpresslite"
+  ],
+  "notes": "印度航空旗下廉航。額度取自官網訂位系統的票種比較資料（2026 年 11 月更新）與費用表 PDF，條款取自運送條款與常見問題。經濟艙國際線一般票種為 30 公斤，Flex 為 35 公斤；印度與泰國、尼泊爾之間為 20 公斤，Flex 為 25 公斤。Lite 不含託運。額度以總重計，單件不得超過 32 公斤。商務艙僅部分波音機型提供，加價升等座位不會增加行李額度。以印度航空（AI）班號銷售的共掛班次可能適用 AI 規則，不在此範圍。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Value",
+        "Corporate Value",
+        "Classic",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Xpress Lite"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "Nil. Pre-book at discounted rates"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Xpress Value"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 15,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/fees-and-charges.pdf",
+      "quote": "Guests shall be entitled to one piece of checked baggage up to 15kg as free checked baggage allowance"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Corporate Value"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 15,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/fees-and-charges.pdf",
+      "quote": "Guests shall be entitled to one piece of checked baggage up to 15kg as free checked baggage allowance"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 15,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/fees-and-charges.pdf",
+      "quote": "Guests shall be entitled to one piece of checked baggage up to 15kg as free checked baggage allowance"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex",
+        "Xpress Flex"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "20 Kgs"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 25,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/fees-and-charges.pdf",
+      "quote": "two pieces of checked baggage up to 25kg in business class as free checked baggage allowence"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Xpress Lite"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "Nil. Pre-book at discounted rates"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Xpress Value"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 30,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "30kgs(20kgs on select routes#)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Corporate Value"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 30,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "30kg(20kg on select routes#)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 30,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "30kgs(20kgs on select routes#)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex",
+        "Xpress Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 35,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "35 kgs (25kgs on select routes#)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 40,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "40kg (2‑piece) check‑in baggage"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Xpress Lite"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "TH",
+        "NP"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "Nil. Pre-book at discounted rates"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Xpress Value"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "TH",
+        "NP"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "#20kg check-in baggage is applicable for flights between India, Thailand and Nepal, both outbound and return."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Corporate Value"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "TH",
+        "NP"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "#20kg check-in baggage is applicable for flights between India, Thailand and Nepal, both outbound and return."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "TH",
+        "NP"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "#20kg check-in baggage is applicable for flights between India, Thailand and Nepal, both outbound and return."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex",
+        "Xpress Flex"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "TH",
+        "NP"
+      ],
+      "scope": "international",
+      "totalKg": 25,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.airindiaexpress.com/content/airindiaexpress/en/comparefares/b2c/inr.model.json",
+      "quote": "35 kgs (25kgs on select routes#)",
+      "notes": "票種比較資料寫特定航線為 25 公斤，航線依同頁註記為印度往返泰國、尼泊爾。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "totalIncludesPersonal": true,
+      "source": "https://www.airindiaexpress.com/tnc",
+      "quote": "the Passenger may also carry one laptop bag not exceeding the dimension of 30 cm x 40 cm x 10 cm. ... the total weight of the one (1) Cabin Baggage and the laptop bag combined does not exceed 7 Kgs",
+      "totalKg": 7,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        10
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "totalIncludesPersonal": true,
+      "source": "https://www.airindiaexpress.com/tnc",
+      "quote": "the Passenger may also carry one laptop bag not exceeding the dimension of 30 cm x 40 cm x 10 cm. ... the total weight of the one (1) Cabin Baggage and the laptop bag combined does not exceed 7 Kgs",
+      "totalKg": 7,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        10
+      ]
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒加 10 公斤託運",
+      "text": "2 歲以下嬰兒另有 10 公斤免費託運額度，但須併入同行成人的行李，不能另成一件；同行成人買 Lite 票時沒有這項額度。嬰兒沒有手提額度。",
+      "kg": 10,
+      "source": "https://www.airindiaexpress.com/support/faqs/special-guests",
+      "quote": "For bookings made for infants, 10 kg of check-in baggage is permitted. However, this additional 10 kg must be included within the check-in baggage of the accompanying adult"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車免費託運",
+      "text": "同行嬰幼兒使用的嬰兒車可免費託運，也可推到登機門再交運。可折疊的口袋型嬰兒車若符合手提行李限制，可帶上機。",
+      "source": "https://www.airindiaexpress.com/support/faqs/special-guests",
+      "quote": "Baby strollers, buggies, or prams may be checked in free of charge, provided they are being used by the infant or child who is travelling."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 32 公斤",
+      "text": "為安全考量，任何單件行李都不得超過 32 公斤，輪椅等輔具除外。",
+      "kg": 32,
+      "source": "https://www.airindiaexpress.com/tnc",
+      "quote": "Maximum weight for single piece of Baggage cannot exceed thirty-two (32) kilograms."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "超過免費額度的部分在機場按公斤計費，國際線依航線與出發國而定；提前兩小時以上於官網預購較便宜。",
+      "fee": "國內線每公斤 INR 1,000；印度出發國際線每公斤 INR 600–2,000",
+      "source": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/fees-and-charges.pdf",
+      "quote": "India - UAE INR 1500-1650; India - Singapore INR 2000"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件尺寸上限",
+      "text": "每件託運行李不得超過高 81、寬 119、深 119 公分；國際線常見問題另寫三邊合計不超過 158 公分。更大的物品須事先洽詢，可能以特殊行李收費或拒收。",
+      "source": "https://www.airindiaexpress.com/support/faqs/baggage",
+      "quote": "Each bag should not exceed the dimension of height 81 cm x width 119 cm x depth 119 cm."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購託運重量",
+      "text": "起飛前兩小時可在官網加購託運重量，國內線有 3、5、10、15、25 公斤，國際線有 5、10、15、25 公斤可選。Lite 票不含託運，另有較便宜的專屬方案。",
+      "fee": "國內線一般票種加 5 公斤 INR 3,750、加 10 公斤 INR 7,500；印度飛阿聯加 5 公斤 INR 6,800。Lite 票國內線 15 公斤 INR 1,500，印度出發國際線 20 公斤 INR 3,000–3,500",
+      "source": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/fees-and-charges.pdf",
+      "quote": "All other Fares 15 kgs 2,250 3,750 7,500 11,250 18,750"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超件處理費",
+      "text": "件數超過免費件數時，每多一件另收處理費，即使已付超重費仍須支付。國際線最多再加兩件。",
+      "fee": "國內線每件最高 INR 950；國際線每件預購 INR 1,800、機場 INR 2,000",
+      "source": "https://www.airindiaexpress.com/support/faqs/baggage",
+      "quote": "Yes, you will have to pay for an extra piece of bag."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提行李重量",
+      "text": "可加購 3 或 5 公斤手提重量，加購後最多帶兩件、合計 12 公斤。未加購而在登機門被查到超重，會收登機門行李費。",
+      "fee": "國內線加 3 公斤 INR 2,100、加 5 公斤 INR 3,500；國際線 INR 3,600、INR 6,000；登機門國內線 INR 3,000、國際線 INR 6,000",
+      "source": "https://www.airindiaexpress.com/products-and-services/carry-on-xtra",
+      "quote": "On purchase of 'Xtra Carry-On', guests can carry two pieces of cabin baggage with a combined weight not exceeding 12 kg (maximum)"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材處理費",
+      "text": "高爾夫球具、自行車、滑雪板、衝浪板、潛水器材等按件收處理費，最多可線上預付三件；重量仍計入託運額度，超重另計。單件不得超過 32 公斤。",
+      "fee": "國內線每件預購 INR 2,000、機場 INR 2,500；國際線每件預購 INR 3,500、機場 INR 4,000",
+      "source": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/fees-and-charges.pdf",
+      "quote": "Special Handling Pre book- Per Piece 3500; Special Handling Airport- Per Piece 4000"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器符合手提限制可免費帶上機；超出者可付特殊器材處理費託運，重量計入託運額度。也可在 22.5 公斤內為樂器另購座位，加購的座位不附行李額度。",
+      "source": "https://www.airindiaexpress.com/tnc",
+      "quote": "may be carried in the cabin provided it is within 22.5 kilograms and if a Seat for it has been purchased",
+      "fee": "國內線每件預購 INR 2,000、機場 INR 2,500；國際線每件預購 INR 3,500、機場 INR 4,000"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能放手提行李，最多 20 顆，須個別防短路。鋰離子電池每顆不得超過 100Wh，鋰金屬含量不得超過 2 公克。國際線全程禁止使用或充電，須放在視線範圍內，不可放頭頂置物櫃。",
+      "source": "https://www.airindiaexpress.com/tnc",
+      "quote": "The use and charging of power banks and spare batteries are prohibited during the flight. Power banks and spare batteries must remain within the passenger’s sight at all times"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具免費",
+      "text": "旅途中自用的輪椅、助行器等免費託運。電動輪椅須事先取得同意，鋰電池須拆下隨身攜帶，不收溢漏式濕電池。",
+      "source": "https://www.airindiaexpress.com/tnc",
+      "quote": "Baby buggies/prams, wheelchairs, mobility devices and walking frames: Such items are carried free of charge"
+    },
+    {
+      "category": "student",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "title": "學生票加 10 公斤",
+      "text": "12 歲以上學生在官網或 App 購買國內線學生優惠票，可多託運 10 公斤，合計 25 公斤；報到時須出示有效學生證。",
+      "kg": 10,
+      "scope": "domestic",
+      "source": "https://www.airindiaexpress.com/deals/student",
+      "quote": "The airline will only provide flat 10% off on base fare and a 10kg additional check-in baggage allowance bookable on the airline website and app."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "title": "國際轉國內加購行李",
+      "text": "搭印度國內線並在 24 小時內銜接其他航空國際線的旅客，可憑國際線登機證加購 8、15 或 30 公斤優惠行李，且不能與一般預購加重併用。",
+      "fee": "8 公斤 INR 7,000、15 公斤 INR 12,500、30 公斤 INR 25,000",
+      "scope": "domestic",
+      "source": "https://www.airindiaexpress.com/products-and-services/international-connections-baggage",
+      "quote": "The ICB product is valid only for guests on inbound/outbound international connecting flights within 24 hours of their scheduled travel."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員等級不加行李",
+      "text": "Maharaja Club 各等級的額外行李等禮遇，目前不適用於印度快運航空的航班。",
+      "source": "https://www.airindiaexpress.com/support/faqs/maharaja-club",
+      "quote": "Tier benefits like complimentary baggage allowance, meal, priority service, lounge services, etc. are currently not available on Air India Express flights"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不收寵物",
+      "text": "寵物不可帶上機，也不可當行李託運。導盲犬等服務犬例外，須在起飛前至少 48 小時聯絡航空公司。",
+      "source": "https://www.airindiaexpress.com/support/faqs/in-flight",
+      "quote": "Our standard policy does not permit pets onboard. However, we do have exceptions for guests travelling with service animals."
+    }
+  ],
+  "gaps": [
+    "常見問題頁有舊文字，把 15 公斤寫成所有票種的額度，沒有提到 Flex 與商務艙；本資料採較新的票種比較資料與費用表。",
+    "「20 公斤」航線依官網註記只有印度與泰國、尼泊爾之間，國際線常見問題也寫其餘國際線為 30 公斤。商務艙票種資料沒有標示這項例外，故泰國、尼泊爾航線仍按 40 公斤收錄。",
+    "Flex 票種的託運件數官網未寫明，未填。",
+    "嬰兒手提：運送條款寫沒有手提額度；常見問題寫 10 公斤可含 7 公斤手提，票種比較資料的國內 Flex 一欄也列 10 公斤；採運送條款。",
+    "筆電包是否另計：國內線常見問題寫 1 件已含筆電與個人物品，運送條款與國際線常見問題寫可另帶 1 件 40×30×10 公分的小包，兩者都以合計 7 公斤為限；採運送條款。",
+    "樂器占位的重量上限，運送條款寫 22.5 公斤，常見問題寫 75 公斤；採運送條款。",
+    "單件尺寸：國際線常見問題一處寫三邊合計 158 公分，與運送條款的 81×119×119 公分不同；採運送條款。"
+  ]
+}

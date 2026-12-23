@@ -1,0 +1,190 @@
+{
+  "iata": "8E",
+  "name": "Bering Air",
+  "nameEn": "Bering Air",
+  "country": "US",
+  "website": "https://www.beringair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.beringair.com/faqs/",
+    "https://www.beringair.com/terms-policies/",
+    "https://www.beringair.com/faqs/nome-excess-baggage-rates/",
+    "https://www.beringair.com/faqs/kotzebue-excess-baggage-rates/",
+    "https://www.beringair.com/faqs/nome-area-inter-village-excess-baggage-rates/",
+    "https://www.beringair.com/faqs/kotzebue-area-inter-village-excess-baggage-rates/",
+    "https://www.beringair.com/gold-points-rewards-program/",
+    "https://www.beringair.com/a-quick-guide-to-cargo-services/",
+    "https://www.beringair.com/russian-travel/"
+  ],
+  "notes": "阿拉斯加區域航空，以諾姆、科策布及尤納拉克利特為基地。官網未區分艙等或票種，所有旅客額度相同。飛往俄羅斯的服務已暫停，因此只收錄美國國內線規則。託運額度採 2026 年更新的常見問題頁：50 磅，包含 1 件小型個人物品。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "notes": "50 磅包含 1 件小型個人物品；單件超過 50 磅須改走貨運。",
+      "source": "https://www.beringair.com/faqs/",
+      "quote": "Checked bags FREE up to 50lbs including one small personal item."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "personalPieces": 1,
+      "notes": "個人物品計入 50 磅免費額度。小背包、手提包或筆電可帶到機邊，再由機師代為放置。",
+      "source": "https://www.beringair.com/terms-policies/",
+      "quote": "Carry-out baggage allowed includes small backpacks, handbags, and laptops."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "超額行李費",
+      "text": "超過 50 磅（23 公斤）的部分按磅計費，費率依航線而定。諾姆出發每磅 1.84–3.14 美元，科策布出發每磅 1.78–2.99 美元，村落之間每磅 0.92–2.42 美元。",
+      "fee": "每磅 USD 0.92–3.14，依航線而定",
+      "source": "https://www.beringair.com/faqs/nome-excess-baggage-rates/",
+      "quote": "EXCESS BAGGAGE BETWEEN NOME AND OVER 50 Pounds"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "單件重量上限",
+      "text": "單件超過 50 磅（23 公斤）不能當行李託運，須到貨運櫃檯以貨物運送，並依貨運費率計費。",
+      "kg": 23,
+      "source": "https://www.beringair.com/faqs/",
+      "quote": "single pieces weighing over 50lbs must be shipped as freight at the freight counter"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "超大物品",
+      "text": "超大物品須到貨運櫃檯以貨物運送，並依貨運費率計費。官網未公布尺寸界線。",
+      "source": "https://www.beringair.com/faqs/",
+      "quote": "Any oversized items, or single pieces weighing over 50lbs must be shipped as freight"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "嬰兒車",
+      "text": "嬰兒車可隨旅客免費運送，不計入行李額度。",
+      "source": "https://www.beringair.com/faqs/",
+      "quote": "Strollers, mobility aids, medical devices travel with passengers free of charge"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "輔具與醫療器材",
+      "text": "行動輔具與醫療器材可隨旅客免費運送，不計入行李額度。",
+      "source": "https://www.beringair.com/faqs/",
+      "quote": "Strollers, mobility aids, medical devices travel with passengers free of charge"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "小型機手提限制",
+      "text": "機艙沒有座位下或頭頂置物空間。小背包、手提包和筆電可自行帶到機邊，起降時由機師收放到安全位置，較大的行李一律託運。",
+      "source": "https://www.beringair.com/terms-policies/",
+      "quote": "due the small size of our aircraft and lack of under seat or overhead storage, the pilot will be required to stow your item"
+    },
+    {
+      "category": "member",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "Gold Points 會員",
+      "text": "Gold Points 會員可用點數折抵貨運或超額行李：10 點換 50 磅、20 點換 100 磅、50 點換 250 磅。每飛一個航段累積 5 點。",
+      "source": "https://www.beringair.com/a-quick-guide-to-cargo-services/",
+      "quote": "10 Gold Points: 50 lbs freight/excess baggage"
+    },
+    {
+      "category": "other",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "行李姓名規定",
+      "text": "每件行李都要掛姓名牌，姓名須與機票相符，額度不能轉給其他旅客。",
+      "source": "https://www.beringair.com/faqs/",
+      "quote": "Baggage must match the name on the ticket, and cannot be transferred to another passenger."
+    }
+  ],
+  "gaps": [
+    "免費額度互相矛盾：條款頁寫 100 磅（該頁最後更新於 2019-07），常見問題頁寫 50 磅（2026-01 更新），超額費率表也從 50 磅起算（諾姆費率表 2026-07 更新）。採 50 磅。",
+    "官網未公布運動器材、樂器、鋰電池、寵物與槍械的行李規定；條款頁只列出寵物、槍械與危險品標題，沒有內容。",
+    "官網未公布手提行李的重量與尺寸。",
+    "俄羅斯頁面寫包機散客票為 50 磅免費、超額每磅 USD 3，但該服務已暫停且未恢復，未收錄。"
+  ]
+}

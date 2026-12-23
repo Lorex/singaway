@@ -1,0 +1,45 @@
+{
+ "iata": "UU",
+ "name": "Air Austral",
+ "nameEn": "Air Austral",
+ "country": "RE",
+ "website": "https://www.air-austral.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "special": [],
+ "checked": [],
+ "sources": [
+  "https://www.alternativeairlines.com/air-austral",
+  "https://seatmaps.com/airlines/uu-air-austral/",
+  "https://www.kayak.com/Air-Austral.UU.airline.html",
+  "https://en.wikipedia.org/wiki/Air_Austral"
+ ],
+ "notes": "留尼旺的定期客運航空，艙等為 Loisirs（經濟）、Confort（豪經）、Club Austral（商務）。官網封鎖自動讀取，未能取得官方行李頁。這裡只有經濟艙手提重量，屬第三方資料，兩個來源一致但都沒標日期。託運額度因第三方說法互相矛盾而留空，請以機票或官網為準。",
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "notes": "第三方資料，非官網。seatmaps.com 同樣寫手提最重 10 公斤，尺寸則說法不一。",
+   "source": "https://www.alternativeairlines.com/air-austral",
+   "quote": "Passengers are permitted 1 x carry-on bag, weighing a maximum of 10kg."
+  }
+ ],
+ "gaps": [
+  "官網 www.air-austral.com 回應 403 封鎖頁，核對時直接開行李頁 /en/prepare-your-flight/your-baggage.html 仍被擋。搜尋工具額度已用完，無法改查官網摘要。",
+  "各艙託運額度未收錄。Alternative Airlines 寫長程線 25／35／40 公斤（Loisirs／Confort／Club Austral）、區域線 25／30／40 公斤、聖皮耶往羅德里格斯 15 公斤，但頁面仍列廣州航線與已停飛的清奈，看來是舊版。seatmaps.com 則寫 23 公斤、三邊總和 158 公分，沒有說明件數與艙等。",
+  "手提尺寸說法不一：Alternative Airlines 寫 55×45×20 公分，seatmaps.com 寫 55×40×25 公分，KAYAK 寫 21×17×7 英吋，因此沒有填尺寸。",
+  "兩個來源的手提說明都沒有區分艙等，豪經與商務艙是否較高無法確認，因此只填經濟艙。",
+  "各票種名稱、嬰兒、超重、超大、超件費、運動器材、樂器與行動電源規則都沒有查到官方資料。"
+ ]
+}

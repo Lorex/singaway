@@ -1,0 +1,514 @@
+{
+  "iata": "Q2",
+  "name": "馬爾地夫航空",
+  "nameEn": "Maldivian",
+  "country": "MV",
+  "website": "https://maldivian.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://maldivian.aero/flying-with-us/faq/general.html",
+    "https://maldivian.aero/flying-with-us/before-you-fly/baggage-policy.html",
+    "https://maldivian.aero/flying-with-us/before-you-fly/high-volume-baggage-charges.html",
+    "https://maldivian.aero/flying-with-us/before-you-fly/travel-advisories.html",
+    "https://maldivian.aero/media/2025/03/19/maldivian-launches-premium-economy-on-domestic-routes.html",
+    "https://maldivian.aero/corporate/business-services/maldivian-seaplane.html",
+    "https://maldivian.aero/assets/files/Conditions_of_Carriage_CH.pdf",
+    "https://maldivian.aero/assets/files/Press%20Statement%20-%20Throughfares_V1.pdf",
+    "https://maldivian.aero/flying-with-us/before-you-fly/prohibited-items.html",
+    "https://maldivian.aero/flying-with-us/our-fleet.html",
+    "https://maldivian.aero/destinations/"
+  ],
+  "notes": "Island Aviation Services 經營的馬爾地夫國家航空，採計重制。官網常見問答只列國內線、特里凡德琅、柯欽、班加羅爾、達卡的託運額度；目的地清單上的中國、曼谷、墨爾本沒有公布。國內線豪華經濟艙自 2025-04-13 起提供。班加羅爾額度仍列在問答中，但官網目的地清單已無此站。隨身額度依機型而定：國內線的 Dash 8、ATR 為 5 公斤，A320 為 7 公斤。水上飛機適用另一套額度。中國線隨身規則取自官網法律頁連結的 2017 年中文運輸條件。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "MV"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Free Baggage Allowance … Domestic Destinations | 20 Kg | NA"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "MV"
+      ],
+      "scope": "domestic",
+      "totalKg": 25,
+      "source": "https://maldivian.aero/media/2025/03/19/maldivian-launches-premium-economy-on-domestic-routes.html",
+      "quote": "These include 25kgs of baggage allowance, one complimentary date change and priority check-in at the airport"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "TRV",
+        "COK"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Trivandrum, India | 20 Kg | 30 Kg; Cochin, India | 20 Kg | 30 Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "TRV",
+        "COK"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Trivandrum, India | 20 Kg | 30 Kg; Cochin, India | 20 Kg | 30 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "BLR"
+      ],
+      "scope": "international",
+      "totalKg": 25,
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Bangalore, India | 25 Kg | 35 Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "BLR"
+      ],
+      "scope": "international",
+      "totalKg": 35,
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Bangalore, India | 25 Kg | 35 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "DAC"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Dhaka, Bangladesh | 30 Kg | 40 Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "DAC"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Dhaka, Bangladesh | 30 Kg | 40 Kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "MV"
+      ],
+      "scope": "domestic",
+      "kgEach": 5,
+      "pieces": 1,
+      "maxCm": [
+        51,
+        30,
+        18
+      ],
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Dash 08 / ATR-72/ ATR-42 Aircrafts | 5 Kg (Max size: 20” x 12” x 7”)"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "MV"
+      ],
+      "scope": "domestic",
+      "kgEach": 5,
+      "pieces": 1,
+      "maxCm": [
+        51,
+        30,
+        18
+      ],
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Dash 08 / ATR-72/ ATR-42 Aircrafts | 5 Kg (Max size: 20” x 12” x 7”)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "IN",
+        "BD"
+      ],
+      "scope": "international",
+      "kgEach": 7,
+      "pieces": 1,
+      "maxCm": [
+        51,
+        38,
+        23
+      ],
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Airbus 320 Aircraft | 7 Kg (Max size: 20” x 15” x 9”)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "IN",
+        "BD"
+      ],
+      "scope": "international",
+      "kgEach": 7,
+      "pieces": 1,
+      "maxCm": [
+        51,
+        38,
+        23
+      ],
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Airbus 320 Aircraft | 7 Kg (Max size: 20” x 15” x 9”)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "CN"
+      ],
+      "scope": "international",
+      "kgEach": 7,
+      "pieces": 1,
+      "maxCm": [
+        51,
+        30,
+        18
+      ],
+      "source": "https://maldivian.aero/assets/files/Conditions_of_Carriage_CH.pdf",
+      "quote": "除了免费行李限额，乘客有权携带一个行李箱，重量不得超过7公斤，最大尺寸为20英寸 x 12英寸x 7 英寸"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "CN"
+      ],
+      "scope": "international",
+      "kgEach": 7,
+      "pieces": 1,
+      "maxCm": [
+        51,
+        30,
+        18
+      ],
+      "source": "https://maldivian.aero/assets/files/Conditions_of_Carriage_CH.pdf",
+      "quote": "除了免费行李限额，乘客有权携带一个行李箱，重量不得超过7公斤，最大尺寸为20英寸 x 12英寸x 7 英寸"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "CN"
+      ],
+      "scope": "international",
+      "kgEach": 7,
+      "pieces": 1,
+      "maxCm": [
+        51,
+        30,
+        18
+      ],
+      "source": "https://maldivian.aero/assets/files/Conditions_of_Carriage_CH.pdf",
+      "quote": "除了免费行李限额，乘客有权携带一个行李箱，重量不得超过7公斤，最大尺寸为20英寸 x 12英寸x 7 英寸"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "MV"
+      ],
+      "title": "水上飛機行李合計 15 公斤",
+      "text": "搭乘馬爾地夫航空水上飛機時，每位占位旅客的行李額度為 15 公斤，已包含隨身物品；隨身物品由機組員統一收放，超額行李視可用載重決定能否載運。",
+      "source": "https://maldivian.aero/corporate/business-services/maldivian-seaplane.html",
+      "quote": "Each seat-occupying passenger is allowed a 15kg baggage allowance, inclusive of carry-on items.",
+      "scope": "domestic",
+      "kg": 15
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "隨身行李額度依機型不同",
+      "text": "搭乘 Dash 8、ATR 72 或 ATR 42 時，隨身行李限 5 公斤、約 51×30×18 公分；搭乘 A320 時限 7 公斤、約 51×38×23 公分。國際線若由螺旋槳客機執飛，適用較低的 5 公斤。",
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Dash 08 / ATR-72/ ATR-42 Aircrafts | 5 Kg (Max size: 20” x 12” x 7”) Airbus 320 Aircraft | 7 Kg (Max size: 20” x 15” x 9”)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "MV"
+      ],
+      "title": "國內線超重費",
+      "text": "國內線超過免費託運額度時按公斤計費，費率依航段而定；能收多少超額行李，要看該機型的載運量。",
+      "source": "https://maldivian.aero/flying-with-us/before-you-fly/baggage-policy.html",
+      "quote": "The amount of excess baggage the airline accepts depends on the aircraft’s capacity.",
+      "scope": "domestic",
+      "fee": "每公斤 MVR 30–80，稅另計（例：馬列－甘島 MVR 80、馬列－達拉萬杜 MVR 44）"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "MLE"
+      ],
+      "to": [
+        "COK",
+        "TRV",
+        "DAC"
+      ],
+      "title": "國際線超重費",
+      "text": "馬列往返柯欽、特里凡德琅、達卡的託運行李超過免費額度時，每公斤收 10 美元，稅另計。",
+      "source": "https://maldivian.aero/flying-with-us/before-you-fly/baggage-policy.html",
+      "quote": "Male’ to Cochin | $10 … Male’ to Trivandrum | $10 … Male’ to Dhaka | $10",
+      "scope": "international",
+      "fee": "每公斤 USD 10，稅另計"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過 60 英吋須事先申報並加價",
+      "text": "託運物品長寬高合計超過 60 英吋（約 152 公分）時，列為大體積行李，須另付費並受載運數量限制。建議盡早寄信給票務處告知件數、尺寸與重量；加價不會增加免費額度，行李也可能改搭其他航班。",
+      "source": "https://maldivian.aero/flying-with-us/before-you-fly/high-volume-baggage-charges.html",
+      "quote": "Any item in the checked baggage that the passenger is carrying that exceed 60 linear inches (sum of all dimensions) will be subject to additional charges.",
+      "fee": "衝浪板袋有固定價格，其他物品由票務處報價"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過 8 英尺的物品不收",
+      "text": "長釣竿等長度超過 8 英尺（約 244 公分）的行李無法載運。衝浪板受 Dash 8 貨艙限制，上限更短，約 7 英尺（213 公分）。",
+      "source": "https://maldivian.aero/flying-with-us/faq/general.html",
+      "quote": "Lengthy fishing rods and other baggage exceeding 8 feet cannot be accommodated - Eg: Surf boards"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "MV"
+      ],
+      "title": "國內線衝浪板袋費用",
+      "text": "衝浪板袋依厚度分為小型（1–5 英吋）與大型（6–10 英吋），長度上限 86 英吋（約 218 公分）、寬 24 英吋，每班機分別限收 4 個與 5 個。費用按單程計算，尺寸超限另收罰金；重量仍計入免費額度。",
+      "source": "https://maldivian.aero/flying-with-us/before-you-fly/high-volume-baggage-charges.html",
+      "quote": "Only Surf bags in the subchapter below have a predetermined price.",
+      "scope": "domestic",
+      "fee": "單程小型 USD 40–80、大型 USD 80–160；超出尺寸另收 USD 100，稅另計"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源最多 2 個",
+      "text": "每人最多攜帶 2 個行動電源，單顆上限 100Wh，只能隨身，不可託運，也不可放進頭頂置物櫃。端子須做好絕緣保護，機上不得使用或充電。此規定自 2025-07-06 起實施。",
+      "source": "https://maldivian.aero/flying-with-us/before-you-fly/travel-advisories.html",
+      "quote": "Passengers are allowed to carry a maximum of 2 power banks per person. The maximum allowable capacity for a power bank carried is 100Wh."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過 30 公斤須先取得同意",
+      "text": "2017 年中文版運輸條件規定，超過 30 公斤的行李須先取得航空公司書面同意。",
+      "source": "https://maldivian.aero/assets/files/Conditions_of_Carriage_CH.pdf",
+      "quote": "当运送以下乘客/行李/货物时，乘客应取得承运人的（书面）同意：… 超过30公斤的行李（以下简称“超重行李”）"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "活體動物只能以貨運載運",
+      "text": "活體動物不能放在託運或客艙行李中，只能以貨運方式載運。馬爾地夫禁止狗入境，其他寵物須有特別許可與獸醫證明。",
+      "source": "https://maldivian.aero/assets/files/Conditions_of_Carriage_CH.pdf",
+      "quote": "活动物不允许放在托运/客舱行李中。只允许作为货物。"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "BLR",
+        "DAC"
+      ],
+      "title": "國內線接國際線聯程票的託運額度",
+      "text": "購買馬爾地夫航空國內線接達卡或班加羅爾國際線的聯程票時，國內段與國際段適用相同的託運額度。2024 年公告表示之後會擴及特里凡德琅與柯欽，是否已實施請看機票上的額度。",
+      "source": "https://maldivian.aero/assets/files/Press%20Statement%20-%20Throughfares_V1.pdf",
+      "quote": "receive the same checked baggage allowance for the domestic and international sectors",
+      "scope": "all"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "馬爾地夫禁止攜入的物品",
+      "text": "酒類、毒品、槍械、豬肉製品、色情物品與狗禁止帶入馬爾地夫；酒類只有持官方執照者可以進口。珊瑚、海龜殼等物品禁止帶出。",
+      "source": "https://maldivian.aero/flying-with-us/before-you-fly/prohibited-items.html",
+      "quote": "the import of firearms, liquor, drugs, dogs, pigs, pork products and pornography in to the Maldives is strictly prohibited"
+    }
+  ],
+  "gaps": [
+    "官網目的地清單上的中國（北京、上海、成都）、曼谷與墨爾本，查不到任何艙等的免費託運額度；A330 國際線豪華經濟艙額度也未公布。",
+    "曼谷與墨爾本的隨身行李額度未公布。中國線採 2017 年中文運輸條件的 7 公斤，早於 A330 引進。",
+    "衝浪板長度上限互相矛盾：常見問答寫 7 英尺（84 英吋），大體積行李頁寫 86 英吋。",
+    "A320 隨身行李尺寸在常見問答為 20×15×9 英吋，中文運輸條件為 20×12×7 英吋；印度、孟加拉線採常見問答。",
+    "官網沒有說明嬰兒的行李額度、嬰兒車、輔具與樂器規則。",
+    "官網隨身額度只列重量與尺寸，沒有明說件數與個人物品；1 件是依尺寸限制與中文運輸條件的「一个行李箱」填寫。",
+    "班加羅爾仍列在額度表，但目的地清單已無此站，第三方資料（維基百科）標示已停飛。",
+    "聯程票同額度的公告（2024-04-04）只列達卡、班加羅爾與可倫坡，可倫坡已不在目的地清單。"
+  ]
+}

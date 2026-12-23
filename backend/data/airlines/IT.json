@@ -1,0 +1,300 @@
+{
+ "iata": "IT",
+ "name": "台灣虎航",
+ "nameEn": "Tigerair Taiwan",
+ "country": "TW",
+ "website": "https://www.tigerairtw.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+  "https://www.tigerairtw.com/zh-TW/ready-to-go/fees",
+  "https://www.tigerairtw.com/zh-TW/article/fee-combination",
+  "https://www.tigerairtw.com/zh-TW/useful-link/conditions-carriage",
+  "https://strapi-assets.tigerairtw.com/2023_19126b9ed6.pdf"
+ ],
+ "notes": "適用台灣虎航自營國際線，全機經濟艙。託運額度採計重制，每人每航段分開計算，件數不限。免費額度只來自 tigersmart 與 tigerpro 票價組合，單獨加購的額度不算在內。同一訂位代號且一起報到的旅客可共享託運額度。聯營航班由他社執飛時，依實際承運航空公司規定。費用以台灣出發、2026 年 10 月 25 日至 2027 年 3 月 27 日的價目表為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "tigerlight",
+    "tigersmart",
+    "tigerpro"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "tigerlight"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.tigerairtw.com/zh-TW/article/fee-combination",
+   "quote": "託運行李 tigerlight：需額外付費"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "tigersmart",
+    "tigerpro"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 20,
+   "maxLinearCm": 203,
+   "notes": "件數不限，單件不超過 30 公斤，單邊不超過 100 公分。",
+   "source": "https://www.tigerairtw.com/zh-TW/article/fee-combination",
+   "quote": "託運行李 tigersmart：✓ 免費20kg託運行李；tigerpro：✓ 免費20kg託運行李"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    54,
+    38,
+    23
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "notes": "尺寸含輪子與把手，免稅品也計入個人物品。",
+   "source": "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+   "quote": "1件手提行李及1件個人隨身物品，合計2件；長54公分、寬38公分、高23公分；手提行李及個人隨身物品合計不可超過10公斤"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "台灣出發訂票時加購：15 公斤 TWD 850、20 公斤 TWD 950、30 公斤 TWD 1,350、40 公斤 TWD 2,000",
+   "title": "預購託運行李",
+   "text": "可在起飛 4 小時前預購 15 至 40 公斤的託運額度，愈早買愈便宜。已買 tigersmart 或 tigerpro 的旅客，加購時以差價計算。",
+   "source": "https://www.tigerairtw.com/zh-TW/ready-to-go/fees",
+   "quote": "託運行李-15KG (預購) 850／1,000／1,200；託運行李-20KG (預購) 950／1,150／1,350；託運行李-40KG (預購) 2,000／2,400／2,600"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "台灣出發 15 公斤 TWD 1,600",
+   "title": "機場臨櫃加購",
+   "text": "原本沒有託運額度的旅客，起飛當天可在機場櫃檯購買，但限購 15 公斤，超過的重量依超重費率計算。",
+   "source": "https://www.tigerairtw.com/zh-TW/ready-to-go/fees",
+   "quote": "仍然可以在起飛當天在機場購買，但僅限原始無購買託運行李限額之乘客，且限購 15 公斤行李"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "台灣出發每公斤 TWD 500",
+   "title": "超重費與單件重量上限",
+   "text": "超出已購額度時，在機場按每公斤收取超重費。一般託運行李單件不可超過 30 公斤，超過者須先聯絡客服中心，且單件不得超過 45 公斤。",
+   "source": "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+   "quote": "單件託運行李不可超過30公斤；單件重量不得超過45公斤"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "台灣出發每件：訂票時 TWD 550、行程管理 TWD 650、客服中心 TWD 800、機場 TWD 950",
+   "maxLinearCm": 203,
+   "title": "大型行李手續費",
+   "text": "三邊總和超過 203 公分或任一邊超過 100 公分即為大型行李，每件另收手續費，重量仍計入託運額度。三邊總和超過 203 公分或重量超過 30 公斤，須事先聯絡客服中心。",
+   "source": "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+   "quote": "超出上述尺寸者，將視為大型行李；大型行李將以單件計收手續費，該費用不包含於託運行李額度內"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "台灣出發登機門每件 TWD 2,000",
+   "title": "手提行李超限",
+   "text": "手提行李超過尺寸、件數或重量限制時須付費託運。到登機門才處理會按件收費。",
+   "source": "https://www.tigerairtw.com/zh-TW/ready-to-go/fees",
+   "quote": "登機門託運超件手提行李-每件 2,000"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒額度與嬰兒車",
+   "text": "不占位嬰兒沒有手提行李額度，也不能加購託運行李。每位同行嬰幼兒可免費手提或託運 1 件嬰兒推車，帶上機時收合後須符合手提行李尺寸。",
+   "source": "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+   "quote": "不佔位的嬰幼兒乘客無法享有攜帶進入機艙內的手提行李配額；每位同行之嬰幼兒可免費手提或託運一件嬰兒推車"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶 2 個，每個不得超過 100 Wh，須有清楚的規格標示，只能手提不可託運。超過 100 Wh 禁止攜帶，機上全程禁止使用行動電源。",
+   "source": "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+   "quote": "行動電源 不超過100瓦時(Wh)：手提可、託運不可、2個；超過100瓦時(Wh)：禁止手提或託運（頁面圖表）"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池",
+   "text": "備用鋰電池只能手提並須個別絕緣保護，連同行動電源合計不超過 20 個。101 至 160 Wh 須經航空公司同意，每人最多 2 個；超過 160 Wh 禁止攜帶。",
+   "source": "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+   "quote": "備用電池：與行動電源數量合計不超過20個；101-160瓦時(Wh) 是，每人至多攜帶2個；超過160瓦時(Wh) 禁止手提或託運（頁面圖表）"
+  },
+  {
+   "category": "route",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "title": "韓國出發的備用電池限制",
+   "text": "從韓國出發時，每人最多帶 5 個 100 Wh 以下的備用電池；100 至 160 Wh 最多 2 個，且須經航空公司同意。",
+   "source": "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+   "quote": "自韓國出發之航班，每位旅客僅可攜帶電能量 100Wh 以下之備用電池最多 5 個"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、自行車、釣具、潛水設備、衝浪板與滑雪板可託運，重量併入託運額度，單件最重 45 公斤；自行車與潛水設備每人限 1 件。超過一般尺寸請先聯絡客服中心，並以大型行李計費。獨木舟、標槍、撐竿、滑翔翼與風帆板不收。",
+   "source": "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+   "quote": "運動器材併入您所預購的託運行李服務中；單件運動行李重量不得超過45公斤"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "連同箱子不超過 117×38×30 公分的小型樂器可當手提行李，並計入手提件數。更大的樂器須託運，或在起飛至少 5 天前向客服中心加購座位放置，占位行李單件不得超過 77 公斤。",
+   "source": "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+   "quote": "凡手提樂器(含樂器箱)尺寸符合 長、寬、高 117 × 38 × 30 公分限制者，可作為隨身行李攜帶，並計入每位旅客可攜帶之手提行李額度"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "行動不便旅客本人使用的電動輪椅或行動輔具可免費託運，須在出發 5 日前聯絡客服中心並提供電池資料。可拆卸鋰電池單顆不得超過 300 Wh；鋰電池不可拆卸的款式與溢漏式電池款式不收。",
+   "source": "https://strapi-assets.tigerairtw.com/2023_19126b9ed6.pdf",
+   "quote": "本公司免費運送行動不便旅客本人使用之電動輪椅或行動輔具"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不受理寵物",
+   "text": "客艙與貨艙都不載運寵物，服務犬除外。",
+   "source": "https://www.tigerairtw.com/zh-TW/welcome-on-board/baggage",
+   "quote": "在任何情形下嚴禁在飛機機艙及行李艙中運送動物，包括寵物；服務犬不在此限"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不提供行李直掛",
+   "text": "轉機時行李不會直掛到下一段。旅客須先領取行李，再到報到櫃檯重新辦理報到與託運。",
+   "source": "https://www.tigerairtw.com/zh-TW/useful-link/conditions-carriage",
+   "quote": "本公司不接受旅客直接於轉機櫃台或登機門辦理報到或登機，亦不提供轉機行李直掛之服務"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "虎翼箱加 2 公斤",
+   "text": "攜帶台灣虎航與萬國通路聯名的虎翼箱，手提或託運行李可擇一增加 2 公斤。託運增額限已有託運額度的旅客；手提增額每航班限 20 位，超過名額者虎翼箱改為免費託運。優惠適用 2027 年 3 月 27 日前的航班。",
+   "source": "https://www.tigerairtw.com/zh-TW/ready-to-go/fees",
+   "quote": "即可享手提(或託運)行李免費增額2公斤優惠…優享權益搭乘期間：自2025年1月20日起至2027年3月27日"
+  }
+ ],
+ "gaps": [
+  "只查證台灣出發的費用，其他出發地的當地幣別費率未收錄。",
+  "個人隨身物品沒有公布單獨的尺寸或重量上限。",
+  "電動輪椅規定的 PDF 為 2023 年 6 月版，官網行李頁目前仍連結此版。",
+  "運送條款第 9.1 條寫「除了隨身行李外，本公司不提供免費託運行李」，與票價組合頁的 tigersmart、tigerpro 含 20 公斤字面不同；採用票價組合頁。",
+  "與德威航空聯營的 IT6610、IT6611 說明頁已不存在；依運送條款第 7.2 條，由他社執飛的共用班號航班適用執飛航空公司的行李額度。"
+ ]
+}

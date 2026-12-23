@@ -1,0 +1,397 @@
+{
+ "iata": "TC",
+ "name": "坦尚尼亞航空",
+ "nameEn": "Air Tanzania",
+ "country": "TZ",
+ "website": "https://airtanzania.co.tz",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://airtanzania.co.tz/baggage",
+  "https://airtanzania.co.tz/storage/app/media/Ticketing_Rules.pdf",
+  "https://airtanzania.co.tz/storage/app/media/TC_GENERAL_CONDITIONS_OF_CARRIAGE.pdf",
+  "https://airtanzania.co.tz/family-travel",
+  "https://airtanzania.co.tz/special-services",
+  "https://airtanzania.co.tz/twiga-miles",
+  "https://airtanzania.co.tz/before-the-flight",
+  "https://www.cestee.com/airline/air-tanzania/luggage",
+  "https://aifly.one/guides/air-tanzania-baggage-allowance/"
+ ],
+ "notes": "坦尚尼亞國營航空，有經濟艙與商務艙。經濟艙票種 Twiga Basic、Twiga Gain、Twiga Comfort 的託運額度相同，商務艙只有 Twiga Business。國內線與國際線額度不同，葛摩航線另有較低額度。官網註明機票所載額度與網頁不同時，以機票為準。官網沒有公布手提行李的重量與尺寸，經濟艙手提額度採第三方資料，商務艙查無一致資料，報到前請向航空公司確認。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "Domestic routes | 1 free bag, 23 kg | 1 free bag, 30 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 30,
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "Domestic routes | 1 free bag, 23 kg | 1 free bag, 30 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "International — Africa | 2 pieces at 23 kg each | 3 pieces at 23 kg each; International — Africa to other continents | 2 pieces at 23 kg each | 3 pieces at 23 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 23,
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "International — Africa | 2 pieces at 23 kg each | 3 pieces at 23 kg each; International — Africa to other continents | 2 pieces at 23 kg each | 3 pieces at 23 kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KM"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 15,
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "International — Africa (Comoro Islands) | 2 pieces at 15 kg each | 2 pieces at 15 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KM"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 15,
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "International — Africa (Comoro Islands) | 2 pieces at 15 kg each | 2 pieces at 15 kg each"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    58,
+    38,
+    20
+   ],
+   "personalPieces": 1,
+   "notes": "第三方資料，航空公司官網未公布手提額度。",
+   "source": "https://www.cestee.com/airline/air-tanzania/luggage",
+   "quote": "Economy Class passengers have a free cabin baggage allowance of 58 x 38 x 20 cm up to 7 kg."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "購買嬰兒票的旅客可託運 10 公斤行李。官網未說明嬰兒車是否另計，請先向航空公司確認。",
+   "kg": 10,
+   "source": "https://airtanzania.co.tz/family-travel",
+   "quote": "Infants travelling on an infant fare are allowed 10 kg of checked baggage."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童與占位嬰兒",
+   "text": "兒童，以及購買兒童票並占位的嬰兒，託運額度與同票成人相同。",
+   "source": "https://airtanzania.co.tz/family-travel",
+   "quote": "Children, and infants who travel on a child fare with their own seat, receive the same baggage allowance as adults on that ticket."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "單件託運行李最重 32 公斤。超過者須在訂位時告知並取得同意，否則報到時要重新打包或分裝，無法分裝就不予載運。",
+   "kg": 32,
+   "source": "https://airtanzania.co.tz/storage/app/media/TC_GENERAL_CONDITIONS_OF_CARRIAGE.pdf",
+   "quote": "Maximum weight of any single piece of checked baggage is 32 kg."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "國內線超重費",
+   "text": "坦尚尼亞國內線行李超重，每公斤收 8,000 坦尚尼亞先令，按搭乘航段計算。",
+   "fee": "每公斤 TZS 8,000",
+   "scope": "domestic",
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "Tanzania | Tanzania | Per kilogram | TZS 8,000"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重費",
+   "text": "國際線行李超重按航段逐公斤計費：非洲境內每公斤 8 美元，非洲與亞洲之間每公斤 15 美元。",
+   "fee": "非洲境內每公斤 USD 8；非洲至亞洲每公斤 USD 15",
+   "scope": "international",
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "Africa | Asia | Per kilogram | USD 15.00; Africa | Africa | Per kilogram | USD 8.00"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "可託運運動用自行車，須以尼龍袋或紙箱包裝、輪胎放氣，並將把手轉至與車架平行。",
+   "fee": "國內 TZS 95,000；區域 USD 80；國際 USD 100；印度出發 INR 8,000",
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "Pack the bicycle in a nylon sack or cardboard box, deflate the tyres, and turn the handlebars parallel to the frame."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "潛水裝備",
+   "text": "潛水裝備不含在免費託運額度內，須另付費。氣瓶必須清空，潛水燈須取下電源或燈泡，並將開關固定在關閉位置。",
+   "fee": "國內 TZS 95,000；區域 USD 100；國際 USD 180；印度 INR 15,400",
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "Diving cylinders must be empty. ... Diving equipment is not included in the free baggage allowance."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫與釣魚用具",
+   "text": "高爾夫與釣魚用具可託運或以貨運寄送，須付處理費。",
+   "fee": "高爾夫：國內 TZS 95,000、區域 USD 100、國際 USD 160、印度 INR 14,000；釣具：國內 TZS 116,000、區域與國際 USD 100、印度 INR 8,800",
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "Golf and fishing gear may be checked in or sent as cargo. Handling fees apply."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器屬易碎品，可以帶進客艙。運送條款要求事先告知並取得同意，可能另外收費。",
+   "source": "https://airtanzania.co.tz/storage/app/media/TC_GENERAL_CONDITIONS_OF_CARRIAGE.pdf",
+   "quote": "delicate musical instruments ... will only be accepted for carriage in the cabin compartment if you have given us notice in advance and permission has been granted by us."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自備輪椅",
+   "text": "自備輪椅可免費託運，報到時掛牌。從孟買出發收 30 美元，從杜拜出發收 90 美元。機上不提供輪椅。",
+   "fee": "孟買出發 USD 30；杜拜出發 USD 90；其他免費",
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "Passengers may carry their own wheelchair free of charge (tagged at check-in), except on flights from Mumbai (USD 30) and Dubai (USD 90)."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "攜帶式製氧機的電池",
+   "text": "製氧機放手提行李且機上不使用時，須取下電池分開包裝；機器若有至少兩項防止誤啟動的設計則不必。機上要使用醫療裝置者，須事先提供裝置資料，並備妥可供航程 1.5 倍時間的乾電池。",
+   "source": "https://airtanzania.co.tz/special-services",
+   "quote": "remove the battery. Pack it separately unless the concentrator has at least two features that prevent it turning on by accident."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不接受的物品",
+   "text": "酒類除轉機途中購買者外不得攜帶，易腐物品不得帶上機。黃金、珠寶、筆記型電腦與現金不得放入託運行李。",
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "Gold, jewellery, laptops, and cash are not accepted as checked-in baggage."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只接受貓與特定品種的狗，須在起飛 72 小時前提出申請並取得同意，備妥檢疫與入境文件。寵物、籠子與飼料不計入免費額度，按超額行李收費，裝在籠內放貨艙。協助身心障礙旅客的服務犬免費。",
+   "source": "https://airtanzania.co.tz/storage/app/media/TC_GENERAL_CONDITIONS_OF_CARRIAGE.pdf",
+   "quote": "the animal, together with its container and food shall not be included in your free baggage allowance, but shall constitute excess Baggage"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Twiga Miles 會員",
+   "text": "Twiga Miles 較高等級的會員享有額外行李額度，官網頁面未列各等級的數量，請向航空公司查詢。",
+   "source": "https://airtanzania.co.tz/twiga-miles",
+   "quote": "Higher tiers add extra baggage, lounge access, and priority services as published in the programme rules."
+  },
+  {
+   "category": "other",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "裝魚的桶子",
+   "text": "國內線可託運裝魚的桶子，費用在機場開立：10 公升 23,000 先令，20 公升 30,000 先令。此價格只適用裝魚的桶子。",
+   "fee": "10 公升 TZS 23,000；20 公升 TZS 30,000",
+   "scope": "domestic",
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "Fish-bucket rates apply only to buckets that contain fish, and the charge is issued at the airport."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝",
+   "text": "只能託運 1 把有執照的左輪手槍、手槍或霰彈槍，須在報到時申報、填寫表格並通過安全查核。官網另註明部分機型不接受武器與彈藥，請先向航空公司確認。",
+   "source": "https://airtanzania.co.tz/baggage",
+   "quote": "a bona-fide passenger may carry one licensed revolver, pistol, or shotgun in registered baggage after declaring it at check-in"
+  }
+ ],
+ "gaps": [
+  "官網現行頁面（行李頁、行前須知、運送條款）都沒有列出手提行李的件數、重量與尺寸。經濟艙採 Cestee 與 aifly.one 一致的 1 件 7 公斤、58×38×20 公分。商務艙第三方說法不一（aifly.one 為 1 件 7 公斤，airlineshq.com 為 2 件各 7 公斤），因此未填。",
+  "官網未列託運行李的尺寸上限（Cestee 稱三邊合計 158 公分，官網無依據，未採用），也沒有加購整件行李的價格，只有每公斤超重費。",
+  "超重費表只列非洲境內、非洲至亞洲與國內線，莫斯科等歐洲航線的費率查不到。",
+  "官網沒有行動電源與備用鋰電池的規定。",
+  "Twiga Miles 各等級的額外行李數量未公開。",
+  "特殊行李費用分為區域與國際，官網未定義兩者的範圍。",
+  "樂器規定不一致：行李頁只說可帶進客艙，運送條款要求事先告知並取得同意，採較正式的運送條款。",
+  "官網槍枝規定前後不一致：同一頁先說因機型不接受武器與彈藥，又說可託運 1 把有執照的槍枝。"
+ ]
+}

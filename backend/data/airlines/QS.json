@@ -1,0 +1,346 @@
+{
+  "iata": "QS",
+  "name": "Smartwings",
+  "nameEn": "Smartwings",
+  "country": "CZ",
+  "website": "https://www.smartwings.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.smartwings.com/images/predpisy-formulare/en/baggage-policy.pdf",
+    "https://www.smartwings.com/en/what-is-the-baggage-allowance",
+    "https://www.smartwings.com/en/travel-fares-and-classes",
+    "https://www.smartwings.com/de/wie-sind-die-freigepackregeln",
+    "https://www.smartwings.com/kolik-mohu-prepravit-zavazadel",
+    "https://www.smartwings.com/en/lite-package",
+    "https://www.flypgs.com/en/press-room/press-releases/pegasus-airlines-completes-acquisition-of-czech-airlines-and-smartwings-group",
+    "https://loudavymkrokem.cz/en/smartwings-baggage-allowance/",
+    "https://www.cestujlevne.com/letecka-spolecnost/smartwings/zavazadla",
+    "https://www.fischer.cz/sluzby/letecka-preprava-zavazadel"
+  ],
+  "notes": "官網全站出現驗證頁，未能直接開啟。票種額度、手提件數與尺寸、託運單件上限，依搜尋引擎對官方行李規則 PDF 與官網各語言頁面的摘要。多數費用、運動器材、樂器與寵物規定為第三方資料，取自 Loudavým krokem（2026 年 8 月更新）、cestujlevne.com（2025 年 7 月更新）與旅行社 Fischer。額度適用直接向航空公司買的定期航班，旅行社套裝行程依旅行社合約。2026 年 10 月 1 日起由飛馬航空收購，維持 Smartwings 與 Czech Airlines 兩個品牌營運。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Plus",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.smartwings.com/images/predpisy-formulare/en/baggage-policy.pdf",
+      "quote": "（搜尋摘要）Lite: No checked bag is included. Checked baggage | For a fee from 1 000 CZK"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 250,
+      "source": "https://www.smartwings.com/images/predpisy-formulare/en/baggage-policy.pdf",
+      "quote": "（搜尋摘要）Plus | 1 x 23 kg | 1 x 8 kg | 1x 3 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 250,
+      "source": "https://www.smartwings.com/images/predpisy-formulare/en/baggage-policy.pdf",
+      "quote": "（搜尋摘要）Flex | 1 x 23 kg | 1 x 8 kg | 1x 3 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 250,
+      "source": "https://www.smartwings.com/images/predpisy-formulare/en/baggage-policy.pdf",
+      "quote": "（搜尋摘要）Business: Two checked bags of 32 kg each, two cabin bags of 8 kg each, and one 3 kg personal item."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 0,
+      "source": "https://www.smartwings.com/images/predpisy-formulare/en/baggage-policy.pdf",
+      "quote": "（搜尋摘要）The cabin allowance is one bag up to 8 kg, and no small personal item is included."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Plus",
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.smartwings.com/images/predpisy-formulare/en/baggage-policy.pdf",
+      "quote": "（搜尋摘要）Plus | 1 x 23 kg | 1 x 8 kg | 1x 3 kg; Flex | 1 x 23 kg | 1 x 8 kg | 1x 3 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.smartwings.com/images/predpisy-formulare/en/baggage-policy.pdf",
+      "quote": "（搜尋摘要）Business: Two checked bags of 32 kg each, two cabin bags of 8 kg each, and one 3 kg personal item."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "未滿 2 歲、坐在大人腿上的嬰兒沒有自己的行李額度。同行大人的票價含免費託運時，嬰兒可託運 1 件 10 公斤、三邊合計 115 公分以內的行李。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://www.smartwings.com/images/predpisy-formulare/en/baggage-policy.pdf",
+      "quote": "Infants under 2 years of age travelling on an adult's lap are not entitled to their own baggage allowance. However, if a free checked bag is included in the fare of the adult"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與汽車座椅",
+      "text": "嬰兒車、汽車座椅與旅行床可免費託運，嬰兒車可推到登機門。此為第三方資料。",
+      "source": "https://loudavymkrokem.cz/en/smartwings-baggage-allowance/",
+      "quote": "carry a pushchair, car seat and travel cot for free, and you can take the pushchair right up to the boarding gate"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "Lite 票價不含託運，官網寫加購託運 1,000 捷克克朗起。第三方資料列出起飛 36 小時前線上約 40 歐元，之後約 48 歐元，到機場才加購約 60 歐元，金額可能變動。",
+      "fee": "1,000 CZK 起；第三方資料約 40–48 EUR，機場約 60 EUR",
+      "source": "https://www.smartwings.com/en/travel-fares-and-classes",
+      "quote": "（搜尋摘要）Checked baggage | For a fee from 1 000 CZK"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件 32 公斤上限",
+      "text": "託運行李超過 23 公斤要付超重費，單件最重 32 公斤。起飛 36 小時前線上付款約 40 歐元，到機場約 48 歐元。費用為第三方資料，日期為 2025 年。",
+      "fee": "約 40–48 EUR",
+      "kg": 32,
+      "source": "https://www.cestujlevne.com/letecka-spolecnost/smartwings/zavazadla",
+      "quote": "Za překročení bezplatného váhového limitu zaplatíte na letišti 48 EUR nebo 40 EUR při rezervaci alespoň 36 hodin před odletem"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸上限",
+      "text": "單件託運行李三邊合計不得超過 250 公分，含把手、側袋與輪子，重量不得超過 32 公斤。第三方資料另寫任一邊不得超過 150 公分。旅客之間不能合併計算行李額度。",
+      "kg": 32,
+      "source": "https://www.smartwings.com/images/predpisy-formulare/en/baggage-policy.pdf",
+      "quote": "it is not possible to check pieces of baggage in excess of 32kg and/or 250cm in combined length, width and height, including handles, side pockets and wheels"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李不合規定的費用",
+      "text": "手提行李超過 55×40×23 公分時，會在登機門改為託運並收費。Lite 票價不含隨身小包，手提包或筆電包也要放進唯一一件手提行李。此為第三方資料。",
+      "fee": "約 60 EUR",
+      "source": "https://www.cestujlevne.com/letecka-spolecnost/smartwings/zavazadla",
+      "quote": "Pokud dorazíte k odletové bráně s příručním zavazadlem větším než stanovuje limit, bude vám zavazadlo odbaveno do zavazadlového prostoru letadla za cenu 60 EUR"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "滑雪板、自行車、高爾夫球具等運動器材須另外付費，每件上限 32 公斤，並在起飛前至少 48 小時申報。費用為第三方資料。",
+      "fee": "每件每航段約 90 EUR",
+      "kg": 32,
+      "source": "https://loudavymkrokem.cz/en/smartwings-baggage-allowance/",
+      "quote": "Sports equipment | €90 | up to 32 kg, declare 48 h before"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "小型樂器不超過 8 公斤、90×35×20 公分時，可當手提行李帶上機。較大的樂器可加購座位。此為第三方資料。",
+      "kg": 8,
+      "source": "https://loudavymkrokem.cz/en/smartwings-baggage-allowance/",
+      "quote": "can travel as carry-on if it doesn’t exceed 8 kg and 90×35×20 cm; for a larger one you can buy an extra seat"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "只收狗和貓，須在起飛前至少 48 小時以電話預訂。客艙寵物連提籠上限 8 公斤、43×30×27 公分，貨艙連籠上限 32 公斤。往返杜拜、哈伊馬角與馬薩阿拉姆的航班不收寵物。導盲犬與輔助犬可免費進客艙。此為第三方資料。",
+      "fee": "客艙約 120 EUR，貨艙約 220 EUR",
+      "source": "https://loudavymkrokem.cz/en/smartwings-baggage-allowance/",
+      "quote": "smaller animal in the cabin (up to 8 kg including the carrier, with a carrier no larger than 43×30×27 cm) costs roughly €120 per direction"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "旅行社套裝與包機旅客",
+      "text": "透過旅行社購買套裝行程時，行李額度由旅行社決定。例如 Fischer 的 Smartwings 航班，經濟艙含 1 件 23 公斤，Travel plus comfort 含 1 件 32 公斤。請以旅行社合約為準。",
+      "source": "https://www.fischer.cz/sluzby/letecka-preprava-zavazadel",
+      "quote": "Odbavené zavazadlo (ekonomická třída) 1 ks, max. 23 kg … Travel plus comfort 1 ks, max. 32 kg"
+    }
+  ],
+  "gaps": [
+    "官網驗證頁擋下所有直接讀取，官方行李規則 PDF 與各頁只看到搜尋摘要，數字應再以人工開啟核對。",
+    "商務艙手提件數原整理為 1 件。官方頁面的最新搜尋摘要與 Loudavým krokem 都列 2 件各 8 公斤，已改為 2 件。",
+    "官方頁面對 Lite 的寫法不一：行李規則寫不含託運，票種頁寫可付費加購，1,000 CZK 起。兩者都表示免費額度為 0 件。",
+    "手提尺寸 55×40×23 公分由官網德文、捷克文頁的搜尋摘要與三個第三方來源支持，舊資料另有 55×45×25 與 56×45×25 公分。",
+    "寵物費用有出入：2025 年 7 月的 cestujlevne.com 為 100／200 EUR，2026 年 8 月的 Loudavým krokem 為 120／220 EUR，採用較新者。",
+    "Fischer 列出套裝旅客另有 3 公斤小包，cestujlevne.com 則說沒有。",
+    "行動電源與鋰電池規定、輔具規定、會員加額未查到。"
+  ]
+}

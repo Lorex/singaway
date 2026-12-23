@@ -1,0 +1,266 @@
+{
+ "iata": "AN",
+ "name": "先進航空（美國）",
+ "nameEn": "Advanced Air",
+ "country": "US",
+ "website": "https://advancedairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://advancedairlines.com/travel-info/baggage/",
+  "https://advancedairlines.com/wp-content/uploads/2025/10/Contract_of_Carriage_FINAL-UPDATE-10.07.25.pdf",
+  "https://advancedairlines.com/travel-info/animals-on-board/",
+  "https://advancedairlines.com/travel-info/firearms/",
+  "https://advancedairlines.com/travel-info/accessible-services/",
+  "https://advancedairlines.com/flights-from-los-angeles/",
+  "https://advancedairlines.com/flight-schedules/",
+  "https://en.wikipedia.org/wiki/Advanced_Air",
+  "https://advancedairlines.com/travel-info/lap-infants/"
+ ],
+ "notes": "美國西南部區域航空，以 King Air、PC-12（8 人座）與 Dornier 328（30 人座）飛行國內線，只有單一艙等。每人可免費託運 2 件，合計 50 磅（23 公斤）。尺寸上限依機型而定：8 人座飛機每件三邊合計 48 吋，30 人座飛機 62 吋。代碼 AN（ICAO 為 WSN）依維基百科確認，屬第三方資料。中文名稱為意譯。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 23,
+   "source": "https://advancedairlines.com/travel-info/baggage/",
+   "quote": "Guests may check up to two (2) bags free of charge, with a combined total weight not exceeding fifty (50) pounds."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 7,
+   "source": "https://advancedairlines.com/travel-info/baggage/",
+   "quote": "Guests are allowed one (1) small personal item up to fifteen (15) pounds, such as a laptop bag, purse, or briefcase."
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "託運尺寸依機型不同",
+   "text": "King Air 與 PC-12 每件三邊合計以 48 吋（約 122 公分）為限，並須放得進 56×38×28 公分的量測框。Dornier 328 每件以 62 吋（約 158 公分）為限。",
+   "source": "https://advancedairlines.com/travel-info/baggage/",
+   "quote": "8-passenger aircraft: Each bag must not exceed 48 linear inches and must fit within the bag sizer dimensions of 22 in × 15 in × 11 in"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "超件費",
+   "text": "第 3 件起每件每單程收 50 美元，視空間運送。若要確保行李同機，可加購 1 個座位，該座位不退費。",
+   "fee": "USD 50",
+   "source": "https://advancedairlines.com/travel-info/baggage/",
+   "quote": "Oversized, overweight, or excess bags will each be subject to a $50 fee per bag, per direction of travel."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "超重費與單件上限",
+   "text": "2 件免費行李合計超過 50 磅（23 公斤）時，每單程收 50 美元，視空間運送。單件超過 70 磅（32 公斤）不收。",
+   "fee": "USD 50",
+   "source": "https://advancedairlines.com/travel-info/baggage/",
+   "quote": "Individual bags weighing more than seventy (70) pounds will not be accepted."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "超大費",
+   "text": "超過機型尺寸上限的行李每件每單程收 50 美元，視空間運送。契約要求在起飛 24 小時前致電告知。",
+   "fee": "USD 50",
+   "source": "https://advancedairlines.com/travel-info/baggage/",
+   "quote": "will be subject to an oversized fee for each direction of travel."
+  },
+  {
+   "category": "other",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "登機門交運",
+   "text": "Dornier 航線在登機門交運的行李以 22×14×9 吋（約 56×35×22 公分）為限。超過者須在櫃檯託運，帶到登機門可能另收 50 美元服務費。",
+   "fee": "USD 50",
+   "source": "https://advancedairlines.com/travel-info/baggage/",
+   "quote": "gate-checked bags must not exceed 22 in × 14 in × 9 in, including wheels and handles."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "MMH"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "猛獁湖航線的雪具",
+   "text": "猛獁湖（MMH）航線的免費額度包含雪具，1 個雪靴袋加 1 個滑雪板袋算 1 件。雪具不受 62 吋尺寸限制，但 2 件合計仍以 50 磅（23 公斤）為限。",
+   "source": "https://advancedairlines.com/travel-info/baggage/",
+   "quote": "Snow sports equipment is included, and one boot bag plus one ski/snowboard bag count as one piece."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "樂器",
+   "text": "小提琴、烏克麗麗等小型樂器可當個人物品，以 12×12×9 吋（約 30×30×22 公分）為限並放在腿上。較大的樂器須加購座位或託運。帶上機時含箱以 50 磅（23 公斤）為限。",
+   "source": "https://advancedairlines.com/wp-content/uploads/2025/10/Contract_of_Carriage_FINAL-UPDATE-10.07.25.pdf",
+   "quote": "Small musical instruments (such as violins and ukuleles) of an appropriate size"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "輔具",
+   "text": "旅客必需的輔具可免費託運，不計入行李額度，輪椅以 1 台為限。電動或大型輔具須在 48 小時前告知。King Air 350 只收可摺疊的非電動輪椅。機艙空間有限，不保證能載運大型輔具。",
+   "source": "https://advancedairlines.com/wp-content/uploads/2025/10/Contract_of_Carriage_FINAL-UPDATE-10.07.25.pdf",
+   "quote": "considered checked baggage in addition to the included baggage allowance, without charge"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "鋰電池與電動代步器材",
+   "text": "不收使用鋰電池的電動平衡車、電動獨輪車與電動滑板車。輪椅的鋰電池端子須完全包覆，否則須拆下帶進客艙。",
+   "source": "https://advancedairlines.com/wp-content/uploads/2025/10/Contract_of_Carriage_FINAL-UPDATE-10.07.25.pdf",
+   "quote": "intelligent scooters of any type which use lithium or lithium-ion batteries are not accepted."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "未上膛的槍枝須申報並放在上鎖的硬殼箱託運，每人以 4 把為限。彈藥以 11 磅（約 5 公斤）為限。槍箱適用一般行李的尺寸與重量限制。",
+   "source": "https://advancedairlines.com/travel-info/firearms/",
+   "quote": "Each passenger may travel with no more than four (4) firearms."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "轉乘其他航空",
+   "text": "行李只託運到本航空的終點。轉搭其他航空時，須自行提領再向下一家航空託運，轉機時間請預留 2 小時。",
+   "source": "https://advancedairlines.com/travel-info/baggage/",
+   "quote": "you will need to collect your baggage and then proceed to check in with the other airline."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "寵物",
+   "text": "貓狗每人限帶 1 隻，每航段收 15 美元，須事先在網站預訂。軟式提籠以 17×11×11 吋（約 43×28×28 公分）為限，並計入隨身行李。30 磅（約 14 公斤）以上或放不進提籠的狗須加購座位。",
+   "fee": "USD 15",
+   "source": "https://advancedairlines.com/travel-info/animals-on-board/",
+   "quote": "Maximum soft-sided carrier dimensions: 17 in L × 11 in W × 11 in H"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "腿上嬰兒與安全座椅",
+   "text": "未滿 2 歲的嬰兒由大人抱在腿上免費，但仍須加入訂位，每班機可能限制人數。官網沒有列出嬰兒的行李額度。替嬰兒另購座位時，須使用 FAA 核准的安全座椅。",
+   "source": "https://advancedairlines.com/travel-info/lap-infants/",
+   "quote": "Lap infants under the age of two (2) are required to be ticketed on your reservation at no additional cost."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "其他航線的運動器材",
+   "text": "猛獁湖航線以外，運動器材與樂器適用一般的超大與超重規定。超過尺寸、重量或件數時每件每單程收 50 美元，視空間運送。",
+   "fee": "USD 50",
+   "source": "https://advancedairlines.com/travel-info/baggage/",
+   "quote": "These items are subject to our oversize and overweight policies."
+  }
+ ],
+ "gaps": [
+  "猛獁湖與新月城航線可能使用 Dornier 328 或 King Air，無法只憑航線判斷尺寸上限，因此 checked 不填尺寸",
+  "官網沒有寫個人物品的固定尺寸，只要求能放在腿上",
+  "寵物頁提到可帶提籠加 1 件標準手提行李，行李頁則只允許 1 件小型個人物品，採用行李頁",
+  "IATA 代碼 AN 只有第三方資料佐證，官網沒有標示",
+  "查不到嬰兒車與汽車安全座椅的託運規定",
+  "官網沒有行動電源規定"
+ ]
+}

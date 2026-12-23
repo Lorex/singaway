@@ -1,0 +1,480 @@
+{
+ "iata": "PD",
+ "name": "波特航空",
+ "nameEn": "Porter Airlines",
+ "country": "CA",
+ "website": "https://www.flyporter.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.bagfacts.com/airlines/porter-airlines/",
+  "https://www.bagfacts.com/basic-economy-bag-rules/",
+  "https://www.bagfacts.com/checked-bag-fees/",
+  "https://www.bagfacts.com/pets-in-cabin-by-airline/",
+  "https://onemileatatime.com/insights/porter-airlines-porter-reserve/",
+  "https://flytrippers.com/best-credit-cards-canada/bmo-viporter-world-elite-mastercard/",
+  "https://www.bagfacts.com/power-bank-rules-by-airline/"
+ ],
+ "notes": "官網封鎖自動讀取，規則皆為第三方資料，主要取自 BagFacts（2026 年 11 月 2 日依官網核對）。PorterClassic 票種為 Basic、Standard、Flexible、Freedom；PorterReserve 票種為 Navigate、Ultimate，附 2 件託運，航空公司定位為經濟艙，部分平台標成豪經，因此兩艙都列。往返歐洲與非洲時，Basic 可多帶 1 件手提，Standard 多 1 件免費託運。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Standard",
+    "Flexible",
+    "Freedom",
+    "Navigate",
+    "Ultimate"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Navigate",
+    "Ultimate"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.bagfacts.com/basic-economy-bag-rules/",
+   "quote": "Basic: checked bags: paid, from CA$50 at booking"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "Free bags by fare: none on Basic and Standard (one on Standard to and from Europe and Africa), one on Flexible and Freedom, two on Navigate and Ultimate."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible",
+    "Freedom"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "Free bags by fare: none on Basic and Standard (one on Standard to and from Europe and Africa), one on Flexible and Freedom, two on Navigate and Ultimate."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Navigate",
+    "Ultimate",
+    "PorterReserve"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "Free bags by fare: none on Basic and Standard (one on Standard to and from Europe and Africa), one on Flexible and Freedom, two on Navigate and Ultimate."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.bagfacts.com/basic-economy-bag-rules/",
+   "quote": "Basic: checked bags: paid, from CA$50 at booking"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard"
+   ],
+   "from": [
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "Free bags by fare: none on Basic and Standard (one on Standard to and from Europe and Africa), one on Flexible and Freedom, two on Navigate and Ultimate."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible",
+    "Freedom"
+   ],
+   "from": [
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "Free bags by fare: none on Basic and Standard (one on Standard to and from Europe and Africa), one on Flexible and Freedom, two on Navigate and Ultimate."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Navigate",
+    "Ultimate",
+    "PorterReserve"
+   ],
+   "from": [
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "Free bags by fare: none on Basic and Standard (one on Standard to and from Europe and Africa), one on Flexible and Freedom, two on Navigate and Ultimate."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Navigate",
+    "Ultimate",
+    "PorterReserve"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://onemileatatime.com/insights/porter-airlines-porter-reserve/",
+   "quote": "On the ground, it includes everything from two checked bags, to priority check-in, to priority security at select airports, to priority boarding."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "Basic includes only a personal item: a standard carry-on bag isn’t permitted, except on flights to and from Europe and Africa."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Flexible",
+    "Freedom",
+    "Navigate",
+    "Ultimate",
+    "PorterReserve"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "Porter Airlines allows one standard carry-on bag up to 55 × 40 × 23 cm (21.5 × 15.5 × 9 in), plus a personal item up to 43 × 33 × 16 cm (17 × 13 × 6 in)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Standard",
+    "Flexible",
+    "Freedom",
+    "Navigate",
+    "Ultimate",
+    "PorterReserve"
+   ],
+   "from": [
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "Basic includes only a personal item: a standard carry-on bag isn’t permitted, except on flights to and from Europe and Africa."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Navigate",
+    "Ultimate",
+    "PorterReserve"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "Porter Airlines allows one standard carry-on bag up to 55 × 40 × 23 cm (21.5 × 15.5 × 9 in), plus a personal item up to 43 × 33 × 16 cm (17 × 13 × 6 in)."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "CA",
+    "US"
+   ],
+   "scope": "all",
+   "title": "加購託運行李",
+   "text": "Basic 與 Standard 票，加拿大與美國航線第 1 件訂票時 50–63.25 加幣，訂票後 55–69，機場 60–80.50，登機門 80–103.50。第 2 件訂票時 65–80.50，機場 75–97.75。價差來自各地稅金，適用 2026 年 5 月 7 日起的訂位。（第三方資料）",
+   "fee": "CAD 50–103.50",
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "First checked bag: CA$50–CA$63.25 at booking, CA$60–CA$80.50 at the airport . Second: CA$65–CA$80.50 at booking, CA$75–CA$97.75 at the airport"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重行李",
+   "text": "免費與付費託運每件上限 23 公斤。23–32 公斤的行李，每公斤另收 20–25 加幣，以單程計，在機場付款。（第三方資料）",
+   "fee": "每公斤 CAD 20–25",
+   "kg": 32,
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "A bag of 23–32 kg pays CA$20–CA$25 per kilogram, per direction"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大行李",
+   "text": "長寬高合計超過 158 公分，每件另收 100–115 加幣，任一邊不得超過 203 公分。同時超重又超大，兩種費用都要付。（第三方資料）",
+   "fee": "CAD 100–115",
+   "maxLinearCm": 158,
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "a bag over 158 cm pays CA$100–CA$115. Both are paid at the airport, and a bag that is both pays both."
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "Basic 票的手提限制",
+   "text": "Basic 票只含 1 件座下個人物品，不能帶一般手提，往返歐洲與非洲的航線除外。加購 Basic Express 或 Basic Bundle 才有 1 件手提，Plus Pak 則含手提、1 件託運與選位。（第三方資料）",
+   "families": [
+    "Basic"
+   ],
+   "source": "https://www.bagfacts.com/basic-economy-bag-rules/",
+   "quote": "A standard carry-on bag isn't permitted, only the personal item, except on flights to and from Europe and Africa."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "手提過大改託運",
+   "text": "手提超過尺寸時，會在登機門改為託運並收費，到行李轉盤領取。部分機型放不下滾輪登機箱，會掛 GatePorter 牌在機門交運，通常下機時在機門領回，美國飛多倫多市中心機場與芝加哥中途機場則到轉盤領。手提沒有公布重量上限。（第三方資料）",
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "An oversized carry-on is checked at the gate for a fee, and you collect it at baggage claim."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒用品",
+   "text": "抱嬰兒同行時，尿布包不計入手提件數。（第三方資料）",
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "A coat or jacket, an umbrella and, with a lap infant, a diaper bag don’t count toward the allowance."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源須在 100 Wh 以內，只能隨身，沒有公布數量上限。備用鋰電池不可託運：100 Wh 以下最多 4 顆，100–160 Wh 最多 2 顆，超過 160 Wh 禁運。加拿大政府公告召回的行動電源不能帶。（第三方資料）",
+   "source": "https://www.bagfacts.com/power-bank-rules-by-airline/",
+   "quote": "Power banks under 100 Wh are permitted in carry-on baggage. Spare lithium batteries never go in checked baggage. ... up to 4 of 100 Wh or less, and up to 2 of 100–160 Wh"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "客艙寵物",
+   "text": "只收家貓與小型犬，每位旅客限 1 籠、每籠 1 隻，每單程 50–57.50 加幣。寵物籠上限 55 × 40 × 27 公分，並占用手提行李的件數。貨艙不收寵物。（第三方資料）",
+   "fee": "CAD 50–57.50",
+   "source": "https://www.bagfacts.com/pets-in-cabin-by-airline/",
+   "quote": "House cats and small dogs, one pet per carrier and one carrier per passenger, up to two pets in the cabin on any flight. Porter carries no pets in the hold."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "VIPorter 會員與聯名卡",
+   "text": "VIPorter Venture 會員免費託運 1 件，Ascent 與 First 會員 2 件，三個級別持 Basic 票也可帶手提。BMO VIPorter World Elite 聯名卡持卡人與同訂位最多 8 人，各種票都有 1 件託運與 1 件手提。（第三方資料）",
+   "source": "https://www.bagfacts.com/airlines/porter-airlines/",
+   "quote": "VIPorter Venture members get the first bag free, and Ascent and First members the first two."
+  }
+ ],
+ "gaps": [
+  "官網回應驗證頁且 robots.txt 不允許此類讀取，已停止；搜尋額度也已用完，因此全部規則未能直接對官網核實。",
+  "舊資料的 Flexible、Freedom 1 件 23 公斤與第三方資料一致，已補上 Basic、Standard、Navigate、Ultimate 與歐非航線。",
+  "另一訂票平台寫 Freedom 為 2 件免費，未標日期且內容較舊，採 2026 年 11 月核對的 1 件。",
+  "歐洲與非洲航線的付費行李價格、加拿大與美國以外航線的行李費查無資料。",
+  "運動器材、樂器、嬰兒車與汽車座椅、輪椅輔具的規定查無資料。",
+  "Basic Express 是獨立票種還是加購方案不明，只寫在特殊規則。"
+ ]
+}

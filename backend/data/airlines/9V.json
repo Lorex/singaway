@@ -1,0 +1,510 @@
+{
+  "iata": "9V",
+  "name": "Avior 航空",
+  "nameEn": "Avior Airlines",
+  "country": "VE",
+  "website": "https://aviorair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://aviorair.com/politicasdeequipaje",
+    "https://aviorair.com/tarifas",
+    "https://aviorair.com/equipajefacturado",
+    "https://aviorair.com/equipajedemano",
+    "https://aviorair.com/excesodeequipaje",
+    "https://aviorair.com/adicionales",
+    "https://aviorair.com/comunicados/actualizacion-politicas-de-equipaje-vuelos-internacionales",
+    "https://aviorair.com/articulosprohibidos",
+    "https://aviorair.com/mascotas",
+    "https://aviorair.com/serviciosespeciales",
+    "https://aviorair.com/viajandoconmenores",
+    "https://aviorair.com/tarifas/tarifa-flex",
+    "https://aviorair.com/vuelos-a-miami",
+    "https://aviorair.com/avior-plus"
+  ],
+  "notes": "額度依票種訂定。國內線公開販售 Medium、Ultra、Business；國際線另有 Light（不含託運）與 Flex（含 1 件 23 公斤）。官網 2026 年 9 月 2 日更新國際線政策。巴塞隆納（委內瑞拉）－邁阿密自 2026 年 11 月 20 日開航，由 Eastern Air Express 執飛，官網公布的來回票價含 23 公斤託運與 8 公斤手提。Flex 專頁的促銷搭乘期到 2026 年 11 月 30 日，但票種總表與新公告仍列出該票種。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Medium",
+        "Ultra"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Medium",
+        "Flex",
+        "Ultra"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Medium"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://aviorair.com/tarifas",
+      "quote": "Medium｜Equipaje: 1 pieza, 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultra"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://aviorair.com/politicasdeequipaje",
+      "quote": "Ultra｜1 pieza de 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://aviorair.com/politicasdeequipaje",
+      "quote": "Business｜2 piezas de 32 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://aviorair.com/politicasdeequipaje",
+      "quote": "Vuelos internacionales｜Light｜No permitida"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Medium",
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://aviorair.com/tarifas",
+      "quote": "Medium / Flex｜Equipaje: 1 pieza, 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultra"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://aviorair.com/politicasdeequipaje",
+      "quote": "Ultra｜1 pieza de 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://aviorair.com/politicasdeequipaje",
+      "quote": "Business｜2 piezas de 32 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "notes": "手提與個人物品合計不超過 8 公斤，個人物品放座位底下。",
+      "source": "https://aviorair.com/equipajedemano",
+      "quote": "1 pieza｜8 kg / 17 Lbs｜55cm Alto, 40cm Ancho, 20cm Profundidad"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "totalKg": 8,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "notes": "旅客指南規定手提與個人物品合計不超過 8 公斤。",
+      "source": "https://aviorair.com/comunicados/actualizacion-politicas-de-equipaje-vuelos-internacionales",
+      "quote": "Equipaje de mano: 1 pieza de hasta 8 kg (55 x 35 x 25 cm) más un artículo personal."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "notes": "手提與個人物品合計不超過 8 公斤，個人物品放座位底下。",
+      "source": "https://aviorair.com/equipajedemano",
+      "quote": "1 pieza｜8 kg / 17 Lbs｜55cm Alto, 40cm Ancho, 20cm Profundidad"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "totalKg": 8,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "notes": "旅客指南規定手提與個人物品合計不超過 8 公斤。",
+      "source": "https://aviorair.com/comunicados/actualizacion-politicas-de-equipaje-vuelos-internacionales",
+      "quote": "Equipaje de mano: 1 pieza de hasta 8 kg (55 x 35 x 25 cm) más un artículo personal."
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "title": "國內線超重費",
+      "text": "國內線超重每公斤收單程基本票價的 1%，單件最重 32 公斤。單件超過 33 公斤、45 公斤以內改按貨運收費。",
+      "scope": "domestic",
+      "kg": 32,
+      "fee": "每公斤單程基本票價 1%",
+      "source": "https://aviorair.com/excesodeequipaje",
+      "quote": "se cobrará el 1% de la tarifa base adquirida del tramo a volar (One Way - OW), por Kg en exceso. Peso máximo permitido. 32 Kg."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線超重費",
+      "text": "超重費依出發地計：委內瑞拉為每公斤單程基本票價 2%，哥倫比亞每公斤 8 美元，庫拉索每公斤 6 美元，邁阿密每公斤 10 美元。單件最重 32 公斤。",
+      "scope": "international",
+      "kg": 32,
+      "fee": "每公斤 6–10 USD；委內瑞拉出發為票價 2%",
+      "source": "https://aviorair.com/excesodeequipaje",
+      "quote": "Desde Colombia｜8 USD por Kg en exceso；Desde Curazao｜6 USD por Kg en exceso；Desde Miami｜10 USD por Kg en exceso"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "託運行李三邊合計不得超過 158 公分，超過要付超限費。",
+      "maxLinearCm": 158,
+      "source": "https://aviorair.com/politicasdeequipaje",
+      "quote": "(Alto+largo+ancho) no puede ser mayor a 158 cm / 62” lineales."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "BOG"
+      ],
+      "title": "波哥大航線加購行李",
+      "text": "每件最重 23 公斤：第 1 件 80 美元，第 2 件 100 美元，第 3 件起每件 120 美元。能否同機運送視載重而定。",
+      "scope": "international",
+      "kg": 23,
+      "fee": "80／100／120 USD",
+      "source": "https://aviorair.com/excesodeequipaje",
+      "quote": "80 USD — 1era pieza adicional de máximo 23kg；100 USD — 2da pieza adicional de máximo 23kg；120 USD — 3ra y otras piezas adicionales."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "CW"
+      ],
+      "title": "庫拉索航線加購行李",
+      "text": "每件最重 23 公斤：第 1 件 40 美元，第 2 件起每件 60 美元。能否同機運送視載重而定。",
+      "scope": "international",
+      "kg": 23,
+      "fee": "40／60 USD",
+      "source": "https://aviorair.com/excesodeequipaje",
+      "quote": "40 USD — 1era pieza adicional de máximo 23kg；60 USD — 2da y otras piezas adicionales de hasta máximo 23 kg"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫、自行車與衝浪板",
+      "text": "23 公斤、三邊合計 320 公分以內，美國航線每件 150 美元，哥倫比亞與庫拉索 100 美元；衝浪板按片計費。23 至 32 公斤另加超重費。國內線按貨運處理。",
+      "scope": "international",
+      "maxLinearCm": 320,
+      "fee": "100 USD；美國航線 150 USD",
+      "source": "https://aviorair.com/adicionales",
+      "quote": "corresponde aplicar una tarifa de USD 150.00 en vuelos desde o hacia EE.UU. y USD 100.00 en Colombia y Curazao."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "風帆衝浪與潛水裝備",
+      "text": "風帆衝浪前兩件合計 23 公斤以內：美國航線 200 美元，哥倫比亞與庫拉索 150 美元。無氣瓶潛水裝備 10 公斤以內：分別為 90 與 40 美元。",
+      "scope": "international",
+      "fee": "40–200 USD",
+      "source": "https://aviorair.com/adicionales",
+      "quote": "aplicará un costo de USD 200.00 en vuelos desde o hacia EE.UU. y USD 150.00 en Colombia y Curazao."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "可當個人物品的小型樂器免費帶上機。軟套吉他進客艙 20 美元。其他 8 公斤以內樂器託運：美國航線 50 美元，哥倫比亞與庫拉索 40 美元；硬盒吉他託運分別為 100 與 50 美元。大提琴進客艙須付費占用鄰座。",
+      "scope": "all",
+      "fee": "20–100 USD；大提琴客艙座位 90–250 USD",
+      "source": "https://aviorair.com/adicionales",
+      "quote": "Guitarra en forro blando … Podrá ser transportada en la cabina del avión. Costo USD 20,00. Aplica en vuelos nacionales e internacionales."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電視機",
+      "text": "國際線可託運電視機。哥倫比亞與庫拉索：29 吋以內 100 美元、32 吋 150 美元、37 吋 200 美元、42 吋 250 美元。美國航線：29 吋以內 200 美元，32 至 42 吋 300 美元。",
+      "scope": "international",
+      "fee": "100–300 USD",
+      "source": "https://aviorair.com/adicionales",
+      "quote": "Caja de TV o similar hasta 29' USD 100,00 USD 200,00"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源與備用鋰電池只能手提，並須防止短路。100 Wh 以內免申請；超過 100 至 160 Wh 須事先獲航空公司核准，最多 2 顆；超過 160 Wh 不得攜帶。",
+      "source": "https://aviorair.com/articulosprohibidos",
+      "quote": "Hasta 100 Wh: permitidas en equipaje de mano sin aprobación previa de la aerolínea."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "帶嬰兒旅客的行李",
+      "text": "每名嬰兒可帶 1 台推車與 1 個尿布包。推車與安全座椅不計入手提或個人物品件數。",
+      "source": "https://aviorair.com/viajandoconmenores",
+      "quote": "Al viajar con infantes sólo será permitido un coche y bolso para pañales/pañalera por niño."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "輪椅、助行器與其他輔具免費運送。波音 737-400 貨艙門寬 122、高 89 公分，摺疊後仍超過就無法載運。帶電池的輔具請在 48 小時前聯絡航空公司。",
+      "source": "https://aviorair.com/serviciosespeciales",
+      "quote": "Avior Airlines transporta sin costo adicional sillas de ruedas, ayudas de movilidad y otros dispositivos de asistencia"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "酒類",
+      "text": "國內線每人可手提 3 瓶裝一組，國際線只限免稅店購買的一組 3 瓶。託運最多 5 瓶，第 6 瓶起按貨運。每瓶 0.75 公升，酒精濃度超過 23 度、不超過 70 度。",
+      "source": "https://aviorair.com/articulosprohibidos",
+      "quote": "En equipaje facturado: Serán permitidas hasta cinco (5) unidades bien protegidas."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Avior Plus Gold 會員",
+      "text": "Avior Plus 會員 Gold 級享有免費加額行李，官網未寫明件數與重量。",
+      "source": "https://aviorair.com/avior-plus",
+      "quote": "Gold｜Equipaje adicional sin costo"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "犬貓連籠 6 公斤以內可進客艙，國內 25 美元、國際 55 美元。貨艙連籠最重 30 公斤，國內 70 或 120 美元、國際 150 或 250 美元。鬥牛犬、巴哥、獒犬、拳師犬等品種不收，庫拉索限制中南美洲犬貓入境。",
+      "fee": "國內 25–120 USD；國際 55–250 USD",
+      "source": "https://aviorair.com/mascotas",
+      "quote": "En Cabina hasta los 6 kg｜USD 25｜USD 55"
+    }
+  ],
+  "gaps": [
+    "手提尺寸矛盾：旅客指南圖示為 55×40×20 公分，2026 年 9 月 2 日國際線公告為 55×35×25 公分；國內線採前者，國際線採後者。",
+    "哥倫比亞運送條款仍載 2020 年版額度（Ultra 1 件 30 公斤、Business 2 件 23 或 1 件 30 公斤），與現行票種表不同，採現行票種表。",
+    "官網頁面資料含一個未公開的 Plus 票種（標為隱藏），未收錄。",
+    "Flex 專頁稱國內外都賣，但國內票種表沒有 Flex；促銷購票期已在 2026 年 6 月 15 日結束。",
+    "官網收費總表各項仍寫「待公布」，費用採旅客指南與加值服務頁。",
+    "官網未公布邁阿密與麥德林航線的加件費。",
+    "官網查不到嬰兒本身的託運額度。",
+    "運動器材與樂器收費在同一頁有兩套：依品項計價，以及總表的 20 公斤、158 公分以內 100 美元與 32 公斤、200 公分以內 150 美元（哥倫比亞、庫拉索）；採品項計價。",
+    "禁運品頁對 100 Wh 以內鋰電池前後不一：一段寫手提只能帶 1 顆，行動電源段落未列數量。"
+  ]
+}

@@ -1,0 +1,1061 @@
+{
+ "iata": "AY",
+ "name": "芬蘭航空",
+ "nameEn": "Finnair",
+ "country": "FI",
+ "website": "https://www.finnair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+  "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage/",
+  "https://www.finnair.com/fi-en/finnair-ticket-types",
+  "https://www.finnair.com/en/baggage-on-finnair-flights/extra-baggage-fees",
+  "https://www.finnair.com/en/baggage-on-finnair-flights/special-baggage",
+  "https://www.finnair.com/en/baggage-on-finnair-flights/travelling-with-restricted-items",
+  "https://www.finnair.com/en/bluewings/travel-experience/how-to-pack-your-electronic-devices-for-your-flight-4137574"
+ ],
+ "notes": "額度依票種與航線分四組：日本往返歐洲、北美（美加墨）往返歐洲、亞洲中東與其他洲際線、其他航線（芬蘭國內與歐洲）。Light、Superlight 和 Business Light 都不含免費託運。Saver 只在日歐線（限日本出發開立的機票）與部分北美線販售，額度同 Classic。歐洲線沒有豪華經濟艙。Superlight 只在歐洲與國內線販售，並非每條航線都有。費用為 2026 年 6 月 8 日更新的單程價，隨購買時間變動。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Superlight",
+    "Light",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Saver",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Saver",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Saver",
+    "Classic",
+    "Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys to/from Asia and the Middle East** (Includes also other intercontinental flights): Economy Light 0 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys to/from Asia and the Middle East** (Includes also other intercontinental flights): Economy Flex / Classic 1 PC (23kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between Japan* and Europe: Economy Light 0 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic",
+    "Flex",
+    "Economy Flex",
+    "Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between Japan* and Europe: Economy Flex / Classic 2 PC (23kg each)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Superlight",
+    "Economy Superlight",
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Flights to/from all other destinations: Economy Light 0 PC; Economy Superlight 0 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Flights to/from all other destinations: Economy Flex / Classic 1 PC (23kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Business Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Flights to/from all other destinations: Business Light 0 PC"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic",
+    "Business Classic",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Flights to/from all other destinations: Business Flex / Classic 1 PC (23kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Superlight",
+    "Economy Superlight",
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "FI"
+   ],
+   "to": [
+    "FI"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Flights to/from all other destinations: Economy Light 0 PC; Economy Superlight 0 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "FI"
+   ],
+   "to": [
+    "FI"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Flights to/from all other destinations: Economy Flex / Classic 1 PC (23kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Business Light"
+   ],
+   "from": [
+    "FI"
+   ],
+   "to": [
+    "FI"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Flights to/from all other destinations: Business Light 0 PC"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic",
+    "Business Classic",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "FI"
+   ],
+   "to": [
+    "FI"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Flights to/from all other destinations: Business Flex / Classic 1 PC (23kg)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@MIDDLE_EAST",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS",
+    "@SUB_SAHARAN_AFRICA",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys to/from Asia and the Middle East** (Includes also other intercontinental flights): Premium Economy Light 0 PC"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Classic",
+    "Premium Economy Classic",
+    "Flex",
+    "Premium Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@MIDDLE_EAST",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS",
+    "@SUB_SAHARAN_AFRICA",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys to/from Asia and the Middle East** (Includes also other intercontinental flights): Premium Economy Flex / Classic 1 PC (23kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Business Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@MIDDLE_EAST",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS",
+    "@SUB_SAHARAN_AFRICA",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys to/from Asia and the Middle East** (Includes also other intercontinental flights): Business Light 0 PC"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic",
+    "Business Classic",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@MIDDLE_EAST",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS",
+    "@SUB_SAHARAN_AFRICA",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys to/from Asia and the Middle East** (Includes also other intercontinental flights): Business Flex / Classic 2 PC (32kg each)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Economy Light"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between North America*** and Europe: Premium Economy Light 0 PC"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Classic",
+    "Premium Economy Classic",
+    "Flex",
+    "Premium Economy Flex",
+    "Saver",
+    "Premium Economy Saver"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between North America*** and Europe: Premium Economy Flex / Classic 2 PC (23kg each)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Business Light"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between North America*** and Europe: Business Light 0 PC"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic",
+    "Business Classic",
+    "Flex",
+    "Business Flex",
+    "Saver",
+    "Business Saver"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between North America*** and Europe: Business Flex / Classic 2 PC (32kg each)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Economy Light"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between Japan* and Europe: Premium Economy Light 0 PC"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Classic",
+    "Premium Economy Classic",
+    "Flex",
+    "Premium Economy Flex",
+    "Saver",
+    "Premium Economy Saver"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between Japan* and Europe: Premium Economy Flex / Classic 2 PC (23kg each)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Business Light"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between Japan* and Europe: Business Light 0 PC"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic",
+    "Business Classic",
+    "Flex",
+    "Business Flex",
+    "Saver",
+    "Business Saver"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 32,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between Japan* and Europe: Business Flex / Classic 3 PC (32kg each)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between North America*** and Europe: Economy Light 0 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic",
+    "Flex",
+    "Economy Flex",
+    "Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    45
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Journeys between North America*** and Europe: Economy Flex / Classic 1 PC (23kg)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Superlight",
+    "Economy Superlight"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage/",
+   "quote": "You can purchase an extra carry-on bag only when your ticket type is Economy Superlight."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light",
+    "Classic",
+    "Economy Classic",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 8,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.finnair.com/fi-en/finnair-ticket-types",
+   "quote": "1 small bag and 1 carry-on (55 x 40 x 23 cm), Total 8 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 8,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage/",
+   "quote": "maximum combined weight with a small bag 8/12 kg (17.6/26.5 lb.)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 12,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage/",
+   "quote": "maximum combined weight with a small bag 8/12 kg (17.6/26.5 lb.)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒託運額度",
+   "text": "0 至 2 歲嬰兒可託運 1 件 23 公斤行李，但同行票種為 Light 或 Superlight 時不含。嬰兒車和汽車安全座椅一律免費託運，不占額度。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "In addition to the ticketed allowance, baby stroller and car seat may always be taken free of charge."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "不占位嬰兒沒有手提額度",
+   "text": "不占位的嬰兒沒有自己的手提行李額度，但可以帶旅途所需的嬰兒奶和食品。",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage/",
+   "quote": "Infants without a reserved seat do not have their own carry-on baggage allowance."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "兒童託運額度",
+   "text": "兒童的託運行李額度與同票種的成人相同。",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Children: same as adult"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購託運行李",
+   "text": "Light 與 Superlight 加購第一件：歐洲線預付 €27–55、機場 €65–70；北美線預付 €75、機場 €90；亞洲與中東線預付 €75–100、機場 €120；日歐線預付 €80–100、機場 €120。第二件歐洲線預付 €45–70，亞洲與中東線 €95–125，北美線 €90。",
+   "fee": "單程第一件：歐洲 €27–70，北美 €75–90，亞洲與中東 €75–120，日歐 €80–120",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/extra-baggage-fees",
+   "quote": "Prices were updated on 8 June 2026"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重行李（23–32 公斤）",
+   "text": "每件超過 23 公斤、最多 32 公斤，要付超重費。長程商務艙票價已含每件 32 公斤，不另收費。超出件數時，超重費會加在超件費之上。",
+   "kg": 32,
+   "fee": "機場單程：芬蘭與歐洲 €65；亞洲、北美、中東 €85；澳紐斐濟 €100",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/extra-baggage-fees",
+   "quote": "Heavy or oversized bags at the airport: €65 (Finland/Europe), €85/$95 (Asia/North America/Middle East), €100 (Australia/NZ/Fiji)"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "尺寸上限與超大行李",
+   "text": "標準託運行李上限為 90 × 75 × 45 公分，超過要付超大費。單件最大可收 190 × 75 × 65 公分。同時超重又超大，兩項費用都要付。",
+   "fee": "機場單程：芬蘭與歐洲 €65；亞洲、北美、中東 €85；澳紐斐濟 €100",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Maximum permitted size for any bag: 190 x 75 x 65 cm"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "滑雪與高爾夫球具",
+   "text": "滑雪與高爾夫球具不含在一般額度內，要另外加購，費用同加購託運行李。超過 23 公斤另付超重費。滑雪板超過 220 公分（ATR 機型為 200 公分）算超大行李，須事先核准；球袋上限 190 公分。",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/special-baggage",
+   "quote": "Skiing equipment is considered special baggage that must be purchased separately."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "自行車",
+   "text": "自行車要裝在專用保護箱並另外付費，重量以 23 公斤為限，23 至 32 公斤另付超重費。電動自行車要先拆下電池。ATR 與 E90 機型對箱子尺寸另有限制。",
+   "kg": 23,
+   "fee": "單程：歐洲 €73–77；亞洲、北美、中東 €100–110；澳紐斐濟 €130–140",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/special-baggage",
+   "quote": "A bicycle must be packed in a protective case meant for transportation of bicycles"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "衝浪板、風帆板與獨木舟",
+   "text": "210 公分、23 公斤以內的衝浪板，按加購託運行李計價。超過 210 × 60 × 40 公分的衝浪板，以及風帆板、獨木舟，另收大型器材費。",
+   "fee": "大型器材單程：歐洲 €150；亞洲、北美、中東 €300；歐洲往返澳紐斐濟 €350",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/special-baggage",
+   "quote": "Surfboards with a maximum length of 210cm (83in) and a maximum weight of 23kg (50lb)"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "樂器裝在硬盒內，三邊合計不超過 125 公分，可以算作一件手提帶上機，另可帶一個小包。更大的樂器可加購座位，或依一般託運規定託運，超重超大要付費。",
+   "maxLinearCm": 125,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/special-baggage",
+   "quote": "dimensions no bigger than 125cm/49in (width + length + height)"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，每個不超過 100 Wh，只能放手提，不能託運。機上不能使用，也不能插機上電源充電，並要放在前方座椅下或椅袋，不可放上方置物櫃。",
+   "source": "https://www.finnair.com/en/bluewings/travel-experience/how-to-pack-your-electronic-devices-for-your-flight-4137574",
+   "quote": "From 24 June 2026, you can carry up to two power banks in your carry-on baggage"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "100–160 Wh 電池與智慧行李箱",
+   "text": "100 至 160 Wh 的鋰電池要事先取得芬蘭航空核准，超過 160 Wh 一律禁止攜帶。智慧行李箱託運前要拆下鋰電池，拆不下來就不能託運。",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/travelling-with-restricted-items",
+   "quote": "Prior approval from Finnair is required."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輔具",
+   "text": "呼吸器、製氧機、手杖或拐杖等輔具可以額外帶上機，不占手提額度。",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage/",
+   "quote": "You may bring necessary assistive devices or mobility aids … into the cabin with you in addition to the carry-on baggage allowance included in your ticket."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "會員加額",
+   "text": "Finnair Plus 金卡、白金與 Platinum Lumo 會員搭芬蘭航空自營且自售的航班，多 1 件 23 公斤託運。白金以上另可帶一套高爾夫、滑雪或潛水裝備。銀卡加購 23 公斤行李享半價。銀卡以上買歐洲線 Superlight 可免費帶一件手提。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+   "quote": "Gold, Platinum, and Platinum Lumo members get one extra checked bag (up to 23 kg)"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "登機門手提超件費",
+   "text": "手提超出額度或尺寸而在登機門改託運，會依目的地收費。只有 Superlight 票種可以加購手提行李。",
+   "fee": "€60–140（費用表頁面標示 €65–140）",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage/",
+   "quote": "you will be charged a €60–€140 fee depending on your destination to place this bag in the aircraft hold."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "寵物可進客艙或貨艙，須另外付費。客艙寵物連籠最重 8 公斤。進貨艙時寵物連籠超過 50 至 75 公斤的上限，要改走貨運。",
+   "fee": "客艙單程：芬蘭、北歐與波海 €60–65；歐洲 €70–80；長程 €140–170。貨艙：€140／€160／€650",
+   "source": "https://www.finnair.com/en/baggage-on-finnair-flights/extra-baggage-fees",
+   "quote": "In cabin (max 8 kg including carrier): €60–65; €70–80; €140–170"
+  }
+ ],
+ "gaps": [
+  "官網頁面經 WebFetch 讀取，部分引文是表格欄位組合或整理後的文字，並非逐字原文。",
+  "Saver 票種只出現在費用表（北美與日歐線），額度表和票種頁都沒有列。費用表顯示內含件數與 Classic 相同，據此列入。Saver 的手提額度官網未寫。歐洲其他國家往返北美只有 Business Saver。",
+  "官網寫亞洲與中東組「也包含其他洲際航線」，但沒有列明北非與高加索屬於洲際線還是其他航線，這些地區的商務與豪經額度留空。經濟艙兩種歸類額度相同。",
+  "登機門手提費在手提頁寫 €60–140，費用頁寫 €65–140。",
+  "未查到學生、移工加額。"
+ ]
+}

@@ -1,0 +1,367 @@
+{
+  "iata": "CY",
+  "name": "賽普勒斯航空",
+  "nameEn": "Cyprus Airways",
+  "country": "CY",
+  "website": "https://www.cyprusairways.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.cyprusairways.com/en/baggage",
+    "https://www.cyprusairways.com/en/fare-types",
+    "https://www.cyprusairways.com/en/additional-services",
+    "https://www.cyprusairways.com/en/faq",
+    "https://www.cyprusairways.com/en/terms-and-conditions",
+    "https://www.cyprusairways.com/en/travelling-with-pets",
+    "https://en.wikipedia.org/wiki/Cyprus_Airways",
+    "https://www.cyprusairways.com/en/business-class-upgrade",
+    "https://www.cyprusairways.com/en/codeshare"
+  ],
+  "notes": "2016 年成立的 Charlie Airlines 以 Cyprus Airways 品牌營運，與 2015 年停業的舊公司不同。額度依票種計算，官網未按航線區分。掛 CY 班號但由他航執飛的共掛航班，適用執飛航空的行李規則。附加服務價格以 2 小時為界分短程與長程。並非每班都有商務艙。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Basic",
+        "Economy Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Basic",
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.cyprusairways.com/en/baggage",
+      "quote": "Economy Basic | — Available to buy"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.cyprusairways.com/en/fare-types",
+      "quote": "1 checked bag (23kg, 203cm total dimensions)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://www.cyprusairways.com/en/fare-types",
+      "quote": "2 checked bags (32kg each, 203cm total dimensions)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        35,
+        20,
+        20
+      ],
+      "source": "https://www.cyprusairways.com/en/baggage",
+      "quote": "Economy Basic | 1 × 10 kg Included | Economy Flex | 1 × 10 kg Included"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        35,
+        20,
+        20
+      ],
+      "source": "https://www.cyprusairways.com/en/baggage",
+      "quote": "Business Flex | 1 × 15 kg Included"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李額度",
+      "text": "行李頁寫明 2 歲以下嬰兒與成人共用行李額度。票種頁則另列不占位嬰兒可帶 1 件 5 公斤個人物品，並可託運 1 件行李：Economy Flex 10 公斤、Business Flex 15 公斤。兩頁說法不同，出發前請先確認。占位嬰兒的額度與所購票種相同。",
+      "source": "https://www.cyprusairways.com/en/fare-types",
+      "quote": "Economy Flex: 1 personal item (5kg) + 1 stroller (free) + 1 checked bag (10kg)"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與汽車座椅",
+      "text": "2 歲以下嬰兒可免費攜帶 1 台折疊式嬰兒車及 1 張汽車安全座椅，不計入行李額度。請於起飛 48 小時前提供嬰兒車尺寸與重量。",
+      "source": "https://www.cyprusairways.com/en/faq",
+      "quote": "In addition to your baggage allowance, you can bring free of charge: 1 collapsible stroller or pushchair, 1 car seat"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "加購 1 件 23 公斤以內、三邊合計 203 公分以內的行李，依航程長短與購買時間計價，愈接近起飛愈貴。航程 2 小時以內為短程，超過為長程。",
+      "fee": "每件每航段：短程 €23 起、長程 €40 起；起飛前 3 小時內短程 €60 起、長程 €75 起",
+      "source": "https://www.cyprusairways.com/en/additional-services",
+      "quote": "Extra bag up to 23 kg (≤ 203 cm)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "登機口隨身行李超規",
+      "text": "在登機口發現隨身行李過大或過重時，須改為託運並收費。",
+      "fee": "€50",
+      "source": "https://www.cyprusairways.com/en/faq",
+      "quote": "If discovered at the gate, it will need to travel in the hold for a €50 fee."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李",
+      "text": "單件超過 23 公斤、未達 32 公斤上限者須付超重費。單件最重 32 公斤，輪椅等輔具除外。",
+      "kg": 32,
+      "fee": "起飛前 48 至 3 小時：短程 €25 起、長程 €45；3 小時內：短程 €65、長程 €85",
+      "source": "https://www.cyprusairways.com/en/additional-services",
+      "quote": "Overweight bag (> 23 kg up to 32 kg)"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊合計超過 203 公分的行李須付超大費，每件每航段計算。",
+      "fee": "起飛前 48 至 3 小時：短程 €25、長程 €45；3 小時內：短程 €65、長程 €85",
+      "source": "https://www.cyprusairways.com/en/additional-services",
+      "quote": "Oversize bag (> 203 cm)"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "高爾夫球具、自行車、滑雪與滑雪板等器材須付費託運，每件最重 32 公斤，並妥善裝入保護袋或箱。任一邊超過 170 公分須透過客服中心預訂，超過 200 公分另加處理費。只適用於賽普勒斯航空執飛的航班。",
+      "kg": 32,
+      "fee": "每件每航段 €50 至 €100，依目的地而定；超過 200 公分另加 €75",
+      "source": "https://www.cyprusairways.com/en/additional-services",
+      "quote": "Items over 200 cm carry an additional €75 handling charge on top of the fee below."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "小型樂器可代替 10 公斤隨身行李，免費帶上機。較大的樂器要帶進客艙須另購座位；託運須裝硬殼箱，最重 32 公斤。",
+      "fee": "託運每航段 €25 起",
+      "source": "https://www.cyprusairways.com/en/additional-services",
+      "quote": "Small instruments can replace your 10 kg cabin bag at no charge."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "行動電源只能隨身攜帶，不可託運，每人最多 2 個，每個 100 Wh 以下；100 至 160 Wh 須經核准，超過 160 Wh 禁止。全程須關機，不可用它替裝置充電，也不可替它充電，且不可放在上方行李櫃。",
+      "source": "https://www.cyprusairways.com/en/baggage",
+      "quote": "Maximum 2 per passenger - Each up to 100 Wh (100–160 Wh requires approval)"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "輪椅免費運送，不計入行李額度。電動輪椅須於起飛 48 小時前告知電池類型、重量與尺寸。",
+      "source": "https://www.cyprusairways.com/en/faq",
+      "quote": "your wheelchair travels free, in addition to your regular baggage allowance."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "貓狗可進客艙，寵物最重 8 公斤，連籠最重 10 公斤，籠子 45×35×20 公分以內，每人限 1 隻。須於起飛 24 小時前預訂，費用不含在行李額度內。短吻犬貓只能進客艙，不可進貨艙。",
+      "fee": "每航段客艙 €50 至 €150、貨艙 €100 至 €200，依目的地而定",
+      "source": "https://www.cyprusairways.com/en/additional-services",
+      "quote": "Pets in cabin (up to 10 kg incl. carrier)"
+    },
+    {
+      "category": "route",
+      "from": [
+        "LCA"
+      ],
+      "to": [
+        "DXB"
+      ],
+      "title": "拉納卡－杜拜寵物限貨運",
+      "text": "拉納卡與杜拜之間的航班，寵物不可進客艙或以行李託運，只能交由貨運部門運送。",
+      "fee": "€300",
+      "source": "https://www.cyprusairways.com/en/travelling-with-pets",
+      "quote": "No pets in cabin or hold. Animals can only be transported via Cargo on this route."
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "GB"
+      ],
+      "oneWay": true,
+      "title": "飛往英國寵物限貨運",
+      "text": "飛往英國的貓狗只能以貨運運送，不可進客艙或以行李託運。",
+      "source": "https://www.cyprusairways.com/en/travelling-with-pets",
+      "quote": "Dogs and cats travelling to the UK can only be transported as Cargo"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "須於起飛 48 小時前透過客服中心申請，並持有效許可。槍枝須退彈並鎖於硬殼箱，彈藥另外包裝，且受各國法規限制。",
+      "fee": "單程每航段 €50 起",
+      "source": "https://www.cyprusairways.com/en/additional-services",
+      "quote": "Request at least 48 hours before departure"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "共掛航班",
+      "text": "機票為賽普勒斯航空班號、但由其他航空執飛時，行李額度與費用依執飛航空的規定。",
+      "source": "https://www.cyprusairways.com/en/baggage",
+      "quote": "the operating airline's baggage rules apply — including allowance, fees, and claims handling"
+    }
+  ],
+  "gaps": [
+    "嬰兒額度官方頁面不一致：行李頁（2026 年 5 月更新）寫與成人共用額度，票種頁（2025 年 12 月更新）另列嬰兒行李。兩種說法都寫在嬰兒規則中。",
+    "短吻犬貓規定：寵物頁寫可帶進客艙、不可進貨艙；條款寫不接受託運或貨運。",
+    "官網未公布學生、會員或移工的額外行李額度。",
+    "寵物費用官方頁面不一致：客艙飛雅典、伊拉克利翁，附加服務頁寫 €50、寵物頁寫 €70；貨艙分別寫 €100 與 €150。常見問題頁另有一套依航程計算的價格。本檔採用 2026 年 5 月更新的附加服務頁。",
+    "附加服務頁列出杜拜貨艙寵物 €300，寵物頁說明該費用屬貨運，不是行李託運。"
+  ]
+}

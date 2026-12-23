@@ -1,0 +1,213 @@
+{
+  "iata": "UG",
+  "name": "突尼西亞快運航空",
+  "nameEn": "Tunisair Express",
+  "country": "TN",
+  "website": "https://www.tunisairexpress.net",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.tunisairexpress.net/bagages-en-soute/",
+    "https://www.tunisairexpress.net/bagages-a-main/",
+    "https://www.tunisairexpress.net/enregistrement-bagages/",
+    "https://www.tunisairexpress.net/assistance-specifique/",
+    "https://www.tunisairexpress.net/conseils-astuces/",
+    "https://www.tunisairexpress.net/tarif-el-amber/",
+    "https://www.tunisairexpress.net/en/check-in-luggage/",
+    "https://www.tunisairexpress.net/tarif-el-fell/",
+    "https://www.tunisairexpress.net/tarif-el-misk/"
+  ],
+  "notes": "適用突尼西亞快運自營的國內線與國際線。官網以「每人」規定額度，不分票種；票價頁（El Amber、El Fell、El Misk）只列經濟艙。官網頁面未標示更新日期，請以機票所示為準。由突尼西亞航空（TU）銷售或執飛的航班，額度可能不同。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "TN"
+      ],
+      "to": [
+        "TN"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "source": "https://www.tunisairexpress.net/bagages-en-soute/",
+      "quote": "la franchise pour les bagages en soute est de: 15 kg par personne sur les vols intérieurs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 20,
+      "source": "https://www.tunisairexpress.net/bagages-en-soute/",
+      "quote": "20 kg par personne sur les vols internationaux"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 6,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "source": "https://www.tunisairexpress.net/bagages-a-main/",
+      "quote": "Un seul bagage à main par personne est autorisé sur les vols TUNISAIR express, le poids maximum est de : 6 kg … longueur 55 cm largeur 35 cm hauteur 25 cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 32 公斤",
+      "text": "不論額度多少，每件託運行李最重不得超過 32 公斤。",
+      "kg": 32,
+      "source": "https://www.tunisairexpress.net/bagages-en-soute/",
+      "quote": "dans tous les cas, le poids maximum d’un bagage ne peut excéder 32 kg."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "託運行李超過免費額度時須另外付費，官網未公布費率。",
+      "source": "https://www.tunisairexpress.net/enregistrement-bagages/",
+      "quote": "Au-delà de la franchise définie au préalable, un supplément tarifaire sera demandé en cas de dépassement."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "同行旅客合併額度",
+      "text": "與家人或團體同行時，可合併計算大家的託運行李額度。",
+      "source": "https://www.tunisairexpress.net/conseils-astuces/",
+      "quote": "Lorsque vous voyagez avec votre famille ou en groupe, vous pouvez bénéficier de la franchise bagage cumulée."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李超規",
+      "text": "手提行李的尺寸或重量超過限制時，須改為託運，並計入託運行李額度。",
+      "source": "https://www.tunisairexpress.net/bagages-a-main/",
+      "quote": "si les bagages à main ne respectent pas les dimensions et/ou le poids susmentionné (es), ils sont alors emmenés et calculés avec les bagages allant dans la soute."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國內線與國際線轉機",
+      "text": "國際線抵達突尼西亞後轉國內線，須在第一個入境機場領取行李並通關，再到本航櫃檯重新託運。由國內線轉國際線，也要先領回行李。",
+      "source": "https://www.tunisairexpress.net/conseils-astuces/",
+      "quote": "En cas de continuation sur un vol intérieur, vous devrez réenregistrer vos bagages au comptoir TUNISAIR EXPRESS."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物須低於 8 公斤、裝在飼主自備的籠子裡，並攜帶疫苗接種手冊。寵物視為超額行李，須另外付費。",
+      "source": "https://www.tunisairexpress.net/assistance-specifique/",
+      "quote": "L’animal transporté est considéré comme un excédent de bagage et est donc soumis à un supplément."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "行動不便旅客自有的輪椅等輔具，抵達後優先卸機。需要協助的旅客應事先告知航空公司。",
+      "source": "https://www.tunisairexpress.net/assistance-specifique/",
+      "quote": "Les équipements de mobilité personnelle, tels que les chaises roulantes … bénéficient de la priorité lors du déchargement."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提液體",
+      "text": "手提行李中的液體只能裝在 100 毫升以下的瓶罐或軟管內，並放進約 20×20 公分的透明密封袋，每人限 1 袋。旅途所需的嬰兒食品，以及附處方箋或證明的液體藥品不受此限。",
+      "source": "https://www.tunisairexpress.net/bagages-a-main/",
+      "quote": "ne sont autorisés que les flacons et tubes de : 100 ml maximum"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "危險物品",
+      "text": "行李不得放入危險物品，例如瓦斯、防身噴霧、尖銳物品、爆裂物、易燃品與放射性物質。",
+      "source": "https://www.tunisairexpress.net/enregistrement-bagages/",
+      "quote": "ne transportez pas d’articles interdits dans vos bagages (gaz, bombe de défense, objets coupants, explosifs, produits inflammables, matières radioactives … )"
+    }
+  ],
+  "gaps": [
+    "官網未提商務艙額度。第三方訂票平台對是否有商務艙說法不一，故未收錄商務艙。",
+    "官網託運行李頁（法文與英文）的摘要寫手提行李 76×38 公分，手提行李專頁與報到頁寫 55×35 公分；採手提行李專頁的 55×35×25 公分。",
+    "官網未公布託運行李的三邊合計上限、超重費率、嬰兒額度與嬰兒車規定。",
+    "官網未公布運動器材、樂器、鋰電池與行動電源的規定。",
+    "官網行李頁沒有生效日期，無法確認最近更新時間；突尼西亞航空網站在核對時逾時，無法交叉比對共掛班號的額度。"
+  ]
+}

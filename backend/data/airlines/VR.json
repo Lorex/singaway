@@ -1,0 +1,439 @@
+{
+ "iata": "VR",
+ "name": "維德角航空",
+ "nameEn": "Cabo Verde Airlines",
+ "country": "CV",
+ "website": "https://caboverdeairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+  "https://www.caboverdeairlines.com/en/travel-information/passengers/fare-types.html",
+  "https://caboverdeairlines.com/en/travel-information/at-the-airport/items-prohibited.html",
+  "https://caboverdeairlines.com/en/travel-information/at-the-airport/us-flights",
+  "https://caboverdeairlines.com/en/travel-information/at-the-airport/special-assistance"
+ ],
+ "notes": "國際線依票種計件，Morabeza 為商務艙等級產品。國內線另有一組票種（Social、Promo Light、Promo、Flex、Flex Pro、Flex Plus），都含 1 件託運，隨身上限只有 6 公斤。官網未公布一般託運行李的尺寸上限。學生票與企業票的額度依所買的 Light、Plus、Flex 票種而定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Light",
+    "Economy Plus",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Social",
+    "Promo Light",
+    "Promo",
+    "Flex",
+    "Flex Pro",
+    "Flex Plus"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Morabeza Light",
+    "Morabeza Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Light",
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Economy Light: 1 handbag (08 kg) only"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Plus",
+    "Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Economy Plus: 1 checked bags (23 kg each) and 1 handbag (08 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Economy Flex: 2 checked bag (23 kg) and 1 handbag (08 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Morabeza Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Morabeza Light: 2 checked bags (23 kg each) and and 1 handbag 10kg/22lbs"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Morabeza Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Morabeza Flex: 2 checked bags (23 kg each) and 1 handbag 10kg/22lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Social",
+    "Promo Light",
+    "Promo",
+    "Flex",
+    "Flex Pro"
+   ],
+   "from": [
+    "CV"
+   ],
+   "to": [
+    "CV"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.caboverdeairlines.com/en/travel-information/passengers/fare-types.html",
+   "quote": "1 carry-on luggage (06kg) 1 checked baggage (23kg) Standard seat selection"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex Plus"
+   ],
+   "from": [
+    "CV"
+   ],
+   "to": [
+    "CV"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 30,
+   "source": "https://www.caboverdeairlines.com/en/travel-information/passengers/fare-types.html",
+   "quote": "Flex Plus 1 carry-on luggage (06kg) 1 checked luggage (30kg)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "one of the following items may be carried free of charge provided that the combined weight of the items and the weight of the carry-on bag must not exceed 8 kg",
+   "totalKg": 8,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Morabeza Light, Morabeza Flex – 1 piece of hand baggage up to 10kgs/22lbs."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CV"
+   ],
+   "to": [
+    "CV"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "source": "https://www.caboverdeairlines.com/en/travel-information/passengers/fare-types.html",
+   "quote": "1 carry-on luggage (06kg) 1 checked baggage (23kg) Standard seat selection"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "嬰兒可託運 1 件 10 公斤以內、尺寸 55×40×20 公分（合計 115 公分）以內的行李。另可攜帶折疊嬰兒車、提籃或安全座椅其中一項，於登機門收取，途中所需嬰兒食品也可帶上機。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Infant passengers are entitled to 1 checked bag weighing no more than 10 kg/22 lbs with dimensions that don’t exceed 115 cm"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "可另帶的一項隨身小物",
+   "text": "除隨身行李外，可再免費帶一項小物，例如外套、雨傘、手提包或公事包、相機、途中讀物、嬰兒食品或免稅品袋。小物與隨身行李的合計重量不得超過 8 公斤。",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "the combined weight of the items and the weight of the carry-on bag must not exceed 8 kg"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運超重與單件上限",
+   "text": "託運行李單件超過 23 公斤，按每公斤收費。單件超過 32 公斤一律不收。",
+   "fee": "每公斤 15 歐元／50 美元",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Excess baggage fees of 15 EUR / 50 USD per kg will apply to any checked bag if the weight is over 23kg/50lbs"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "隨身行李超件或超重",
+   "text": "登機門發現隨身行李超過件數或重量時，會改為託運並按公斤收費。一般航線每公斤 20 歐元，美國航線每公斤 50 美元。",
+   "fee": "每公斤 20 歐元；美國航線每公斤 50 美元",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "For extra HAND LUGGAGE, the following rates are applicable: All destinations: 20euros per Kg USA: 50usd per Kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "CV"
+   ],
+   "title": "歐洲航線加購託運行李",
+   "text": "起飛 48 小時前在官網「管理訂位」或票務通路加購，每件 85 歐元；不足 48 小時為 100 歐元。加購後不可退費。",
+   "fee": "每件 85 歐元；起飛前 48 小時內 100 歐元",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Until 48h before the flight date: 85€ (between Europe and Cabo Verde)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "CV"
+   ],
+   "title": "美國航線加購託運行李",
+   "text": "官網加購每件 100 美元，起飛前 48 小時內為 125 美元。透過客服中心、票務櫃檯或旅行社加購為 125 美元，48 小時內為 150 美元。加購後不可退費。",
+   "fee": "每件 100–150 美元，依購買時間與通路",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Less than 48h before the flight date: 100€ (between Europe and Cabo Verde) / $125 on our website (between the US and Cabo Verde)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、自行車、滑雪、潛水、衝浪、風箏衝浪等器材，須在起飛至少 24 小時前申請並取得同意。每件以 23 公斤為準，長板與風浪板等部分器材可到 32 公斤，長度不超過 250 公分。自行車須拆解包裝，把手轉平並拆下踏板。",
+   "fee": "歐洲航線 100 歐元；美國航線 120–150 歐元，依器材種類",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "Sports Equipment weight and dimension should not exceed 32Kg/70lbs and 250cm, respectively"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "須事先取得同意。放客艙要在起飛至少 72 小時前致電加購座位，上限 30 公斤，放地板為 155×42×25 公分，放座椅為 110×42×50 公分。託運上限 45 公斤、190×75×65 公分，起飛 24 小時前告知；符合免費額度的重量與尺寸時可計入額度。",
+   "fee": "託運 45 公斤以內 150 歐元／185 美元／16,600 維德角埃斯庫多",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/baggage-info",
+   "quote": "The music instrument, already packed, must not exceed 45 kg / 99 lbs"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "100 Wh 以下的備用電池與行動電源只能隨身攜帶，不可託運，機上禁止使用或充電，並須防止短路。100–160 Wh 須事先取得同意。內建鋰電池的個人電子裝置也須隨身，超過 3 件要申請。",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/items-prohibited.html",
+   "quote": "Spare or loose lithium batteries (ex: power bank) are forbidden to be used onboard, to be charged or to charge electronic devices during the flight."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱與電動載具",
+   "text": "官網禁運品頁規定，裝有鋰電池的智慧行李箱、電動自行車與懸浮滑板等電動物品，隨身與託運都不收。",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/items-prohibited.html",
+   "quote": "Smart bags, Electric bike, or any other electric item equipped with lithium batteries are forbidden on board Cabo Verde Airlines aircrafts."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自備輪椅",
+   "text": "旅客自己的輪椅可免費託運。訂位時須說明是手動或電動，並提供電池種類與規格；電池可能須拆下另行包裝。",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/special-assistance",
+   "quote": "Each passenger can transport his own wheelchairs in the hold free of charge"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "CV"
+   ],
+   "title": "歐洲航線寵物",
+   "text": "只收貓狗，須在起飛至少 3 天前預訂，且不計入免費行李額度。含籠 8 公斤以內、籠子不超過 55×40×20 公分可進客艙，超過者放貨艙。部分犬種不收。",
+   "fee": "單程客艙 150 歐元；貨艙 32 公斤以內 200 歐元，32–45 公斤 250 歐元",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/special-assistance",
+   "quote": "Pet in cabin up to 08kg / 17lbs | 150€ | Pet in hold up to 32kg / 70lbs | 200€"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國航線不收動物",
+   "text": "往返美國的航班不接受任何活體動物，客艙、貨艙、情緒支持動物都不收。服務犬的規定在官網同一頁前後不一，請先向航空公司確認。",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/us-flights",
+   "quote": "The carriage of live animals is strictly prohibited on all Cabo Verde Airlines flights to and from the United States"
+  },
+  {
+   "category": "route",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "CV"
+   ],
+   "title": "美國航線首件託運說法不一",
+   "text": "美國航線專頁寫每位旅客首件託運行李免費，但票種頁與行李頁都寫 Economy Light 不含託運。購買 Light 票種往返美國前，請以機票所載額度為準。",
+   "source": "https://caboverdeairlines.com/en/travel-information/at-the-airport/us-flights",
+   "quote": "Each passenger is entitled to check the first bag at no additional cost, respecting established weight and size limits."
+  }
+ ],
+ "gaps": [
+  "美國航線專頁寫每位旅客首件託運免費，與票種頁及行李頁的 Economy Light 不含託運矛盾。checked 依兩個列有完整票種額度的頁面填 0 件。",
+  "官網未公布一般託運行李的三邊合計上限與超大件收費。",
+  "行李頁寫 100 Wh 以下備用電池不可隨身，禁運品頁則寫可以隨身。採用專門說明且點名行動電源的禁運品頁。智慧行李箱同樣有兩種說法，採較嚴格者。",
+  "行李頁只列國際線票種的隨身上限 8 或 10 公斤，國內 6 公斤取自票種頁；國內線隨身尺寸沿用行李頁的通用尺寸。",
+  "歐洲、美國以外航線（例如巴西、西非）的加購價未公布。Morabeza 旅客另帶小物時，合計限重是否仍為 8 公斤，官網沒有說明。",
+  "託運行李頁的超重費為每公斤 15 歐元且稱適用隨身行李，登機門超額隨身行李則寫每公斤 20 歐元，兩處不一致。",
+  "運動器材費率表只列歐洲、美國與維德角之間的航線，國內線與其他航線未列。"
+ ]
+}

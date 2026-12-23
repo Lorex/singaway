@@ -1,0 +1,291 @@
+{
+ "iata": "JY",
+ "name": "泛加勒比航空",
+ "nameEn": "interCaribbean Airways",
+ "country": "TC",
+ "website": "https://www.intercaribbean.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.intercaribbean.com/travel-information/baggage-essentials.html",
+  "https://www.intercaribbean.com/travel-information/baggage-essentials/baggage-allowances.html",
+  "https://www.intercaribbean.com/travel-information/baggage-essentials/carry-on-bag.html",
+  "https://www.intercaribbean.com/travel-information/baggage-essentials/sports-equipment.html",
+  "https://www.intercaribbean.com/optional-fees-services.html",
+  "https://www.intercaribbean.com/media/intercaribbean-news/holiday-baggage-embargo-2026.html",
+  "https://www.intercaribbean.com/travel-information/pet-travel.html",
+  "https://www.intercaribbean.com/travel-information/assistance-needs.html",
+  "https://www.intercaribbean.com/faq.html",
+  "https://www.intercaribbean.com/contract-of-carriage.html",
+  "https://www.intercaribbean.com/travel-information/dangerous-goods.html",
+  "https://www.intercaribbean.com/fares.html",
+  "https://www.intercaribbean.com/travel-information/travel-with-children.html"
+ ],
+ "notes": "總部在土克凱可群島的區域航空，只有經濟艙。票種為 Flex、Best、Saver，每種都含 1 件 23 公斤託運，國內與國際線相同。使用小型區域客機與螺旋槳機，第 2 件起視艙位收運。每年 12 月 15 日至隔年 1 月 15 日實施行李限制，查詢當日正在限制期內。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.intercaribbean.com/travel-information/baggage-essentials.html",
+   "quote": "interCaribbean Airways offers one free checked bag (up to 50 lb) with every fare class – no matter which ticket you purchase."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 4.5,
+   "maxCm": [
+    41,
+    30,
+    23
+   ],
+   "source": "https://www.intercaribbean.com/travel-information/baggage-essentials/carry-on-bag.html",
+   "quote": "does not exceed a maximum size of 9 inches x 12 inches by 16 inches, and does not weight more than a total of 10 pounds"
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "年末年初行李限制期",
+   "text": "2026/12/15 至 2027/1/15，只保證收運 1 件託運行李。第 1 件 23–32 公斤可付超重費收運，但不能再託運第 2 件；第 2 件限 23 公斤，看當班艙位。紙箱、塑膠收納箱、超過 158 公分的行李與第 3 件以上不收。",
+   "effectiveFrom": "2026-12-15",
+   "source": "https://www.intercaribbean.com/media/intercaribbean-news/holiday-baggage-embargo-2026.html",
+   "quote": "Each customer is guaranteed acceptance of one checked bag... weighs no more than 50 pounds (23kg)."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "限制期間的手提行李",
+   "text": "2026/12/15 至 2027/1/15，每人只能帶 1 件個人物品或 1 件手提行李，二擇一，上限 10 磅（4.5 公斤）、9×12×16 吋。",
+   "effectiveFrom": "2026-12-15",
+   "source": "https://www.intercaribbean.com/media/intercaribbean-news/holiday-baggage-embargo-2026.html",
+   "quote": "Customers may bring one personal item or one carry-on bag, weighing no more than 10 pounds"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超件費",
+   "text": "國際線第 2 件線上預購 50 美元，機場或電話購買 65 美元；第 3 至 5 件每件 100 美元，皆為單程，另加當地稅。每件限 23 公斤，視艙位收運，不保證同班抵達。",
+   "scope": "international",
+   "fee": "第 2 件 USD 50–65；第 3–5 件各 USD 100",
+   "source": "https://www.intercaribbean.com/travel-information/baggage-essentials/baggage-allowances.html",
+   "quote": "INTERNATIONAL 2nd Bag... $65.00 | $50.00 | $65.00; INTERNATIONAL 3rd-5th Bag $100.00"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內線第 2 件費用",
+   "text": "國內線第 2 件託運每件 25 美元，限 23 公斤，視艙位收運。",
+   "scope": "domestic",
+   "fee": "USD 25",
+   "source": "https://www.intercaribbean.com/travel-information/baggage-essentials/baggage-allowances.html",
+   "quote": "DOMESTIC 2nd Bag (max single bag weight 50 lbs.) $25.00"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "超過 23 公斤、32 公斤以內的行李，國際線每件加收 50 美元，土克凱可群島國內線 25 美元、牙買加國內線 20 美元。任何超過 32 公斤（70 磅）的行李都不收。",
+   "fee": "國際線 USD 50；國內線 USD 20–25",
+   "source": "https://www.intercaribbean.com/travel-information/baggage-essentials/baggage-allowances.html",
+   "quote": "NO BAG over 70 lbs. will be accepted for carriage."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "三邊總和超過 158 公分的行李加收 50 美元，超過 203 公分加收 100 美元，在機場支付，且不保證同班運送。年末年初限制期間不收超大行李。",
+   "fee": "USD 50／100",
+   "source": "https://www.intercaribbean.com/travel-information/baggage-essentials/baggage-allowances.html",
+   "quote": "OVERSIZE BAGS MORE THAN 62 linear inches (158 cm) $50.00; MORE THAN 80 linear inches (203 cm) $100.00"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材費用",
+   "text": "腳踏車須拆裝並裝保護箱，75 美元；衝浪板或風箏板 100 美元；高爾夫球袋 100 美元，超過 23 公斤另收超重費；釣竿（硬盒，含釣具箱）50 美元；空氣瓶須證明已清空，75 美元。視艙位收運。",
+   "fee": "USD 50–100",
+   "source": "https://www.intercaribbean.com/optional-fees-services.html",
+   "quote": "Bicycles $75.00; Scuba Tank $75.00; Surf or Kite Board $100.00; Golf Bag $100.00; Fishing Rod $50.00"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童額度",
+   "text": "購買兒童票的旅客，託運額度與成人相同。",
+   "source": "https://www.intercaribbean.com/travel-information/baggage-essentials/baggage-allowances.html",
+   "quote": "A child fare receives the same baggage allowance as the Adult Fare."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機上使用汽車安全座椅",
+   "text": "不占位嬰兒須滿 14 天、未滿 2 歲。若要在機上使用經核准的汽車安全座椅，須另購兒童票占位，該票含 1 件 23 公斤託運。",
+   "source": "https://www.intercaribbean.com/travel-information/travel-with-children.html",
+   "quote": "Parent who wish to travel using an approved car seat occupying a seat, will be required to purchase a Child Fare"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具",
+   "text": "每位旅客可免費攜帶 1 件輪椅等行動輔具，不計入託運額度。訂位時請告知尺寸與重量；電動輪椅需事先聯絡航空公司。",
+   "source": "https://www.intercaribbean.com/travel-information/assistance-needs.html",
+   "quote": "One mobility aid (for example, a wheelchair) will be carried free of charge in addition to the applicable checked baggage allowance."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "藥品、盥洗用品與酒類",
+   "text": "藥品、盥洗用品與酒類可隨身或託運，上限 2 公升或 2 公斤。",
+   "source": "https://www.intercaribbean.com/travel-information/dangerous-goods.html",
+   "quote": "Medicines and toiletries in limited quantities and alcoholic beverages may be carried in checked or cabin baggage (maximum 2 litres or 2 kg)."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器、嬰兒推車等易碎品",
+   "text": "樂器、嬰兒推車、腳踏車等列為易碎品，航空公司可以拒收，也可要求簽署免責同意；遺失、損壞或延誤概不負責。",
+   "source": "https://www.intercaribbean.com/contract-of-carriage.html",
+   "quote": "Fragile items include, without limitation items such as bicycles, cameras, ceramics … musical instruments or equipment … strollers"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Galaxy Note 7 與電動輪椅電池",
+   "text": "三星 Galaxy Note 7 全程須關機，機上不可充電，也不可用行動電源充電。電動輪椅的電池有額外安全要求，須事先聯絡航空公司。",
+   "source": "https://www.intercaribbean.com/travel-information/dangerous-goods.html",
+   "quote": "interCaribbean Airways asks you to not turn on or attempt to charge in flight, that include the use of rechargeable power packs."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只收貓狗，須預訂。客艙限連籠 15 磅（7 公斤）以內、使用軟式提籠，單程 35 美元。超過者走貨艙，依大小 75、125、150 美元，視空間而定，不保證同班。",
+   "fee": "客艙 USD 35；貨艙 USD 75／125／150",
+   "source": "https://www.intercaribbean.com/optional-fees-services.html",
+   "quote": "Pet in Cabin Transport Fee – 7KG/15lbs max include carrier (EMB120/145/ATR ONLY)"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "他航聯程行程",
+   "text": "從頭到尾開在同一張聯程票、中途不停留的旅客，在本公司航段適用 IATA 標準託運額度，超出本公司額度的部分免費但視艙位收運。",
+   "source": "https://www.intercaribbean.com/contract-of-carriage.html",
+   "quote": "Participating Customers ticketed through to the final destination without a stop in the itinerary are entitled to the IATA standard checked baggage allowance"
+  }
+ ],
+ "gaps": [
+  "土克凱可群島國內線超重費兩頁不同：行李額度頁為 25 美元，選購服務頁為 20 美元，採行李額度頁。牙買加國內線只在選購服務頁列出（20 美元）。",
+  "手提尺寸在運送條款寫 9×14×16 吋，其餘頁面與最新公告都寫 9×12×16 吋，採後者。",
+  "官網沒有不占位嬰兒的託運額度、嬰兒推車收費，也沒有行動電源與備用鋰電池的一般規定。",
+  "平日是否可另帶個人物品，官網沒有說明；限制期公告明訂二擇一。",
+  "常見問題頁與運送條款說超過 62 吋（157 公分）的行李不收，行李額度頁則列出超大行李費率，採行李額度頁。"
+ ]
+}

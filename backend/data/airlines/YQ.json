@@ -1,0 +1,94 @@
+{
+  "iata": "YQ",
+  "name": "TAR 墨西哥航空",
+  "nameEn": "TAR México",
+  "country": "MX",
+  "website": "https://www.tarmexico.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.alternativeairlines.com/tar-aerolineas",
+    "https://aiq.com.mx/aerolineas-comerciales.php",
+    "https://es.wikipedia.org/wiki/TAR_Aerol%C3%ADneas"
+  ],
+  "notes": "第三方資料：墨西哥克雷塔羅的區域航空（原名 TAR Aerolíneas，公司名 Link Conexión Aérea），只飛國內線，機型為 50 人座 ERJ-145。官網封鎖本次查詢所在地區，無法讀取，行李額度全部取自訂票平台 Alternative Airlines，頁面沒有標示更新日期，也沒有分票種。出發前請向航空公司確認。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MX"
+      ],
+      "to": [
+        "MX"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 25,
+      "maxLinearCm": 158,
+      "source": "https://www.alternativeairlines.com/tar-aerolineas",
+      "quote": "This baggage must not weigh more than 25kg and must fit within the overall dimensions of 158cm."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MX"
+      ],
+      "to": [
+        "MX"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        39,
+        30,
+        22
+      ],
+      "source": "https://www.alternativeairlines.com/tar-aerolineas",
+      "quote": "This baggage must not weigh more than 10kg and must fit within the dimensions of 22 x 39 x 30cm."
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "單件超過 32 公斤的託運行李不收運（第三方資料）。",
+      "kg": 32,
+      "source": "https://www.alternativeairlines.com/tar-aerolineas",
+      "quote": "Checked baggage exceeding 32kg will not be accepted by the airline due to health and safety reasons."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "訂位可以加購託運行李，費用請向航空公司或訂票平台確認（第三方資料）。",
+      "source": "https://www.alternativeairlines.com/tar-aerolineas",
+      "quote": "However, checked baggage can be added to your booking."
+    }
+  ],
+  "gaps": [
+    "官網 tarmexico.com 以 CloudFront 封鎖本次查詢所在地區（HTTP 403），未繞過，因此沒有任何官方行李資料。",
+    "本次搜尋額度已用完，無法用搜尋摘要核對官網內容。",
+    "查不到現行票種名稱。訂票平台寫只賣單一標準經濟艙票價，但該頁仍寫有 24 個航點（西班牙文維基百科現列 13 個），內容可能過時，無法確認是否另有不含託運的票種，因此未填 familySets。",
+    "查不到嬰兒、超大、運動器材、樂器、行動電源與寵物的規定，以及各項費用。"
+  ]
+}

@@ -1,0 +1,346 @@
+{
+ "iata": "U4",
+ "name": "佛陀航空",
+ "nameEn": "Buddha Air",
+ "country": "NP",
+ "website": "https://www.buddhaair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.buddhaair.com/detail/baggage",
+  "https://www.buddhaair.com/detail/flight-fare-rules-and-regulations",
+  "https://www.buddhaair.com/blog/answers-to-frequently-asked-questions-by-buddha-airs-passengers",
+  "https://www.buddhaair.com/blog/cabin-or-carry-on-luggage-rules-what-you-need-to-know",
+  "https://www.buddhaair.com/detail/special-needs",
+  "https://www.buddhaair.com/detail/traveling-with-pets",
+  "https://www.buddhaair.com/"
+ ],
+ "notes": "尼泊爾國內線為主，國際線飛印度瓦拉納西與加爾各答，單一經濟艙。免費託運依票種計重，為 15 至 25 公斤，未限制件數。官網的額度表沒有區分國內線與國際線。外籍旅客須買美元票價，官網載明低價票種不適用外籍旅客，但沒有另列美元票價的額度，請以機票記載為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Normal",
+    "Apex",
+    "Bravo",
+    "Charlie",
+    "Delta",
+    "Echo"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Normal",
+    "Normal Y Fare",
+    "Normal Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 25,
+   "source": "https://www.buddhaair.com/detail/flight-fare-rules-and-regulations",
+   "quote": "The baggage allowance is 25 kg, however, terms and conditions will be applied."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Apex",
+    "Apex Fare",
+    "Normal A Fare",
+    "Bravo",
+    "Bravo Fare",
+    "Bravo B Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "source": "https://www.buddhaair.com/detail/flight-fare-rules-and-regulations",
+   "quote": "'Y' Class - 25 kgs. 'A' & 'B' Class - 20 kgs. 'C', 'D' & 'E' class - 15 kgs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Charlie",
+    "Charlie C Fare",
+    "Delta",
+    "Delta D Fare",
+    "Echo",
+    "Charlie E Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 15,
+   "source": "https://www.buddhaair.com/detail/flight-fare-rules-and-regulations",
+   "quote": "'Y' Class - 25 kgs. 'A' & 'B' Class - 20 kgs. 'C', 'D' & 'E' class - 15 kgs"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "totalIncludesPersonal": true,
+   "notes": "5 公斤包含主要手提行李與筆電包、手提包等個人物品。",
+   "source": "https://www.buddhaair.com/detail/baggage",
+   "quote": "The maximum weight allowed for the cabin baggage/ hand carry is 5 kg. Your cabin baggage/hand carry must be of the following dimensions: 55 cm x 40 cm x 20 cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "國內線超重費",
+   "text": "國內線超過免費額度的託運行李按公斤收費，依航段每公斤 95 至 435 盧比，例如加德滿都－波卡拉 165、－比拉特納加 245、－尼泊爾根傑 335、－丹加迪 435 盧比，來回方向相同。",
+   "fee": "每公斤 NPR 95–435，依航段",
+   "source": "https://www.buddhaair.com/detail/baggage",
+   "quote": "If the check-in baggage exceeds the weight allowance of the different fare classes, you will need to pay for extra baggage"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "KTM"
+   ],
+   "to": [
+    "VNS"
+   ],
+   "scope": "all",
+   "title": "瓦拉納西航線超重費",
+   "text": "加德滿都飛瓦拉納西每公斤 440 尼泊爾盧比，瓦拉納西飛加德滿都每公斤 280 印度盧比。",
+   "fee": "每公斤 NPR 440／INR 280",
+   "source": "https://www.buddhaair.com/detail/baggage",
+   "quote": "Varanasi - Kathmandu INR 280; Kathmandu - Varanasi NPR 440"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "KTM"
+   ],
+   "to": [
+    "CCU"
+   ],
+   "scope": "all",
+   "title": "加爾各答航線超重費",
+   "text": "加德滿都飛加爾各答每公斤 800 尼泊爾盧比，另加 13% 增值稅；加爾各答飛加德滿都每公斤 500 印度盧比，另加 5% 商品服務稅。",
+   "fee": "每公斤 NPR 800／INR 500，稅另計",
+   "source": "https://www.buddhaair.com/detail/baggage",
+   "quote": "For Kolkata Excess Baggage *Given rate is exclusive of 13% VAT and 5% GST."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "兒童手提行李",
+   "text": "兒童的手提行李重量與尺寸限制和成人相同，為 5 公斤、55×40×20 公分。",
+   "source": "https://www.buddhaair.com/detail/baggage",
+   "quote": "Please note that children are also allowed the same cabin baggage or hand carry dimensions and weight."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源",
+   "text": "行動電源可放手提行李，登機時須關機，並拿在手上或放在座椅背後的置物袋。",
+   "source": "https://www.buddhaair.com/blog/cabin-or-carry-on-luggage-rules-what-you-need-to-know",
+   "quote": "Power banks can be carried in hand carry luggage however you must turn it off while boarding and should be kept in your hand or in the aircraft back seat pocket."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "禁帶的行動電源型號",
+   "text": "MOBIKINS MK-PB-04 型行動電源列為禁運物品，手提與託運都不行。",
+   "source": "https://www.buddhaair.com/detail/baggage",
+   "quote": "We are not a Dangerous Goods Carrier so any dangerous goods are strictly not allowed as cabin baggage or check-in baggage on all flights. … MOBIKINS MK-PB-04 Power Bank"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "散裝電池",
+   "text": "未裝在裝置內的散裝電池不可放在手提行李。",
+   "source": "https://www.buddhaair.com/blog/answers-to-frequently-asked-questions-by-buddha-airs-passengers",
+   "quote": "You cannot carry the following items in your cabin baggage or hand carry: … Loose batteries"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材與登山杖",
+   "text": "登山杖、球棒、高爾夫球桿、曲棍球桿等不可手提，須放入託運行李。官網沒有運動器材的額外免費額度。",
+   "source": "https://www.buddhaair.com/detail/baggage",
+   "quote": "Trekking Poles; Sporting bats like cricket bats, golf clubs, hockey sticks, etc."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "官網建議樂器隨身帶上機，但沒有另列尺寸或重量例外，仍以手提行李的規定為準。",
+   "source": "https://www.buddhaair.com/detail/baggage",
+   "quote": "It is recommended that the items listed below are carried as cabin or carry-on baggage: … Musical instruments, pictures, etc."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "個人輪椅",
+   "text": "自備輪椅（含獲准的電動輪椅）須託運，不另收費，不可帶進客艙。需要機場輪椅服務時，請在訂位時提出。",
+   "source": "https://www.buddhaair.com/detail/special-needs",
+   "quote": "If you have a personal wheelchair (which might be battery driven when permitted), you will need to carry it as checked baggage, free of charge."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "導盲犬",
+   "text": "視障旅客通常可帶 1 隻導盲犬進客艙。導盲犬須戴嘴套並繫在座位安全帶上，不可占用座位，旅客須自備吸水墊與食物。",
+   "source": "https://www.buddhaair.com/detail/traveling-with-pets",
+   "quote": "Normally one Guide Dog accompanying a blind passenger will be allowed in the cabin"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "Royal Club 會員加額",
+   "text": "Royal Club 金卡會員可多帶 5 公斤託運行李。白金會員最多多帶 10 公斤，但機票須為可退票的票種。",
+   "source": "https://www.buddhaair.com/",
+   "quote": "extra baggage allowance up to 10 Kg extra if the issued ticket is refundable"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "寵物須事先向貨運部門預約，備妥健康與疫苗證明及防漏通風的籠子，每班機限 2 隻，不接受轉機運送。國內線依航段每公斤收 390 至 990 盧比。",
+   "fee": "每公斤 NPR 390–990，依航段",
+   "source": "https://www.buddhaair.com/detail/traveling-with-pets",
+   "quote": "Only 2 pets are allowed in a flight. … We do not ship pets through transit routes."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "不可手提的物品",
+   "text": "指甲剪、剪刀、雨傘、打火機、髮膠與刮鬍泡等噴霧須放託運行李。手提液體每瓶不得超過 100 毫升。",
+   "source": "https://www.buddhaair.com/detail/baggage",
+   "quote": "Some items not allowed in the cabin baggage or hand carry can be packed in the check-in baggage. These include items like: Nail cutter Umbrella Scissors"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "外籍旅客的票種",
+   "text": "尼泊爾與印度籍以外的旅客須買美元票價，低價票種不適用。官網沒有另列美元票價的託運額度，請以機票記載為準。",
+   "source": "https://www.buddhaair.com/detail/flight-fare-rules-and-regulations",
+   "quote": "This type of fare is applicable to citizens besides Nepalese and Indian nationality. A lower fare category is not applicable to foreigners."
+  }
+ ],
+ "gaps": [
+  "官網未列外籍旅客美元票價（USD fare）的託運額度。",
+  "額度表未註明是否適用印度航線，因同頁列有瓦拉納西與加爾各答的超重費率，視為全航線適用。",
+  "官網對同一票種的名稱不一致：A 艙稱 Apex 或 Normal A，E 艙稱 Echo 或 Charlie E。",
+  "查不到嬰兒託運額度與嬰兒車規定。",
+  "查不到託運行李的單件重量與尺寸上限。貨運頁的單件 23 公斤只適用貨物。",
+  "手提尺寸 55×40×20 公分與同頁括號內的 20×14×9 吋不符，採公分。",
+  "行動電源的容量與數量上限未公布。",
+  "散裝電池不可手提的規定只見於 2019 年的常見問答，基本行李頁未列。"
+ ]
+}

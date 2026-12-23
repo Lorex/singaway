@@ -1,0 +1,1002 @@
+{
+ "iata": "SB",
+ "name": "喀里多尼亞航空",
+ "nameEn": "Aircalin",
+ "country": "NC",
+ "website": "https://www.aircalin.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aircalin.com/en/baggages/checked-baggages",
+  "https://www.aircalin.com/en/baggages/cabin-baggages",
+  "https://www.aircalin.com/en/additional-services/extra-baggage",
+  "https://www.aircalin.com/en/families",
+  "https://www.aircalin.com/en/students",
+  "https://www.aircalin.com/en/pets",
+  "https://www.aircalin.com/en/assistance-reduced-mobility",
+  "https://www.aircalin.nc/sites/default/files/2026-05/FORM%20GOM%209.012%20-%20Affichage%20MD%20Lithium%20-%20Edition%206%20_%20Portrait.pdf",
+  "https://www.aircalin.com/en/premium-economy-class",
+  "https://www.aircalin.com/en/business-hibiscus-class",
+  "https://www.aircalin.com/en/flying-blue"
+ ],
+ "notes": "主要依官網額度表，另依艙等介紹頁補上布里斯本商務艙與維拉港豪經。其餘航線與夥伴航班以電子機票為準。努美阿往返法國本土的額度依票價協議為 1 或 2 件。瓦利斯和維拉港採計重制。努美阿往返松島、利富、馬雷、烏韋阿的島際線為 12 或 20 公斤。手提限重包含 1 件隨身配件。費用為 2026-12-14 起適用的單程價。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "票價協議 1 件（1PC）",
+    "票價協議 2 件（2PC）"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "島際航線 12 公斤",
+    "島際航線 20 公斤"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "票價協議 1 件（1PC）",
+    "票價協議 2 件（2PC）"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "票價協議 1 件（1PC）",
+    "票價協議 2 件（2PC）"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "AU",
+    "FJ",
+    "PF",
+    "SG",
+    "TH",
+    "NZ"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "Between Noumea and Brisbane, Nadi, Sydney, Papeete, Singapore, Bangkok and Auckland | 1 baggage item | 23kg maximum"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "VU",
+    "WF"
+   ],
+   "scope": "international",
+   "totalKg": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "Between Noumea, Port Vila and Wallis | A total of 23kg of baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "CDG"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "Between Bangkok and Paris (Aircalin only) | 1 baggage item | 23kg maximum"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "票價協議 1 件（1PC）"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "international",
+   "rbd": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "Between Noumea and France (Aircalin and Air-France only) | 1 or 2 baggage items (according to the fare agreement) | 23 kg each maximum"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "票價協議 2 件（2PC）"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "international",
+   "rbd": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "Between Noumea and France (Aircalin and Air-France only) | 1 or 2 baggage items (according to the fare agreement) | 23 kg each maximum"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "島際航線 12 公斤"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "NC"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    70,
+    50,
+    30
+   ],
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "Between Noumea and Isle of Pines, Lifou, Mare and Ouvea | 1 baggage item | 12kg or 20kg (according to travel class) | 30 x 70 x 50 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "島際航線 20 公斤"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "NC"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    70,
+    50,
+    30
+   ],
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "Between Noumea and Isle of Pines, Lifou, Mare and Ouvea | 1 baggage item | 12kg or 20kg (according to travel class) | 30 x 70 x 50 cm"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "AU",
+    "FJ",
+    "PF",
+    "SG",
+    "TH",
+    "NZ"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "Between Noumea and Brisbane, Nadi, Sydney, Papeete, Singapore, Bangkok and Auckland | 2 baggage items | 23 kg each"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "WF"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "PREMIUM ECONOMY: Between Noumea et Wallis | A total of 30kg of baggage"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "CDG"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "Between Bangkok and Paris (Aircalin only) | 2 baggage items | 23 kg each"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "票價協議 1 件（1PC）"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "international",
+   "rbd": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "PREMIUM ECONOMY: Between Noumea and France | 1 or 2 baggage items (according to the fare agreement) | 23 kg each"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "票價協議 2 件（2PC）"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "international",
+   "rbd": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "PREMIUM ECONOMY: Between Noumea and France | 1 or 2 baggage items (according to the fare agreement) | 23 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "SYD",
+    "PF",
+    "SG",
+    "TH"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "BUSINESS HIBISCUS: Between Noumea and Sydney, Papeete, Singapore and Bangkok | 2 baggage items | 23 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "CDG"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "BUSINESS HIBISCUS: Between Bangkok and Paris (Aircalin only) | 2 baggage items | 23 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "票價協議 1 件（1PC）"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "international",
+   "rbd": true,
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "BUSINESS HIBISCUS: Between Noumea and France | 1 or 2 baggage items (according to the fare agreement) | 32 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "票價協議 2 件（2PC）"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "international",
+   "rbd": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "BUSINESS HIBISCUS: Between Noumea and France | 1 or 2 baggage items (according to the fare agreement) | 32 kg each"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/premium-economy-class",
+   "quote": "2 pieces of checked luggage at 23kg (or a maximum of 30kg on flights operated from/to Wallis, Port Vila and Nadi)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "BNE"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircalin.com/en/business-hibiscus-class",
+   "quote": "You are allowed 2 luggage of 23kg throughout our network*."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "NZ",
+    "AU",
+    "FJ",
+    "WF",
+    "VU"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 7,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "Between Noumea and Auckland, Sydney, Brisbane, Nandi, Wallis and Port-Vila | 1 baggage + 1 accessory* | 7kg maximum"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "TH",
+    "SG",
+    "PF"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "Between Noumea and Bangkok, Singapore and Papeete | 1 baggage + 1 accessory* | 12kg maximum"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "CDG"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "Between Bangkok and Paris (Aircalin only) | 1 baggage + 1 accessory* | 12kg maximum"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "Between Noumea and mainland France (Aircalin & Air France only) | 1 baggage + 1 accessory* | 12kg maximum"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "NC"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 5,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "Between Noumea and Île des Pins, Lifou, Maré and Ouvéa | 1 baggage + 1 accessory* | 5kg maximum | 45 x 35 x 20 cm"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "NZ",
+    "AU",
+    "FJ",
+    "WF"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 7,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "PREMIUM ECONOMY: Between Noumea and Auckland, Sydney, Brisbane, Nandi and Wallis | 1 baggage + 1 accessory* | 7kg maximum"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "TH",
+    "SG",
+    "PF"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "PREMIUM ECONOMY: Between Noumea and Bangkok, Singapore and Papeete | 1 baggage + 1 accessory* | 12kg maximum"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "CDG"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "PREMIUM ECONOMY: Between Bangkok and Paris | 1 baggage + 1 accessory* | 12kg maximum"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "PREMIUM ECONOMY: Between Noumea and mainland France | 2 baggages + 1 accessory* | 12kg maximum"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "SYD"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "BUSINESS HIBISCUS: Between Noumea and Sydney | 1 baggage + 1 accessory* | 12kg maximum"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "TH",
+    "SG",
+    "PF"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "BUSINESS HIBISCUS: Between Noumea and Bangkok, Singapore and Papeete | 2 baggages + 1 accessory* | 18kg maximum"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "CDG"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "BUSINESS HIBISCUS: Between Bangkok and Paris | 2 baggages + 1 accessory* | 18kg maximum"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "BUSINESS HIBISCUS: Between Noumea and mainland France | 2 baggages + 1 accessory* | 18 kg maximum"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運與手提額度",
+   "text": "未滿 2 歲嬰兒可託運 1 件 10 公斤行李，另加嬰兒床、嬰兒車或嬰兒座椅擇一。客艙可帶 1 件 7 公斤行李，以及不超過 55×35×25 公分的登機型嬰兒車。維拉港由 Air Calédonie 執飛的 SB3240、SB3241 託運額度為 5 公斤。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "babies (under 2 years old) are allowed one piece of baggage weighing up to 10 kg + a crib or stroller or baby seat"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童行李額度",
+   "text": "2 至 11 歲兒童在 Aircalin 執飛的航班，託運額度與成人相同。手提額度也相同，但努美阿往返松島、利富、馬雷及烏韋阿的島際航班除外。",
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "children (aged 2 to 11) are entitled to the same baggage allowance as adults"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "線上加購託運行李",
+   "text": "起飛前 30 小時可線上加購，每人最多 3 件，每件 23 公斤。瓦利斯和萬那杜航線不提供線上加購，須在機場按公斤付費。",
+   "kg": 23,
+   "fee": "努美阿往返單程：紐澳／斐濟 6,000、新加坡／帕皮提／曼谷 12,000、巴黎 18,000 XPF",
+   "source": "https://www.aircalin.com/en/additional-services/extra-baggage",
+   "quote": "1 EXTRA BAGGAGE OF 23 kg MAX: Auckland, Sydney, Brisbane, Nadi 6 000 XPF (50 EUR)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場加購託運行李",
+   "text": "在機場加購每件 23 公斤行李的費用高於線上預購，單程計價。",
+   "kg": 23,
+   "fee": "努美阿往返單程：紐澳／斐濟 8,000、新加坡／帕皮提／曼谷 16,000、巴黎 24,000 XPF",
+   "source": "https://www.aircalin.com/en/additional-services/extra-baggage",
+   "quote": "Airport baggage fare: 1 EXTRA BAGGAGE OF 23 kg MAX: Auckland, Sydney, Brisbane, Nadi 8 000 XPF (67 EUR)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李費",
+   "text": "行李超過 23 公斤可付超重費，單件最重 32 公斤。瓦利斯和維拉港航線改按超出的公斤數計費。",
+   "kg": 32,
+   "fee": "努美阿往返單程：紐澳／斐濟 4,000、新加坡／帕皮提／曼谷 8,000、巴黎 12,000 XPF；瓦利斯每公斤 1,000、維拉港每公斤 700 XPF",
+   "source": "https://www.aircalin.com/en/additional-services/extra-baggage",
+   "quote": "Your baggage can then weigh between 24 and 32 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李與單件上限",
+   "text": "三邊合計 158 至 300 公分、23 公斤以內的行李收超大行李費。單件超過 32 公斤或三邊合計超過 300 公分不能當行李託運，須洽貨運代理。",
+   "maxLinearCm": 300,
+   "fee": "努美阿往返單程：紐澳／斐濟 12,000、新加坡／帕皮提／曼谷 24,000、巴黎 36,000 XPF",
+   "source": "https://www.aircalin.com/en/additional-services/extra-baggage",
+   "quote": "For the baggages over 32 kg and/or the maximum dimensions (height + width + depth) over 300 cm, you need to contact a freight forwarder"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材免費額度",
+   "text": "持 Aircalin 機票搭乘其直飛航班，可多託運 1 件 23 公斤運動器材，例如潛水、高爾夫、衝浪、單車、滑雪或釣具。斐濟、瓦利斯和維拉港航線為 10 公斤。訂位時告知，最晚在起飛前 3 個工作天，三邊合計須小於 3 公尺。",
+   "pieces": 1,
+   "kg": 23,
+   "maxLinearCm": 300,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "you have the right to one supplementary baggage item of 23kg offered per passenger for the following sports equipment"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板與風帆板長度",
+   "text": "板長最多 3 公尺。長度介於 250 至 300 公分的板子須事先取得航空公司同意，並視各航站的安全規定而定。",
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "The board with a length >250 cm and <300cm can be accepted with prior agreement"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源和備用鋰電池禁止託運。行動電源每人最多 2 個，每個不超過 100 Wh，須隨身攜帶並關機，不可放行李櫃，機上禁止使用和充電。100 至 160 Wh 的備用電池須在報到時出示並取得同意。",
+   "source": "https://www.aircalin.com/en/baggages/cabin-baggages",
+   "quote": "Power banks are limited to two per person, with a maximum capacity of 100 Wh each."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動平衡車與內燃機具禁運",
+   "text": "懸浮滑板、電動滑板等鋰電池自平衡裝置，手提和託運都禁止。鏈鋸、割草機等含內燃機或燃料電池引擎的機具，新舊都不能託運。",
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "Carriage of self balancing devices powered by lithium batteries ... is totally forbidden"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "獵槍與彈藥",
+   "text": "運動或狩獵用槍枝及口徑 19.1 公釐以下的彈藥可託運，每人彈藥毛重最多 5 公斤。須在起飛前至少 3 個工作天申請並經航空公司同意，且自備各國許可。",
+   "kg": 5,
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "The gross maximum weight of the authorised ammunition (including packaging) is 5 kilos per passenger"
+  },
+  {
+   "category": "student",
+   "from": [
+    "NC"
+   ],
+   "to": [
+    "AU",
+    "NZ"
+   ],
+   "title": "紐澳留學生加額",
+   "text": "赴澳洲或紐西蘭就學的新喀里多尼亞學生，持學生優惠票並出示在學證明，可多帶 1 件 23 公斤託運行李。此票種不能線上購買，須洽營業單位。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.aircalin.com/en/students",
+   "quote": "A supplementary baggage item of 23Kg"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "與其他航空公司聯程",
+   "text": "接續合作夥伴航班時，適用飛行距離最長航段的承運人行李規定，以電子機票所載額度為準。",
+   "source": "https://www.aircalin.com/en/baggages/checked-baggages",
+   "quote": "the baggage policy of the carrier operating the longest flight will apply"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具免費託運",
+   "text": "Aircalin 執飛航班可免費託運輪椅、拐杖或其他骨科輔具，自備輪椅須在訂位時告知。各航站條件可能不同。",
+   "source": "https://www.aircalin.com/en/assistance-reduced-mobility",
+   "quote": "check-in is free for the following equipment (wheelchair, crutches or any other orthopaedic device)"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物只能以貨運運送",
+   "text": "寵物一律以貨運方式承運，不能帶進客艙。只有視障或聽障旅客的導盲犬、導聾犬可依規定進客艙。",
+   "source": "https://www.aircalin.com/en/pets",
+   "quote": "Animals are accepted for transportation as cargo only."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Flying Blue 會員加額",
+   "text": "金卡以上會員搭 Aircalin 銷售並執飛的航班可多託運 1 件，瓦利斯和維拉港航線除外。銀卡限努美阿－曼谷－巴黎直飛航班，或經新加坡轉法航、荷航往返歐洲。經濟與豪經每件 23 公斤，商務 32 公斤。",
+   "pieces": 1,
+   "source": "https://www.aircalin.com/en/flying-blue",
+   "quote": "On flights marketed and operated by Aircalin (excluding flights to and from Wallis or Port-Vila)."
+  }
+ ],
+ "gaps": [
+  "官網沒有公布努美阿往返法國 1 件與 2 件各對應哪些票種名稱，只寫依票價協議。",
+  "島際線 12 或 20 公斤只寫依旅行艙等，沒有票種名稱。",
+  "豪經介紹頁寫瓦利斯、維拉港、楠迪最多 30 公斤，與額度表的楠迪 2 件 23 公斤矛盾，楠迪採用額度表。維拉港不在額度表的豪經欄，採介紹頁的 30 公斤，手提額度查不到。",
+  "布里斯本商務艙不在額度表，採商務艙介紹頁的全航網 2 件 23 公斤，手提額度查不到。會員頁寫努美阿往返奧克蘭、瓦利斯、楠迪、維拉港沒有商務艙，未列。",
+  "商務艙介紹頁寫努美阿－楠迪－瓦利斯合計 30 公斤，但會員頁寫這段沒有商務艙，未列。",
+  "楠迪往返帕皮提（SB630/631）與楠迪往返瓦利斯（SB330/331）沒有公布免費額度，只有超件費率。",
+  "官網沒有大型樂器的行李規則。",
+  "備用電池上限有出入：官方海報寫 160 Wh，手提行李頁寫行動電源每個 100 Wh，行動電源採用 100 Wh。",
+  "費用頁的超重費表列楠迪 4,000 XPF，註解卻寫超重費不適用楠迪，保留表列金額。"
+ ]
+}

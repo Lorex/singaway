@@ -1,0 +1,472 @@
+{
+ "iata": "AD",
+ "name": "巴西藍色航空",
+ "nameEn": "Azul Linhas Aéreas Brasileiras",
+ "country": "BR",
+ "website": "https://www.voeazul.com.br",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens",
+  "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/despachada",
+  "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/de-mao",
+  "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/especial",
+  "https://www.voeazul.com.br/pt/pt/sua-viagem/planeje/bagagens/especial/termos",
+  "https://www.voeazul.com.br/us/en/your-trip/plan/luggage/carry-on-and-personal-luggage",
+  "http://www.voeazul.com.br/en/flights-international",
+  "https://www.voeazul.com.br/en/baggage",
+  "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/voos-com-crianca",
+  "https://www.voeazul.com.br/br/pt/sua-viagem/pet-na-cabine",
+  "https://www.voeazul.com.br/br/pt/sua-viagem/assistencia-especial",
+  "https://www.voeazul.com.br/br/pt/programa-fidelidade/regulamento/niveis",
+  "https://www.voeazul.com.br/br/pt/sobreazul/contrato-aereo",
+  "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/documentacao"
+ ],
+ "notes": "官網拒絕自動存取，本檔內容取自搜尋引擎對官網頁面的摘錄，未能開啟原頁逐字核對。國內線與南美洲航線分 Azul（不含託運）與 MaisAzul（含 1 件）兩種票價；美國與歐洲航線另有 Economy Azul Super 與商務艙。美國與歐洲航線用 Azul 點數兌換的機票含 2 件 23 公斤。加購費隨購買時間變動。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Azul",
+    "MaisAzul"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Azul",
+    "Economy MaisAzul",
+    "Economy Azul Super"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Azul"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "BR"
+   ],
+   "pieces": 0,
+   "scope": "domestic",
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens",
+   "quote": "quem compra a partir da tarifa MaisAzul (Brasil e América do Sul) ou Economy MaisAzul (Estados Unidos e Europa) já tem direito a pelo menos 1 bagagem despachada gratuita"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "MaisAzul",
+    "Mais Azul"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "BR"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "domestic",
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens",
+   "quote": "quem compra a partir da tarifa MaisAzul (Brasil e América do Sul) ou Economy MaisAzul (Estados Unidos e Europa) já tem direito a pelo menos 1 bagagem despachada gratuita"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Azul",
+    "Economy Azul"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 0,
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens",
+   "quote": "quem compra a partir da tarifa MaisAzul (Brasil e América do Sul) ou Economy MaisAzul (Estados Unidos e Europa) já tem direito a pelo menos 1 bagagem despachada gratuita"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "MaisAzul",
+    "Mais Azul",
+    "Economy MaisAzul"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens",
+   "quote": "quem compra a partir da tarifa MaisAzul (Brasil e América do Sul) ou Economy MaisAzul (Estados Unidos e Europa) já tem direito a pelo menos 1 bagagem despachada gratuita"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Azul",
+    "Azul"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "US",
+    "@EUROPE"
+   ],
+   "pieces": 0,
+   "source": "http://www.voeazul.com.br/en/flights-international",
+   "quote": "Economy Azul: Not included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy MaisAzul",
+    "MaisAzul",
+    "Mais Azul"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "US",
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens",
+   "quote": "quem compra a partir da tarifa MaisAzul (Brasil e América do Sul) ou Economy MaisAzul (Estados Unidos e Europa) já tem direito a pelo menos 1 bagagem despachada gratuita"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Azul Super",
+    "Azul Super"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "US",
+    "@EUROPE"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/despachada",
+   "quote": "Tarifa Economy Azul Super ou Pontos Azul: 1ª e 2ª bagagens de até 23kg inclusas"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "US",
+    "@EUROPE"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/despachada",
+   "quote": "Business: 1ª, 2ª e 3ª bagagens de até 23kg inclusas"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/de-mao",
+   "quote": "Altura: 55 cm Largura: 35 cm Profundidade: 25 cm Peso: 10kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/de-mao",
+   "quote": "Altura: 55 cm Largura: 35 cm Profundidade: 25 cm Peso: 10kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "BR"
+   ],
+   "title": "國內線託運加購費",
+   "text": "票價不含託運，或要多帶行李時可以加購，每件 23 公斤。起飛前 48 小時以上購買較便宜，機場櫃檯或登機門較貴。",
+   "scope": "domestic",
+   "fee": "提前 BRL 175–220 起；機場 BRL 250 起，之後每件更貴",
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/despachada",
+   "quote": "Compra antecipada (acima de 48 horas do voo): R$ 175,00 a R$ 220,00"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "US",
+    "@EUROPE"
+   ],
+   "title": "美國與歐洲航線加購第 1 件",
+   "text": "Economy Azul 票價不含託運行李，可另外加購第 1 件。在官網、App 或 Azul Center 購買比到機場購買便宜。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Economy Azul"
+   ],
+   "fee": "官網、App 或 Azul Center USD 50 或 EUR 50；機場 USD 100 或 EUR 100",
+   "source": "https://www.voeazul.com.br/en/baggage"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "單件超過 23 公斤要付超重費。巴西國內、美國與拉丁美洲航線每件最重 45 公斤，歐洲航線每件最重 32 公斤。",
+   "kg": 45,
+   "fee": "每件：巴西國內 BRL 350；拉丁美洲 BRL 500；美國與歐洲 BRL 1000",
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/despachada",
+   "quote": "Voos dentro do Brasil R$ 350"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "託運行李的長、寬、高合計上限是 158 公分，參考尺寸為 80 × 50 × 28 公分。超過時按件收取超規費。",
+   "maxLinearCm": 158,
+   "fee": "每件：巴西國內 BRL 350；拉丁美洲 BRL 500；美國與歐洲 BRL 1000",
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/despachada",
+   "quote": "altura + largura + profundidade deve ser de até 158 cm"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒行李",
+   "text": "國際線未滿 2 歲的嬰兒可帶 1 件 10 公斤以內的行李，另可帶 1 台嬰兒車或 1 張汽車安全座椅。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/voos-com-crianca"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車",
+   "text": "嬰兒車在 55 × 35 × 25 公分、10 公斤以內可帶進客艙。較大的須託運，不另收費，也可推到登機前再交運。",
+   "fee": "免費",
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/voos-com-crianca"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與特殊行李",
+   "text": "自行車、衝浪板等特殊行李按件收服務費，每件 23 公斤以內，超重時另外加收。自行車須裝硬殼箱並拆下踏板。衝浪板袋最多裝 3 片，長度上限 320 公分，ATR 航班為 190 公分。",
+   "kg": 23,
+   "fee": "巴西國內 BRL 250；南美洲與卡宴 BRL 370；美國與歐洲 BRL 790",
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/especial",
+   "quote": "Voos Domésticos (Dentro do Brasil) … R$ 250,00"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器須裝在硬殼箱內。吉他在 10 公斤以內可代替手提行李帶進客艙。大提琴、低音提琴、低音號與大鼓等以特殊行李託運並收費。",
+   "kg": 10,
+   "fee": "託運：巴西國內 BRL 250；南美洲 BRL 370；美國與歐洲 BRL 790",
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens/especial"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能放手提行李，每人最多 2 個。100 Wh 以內可直接攜帶，100 至 160 Wh 須事先取得同意，超過 160 Wh 禁止攜帶。不可用機上插座充電，也建議飛行中不要使用。",
+   "pieces": 2,
+   "source": "https://www.voeazul.com.br/us/en/your-trip/plan/luggage/carry-on-and-personal-luggage"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Azul Fidelidade 會員託運額度",
+   "text": "巴西國內、美國與歐洲航線，Topázio 會員可免費託運 1 件、Safira 2 件、Diamante 3 件，每件 23 公斤。南美洲航線 Safira 1 件、Diamante 2 件。會員額度不與票價額度疊加，取較高者。",
+   "source": "https://www.voeazul.com.br/br/pt/programa-fidelidade/regulamento/niveis",
+   "quote": "O benefício não é cumulativo com a franquia da tarifa."
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CW"
+   ],
+   "title": "庫拉索航班限託運 1 件",
+   "text": "起點、終點或經停庫拉索的航班，每人只能託運 1 件，不能加購第 2 件。",
+   "pieces": 1,
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/documentacao"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Azul Conecta 小型機限制",
+   "text": "由 Cessna Grand Caravan 執飛的 Azul Conecta 航班，特殊行李須在機場現場申請，視當天空間決定，超過限制的物品要走 Azul Cargo 貨運。這些航班也不開放寵物進客艙。",
+   "source": "https://www.voeazul.com.br/pt/pt/sua-viagem/planeje/bagagens/especial/termos"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "輪椅或拐杖等 1 件輔具可免費託運，也可視情況帶進客艙。電動輪椅的鋰電池限 1 顆 300 Wh，或 2 顆各 160 Wh，不接受含腐蝕性液體的電池。",
+   "fee": "免費",
+   "pieces": 1,
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/assistencia-especial",
+   "quote": "você pode despachar gratuitamente sua cadeira de rodas ou outro equipamento que precisa para sua locomoção"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "滿 4 個月的犬貓可進客艙，連籠上限 10 公斤，籠子上限 43 × 31.5 × 20 公分，須能放在前方座位下。由巴西飛往美國的航班不接受犬隻。",
+   "kg": 10,
+   "fee": "巴西國內與南美洲每航段 BRL 300 或 USD 55",
+   "source": "https://www.voeazul.com.br/br/pt/sua-viagem/pet-na-cabine",
+   "quote": "até 10kg (somando pet e container)"
+  }
+ ],
+ "gaps": [
+  "官網回應 403，覆核時也無法開啟原頁。各票種的託運件數已由官網搜尋摘錄再次佐證；手提與多數特殊規則只有初次蒐集時的摘錄，未能覆核，沒有附 quote 的更應優先核對。",
+  "商務艙每件重量有 23 公斤與 32 公斤兩種官網說法，本檔採目前託運頁的 23 公斤。",
+  "官方雜誌舊文章把美國、歐洲的 Economy 寫成含 2 件，與目前託運頁的 Economy Azul、Economy Azul Super 分法不同，未採用。",
+  "南美洲航線的商務艙額度，以及庫拉索等加勒比海航線各票種的免費額度，官網摘錄沒有寫明，因此沒有列入。",
+  "加購費 BRL 175 起的價格表沒有標明適用航線，依第三方資料判斷為國內線。",
+  "國內線嬰兒行李：航空運送契約寫未滿 2 歲沒有託運額度，嬰兒頁寫可免費託運，兩者矛盾，未列件數。",
+  "商務艙手提沒有查到獨立規定，暫用官網的一般手提規定。",
+  "國內線與南美洲航線的 Azul 票價不含託運，是由官網「MaisAzul 以上才含 1 件」的說明得出，沒有看到直接寫明不含的原文。",
+  "南美洲航線的加購費率，官網摘錄沒有標明適用航線，未列入。",
+  "美國與歐洲航線第 1 件加購費取自搜尋摘錄，摘錄沒有標明出自哪一頁，source 填的是最可能的行李規定頁。"
+ ]
+}

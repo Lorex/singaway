@@ -1,0 +1,318 @@
+{
+ "iata": "R5",
+ "name": "約旦航空（Jordan Aviation）",
+ "nameEn": "Jordan Aviation",
+ "country": "JO",
+ "website": "https://www.jordanaviation.jo",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.jordanaviation.jo/Baggage-policy",
+  "https://www.jordanaviation.jo/Hand-Luggage-Restrictions",
+  "https://www.jordanaviation.jo/-Disability-Rights",
+  "https://www.jordanaviation.jo/",
+  "https://customer3.videcom.com/jordanaviation/VARS/Public/CustomerPanels/requirementsbs.aspx",
+  "https://en.wikipedia.org/wiki/Jordan_Aviation"
+ ],
+ "notes": "與皇家約旦航空（RJ）是不同公司。除定期航線外也經營包機與濕租。官網只說一般航班的託運額度為 20–30 公斤，依訂位與目的地而定，沒有逐航線或逐艙等列出，因此經濟艙與商務艙都填同一範圍，請以機票所載為準。包機適用不同額度，寫在特殊規則中。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "依訂位與航線 20 公斤",
+    "依訂位與航線 30 公斤"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "依訂位與航線 20 公斤",
+    "依訂位與航線 30 公斤"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "依訂位與航線 20 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "rbd": true,
+   "totalKg": 20,
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "Jordan Aviation's checked baggage allowance vary from 20 Kgs to 30 Kgs depending on booking and the destination."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "依訂位與航線 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "rbd": true,
+   "totalKg": 30,
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "Jordan Aviation's checked baggage allowance vary from 20 Kgs to 30 Kgs depending on booking and the destination."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "依訂位與航線 20 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "rbd": true,
+   "totalKg": 20,
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "Jordan Aviation's checked baggage allowance vary from 20 Kgs to 30 Kgs depending on booking and the destination."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "依訂位與航線 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "rbd": true,
+   "totalKg": 30,
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "Jordan Aviation's checked baggage allowance vary from 20 Kgs to 30 Kgs depending on booking and the destination."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    51,
+    41,
+    23
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "Maximum dimensions of (9X16X20in) or (23X41X51cm) however, the sum of the three dimensions shall not exceed (45 inches) (115 cm). Maximum weight shall not exceed 7 KGs."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    51,
+    41,
+    23
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "Maximum dimensions of (9X16X20in) or (23X41X51cm) however, the sum of the three dimensions shall not exceed (45 inches) (115 cm). Maximum weight shall not exceed 7 KGs."
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "包機額度",
+   "text": "包機航班可託運 2 件，每件 23 公斤以內，單件三邊合計不超過 158 公分，超出依公司規定收費。",
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "Fare B: Charter Flights Two pieces, the weight of each is up to 23Kg. The sum of the 3 dimensions of one piece must not exceed 158 cm/ 62 inches."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "嬰兒票含 1 件 7 公斤以內、三邊合計 115 公分以內的行李。另可攜帶可完全收折的嬰兒車、提籃或安全座椅，客艙有空間時可帶上機。",
+   "pieces": 1,
+   "kg": 7,
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "One piece with a maximum weight of 07 kg, the sum of the 3 dimensions must not exceed 115 cm/45 inches"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童額度",
+   "text": "兒童的託運行李額度與全額成人票相同。",
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "The same baggage allowance as passengers paying full adult fare."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "單件託運行李超過 32 公斤不收，須分裝成較輕的行李或改以貨運寄送。",
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "No single piece of checked baggage is accepted over 32 kg."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李費",
+   "text": "超過免費額度時，依目的地按每公斤收費，通常在報到託運時支付。官網沒有公布費率。",
+   "fee": "每公斤計費，依目的地而定（官網未列金額）",
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "Baggage carried in excess of the free baggage allowance is charged according to the destination."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "同行旅客合併計算額度",
+   "text": "同行家庭或團體搭乘同一航班、前往同一目的地並一起報到時，可合併計算免費託運額度。一般個人旅客不適用，每人仍須各自持有行李條。",
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "individuals are not allowed for baggage pooling except for family members travelling together & groups"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球桿、球拍、球棒、釣竿、登山杖等不可帶進客艙，須託運。潛水器材不得附氧氣瓶，帶進客艙須先取得同意。大型運動器材可能適用特別規定，請先洽航空公司。",
+   "source": "https://www.jordanaviation.jo/Hand-Luggage-Restrictions",
+   "quote": "Golf clubs | No | Yes"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "不適合放貨艙的樂器可申請以客艙座位行李運送，是否接受由航空公司決定。未獲接受時，包裝妥當即可託運。",
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "If not accepted, it can travel as hold checked baggage providing packaging is appropriate."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與電子菸",
+   "text": "行動電源只能隨身攜帶，不可託運，電子菸也相同。其他鋰電池依航空公司規定辦理，建議先確認容量限制。",
+   "source": "https://www.jordanaviation.jo/Hand-Luggage-Restrictions",
+   "quote": "Power-bank | Yes | No"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "輔具不計入行李額度，放不進客艙時可免費放貨艙。若包內裝有個人物品則可能計入額度。電動輪椅與製氧機等須在 48 小時前告知。",
+   "source": "https://www.jordanaviation.jo/-Disability-Rights",
+   "quote": "Your assistive device does not count towards the JAV baggage limit; however, if your bag also contains personal items, then it may count."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物與籠子不計入免費額度，按總重收取超額行李費。協助視障或聽障旅客的服務犬可免費同行，但須事先取得核准。",
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "The animal and container shall NOT be allowed in the free checked baggage allowance of the passenger."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "可另帶的隨身物品",
+   "text": "除 1 件 7 公斤以內的隨身行李外，官網舉例可另外免費攜帶雨傘或手杖、筆電與嬰兒提籃，但沒有列出這些物品的重量上限。",
+   "source": "https://www.jordanaviation.jo/Baggage-policy",
+   "quote": "Free carry-on items permitted by Jordan Aviation in addition to the standard (e.g. Umbrella or walking stick, laptop, infant carrying basket)."
+  }
+ ],
+ "gaps": [
+  "官網沒有列出各航線或票種適用 20 或 30 公斤，因此記為範圍。同一頁先說各航點採計件制，後面卻以公斤表示額度。",
+  "官網沒有公布一般航班的託運尺寸與超大件收費（oversize），158 公分只寫在包機規則。",
+  "官網沒有公布超額行李每公斤費率與鋰電池容量限制。",
+  "官網沒有單獨列出商務艙額度，也無法確認定期航班是否販售商務艙；商務艙沿用官網對所有一般航班的 20–30 公斤說法。",
+  "官網訂位系統列有定期航點，但未能確認各航點目前是否都有營運。"
+ ]
+}

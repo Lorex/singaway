@@ -1,0 +1,1298 @@
+{
+ "iata": "6E",
+ "name": "IndiGo",
+ "nameEn": "IndiGo",
+ "country": "IN",
+ "website": "https://www.goindigo.in",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.goindigo.in/baggage/baggage-allowance.html",
+  "https://www.goindigo.in/travel-information/en/baggage-allowance.html",
+  "https://www.goindigo.in/information/fees-and-charges.html",
+  "https://www.goindigo.in/information/conditions-of-carriage.html",
+  "https://www.goindigo.in/information/baggage-policy.html",
+  "https://www.goindigo.in/add-on-services/excess-baggage.html",
+  "https://www.goindigo.in/add-on-services/indigo-upfront.html",
+  "https://www.goindigo.in/baggage/special-baggage.html",
+  "https://www.goindigo.in/indigo-stretch.html",
+  "https://www.goindigo.in/travel-information/en/6e-fares.html",
+  "https://www.goindigo.in/travel-information/en/fare-rules.html",
+  "https://web.archive.org/web/20261006153019/https://www.goindigo.in/baggage/baggage-allowance.html",
+  "https://web.archive.org/web/20260925131041/https://www.goindigo.in/information/fees-and-charges.html",
+  "https://web.archive.org/web/20261106164837/https://www.goindigo.in/information/conditions-of-carriage.html",
+  "https://web.archive.org/web/20261011152220/https://www.goindigo.in/information/baggage-policy.html"
+ ],
+ "notes": "IndiGoStretch 與 Stretch+ 視為商務艙，UpFront 是經濟艙前排票種。國際線額度依航點而定，未列出的航點請看訂位畫面。官網擋自動讀取，內容依網際網路檔案館保存的官網頁面整理，多為 2026 年 8 至 11 月，部分為 2025 年底至 2026 年 4 月。飛往歐洲、非洲、美國、澳洲的部分額度屬聯營航班，不賣 Lite、UpFront 與 Stretch。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Saver",
+    "Flexi Plus",
+    "IndiGo UpFront"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Flexi Plus"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch",
+    "IndiGoStretch+"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "IndiGo Lite",
+    "Lite Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 0,
+   "scope": "domestic",
+   "source": "https://www.goindigo.in/add-on-services/excess-baggage.html",
+   "quote": "Lite Fare does not include any free Checked-in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "scope": "domestic",
+   "source": "https://www.goindigo.in/information/conditions-of-carriage.html",
+   "quote": "IndiGo allows free Checked-in Baggage up to 15kg per Customer limited to 1 (one) piece only"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "IndiGo UpFront",
+    "UpFront"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "notes": "標準額度 15 公斤加 5 公斤。",
+   "scope": "domestic",
+   "source": "https://www.goindigo.in/add-on-services/indigo-upfront.html",
+   "quote": "Customers are entitled to an additional 5 kg over the standard checked‑in baggage allowance."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch",
+    "IndiGo Stretch",
+    "Stretch"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "單件上限 32 公斤。",
+   "scope": "domestic",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Free Check-in | 30kg (2 pieces) | 40 Kg (2 pieces)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch+",
+    "IndiGo Stretch+",
+    "Stretch+"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "notes": "單件上限 32 公斤。",
+   "scope": "domestic",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Free Check-in | 30kg (2 pieces) | 40 Kg (2 pieces)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "IndiGo Lite",
+    "Lite Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH",
+    "DPS",
+    "MV",
+    "MU"
+   ],
+   "pieces": 0,
+   "source": "https://www.goindigo.in/add-on-services/excess-baggage.html",
+   "quote": "Lite Fare does not include any free Checked-in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH",
+    "DPS",
+    "MV",
+    "MU"
+   ],
+   "pieces": 2,
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "Bangkok, Bali, Kathmandu, Krabi, Male, Mauritius, Phuket | 20kg allowance per person"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "IndiGo UpFront",
+    "UpFront"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH",
+    "DPS",
+    "MV",
+    "MU"
+   ],
+   "pieces": 2,
+   "totalKg": 25,
+   "maxLinearCm": 158,
+   "notes": "標準額度 20 公斤加 5 公斤。",
+   "source": "https://www.goindigo.in/add-on-services/indigo-upfront.html",
+   "quote": "Customers are entitled to an additional 5 kg over the standard checked‑in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "IndiGo Lite",
+    "Lite Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "NP"
+   ],
+   "pieces": 0,
+   "source": "https://www.goindigo.in/add-on-services/excess-baggage.html",
+   "quote": "Lite Fare does not include any free Checked-in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "NP"
+   ],
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "Bangkok, Bali, Kathmandu, Krabi, Male, Mauritius, Phuket | 20kg allowance per person"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "IndiGo UpFront",
+    "UpFront"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "NP"
+   ],
+   "totalKg": 25,
+   "maxLinearCm": 158,
+   "notes": "標準額度 20 公斤加 5 公斤。",
+   "source": "https://www.goindigo.in/add-on-services/indigo-upfront.html",
+   "quote": "Customers are entitled to an additional 5 kg over the standard checked‑in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "IndiGo Lite",
+    "Lite Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "MY",
+    "CGK",
+    "VN",
+    "KH",
+    "CMB",
+    "BD",
+    "AE",
+    "OM",
+    "KW",
+    "QA",
+    "BH",
+    "DMM",
+    "RUH",
+    "AZ",
+    "KZ",
+    "UZ",
+    "GE",
+    "HK",
+    "CAN",
+    "SC",
+    "TR"
+   ],
+   "pieces": 0,
+   "source": "https://www.goindigo.in/add-on-services/excess-baggage.html",
+   "quote": "Lite Fare does not include any free Checked-in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "MY",
+    "CGK",
+    "VN",
+    "KH",
+    "CMB",
+    "BD",
+    "AE",
+    "OM",
+    "KW",
+    "QA",
+    "BH",
+    "DMM",
+    "RUH",
+    "AZ",
+    "KZ",
+    "UZ",
+    "GE",
+    "HK",
+    "CAN",
+    "SC",
+    "TR"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "30kg allowance per person, basis the sector. Additional excess baggage charges may apply."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "IndiGo UpFront",
+    "UpFront"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "MY",
+    "CGK",
+    "VN",
+    "KH",
+    "CMB",
+    "BD",
+    "AE",
+    "OM",
+    "KW",
+    "QA",
+    "BH",
+    "DMM",
+    "RUH",
+    "AZ",
+    "KZ",
+    "UZ",
+    "GE",
+    "HK",
+    "CAN",
+    "SC",
+    "TR"
+   ],
+   "pieces": 2,
+   "totalKg": 35,
+   "maxLinearCm": 158,
+   "notes": "標準額度 30 公斤加 5 公斤。",
+   "source": "https://www.goindigo.in/add-on-services/indigo-upfront.html",
+   "quote": "Customers are entitled to an additional 5 kg over the standard checked‑in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "IndiGo Lite",
+    "Lite Fare"
+   ],
+   "from": [
+    "JED",
+    "MED"
+   ],
+   "to": [
+    "IN"
+   ],
+   "oneWay": true,
+   "pieces": 0,
+   "source": "https://www.goindigo.in/add-on-services/excess-baggage.html",
+   "quote": "Lite Fare does not include any free Checked-in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "JED",
+    "MED"
+   ],
+   "to": [
+    "IN"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "30 kgs allowance per person, basis the sector including Zam Zam water* | *Only for flights from Jeddah, Madinah to India.",
+   "notes": "含聖泉水（Zam Zam）的重量。去程額度官網未列。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "IndiGo UpFront",
+    "UpFront"
+   ],
+   "from": [
+    "JED",
+    "MED"
+   ],
+   "to": [
+    "IN"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "totalKg": 35,
+   "maxLinearCm": 158,
+   "notes": "標準額度 30 公斤加 5 公斤。",
+   "source": "https://www.goindigo.in/add-on-services/indigo-upfront.html",
+   "quote": "Customers are entitled to an additional 5 kg over the standard checked‑in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "IndiGo Lite",
+    "Lite Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "KE"
+   ],
+   "pieces": 0,
+   "source": "https://www.goindigo.in/add-on-services/excess-baggage.html",
+   "quote": "Lite Fare does not include any free Checked-in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "KE"
+   ],
+   "pieces": 2,
+   "totalKg": 25,
+   "maxLinearCm": 158,
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "Nairobi | 25kg per person"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "IndiGo UpFront",
+    "UpFront"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "KE"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "標準額度 25 公斤加 5 公斤。",
+   "source": "https://www.goindigo.in/add-on-services/indigo-upfront.html",
+   "quote": "Customers are entitled to an additional 5 kg over the standard checked‑in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "IndiGo Lite",
+    "Lite Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "JAF"
+   ],
+   "pieces": 0,
+   "source": "https://www.goindigo.in/add-on-services/excess-baggage.html",
+   "quote": "Lite Fare does not include any free Checked-in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "JAF"
+   ],
+   "pieces": 1,
+   "totalKg": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "Jaffna | 15kg per person"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "IndiGo UpFront",
+    "UpFront"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "JAF"
+   ],
+   "pieces": 1,
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "notes": "標準額度 15 公斤加 5 公斤。",
+   "source": "https://www.goindigo.in/add-on-services/indigo-upfront.html",
+   "quote": "Customers are entitled to an additional 5 kg over the standard checked‑in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "IndiGo Lite",
+    "Lite Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "GB",
+    "NL",
+    "DK",
+    "GR"
+   ],
+   "pieces": 0,
+   "source": "https://www.goindigo.in/add-on-services/excess-baggage.html",
+   "quote": "Lite Fare does not include any free Checked-in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "GB",
+    "NL",
+    "DK",
+    "GR"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "30kg allowance per person, basis the sector. Additional excess baggage charges may apply.",
+   "notes": "額度表列出曼徹斯特與阿姆斯特丹；倫敦、哥本哈根、雅典依歐洲航段的 30 公斤填寫。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "IndiGo UpFront",
+    "UpFront"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "GB",
+    "NL",
+    "DK",
+    "GR"
+   ],
+   "pieces": 2,
+   "totalKg": 35,
+   "maxLinearCm": 158,
+   "notes": "標準額度 30 公斤加 5 公斤。",
+   "source": "https://www.goindigo.in/add-on-services/indigo-upfront.html",
+   "quote": "Customers are entitled to an additional 5 kg over the standard checked‑in baggage allowance."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch",
+    "IndiGo Stretch",
+    "Stretch"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH",
+    "DPS"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "費用頁亞太區額度為 30 或 40 公斤（Stretch+ 為 35 或 45），標準額度 20 公斤的航點取較低一組。單件上限 32 公斤。",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Zone 2 | Asia Pacific | 30 | 40 | 35 | 45"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch+",
+    "IndiGo Stretch+",
+    "Stretch+"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH",
+    "DPS"
+   ],
+   "pieces": 2,
+   "totalKg": 35,
+   "maxLinearCm": 158,
+   "notes": "費用頁亞太區額度為 30 或 40 公斤（Stretch+ 為 35 或 45），標準額度 20 公斤的航點取較低一組。單件上限 32 公斤。",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Zone 2 | Asia Pacific | 30 | 40 | 35 | 45"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch",
+    "IndiGo Stretch",
+    "Stretch"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "MY",
+    "CGK",
+    "VN",
+    "KH"
+   ],
+   "pieces": 2,
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "notes": "費用頁亞太區額度為 30 或 40 公斤（Stretch+ 為 35 或 45），標準額度 30 公斤的航點取較高一組。單件上限 32 公斤。",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Zone 2 | Asia Pacific | 30 | 40 | 35 | 45"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch+",
+    "IndiGo Stretch+",
+    "Stretch+"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "MY",
+    "CGK",
+    "VN",
+    "KH"
+   ],
+   "pieces": 2,
+   "totalKg": 45,
+   "maxLinearCm": 158,
+   "notes": "費用頁亞太區額度為 30 或 40 公斤（Stretch+ 為 35 或 45），標準額度 30 公斤的航點取較高一組。單件上限 32 公斤。",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Zone 2 | Asia Pacific | 30 | 40 | 35 | 45"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch",
+    "IndiGo Stretch",
+    "Stretch"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "AE",
+    "OM",
+    "KW",
+    "QA",
+    "BH",
+    "SA"
+   ],
+   "pieces": 2,
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "notes": "費用頁分區表所列額度，單件上限 32 公斤。",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Zone 3 | Middle East | 40 | 45"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch+",
+    "IndiGo Stretch+",
+    "Stretch+"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "AE",
+    "OM",
+    "KW",
+    "QA",
+    "BH",
+    "SA"
+   ],
+   "pieces": 2,
+   "totalKg": 45,
+   "maxLinearCm": 158,
+   "notes": "費用頁分區表所列額度，單件上限 32 公斤。",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Zone 3 | Middle East | 40 | 45"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch",
+    "IndiGo Stretch",
+    "Stretch"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "GB",
+    "NL",
+    "DK",
+    "GR",
+    "TR"
+   ],
+   "pieces": 2,
+   "totalKg": 46,
+   "maxLinearCm": 158,
+   "notes": "費用頁分區表所列額度，單件上限 32 公斤。",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Zone 7 | Europe | 46 | 46"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch+",
+    "IndiGo Stretch+",
+    "Stretch+"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "GB",
+    "NL",
+    "DK",
+    "GR",
+    "TR"
+   ],
+   "pieces": 2,
+   "totalKg": 46,
+   "maxLinearCm": 158,
+   "notes": "費用頁分區表所列額度，單件上限 32 公斤。",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Zone 7 | Europe | 46 | 46"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch",
+    "IndiGo Stretch",
+    "Stretch"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "MU"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "費用頁列有模里西斯的 Stretch 費率，但分區表未列非洲額度，依同頁一般額度填寫。單件上限 32 公斤。",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Free Check-in | 30kg (2 pieces) | 40 Kg (2 pieces)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "IndiGoStretch+",
+    "IndiGo Stretch+",
+    "Stretch+"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "MU"
+   ],
+   "pieces": 2,
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "notes": "費用頁列有模里西斯的 Stretch 費率，但分區表未列非洲額度，依同頁一般額度填寫。單件上限 32 公斤。",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Free Check-in | 30kg (2 pieces) | 40 Kg (2 pieces)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "聯營航班額度，每件上限 23 公斤。",
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "For EU codeshare sectors | 30kg per person (2 piece only**)",
+   "except": [
+    "RU",
+    "BY",
+    "UA"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "聯營航班額度，每件上限 23 公斤。",
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "For African Continent codeshares sectors | 30kg per person (2 piece only**)",
+   "except": [
+    "TZ",
+    "RE"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "聯營航班額度，每件上限 23 公斤。",
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "For US codeshare sectors | 46kg per person (2 piece only**)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "聯營航班額度，每件上限 23 公斤。",
+   "oneWay": true,
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "Ex-Australia: 46kg per person (2 piece only**)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Flexi Plus Fare"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "AU"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "聯營航班額度，每件上限 23 公斤。",
+   "oneWay": true,
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "Ex India: 30kg per person (2 piece only**)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "One handbag up to 7 kgs and 115 cms (L+W+H) allowed per passenger. Additionally, one personal article"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Hand baggage allowance | 12kg (1 piece only) | 12kg (1 piece only)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李",
+   "text": "嬰兒沒有免費託運額度，但可帶 1 件 7 公斤、三邊合計 115 公分內的手提行李，每名嬰兒另可免費攜帶 1 台嬰兒車。搭乘 Stretch 時規定相同。",
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "One stroller or baby pram per infant is allowed without any charge."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "title": "國內線超重與加件費",
+   "text": "機場超重費每公斤 800 盧比，預購 5 公斤 3,750 盧比、10 公斤 7,500 盧比。加帶一件另收件數費，且不含重量額度，加件的重量要另付超重費。",
+   "scope": "domestic",
+   "fee": "超重每公斤 INR 800；加件預購與機場均 INR 1,000 起",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Additional Per Piece | Domestic Sector (Starting) | Pre-Book Charges (Subject to Maximum of up to 2 Pieces)** | INR 1000"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重與加件費",
+   "text": "國際線超重費依航線計算。印度出發在機場付款，中東每公斤 1,500 盧比，中亞、非洲與中國 2,000 盧比，歐洲 3,000 盧比；預購較便宜。第三件起另收件數費，不含重量額度。",
+   "scope": "international",
+   "fee": "印度出發每公斤 INR 1,500–3,000；加件預購 INR 2,000–3,000",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "Ex-India to Dubai | INR | 3500 | 5900 | 11900 | 17800 | 23800 | 29700 | 35600 | 47500 | INR | 1500"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Lite 票種加購託運",
+   "text": "Lite 不含託運。國內線加購 1 件 15 公斤為 2,000 盧比；國際線加購 2 件共 20 公斤為 3,500 盧比，賈夫納航線為 1 件 15 公斤。預購和機場同價，超出部分另計超重費。",
+   "families": [
+    "Lite"
+   ],
+   "fee": "國內線 INR 2,000；國際線 INR 3,500",
+   "source": "https://www.goindigo.in/add-on-services/excess-baggage.html",
+   "quote": "For all international sectors except Jaffna, the baggage allowance is 20 Kgs (2 Pieces)."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "每件託運行李最重 32 公斤，即使願意付超重費也不能超過。",
+   "kg": 32,
+   "source": "https://www.goindigo.in/information/conditions-of-carriage.html",
+   "quote": "carrying more than 32kgs in one (1) checked-in luggage/baggage is not allowed, even with excess baggage charges"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大與特殊行李",
+   "text": "託運行李三邊合計以 158 公分為限。超過的紙箱或異形物品，以及 99 公分以上的電視，算特殊行李，除超重費外另收特殊行李費。",
+   "maxLinearCm": 158,
+   "fee": "國內線 INR 2,500；國際線 INR 4,000",
+   "source": "https://www.goindigo.in/baggage/special-baggage.html",
+   "quote": "IndiGo will levy a fee of INR 2500 (or equivalent in foreign currency) for Domestic flights and INR 4000 (or equivalent in foreign currency) for International flights"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材處理費",
+   "text": "滑雪用具、高爾夫球袋、自行車、衝浪板、潛水裝備等託運要付處理費，重量計入託運額度，並需在 48 小時前通知。Stretch 與 Stretch+ 免處理費。",
+   "fee": "預購：國內線 INR 2,000；國際線 INR 3,500",
+   "source": "https://www.goindigo.in/information/fees-and-charges.html",
+   "quote": "There will be no Sports Equipment ‘handling fee’ for Stretch and Stretch+ customers/passengers"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "軟袋包裝的吉他可當手提行李。其他樂器須妥善包裝後託運。大型樂器若要帶上機，須加購一個座位。",
+   "source": "https://www.goindigo.in/baggage/special-baggage.html",
+   "quote": "Guitars, if packed in soft cases, can be carried in hand baggage, however, other instruments have to be properly packed"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "只能放手提行李，且要放在隨手可及處，不可放上方置物櫃或託運，機上不可使用或充電。100 Wh 以下最多 2 個；超過 100 到 160 Wh 須在報到櫃檯取得同意，最多 2 個。端子要做防短路保護。",
+   "source": "https://www.goindigo.in/information/baggage-policy.html",
+   "quote": "Power banks and spare/loose lithium batteries are permitted only in hand baggage."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "ATR 小型機尺寸",
+   "text": "搭乘 ATR 螺旋槳機時，託運行李不可超過 152 × 58 × 101 公分。",
+   "source": "https://www.goindigo.in/information/baggage-policy.html",
+   "quote": "In ATRs, the dimension of a Checked-in Baggage must not exceed L 152 cm x W 58 cm x H 101 cm."
+  },
+  {
+   "category": "route",
+   "from": [
+    "DMM"
+   ],
+   "to": [
+    "IN"
+   ],
+   "title": "達曼出發的包裝限制",
+   "text": "從達曼出發只收旅行袋、行李箱，或包裝妥當且至少有一面平整的紙箱，尺寸不超過 76 × 51 × 31 公分。用繩子捆綁或毛毯包裹的行李不收。",
+   "oneWay": true,
+   "source": "https://www.goindigo.in/information/baggage-policy.html",
+   "quote": "For Customers traveling from Dammam, below mentioned items in these specified dimensions are only allowed to be carried as Checked-in Baggage"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內接國際的額度",
+   "text": "IndiGo 國內線與國際線開在同一訂位時，適用國際線額度。國內線若接其他航空公司的國際航班，每人 15 公斤，超出每公斤 700 盧比。",
+   "fee": "接他航時超重每公斤 INR 700",
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "IndiGo’s free baggage allowance for international sectors will apply only to bookings made on a single PNR."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯營航班的行李",
+   "text": "歐洲、非洲與美國聯營航段的手提行李以 1 件 8 公斤為限，澳洲聯營航段為 7 公斤。託運行李每件最重 23 公斤。由合作航空銷售或從海外出發的聯營航班，超重費依合作航空規定。",
+   "scope": "international",
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "For checked-in baggage, maximum 23kg/piece would be allowed"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "學生票加額",
+   "text": "年滿 12 歲的學生在官網提前 7 天購買學生票，可多帶 10 公斤託運行李，報到時須出示學生證。",
+   "families": [
+    "Student"
+   ],
+   "kg": 10,
+   "source": "https://www.goindigo.in/travel-information/en/6e-fares.html",
+   "quote": "get 10kg extra baggage allowance"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "需要輔具的旅客可將可折疊輪椅、拐杖、支架或義肢帶上機。",
+   "source": "https://www.goindigo.in/baggage/special-baggage.html",
+   "quote": "may board such items as Cabin Baggage, provided that the passenger is dependent upon them"
+  },
+  {
+   "category": "route",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "JED",
+    "MED"
+   ],
+   "oneWay": true,
+   "title": "飛往吉達、麥地那的額度",
+   "text": "官網列出的 30 公斤只適用從吉達或麥地那飛回印度的航班，且包含聖泉水。從印度出發的額度沒有列出，請以訂位畫面為準。",
+   "source": "https://www.goindigo.in/baggage/baggage-allowance.html",
+   "quote": "*Only for flights from Jeddah, Madinah to India."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購多座位的額度",
+   "text": "同一位旅客加購雙座位或多座位時，託運額度可多 10 公斤，超過仍要付超重費。",
+   "kg": 10,
+   "source": "https://www.goindigo.in/information/conditions-of-carriage.html",
+   "quote": "such Customer will get additional Baggage allowance of 10 kg"
+  }
+ ],
+ "gaps": [
+  "官網直接連線失敗，搜尋額度也已用完，本次只能比對保存的官網頁面，12 月當下的內容建議人工複查。",
+  "Stretch 國際線額度矛盾：條款寫 30／40 公斤，費用頁分區表寫 30–46 公斤，採分區表。亞太區的兩組數字未註明各適用哪些航點，依經濟艙標準額度對應。",
+  "費用頁把印度次大陸、中亞與非洲的 Stretch 標為未提供。先前搜尋摘要顯示的尼泊爾、馬爾地夫、可倫坡、達卡、賈夫納、奈洛比、巴庫、塞席爾額度找不到原文，已刪除。模里西斯依同頁一般額度填寫，Stretch+ 另有 35 公斤的說法。",
+  "UpFront 飛英國、荷蘭、丹麥，先前搜尋摘要顯示 40 公斤，但可核對的條款只寫標準額度加 5 公斤，故填 35 公斤。",
+  "倫敦、哥本哈根、雅典未列於官網額度表，暫依歐洲航段 30 公斤。上海、三蘭港、留尼旺查無額度，未收錄。",
+  "印度飛吉達、麥地那的經濟艙額度：額度頁只列回程 30 公斤。舊頁面與搜尋摘要的 25 或 30 公斤無法確認現行，已刪除。",
+  "尼泊爾件數矛盾：票價規則頁寫 1 件，運送條款寫國際線 2 件，故只填重量。",
+  "Super 6E 已移除：UpFront 條款提到 2026-01-28 以前的訂位適用 Super 6E 條款，費用頁也不再列這個票種，但舊介紹頁仍在。",
+  "Lite 是否可另帶個人物品，官網沒有明說。",
+  "費用頁列出澳紐區 Stretch 為 40／46 公斤，但條款寫聯營航班不提供 Stretch，故未收錄。"
+ ]
+}

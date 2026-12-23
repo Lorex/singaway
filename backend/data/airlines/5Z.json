@@ -1,0 +1,325 @@
+{
+ "iata": "5Z",
+ "name": "CemAir",
+ "nameEn": "CemAir",
+ "country": "ZA",
+ "website": "https://www.cemair.co.za",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+  "https://www.cemair.co.za/RedClass.html",
+  "https://bookings.flycemair.co.za/VARS/public/b/FlightCal.aspx",
+  "https://www.cemair.co.za/terms-and-conditions.html",
+  "https://www.cemair.co.za/TravelInfo.html?id=pets"
+ ],
+ "notes": "南非航空公司，飛南非國內線，以及約翰尼斯堡往返辛巴威、波札那的區域線。官網公開販售 Blue Class（經濟）與 Red Class（商務）兩種。Red Class 的行李數字出自官方訂位系統的票種說明，該網頁需先查詢航班才會顯示。部分 5Z 班號由南非航空（SA）執飛，適用執飛航空規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Blue Class"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Red Class"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Blue Class"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "Passengers are allowed 21kg of checked luggage on all domestic routes and 30kg on regional routes, which includes SkyCheck items."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Blue Class"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "scope": "domestic",
+   "totalKg": 21,
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "Passengers are allowed 21kg of checked luggage on all domestic routes and 30kg on regional routes, which includes SkyCheck items."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Red Class"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 30,
+   "source": "https://bookings.flycemair.co.za/VARS/public/b/FlightCal.aspx",
+   "quote": "1 x 21Kg Baggage Allowance + Extra Bag of 21kg For Domestic Routes; 1 x 30Kg Baggage Allowance + Extra Bag of 30kg For Regional Routes Only"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Red Class"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 21,
+   "source": "https://bookings.flycemair.co.za/VARS/public/b/FlightCal.aspx",
+   "quote": "1 x 21Kg Baggage Allowance + Extra Bag of 21kg For Domestic Routes; 1 x 30Kg Baggage Allowance + Extra Bag of 30kg For Regional Routes Only"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "Maximum weight: 7kg Maximum size: 36 x 23 x 56cm (including handles, pockets and wheels). Plus one small handbag/personal bag or a slimline laptop bag"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "Maximum weight: 7kg Maximum size: 36 x 23 x 56cm (including handles, pockets and wheels). Plus one small handbag/personal bag or a slimline laptop bag"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "帶 0 至 24 個月嬰兒的旅客可多託運 10 公斤。嬰兒車與安全座椅不包含在內，會按超重費率計公斤收費。",
+   "kg": 10,
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "Passengers travelling with infants (0-24 months) will be allowed an additional 10kg for the infant. This does not include a pram and/or car seat"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李費",
+   "text": "超過免費重量的行李按公斤計費，可線上預購或在機場付。超額行李屬候補性質，艙位不足時可能無法同班運送。",
+   "fee": "每公斤 ZAR 60；區域線飛往南非方向每公斤 USD 6",
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "R60.00 per kg; Regional (Inbound): USD6.00 per kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購座位帶大量行李",
+   "text": "想確保超額行李同班運送，可以向訂位中心加購一個座位，另得 80 公斤行李額度。",
+   "kg": 80,
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "To guarantee the carriage of excess baggage passengers may book an extra seat to avail themselves of an additional 80kg baggage allowance."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "即使加購超額行李，單件也不能超過 32 公斤，超過就要另走貨運。",
+   "kg": 32,
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "no single piece of luggage may exceed 32kg. Any bag over this limit must be shipped separately as cargo."
+  },
+  {
+   "category": "route",
+   "from": [
+    "JNB"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "約翰尼斯堡出發的行李形狀限制",
+   "text": "從約翰尼斯堡機場出發，一般託運行李要有至少一個平面，尺寸 90 × 45 × 72 公分以內。圓筒包、無平底的旅行袋與背帶外露的行李要改到超規櫃檯，也可付費包膜。",
+   "oneWay": true,
+   "fee": "機場包膜每件 ZAR 120",
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "Duffel bags, round bags (bags without a flat surface) and bags with long hanging straps are among the leading causes of baggage handling system blockages"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "JNB"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "約翰尼斯堡出發的超規行李",
+   "text": "從約翰尼斯堡機場出發，自行車、球具、樂器、嬰兒用品等要送超規櫃檯，每件最重 32 公斤，最大 250 × 80 × 75 公分，其中 CTB 航廈長度上限為 200 公分。汽車零件不收，只能走貨運。",
+   "oneWay": true,
+   "kg": 32,
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "Maximum permitted weight for OOG baggage is 32 kg."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材不含在免費額度內，要事先向訂位中心安排，每段航班收處理費，每件以 15 公斤為限，超過另收超重費。Red Class 可多帶一個 15 公斤以內的運動器材袋。",
+   "kg": 15,
+   "fee": "每段航班 ZAR 250",
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "Sporting equipment is subject to a handling fee of R250.00 per flight due to its size and fragile nature."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯程與分開購票",
+   "text": "與合作航空開在同一張機票時，適用合作航空機票上的行李額度。分開購票就只有國內線 21 公斤，超過要付費；國際旅客轉乘區域線為 30 公斤。",
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "All CemAir interline partner passengers are entitled to the baggage allowance specified on their partner-issued ticket, provided their booking is on one ticket for both flights."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "共掛班號航班",
+   "text": "由其他航空執飛的 5Z 班號，行李額度與收費適用執飛航空的規則。超額行李與運動器材要直接向執飛航空安排。",
+   "source": "https://www.cemair.co.za/terms-and-conditions.html",
+   "quote": "Baggage allowances for codeshare flights are governed by the Operating Carrier's rules applicable to the specific route and fare purchased."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "寵物",
+   "text": "國內線可帶貓狗。小型貓狗由飼主陪同且有空位時可進客艙，其餘走貨艙。要在起飛 72 小時前以電子郵件訂妥，並附上寵物籠照片。寵物籠要是可上鎖的硬質塑膠箱，另需出示狂犬病疫苗紀錄。",
+   "scope": "domestic",
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=pets",
+   "quote": "We're pleased to offer pet travel on all our domestic routes."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "只收狩獵或運動用槍，要在 72 小時前訂妥並付處理費，起飛 2 小時前到場申報。槍枝與彈藥分開鎖在硬殼箱內，彈藥每人最多 5 公斤。",
+   "source": "https://www.cemair.co.za/terms-and-conditions.html",
+   "quote": "The carriage of firearms must be pre-booked and confirmed with CemAir at least 72 hours before departure."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "行動電源、鋰電池與電子菸只能放手提行李帶上機，不能託運。官網以圖示列出，沒有註明瓦時或數量上限。",
+   "source": "https://www.cemair.co.za/TravelInfo.html?id=baggage",
+   "quote": "The following items are only permitted on board the aircraft in hand baggage. [Battery Bank, e-Cigarettes, Lithium Batteries]"
+  }
+ ],
+ "gaps": [
+  "行動電源與鋰電池只有「限手提」的圖示，官網沒有寫瓦時或數量上限。",
+  "樂器沒有專屬的額度或收費說明，只列在約翰尼斯堡機場的超規行李品項中。",
+  "Red Class 官網介紹頁只寫「額外託運額度」，件數與重量來自官方訂位系統票種說明。",
+  "經濟艙：行李頁以總重 21／30 公斤表示，訂位系統寫「1 x 21Kg」「1 x 30Kg」。採總重，未列件數上限。",
+  "Red Class 的手提限制沒有另外說明，沿用全體旅客的 7 公斤規定。",
+  "除約翰尼斯堡機場規定外，查不到一般託運行李的尺寸上限。",
+  "槍枝處理費沒有公布金額。"
+ ]
+}

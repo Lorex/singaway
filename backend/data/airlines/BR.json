@@ -1,0 +1,504 @@
+{
+ "iata": "BR",
+ "name": "長榮航空",
+ "nameEn": "EVA Air",
+ "country": "TW",
+ "website": "https://www.evaair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.evaair.com/zh-tw/plan-and-book/fare-family/introducing-fare-family/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+  "https://www.evaair.com/en-global/fly-prepare/baggage/free-baggage/checked-baggage/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/general-information/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/excess-baggage-and-other-optional-fees/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/sporting-equipment/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/musical-instruments/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/cabin-baggage/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/wheelchairs-scooters-mobility-aids-assistive-devices/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/additional-baggage-information/restrictions/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/travelling-with-pets/",
+  "https://www.evaair.com/zh-tw/about-eva-air/news/travel-news/2026-08-31-evaair-will-raise-baggage-fees-from-september-29.html"
+ ],
+ "notes": "適用長榮與立榮自營國際線。經濟艙額度依票種與航程而定：短程為亞洲地區間，長程為往返美國、加拿大、歐洲、澳洲、紐西蘭。豪經與商務各票種、各航線同額度。含他航航段時依主承運人規定；起訖點在美國或加拿大時，依機票上第一家航空公司的規定。以 EVABidDeal 競標升等者仍用原票額度。實際額度以機票所示為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "輕省",
+    "基本",
+    "經典",
+    "尊寵"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "輕省",
+    "Basic",
+    "基本"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "短程航線 (往返亞洲地區間)…尊寵 (B/Y) / 經典 (Q/H/M) ：兩件各23公斤(50磅) 基本 (V/W/S) / 輕省 (A)：一件23公斤(50磅)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "經典",
+    "Up",
+    "尊寵",
+    "Infinity MileageLands Award Ticket",
+    "無限萬哩遊酬賓機票"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "短程航線 (往返亞洲地區間)…尊寵 (B/Y) / 經典 (Q/H/M) ：兩件各23公斤(50磅) 基本 (V/W/S) / 輕省 (A)：一件23公斤(50磅)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "輕省"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "@EUROPE",
+    "@AUSTRALIA_NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "長程航線…尊寵 (B/Y) / 經典 (Q/H/M) / 基本 (V/W/S)：兩件各23公斤(50磅) 輕省 (A) ： 一件23公斤(50磅)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "基本",
+    "Standard",
+    "經典",
+    "Up",
+    "尊寵",
+    "Infinity MileageLands Award Ticket",
+    "無限萬哩遊酬賓機票"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "@EUROPE",
+    "@AUSTRALIA_NZ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "長程航線…尊寵 (B/Y) / 經典 (Q/H/M) / 基本 (V/W/S)：兩件各23公斤(50磅) 輕省 (A) ： 一件23公斤(50磅)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "豪華經濟艙 尊寵 (K) / 經典 (T/L) / 基本 (P)： 兩件各23公斤(50磅)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "皇璽桂冠艙 / 桂冠艙 / 商務艙 尊寵 (C) / 經典 (J) / 基本 (D)：兩件各32公斤(70磅)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品三邊合計不得超過 80 公分，超過則計入手提行李。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+   "quote": "豪華經濟艙/經濟艙之旅客僅能攜帶一件7公斤/15磅以下的手提行李(登機箱)進入機艙。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品三邊合計不得超過 80 公分，超過則計入手提行李。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+   "quote": "豪華經濟艙/經濟艙之旅客僅能攜帶一件7公斤/15磅以下的手提行李(登機箱)進入機艙。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品三邊合計不得超過 80 公分，超過則計入手提行李。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+   "quote": "乘坐皇璽桂冠艙/桂冠艙/商務艙的旅客可以攜帶兩件手提行李上機，每件重量不得超過7公斤/15磅。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不占位嬰兒託運額度",
+   "text": "不占位嬰兒不論航線與艙等，都可免費託運 1 件，重量上限和同艙等成人相同（經濟、豪經 23 公斤，商務 32 公斤）。",
+   "pieces": 1,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "*不佔位嬰兒 (不論航線艙等) - 一件，每件行李重量與同艙等成人之額度一樣。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車、搖籃與安全座椅",
+   "text": "每名嬰兒或兒童可另外免費託運 1 件折疊式嬰兒車、攜帶式搖籃或安全座椅。客艙空間足夠時，也可當手提行李帶上機。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "每個嬰兒或兒童可選擇將攜帶之折疊式嬰兒車、攜帶式搖籃或安全座椅，當成另一件免費託運行李"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超重費",
+   "text": "單件超過 23 公斤、32 公斤以內，加收 1 件超額行李費。32 至 45 公斤收 3 件，且須經長榮核可，無法重新分裝者應在出發前 48 小時聯絡客服。超過 45 公斤只能走貨運。商務艙免費額度本身為每件 32 公斤。",
+   "fee": "23 至 32 公斤：1 件費；32 至 45 公斤：3 件費",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/excess-baggage-and-other-optional-fees/",
+   "quote": "23公斤(50磅) < 重量 ≦ 32公斤(70磅): 每件收取1件超額行李費用。"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超大費",
+   "text": "託運行李三邊合計上限為 158 公分（含輪子與把手）。158 至 203 公分加收 1 件超額行李費，203 至 292 公分收 3 件，超過 292 公分只能走貨運。",
+   "maxLinearCm": 292,
+   "fee": "158 至 203 公分：1 件費；203 至 292 公分：3 件費",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/excess-baggage-and-other-optional-fees/",
+   "quote": "158公分(62英吋) < 總尺寸 ≦ 203公分(80英吋)：每件需付1件超額行李費用。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超件費（台灣往返，機場收費）",
+   "text": "台灣往返每件：日韓、港澳、中國與東南亞主要國家 160 美元，澳紐、印度、關島與帛琉 210 美元，洛杉磯、西雅圖、舊金山、溫哥華 240 美元，其他北美與歐洲航點 270 美元。加拿大出發改收加幣，不含台灣的航程另有費率。",
+   "fee": "每件 USD 160 / 210 / 240 / 270 / 290",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/excess-baggage-and-other-optional-fees/",
+   "quote": "台灣前往 第一區 160 | 第二區 210 | 第三區 240 | 第四區 270 | 第五區 290"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預付超額行李 9 折",
+   "text": "開票後到起飛前 4 小時可在官網預購，享 9 折，每人最多 5 件。台灣往返每件 144、189、216、243 或 261 美元，依區域而定，加拿大出發改收加幣。只限長榮開立的機票與自營航班，超重、超大、運動器材和寵物不適用。",
+   "fee": "每件 USD 144 / 189 / 216 / 243 / 261",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/excess-baggage-and-other-optional-fees/",
+   "quote": "於航班起飛前4小時預付超額行李費用即享9折優惠"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "TW"
+   ],
+   "oneWay": true,
+   "title": "加拿大出發超件費",
+   "text": "行程從加拿大出發時以加幣計費：溫哥華飛台灣每件 340 加幣，多倫多等其他加拿大航點飛台灣每件 380 加幣。起飛前 4 小時以前在官網預購，分別為 306 與 342 加幣。",
+   "fee": "每件 CAD 340 / 380；預購 CAD 306 / 342",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/excess-baggage-and-other-optional-fees/",
+   "quote": "適用自加拿大出發之航線 幣別: 加幣/每件收費 第三區前往 台灣 340…第四區前往 台灣 380"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "官網列出的高爾夫球具、自行車、滑雪、潛水、衝浪板等器材計入免費託運件數。單件超過 23 公斤、32 公斤以內收 1 件超額行李費；總尺寸 203 公分以內不收超大費，203 至 292 公分收 3 件。多數器材須在訂位時告知。",
+   "maxLinearCm": 292,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/sporting-equipment/",
+   "quote": "總尺寸 ≦ 203公分(80英吋)：不收取超尺寸費用。"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與寵物舊制到期",
+   "text": "2026 年 9 月 28 日前開票或改票，且在 2027 年 3 月 31 日前搭乘者，運動器材和寵物的件數計算仍用舊制（例如器材 23 至 32 公斤只收 0.5 件，277 公分以內不收超大費）。之後搭乘一律用新制。",
+   "effectiveFrom": "2027-04-01",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/sporting-equipment/",
+   "quote": "2026年9月28日(含)前開/改票，實際搭乘日2027年3月31日後。 重量尺寸限制依新制，單件超額行李費率依新制。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "每人可帶 1 件小型樂器上機，含琴箱三邊合計 125 公分、7 公斤以內，會計入手提額度。託運樂器比照一般行李計件，須用硬殼箱，不收軟袋包裝。大提琴等大型樂器可在起飛前 48 小時洽客服加購座位。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/musical-instruments/",
+   "quote": "小型樂器(包含樂器箱)長寬高總和不超過125公分(49英吋)且重量小於7公斤(15磅)，並將計入您的手提行李額度。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人最多 2 個，備用鋰電池不得託運。100 瓦時以下的備用電池最多 20 個；超過 100、160 瓦時以下須經長榮同意，最多 2 個；超過 160 瓦時禁止攜帶。行動電源沒有清楚標示規格的也不能帶。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/additional-baggage-information/restrictions/",
+   "quote": "自2026年3月31日起，每個人最多可攜帶兩個行動電源上機。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機上禁用行動電源",
+   "text": "進入飛機後禁止使用行動電源，也不能替行動電源或備用鋰電池充電。這些電池要隨身攜帶或放在前方座位下，不可放進座位上方置物箱。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/additional-baggage-information/restrictions/",
+   "quote": "人員自進入航空器後禁止使用行動電源及對行動電源、備用鋰電池充電。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱與電動代步工具",
+   "text": "電池可拆的智慧行李箱託運前，要先取出電池並帶上客艙。電池不可拆且超過 2.7 瓦時的行李箱，手提和託運都不收。電動滑板、平衡車等鋰電池代步工具一律禁止攜帶或託運。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/additional-baggage-information/restrictions/",
+   "quote": "鋰金屬含量超過0.3g或鋰電池瓦特小時數超過2.7Wh時，一律禁止手提或託運"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "行動不便旅客自用的輪椅、電動車、助行器等輔具（含電池）可免費託運。可折疊的手動輪椅與小型輔具在符合法規時可帶進客艙。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/wheelchairs-scooters-mobility-aids-assistive-devices/",
+   "quote": "免費託運(無額外費用)。 限行動不便旅客攜帶使用。"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "星空聯盟會員加額",
+   "text": "無限萬哩遊鑽石卡、金卡、銀卡，以及其他星空聯盟航空的金卡會員，可多託運 1 件：商務艙 32 公斤，豪經與經濟艙 23 公斤。銀卡優惠與他航金卡優惠限定的航班不同，非星盟航段不適用。",
+   "pieces": 1,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "無限萬哩遊鑽石卡/金卡/*銀卡會員 - 一件行李優惠，重量依據訂位艙等提供。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運",
+   "text": "只收犬、貓、兔，須在起飛前 48 小時預訂，每位占位旅客最多 2 籠，不能算進免費額度。含籠 23 公斤以下收 2 件超額行李費，23 至 32 公斤收 3 件，32 至 45 公斤收 4 件。A321 不收，B787 長程線不收。",
+   "fee": "2 / 3 / 4 件超額行李費",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/travelling-with-pets/",
+   "quote": "重量(含籠子) ≦ 23公斤(50磅)：收取2件超額行李費用。"
+  }
+ ],
+ "gaps": [
+  "舊資料的航線範圍只列台灣往返部分國家；官網寫全航線適用，已改為亞洲地區間與美加歐澳紐兩類，另補上酬賓機票、特殊規則。",
+  "官網短程只寫往返亞洲地區間，關島、帛琉、中亞與中東是否屬短程沒有說明，經濟艙這些地區留空。",
+  "團體票（G 艙）長程 2 件、短程 1 件各 23 公斤，屬非公開販售，未列入 checked。",
+  "學生票與打工度假票的行李額度在官網查不到，也查不到移工或海員加額。",
+  "官網未寫明不占位嬰兒能否另帶一件手提行李，只說機上嬰兒用品合計不超過 5 公斤。",
+  "行李基本須知寫超過 32 公斤須分裝，超額行李頁則列 32 至 45 公斤經核可可收 3 件費用，已合併說明。",
+  "不含台灣的航程與加拿大出發往其他區域的超件費率未逐一列出，官網費率表有完整矩陣。",
+  "核對時長榮官網對程式下載回 403，沒有繞過；改以同日稍早由官方網址下載的原始網頁逐條核對，各數字皆相符。"
+ ]
+}

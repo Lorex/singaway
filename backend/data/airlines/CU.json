@@ -1,0 +1,517 @@
+{
+  "iata": "CU",
+  "name": "古巴航空",
+  "nameEn": "Cubana de Aviación",
+  "country": "CU",
+  "website": "https://www.cubana.cu",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+    "https://www.cubana.cu/4/equipaje/equipaje-de-mano",
+    "https://www.cubana.cu/4/equipaje/equipajes-especiales",
+    "https://www.cubana.cu/4/equipaje/articulos-limitados-o-restringidos",
+    "https://www.cubana.cu/4/equipaje/viajando-con-mascotas",
+    "https://www.directoriocubano.info/actualidad/vuelos-santiago-de-cuba-diciembre-2026/",
+    "https://www.directoriocubano.info/?p=138816",
+    "https://www.directoriocubano.info/?p=111109"
+  ],
+  "notes": "額度取自官網行李頁的表格圖，表中只分 Primera Clase 與 Económica。訂票平台可能把前艙標成商務或頭等，因此兩個艙等套用同一列。官網表示額度會依旅行日期、起訖地與票價不同，請以機票記載為準。據第三方報導，馬德里航線自 2026 年 5 月 12 日取消，2026 年 12 月仍有哈瓦那到聖地牙哥的每週國內線；其他國際線是否營運未能確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "INTERNACIONALES | ECONÓMICA: 1 Pieza de 23Kg（官網表格圖）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "CU"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "DOMÉSTICO | FRANQUICIA: 20 kg | EXCESO DE EQUIPAJE: 21 - 23 kg（官網表格圖）"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "INTERNACIONALES | PRIMERA CLASE: 2 Piezas de 23 Kg c/u.（官網表格圖）"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "CU"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "DOMÉSTICO | FRANQUICIA: 20 kg | EXCESO DE EQUIPAJE: 21 - 23 kg（官網表格圖）"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "INTERNACIONALES | PRIMERA CLASE: 2 Piezas de 23 Kg c/u.（官網表格圖）"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "CU"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "DOMÉSTICO | FRANQUICIA: 20 kg | EXCESO DE EQUIPAJE: 21 - 23 kg（官網表格圖）"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        52,
+        41,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        50,
+        40,
+        20
+      ],
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-de-mano",
+      "quote": "INTERNACIONAL | ECONÓMICA: 10 kg; 52 cm x 41 cm x 23 cm（官網表格圖）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "CU"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        52,
+        41,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        50,
+        40,
+        20
+      ],
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-de-mano",
+      "quote": "DOMÉSTICO | ECONÓMICA: 5 kg; 52 cm x 41 cm x 23 cm（官網表格圖）"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        52,
+        41,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        50,
+        40,
+        20
+      ],
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-de-mano",
+      "quote": "INTERNACIONAL | PRIMERA CLASE: 10 kg; 52 cm x 41 cm x 23 cm（官網表格圖）"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "CU"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        52,
+        41,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        50,
+        40,
+        20
+      ],
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-de-mano",
+      "quote": "DOMÉSTICO | PRIMERA CLASE: 10 kg; 52 cm x 41 cm x 23 cm（官網表格圖）"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        52,
+        41,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        50,
+        40,
+        20
+      ],
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-de-mano",
+      "quote": "INTERNACIONAL | PRIMERA CLASE: 10 kg; 52 cm x 41 cm x 23 cm（官網表格圖）"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "CU"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        52,
+        41,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        50,
+        40,
+        20
+      ],
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-de-mano",
+      "quote": "DOMÉSTICO | PRIMERA CLASE: 10 kg; 52 cm x 41 cm x 23 cm（官網表格圖）"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "未滿 2 歲的嬰兒可託運 10 公斤，行李三邊合計不超過 158 公分。若嬰兒占用座位，適用成人票的行李額度。",
+      "kg": 10,
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "Los bebés que no hayan cumplido los 2 años de edad tienen una franquicia permitida de 10 Kg."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒用品可帶上機",
+      "text": "除手提行李外，可另帶小型折疊嬰兒車和裝有尿布、母乳的嬰兒用品袋。大型嬰兒車可在櫃檯交付託運。",
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-de-mano",
+      "quote": "Accesorios para niños, como coche plegable pequeño para bebé"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童行李額度",
+      "text": "2 至 11 歲兒童的行李額度與規定和成人票旅客相同。",
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "Los niños/as de entre 2 y 11 años disponen de la franquicia y de la política de equipaje equivalente a la de un pasajero que viaja con tarifa de adulto."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "title": "國際線超重與單件上限",
+      "text": "國際線單件 24 至 32 公斤會加收超重費，每件最重 32 公斤。官網沒有列出費用。",
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "De 24-32 Kg se aplica un cargo por Exceso. / El peso máximo permitido por maleta es de 32 kg."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "CU"
+      ],
+      "scope": "domestic",
+      "title": "國內線超重",
+      "text": "國內線免費額度為 20 公斤，21 至 23 公斤以超額行李計費。官網沒有列出費用。",
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "DOMÉSTICO | FRANQUICIA 20 kg | EXCESO DE EQUIPAJE 21 - 23 kg"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "title": "國際線超大行李",
+      "text": "國際線行李三邊合計 159 至 294 公分視為超額行李，須付費，並視機上空間決定能否載運。超過 294 公分不能託運，須改以貨運寄送，且不保證同班機抵達。",
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "Las piezas con una dimensión lineal entre 159 y 294 cm o 63 y 115 pulgadas, se consideran exceso de equipaje"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "CU"
+      ],
+      "scope": "domestic",
+      "title": "國內線不收超大行李",
+      "text": "國內線行李三邊合計不得超過 158 公分，超過者必須提早以貨運寄送，不保證與旅客同班機抵達。",
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-facturado",
+      "quote": "No se permiten equipajes que excedan las dimensiones de la tabla. Estos deben ser despachados por carga"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "可託運高爾夫球具、非機動單人腳踏車、釣具、潛水裝備和衝浪板等。特殊行李會加收費用，原則上不含在免費額度內，超重或超大時另計。衝浪板每人最多 2 片、同裝一袋且不超過 23 公斤，須於購票時或起飛 48 小時前預約。",
+      "source": "https://www.cubana.cu/4/equipaje/equipajes-especiales",
+      "quote": "De acuerdo con nuestra política, no están incluidos en la franquicia libre permitida."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "title": "樂器手提",
+      "text": "國際線可帶裝在琴盒內的樂器上機。三邊合計 90 公分以內可取代個人物品，115 公分以內可取代手提行李。吉他、小提琴與中提琴須先拆下琴弦。超過限制時須託運，或加購座位。",
+      "source": "https://www.cubana.cu/4/equipaje/equipajes-especiales",
+      "quote": "Cada instrumento debe estar dentro de su estuche y medir hasta 115 cm o 45’’ lineales"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器託運",
+      "text": "樂器連同琴盒三邊合計不超過 158 公分且不超過 23 公斤，可算入託運額度，弦須放鬆。大提琴、低音提琴等大型樂器不含在額度內，上限為 294 公分、32 公斤，另依行李規定收費。",
+      "source": "https://www.cubana.cu/4/equipaje/equipajes-especiales",
+      "quote": "medir hasta 158 cm o 62’’ lineales (alto + largo + alto) y pesar hasta 23kg"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "醫療用品與輔具",
+      "text": "除手提行李外，可另帶折疊輪椅、拐杖和個人氧氣瓶等醫療用品上機。攜帶氧氣瓶前請先向航空公司確認安全規定。",
+      "source": "https://www.cubana.cu/4/equipaje/equipaje-de-mano",
+      "quote": "Material médico (silla de ruedas plegable, muletas, balones de oxígeno personales etc…)"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "客艙只接受導盲犬和文件齊全的約克夏犬。其他寵物須裝籠放在貨艙，寵物與籠子的重量合計按超額行李收費。",
+      "source": "https://www.cubana.cu/4/equipaje/viajando-con-mascotas",
+      "quote": "El transporte de animales se realizará como exceso de equipaje"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不可託運的物品",
+      "text": "玻璃等易碎品、易腐壞食品、種子、鮮花、蔬果、肉品和植物都不能放進託運行李。",
+      "source": "https://www.cubana.cu/4/equipaje/articulos-limitados-o-restringidos",
+      "quote": "NO PUEDEN transportarse como equipaje de bodega"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電視與電腦螢幕",
+      "text": "40 吋以內的電視與螢幕可在國內線和國際線託運。超過 40 吋至 60 吋的電視只有國際線接受。這類物品屬特殊行李，須簽有限責任聲明並加收費用。",
+      "source": "https://www.cubana.cu/4/equipaje/equipajes-especiales",
+      "quote": "Listado de equipos grandes (Solo en vuelos Internacionales) TV (más de 40” y hasta 60”)"
+    }
+  ],
+  "gaps": [
+    "官網只列出表格圖，沒有註明生效日；圖檔於 2023 年 11 月上傳，目前仍在現行頁面使用。",
+    "國內線額度有出入：官網為 20 公斤，21 至 23 公斤計超額；第三方於 2025 年 5 月轉述機場公告為 1 件 23 公斤，超重可付費至 30 公斤。本檔採官網數字。國內線表格未分艙等，因此各艙等套用同一額度。",
+    "官網說額度會依票價不同，但沒有列出票種名稱或各票種額度；familySets 的 * 代表官網表格的艙等額度。",
+    "第三方曾提到馬德里、巴黎等航線有不同額度，官網查無現行依據，未收錄。",
+    "超額、超重與特殊行李的費用，以及行動電源和備用鋰電池規定，官網行李頁都沒有列出。",
+    "訂票平台如何標示 Primera Clase 未能確認，business 與 first 為同一官方艙等的對應。",
+    "官網在 2026-12-23 下午拒絕連線，第二次核對改用同日上午存下的官網頁面與表格圖原檔，內容相符。",
+    "特殊行李是否計入免費額度，官網同一頁說法不一：總則說不含在內，小型品項又說部分可計入，沒有列出是哪些品項。"
+  ]
+}

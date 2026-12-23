@@ -1,0 +1,429 @@
+{
+ "iata": "UL",
+ "name": "斯里蘭卡航空",
+ "nameEn": "SriLankan Airlines",
+ "country": "LK",
+ "website": "https://www.srilankan.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+  "https://www.srilankan.com/en_uk/corporate/faq-details?type=15",
+  "https://www.srilankan.com/en_uk/Corporate/conditions-of-carriage-for-passengers-and-baggage",
+  "https://www.srilankan.com/en_uk/special-offers/pre-purchase-baggage",
+  "https://www.flysmiles.com/flysmiles/redeem-miles-for-excess-baggage",
+  "https://www.flysmiles.com/flysmiles/member-privilege-chart",
+  "https://www.flysmiles.com/flysmiles/student-club-member"
+ ],
+ "notes": "額度依艙等而定，官網常見問答說明票種（fare family）不影響行李額度。往返北美、中美、南美採計件制，其他航線採計重制，美洲航段由共掛或聯運夥伴營運。官網註明特定期間、航線、票價或旅行社票可能例外，以電子機票為準。隨身行李之外，另可帶筆電、手提包或免稅品、外套、雨傘與小型相機。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "For routings excluding destined to / from North, Central and South America: Economy Class 30kg 158cm/ 62 inch"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "For routings excluding destined to / from North, Central and South America: Business Class 40kg 158cm/ 62 inch"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "For routings destined to/from North, Central and South America: Economy Class 158cm/ 62 inch 2 23 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "For routings destined to/from North, Central and South America: Business Class 158cm/ 62 inch 2 32 kg each"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "personalPieces": 1,
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "Each piece of hand baggage must weigh no more than 7 kg and measure no more than a total of 115cm (l+h+w). In Economy Class, passengers are allowed one piece",
+   "maxLinearCm": 115
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 7,
+   "personalPieces": 1,
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "Each piece of hand baggage must weigh no more than 7 kg and measure no more than a total of 115cm (l+h+w). In Business Class, passengers are allowed 2 pieces",
+   "maxLinearCm": 115
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度（美洲以外）",
+   "text": "往返美洲以外的航線，各艙等嬰兒可託運 10 公斤，行李三邊合計不超過 115 公分。",
+   "kg": 10,
+   "except": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "Infant -All classes 10kg 115 cm/ 45 inch"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "title": "嬰兒託運額度（美洲）",
+   "text": "往返北美、中美與南美的航線，各艙等嬰兒可託運 1 件 23 公斤，三邊合計不超過 158 公分。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "Infant -All classes 158cm/ 62 inch 1 23Kg"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒隨身用品",
+   "text": "帶嬰兒的旅客可多帶 1 個裝嬰兒食品與尿布的包包，尺寸 56×36×23 公分、5 公斤以內。另可帶嬰兒提籃或可完全折疊的嬰兒車，客艙空間不足時改為託運。",
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "One Cabin Bag 56cm x 36cm x 23cm (115cm) weight of 5 kgs for passengers travelling with Infants"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "不論免費額度多少，單件託運行李都不得超過 32 公斤。",
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "regardless of your baggage allowance, one piece must not exceed 32kgs due to safety reasons"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "LK"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美洲以外超重費",
+   "text": "美洲以外航線超出額度的行李按公斤計費。斯里蘭卡出發，南亞每公斤 10 美元、中東 13 美元、東南亞與中國及台灣 19 美元、日韓、歐洲與非洲 31 美元、澳洲與紐西蘭 38 美元。",
+   "fee": "機場每公斤 USD 10–38（斯里蘭卡出發）",
+   "oneWay": true,
+   "except": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "You would need to pay per kilogram of weight that exceeds your free baggage allowance."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "title": "美洲線超件與超重費",
+   "text": "往返美洲的航線，多帶 1 件收 250 美元，單件上限 32 公斤。經濟艙行李由 23 公斤加重到 32 公斤，每件收 75 美元。",
+   "fee": "超件 USD 250；經濟艙超重 USD 75",
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "Economy Class: Overweight charges 23kg - 32kg USD 75; Extra piece Charge USD 250; Maximum weight of extra piece 32kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "線上預購加購行李",
+   "text": "美洲以外航線可在起飛 3 小時前預購額外行李，每 5 公斤為一單位，最多 50 公斤。5 至 25 公斤比機場價至少便宜 20%，30 至 50 公斤至少便宜 15%。嬰兒票不適用。",
+   "except": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "source": "https://www.srilankan.com/en_uk/special-offers/pre-purchase-baggage",
+   "quote": "Pre-paid extra baggage can be purchased in blocks of 5kg up to 50kg. … 5kg – 25kg 20% Upwards from Airport rates"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "單件託運行李三邊合計超過 158 公分，每件收 50 美元，能否承運視機型而定。運動器材另依專屬規定處理。",
+   "fee": "每件 USD 50",
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "when a piece of baggage exceeds the total dimension of 158cm (height + length + width), a charge of USD 50 per oversized bag will be charged"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫、滑雪、潛水、衝浪或風浪板裝備及自行車，各可有 1 套計入免費額度，多的按超重費計收。美洲線另收時每套 250 美元，上限 32 公斤。自行車須轉正或拆下把手、輪胎放氣、拆下或內摺踏板並裝箱。",
+   "fee": "美洲線每套 USD 250",
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "01 set can be included in the Free Baggage allowance. If more than one set is carried, normal excess baggage charges shall apply for the extra set/s."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "符合隨身行李尺寸的小型樂器可免費帶上機。放不進置物櫃的樂器可另購座位，重量不得超過 75 公斤，須事先聯絡客服，也可改為託運並計入行李額度。",
+   "source": "https://www.srilankan.com/en_uk/Corporate/conditions-of-carriage-for-passengers-and-baggage",
+   "quote": "If the instrument (such as bass or cello) does not fit into the overhead bin or exceeds standard cabin baggage dimensions or weight, you may purchase an additional seat"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池只能隨身攜帶，須個別包好防止短路。100Wh 以內合計最多 20 個。超過 100Wh、不超過 160Wh 須經航空公司同意，最多 2 個。",
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "Power Banks are permitted in carry- on baggage only. … Maximum of two spare batteries in carry-on baggage only."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱與電動代步工具",
+   "text": "內建鋰電池的行李箱託運前必須拆下電池，拆不下來不能承運。使用鋰電池的電動平衡車、獨輪車等小型代步工具，託運或隨身都禁止。",
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "If the battery cannot be removed, the bag will not be allowed."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具",
+   "text": "需要輔具的旅客，可在託運與隨身額度外免費攜帶，不分艙等。輪椅等大型輔具可能需要託運，請在訂位時告知。",
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "will be allowed to carry them free of charge over and above the checked and hand luggage allowance irrespective of their cabin class"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "貓、狗、兔子、鳥與觀賞魚可當託運行李。寵物連同籠子與飼料一律按超重費計收，不能使用免費額度。部分機型貨艙無法載運寵物，須先向訂票處預留。",
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "Pets carried as checked baggage shall be charged at the normal excess baggage rate … irrespective of the Free Baggage Allowance."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "FlySmiLes 會員加額",
+   "text": "計重航線上，白金卡會員多 20 公斤、金卡多 15 公斤、Classic 多 5 公斤免費託運額度。",
+   "source": "https://www.flysmiles.com/flysmiles/member-privilege-chart",
+   "quote": "Complimentary Excess Baggage Allowance Weight Policy (kg) 20 | 15 | 05"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "用哩程換超重行李",
+   "text": "會員可用 FlySmiLes 哩程兌換額外行李，以 5 公斤為單位，每航班最多 60 公斤，不含機票與會員等級原有額度。報到時須出示兌換券，能否承運視載重而定。",
+   "fee": "每 5 公斤單程約 4,800–18,750 哩",
+   "source": "https://www.flysmiles.com/flysmiles/redeem-miles-for-excess-baggage",
+   "quote": "FlySmiLes members will be permitted to carry a maximum of 60kgs Excess Baggage per flight"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "學生會員換行李優惠",
+   "text": "FlySmiLes 學生會員用哩程兌換超重行李較便宜。斯里蘭卡往返英國、日本或澳洲，每 5 公斤單程 13,500 哩，一般會員為 15,000 哩。",
+   "source": "https://www.flysmiles.com/flysmiles/student-club-member",
+   "quote": "Special Excess Baggage Redemption rates for our Student Club Members."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "共掛與聯程航班",
+   "text": "行程含其他航空公司營運的航段時，行李額度可能不同，以機票標示為準。用哩程兌換的額外行李也只適用斯里蘭卡航空自行營運的航班。",
+   "source": "https://www.srilankan.com/en_uk/plan-and-book/luggage",
+   "quote": "If your journey involves multiple airline partners, please note that baggage allowance may vary from the information provided above."
+  }
+ ],
+ "gaps": [
+  "隨身行李尺寸官網不一致：行李頁與常見問答寫三邊合計 115 公分，運送條款寫 46×36×20 公分。採用旅客行李頁的 115 公分。",
+  "運送條款寫額度依票種而定，常見問答則說票種不影響額度、依艙等計算。採用後者，並依艙等列為單一額度。",
+  "超大行李官網不一致：行李頁寫每件收 50 美元，常見問答寫超過 158 公分且 32 公斤的行李不收託運。採用行李頁。",
+  "官網只寫「North, Central and South America」，未說明加勒比海地區，這裡依地理位置歸入美洲計件制。",
+  "滑雪裝備在美洲以外航線的計費文字有特別算法（11 公斤以內按 3 公斤計），適用條件不明，沒有寫入。",
+  "超重費只列斯里蘭卡出發的費率，其他出發地為每公斤 10 至 56 美元。會員在計件航線的加額，頁面沒有顯示數字。"
+ ],
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ]
+}

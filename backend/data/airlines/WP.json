@@ -1,0 +1,237 @@
+{
+ "iata": "WP",
+ "name": "瓦薩亞航空",
+ "nameEn": "Wasaya Airways",
+ "country": "CA",
+ "website": "https://wasaya.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://wasaya.com/passenger-rights/passenger-information/",
+  "https://wasaya.com/wp-content/uploads/2025/11/Domestic-Tarriff-112425.pdf",
+  "https://wasaya.com/travel-tips/pets-in-the-cabin/",
+  "https://wasaya.com/services/dangerous-goods/",
+  "https://wasaya.com/wp-content/uploads/2025/05/IATA-Passengers_Travelling_with_Lithium_Battery.pdf",
+  "https://wasaya.com/passenger-rights/lost-or-damaged-baggage/",
+  "https://wasaya.com/travel-tips/alcohol-illegal-substances/",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=WP",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=WT"
+ ],
+ "notes": "加拿大安大略西北部的原住民航空，只飛國內線。IATA 官方代碼查詢顯示 Wasaya 為 WP，舊資料常見的 WT 目前登記給西班牙的 Swiftair，所以檔名用 WP。Econo、Flex、Freedom 票種的行李額度沒有差別。31.8 公斤（70 磅）是 2 件託運加 1 件手提的合計上限。航班客滿時，只保證手提加 1 件 25 磅的行李同機。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 31.8,
+   "maxLinearCm": 158,
+   "source": "https://wasaya.com/passenger-rights/passenger-information/",
+   "quote": "included baggage allowance is 2 pieces of checked-in baggage and one piece of carry-on, the total of which may not exceed 31. 8 kg (70 pounds)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5.9,
+   "source": "https://wasaya.com/passenger-rights/passenger-information/",
+   "quote": "Carry-on baggage must not exceed 5.9kg ( 13lbs) on all Wasaya Airways aircraft and is included in the 70lbs of free baggage allowance."
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "只保證部分行李同機",
+   "text": "除手提外，只保證 1 件不超過 11.34 公斤（25 磅）的行李與你同機，兩件合計上限 17.24 公斤。航班客滿時，其餘行李可能晚 2 到 3 天送達，到站後會通知你領取。",
+   "source": "https://wasaya.com/passenger-rights/passenger-information/",
+   "quote": "you will be allowed one piece of baggage not to exceed 11.34kg (25lbs) in weight that will be guaranteed to travel with you to your destination"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提尺寸與擺放",
+   "text": "手提只能帶 1 件，須放得進前方座位下，重量計入 31.8 公斤總額度。官網尺寸說法不一：乘客資訊頁為高或寬不超過 15 公分（6 吋），寵物頁為 23×30×41 公分（9×12×16 吋），建議先詢問。超過限制要改託運。",
+   "source": "https://wasaya.com/passenger-rights/passenger-information/",
+   "quote": "Each passenger is only allowed one piece of carry-on baggage and it must fit under the seat."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李",
+   "text": "超過件數、重量或尺寸的行李，依目的地費率按磅計費，在報到時付款。超額行李視空間收運，優先於一般貨物。",
+   "source": "https://wasaya.com/passenger-rights/passenger-information/",
+   "quote": "Excess baggage will be assessed at the applicable rate per pound to the destination of the guest’s itinerary."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "每人託運總重上限 100 磅",
+   "text": "每位付費旅客的託運行李最多收 100 磅（45.4 公斤），包含免費 70 磅與超額 30 磅。再多就必須改走貨運。",
+   "kg": 45.4,
+   "source": "https://wasaya.com/wp-content/uploads/2025/11/Domestic-Tarriff-112425.pdf",
+   "quote": "The maximum combined weight of all pieces accepted as checked baggage will be 100 lbs per fare-paying passenger (70lbs free, 30lbs excess). Baggage over this limit must be shipped as cargo."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "每件行李長寬高合計上限 158 公分（62 吋），超過要付超額行李費。",
+   "source": "https://wasaya.com/wp-content/uploads/2025/11/Domestic-Tarriff-112425.pdf",
+   "quote": "All Locations 70 Pounds 62 linear inches (158 cm)"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器符合手提尺寸與重量就能帶上機。託運須裝硬殼箱並符合尺寸限制；用軟殼箱時要簽免責標籤才收運。",
+   "source": "https://wasaya.com/wp-content/uploads/2025/11/Domestic-Tarriff-112425.pdf",
+   "quote": "Wasaya Airways will allow musical instruments to be carried onboard providing they meet the carry-on size and weight requirements."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "輪椅、代步車、助行器、拐杖、義肢與醫療器材在一般額度外免費優先託運。小型機可能裝不下電動輪椅，請在 48 小時前告知。",
+   "source": "https://wasaya.com/wp-content/uploads/2025/11/Domestic-Tarriff-112425.pdf",
+   "quote": "In addition to the regular baggage allowance, the carrier will accept, without charge, as priority checked baggage, mobility aids"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源視為備用電池，只能放手提並做好防短路保護。100 Wh 以下最多 20 顆；超過 100 到 160 Wh 最多 2 顆，須先取得航空公司同意；超過 160 Wh 不能當行李攜帶。",
+   "source": "https://wasaya.com/wp-content/uploads/2025/05/IATA-Passengers_Travelling_with_Lithium_Battery.pdf",
+   "quote": "power banks, are considered as spare batteries and are restricted to carry-on baggage only."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客艙寵物",
+   "text": "貓與小型犬須在起飛 12 小時前登記，含籠上限 4 公斤，籠子放座位下並取代手提行李，每程 50 加元。未事先登記的寵物到機場不會受理。",
+   "fee": "每程 50 加元",
+   "kg": 4,
+   "source": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
+   "quote": "The cost for transporting your pet in the cabin is $50 CAD/USD per direction."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貨艙寵物",
+   "text": "須在 24 小時前安排，使用防漏硬殼籠並簽免責同意書。含籠上限 120 磅（54.4 公斤），籠子不超過 122×81×122 公分，按超額行李計費。後貨艙沒有溫控，冬天可能遠低於冰點。寵物不能直掛到其他航空公司。",
+   "source": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
+   "quote": "Arrangements must be made at least 24 hours in advance",
+   "kg": 54.4
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "酒類與違禁物品",
+   "text": "Wasaya 服務的原住民社區都禁酒，酒類與違禁藥物不得帶入，進入社區前可能由當地警察在機場搜查。各社區還可能禁止大量藥丸、酵母、髮膠噴霧等物品，出發前請先確認。",
+   "source": "https://wasaya.com/travel-tips/alcohol-illegal-substances/",
+   "quote": "All of the First Nation communities in which Wasaya Airways serves are considered “dry”"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "獵槍與彈藥",
+   "text": "只收狩獵或運動用途的槍枝與彈藥，限託運。槍枝須退出子彈、關上保險並妥善包裝。",
+   "source": "https://wasaya.com/wp-content/uploads/2025/11/Domestic-Tarriff-112425.pdf",
+   "quote": "Firearms and ammunition for hunting and sporting purposes will be accepted as checked baggage provided the firearms are not loaded"
+  }
+ ],
+ "gaps": [
+  "手提尺寸互相矛盾：乘客資訊頁與運送條款寫高或寬不超過 6 吋，寵物頁寫手提上限 9×12×16 吋，所以手提規則沒有填尺寸。",
+  "寵物規則互相矛盾：寵物頁為客艙含籠 4 公斤、每程 50 加元、12 小時前登記，貨艙 24 小時前安排；運送條款為客艙 20 磅、按超額行李計費，一律 48 小時前安排。預訂時間與客艙規則採寵物頁，貨艙重量、尺寸與費用採運送條款。",
+  "官網沒有列出各目的地的超額行李每磅費率。",
+  "鋰電池規則來自官網連結的 IATA 2019 年版說明，未必反映後續更新。",
+  "查不到嬰兒行李與嬰兒車、運動器材的規則，也沒有單件重量上限，只有每人託運總重 100 磅。"
+ ]
+}

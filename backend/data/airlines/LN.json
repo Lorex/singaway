@@ -1,0 +1,125 @@
+{
+  "iata": "LN",
+  "name": "利比亞航空",
+  "nameEn": "Libyan Airlines",
+  "country": "LY",
+  "website": "https://libyanairlines.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://libyanairlines.aero/ar/%D8%A7%D9%84%D9%88%D8%B2%D9%86-2/",
+    "https://libyanairlines.aero/ar/transport-pet-across-our-airplane/",
+    "https://en.wikipedia.org/wiki/Libyan_Airlines",
+    "https://www.expedia.com/Libyan-Airlines-Flights.cLN.Travel-Guide-Airlines",
+    "https://global.almosafer.com/en/travel/airlines/libyan-arab-airlines",
+    "https://www.alternativeairlines.com/libyan-airlines",
+    "https://libyaherald.com/2026/12/libyan-airlines-the-first-national-carrier-to-operate-flights-from-tripoli-international-airport-on-25-december"
+  ],
+  "notes": "查詢當天官網全站回應 HTTP 500，無法直接開啟。額度取自搜尋引擎對官網阿拉伯文「重量」頁的摘要，該頁版權標示為 2023 年，可能不是最新版本，quote 也是摘要內容而非逐字核對的原文。隨身行李 1 件的件數限制為第三方資料（訂票平台 Alternative Airlines）。請以機票所載為準。商務艙只在部分航班提供。公司宣布 2026 年 12 月 25 日起的黎波里飛班加西的航班，從米提加機場移到的黎波里國際機場。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 23,
+      "source": "https://libyanairlines.aero/ar/%D8%A7%D9%84%D9%88%D8%B2%D9%86-2/",
+      "quote": "الدرجة السياحية: 23 كجم（搜尋摘要）"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "source": "https://libyanairlines.aero/ar/%D8%A7%D9%84%D9%88%D8%B2%D9%86-2/",
+      "quote": "درجة رجال الأعمال: 40 كجم（搜尋摘要）"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "source": "https://libyanairlines.aero/ar/%D8%A7%D9%84%D9%88%D8%B2%D9%86-2/",
+      "quote": "حقيبة اليد: 10 كجم（搜尋摘要）"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "source": "https://libyanairlines.aero/ar/%D8%A7%D9%84%D9%88%D8%B2%D9%86-2/",
+      "quote": "حقيبة اليد: 10 كجم（搜尋摘要）"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李額度",
+      "text": "嬰兒的行李額度為 7 公斤。",
+      "kg": 7,
+      "source": "https://libyanairlines.aero/ar/%D8%A7%D9%84%D9%88%D8%B2%D9%86-2/",
+      "quote": "الرضيع: 7 كجم（搜尋摘要）"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "客艙寵物連同籠具的總重量不可超過 10 公斤，籠具三邊合計不可超過 115 公分。籠具須乾淨、密閉、防漏，全程放在座位下方。",
+      "source": "https://libyanairlines.aero/ar/transport-pet-across-our-airplane/",
+      "quote": "يزن ما لا يزيد عن 10 كجم، بما في ذلك صندوق السفر … لا يزيد طول وعرض وارتفاع الحاملة مجتمعين عن 115 سم（搜尋摘要）"
+    }
+  ],
+  "gaps": [
+    "官網全站 HTTP 500，網頁典藏只存到施工頁，無法核對原文與現行版本。",
+    "第三方數字不一致：Expedia 列經濟艙 20 公斤、商務艙 2 件各 30 公斤，Almosafer 列經濟艙 30 公斤、商務艙 40 公斤；採官網頁面摘要的 23 與 40 公斤。",
+    "官網摘要另列折扣艙別，額度同為 23 公斤；但原文無法開啟、訂票平台又稱託運額度依票種而定，無法確認票種列全，因此不填 familySets。",
+    "隨身行李重量官網摘要為 10 公斤，訂票平台 Alternative Airlines 列 8 公斤、55×40×23 公分；件數 1 件出自該平台（第三方資料）。",
+    "查不到超件費、單件重量與尺寸上限、運動器材、樂器、行動電源規則。"
+  ]
+}

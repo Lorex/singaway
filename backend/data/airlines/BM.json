@@ -1,0 +1,190 @@
+{
+  "iata": "BM",
+  "name": "MedSky Airways",
+  "nameEn": "MedSky Airways",
+  "country": "LY",
+  "website": "https://medsky.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://medsky.aero/",
+    "https://medsky.aero/travel-information/",
+    "https://medsky.aero/faqs/",
+    "https://medsky.aero/flight-policy/",
+    "https://medsky.aero/tirubuq/2026/09/MedSky-General-Conditions-of-Carriage-English_V2_3-Sep-26.pdf",
+    "https://booking.medsky.aero/",
+    "https://portal.medsky.aero/api/Flights",
+    "https://portal.medsky.aero/Documents/MobileAppAds/caa5a642-c252-4592-836e-27d8a94b3538/MedSky-Rome-165-app-banner-1480x780.jpg",
+    "https://portal.medsky.aero/Documents/MobileAppAds/09906235-5bb7-4435-9e33-d84c84546b14/MedSky-Malta-99-app-banner-1480x780.png"
+  ],
+  "notes": "官網與運送條款都沒有公布額度表，只說以機票所載的重量與件數為準。目前只能從官方訂位 App 的兩張廣告圖確認最低價經濟艙額度：羅馬線 165 歐元起（App 票價對應 T 艙）、米提加飛馬爾他單程 99 歐元，圖中都標示託運 20 公斤。其他票種、航線與商務艙額度不明，請看機票。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD T"
+      ],
+      "from": [
+        "MJI"
+      ],
+      "to": [
+        "FCO"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "rbd": true,
+      "source": "https://portal.medsky.aero/Documents/MobileAppAds/caa5a642-c252-4592-836e-27d8a94b3538/MedSky-Rome-165-app-banner-1480x780.jpg",
+      "quote": "روما، الدرجة الاقتصادية الجديدة ابتداءً من 165 €（圖中託運箱標 20 كيلو、背包標 8 كيلو）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "€99 Economy Class"
+      ],
+      "from": [
+        "MJI"
+      ],
+      "to": [
+        "MLA"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "rbd": true,
+      "source": "https://portal.medsky.aero/Documents/MobileAppAds/09906235-5bb7-4435-9e33-d84c84546b14/MedSky-Malta-99-app-banner-1480x780.png",
+      "quote": "€99 الدرجة الاقتصادية من معتيقة إلى مالطا للاتجاه الواحد（圖中行李箱標 20kg）",
+      "oneWay": true,
+      "notes": "廣告中的 99 歐元最低價票種，訂位代碼未能確認。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD T"
+      ],
+      "from": [
+        "MJI"
+      ],
+      "to": [
+        "FCO"
+      ],
+      "scope": "international",
+      "kgEach": 8,
+      "notes": "只有羅馬航線最低價票種的廣告標示，其他票種未公布。",
+      "source": "https://portal.medsky.aero/Documents/MobileAppAds/caa5a642-c252-4592-836e-27d8a94b3538/MedSky-Rome-165-app-banner-1480x780.jpg",
+      "quote": "روما، الدرجة الاقتصادية الجديدة ابتداءً من 165 €（圖中託運箱標 20 كيلو、背包標 8 كيلو）"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李須另外付費",
+      "text": "超過免費額度須付超額行李費，費率要向航空公司洽詢。要帶額外行李請在出發前先聯絡確認。",
+      "source": "https://medsky.aero/tirubuq/2026/09/MedSky-General-Conditions-of-Carriage-English_V2_3-Sep-26.pdf",
+      "quote": "You will be required to pay a charge for carriage of Baggage in excess of the free Baggage allowance."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提放不下須改託運",
+      "text": "手提行李必須能放進前方座位下或客艙密閉置物櫃。放不下或太重就要改為託運。",
+      "source": "https://medsky.aero/faqs/",
+      "quote": "It has to fit under the seat in front of you or in a closed compartment in the cabin. A bag that doesn’t fit, or is too heavy, travels as checked baggage."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源最多 2 個，只能手提",
+      "text": "每人最多帶 2 個行動電源，只能放手提行李，每個不超過 100 Wh（約 27,000 mAh）。備用電池與電子菸也要放手提。機上不可替行動電源充電，也請勿用它替手機充電。",
+      "source": "https://medsky.aero/faqs/",
+      "quote": "Yes, up to two, and only in your cabin bag. Each one may have up to 100 Wh, about 27,000 mAh."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材須事先洽詢",
+      "text": "攜帶運動器材或特殊物品，請在出發前提供種類、尺寸、重量與航線，由航空公司確認能否收運與費用。",
+      "source": "https://medsky.aero/faqs/",
+      "quote": "Contact us ahead of your flight with the item type, dimensions, weight and route."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "精緻樂器帶進客艙須事先同意",
+      "text": "不適合放貨艙、又放不進座位下或置物櫃的精緻樂器，須事先通知並獲得同意才能帶進客艙，可能另外收費。",
+      "source": "https://medsky.aero/tirubuq/2026/09/MedSky-General-Conditions-of-Carriage-English_V2_3-Sep-26.pdf",
+      "quote": "Objects not suitable for carriage in the cargo compartment (such as delicate musical instruments) ... only be accepted ... if you have given us notice in advance"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物按超額行李收費",
+      "text": "載運寵物須事先詢問，航空公司可以拒絕。獲准後須裝在合格籠具並備妥健康、疫苗與入境文件，不計入免費額度，按超額行李收費。陪同身障旅客的導盲犬免費。",
+      "source": "https://medsky.aero/travel-information/",
+      "quote": "It is not part of your baggage allowance: you pay for it as extra baggage."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "刀具須託運，電動平衡板禁運",
+      "text": "刀具、大剪刀及超過 100 毫升的液體要託運，藥品與嬰兒食品除外。煙火、瓦斯罐、燃料、電動平衡板與電動滑板都不可攜帶。狩獵或運動用槍枝彈藥請先詢問。",
+      "source": "https://medsky.aero/travel-information/",
+      "quote": "Hoverboards and electric skateboards"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行李受損或延誤的申報期限",
+      "text": "行李受損請立即以書面申報，最遲在取得行李後 7 天內；行李延誤則須在取得行李後 21 天內申報。",
+      "source": "https://medsky.aero/faqs/",
+      "quote": "no later than 7 days after you get the bag. For a bag that came late, you have 21 days from the day you get it."
+    }
+  ],
+  "gaps": [
+    "官網沒有額度表：商務艙、伊斯坦堡線的頭等艙，以及經濟艙 Y、R、S、M、W 等票種的託運額度都查不到，因此沒有填 familySets。",
+    "額度來自廣告圖的行李標示，並非條文。羅馬線 165 歐元在 App 對應 T 艙；馬爾他線 99 歐元在 2027 年 1 月初與下旬兩個航班都沒有販售（看到的最低價是 T 艙 165 歐元），對應的訂位代碼無法確認。其他航線或票種是否相同，官網沒有說明，所以只寫廣告提到的航線。",
+    "手提尺寸、單件重量與尺寸上限、超重費率、嬰兒行李額度都未公布。",
+    "官方訂位 App 到旅客資料頁為止都沒有顯示行李額度，未再往下操作。"
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "iata": "6B",
+  "name": "途易航空北歐",
+  "nameEn": "TUI fly Nordic",
+  "country": "SE",
+  "website": "https://www.tuiflynordic.se",
+  "status": "charter",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.tuiflynordic.se/bagage/",
+    "https://www.tuiflynordic.se/bagage/handbagage/",
+    "https://www.tuiflynordic.se/vara-flygklasser/",
+    "https://www.tuiflynordic.se/under-flygresan/resa-med-barn/",
+    "https://www.tuiflynordic.se/halsa-och-sarskilda-behov/medicinsk-utrustning/",
+    "https://www.tuifly.com/en/conditions-of-carriage",
+    "https://en.wikipedia.org/wiki/TUI_fly_Nordic",
+    "https://www.tuiflynordic.se/halsa-och-sarskilda-behov/for-dig-med-en-funktionsnedsattning-som-reser-med-tui-fly/"
+  ],
+  "notes": "TUI 集團在瑞典的度假包機航空，載運瑞典、挪威、丹麥、芬蘭的旅行社旅客。託運須付費，20 或 25 公斤的加購額度都含手提重量。Premium Class 只在 787 長程航班提供，對應豪華經濟艙，30 公斤額度同樣含手提。集團共用運送條款也適用 6B 航班；條款與北歐官網不同時，採北歐官網。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "notes": "加購後為 20 或 25 公斤，含手提重量，件數不限。",
+      "source": "https://www.tuiflynordic.se/bagage/",
+      "quote": "För väskor som du checkar in utgår en kostnad på 200–500:-, exakt pris för just din resa ser du i bokningen."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "notes": "30 公斤是託運加手提的合計重量，每件託運行李上限 25 公斤。",
+      "source": "https://www.tuiflynordic.se/bagage/",
+      "quote": "Reser du i Premium Class är tillåten bagagevikt 30 kg, inklusive handbagage. Obs! Varje incheckad väska får som mest väga 25 kg."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "source": "https://www.tuiflynordic.se/bagage/handbagage/",
+      "quote": "Ombord på TUIfly Nordic får du ta med ett handbagage. Väskan får inte vara större än 55x40x20 cm och väga högst 5 kg."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "source": "https://www.tuiflynordic.se/bagage/handbagage/",
+      "quote": "Ombord på TUIfly Nordic får du ta med ett handbagage. Väskan får inte vara större än 55x40x20 cm och väga högst 5 kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Premium 額度含手提",
+      "text": "Premium Class 的 30 公斤是託運加手提的合計。手提帶滿 5 公斤時，託運就只剩 25 公斤。",
+      "cabins": [
+        "premium_economy"
+      ],
+      "kg": 30,
+      "source": "https://www.tuiflynordic.se/bagage/",
+      "quote": "Reser du i Premium Class är tillåten bagagevikt 30 kg, inklusive handbagage."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "可加購 20 或 25 公斤額度，件數不限，但重量含手提行李。例如買 20 公斤、託運 16 公斤，手提就只能帶 4 公斤。實際價格以訂位頁為準。",
+      "fee": "SEK 200–500",
+      "source": "https://www.tuiflynordic.se/bagage/",
+      "quote": "antingen 20 kg eller 25 kg inklusive ditt handbagage, beroende på vilket bagagealternativ du valt"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購額外重量",
+      "text": "可預購額外行李重量，價格比到櫃檯才付超重費低很多，依航程而定。最晚須在出發 4 天前訂妥並付款。",
+      "source": "https://www.tuiflynordic.se/bagage/",
+      "quote": "Du kan boka extra bagagevikt fram till 4 dagar innan avresa."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 25 公斤",
+      "text": "每件託運行李上限 25 公斤。兩位旅客共用一個行李箱時也不能超過 25 公斤，而且兩人都須購買託運。",
+      "kg": 25,
+      "source": "https://www.tuiflynordic.se/bagage/",
+      "quote": "om två resenärer vill packa i samma väska får den inte väga mer än 25 kg. Båda resenärerna behöver i så fall ha köpt till bagage."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "未滿 2 歲嬰兒額度",
+      "text": "未滿 2 歲嬰兒可帶合計 10 公斤行李，嬰兒車不計入。嬰兒車免費運送，須在報到時與其他行李一起託運。",
+      "kg": 10,
+      "source": "https://www.tuiflynordic.se/bagage/",
+      "quote": "Barn under 2 år (spädbarn) tillåts medföra totalt 10 kg bagagevikt, exklusive barnvagn."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車當手提",
+      "text": "折疊後不超過 55×40×23 公分、7 公斤以內的嬰兒車可帶上機，但會取代原本的手提行李。傘車太長，不能當手提。",
+      "source": "https://www.tuiflynordic.se/under-flygresan/resa-med-barn/",
+      "quote": "om den håller sig inom måtten 55 x 40 x 23 cm och väger högst 7 kg, och då ersätter den ditt vanliga handbagage"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池、行動電源與電子菸",
+      "text": "行動電源、備用鋰電池和電子菸只能放手提，不能託運。集團運送條款規定每人最多 2 個行動電源，每個上限 100 Wh，不能放在上方行李櫃，也不能在機上充電或替其他裝置充電。",
+      "source": "https://www.tuifly.com/en/conditions-of-carriage",
+      "quote": "Maximum of two power banks per Passenger; Each must not exceed 100 Wh; Must be carried in Cabin Baggage only"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動代步工具",
+      "text": "懸浮滑板、平衡車、電動單輪車等以鋰電池驅動的小型代步工具不能攜帶，也不能託運。",
+      "source": "https://www.tuiflynordic.se/bagage/",
+      "quote": "Små fordon som drivs av litiumbatterier – allmänt kända som Hoverboard, Segway, Balance Wheel, Solowheel och Airwheel."
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "泰國與墨西哥禁帶電子菸",
+      "text": "飛往泰國和墨西哥時，不能攜帶電子菸入境，在當地使用也屬違法。",
+      "source": "https://www.tuiflynordic.se/bagage/handbagage/",
+      "quote": "I Thailand och Mexico är det olagligt och straffbart att använda all form av e-cigaretter samt att ta med sig e-cigaretter in i landet."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材等特殊行李須預訂",
+      "text": "運動器材等特殊行李須事先預訂並付費，未預訂可能無法運送。包裝不良或易碎的物品，航空公司可以拒收。",
+      "source": "https://www.tuifly.com/en/conditions-of-carriage",
+      "quote": "Exceptional Baggage is only transported subject to pre-booking and payment in advance"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自備輪椅",
+      "text": "手動輪椅高度超過 86 公分須先通知；可折疊的不用。電動輪椅最晚須在出發 48 小時前提出資料，鋰電池上限 300 Wh，備用電池可帶 1 顆 300 Wh 或 2 顆各 160 Wh 以內，拆下的電池須帶進客艙。",
+      "source": "https://www.tuiflynordic.se/halsa-och-sarskilda-behov/for-dig-med-en-funktionsnedsattning-som-reser-med-tui-fly/",
+      "quote": "Varje resenär kan som mest ta med sig ett ordinarie litiumbatteri på högst 300WH"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自備醫療氧氣",
+      "text": "機上氧氣只供緊急使用，需要氧氣的旅客須自備。每班最多接受 4 瓶，須在出發 48 小時前申請，去回程報到時都要出示醫師證明。",
+      "source": "https://www.tuiflynordic.se/halsa-och-sarskilda-behov/medicinsk-utrustning/",
+      "quote": "Antal medhavda syrgasflaskor är begränsat till max fyra stycken per flygning."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "犬貓",
+      "text": "寵物須事先申請並獲准。客艙寵物連籠上限 8 公斤，籠袋不超過 50×35×30 公分，須滿 12 週大，每人 1 隻、每班最多 3 隻，長程航班不開放客艙寵物。超過 8 公斤的犬貓可申請放貨艙，每人 1 隻。",
+      "source": "https://www.tuifly.com/en/conditions-of-carriage",
+      "quote": "the combined weight of the animal and its container must not exceed 8 kg"
+    }
+  ],
+  "gaps": [
+    "tui.se、tui.no、tui.dk、tui.fi 都回覆 403，只能使用 tuiflynordic.se 與集團運送條款。",
+    "官網的特殊行李頁內容與一般行李頁完全相同，沒有運動器材與樂器的重量、尺寸和費用。",
+    "集團運送條款寫一般手提為 40×30×20 公分小包、單件託運上限 32 公斤；北歐官網寫手提 55×40×20 公分 5 公斤、單件 25 公斤，此處採北歐官網。",
+    "嬰兒車手提尺寸 55×40×23 公分、7 公斤，與一般手提 55×40×20 公分、5 公斤不同。",
+    "Dreamliner Plus 與 Dreamliner Class 的服務說明都沒有提到託運行李，視為與經濟艙相同須加購。",
+    "託運行李的尺寸上限官網未載明。",
+    "官網運送條款頁連結的 TUIfly Nordic 專屬條款 PDF（英文、瑞典文）都回覆 404，改用載明適用 6B 的集團運送條款。"
+  ]
+}

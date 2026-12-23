@@ -1,0 +1,561 @@
+{
+ "iata": "KE",
+ "name": "大韓航空",
+ "nameEn": "Korean Air",
+ "country": "KR",
+ "website": "https://www.koreanair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://koreanair.com/mx/en/airport/baggage/checked/free-allowance",
+  "https://koreanair.com/us/en/airport/baggage/checked/special-items/carried-wheelchair",
+  "https://news.koreanair.com/%ED%8E%B8%EC%95%88%ED%95%98%EA%B3%A0-%EC%95%88%EC%A0%84%ED%95%9C-%ED%95%AD%EA%B3%B5%EC%97%AC%ED%96%89-%EC%9C%84%ED%95%B4-%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%EC%9D%B4-%EA%BC%AD-%ED%95%84/",
+  "https://news.koreanair.com/%ed%95%9c%ec%a7%84%ea%b7%b8%eb%a3%b9-%ec%86%8c%ec%86%8d-5%ea%b0%9c-%ed%95%ad%ea%b3%b5%ec%82%ac-%ec%98%a4%eb%8a%94-26%ec%9d%bc%eb%b6%80%ed%84%b0-%eb%b3%b4%ec%a1%b0%eb%b0%b0%ed%84%b0%eb%a6%ac/",
+  "https://www.koreanair.com/contents/footer/customer-support/notice/2026/260410-powerbanks-guide",
+  "https://www.koreanair.com/contents/footer/others/service-fees?hl=en",
+  "https://www.koreanair.com/contents/plan-your-travel/baggage/carry-on-baggage?hl=en",
+  "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/excess-baggage?hl=en",
+  "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en",
+  "https://www.koreanair.com/contents/plan-your-travel/baggage/special-baggage",
+  "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
+  "https://www.koreanair.com/contents/skypass/benefits/tier/million-miler?hl=en",
+  "https://www.koreanair.com/footer/customer-support/mergerfaq?categoryCode=200&page=3",
+  "https://www.tokutenryoko.com/news/update/1313",
+  "https://www.traicy.com/posts/20261210395726/",
+  "https://www.traicy.com/posts/20261217397133/"
+ ],
+ "notes": "往返美洲（含巴西）的經濟艙分為 Saver 1 件與其他票種 2 件，其他國際線各票種皆為 1 件。韓國國內線以總重計。韓亞航空已於 2026 年 12 月 17 日併入。官網拒絕直接連線（403），資料依據搜尋引擎對官網頁面的摘錄，並以大韓航空新聞室與日本旅行社 2025 年 6 月的對照表（第三方）核對。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en",
+   "quote": "Economy (Saver): 1 bag, 23 kg or less"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Economy Saver",
+    "Economy (Saver)"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en",
+   "quote": "Economy (Saver): 1 bag, 23 kg or less"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Flex",
+    "Economy Standard",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en",
+   "quote": "Economy: 20 kg or less"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en",
+   "quote": "Prestige: 30 kg or less"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/carry-on-baggage?hl=en",
+   "quote": "not exceeding 10 kg in total"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/carry-on-baggage?hl=en",
+   "quote": "not exceeding 10 kg in total"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/carry-on-baggage?hl=en",
+   "quote": "not exceeding 18 kg (40 lb)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/carry-on-baggage?hl=en",
+   "quote": "not exceeding 18 kg (40 lb)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒託運額度",
+   "text": "未占位嬰兒可免費託運 1 件 10 公斤以內、三邊合計 158 公分以內的行李，另加 1 台折疊式嬰兒車（或推車、學步車）與 1 個兒童安全座椅或搖籃。往返加拿大的航班不收學步車。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 158,
+   "source": "https://koreanair.com/mx/en/airport/baggage/checked/free-allowance",
+   "quote": "Baggage: 10 kg (22 lb) or less, total linear dimensions 158 cm (62 in) or less"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "title": "韓國國內線嬰兒",
+   "text": "未占位嬰兒可免費託運 1 台折疊式嬰兒車與 1 個兒童安全座椅（或搖籃），沒有另外的行李件數。",
+   "scope": "domestic",
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage?hl=en",
+   "quote": "Korea domestic flight - 1 foldable stroller + 1 car seat (or bassinet)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重費",
+   "text": "經濟艙與豪華經濟艙單件超過 23 公斤須付超重費，頭等艙與商務艙 32 公斤以內免收。往返巴西航線 24 至 32 公斤免超重費，其他區域的費率較低，依航線計算。",
+   "scope": "international",
+   "fee": "美洲往返亞洲、歐洲：24–32 公斤 KRW 100,000／USD 100；32–45 公斤 KRW 200,000／USD 200",
+   "source": "https://www.koreanair.com/contents/footer/others/service-fees?hl=en",
+   "quote": "Overweight Baggage (50-70 lbs/ 24-32 kg)"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超大費",
+   "text": "三邊合計超過 158 公分收超大費。203 至 292 公分只適用於須事先核准的運動器材與樂器。部分國家對單件超過 32 公斤或超大的行李，付費也不收。",
+   "scope": "international",
+   "maxLinearCm": 203,
+   "fee": "美洲往返亞洲、歐洲：159–203 公分 KRW 200,000／USD 200；204–292 公分 KRW 400,000／USD 400",
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/excess-baggage?hl=en",
+   "quote": "The fee for baggage measuring between 203 cm and 292 cm only applies to certain special baggage (sports equipment, musical instruments) that requires prior approval"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超件費",
+   "text": "超出免費件數按件收費，金額依航線區域、件數與付款幣別而不同，可用官網行李費用計算器查詢。",
+   "scope": "international",
+   "fee": "第 3 件例：亞洲往返密克羅尼西亞（不含關島、塞班）KRW 150,000／USD 150；美洲區內 KRW 75,000／USD 75",
+   "source": "https://www.koreanair.com/contents/footer/others/service-fees?hl=en",
+   "quote": "Asia-Micronesia (ex. Guam, Saipan, etc.): KRW150,000/USD150"
+  },
+  {
+   "category": "route",
+   "from": [
+    "ICN",
+    "PUS"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "部分航線的手提規定不同",
+   "scope": "international",
+   "text": "仁川往返倫敦、伊斯坦堡、雪梨、關島、普吉、金邊、張家界、西安、深圳，以及釜山往返關島、峴港、宿霧、青島、名古屋另有手提標準：頭等與商務艙為 2 件合計 20 公斤，另加 1 件個人物品。清單可能隨時變動，出發前請向官網確認。",
+   "cabins": [
+    "business",
+    "first"
+   ],
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/carry-on-baggage?hl=en",
+   "quote": "The following carry-on baggage allowance standards will apply when using the routes below, and the routes are subject to change without prior notice."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球具",
+   "text": "高爾夫球桿必須託運。經濟艙球具袋 1 個加行李 1 個，合計 23 公斤以內算 1 件，23 至 32 公斤算 1 件但收超重費，超過 32 公斤算 2 件。國際線三邊合計 292 公分以內免超大費。未裝硬殼箱者，損壞不賠。",
+   "maxLinearCm": 292,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/special-baggage",
+   "quote": "No oversize fee applies to golf equipment if the total linear dimensions do not exceed 292 cm (115 in)."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪具、腳踏車與板類",
+   "text": "滑雪與單板器材、腳踏車、風帆與風箏衝浪器材，三邊合計 292 公分以內免超大費，腳踏車 1 台算 1 件。板類按袋計費，超過 292 公分不收。",
+   "maxLinearCm": 292,
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/special-baggage",
+   "quote": "One bicycle is regarded as one checked baggage item."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊合計 115 公分以內的樂器（如小提琴）可免費帶上機。大提琴等更大的樂器須透過客服另購座位；託運時須裝在旅行用硬殼箱。三邊超過 203 公分且重量超過 32 公斤，須另購座位或改走貨運。",
+   "source": "https://www.koreanair.com/contents/plan-your-travel/baggage/special-baggage"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源限 160 Wh 以下，每人最多 2 個，不可託運。國內線與國際線機上都不得使用或充電，也不可放在上方置物櫃，請隨身攜帶、放在前方座椅口袋或座位下，並逐個做好防短路保護。",
+   "source": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/260410-powerbanks-guide",
+   "quote": "Up to 160Wh, 2 units per person"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "2027 年起行動電源上限可能降為 100 Wh",
+   "text": "日本媒體報導，因應 IATA 新標準，各航空公司自 2027 年 1 月 1 日起把可帶上機的行動電源上限由 160 Wh 降為 100 Wh，仍限每人 2 個（第三方報導）。尚未查到大韓航空自己的公告，明年出發前請先確認。",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.traicy.com/posts/20261210395726/",
+   "quote": "機内に持ち込み可能なモバイルバッテリーの容量上限を2027年1月1日から変更する"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "計件航線多託運 1 件，計重航線則依等級加 10 公斤（Morning Calm）、20 公斤（Morning Calm Select）或 30 公斤（Million Miler）。Morning Calm 的加額不適用往返美洲的經濟艙。Morning Calm Premium 經濟艙加 1 件 23 公斤，頭等與商務艙加 1 件 32 公斤。",
+   "source": "https://www.koreanair.com/contents/skypass/benefits/tier/million-miler?hl=en",
+   "quote": "An additional free checked baggage allowance (1 piece or 30kg) and priority baggage handling"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動輪椅與代步車",
+   "text": "作為行動輔具的電動代步車可免費託運，訂位時須告知。電動輪椅依危險品規定以託運處理，電池種類決定能否承運，須事先申報。",
+   "source": "https://koreanair.com/us/en/airport/baggage/checked/special-items/carried-wheelchair"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物連籠 7 公斤以內可帶進客艙，45 公斤以內可託運。每位旅客最多帶 1 隻進客艙、託運 2 隻。國際線須在起飛 48 小時前、國內線 24 小時前申請，費用依航線與重量而定。",
+   "fee": "韓國國內線 KRW 30,000 起；國際線依航線與重量",
+   "source": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
+   "quote": "International: At least 48 hours prior to the flight departure. Domestic: At least 24 hours prior to the flight departure."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "原韓亞機票的行李規定",
+   "text": "韓亞航空於 2026 年 12 月 17 日併入大韓航空。合併前開立的韓亞機票，航班改為 KE 編號後，仍適用開票時告知的託運行李規定；特殊行李請另洽客服。",
+   "source": "https://www.koreanair.com/footer/customer-support/mergerfaq?categoryCode=200&page=3"
+  }
+ ],
+ "gaps": [
+  "核對時官網連線逾時，搜尋額度也已用完，未能親自開啟規則頁。經濟艙手提與行動電源規定已由大韓航空新聞室頁面證實，國際線託運額度與第三方對照表一致。",
+  "官網英文頁有處寫「excluding the U.S./Brazil」，另處寫美洲（不含巴西）。美國以外的美洲航線採後者。",
+  "巴西的額度採 2025 年 6 月 30 日以後開票的版本，與美洲其他航線相同；之前開票者為每件 32 公斤、2 件起。",
+  "關島、塞班依「非美洲國際線」列為經濟艙 1 件 23 公斤，但費用頁對這兩地另有例外註記，未能確認。",
+  "倫敦、關島等指定航線的手提標準，各次摘錄對適用艙等說法不一（有的列在經濟艙標題下），路線清單在不同頁面也有出入，因此只寫成說明，手提額度一律採較嚴的一般標準。",
+  "一般航線頭等與商務艙是否另可帶個人物品，摘錄未載明，故留空。韓國國內線有無不同的手提規則也未查到。",
+  "國內線超重費查到每公斤 KRW 2,000，但未載明適用航線，故未列。經濟艙第 2 件與亞洲區內超件費的表格互相矛盾，也未列。",
+  "嬰兒的 10 公斤行李，奧地利站寫限 115 公分，墨西哥站寫 158 公分，採後者。學生與移工加額查無官方資料。"
+ ]
+}

@@ -1,0 +1,507 @@
+{
+  "iata": "S6",
+  "name": "Sunrise Airways",
+  "nameEn": "Sunrise Airways",
+  "country": "HT",
+  "website": "https://www.sunriseairways.net",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.sunriseairways.net/en/checked-baggage",
+    "https://www.sunriseairways.net/en/carry-on-baggage",
+    "https://www.sunriseairways.net/en/our-fare-rules",
+    "https://www.sunriseairways.net/en/sunrise-important-notices",
+    "https://www.sunriseairways.net/en/special-items",
+    "https://www.sunriseairways.net/en/travel-item-rules",
+    "https://www.sunriseairways.net/en/traveling-with-pets",
+    "https://www.sunriseairways.net/original_assets/65302668f72ea8fb923e6d3f/683f6268cc83a6f62c0c4974_25SUN022-GeneralConditions_pdf.pdf"
+  ],
+  "notes": "海地的航空公司，官網只列一種艙等，票種為 Sun Promo、Sun Plus、Sun Max、Sun Risa、Sun Flex，前兩種不含託運行李。海地國內線額度自 2025 年 5 月 19 日起降為 15 公斤，海地角與太子港之間例外。進出太子港的航班因安全因素全面停飛，恢復日未定。古巴航線列有專屬額度，但目前是否有定期航班未能確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Sun Promo",
+        "Sun Plus",
+        "Sun Max",
+        "Sun Risa",
+        "Sun Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Sun Promo",
+        "Sun Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "Fare Type: Sun Promo K / Sun Plus V 1st Bag Fee: $75"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Sun Max",
+        "Sun Risa",
+        "Sun Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 157,
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "Fare Type: Sun Max N/ Sun Risa B/ Sun Flex Y 1st Bag Fee: Free (included on fare)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Sun Promo",
+        "Sun Plus",
+        "Sun Max",
+        "Sun Risa",
+        "Sun Flex"
+      ],
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 2,
+      "totalKg": 30,
+      "maxLinearCm": 157,
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "All fares to Cuba include a complimentary 30kg checked baggage divided in 2 pieces."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Sun Promo",
+        "Sun Plus"
+      ],
+      "from": [
+        "HT"
+      ],
+      "to": [
+        "HT"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "Domestic - Haiti Fare Type: Sun Promo K / Sun Plus V 1st Bag Fee: $75"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Sun Max",
+        "Sun Risa",
+        "Sun Flex"
+      ],
+      "from": [
+        "HT"
+      ],
+      "to": [
+        "HT"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 157,
+      "source": "https://www.sunriseairways.net/en/sunrise-important-notices",
+      "quote": "Effective May 19, 2025, the baggage allowance on all domestic flights will be 15 kg per passenger."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Sun Promo",
+        "Sun Plus"
+      ],
+      "from": [
+        "CAP"
+      ],
+      "to": [
+        "PAP"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "Domestic - Haiti Fare Type: Sun Promo K / Sun Plus V 1st Bag Fee: $75"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Sun Max",
+        "Sun Risa",
+        "Sun Flex"
+      ],
+      "from": [
+        "CAP"
+      ],
+      "to": [
+        "PAP"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 157,
+      "source": "https://www.sunriseairways.net/en/sunrise-important-notices",
+      "quote": "between Cap-Haïtien and Port-au-Prince, are allowed one piece of checked baggage weighing up to 23 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        43,
+        25,
+        22
+      ],
+      "notes": "轉機行程 5 公斤，直飛航班可到 10 公斤；此處取較低者。",
+      "source": "https://www.sunriseairways.net/en/carry-on-baggage",
+      "quote": "The maximum weight for the cabin luggage is 5kg on itineraries with connecting flights and 10kg on direct flights."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        43,
+        25,
+        22
+      ],
+      "source": "https://www.sunriseairways.net/en/carry-on-baggage",
+      "quote": "1 carry-on weighing up to 5kg and 1 personal item"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "HT"
+      ],
+      "to": [
+        "HT"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        43,
+        25,
+        22
+      ],
+      "notes": "客艙只能放個人物品，手提行李通常在登機時收走放貨艙，不另收費。",
+      "source": "https://www.sunriseairways.net/en/our-fare-rules",
+      "quote": "All fares include 1 personal item and 1 carry-on item with a maximum weight of 5kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "直飛可帶 10 公斤手提行李",
+      "text": "國際線手提行李在直飛航班上限為 10 公斤，行程需要轉機時為 5 公斤。超重或塞太滿可能在登機門改為託運並收費。",
+      "scope": "international",
+      "source": "https://www.sunriseairways.net/en/carry-on-baggage",
+      "quote": "The maximum weight for the cabin luggage is 5kg on itineraries with connecting flights and 10kg on direct flights."
+    },
+    {
+      "category": "route",
+      "from": [
+        "HT"
+      ],
+      "to": [
+        "HT"
+      ],
+      "title": "海地國內線暫不收超額行李",
+      "text": "海地國內線目前只收票價內含的行李，超出的部分須改走貨運並另外付費，恢復日期未定。飛往萊凱（Les Cayes）的航班連轉機旅客也適用。",
+      "scope": "domestic",
+      "source": "https://www.sunriseairways.net/en/sunrise-important-notices",
+      "quote": "Additional luggage beyond this allowance will not be permitted until further notice."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "HT"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "進出海地國際線的行李費",
+      "text": "Sun Promo、Sun Plus 第 1 件要付費，Sun Max 以上第 1 件免費。之後各票種第 2 件與第 3 件起的費用相同，每件上限 23 公斤，視載運空間收運。",
+      "except": [
+        "CU"
+      ],
+      "scope": "international",
+      "fee": "第 1 件 75 美元（限 Sun Promo、Sun Plus）、第 2 件 90 美元、第 3 件起每件 135 美元",
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "International - to and from Haiti"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "AG",
+        "BB",
+        "DM",
+        "GD",
+        "GP",
+        "KN",
+        "LC",
+        "SX",
+        "VC",
+        "VG"
+      ],
+      "to": [
+        "AG",
+        "BB",
+        "DM",
+        "GD",
+        "GP",
+        "KN",
+        "LC",
+        "SX",
+        "VC",
+        "VG"
+      ],
+      "title": "東加勒比航線的行李費",
+      "text": "東加勒比國際線的 Sun Promo、Sun Plus 第 1 件要付費，其他票種第 1 件免費。線上加購比電話客服或機場便宜 10 美元。",
+      "scope": "international",
+      "fee": "線上：第 1 件 30 美元、第 2 件 50 美元、第 3 至 4 件每件 100 美元",
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "International - Eastern Caribbean"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李",
+      "text": "單件 51 至 70 磅（約 23 至 32 公斤）要在機場付超重費，且視載運空間收運，部分航線不收。單件超過 32 公斤須重新分裝或改走貨運。",
+      "kg": 32,
+      "fee": "每件 75 美元；東加勒比航線第 1 件 40、第 2 件 65、第 3 至 4 件 115 美元",
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "Baggage exceeding the authorized weight limit (51–70 lbs) is subject to operational availability and additional fees."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "MIA"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "邁阿密轉機不收超重行李",
+      "text": "經邁阿密轉機的行程，超過 23 公斤的行李一律不收，請先分裝。",
+      "kg": 23,
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "Miami Bags exceeding 23kg are not accepted on connecting flights."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "古巴航線超重費",
+      "text": "古巴航線的 30 公斤額度分成 2 件，其中任何一件超過 23 公斤就要付超重費。",
+      "kg": 23,
+      "fee": "每件 100 美元",
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "Each piece exceeding 23kg will be subject to a $100 overweight fee."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸上限",
+      "text": "託運行李長寬高合計不得超過 62 吋（157 公分），超過要付超大行李費，金額請先向客服確認。",
+      "maxLinearCm": 157,
+      "source": "https://www.sunriseairways.net/en/checked-baggage",
+      "quote": "Your checked baggage size should not exceed 62 inches."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "腳踏車、高爾夫球具與潛水裝備",
+      "text": "腳踏車只收無動力車款，限邁阿密與古巴航線，連同外箱須在 62 吋、23 公斤以內。高爾夫球具作為第 1 或第 2 件託運時收 100 美元。潛水裝備只限古巴航線，氣瓶不收。",
+      "fee": "高爾夫球具 100 美元",
+      "source": "https://www.sunriseairways.net/en/special-items",
+      "quote": "Only non-motorized bicycles are allowed on flights to/from Miami and Cuba."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "小型樂器裝在硬盒內、不超過 5 公斤且放得進座位下或上方置物櫃，可算作手提行李。託運樂器計入託運額度，超過 23 公斤要付超重費。",
+      "source": "https://www.sunriseairways.net/en/special-items",
+      "quote": "weigh no more than 5 kg, and fit under the seat or in the overhead bin"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具與醫療器材免費",
+      "text": "醫療器材與行動輔具免費，也不受手提限制；客艙空間不足或飛行中用不到時會改放貨艙。含鋰電池的器材只能放手提行李。個人用醫療氧氣瓶不可帶上機。",
+      "source": "https://www.sunriseairways.net/en/special-items",
+      "quote": "Medical devices and mobility aids are free and exempt from carry-on restrictions"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池與電子菸限制",
+      "text": "官網把大型鋰電池、鋰電池代步車與電子菸列為禁止載運，客艙和託運都不行。官網沒有寫明一般行動電源的容量上限，請先向客服確認。",
+      "source": "https://www.sunriseairways.net/en/travel-item-rules",
+      "quote": "Large lithium batteries"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物只能進客艙",
+      "text": "每位旅客可帶 1 隻貓或小型犬進客艙，寵物加提籠不超過 8 公斤，提籠上限 14 × 12.5 × 8.5 吋（約 36 × 32 × 22 公分），並算作個人物品。轉機與共掛班號航班不收。須事先向訂位部門申請。",
+      "kg": 8,
+      "fee": "單程 100 美元（稅另計）",
+      "source": "https://www.sunriseairways.net/en/traveling-with-pets",
+      "quote": "The fee for transporting pets is US$100 per way + taxes if applicable."
+    },
+    {
+      "category": "other",
+      "from": [
+        "CAP"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "燃油短缺期間行李可能晚到",
+      "text": "海地角機場燃油供應吃緊，2026 年 12 月 18 日公告部分航班會中途加油並受載重限制，部分託運行李可能改由後續航班運送。",
+      "source": "https://www.sunriseairways.net/en/sunrise-important-notices",
+      "quote": "certain bags may need to be transported on subsequent flights"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車可能另外收費",
+      "text": "官網把嬰兒車列為可能適用特殊行李規定的物品，可能要另外付費，部分目的地也可能有限制。官網沒有公布金額，訂位前請先向客服確認。",
+      "source": "https://www.sunriseairways.net/en/special-items",
+      "quote": "Those may qualify as special items and may require an additional fee."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "CU"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "title": "古巴航線加購手提與攜帶電視",
+      "text": "古巴航線可加購 1 件 5 公斤以內的手提行李。50 吋以內、原廠包裝的電視可計入託運額度，不另收費；若是額外加帶就要付費，超過尺寸可能再收超大費。",
+      "fee": "加購手提 80 美元；額外電視 150 美元",
+      "source": "https://www.sunriseairways.net/en/special-items",
+      "quote": "television sets up to 50 inches in their original packaging can be transported at no extra cost when included in the standard baggage allowance"
+    }
+  ],
+  "gaps": [
+    "手提行李重量互相矛盾：手提行李頁寫直飛 10 公斤、轉機 5 公斤，票價規則頁一律寫 5 公斤。資料取 5 公斤。",
+    "國內線額度互相矛盾：票價規則頁與運送條款一律寫 23 公斤，託運行李頁與公告寫 15 公斤。採較新的公告。",
+    "國內線價目表仍列第 2 件以上的費用，公告則說暫不收超額行李，採公告。",
+    "古巴航線的 30 公斤額度與目的地頁仍在官網，但未找到 2026 年的航班資料。",
+    "查不到嬰兒託運額度與嬰兒車的收費金額，也查不到行動電源的容量上限與超大行李費金額。",
+    "官網沒有定義東加勒比航線包含哪些國家，此處依目的地頁的東加勒比據點列出。",
+    "海地國內線公告只收票價內含的行李，但價目表仍列 Sun Promo、Sun Plus 第 1 件 75 美元，這兩種票現在能否付費託運無法確認。"
+  ]
+}

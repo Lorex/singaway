@@ -1,0 +1,326 @@
+{
+ "iata": "VE",
+ "name": "Clic Air",
+ "nameEn": "Clic Air",
+ "country": "CO",
+ "website": "https://clicair.co",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://clicair.co/ayuda/a/equipaje-bodega/",
+  "https://clicair.co/ayuda/a/equipaje-mano/",
+  "https://clicair.co/ayuda/a/exceso-equipaje/",
+  "https://clicair.co/ayuda/a/equipaje-adicional/",
+  "https://clicair.co/ayuda/a/tarifa-practica/",
+  "https://clicair.co/ayuda/a/tarifa-cercana/",
+  "https://clicair.co/ayuda/a/tarifa-flexible/",
+  "https://clicair.co/ayuda/a/baterias/",
+  "https://clicair.co/ayuda/a/mascota-cabina/",
+  "https://clicair.co/ayuda/a/mascota-bodega/",
+  "https://clicair.co/ayuda/a/pasajeros-oxigeno/",
+  "https://clicair.co/media/aether/cms/legal/2026/10/Contrato_de_Transporte_CLIC_19102026-6d15cb49.pdf",
+  "https://clicair.co/clic-lnd/terminos-y-condiciones/",
+  "https://clicair.co/clic-lnd/familias-tarifarias/",
+  "https://clicair.co/pagina/destinos/",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=Clic"
+ ],
+ "notes": "哥倫比亞區域航空，前身為 EasyFly，目前只飛國內線。單一經濟艙，三種票價都含手提與託運行李，依重量計算。官網沒有依航線或機型區分額度。同一訂位混用不同票價時，官網說改票等條件從嚴。限量的 CLIC PASS 套票另計，每段託運 20 公斤、手提 5 公斤。加購價格為哥倫比亞披索。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Práctica",
+    "Cercana",
+    "Flexible"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Práctica",
+    "Practica"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 12,
+   "maxLinearCm": 158,
+   "source": "https://clicair.co/ayuda/a/tarifa-practica/",
+   "quote": "Práctica … Tarifas D, M, N, G. … Equipaje de Bodega de 12kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Cercana"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 17,
+   "maxLinearCm": 158,
+   "source": "https://clicair.co/ayuda/a/tarifa-cercana/",
+   "quote": "Cercana … Tarifas O, E, K, H. … Equipaje de Bodega de 17kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 23,
+   "maxLinearCm": 158,
+   "source": "https://clicair.co/ayuda/a/tarifa-flexible/",
+   "quote": "Flexible … Tarifas B, W, T, Y. … Equipaje de Bodega de 23kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Práctica",
+    "Practica"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 5,
+   "maxCm": [
+    40,
+    35,
+    25
+   ],
+   "source": "https://clicair.co/ayuda/a/tarifa-practica/",
+   "quote": "Práctica … Equipaje de cabina de 5kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Cercana"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 10,
+   "maxCm": [
+    40,
+    35,
+    25
+   ],
+   "source": "https://clicair.co/ayuda/a/tarifa-cercana/",
+   "quote": "Cercana … Equipaje de cabina de 10kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 10,
+   "maxCm": [
+    40,
+    35,
+    25
+   ],
+   "source": "https://clicair.co/ayuda/a/tarifa-flexible/",
+   "quote": "Flexible … Equipaje de cabina de 10kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "可在官網或客服中心加購託運行李，分 23 公斤以內與 32 公斤以內兩種，三邊合計上限 158 公分。最晚在起飛前 3 小時購買，視艙位供應而定。機場不賣整件加購，只按超出的公斤數收費。",
+   "maxLinearCm": 158,
+   "fee": "23 公斤 COP 75,000；32 公斤 COP 100,000",
+   "source": "https://clicair.co/ayuda/a/exceso-equipaje/",
+   "quote": "De bodega: Hasta 23kg, $75.000 / Hasta 32kl, $100.000 (Exclusivo online y Call center)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購 10 公斤手提行李",
+   "text": "可加購 10 公斤手提行李，運送條款列出的尺寸為高 55 公分、寬 35 公分。",
+   "kg": 10,
+   "fee": "COP 55,000",
+   "source": "https://clicair.co/media/aether/cms/legal/2026/10/Contrato_de_Transporte_CLIC_19102026-6d15cb49.pdf",
+   "quote": "Equipaje de cabina: Peso máximo 10kg. (55cm de alto x 35cm de ancho)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場超重費",
+   "text": "託運行李超過票價額度時，在機場按每公斤收費。飛 Quibdó、Apartadó、Tumaco、Bahía Solano、Guapi 和 Nuquí 的費率較低。",
+   "fee": "每公斤 COP 13,176；Quibdó 等六地 COP 9,411（多數航線另加 IVA）",
+   "source": "https://clicair.co/ayuda/a/exceso-equipaje/",
+   "quote": "En el aeropuerto, el equipaje adicional se cobrará por kilo adicional $13.176 + IVA"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "超大行李須加購，每件上限 32 公斤、三邊合計 169 公分（80×55×34 公分）。",
+   "kg": 32,
+   "maxLinearCm": 169,
+   "fee": "COP 130,000",
+   "source": "https://clicair.co/media/aether/cms/legal/2026/10/Contrato_de_Transporte_CLIC_19102026-6d15cb49.pdf",
+   "quote": "Equipaje sobredimensionado: Peso máximo 32kg, 169 cm lineales. (80cm de alto, 55cm de ancho y 34cm"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "腳踏車、衝浪板與高爾夫球具",
+   "text": "運動器材須加購，只收三種：腳踏車（150×95×25 公分）、衝浪板（1 袋最多 3 片，長 152 公分、寬 45 公分）、高爾夫球桿（1 袋最多 5 支，長 120 公分、寬 34 公分）。",
+   "fee": "COP 100,000",
+   "source": "https://clicair.co/media/aether/cms/legal/2026/10/Contrato_de_Transporte_CLIC_19102026-6d15cb49.pdf",
+   "quote": "bicicletas (150cm de largo, 95cm de alto, 25cm de ancho), tablas de surf máximo 1 bolsa con 3 tablas"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器與音響器材",
+   "text": "音響混音台可加購託運，上限 23 公斤、45×43×11 公分。無法託運的大型樂器須另購一個座位。",
+   "source": "https://clicair.co/media/aether/cms/legal/2026/10/Contrato_de_Transporte_CLIC_19102026-6d15cb49.pdf",
+   "quote": "Cuando sea necesario para transportar instrumentos musicales grandes o equipo electrónico"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰幼兒用品",
+   "text": "學步車、兒童安全座椅、折疊遊戲床這類嬰幼兒用品，可用 2 件抵 1 件免費託運行李，每位付全額票價的旅客適用。未滿 2 歲不占位嬰兒免票。",
+   "source": "https://clicair.co/media/aether/cms/legal/2026/10/Contrato_de_Transporte_CLIC_19102026-6d15cb49.pdf",
+   "quote": "Dos (2) artículos de equipo de viaje para bebés y niños pequeños … en sustitución de una pieza"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動輔具與製氧機",
+   "text": "行動輔具無法放進客艙時免費託運，不占行李額度。可攜式製氧機（POC）在機上使用時不算手提行李，須附醫師證明，電池須足夠全程時間的 150%。禁止攜帶氧氣瓶。",
+   "source": "https://clicair.co/media/aether/cms/legal/2026/10/Contrato_de_Transporte_CLIC_19102026-6d15cb49.pdf",
+   "quote": "dicho aparato será registrado y llevado junto con el EQUIPAJE gratuito permitido sin cargo adicional"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源每人最多 2 個，只能隨身攜帶並做好防短路保護，機上不得充電，也不應拿來為其他裝置充電。電池上限 100 Wh；超過 100、不超過 160 Wh 須經航空公司同意，這類備用電池每人最多 2 顆。",
+   "source": "https://clicair.co/ayuda/a/baterias/",
+   "quote": "No pueden llevarse más de dos bancos de energía por persona."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "犬、貓連同提籠上限 10 公斤，須滿 8 週齡並備妥疫苗證明正本，每人限 1 隻。提籠須為軟式，上限高 28、寬 33、長 48 公分。須在 48 小時前通知客服中心。",
+   "kg": 10,
+   "fee": "每段 COP 123,353 加稅",
+   "source": "https://clicair.co/ayuda/a/mascota-cabina/",
+   "quote": "El peso total en conjunto del animal y el guacal o contenedor en que se transporta, no será superior a 10 Kg."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運",
+   "text": "超過 10 公斤的寵物須託運，連同運輸籠上限 23 公斤，籠寬不超過 61 公分。每班機最多 2 隻，須在 48 小時前通知客服中心，最晚 24 小時前，並視名額而定。",
+   "kg": 23,
+   "fee": "每段 COP 123,353 加稅",
+   "source": "https://clicair.co/ayuda/a/mascota-bodega/",
+   "quote": "hasta veinte tres (23) Kg para ser transportados por bodega, este peso incluye el guacal"
+  }
+ ],
+ "gaps": [
+  "官網手提尺寸寫 40×35×25 公分，但加購的 10 公斤手提行李在運送條款寫 55×35 公分。含 10 公斤手提的 Cercana 與 Flexible 仍採官網手提頁的 40×35×25 公分。",
+  "票價額度只寫重量，沒有寫件數；是否另可帶個人物品，官網沒有說明。",
+  "嬰兒本身有無託運額度、嬰兒車是否免費，官網沒有列明。",
+  "音響器材加購價格官網未列。",
+  "危險品頁把鋰電池列為客艙禁品，與鋰電池專頁矛盾，採較詳細的鋰電池專頁。",
+  "液體頁同時寫單瓶上限 90 毫升與 100 毫升，未收錄。",
+  "運送條款說機場櫃檯可買 10 公斤手提加購，說明頁則寫只在官網與客服中心販售。",
+  "票價內託運行李的單件重量上限官網未列，加購與超大行李的上限為 32 公斤。"
+ ]
+}

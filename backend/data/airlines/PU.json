@@ -1,0 +1,769 @@
+{
+  "iata": "PU",
+  "name": "Plus Ultra 航空",
+  "nameEn": "Plus Ultra Líneas Aéreas",
+  "country": "ES",
+  "website": "https://www.plusultra.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+    "https://www.plusultra.com/es-es/informacion/equipaje/equipaje-en-cabina/",
+    "https://www.plusultra.com/es-es/informacion/equipaje/equipaje-deportivo/",
+    "https://www.plusultra.com/es-es/informacion/equipaje/equipajes-especiales/",
+    "https://www.plusultra.com/es-es/informacion/equipaje/mascotas/",
+    "https://www.plusultra.com/es-es/informacion/equipaje/objetos-prohibidos/",
+    "https://www.plusultra.com/es-es/informacion/necesidades-especiales/menores/",
+    "https://www.plusultra.com/es-es/informacion/necesidades-especiales/servicio-de-asistencia-especial/",
+    "https://www.plusultra.com/es-es/informacion/condiciones-del-transporte/",
+    "https://www.plusultra.com/es-es/informacion/horario-vuelos/",
+    "https://static.plusultra.com/media/1041/dgr-66-es-2-3a-2025.pdf"
+  ],
+  "notes": "依西班牙文官網的行李額度頁整理。官網按阿根廷、秘魯、委內瑞拉三個市場分別列額度，航班從馬德里飛布宜諾斯艾利斯、利馬與卡拉卡斯，另有特內里費北機場到卡拉卡斯。阿根廷的 Turista Full 與秘魯的 Turista Básica 會因訂位艙等不同而有 1 件或 2 件。官網註明額度可能依開票日期與票價不同，以機票所載為準。商務艙兩件手提合計 16 公斤，單件不得超過 10 公斤。費用均未含稅。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Ligera",
+        "Flash",
+        "Turista Básica",
+        "Turista Full RBD N/L/K",
+        "Turista Full RBD B",
+        "Turista Plus",
+        "Turista Flexible"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Ligera",
+        "Flash",
+        "Turista Básica RBD Q",
+        "Turista Básica RBD U",
+        "Turista Full",
+        "Turista Plus",
+        "Turista Flexible"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Ligera",
+        "Flash",
+        "Turista Básica",
+        "Turista Full",
+        "Turista Plus",
+        "Turista Flexible"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Básica",
+        "Business Flexible"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Ligera"
+      ],
+      "from": [
+        "AR"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA LIGERA … Clase S 1 x 15 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flash"
+      ],
+      "from": [
+        "AR"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "FLASH … Clases W X O 1 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Básica"
+      ],
+      "from": [
+        "AR"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA BÁSICA … Clases Q U 1 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Full RBD N/L/K"
+      ],
+      "from": [
+        "AR"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA FULL … Clases N L K 1 x 23 Kg Clase B 2 x 23 Kg",
+      "rbd": true
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Full RBD B"
+      ],
+      "from": [
+        "AR"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA FULL … Clases N L K 1 x 23 Kg Clase B 2 x 23 Kg",
+      "rbd": true
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Plus"
+      ],
+      "from": [
+        "AR"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA PLUS … Clase A 2 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Flexible"
+      ],
+      "from": [
+        "AR"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA FLEXIBLE … Clase Y 2 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Ligera"
+      ],
+      "from": [
+        "PE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA LIGERA … Clase S 1 x 15 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flash"
+      ],
+      "from": [
+        "PE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "FLASH … Clases W X O 1 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Básica RBD Q"
+      ],
+      "from": [
+        "PE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA BÁSICA … Clases Q 1 x 23 Kg Clases U 2 x 23Kg",
+      "rbd": true
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Básica RBD U"
+      ],
+      "from": [
+        "PE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA BÁSICA … Clases Q 1 x 23 Kg Clases U 2 x 23Kg",
+      "rbd": true
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Full"
+      ],
+      "from": [
+        "PE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA FULL … Clases N L K B 2 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Plus"
+      ],
+      "from": [
+        "PE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA PLUS … Clase A 2 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Flexible"
+      ],
+      "from": [
+        "PE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 3,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA FLEXIBLE … Clase Y 3 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Ligera"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA LIGERA … Clase S 1 x 15 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flash"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "FLASH … Clases W X O 2 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Básica"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA BÁSICA … Clases Q U 2 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Full"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA FULL … Clases N L K B 2 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Plus"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA PLUS … Clase A 2 x 23 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Turista Flexible"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "TURISTA FLEXIBLE … Clase A 2 x 23 Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Básica"
+      ],
+      "from": [
+        "AR"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "BUSINESS BÁSICA … Clase I D 2 x 23 Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flexible"
+      ],
+      "from": [
+        "AR"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "BUSINESS FLEXIBLE … Clase C 2 x 23 Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Básica"
+      ],
+      "from": [
+        "PE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 3,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "BUSINESS BÁSICA … Clase I D 3 x 23 Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flexible"
+      ],
+      "from": [
+        "PE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 3,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "BUSINESS FLEXIBLE … Clase C 3 x 23 Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Básica"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 4,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "BUSINESS BÁSICA … Clase I D 4 x 23 Kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flexible"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 4,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "BUSINESS FLEXIBLE … Clase C 4 x 23 Kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 10,
+      "totalIncludesPersonal": true,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        35,
+        30,
+        20
+      ],
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "Clase económica 10 kg en total, incluyendo: 1 maleta de cabina (55x40x20 cm) 1 accesorio personal (35x30x20 cm)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 16,
+      "totalIncludesPersonal": true,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        35,
+        30,
+        20
+      ],
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "Clase Business 16 kg en total, incluyendo: 2 maletas de cabina (1 pieza no podrá superar los 10 kg) (55x40x20 cm) 1 accesorio personal (35x30x20 cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李與嬰兒車",
+      "text": "未滿 2 歲的嬰兒可託運 1 件 10 公斤行李。另可攜帶折疊式嬰兒車、嬰兒提籃或航空認證汽車座椅其中一項，機上放不下時須託運。嬰兒車可推到機門再交運。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "Los bebés de 0 a 2 años sin cumplir tienen derecho a una pieza de 10 kg como equipaje en bodega."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度",
+      "text": "2 歲以上、未滿 12 歲的兒童，行李額度與成人相同。",
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "Los menores de 2 a 12 años sin cumplir tienen la misma franquicia que los adultos."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "原額度只有 1 件時，第一件加購 125 歐元，之後每件 170 歐元。原額度已有 2 件以上時，每件加購一律 170 歐元。能否加購視航班載運狀況而定。",
+      "fee": "首件 125 EUR／150 USD，其餘每件 170 EUR／200 USD，未稅",
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "La primera maleta extra 125,00 EUR / 150,00 USD + Impuestos Resto de maletas extra 170,00 EUR / 200,00 USD + Impuestos"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提行李",
+      "text": "經濟艙旅客可加購一件 10 公斤手提行李。手提行李超過件數、尺寸或重量時，須付費改放貨艙，否則不能登機。",
+      "fee": "80 EUR／95 USD，未稅",
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "EQUIPAJE DE MANO ADICIONAL 10KG 80,00 EUR / 95,00 USD"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件 32 公斤上限",
+      "text": "23 公斤行李可付費增加到 32 公斤。Turista Ligera 的 15 公斤行李可付費增加到 23 或 32 公斤。單件超過 32 公斤不能託運。在機場付款較貴。",
+      "fee": "23→32 公斤 90 EUR（機場 110）；15→23 公斤 80 EUR（機場 95）；15→32 公斤 100 EUR（機場 115），未稅",
+      "kg": 32,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "De 23kg a 32 kg Precio Web / Call Center / Oficinas PU: 90,00 EUR … Precio Aeropuerto: 110,00 EUR"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大與不規則形狀行李",
+      "text": "託運行李三邊合計上限 158 公分。大型行李另收費，樂器、攝影機等特殊物品介於 32 至 45 公斤時，也可能以大型行李付費收運。圓形、橢圓形、軟包裝或塑膠膜包裹的行李會加收特殊行李費。",
+      "fee": "大型 150 EUR／180 USD；圓形或橢圓形 280 EUR／330 USD，未稅",
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "EQUIPAJE VOLUMINOSO 150,00 EUR / 180,00 USD … EQUIPAJES CIRCULARES U OVALADOS 280,00 EUR / 330,00 USD"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "自行車、高爾夫球具、釣具、潛水與滑雪裝備不含在免費額度內，衝浪與滑翔翼裝備收費較高。每件上限 23 公斤，付費可到 32 公斤，並須事先預留艙位。",
+      "fee": "多數項目 110 EUR／130 USD；衝浪與滑翔翼 180 EUR／215 USD，未稅",
+      "kg": 23,
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "BICICLETA 110,00 EUR / 130,00 USD … EQ SURF Y ALA DELTA 180,00 EUR / 215,00 USD"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "30×120×38 公分以內、裝在軟袋的樂器可免費帶上機，但會占用手提行李額度，經濟艙連同個人物品合計不得超過 10 公斤。更大的樂器可加購座位，或付費託運，託運上限為 190×75×65 公分、23 公斤。",
+      "fee": "託運 150 EUR／180 USD，未稅",
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/franquicia-de-equipaje/",
+      "quote": "Los instrumentos cuyas dimensiones no superen los 30x120x38 cm … podrán llevarse en cabina de forma gratuita como única pieza de equipaje de mano"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源每人最多 2 個，只能手提，須放座位下或前方椅袋，不可放頭頂置物櫃。機上不可充電，也不應用它替裝置充電。備用電池不可託運，須個別防短路，100Wh 以內可帶，超過 100Wh 至 160Wh 須經同意且最多 2 個。",
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/objetos-prohibidos/",
+      "quote": "No pueden llevarse más de dos (2) baterías portátiles por persona … deben situarse debajo del asiento o en el bolsillo del asiento delantero, nunca en los compartimentos superiores"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動代步工具與瑕疵電池",
+      "text": "電動滑板車、平衡車、電動獨輪車等鋰電池小型載具，手提與託運都不收。損壞、瑕疵或召回的鋰電池也不收。電子菸不可託運。",
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/objetos-prohibidos/",
+      "quote": "Pequeños vehículos alimentados con baterías de litio: Airwheel, solowheel, hoverboards, mini-segways, balance wheels, patinetes eléctricos"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與醫療器材",
+      "text": "行動不便旅客可免費攜帶所需醫療器材，以及最多兩件輔具，包括電動輪椅。電動輪椅須在起飛前至少 48 小時申請。",
+      "pieces": 2,
+      "source": "https://www.plusultra.com/es-es/informacion/necesidades-especiales/servicio-de-asistencia-especial/",
+      "quote": "podrá transportar de manera gratuita el equipo médico que requiera, y dos aparatos de equipos de movilidad por PMR, incluidas las sillas de ruedas eléctricas"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "經濟艙可帶一個寵物提籠上機，連同寵物上限 10 公斤，尺寸上限 55×40×20 公分，商務艙不收客艙寵物。超過 10 公斤須放貨艙。請至少提前 48 個工作小時向客服申請。",
+      "fee": "客艙 180 EUR；貨艙 220–330 EUR，依重量，未稅",
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/mascotas/",
+      "quote": "El peso máximo permitido del contenedor, incluyendo el peso del animal, será de 10 kg. No se aceptarán mascotas en cabina business/ejecutiva."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電視機",
+      "text": "電視機不含在免費行李額度內，須另外付費託運，超過 55 吋不收。",
+      "fee": "180 EUR／215 USD，未稅",
+      "source": "https://www.plusultra.com/es-es/informacion/equipaje/equipajes-especiales/",
+      "quote": "Los televisores no están incluidos en la franquicia de equipaje … No está permitido transportar televisores de más de 55 pulgadas."
+    }
+  ],
+  "gaps": [
+    "委內瑞拉線 Turista Flexible 的艙等欄印為 Clase A，與 Turista Plus 重複，疑似官網誤植。額度照頁面的 2 件 23 公斤收錄。",
+    "超重費有兩種數字：航線表為 90 EUR、機場 110 EUR，特殊行李價目表與運動器材頁為 70 EUR。旅客行李採航線表。",
+    "運送條款仍寫手提上限 8 公斤，額度頁與客艙行李頁都寫經濟艙合計 10 公斤，採用後者。",
+    "大型行李與圓形行李的費用，特殊行李頁為 120 EUR 與 250 EUR，額度頁為 150 EUR 與 280 EUR，採用額度頁。",
+    "Premier 會員是否有額外行李額度未查到。",
+    "行動電源規定來自官網禁限物品頁的圖片，容量上限取自該頁連結的危險品表（2025 年版）。",
+    "特殊行李頁寫 32 至 45 公斤的個別物品可付費收運，額度頁與運送條款則寫單件上限 32 公斤（部分特殊行李除外），一般行李以 32 公斤為準。",
+    "官網沒有英文版，票種只有西班牙文名稱，訂票平台若改用英文名稱會對不上。"
+  ]
+}

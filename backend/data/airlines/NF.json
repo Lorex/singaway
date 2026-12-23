@@ -1,0 +1,300 @@
+{
+ "iata": "NF",
+ "name": "萬那杜航空",
+ "nameEn": "Air Vanuatu",
+ "country": "VU",
+ "website": "https://www.airvanuatu.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airvanuatu.com/manage/before-you-fly",
+  "https://www.airvanuatu.com/conditions-of-carriage",
+  "https://www.airvanuatu.com/book/fares/port-vila-to-santo",
+  "https://www.airvanuatu.com/book/fares/portvila-to-tanna",
+  "https://www.airvanuatu.com/book/fares/portvila-to-norsup",
+  "https://www.airvanuatu.com/book/fares/portvila-to-lamenbay",
+  "https://www.airvanuatu.com/book/fares/portvila-to-longana",
+  "https://www.airvanuatu.com/book/fares/portvila-to-lonorore",
+  "https://www.airvanuatu.com/book/fares/portvila-to-sola",
+  "https://www.airvanuatu.com/book/flight-schedules",
+  "https://www.airvanuatu.com/plan/faqs",
+  "https://www.airvanuatu.com/plan/flying-with-children",
+  "https://www.airvanuatu.com/manage/specialassistance",
+  "https://www.airvanuatu.com/about",
+  "https://en.wikipedia.org/wiki/Air_Vanuatu"
+ ],
+ "notes": "2024 年 5 月停飛並進入清算，同年 8 月恢復國內線（第三方資料：維基百科）。官網 2026 年 12 月班表只有國內線，沒有國際線，因此只收國內規則。維拉港往返桑托、坦納賣 Saver、Standard、Flexi 三種票，託運額度不同；其他航點只賣單一 Economy 票，託運 10 公斤。機隊以小型機為主，沒有商務艙。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Standard",
+    "Flexi"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "VU"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "source": "https://www.airvanuatu.com/manage/before-you-fly",
+   "quote": "Domestic Passenger Checked Baggage Allowance ... Domestic 10kg 10kg NA"
+  },
+  {
+   "cabin": "economy",
+   "from": [
+    "VLI"
+   ],
+   "to": [
+    "SON"
+   ],
+   "scope": "domestic",
+   "source": "https://www.airvanuatu.com/book/fares/port-vila-to-santo",
+   "families": [
+    "Saver"
+   ],
+   "pieces": 0,
+   "quote": "Saver - 5kg carry on & No check-in baggage"
+  },
+  {
+   "cabin": "economy",
+   "from": [
+    "VLI"
+   ],
+   "to": [
+    "SON"
+   ],
+   "scope": "domestic",
+   "source": "https://www.airvanuatu.com/book/fares/port-vila-to-santo",
+   "families": [
+    "Standard"
+   ],
+   "totalKg": 10,
+   "quote": "Standard - 5kg carry on & 10kg check-in baggage"
+  },
+  {
+   "cabin": "economy",
+   "from": [
+    "VLI"
+   ],
+   "to": [
+    "SON"
+   ],
+   "scope": "domestic",
+   "source": "https://www.airvanuatu.com/book/fares/port-vila-to-santo",
+   "families": [
+    "Flexi"
+   ],
+   "totalKg": 15,
+   "quote": "Flexi - 5kg carry on & 15kg check-in baggage"
+  },
+  {
+   "cabin": "economy",
+   "from": [
+    "VLI"
+   ],
+   "to": [
+    "TAH"
+   ],
+   "scope": "domestic",
+   "source": "https://www.airvanuatu.com/book/fares/portvila-to-tanna",
+   "families": [
+    "Saver"
+   ],
+   "pieces": 0,
+   "quote": "Saver - 5kg carry on & No check-in baggage"
+  },
+  {
+   "cabin": "economy",
+   "from": [
+    "VLI"
+   ],
+   "to": [
+    "TAH"
+   ],
+   "scope": "domestic",
+   "source": "https://www.airvanuatu.com/book/fares/portvila-to-tanna",
+   "families": [
+    "Standard"
+   ],
+   "totalKg": 10,
+   "quote": "Standard - 5kg carry on & 10kg check-in baggage"
+  },
+  {
+   "cabin": "economy",
+   "from": [
+    "VLI"
+   ],
+   "to": [
+    "TAH"
+   ],
+   "scope": "domestic",
+   "source": "https://www.airvanuatu.com/book/fares/portvila-to-tanna",
+   "families": [
+    "Flexi"
+   ],
+   "totalKg": 15,
+   "quote": "Flexi - 5kg carry on & 15kg check-in baggage"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "VU"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "domestic",
+   "totalKg": 5,
+   "source": "https://www.airvanuatu.com/manage/before-you-fly",
+   "quote": "Passenger Cabin Baggage Allowance ... Domestic 5kg NA"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "VU"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "domestic",
+   "title": "嬰兒與嬰兒車",
+   "text": "未滿 2 歲嬰兒沒有託運額度，但可免費託運折疊嬰兒車、推車或汽座。運送條款規定每個家庭前 2 件免費，請在機場櫃檯確認。2 至 11 歲兒童的額度與大人相同。",
+   "source": "https://www.airvanuatu.com/conditions-of-carriage",
+   "quote": "We will carry a child’s stroller or child seat (for use in a car) at no additional charge (for the first two items per family)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "VU"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "domestic",
+   "title": "超額行李",
+   "text": "超過免費額度的行李按件收固定費用，官網沒有公布金額。航空公司可以拒收，也可能因載重或天候改由其他航班運送。行李費不退。",
+   "source": "https://www.airvanuatu.com/conditions-of-carriage",
+   "quote": "Baggage in excess of our stated free Baggage allowance may be accepted for carriage at a fixed rate per piece"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "VU"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "domestic",
+   "title": "小型機載重限制",
+   "text": "國內線使用 Twin Otter 與 ATR 小型機，部分航班有艙位與載重限制，託運行李可能不會與旅客同班抵達。急用物品與藥品請隨身攜帶。",
+   "source": "https://www.airvanuatu.com/conditions-of-carriage",
+   "quote": "Stowage and weight limitations apply on some of our services and Baggage may at times need to be transported on a different flight to the Passenger."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "VU"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "domestic",
+   "title": "衝浪板",
+   "text": "每人限 1 塊有鰭玻璃纖維衝浪板，或 1 艘衝浪艇加槳，總尺寸不得超過 158 公分。長板可能超過限制，請先向航空公司確認。球棒、高爾夫球桿等棍棒類不可帶進客艙。",
+   "pieces": 1,
+   "maxLinearCm": 158,
+   "source": "https://www.airvanuatu.com/plan/faqs",
+   "quote": "Not more than one (1) fiberglass, finned surfboard or surf ski and paddle whose total measurements do not exceed 158cm."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "VU"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "domestic",
+   "title": "樂器",
+   "text": "精緻樂器等不適合放貨艙的物品，只有放得進客艙上方置物櫃才能帶上機，否則要託運並自負風險。因安全考量，不接受為行李加購座位。",
+   "source": "https://www.airvanuatu.com/conditions-of-carriage",
+   "quote": "We do not allow Baggage to be carried on seats (even if purchased by you for this purpose)"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "VU"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "domestic",
+   "title": "輪椅與輔具",
+   "text": "依賴輪椅或輔具的旅客，可在免費額度外免費託運 1 台可完全折疊的輪椅或輔具。手杖與拐杖可帶進客艙；助行器須可折疊才能帶上機。輪椅不可帶進客艙，請訂票時先提出需求。",
+   "source": "https://www.airvanuatu.com/conditions-of-carriage",
+   "quote": "we will carry at no additional charge in the hold a fully collapsible wheelchair and/or mobility aid for you if you are dependent on either or both."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "VU"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "domestic",
+   "title": "液體、刀具與槍彈",
+   "text": "隨身液體每瓶上限 100 毫升，全部放進 1 個 1 公升透明夾鏈袋。刀剪、工具、球棒等只能託運。運送條款規定國內線不收槍枝與彈藥。筆電、相機、貴重品與必要藥品不可放託運。",
+   "source": "https://www.airvanuatu.com/conditions-of-carriage",
+   "quote": "Firearms and ammunition will not be accepted for carriage on our Domestic Services."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "VU"
+   ],
+   "to": [
+    "VU"
+   ],
+   "scope": "domestic",
+   "title": "寵物",
+   "text": "動物不可進客艙，只能以貨運方式運送。飼主須自備合適的籠子，並備妥健康與疫苗證明。",
+   "source": "https://www.airvanuatu.com/conditions-of-carriage",
+   "quote": "the carriage of animals in the aircraft cabin is not permitted. ... Animals may be accepted for carriage as cargo"
+  }
+ ],
+ "gaps": [
+  "官網與運送條款沒有公布超額行李的實際費率、單件重量上限與一般行李尺寸上限。",
+  "手提只寫 5 公斤，沒有寫件數、尺寸，也沒有說明是否另含個人物品，因此只列總重。",
+  "官網沒有行動電源與鋰電池的專屬規則。電子菸的說法互相矛盾：行前頁列為不可託運，運送條款第 13.3 條則要求託運。",
+  "槍彈規定矛盾：運送條款第 8.5.3.1 條寫國內線不收，行前頁則寫在櫃檯申報並經同意後可託運。採較正式的運送條款。",
+  "衝浪板常見問題的 158 公分限制出自國際線時期的舊條文，與現行國內 10 公斤額度如何併計，官網未說明。",
+  "嬰兒託運額度行李表寫 NA，兒童頁則寫依目的地而定，採行李表。",
+  "國際線目前停飛，官網沒有國際線額度。官網票種頁未列的航點（例如 Craig Cove、Gaua、Motalava）依共用行李表列 10 公斤。"
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "iata": "P2",
+ "name": "Airkenya Express",
+ "nameEn": "Airkenya Express",
+ "country": "KE",
+ "website": "https://airkenya.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://airkenya.com/baggage-policy/",
+  "https://airkenya.com/faq/",
+  "https://airkenya.com/terms-and-conditions/",
+  "https://airkenya.com/travel-info/"
+ ],
+ "notes": "以奈洛比威爾遜機場為基地，飛航野生動物保護區簡易跑道，並有連接坦尚尼亞與烏干達的航線，單一經濟艙。所有航線行李合計 15 公斤，已包含手提行李、筆電與小包，手提沒有另外的額度。須使用軟質行李袋。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 15,
+   "maxCm": [
+    60,
+    45,
+    33
+   ],
+   "notes": "15 公斤已包含手提行李，須用軟質行李袋。尺寸為官網建議的標準尺寸。",
+   "source": "https://airkenya.com/baggage-policy/",
+   "quote": "On all services, the maximum luggage weight is 15 kgs /33Ibs in soft-sided bags"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 5,
+   "maxCm": [
+    53,
+    30,
+    23
+   ],
+   "notes": "手提重量計入合計 15 公斤的行李額度。",
+   "source": "https://airkenya.com/baggage-policy/",
+   "quote": "These items must not exceed 5kgs/11lbs and are part of the baggage allowance of 15kgs/33Ibs"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "須使用軟質行李袋",
+   "text": "小型飛機的貨艙空間有限，行李須裝在軟質袋內，不建議使用硬殼行李箱。沒有軟袋的旅客可在報到時以 20 美元購買。",
+   "fee": "軟袋 USD 20",
+   "source": "https://airkenya.com/faq/",
+   "quote": "If you do not have a soft bag, you can purchase one during check-in at USD 20 only"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "事先加購超額行李",
+   "text": "起飛至少 48 小時前可加購 5 公斤 30 美元或 10 公斤 50 美元，每位旅客最多加購 10 公斤。",
+   "fee": "USD 30（5 公斤）；USD 50（10 公斤）",
+   "source": "https://airkenya.com/faq/",
+   "quote": "Purchase up to 5 kg for USD 30 or up to 10 kg for USD 50, at least 48 hours before departure"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "報到時的超重費",
+   "text": "報到時每超過 1 公斤收 5 美元，國內與國際航線相同。須視機上空間而定，不保證能載運。",
+   "fee": "每公斤 USD 5",
+   "source": "https://airkenya.com/faq/",
+   "quote": "Purchase USD 5 per kg (for both domestic and international flights) at check-in, subject to space availability on the flight"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購貨運座位",
+   "text": "需要攜帶大量攝影器材等行李時，可加購一個貨運座位，多載 75 公斤。行李仍須符合尺寸與軟袋規定，建議事先預訂。",
+   "kg": 75,
+   "source": "https://airkenya.com/baggage-policy/",
+   "quote": "passengers can book and pay in advance for an additional freight seat to carry up to 75kgs/165Ibs excess luggage"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李建議尺寸",
+   "text": "託運行李的標準尺寸為 60×45×33 公分。攜帶較大或專業器材時，請事先通知訂位部門或旅行社。",
+   "source": "https://airkenya.com/baggage-policy/",
+   "quote": "standard checked luggage should have the three dimensions of 24 inches (60cm) height, by 18 inches (45cm) length and 13 inches (33cm) width"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "未滿 2 歲、不占位的嬰兒沒有行李額度，另購座位才有。嬰兒車免費載運，不計入行李重量，須為可折疊式。汽車安全座椅也可載運。",
+   "source": "https://airkenya.com/faq/",
+   "quote": "Strollers / prams: Carried free of charge and not included in the baggage weight limit"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童行李額度",
+   "text": "2 至 11 歲兒童支付成人票價的 70%，並享有完整的 15 公斤行李額度。",
+   "kg": 15,
+   "source": "https://airkenya.com/faq/",
+   "quote": "Pay 70% of the adult fare and enjoy the full 15 kg baggage allowance"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "輪椅、手杖、助行器與拐杖免費載運，不計入 15 公斤額度，但須可折疊。攜帶輪椅請在訂位時告知。",
+   "source": "https://airkenya.com/faq/",
+   "quote": "Collapsible wheelchairs are carried free of charge and do not count toward the 15 kg baggage limit"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、釣具等大型器材須在訂位時洽詢，以確認機型能否載運。費用於訂位時告知。",
+   "source": "https://airkenya.com/faq/",
+   "quote": "For bulky sporting gear (golf clubs, fishing tackle), please liaise with the reservations team"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池與行動電源",
+   "text": "備用鋰電池與行動電源只能放手提行李，不得託運。",
+   "source": "https://airkenya.com/faq/",
+   "quote": "all spare lithium batteries and power banks must be carried in hand luggage only. They are strictly prohibited in checked baggage"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "空拍機",
+   "text": "空拍機可以攜帶，電池須依鋰電池規定放手提。肯亞的國家公園與保護區原則上禁止飛行，須事先取得許可。",
+   "source": "https://airkenya.com/faq/",
+   "quote": "the use of drones is strictly regulated by the Kenya Civil Aviation Authority (KCAA) and is generally prohibited within National Parks and Reserves"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "常見問題頁說明所有航班都不載運動物，裝在核可籠內也不行。運送條款則寫可個案同意並收費，兩者不一致，請先向航空公司確認。",
+   "source": "https://airkenya.com/faq/",
+   "quote": "The carriage of animals is not permitted on any AirKenya flights, regardless of whether they are in approved airline containers"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "免費寄放多餘行李",
+   "text": "搭乘來回航班的旅客，可將不帶去保護區的行李免費寄放在威爾遜機場的專屬航廈。",
+   "source": "https://airkenya.com/faq/",
+   "quote": "AirKenya provides a complimentary luggage storage facility at its exclusive Wilson Airport terminal for passengers on return flights"
+  }
+ ],
+ "gaps": [
+  "超重費矛盾：運送條款寫每公斤 3 美元（吉力馬札羅與恩德培 4 美元）另加 16% 稅，行李頁與常見問題頁都寫 5 美元；此處採 5 美元",
+  "寵物規定矛盾：常見問題頁說一律不載運，運送條款寫可個案同意並每航段收 50 美元",
+  "查不到樂器規定與運動器材的費用",
+  "官網未明說手提件數"
+ ]
+}

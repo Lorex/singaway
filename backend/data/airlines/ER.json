@@ -1,0 +1,807 @@
+{
+ "iata": "ER",
+ "name": "Serene Air",
+ "nameEn": "SereneAir",
+ "country": "PK",
+ "website": "https://www.sereneair.com",
+ "status": "suspended",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.sereneair.com/policy_baggage",
+  "https://www.sereneair.com/policy_travel",
+  "https://www.sereneair.com/policy_carriage.pdf",
+  "https://www.sereneair.com/updates",
+  "https://www.sereneair.com/experience",
+  "https://bloompakistan.com/sereneair-breaks-silence-on-shutdown-reports/",
+  "https://www.dawn.com/news/1946463/serene-air-grounded-for-lack-of-aircraft",
+  "https://dailytimes.com.pk/1408303/caa-reinstates-serene-airs-certificate-but-flights-remain-suspended/"
+ ],
+ "notes": "目前停飛。2025 年 10 月因可用飛機不足遭巴基斯坦民航局暫停營運許可，11 月恢復許可但未復飛；2026 年 8 月公司表示希望年底前復飛，未公布日期，查無已復飛的消息。以下是官網仍刊登的行李規則，復飛後可能調整。Serene Plus 對應商務艙，國際線只有 A330 提供。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Free Baggage"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "domestic",
+   "maxLinearCm": 137,
+   "pieces": 1,
+   "totalKg": 20,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "20 Kg = 1 Pcs, 7 Kg Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Regular"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "domestic",
+   "maxLinearCm": 137,
+   "pieces": 2,
+   "totalKg": 40,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "40Kg = 2 Pcs (not more than 32 Kg in one piece), 7 Kg Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Regular"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 2,
+   "totalKg": 50,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "50Kg = 2 Pcs (One piece not more than 32 KG) + 7 Kg Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "NIL Baggage"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "AE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "NIL Baggage: Only 7 KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Free Baggage"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "AE"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 1,
+   "totalKg": 20,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "PAK to UAE: Free Baggage 20 KG = 1 Pcs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Regular"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "AE"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 2,
+   "totalKg": 40,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "40 KG = 2 Pcs ( one piece not more than 32 Kg ) + 7 KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Free Baggage"
+   ],
+   "from": [
+    "AE"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "totalKg": 20,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "UAE to PAK: Free Baggage 20KG +7 KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Lite"
+   ],
+   "from": [
+    "AE"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 1,
+   "totalKg": 30,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "30 KG = 1 Pcs + 7 KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Regular"
+   ],
+   "from": [
+    "AE"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 2,
+   "totalKg": 40,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "40 KG = 2 Pcs ( one piece not more than 32 Kg ) + 7 KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "NIL Baggage"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "RUH"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "NIL Baggage: Only 7 KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Free Baggage"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "RUH"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 1,
+   "totalKg": 20,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "20 KG = 01 Pcs+ 7 KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Regular"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "RUH"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 2,
+   "totalKg": 40,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "40KG (02 Pcs, one piece not more than 32 KG ) +7KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Free Baggage"
+   ],
+   "from": [
+    "RUH"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 1,
+   "totalKg": 20,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "20 KG = 01 Pcs+ 7 KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Regular"
+   ],
+   "from": [
+    "RUH"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 2,
+   "totalKg": 40,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "40KG (02 Pcs, one piece not more than 32 KG ) +7KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Value"
+   ],
+   "from": [
+    "RUH"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 2,
+   "totalKg": 60,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "60KG (02 Pcs, one piece not more than 32 KG ) +7KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Regular"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "JED"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 2,
+   "totalKg": 40,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "PAK to JED: 40KG (02 Pcs, one piece not more than 32 KG ) +7KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Free Baggage"
+   ],
+   "from": [
+    "JED"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 1,
+   "totalKg": 20,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "20 KG = 01 Pcs+ 7 KG Hand Carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Regular"
+   ],
+   "from": [
+    "JED"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "maxLinearCm": 137,
+   "pieces": 2,
+   "totalKg": 40,
+   "oneWay": true,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "40KG (02 Pcs, one piece not more than 32 KG ) +7KG Hand Carry"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Serene Plus"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "domestic",
+   "totalKg": 80,
+   "maxLinearCm": 137,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "80 KG (Any Number of Pieces) + Up to 12 KG Hand Carry (Infants Allowed with 10KG Checked-in baggage Only)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Serene Plus"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "CN",
+    "AE"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "totalKg": 80,
+   "maxLinearCm": 137,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "80 KG = 3 Pcs( one piece not more than 32 Kg ) + 7 KG Hand Carry"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Serene Plus"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "RUH",
+    "JED"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "totalKg": 80,
+   "maxLinearCm": 137,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "80 KG (03 Pcs, one piece not more than 32 KG ) + Up to 12 KG Hand Carry(Infants allowed with 10KG Checked-in baggage Only)"
+  }
+ ],
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Free Baggage",
+    "Economy Regular"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Regular"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "NIL Baggage",
+    "Free Baggage",
+    "Economy Regular"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Free Baggage",
+    "Economy Lite",
+    "Economy Regular"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Free Baggage",
+    "Economy Regular",
+    "Economy Value"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Serene Plus"
+   ]
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "maxLinearCm": 115,
+   "source": "https://www.sereneair.com/policy_carriage.pdf",
+   "quote": "only one piece of hand Baggage which must not be larger than 22x18x10= 45 inches (56x45x25cms) and weighing not more than 7 kilos",
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "pieces": 1,
+   "kgEach": 7
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "maxLinearCm": 115,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "Serene Plus: 80 KG = 3 Pcs( one piece not more than 32 Kg ) + 7 KG Hand Carry",
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "notes": "重量依行李政策頁；件數與尺寸依運送條款 9.8.3。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "domestic",
+   "maxLinearCm": 115,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "Serene Plus: Up to 12 KG Hand Carry(Infants allowed with 10KG Checked-in baggage Only)",
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "pieces": 1,
+   "kgEach": 12,
+   "notes": "重量依行李政策頁；件數與尺寸依運送條款 9.8.3。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AE"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "maxLinearCm": 115,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "Serene Plus: Up to 12 KG Hand Carry(Infants allowed with 10KG Checked-in baggage Only)",
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "pieces": 1,
+   "kgEach": 12,
+   "notes": "重量依行李政策頁；件數與尺寸依運送條款 9.8.3。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "RUH",
+    "JED"
+   ],
+   "scope": "international",
+   "maxLinearCm": 115,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "Serene Plus: Up to 12 KG Hand Carry(Infants allowed with 10KG Checked-in baggage Only)",
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "pieces": 1,
+   "kgEach": 12,
+   "notes": "重量依行李政策頁；件數與尺寸依運送條款 9.8.3。"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "額度為 2 件以上時，任一件託運行李都不得超過 32 公斤。額度是所有件數合計的總重。",
+   "kg": 32,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "one piece not more than 32 Kg"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "每件託運行李的長、寬、高合計不得超過 54 吋（約 137 公分）。電視包裝後也須在 54 吋以內，並計入行李額度。",
+   "maxLinearCm": 137,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "Checked-in baggage dimensions should not exceed 54 inches (L+W+H=54)."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "PK"
+   ],
+   "title": "國內線超額行李費",
+   "text": "巴基斯坦國內線超出免費額度的行李，每公斤收 150 巴基斯坦盧比。",
+   "scope": "domestic",
+   "fee": "每公斤 PKR 150",
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "Domestic | PKR 150 Per KG"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "AE"
+   ],
+   "title": "阿聯航線超額行李費",
+   "text": "從巴基斯坦飛阿聯每公斤 1,100 巴基斯坦盧比，從阿聯飛巴基斯坦每公斤 30 阿聯迪拉姆。",
+   "fee": "每公斤 PKR 1,100／AED 30",
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "PAK - UAE | PKR 1100 Per Kg | UAE - PAK | AED 30 Per KG"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "SA"
+   ],
+   "title": "沙烏地阿拉伯航線超額行李費",
+   "text": "從巴基斯坦飛沙烏地阿拉伯每公斤 1,100 巴基斯坦盧比，回程每公斤 30 沙烏地里亞爾。",
+   "fee": "每公斤 PKR 1,100／SAR 30",
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "PAK - KSA | PKR 1100 Per KG | KSA - PAK | SAR 30 Per KG"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "中國航線超額行李費",
+   "text": "從巴基斯坦飛中國每公斤 3,500 巴基斯坦盧比，從中國飛巴基斯坦每公斤 200 人民幣。",
+   "fee": "每公斤 PKR 3,500／CNY 200",
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "PAK - CN | PKR 3500 Per KG | CN - PAK | CNY 200 Per KG"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "筆記型電腦與女用手提包",
+   "text": "筆記型電腦不計入手提行李額度，可另外攜帶。女性旅客還可多帶 1 個隨身手提包。",
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "Laptop will be excluded from hand carry.（旅行政策頁：Ladies can also take along their personal hand bag.）"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池不可託運",
+   "text": "相機、手機、筆電等使用的備用鋰電池不可放在託運行李。",
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "spare lithium batteries used for the electronic devices such as cameras, mobile phones, laptop etc. [...] must not be carried in your checked-in baggage"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "PK"
+   ],
+   "title": "滲滲泉水",
+   "text": "從沙烏地阿拉伯出發，只收 1 瓶 5 公升、妥善包裝密封的滲滲泉水。散裝小瓶不可放進託運行李，也不可手提上機。持有效朝覲或副朝簽證的旅客才能攜帶。",
+   "oneWay": true,
+   "source": "https://www.sereneair.com/updates",
+   "quote": "Only 01 bottle (05-liter Aab-e-Zamzam) duly packed and sealed would be accepted for transportation."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "嬰兒沒有行李額度，但嬰兒床或嬰兒車可免費託運。部分航線的 Serene Plus 嬰兒另有 10 公斤託運額度。",
+   "source": "https://www.sereneair.com/policy_travel",
+   "quote": "An infant is not entitled to any baggage allowance. (Baby cot or pram can be carried in luggage free of cost)."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "PK",
+    "RUH",
+    "JED"
+   ],
+   "title": "Serene Plus 嬰兒託運額度",
+   "text": "國內線與沙烏地阿拉伯航線的 Serene Plus，嬰兒可託運 10 公斤，但沒有手提行李額度。",
+   "cabins": [
+    "business"
+   ],
+   "kg": 10,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "Serene Plus: Up to 12 KG Hand Carry(Infants allowed with 10KG Checked-in baggage Only)"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "AE"
+   ],
+   "to": [
+    "PK"
+   ],
+   "title": "Serene Plus 嬰兒託運額度（阿聯出發）",
+   "text": "從阿聯飛巴基斯坦的 Serene Plus，嬰兒可託運 10 公斤，但沒有手提行李額度。反向航班的表格沒有列出嬰兒額度。",
+   "oneWay": true,
+   "cabins": [
+    "business"
+   ],
+   "kg": 10,
+   "source": "https://www.sereneair.com/policy_baggage",
+   "quote": "Serene Plus: Up to 12 KG Hand Carry(Infants allowed with 10KG Checked-in baggage Only)"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "易碎樂器要帶進客艙，須事先告知並取得同意，可能另外收費；超過手提尺寸或重量時須加購座位。國際線的吉他按另外 1 件行李收費。",
+   "source": "https://www.sereneair.com/policy_carriage.pdf",
+   "quote": "it exceeds our size or weight limitation, you must purchase an extra seat (subject to availability)"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不收寵物",
+   "text": "國內線與國際線都不收寵物。",
+   "source": "https://www.sereneair.com/policy_travel",
+   "quote": "Pets are not allowed to be carried in flight."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "domestic",
+   "title": "國內線禁帶電池與冷氣壓縮機",
+   "text": "巴基斯坦國內線的旅行政策載明，任何種類的電池與冷氣壓縮機都不可攜帶。官網沒有說明是否包含手機、筆電內裝的電池，攜帶前請先向航空公司確認。",
+   "source": "https://www.sereneair.com/policy_travel",
+   "quote": "Any kind of BATTERIES and AC'S COMPRESSORS are not allowed."
+  }
+ ],
+ "gaps": [
+  "查無 2026 年底前已復飛的證據，也查無官方公告的復飛日期。",
+  "服務介紹頁籠統寫託運額度 40 公斤 2 件，與行李政策頁各票種的額度不同，採用較詳細的行李政策頁。",
+  "運送條款規定手提 1 件 7 公斤，行李政策頁則給部分航線的 Serene Plus 12 公斤，重量採行李政策頁。",
+  "運送條款寫寵物經同意可收運，旅行政策頁寫國內線與國際線都不收，採用較明確的旅行政策頁。",
+  "中國航線未列標準票以外的經濟艙票種；學生優惠額度在原始碼中已停用，未採用。",
+  "阿聯出發加贈 20 公斤的優惠已於 2025 年 9 月 30 日截止，未採用。",
+  "從阿聯出發的 Free Baggage 票種只寫 20 公斤，未寫件數。",
+  "查無運動器材與行動電源數量、容量的規定。",
+  "滲滲泉水規定為 2023 年 3 月公告，未見更新版。"
+ ]
+}

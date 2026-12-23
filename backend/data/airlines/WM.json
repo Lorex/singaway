@@ -1,0 +1,346 @@
+{
+ "iata": "WM",
+ "name": "Winair",
+ "nameEn": "Winair (Windward Islands Airways)",
+ "country": "SX",
+ "website": "https://www.winair.sx",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.winair.sx/fare-families",
+  "https://www.winair.sx/check-in-baggage",
+  "https://www.winair.sx/cabin-luggage",
+  "https://www.winair.sx/excess-baggage",
+  "https://www.winair.sx/special-baggage",
+  "https://www.winair.sx/restricted-items",
+  "https://www.winair.sx/mobility-assistance",
+  "https://www.winair.sx/pets",
+  "https://www.winair.sx/coconutdeals",
+  "https://www.winair.sx/connecting-flights",
+  "https://www.winair.sx/news/senior-discount"
+ ],
+ "notes": "荷屬聖馬丁的區域航空，官網只列一種艙等，票種為 Saver、Lite、Value、Prime，各航線額度相同，只有加購費用依航線分兩級。共掛班號與聯程機票可能適用實際承運航空公司或主要承運人的規則。機隊為 ATR 42-500 與 19 人座 Twin Otter。超額行李頁寫每人一般以 2 件託運為限，但費率表列到第 3 件。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Lite",
+    "Value",
+    "Prime"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.winair.sx/fare-families",
+   "quote": "Checked baggage Not included, optional. Applicable fees"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Prime"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.winair.sx/fare-families",
+   "quote": "Checked baggage 1 x 23kg / 50lbs included."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Value"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    38,
+    25,
+    18
+   ],
+   "source": "https://www.winair.sx/fare-families",
+   "quote": "Personal item 1 x 3kg / 7lbs Carry-on baggage No"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Prime"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 6,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    38,
+    25,
+    18
+   ],
+   "source": "https://www.winair.sx/fare-families",
+   "quote": "Personal item 1 x 3kg / 7lbs Carry-on baggage 1 x 6kg / 13lbs"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度與提籃",
+   "text": "嬰兒可託運 1 件 10 公斤行李。嬰兒提籃或攜帶式嬰兒床可免費攜帶，但須掛牌放貨艙；要帶進客艙，尺寸須能用安全帶固定，並為嬰兒付兒童票價訂座位。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.winair.sx/check-in-baggage",
+   "quote": "Infants are allowed one piece at 10 kg."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "短程航線加購託運行李",
+   "text": "往返薩巴、聖佑達修斯，以及阿魯巴–古拉索、波奈–古拉索適用較低費率。Saver、Lite 從第 1 件起付費，Value、Prime 從第 2 件起付費。以下為每段單程、線上價，機場購買每件多 10 美元。",
+   "fee": "第 1 件 15 美元、第 2 件 45 美元、第 3 件 95 美元",
+   "source": "https://www.winair.sx/check-in-baggage",
+   "quote": "Flights to/from SAB/EUX and between AUA-CUR and BON-CUR"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "其他航線加購託運行李",
+   "text": "其他航線的 Saver、Lite 從第 1 件起付費，Value、Prime 從第 2 件起付費。以下為每段單程、線上價，機場購買每件多 10 美元。第 2、3 件採候補，可能改由後續航班運送。",
+   "fee": "第 1 件 30 美元、第 2 件 60 美元、第 3 件 110 美元",
+   "source": "https://www.winair.sx/check-in-baggage",
+   "quote": "Other flights Online Airport 1st. Bag $30 $40"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李",
+   "text": "單件超過 23 公斤、未滿 32 公斤，有空間才收，在機場付費。往返薩巴、聖佑達修斯，以及阿魯巴–古拉索、波奈–古拉索的費率較低。",
+   "kg": 32,
+   "fee": "第 1／2／3 件：短程 60／80／130 美元，其他航線 75／105／155 美元",
+   "source": "https://www.winair.sx/check-in-baggage",
+   "quote": "We may be able to accept baggage exceeding 23 kg but less than 32 kg"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "長寬高合計超過 157 公分（62 吋）的行李要先聯絡航空公司，有空間才收，在機場付費。往返薩巴、聖佑達修斯，以及阿魯巴–古拉索、波奈–古拉索的費率較低。",
+   "maxLinearCm": 157,
+   "fee": "第 1／2／3 件：短程 95／115／165 美元，其他航線 110／140／190 美元",
+   "source": "https://www.winair.sx/check-in-baggage",
+   "quote": "Dimensions should not exceed 62\"/ 157cm (L + W + H)"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "票價不含手提行李卻帶了",
+   "text": "Saver、Value 只含 1 件 3 公斤以內、放得進座位下的個人物品。多帶的手提行李要在機場託運並付費，超出額度另收 50 美元。",
+   "families": [
+    "Saver",
+    "Value"
+   ],
+   "fee": "50 美元",
+   "source": "https://www.winair.sx/cabin-luggage",
+   "quote": "an additional $50 fee applies if your allowance is exceeded"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "腳踏車與其他運動器材",
+   "text": "腳踏車須拆卸裝箱，不計入託運額度，每次 50 美元，有空間才收。高爾夫球袋可當一般託運行李。潛水裝備依託運行李收費，氣瓶須排空並拆下調節閥。滑翔翼、獨木舟與風浪板不收。",
+   "fee": "腳踏車 50 美元",
+   "source": "https://www.winair.sx/special-baggage",
+   "quote": "The weight is not included in the passenger's baggage allowance and therefore bicycles are subject to a charge"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Twin Otter 不收衝浪板",
+   "text": "衝浪板無法放上 Twin Otter，只有 ATR 機型在有空間時可以收運。",
+   "source": "https://www.winair.sx/special-baggage",
+   "quote": "Surfboards cannot be accommodated on our Twin Otter aircrafts."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器不含在免費託運額度內，須裝在硬盒中並依託運行李收費，有空間才收。每件上限 23 公斤、長寬高合計 157 公分。",
+   "kg": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.winair.sx/special-baggage",
+   "quote": "Musical instruments are not included in passengers' free baggage allowance"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源只能隨身帶",
+   "text": "行動電源、備用鋰電池、電子菸與打火機不可託運，只能帶進客艙。飛行中須關機、不可使用，也要放在看得到的地方，不能放上方置物櫃或椅背袋。",
+   "source": "https://www.winair.sx/restricted-items",
+   "quote": "power banks, spare lithium batteries, e-cigarettes, - and lighters must be removed from check-in baggage"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具免費",
+   "text": "個人輪椅與輔具免費載運。電動輪椅須用防漏電池；可拆式鋰電池要取下帶進客艙，上限 300 Wh，或 2 顆各不超過 160 Wh 的備用電池。採用溢漏式鉛酸電池的輪椅不收。",
+   "source": "https://www.winair.sx/mobility-assistance",
+   "quote": "Personal wheelchairs and mobility aids are also transported free of charge."
+  },
+  {
+   "category": "other",
+   "from": [
+    "SX"
+   ],
+   "to": [
+    "AW",
+    "BQ",
+    "CW"
+   ],
+   "title": "65 歲以上優惠票",
+   "text": "65 歲以上旅客在指定期間搭乘聖馬丁往返阿魯巴、波奈、古拉索，可在機場櫃檯買優惠票，內含 1 件 23 公斤託運行李與 1 件 6 公斤手提行李。適用期間為 5 至 6 月和 9 至 11 月，2027 年相同。",
+   "source": "https://www.winair.sx/news/senior-discount",
+   "quote": "One checked bag included (23kg)"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Coconut Deals 促銷票",
+   "text": "不定期推出的 Coconut Deals 促銷票不能帶手提行李，託運行李要另外付費。",
+   "source": "https://www.winair.sx/coconutdeals",
+   "quote": "Carry-on luggage is NOT allowed. However, checked-in luggage is allowed at an additional cost."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "分開買票要自己提領行李",
+   "text": "Winair 與其他航空公司分開購票時，行李不會直掛，須在轉機地入境、提領後重新報到。同一張聯程機票才可以直掛到目的地。",
+   "source": "https://www.winair.sx/connecting-flights",
+   "quote": "Interline passengers can have their baggage checked through to their final destination."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙寵物連同提籠不超過 6 公斤，貨艙不超過 32 公斤。名額有限，最晚 48 小時前要預約並取得確認。",
+   "fee": "客艙 40 美元、貨艙 60 美元",
+   "source": "https://www.winair.sx/pets",
+   "quote": "The Pet in Cabin fee of $40 will be charged per pet per flight."
+  }
+ ],
+ "gaps": [
+  "官網沒有寫手提行李的尺寸，尺寸圖上只有個人物品 15×10×7 吋。",
+  "單件重量上限的頁面說法不同：超額行李頁寫 70 磅或 31 公斤，託運行李頁寫未滿 32 公斤。",
+  "樂器規定互相矛盾：特殊行李頁先說可計入託運額度，後面又說不含在免費額度內，採較具體的後者。",
+  "嬰兒 10 公斤額度沒有說明是否因票種而異，也查不到嬰兒車的規定。",
+  "會員方面只有 Flying Blue 累積哩程的說明，沒有找到會員加額。"
+ ]
+}

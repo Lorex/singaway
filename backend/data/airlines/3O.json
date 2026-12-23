@@ -1,0 +1,428 @@
+{
+ "iata": "3O",
+ "name": "摩洛哥阿拉伯航空",
+ "nameEn": "Air Arabia Maroc",
+ "country": "MA",
+ "website": "https://www.airarabia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airarabia.com/en/plan/reservation/fare-types",
+  "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+  "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/hand-baggage",
+  "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/excess-baggage",
+  "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/prohibited-items",
+  "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/animals-and-pets",
+  "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/special-assistance/baby-stroller",
+  "https://www.airarabia.com/en/manage/add-extras/add-baggage",
+  "https://www.airarabia.com/en/about-us/conditions-of-carriage"
+ ],
+ "notes": "適用 3O 航班（摩洛哥基地），全機為經濟艙，票種為 Basic、Value、Ultimate。與 G9 共用官網，但摩洛哥國際線與國內線各有自己的額度表，因此不沿用 G9 規則。國際線 Value 依航線為 15 或 20 公斤，官網未列對照，兩種都列出，實際以訂位頁與機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Value 15 公斤方案",
+    "Value 20 公斤方案",
+    "Ultimate"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Value",
+    "Ultimate"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "MA"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+   "quote": "International Flights from/to Morocco | Checked Baggage | Chargeable | 15/20 Kg | 30 Kg",
+   "scope": "international",
+   "pieces": 0
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value 15 公斤方案"
+   ],
+   "from": [
+    "MA"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+   "quote": "International Flights from/to Morocco | Checked Baggage | Chargeable | 15/20 Kg | 30 Kg",
+   "scope": "international",
+   "totalKg": 15,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "notes": "官網只寫 15/20 公斤兩種額度，未公開各航線對照，以訂位頁顯示為準。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value 20 公斤方案"
+   ],
+   "from": [
+    "MA"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+   "quote": "International Flights from/to Morocco | Checked Baggage | Chargeable | 15/20 Kg | 30 Kg",
+   "scope": "international",
+   "totalKg": 20,
+   "pieces": 1,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "notes": "官網只寫 15/20 公斤兩種額度，未公開各航線對照，以訂位頁顯示為準。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Ultimate"
+   ],
+   "from": [
+    "MA"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+   "quote": "International Flights from/to Morocco | Checked Baggage | Chargeable | 15/20 Kg | 30 Kg",
+   "scope": "international",
+   "totalKg": 30,
+   "maxLinearCm": 158
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "MA"
+   ],
+   "to": [
+    "MA"
+   ],
+   "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+   "quote": "Domestic flights in Morocco | Checked Baggage | Chargeable | 15 Kg | 30 Kg",
+   "scope": "domestic",
+   "pieces": 0
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "MA"
+   ],
+   "to": [
+    "MA"
+   ],
+   "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+   "quote": "Domestic flights in Morocco | Checked Baggage | Chargeable | 15 Kg | 30 Kg",
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxLinearCm": 158
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Ultimate"
+   ],
+   "from": [
+    "MA"
+   ],
+   "to": [
+    "MA"
+   ],
+   "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+   "quote": "Domestic flights in Morocco | Checked Baggage | Chargeable | 15 Kg | 30 Kg",
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxLinearCm": 158
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/hand-baggage",
+   "quote": "1 cabin bag: max 55 × 40 × 20 cm (up to 7kg). 1 personal item (e.g., laptop bag/handbag): max 25 × 33 × 20 cm (up to 3kg)",
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    33,
+    25,
+    20
+   ],
+   "notes": "免稅品也算在內，全部合計不得超過 10 公斤。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "title": "同行嬰兒的手提加額",
+   "text": "帶 2 歲以下嬰兒同行時，可多帶 1 件 3 公斤以內的小包，裝嬰兒途中所需用品。這件要能放進前方座位下，並須在報到櫃檯申報、掛上標籤。",
+   "source": "https://www.airarabia.com/en/manage/add-extras/add-baggage",
+   "quote": "you are entitled to one additional standard-sized hand baggage weighing up to 3 Kgs for items the infant may require during the flight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kg": 3
+  },
+  {
+   "category": "infant",
+   "title": "嬰兒推車",
+   "text": "推車可在機場內使用到登機前，再交給工作人員，抵達後領回，不計入行李額度。若在報到時與其他行李一起託運，就會計入額度。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/special-assistance/baby-stroller",
+   "quote": "It is not included in baggage allowance unless submitted at the time of check-in along with other baggage.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "overweight",
+   "title": "單件託運上限 32 公斤",
+   "text": "每件託運行李不得超過 32 公斤。20 公斤額度限 1 件；30 與 40 公斤額度最多可分成 2 件，也有限定 1 件的選項，以訂位時顯示的件數為準。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+   "quote": "If your allowance is split into two bags, each bag must not exceed 32 kg.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "title": "單件託運尺寸上限",
+   "text": "每件託運行李長、寬、高合計不得超過 158 公分（62 英吋）。形狀不規則、無法安全運送的行李可能被拒收。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+   "quote": "Each checked bag must not exceed 32 kg and 158 cm (62 inches) in total dimensions (length + width + height).",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "maxLinearCm": 158
+  },
+  {
+   "category": "extra_piece",
+   "title": "預購託運行李",
+   "text": "票價不含託運或額度不足時，可加購總重 20、30 或 40 公斤的額度。往返摩洛哥的航班最晚在起飛前 4 小時購買，選項與價格依航線而定。機場可選的重量較少，價格通常也較高。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+   "quote": "You can pre-book checked baggage in one of three total weight options up to 12 hours prior to departure (4 hours for flights departing to/from Morocco)",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "extra_piece",
+   "title": "機場超重費：摩洛哥國內線",
+   "text": "沒有預購或超過額度時，機場按公斤收費，摩洛哥國內線每公斤 50 摩洛哥迪拉姆。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/excess-baggage",
+   "quote": "Flights starting with 3O (Morocco Operations) … Within Morocco | Domestic | MAD 50",
+   "from": [
+    "MA"
+   ],
+   "to": [
+    "MA"
+   ],
+   "scope": "domestic",
+   "fee": "每公斤 MAD 50"
+  },
+  {
+   "category": "extra_piece",
+   "title": "機場超重費：國際線",
+   "text": "沒有預購或超過額度時，機場按公斤收費。摩洛哥飛歐洲、英國、土耳其每公斤 120 摩洛哥迪拉姆；反方向每公斤 12 歐元。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/excess-baggage",
+   "quote": "Europe / UK / Turkey → Morocco | EUR 12; Morocco → Europe / UK / Turkey | MAD 120",
+   "from": [
+    "MA"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "fee": "摩洛哥出發每公斤 MAD 120；飛往摩洛哥每公斤 EUR 12"
+  },
+  {
+   "category": "extra_piece",
+   "title": "登機門手提超限費",
+   "text": "手提行李超重或超尺寸時，須到櫃檯改為託運，或重新整理到符合限制。到登機門仍超過限制，每件可能收 100 阿聯迪拉姆，官網未另列摩洛哥幣別金額。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/hand-baggage",
+   "quote": "If your bag still exceeds the limit at the boarding gate, a fee of AED 100 per piece may apply.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "每件 AED 100"
+  },
+  {
+   "category": "battery",
+   "title": "行動電源",
+   "text": "每人最多帶 2 個，每個不得超過 100Wh，只能手提。須放在前方座椅口袋或座位下的包包，不可放頭頂置物櫃。全程保持關機，不可用來充電，也不可用機上電源充電。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/prohibited-items",
+   "quote": "Passengers are allowed to carry maximum 2 power bank with a maximum capacity of 100Wh",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2
+  },
+  {
+   "category": "battery",
+   "title": "備用電池與智慧行李箱",
+   "text": "備用鋰電池只能手提，每顆不得超過 100Wh 或鋰含量 2 公克，並須個別防短路。電池不可拆的智慧行李箱，手提或託運都不收；電池可拆的可帶進客艙，但須全程完全關機。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/prohibited-items",
+   "quote": "The smart bags with non-removable lithium batteries are not acceptable.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "instrument",
+   "title": "樂器帶進客艙",
+   "text": "樂器超過手提尺寸或重量、但想帶進客艙時，須在同艙等加購一個或多個座位放置，且視座位供應而定。",
+   "source": "https://www.airarabia.com/en/about-us/conditions-of-carriage",
+   "quote": "it exceeds Our size or weight limitations for Unchecked Baggage, You must purchase one or more additional seats (subject to availability)",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "mobility",
+   "title": "輪椅與輔具",
+   "text": "身心障礙或行動不便旅客最多可運送 2 件輔具，包括電動輪椅，須在 48 小時前告知，並受機上空間與危險品規定限制。超過 60 公斤的輪椅，須先由航空公司向兩端機場確認設施並核准。",
+   "source": "https://www.airarabia.com/en/about-us/conditions-of-carriage",
+   "quote": "Transport of up to two pieces of mobility equipment per disabled person or person with reduced mobility, including electric wheelchairs (subject to advance warning of 48 hours",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 60,
+   "pieces": 2
+  },
+  {
+   "category": "other",
+   "title": "大型電視",
+   "text": "40 吋以上電視每台收 150 阿聯迪拉姆，另加處理費，最大 60 吋，且須妥善包裝。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+   "quote": "TVs 40 inches and above incur a charge of AED 150 plus a handling fee (per item). The maximum allowed TV size is 60 inches",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "每台 AED 150 另加處理費"
+  },
+  {
+   "category": "restricted",
+   "title": "紙箱限制：土耳其出發",
+   "text": "從土耳其出發的航班，不接受以紙箱作為託運行李。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+   "quote": "Carton boxes are not allowed as checked baggage on Bangladesh flights and flights departing from Türkiye.",
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true
+  },
+  {
+   "category": "restricted",
+   "title": "電動滑板車等禁止攜帶",
+   "text": "懸浮滑板、電動滑板、電動單輪車、平衡車與電動滑板車含大型鋰電池，手提或託運都不接受。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/prohibited-items",
+   "quote": "Electric Scooter Boards … either as Carry on or Checked baggage due to the Presence of large lithium batteries.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "pet",
+   "title": "客艙只接受獵鷹",
+   "text": "一般寵物不可進客艙，也不可託運。獵鷹須在 48 小時前預訂，按一般超重費率的 3 倍收費。每位照料者帶超過 1 隻就要加購座位，每個加購座位最多放 2 隻。",
+   "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/animals-and-pets",
+   "quote": "The carriage of animal and pets in the cabin of Air Arabia is restricted to falcons only",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  }
+ ],
+ "gaps": [
+  "國際線 Value 為 15 或 20 公斤，官網沒有航線對照，兩種都已列出。",
+  "15 公斤與 30 公斤額度可分成幾件，官網說法不一（預購頁寫最多 2 件，加購頁舉例 30 公斤可能限 1 件），因此未填件數。",
+  "加購託運的線上售價依航線浮動，官網現行頁面沒有列出 3O 的價格。預購頁只列 20、30、40 公斤，沒有提到 15 公斤。",
+  "超重費只列摩洛哥國內線與歐洲、英國、土耳其航線，其他國際線查不到。",
+  "官網查不到運動器材的個別規定與費用，也查不到嬰兒的託運額度。",
+  "阿聯與摩洛哥間航線官網另有阿聯額度表（Value 20/30、Ultimate 30/40），屬 G9 營運，未列入 3O。"
+ ]
+}

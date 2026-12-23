@@ -1,0 +1,261 @@
+{
+ "iata": "SM",
+ "name": "開羅航空",
+ "nameEn": "Air Cairo",
+ "country": "EG",
+ "website": "https://www.aircairo.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://baggagepolicies.com/air-cairo-baggage-policy/",
+  "https://www.alternativeairlines.com/air-cairo",
+  "https://en.wikipedia.org/wiki/Air_Cairo"
+ ],
+ "notes": "全部為第三方資料：官網 aircairo.com 設有防機器人驗證，無法讀取，未能取得官網原文。數字主要來自 baggagepolicies.com（2026-09-03），未經官網核對。該站指票種可能分 Saver、Value、Plus，且 Saver 可能不含託運，本資料的額度不一定適用 Saver，因此沒有標示票種已列全。實際額度以機票為準。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "@MIDDLE_EAST"
+   ],
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "Zone 1 | Egypt ↔ Middle East | 1 pc / 30 kg | 158 cm | 1 pc / 7 kg",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "notes": "第三方資料，未經官網核對。",
+   "scope": "international"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "Zone 2 | Egypt ↔ Europe & Africa | 1 pc / 23 kg | 158 cm | 1 pc / 7 kg",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "第三方資料，未經官網核對。",
+   "scope": "international",
+   "except": [
+    "MA"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CAI"
+   ],
+   "to": [
+    "MXP",
+    "BGY",
+    "LIN"
+   ],
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "Cairo–Milan (one way or roundtrip): 30 kg allowance",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "notes": "第三方資料，未經官網核對。",
+   "scope": "international"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "TAS"
+   ],
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "Tashkent flights: 20 kg maximum, one piece only",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "notes": "第三方資料，未經官網核對。",
+   "scope": "international"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "EG"
+   ],
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "Domestic | Within Egypt | 1 pc / 23 kg | 158 cm | 1 pc / 7 kg",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "第三方資料，未經官網核對。",
+   "scope": "domestic"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "Air Cairo carry-on baggage is one piece weighing up to 7 kg, with maximum dimensions of 55 × 40 × 23 cm. Each passenger may also bring one small personal item",
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "notes": "第三方資料，未經官網核對。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "title": "嬰兒託運額度與推車",
+   "text": "2 歲以下嬰兒可託運 10 公斤行李。推車另可免費攜帶，報到時掛標籤，在機門領回。（第三方資料，請向航空公司確認。）",
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "Children under 2 years old are entitled to 10 kg of checked baggage. A stroller or pushchair is also carried free of charge",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 10
+  },
+  {
+   "category": "overweight",
+   "title": "單件託運上限 32 公斤",
+   "text": "單件託運行李不得超過 32 公斤，超過時須重新分裝。超過免費額度但在 32 公斤以內，另收超重費。（第三方資料，請向航空公司確認。）",
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "A single checked bag cannot exceed 32 kg. Anything heavier must be repacked.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分、未達 203 公分時收超大費，國際線 60 美元，埃及國內線 20 美元。上限為 203 公分。（第三方資料，請向航空公司確認。）",
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "The oversize fee applies when the sum of a bag’s three dimensions exceeds 158 cm but stays under 203 cm. This is a flat charge $60 internationally, $20 domestically",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "maxLinearCm": 203,
+   "fee": "國際線 USD 60；國內線 USD 20"
+  },
+  {
+   "category": "extra_piece",
+   "title": "超重費：埃及出發",
+   "text": "按公斤收費，預購較便宜，最晚在起飛前 8 小時購買。飛沙烏地阿拉伯、科威特、阿聯、約旦預購 2、機場 4 美元；飛歐洲與非洲預購 4、機場 6 美元；國內線預購 1、機場 1.5 美元。（第三方資料，請向航空公司確認。）",
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "Egypt KSA/Kuwait/UAE/Jordan | $2/kg | $4/kg; Egypt Italy/Germany/Turkey/Europe | $4 | $6; Domestic | $1/kg | $1.5/kg",
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "fee": "每公斤預購 USD 1–4，機場 USD 1.5–6"
+  },
+  {
+   "category": "extra_piece",
+   "title": "超重費：國外飛埃及",
+   "text": "按公斤收費。沙烏地阿拉伯預購 20、機場 40 里亞爾；科威特 2.5、3.5 第納爾；阿聯 25、40 迪拉姆；約旦 3、5 第納爾；歐洲與非洲 6、8 美元。（第三方資料，請向航空公司確認。）",
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "KSA Egypt | 20 SAR | 40 SAR; Kuwait Egypt | 2.5 KWD | 3.5 KWD; Italy/Germany/Turkey/Europe Egypt | $6 | $8",
+   "from": [
+    "SA",
+    "KW",
+    "AE",
+    "JO",
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "EG"
+   ],
+   "oneWay": true,
+   "fee": "每公斤預購 SAR 20／KWD 2.5／AED 25／JOD 3／USD 6",
+   "scope": "international"
+  },
+  {
+   "category": "sports",
+   "title": "運動器材",
+   "text": "滑雪板、自行車、高爾夫球具、潛水裝備等須事先聯絡航空公司登記並另外付費，不含在免費額度內。未預訂又遇貨艙空間不足時可能被拒收。（第三方資料，請向航空公司確認。）",
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "For sports gear skis, bikes, golf clubs, diving equipment contact Air Cairo ahead of time so it can be logged and priced.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "connection",
+   "title": "轉機行程採較嚴的額度",
+   "text": "轉機行程可能全程適用較低的額度，例如同時搭乘歐洲（23 公斤）與中東（30 公斤）航段時，可能只有 23 公斤。請以機票標示為準。（第三方資料，請向航空公司確認。）",
+   "source": "https://baggagepolicies.com/air-cairo-baggage-policy/",
+   "quote": "On connecting itineraries, the zone with the strictest allowance may apply across your journey. Check your e-ticket",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  }
+ ],
+ "gaps": [
+  "官網 aircairo.com 設有防機器人驗證，舊網域 flyaircairo.com 也轉址到同一網站，因此沒有任何一條取自官網，全部需要日後以官網核對。",
+  "第三方來源互相矛盾：alternativeairlines.com 寫手提 8 公斤，託運同頁又有「多數航線 30 公斤、歐洲 23 公斤」與「2 件各 23 公斤」兩種說法，並提到商務艙。已採日期較新、按區域列表的來源，商務艙未收錄。",
+  "Saver、Value、Plus 各票種的託運額度查不到，Saver 可能只含手提。",
+  "摩洛哥航線：來源的區域表為 23 公斤，超重說明卻以 30 公斤起算，因此未填。瓦加杜古與達卡之間航線也只有超重起算點，未填額度。",
+  "超重費的計價方式，來源同時寫按公斤與按件計算，已採費率表的每公斤寫法。",
+  "行動電源、樂器與會員加額查不到；寵物客艙重量只有「通常 8 公斤以內」的概略說法，未收錄。"
+ ]
+}

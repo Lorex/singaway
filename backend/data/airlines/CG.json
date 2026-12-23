@@ -1,0 +1,271 @@
+{
+  "iata": "CG",
+  "name": "巴布亞紐幾內亞 PNG 航空",
+  "nameEn": "PNG Air",
+  "country": "PG",
+  "website": "https://pngair.com.pg",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://pngair.com.pg/fare-rules-guide/",
+    "https://pngair.com.pg/baggage-information/",
+    "https://pngair.com.pg/airport-transfer/",
+    "https://pngair.com.pg/flight-connections/",
+    "https://pngair.com.pg/route-map/",
+    "https://pngair.com.pg/wp-content/uploads/2022/04/PNGA-DG-Poster-Version-2-A3-version.png"
+  ],
+  "notes": "只飛巴布亞紐幾內亞國內線，單一經濟艙。託運額度採票價規則頁的四種票種（適用 2025 年 11 月 21 日起訂位），Basic 與 Value 的託運行李須付費。行李資訊頁仍寫每位占位旅客有 16 公斤免費託運，兩頁互相矛盾，見 gaps。官網費用均未含 GST。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Value",
+        "Flexible",
+        "Corporate"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "PG"
+      ],
+      "to": [
+        "PG"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://pngair.com.pg/fare-rules-guide/",
+      "quote": "Checked baggage available for purchase:PGK 100 for 1 checked bag up to 16kg / 35lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value"
+      ],
+      "from": [
+        "PG"
+      ],
+      "to": [
+        "PG"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://pngair.com.pg/fare-rules-guide/",
+      "quote": "PGK 50 for 1 checked bag up to 16kg / 35lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexible"
+      ],
+      "from": [
+        "PG"
+      ],
+      "to": [
+        "PG"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://pngair.com.pg/fare-rules-guide/",
+      "quote": "1 bag free up to 23kg / 50lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Corporate"
+      ],
+      "from": [
+        "PG"
+      ],
+      "to": [
+        "PG"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://pngair.com.pg/fare-rules-guide/",
+      "quote": "2 bags free up to 23kg / 50lbs each"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "PG"
+      ],
+      "to": [
+        "PG"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 7,
+      "personalPieces": 1,
+      "source": "https://pngair.com.pg/fare-rules-guide/",
+      "quote": "All fare types include 1 personal item and 1 carry-on bag up to 7kg / 15.4lbs."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒沒有託運額度，嬰兒車免費",
+      "text": "嬰兒沒有免費託運額度，但嬰兒車與汽車安全座椅可免費託運。",
+      "source": "https://pngair.com.pg/baggage-information/",
+      "quote": "infants are not eligible for a checked allowance). Strollers and car seats are uplifted free of charge."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "Basic 與 Value 加購託運行李",
+      "text": "Basic 票第 1 件 100 基納，再加 1 件 200 基納；Value 票第 1 件 50 基納，再加 1 件 150 基納。每件最重 16 公斤，費用未含 GST。",
+      "fee": "Basic PGK 100／200；Value PGK 50／150（未含 GST）",
+      "source": "https://pngair.com.pg/fare-rules-guide/",
+      "quote": "PGK 100 for 1 bag @ 16kg / 35lbs"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "Flexible 與 Corporate 加購行李",
+      "text": "超出免費件數後再加 1 件：Flexible 票 100 基納，Corporate 票 50 基納。每件最重 23 公斤，費用未含 GST。",
+      "fee": "Flexible PGK 100；Corporate PGK 50（未含 GST）",
+      "source": "https://pngair.com.pg/fare-rules-guide/",
+      "quote": "Additional bag: PGK 50 for 1 bag up to 23kg / 50lbs"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件上限 32 公斤，超重依重量計費",
+      "text": "單件託運行李不得超過 32 公斤。超重行李依重量收費，費率因機場而異，官網未公布各機場費率。",
+      "kg": 32,
+      "source": "https://pngair.com.pg/baggage-information/",
+      "quote": "No single piece may weigh more than 32 kg"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件三邊合計上限 158 公分",
+      "text": "託運行李長、寬、高合計不得超過 158 公分，且須妥善包裝；包裝不當或明顯承受不了一般搬運的物品（例如玻璃板）會被拒收。",
+      "maxLinearCm": 158,
+      "source": "https://pngair.com.pg/baggage-information/",
+      "quote": "the combined linear dimensions (length + width + height) must not exceed 158 cm"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "行動電源最多 2 個，機上不可使用",
+      "text": "每人最多帶 2 個行動電源，只能隨身放在伸手可及處，不可放頭頂置物櫃或託運。飛行中不可替行動電源充電，也不可用它替其他裝置充電。",
+      "source": "https://pngair.com.pg/baggage-information/",
+      "quote": "Each passenger may carry a maximum of two power banks on board."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "手提與託運都禁止的物品",
+      "text": "槍械彈藥、瓦斯罐、燃料、油漆、化學品、水銀、濕電池、磁性物品、爆竹、胡椒噴霧、火柴與打火機，以及發電機、鏈鋸、割草機、煤油爐，都不可手提或託運。",
+      "source": "https://pngair.com.pg/wp-content/uploads/2022/04/PNGA-DG-Poster-Version-2-A3-version.png",
+      "quote": "The following or related goods are prohibited to be carried on any passenger aircrafts ... as check-in or carry-on baggages"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "尖銳物品與噴霧罐",
+      "text": "刀、剪刀等尖銳物品不可帶進客艙；沒有蓋子的噴霧罐不可手提，應放入託運行李。",
+      "source": "https://pngair.com.pg/baggage-information/",
+      "quote": "Sharp objects or metals such as knives or scissors."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "不可託運的物品",
+      "text": "易碎或易腐物品、電腦、相機、個人電子產品、現金、珠寶、有價文件、藥品與醫療器材不可放入託運行李。",
+      "source": "https://pngair.com.pg/baggage-information/",
+      "quote": "Computers, Cameras or personal electronic equipment."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "轉機行李",
+      "text": "續搭 PNG Air 航班時，行李通常直掛到最終目的地。由其他航空或國際線轉搭 PNG Air，或由 PNG Air 轉搭國際線，可能須在轉機地領出行李並重新託運，請預留時間並於報到時確認。",
+      "source": "https://pngair.com.pg/airport-transfer/",
+      "quote": "your checked bags will usually be tagged through to your final destination during the initial check-in"
+    }
+  ],
+  "gaps": [
+    "兩個官方頁面矛盾：行李資訊頁寫每位占位旅客免費託運 16 公斤（該頁 2026 年 7 月更新），票價規則頁（2026 年 3 月更新）則寫 Basic、Value 須付費。採用有明確生效日與票種區分的票價規則頁，Basic、Value 旅客請以訂位確認信為準。",
+    "手提行李須能放入機場測試框，官網未公布尺寸。",
+    "運動器材與樂器規則、各機場超重費率查不到。",
+    "行動電源的 Wh 上限官網未寫。"
+  ]
+}

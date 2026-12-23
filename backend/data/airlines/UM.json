@@ -1,0 +1,214 @@
+{
+  "iata": "UM",
+  "name": "辛巴威航空",
+  "nameEn": "Air Zimbabwe",
+  "country": "ZW",
+  "website": "https://www.airzimbabwe.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.travelstart.co.za/lp/airlines/air-zimbabwe",
+    "https://www.alternativeairlines.com/air-zimbabwe",
+    "https://www.kayak.com/Air-Zimbabwe.UM.airline.html",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=Zimbabwe",
+    "https://en.wikipedia.org/wiki/Air_Zimbabwe"
+  ],
+  "notes": "全部規則都是第三方資料（訂票平台 Travelstart 與 Alternative Airlines），官網網域在查詢當天無法解析，沒有核對到官方原文。只查到辛巴威國內線，以及哈拉雷、布拉瓦約往返約翰尼斯堡的託運額度，其中布拉瓦約線只有 Travelstart 一個來源。2026 年 7 月復飛的倫敦線、三蘭港線與其他國際線沒有資料，請以機票記載為準。代碼 UM 已在 IATA 代碼查詢確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "ZW"
+      ],
+      "to": [
+        "ZW"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 20,
+      "source": "https://www.travelstart.co.za/lp/airlines/air-zimbabwe",
+      "quote": "For domestic flights, checked luggage may not exceed 2 pieces with a combined weight of up to 20kg for Economy Class, and 30kg for Business Class.",
+      "notes": "第三方資料，未核對到官方原文。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "ZW"
+      ],
+      "to": [
+        "ZW"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 30,
+      "source": "https://www.travelstart.co.za/lp/airlines/air-zimbabwe",
+      "quote": "For domestic flights, checked luggage may not exceed 2 pieces with a combined weight of up to 20kg for Economy Class, and 30kg for Business Class.",
+      "notes": "第三方資料，未核對到官方原文。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "HRE"
+      ],
+      "to": [
+        "JNB"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 20,
+      "source": "https://www.travelstart.co.za/lp/airlines/air-zimbabwe",
+      "quote": "Harare ↔ Johannesburg: Economy: 2 pieces at 20kg each / Business: 2 pieces at 25kg each",
+      "notes": "第三方資料，未核對到官方原文。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "HRE"
+      ],
+      "to": [
+        "JNB"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 25,
+      "source": "https://www.travelstart.co.za/lp/airlines/air-zimbabwe",
+      "quote": "Harare ↔ Johannesburg: Economy: 2 pieces at 20kg each / Business: 2 pieces at 25kg each",
+      "notes": "第三方資料，未核對到官方原文。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BUQ"
+      ],
+      "to": [
+        "JNB"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 15,
+      "source": "https://www.travelstart.co.za/lp/airlines/air-zimbabwe",
+      "quote": "Bulawayo ↔ Johannesburg: Economy: 2 pieces at 15kg each / Business: 2 pieces at 20kg each",
+      "notes": "第三方資料，未核對到官方原文。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BUQ"
+      ],
+      "to": [
+        "JNB"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 20,
+      "source": "https://www.travelstart.co.za/lp/airlines/air-zimbabwe",
+      "quote": "Bulawayo ↔ Johannesburg: Economy: 2 pieces at 15kg each / Business: 2 pieces at 20kg each",
+      "notes": "第三方資料，未核對到官方原文。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        51,
+        38,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://www.alternativeairlines.com/air-zimbabwe",
+      "quote": "one item of cabin baggage … The maximum weight of this is 8kg, and the dimensions of this item must not exceed 51 x 20 x 38cm. In addition, passengers are also allowed one personal item each.",
+      "notes": "第三方資料，未核對到官方原文。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        51,
+        38,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://www.alternativeairlines.com/air-zimbabwe",
+      "quote": "one item of cabin baggage … The maximum weight of this is 8kg, and the dimensions of this item must not exceed 51 x 20 x 38cm. In addition, passengers are also allowed one personal item each.",
+      "notes": "第三方資料，未核對到官方原文。"
+    }
+  ],
+  "special": [
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Rainbow Club 會員",
+      "text": "Rainbow Club 會員權益包含超額行李優惠，實際加額依會員等級，請向航空公司確認。此為第三方訂票平台的說明。",
+      "source": "https://www.alternativeairlines.com/air-zimbabwe",
+      "quote": "Benefits of the Rainbow Club include free travel awards, excess baggage allowance"
+    }
+  ],
+  "gaps": [
+    "官網 airzimbabwe.aero 的網域在 2026-12-23 無法解析（DNS 委派失敗），airzimbabwe.com 為停放網頁，airzimbabwe.co.zw 為主機商預設頁，查不到官方行李頁。",
+    "倫敦蓋威克線（向 Plus Ultra 濕租 A330 營運）、三蘭港線與其他國際線的託運額度查不到。",
+    "約翰尼斯堡線是否仍在營運有矛盾：Alternative Airlines（2026 年 9 月更新）仍列為航點，維基百科航點表標示已停飛。",
+    "國內線是否有商務艙說法矛盾：Travelstart 同一頁既寫國內線只有經濟艙，又列出國內線商務艙 30 公斤，Alternative Airlines 也列 30 公斤。本檔保留商務艙額度。",
+    "嬰兒、超重、超大、超件費、運動器材、樂器、行動電源的規定都查不到。",
+    "手提 8 公斤取自訂票平台的一般說明，沒有註明倫敦線是否相同；個人物品只有 Alternative Airlines 提到。複查時網路搜尋額度也已用完，無法再找其他來源。"
+  ]
+}

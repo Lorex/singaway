@@ -1,0 +1,485 @@
+{
+ "iata": "GW",
+ "name": "哥斯大黎加綠色航空",
+ "nameEn": "Costa Rica Green Airways",
+ "country": "CR",
+ "website": "https://costaricagreenair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+  "https://costaricagreenair.com/es/terminos-y-condiciones/politica-de-equipaje/",
+  "https://costaricagreenair.com/en/terms-and-conditions/hazardous-materials-policy/",
+  "https://costaricagreenair.com/en/terms-and-conditions/general-conditions-of-carriage/",
+  "https://costaricagreenair.com/en/destinations/cobano-santa-teresa/",
+  "https://costaricagreenair.com/en/destinations/quepos-manuel-antonio/",
+  "https://costaricagreenair.com/en/destinations/nosara/",
+  "https://costaricagreenair.com/en/destinations/puerto-jimenez/",
+  "https://en.wikipedia.org/wiki/Costa_Rica_Green_Airways"
+ ],
+ "notes": "哥斯大黎加國內線航空公司，使用小型飛機，只有經濟艙。額度依目的地與票價而定，官網以磅標示。官網把 40 磅寫成 18.6 公斤、25 磅寫成 11.5 公斤，換算有誤，這裡依磅數換算。Quepos 的 BUSINESS 是票價名稱，不是商務艙。Cóbano（ACO）已取代 Tambor（TMU），兩個代碼適用同一份額度。代碼 GW 依維基百科，屬第三方資料。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "FULL",
+    "STANDARD PLUS",
+    "STANDARD",
+    "ECONOMY"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "FULL",
+    "STANDARD PLUS",
+    "STANDARD"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "BUSINESS",
+    "ECONOMY PLUS"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "FULL"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "ACO",
+    "TMU"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Cóbano (ACO): FULL, checked luggage 50 lb / 22.6 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "STANDARD PLUS"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "ACO",
+    "TMU"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 18,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Cóbano (ACO): STANDARD PLUS, checked luggage 40 lb / 18.6 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "STANDARD"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "ACO",
+    "TMU"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15.8,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Cóbano (ACO): STANDARD, checked luggage 35 lb / 15.8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ECONOMY"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "ACO",
+    "TMU"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 11.3,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Cóbano (ACO): ECONOMY, checked luggage 25 lb / 11.5 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "FULL"
+   ],
+   "from": [
+    "SJO",
+    "LIR"
+   ],
+   "to": [
+    "NOB"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Nosara (NOB): FULL, checked luggage 50 lb / 22.6 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "STANDARD PLUS"
+   ],
+   "from": [
+    "SJO",
+    "LIR"
+   ],
+   "to": [
+    "NOB"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 18,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Nosara (NOB): STANDARD PLUS, checked luggage 40 lb / 18.6 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "STANDARD"
+   ],
+   "from": [
+    "SJO",
+    "LIR"
+   ],
+   "to": [
+    "NOB"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15.8,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Nosara (NOB): STANDARD, checked luggage 35 lb / 15.8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "FULL"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "PJM"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Puerto Jiménez (PJM): FULL, checked luggage 50 lb / 22.6 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "STANDARD PLUS"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "PJM"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 18,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Puerto Jiménez (PJM): STANDARD PLUS, checked luggage 40 lb / 18.6 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "STANDARD"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "PJM"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15.8,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Puerto Jiménez (PJM): STANDARD, checked luggage 35 lb / 15.8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "BUSINESS"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "XQP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Quepos (XQP): BUSINESS, checked luggage 50 lb / 22.6 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ECONOMY PLUS"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "XQP"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://costaricagreenair.com/es/terminos-y-condiciones/politica-de-equipaje/",
+   "quote": "Quepos (XQP): ECONOMY PLUS, EQUIPAJE CHEQUEADO /, EQUIPAJE DE MANO 20 lb / 9 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CR"
+   ],
+   "to": [
+    "CR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 4.5,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Each Passenger may only carry one carry-on item up to 10 pounds."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "BUSINESS"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "XQP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 4.5,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Quepos (XQP): BUSINESS, hand luggage 10 lb / 4.5kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ECONOMY PLUS"
+   ],
+   "from": [
+    "SJO"
+   ],
+   "to": [
+    "XQP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 9,
+   "source": "https://costaricagreenair.com/es/terminos-y-condiciones/politica-de-equipaje/",
+   "quote": "Quepos (XQP): ECONOMY PLUS, EQUIPAJE DE MANO 20 lb / 9 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李超重費",
+   "text": "行李超過票價所含重量時按磅計費，視航班載重與空間接受。票價愈低，每磅費用愈高。",
+   "fee": "每磅：FULL、BUSINESS 1 美元；STANDARD PLUS、ECONOMY PLUS 1.5 美元；STANDARD 1.8 美元；ECONOMY 2 美元",
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "COST PER EXTRA LB: FULL $1.00; STANDARD PLUS $1.50; STANDARD $1.80; ECONOMY $2.00"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運超過 1 件",
+   "text": "可付費託運超過 1 件行李，每位旅客最多 60 磅（約 27 公斤），視航班載重與空間接受。每件費用須向客服查詢。",
+   "kg": 27,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "If the Passenger wishes to check in more than one item of luggage, the maximum allowance is 60 pounds per Passenger and is subject to the corresponding supplement."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "第一塊衝浪板免費",
+   "text": "官網的 Quepos 目的地頁寫明，機票已包含第一塊衝浪板免費載運。行李政策頁沒有列出尺寸與重量限制，小型機空間有限，請在訂位時先向航空公司確認。",
+   "pieces": 1,
+   "source": "https://costaricagreenair.com/en/destinations/quepos-manuel-antonio/",
+   "quote": "when you fly with Costa Rica Green Airways, your first surfboard flies free and is included in your ticket."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器等物品若不符合隨身行李尺寸，須另外買一張票才能帶進客艙。",
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Items (including musical instruments or similar) that do not meet the size requirements for hand luggage shall not be accepted … unless the Passenger has purchased an additional Ticket"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不收嬰兒車與嬰兒床",
+   "text": "出生 7 天至未滿 2 歲的嬰兒須坐在父母腿上，航空公司會視需要提供安全帶。官網寫明不允許嬰兒車與嬰兒床，如需攜帶請先詢問航空公司。",
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/general-conditions-of-carriage/",
+   "quote": "Children between 7 days and 2 years … must travel on their parents’ lap. … Strollers and cribs are not allowed."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動輔具",
+   "text": "身心障礙或行動不便的旅客，每人可免費載運 1 件行動輔具。",
+   "pieces": 1,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "Up to one piece of mobility equipment per disabled person or person with reduced mobility may be transported at no additional cost."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "醫療用氧氣瓶",
+   "text": "醫療用氧氣瓶只能空瓶載運，總重不得超過 5 公斤，並須符合隨身行李尺寸。飛行中需要供氧的旅客，請事先向客服申請。",
+   "kg": 5,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/hazardous-materials-policy/",
+   "quote": "Oxygen or gaseous air cylinders required for medical use may only be transported when empty and the cylinder must not exceed a gross weight of 5 kilograms"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池代步工具",
+   "text": "迷你賽格威、平衡車等以鋰電池驅動的輕型代步工具，託運和隨身都不能帶。官網沒有另外說明行動電源。",
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/hazardous-materials-policy/",
+   "quote": "Light vehicles powered by lithium batteries or similar systems, such as mini-Segway, hoverboards, flywheel, solo wheel"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "隨身液體",
+   "text": "隨身行李內的液體、噴霧與凝膠，每瓶不得超過 100 毫升。旅途所需的藥品與特殊飲食除外，必要時須出示證明。",
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "may only be transported as carry-on baggage, provided they are carried in containers with a capacity no greater than 100 milliliters."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動用槍枝",
+   "text": "運動或狩獵用槍枝可退彈後託運，須在訂位時告知並出示許可。彈藥最多 5 公斤，須與槍枝分開包裝。",
+   "kg": 5,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/hazardous-materials-policy/",
+   "quote": "Sporting and hunting firearms may be transported as checked baggage provided they are unloaded, properly packed … up to 5 kg of ammunition"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "可在訂位時加購寵物進客艙服務，寵物最重 25 磅（約 11 公斤），每班最多 2 隻。貨艙不載運動物。",
+   "kg": 11.3,
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "The maximum weight for the traveling animal is 25lb. … Only two animals are permitted on board in cabin on a single flight."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "轉機須重新託運",
+   "text": "分段購買多個航班時，旅客須在中轉機場自行領取行李、重新託運並再次通過安檢，請預留足夠時間。",
+   "source": "https://costaricagreenair.com/en/terms-and-conditions/baggage-policy/",
+   "quote": "it is the Passenger’s responsibility to allow sufficient time to collect his/her baggage from the first flight (if applicable), re-check it, pass through security"
+  }
+ ],
+ "gaps": [
+  "Quepos 的 ECONOMY PLUS 託運欄只標「/」，條文卻寫所有票價都含 1 件託運。採表格，視為不含託運。",
+  "Quepos 的 ECONOMY PLUS 手提額度，英文頁寫 20 lb / 4.5 kg，西文頁寫 20 lb / 9 kg。採西文頁，但條文另寫每人手提上限 10 磅。",
+  "官網沒有公布行李尺寸上限、加購每件費用與行動電源規則。第一塊衝浪板免費只寫在 Quepos 目的地頁，行李政策頁沒有提到，也沒有尺寸與重量限制。",
+  "官網沒有標示 IATA 代碼，GW 依第三方資料。",
+  "航線範圍依各目的地頁的航班表填寫，其他航點組合沒有額度資料。",
+  "嬰兒車的規定只寫不允許，沒有說明能否託運。"
+ ]
+}

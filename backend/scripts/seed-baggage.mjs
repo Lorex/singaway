@@ -5,52 +5,27 @@ import { mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
+import { carrier, countries, regions } from './baggage-schema.mjs';
 
 const data = fileURLToPath(new URL('../data/', import.meta.url));
-const countries = JSON.parse(readFileSync(join(data, 'airport-countries.json'), 'utf8'));
 const country = z
   .string()
   .regex(/^[A-Z]{2}$/)
   .refine((code) => Object.hasOwn(countries, code));
-const rule = z
-  .object({
-    cabin: z.enum(['economy', 'premium_economy', 'business', 'first']),
-    families: z.array(z.string().trim().min(1)).nonempty(),
-    from: z.array(country).nonempty(),
-    to: z.array(country).nonempty(),
-    oneWay: z.boolean().optional(),
-    pieces: z.number().int().nonnegative().optional(),
-    kgEach: z.number().positive().optional(),
-    totalKg: z.number().positive().optional(),
-  })
-  .strict()
-  .refine(
-    (r) =>
-      r.totalKg != null
-        ? r.pieces !== 0 && r.kgEach == null
-        : r.pieces != null && (r.pieces > 0 || r.kgEach == null),
-    '請分開計件與計重規則',
-  );
-const carrier = z
-  .object({
-    iata: z.string().regex(/^[A-Z0-9]{2}$/),
-    name: z.string().min(1),
-    sources: z.array(z.string().url().startsWith('https://')).nonempty(),
-    checkedOn: z.string().date(),
-    notes: z.string().min(1),
-    directSaleOnly: z.boolean().optional(),
-    rules: z.array(rule),
-  })
-  .strict();
-
-const directory = join(data, 'baggage');
-const entries = readdirSync(directory)
+const entries = readdirSync(join(data, 'airlines'))
   .filter((file) => file.endsWith('.json'))
   .sort()
-  .flatMap((file) =>
-    z.array(carrier).parse(JSON.parse(readFileSync(join(directory, file), 'utf8'))),
-  );
+  .map((file) => {
+    const result = carrier.safeParse(JSON.parse(readFileSync(join(data, 'airlines', file), 'utf8')));
+    if (!result.success) throw new Error(file + '：' + result.error.message);
+    if (file !== result.data.iata + '.json') throw new Error(file + ' 與航空公司代碼不符');
+    return result.data;
+  });
 if (!entries.length) throw new Error('缺少航空公司行李資料');
+const byCode = new Map(entries.map((a) => [a.iata, a]));
+for (const { iata, follows } of entries)
+  if (follows && (!byCode.has(follows) || byCode.get(follows).follows))
+    throw new Error(iata + ' 沿用的 ' + follows + ' 沒有自己的規則');
 const cm = z.array(z.number().positive()).length(3);
 const reference = z
   .record(
@@ -92,150 +67,195 @@ const reference = z
       .strict(),
   )
   .parse(JSON.parse(readFileSync(join(data, 'baggage-reference.json'), 'utf8')));
-const cabinData = carrier
-  .pick({ iata: true, checkedOn: true, sources: true, notes: true })
-  .extend({
-    cabin: z.enum(['economy', 'premium_economy', 'business', 'first']),
-    carryPieces: z.number().int().positive().optional(),
-    verifiedFamilies: z.array(z.string().min(1)).nonempty().optional(),
-    airportPair: z.tuple([z.string().length(3), z.string().length(3)]).optional(),
-    domesticCountry: country.optional(),
-    domestic: z
-      .object({
-        country,
-        carryPieces: z.number().int().positive(),
-        personalPieces: z.number().int().positive(),
-        carryTotalKg: z.number().positive(),
-        notes: z.string().min(1),
-      })
-      .strict()
-      .optional(),
-    overrides: z
-      .array(
-        z
-          .object({
-            from: country.optional(),
-            between: z.tuple([country, country]).optional(),
-            carryPieces: z.number().int().positive().optional(),
-            carryTotalKg: z.number().positive().optional(),
-            carryKgEach: z.number().positive().optional(),
-            carryLinearCm: z.number().positive().optional(),
-            skip: z.boolean().optional(),
-          })
-          .strict()
-          .refine((r) => !!r.from !== !!r.between),
-      )
-      .optional(),
-    carryKgEach: z.number().positive().optional(),
-    carryTotalKg: z.number().positive().optional(),
-    carryCm: cm.optional(),
-    carryLinearCm: z.number().positive().optional(),
-    personalCm: cm.optional(),
-    personalPieces: z.number().int().nonnegative().optional(),
-    checkedCm: cm.optional(),
-    checkedLinearCm: z.number().positive().optional(),
-    checkedKgEach: z.number().positive().optional(),
-  })
-  .strict()
-  .refine((c) => !c.carryTotalKg || !c.carryKgEach);
-const cabins = readdirSync(join(data, 'cabin'))
-  .filter((file) => file.endsWith('.json'))
-  .sort()
-  .flatMap((file) =>
-    z.array(cabinData).parse(JSON.parse(readFileSync(join(data, 'cabin', file), 'utf8'))),
-  );
+
+// Raise this when the tables change, so that an older file is rebuilt.
+const layout = 2;
 const version = createHash('sha256')
-  .update(JSON.stringify([entries, countries, reference, cabins]))
+  .update(JSON.stringify([layout, entries, countries, regions, reference]))
   .digest('hex');
+const tables = `
+  DROP TABLE IF EXISTS baggage_rules;
+  DROP TABLE IF EXISTS baggage_cabins;
+  DROP TABLE IF EXISTS baggage_carry;
+  DROP TABLE IF EXISTS baggage_special;
+  DROP TABLE IF EXISTS baggage_places;
+  DROP TABLE IF EXISTS baggage_scopes;
+  DROP TABLE IF EXISTS baggage_reference;
+  DROP TABLE IF EXISTS baggage_airports;
+  DROP TABLE IF EXISTS baggage_airlines;
+  CREATE TABLE baggage_airlines (
+    iata TEXT PRIMARY KEY, name TEXT NOT NULL, name_en TEXT NOT NULL, country TEXT NOT NULL,
+    website TEXT, status TEXT NOT NULL, follows TEXT REFERENCES baggage_airlines(iata),
+    checked_on TEXT NOT NULL, sources TEXT NOT NULL, notes TEXT NOT NULL,
+    direct_only INTEGER NOT NULL, family_sets TEXT NOT NULL, gaps TEXT NOT NULL
+  ) WITHOUT ROWID;
+  CREATE TABLE baggage_airports (iata TEXT PRIMARY KEY, country TEXT NOT NULL) WITHOUT ROWID;
+  CREATE TABLE baggage_reference (
+    iata TEXT PRIMARY KEY, travel_lote TEXT, bag_facts TEXT
+  ) WITHOUT ROWID;
+  -- A scope is the published route wording. Regions are resolved to countries below it.
+  CREATE TABLE baggage_scopes (
+    id INTEGER PRIMARY KEY, definition TEXT NOT NULL UNIQUE,
+    scope TEXT NOT NULL CHECK (scope IN ('international', 'domestic', 'all')),
+    one_way INTEGER NOT NULL
+  );
+  -- rank: 3 airport, 2 country, 1 region, 0 anywhere. The highest total wins on a route.
+  CREATE TABLE baggage_places (
+    scope_id INTEGER NOT NULL REFERENCES baggage_scopes(id),
+    side TEXT NOT NULL CHECK (side IN ('from', 'to', 'except')),
+    place TEXT NOT NULL, rank INTEGER NOT NULL,
+    PRIMARY KEY (scope_id, side, place)
+  ) WITHOUT ROWID;
+  CREATE TABLE baggage_rules (
+    airline TEXT NOT NULL REFERENCES baggage_airlines(iata), cabin TEXT NOT NULL,
+    scope_id INTEGER NOT NULL REFERENCES baggage_scopes(id), family TEXT NOT NULL,
+    pieces INTEGER, kg_each REAL, total_kg REAL, rbd INTEGER NOT NULL,
+    max_cm TEXT, max_linear_cm REAL, notes TEXT, source TEXT NOT NULL,
+    PRIMARY KEY (airline, cabin, scope_id, family)
+  ) WITHOUT ROWID;
+  CREATE TABLE baggage_carry (
+    airline TEXT NOT NULL REFERENCES baggage_airlines(iata), cabin TEXT NOT NULL,
+    scope_id INTEGER NOT NULL REFERENCES baggage_scopes(id), family TEXT NOT NULL,
+    pieces INTEGER, kg_each REAL, total_kg REAL, total_includes_personal INTEGER NOT NULL,
+    max_cm TEXT, max_linear_cm REAL,
+    personal_pieces INTEGER, personal_kg REAL, personal_cm TEXT, notes TEXT, source TEXT NOT NULL,
+    PRIMARY KEY (airline, cabin, scope_id, family)
+  ) WITHOUT ROWID;
+  CREATE TABLE baggage_special (
+    id INTEGER PRIMARY KEY, airline TEXT NOT NULL REFERENCES baggage_airlines(iata),
+    category TEXT NOT NULL, cabins TEXT, families TEXT,
+    scope_id INTEGER NOT NULL REFERENCES baggage_scopes(id),
+    title TEXT NOT NULL, text TEXT NOT NULL, pieces INTEGER, kg REAL, max_linear_cm REAL,
+    fee TEXT, effective_from TEXT, source TEXT NOT NULL
+  );
+  CREATE INDEX baggage_special_airline ON baggage_special (airline);
+`;
+
+function insertInto(db, table, columns) {
+  const names = columns.split(' ');
+  return db.prepare(
+    `INSERT INTO ${table} (${names.join(', ')}) VALUES (${names.map((n) => '@' + n).join(', ')})`,
+  );
+}
+const json = (value) => (value == null ? null : JSON.stringify(value));
+
 export function seedBaggage(filename = join(data, 'singaway.sqlite')) {
   mkdirSync(dirname(filename), { recursive: true });
   const db = new Database(filename);
   try {
+    // Never touch starred_flights. A failed import rolls back the entire snapshot.
     db.transaction(() => {
-      db.exec(`
-      CREATE TABLE IF NOT EXISTS baggage_seed (version TEXT PRIMARY KEY);
-      CREATE TABLE IF NOT EXISTS baggage_reference (
-        iata TEXT PRIMARY KEY, travel_lote TEXT, bag_facts TEXT
-      ) WITHOUT ROWID;
-      CREATE TABLE IF NOT EXISTS baggage_cabins (
-        airline TEXT NOT NULL REFERENCES baggage_airlines(iata), cabin TEXT NOT NULL,
-        checked_on TEXT NOT NULL, sources TEXT NOT NULL, details TEXT NOT NULL,
-        PRIMARY KEY (airline, cabin)
-      ) WITHOUT ROWID;
-      CREATE TABLE IF NOT EXISTS baggage_airports (iata TEXT PRIMARY KEY, country TEXT NOT NULL) WITHOUT ROWID;
-      CREATE TABLE IF NOT EXISTS baggage_airlines (
-        iata TEXT PRIMARY KEY, name TEXT NOT NULL, checked_on TEXT NOT NULL,
-        sources TEXT NOT NULL, notes TEXT NOT NULL, direct_only INTEGER NOT NULL
-      ) WITHOUT ROWID;
-      CREATE TABLE IF NOT EXISTS baggage_rules (
-        airline TEXT NOT NULL REFERENCES baggage_airlines(iata), cabin TEXT NOT NULL,
-        origin TEXT NOT NULL, destination TEXT NOT NULL, family TEXT NOT NULL,
-        pieces INTEGER, kg_each REAL, total_kg REAL,
-        PRIMARY KEY (airline, cabin, origin, destination, family)
-      ) WITHOUT ROWID;
-    `);
+      db.exec('CREATE TABLE IF NOT EXISTS baggage_seed (version TEXT PRIMARY KEY)');
       if (db.prepare('SELECT 1 FROM baggage_seed WHERE version = ?').get(version)) return;
-      // Never touch starred_flights. A failed import rolls back the entire snapshot.
-      db.exec(`
-      DELETE FROM baggage_rules;
-      DELETE FROM baggage_cabins;
-      DELETE FROM baggage_airlines;
-      DELETE FROM baggage_reference;
-      DELETE FROM baggage_airports;
-      DELETE FROM baggage_seed;
-    `);
+      db.exec(tables + 'DELETE FROM baggage_seed;');
+
       const insertReference = db.prepare('INSERT INTO baggage_reference VALUES (?, ?, ?)');
-      for (const [code, row] of Object.entries(reference)) {
-        insertReference.run(
-          code,
-          JSON.stringify(row.travelLote) ?? null,
-          JSON.stringify(row.bagFacts) ?? null,
-        );
-      }
+      for (const [code, row] of Object.entries(reference))
+        insertReference.run(code, json(row.travelLote), json(row.bagFacts));
       const insertAirport = db.prepare('INSERT INTO baggage_airports VALUES (?, ?)');
-      for (const [code, airports] of Object.entries(countries)) {
-        for (const airport of airports.split(' ')) insertAirport.run(airport, code);
-      }
-      const insertCarrier = db.prepare('INSERT INTO baggage_airlines VALUES (?, ?, ?, ?, ?, ?)');
-      const insertRule = db.prepare('INSERT INTO baggage_rules VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
-      for (const a of entries) {
-        insertCarrier.run(
-          a.iata,
-          a.name,
-          a.checkedOn,
-          JSON.stringify(a.sources),
-          a.notes,
-          Number(!!a.directSaleOnly),
-        );
-        for (const r of a.rules) {
-          const routes = new Set();
-          for (const from of r.from)
-            for (const to of r.to) {
-              routes.add(from + to);
-              if (!r.oneWay) routes.add(to + from);
+      for (const [code, airports] of Object.entries(countries))
+        for (const airport of airports.trim().split(/\s+/)) insertAirport.run(airport, code);
+
+      const insertScope = db.prepare(
+        'INSERT INTO baggage_scopes (definition, scope, one_way) VALUES (?, ?, ?)',
+      );
+      const insertPlace = db.prepare(`
+        INSERT INTO baggage_places VALUES (?, ?, ?, ?)
+        ON CONFLICT DO UPDATE SET rank = max(rank, excluded.rank)`);
+      const scopes = new Map();
+      function scopeId({ from, to, scope, except = [], oneWay = false }) {
+        const definition = JSON.stringify({ from, to, scope, except, oneWay });
+        if (!scopes.has(definition)) {
+          const id = insertScope.run(definition, scope, Number(oneWay)).lastInsertRowid;
+          for (const [side, places] of Object.entries({ from, to, except }))
+            for (const place of places) {
+              if (regions[place]) for (const c of regions[place]) insertPlace.run(id, side, c, 1);
+              else insertPlace.run(id, side, place, place === '*' ? 0 : place.length);
             }
-          for (const pair of routes)
-            for (const family of r.families) {
-              try {
-                insertRule.run(
-                  a.iata,
-                  r.cabin,
-                  pair.slice(0, 2),
-                  pair.slice(2),
-                  family,
-                  r.pieces ?? null,
-                  r.kgEach ?? null,
-                  r.totalKg ?? null,
-                );
-              } catch (err) {
-                throw new Error([a.iata, r.cabin, pair, family].join(' '), { cause: err });
-              }
-            }
+          scopes.set(definition, id);
         }
+        return scopes.get(definition);
       }
-      const insertCabin = db.prepare('INSERT INTO baggage_cabins VALUES (?, ?, ?, ?, ?)');
-      for (const { iata, cabin, checkedOn, sources, ...details } of cabins) {
-        insertCabin.run(iata, cabin, checkedOn, JSON.stringify(sources), JSON.stringify(details));
+
+      const insertAirline = insertInto(
+        db,
+        'baggage_airlines',
+        'iata name name_en country website status follows checked_on sources notes direct_only family_sets gaps',
+      );
+      const insertRule = insertInto(
+        db,
+        'baggage_rules',
+        'airline cabin scope_id family pieces kg_each total_kg rbd max_cm max_linear_cm notes source',
+      );
+      const insertCarry = insertInto(
+        db,
+        'baggage_carry',
+        'airline cabin scope_id family pieces kg_each total_kg total_includes_personal max_cm max_linear_cm personal_pieces personal_kg personal_cm notes source',
+      );
+      const insertSpecial = insertInto(
+        db,
+        'baggage_special',
+        'airline category cabins families scope_id title text pieces kg max_linear_cm fee effective_from source',
+      );
+      // Airlines first: a subsidiary can precede the code that it follows.
+      for (const a of [...entries].sort((x, y) => Number(!!x.follows) - Number(!!y.follows)))
+        insertAirline.run({
+          iata: a.iata,
+          name: a.name,
+          name_en: a.nameEn,
+          country: a.country,
+          website: a.website ?? null,
+          status: a.status,
+          follows: a.follows ?? null,
+          checked_on: a.checkedOn,
+          sources: JSON.stringify(a.sources),
+          notes: a.notes,
+          direct_only: Number(!!a.directSaleOnly),
+          family_sets: JSON.stringify(a.familySets ?? []),
+          gaps: JSON.stringify(a.gaps ?? []),
+        });
+      for (const a of entries) {
+        const shared = (r) => ({
+          airline: a.iata,
+          cabin: r.cabin,
+          scope_id: scopeId(r),
+          pieces: r.pieces ?? null,
+          kg_each: r.kgEach ?? null,
+          total_kg: r.totalKg ?? null,
+          max_cm: json(r.maxCm),
+          max_linear_cm: r.maxLinearCm ?? null,
+          notes: r.notes ?? null,
+          source: r.source,
+        });
+        for (const r of a.checked)
+          for (const family of new Set(r.families))
+            insertRule.run({ ...shared(r), family, rbd: Number(!!r.rbd) });
+        for (const r of a.carry)
+          for (const family of new Set(r.families))
+            insertCarry.run({
+              ...shared(r),
+              family,
+              total_includes_personal: Number(!!r.totalIncludesPersonal),
+              personal_pieces: r.personalPieces ?? null,
+              personal_kg: r.personalKg ?? null,
+              personal_cm: json(r.personalCm),
+            });
+        for (const s of a.special)
+          insertSpecial.run({
+            airline: a.iata,
+            category: s.category,
+            cabins: json(s.cabins),
+            families: json(s.families),
+            scope_id: scopeId(s),
+            title: s.title,
+            text: s.text,
+            pieces: s.pieces ?? null,
+            kg: s.kg ?? null,
+            max_linear_cm: s.maxLinearCm ?? null,
+            fee: s.fee ?? null,
+            effective_from: s.effectiveFrom ?? null,
+            source: s.source,
+          });
       }
       db.prepare('INSERT INTO baggage_seed VALUES (?)').run(version);
     }).immediate();
@@ -246,16 +266,9 @@ export function seedBaggage(filename = join(data, 'singaway.sqlite')) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   seedBaggage(process.argv[2]);
-  const active = entries.filter((a) => a.rules.length);
+  const total = (key) => entries.reduce((n, a) => n + a[key].length, 0);
   console.log(
-    '行李資料已就緒，收錄 ' +
-      entries.length +
-      ' 家航空公司，' +
-      active.length +
-      ' 家可查，共 ' +
-      active.reduce((n, a) => n + a.rules.length, 0) +
-      ' 條規則，' +
-      cabins.length +
-      ' 筆艙等限制。',
+    `行李資料已就緒，收錄 ${entries.length} 家航空公司，` +
+      `${total('checked')} 條託運、${total('carry')} 條手提、${total('special')} 條特殊規則。`,
   );
 }

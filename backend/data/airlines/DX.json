@@ -1,0 +1,529 @@
+{
+  "iata": "DX",
+  "name": "丹麥航空運輸",
+  "nameEn": "DAT Danish Air Transport",
+  "country": "DK",
+  "website": "https://dat.dk",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://dat.dk/en/travel-information/baggage-rules/",
+    "https://dat.dk/rejseinfo/bagageregler/",
+    "https://dat.dk/en/overview-of-ticket-types/",
+    "https://dat.dk/billettyper/",
+    "https://dat.dk/it/le-tariffe/",
+    "https://dat.dk/de/uebersicht-der-ticketarten/",
+    "https://dat.dk/pendlerbilletter/",
+    "https://dat.dk/rejseinfo/born/",
+    "https://dat.dk/rejseinfo/dyr/",
+    "https://dat.dk/rejseinfo/saerlige-behov/",
+    "https://dat.dk/de/interline-frankfurt/",
+    "https://dat.dk/en/kampagner/foerst-til-moella-campaign-in-norway/"
+  ],
+  "notes": "公司名稱為 DAT A/S，全機只有經濟艙。各國國內線的票種不同：丹麥、挪威用 God、Bedre、Full Flex 等；德國用 Smart、Classic、Flex；義大利蘭佩杜薩（LMP）與潘泰萊里亞（PNL）為公共服務航線，所有票種都含託運；安科納（AOI）往返羅馬、米蘭另有一套票種。只適用在 DAT 官網購買的機票。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "God",
+        "Campaign",
+        "Bedre",
+        "Super Flex",
+        "Full Flex",
+        "Youth/student ticket",
+        "Senior ticket",
+        "Commuter"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "God",
+        "Campaign",
+        "Bedre",
+        "Full Flex",
+        "Student ticket",
+        "Seniorbilletter",
+        "Social ticket"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart",
+        "DAT Flash sale",
+        "Classic",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Residenti",
+        "Non residenti",
+        "Studenti residenti",
+        "Sportivi residenti",
+        "Sportivi non residenti"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart",
+        "Residenti",
+        "Classic",
+        "Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "God",
+        "Good",
+        "Campaign"
+      ],
+      "from": [
+        "DK"
+      ],
+      "to": [
+        "DK"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://dat.dk/en/travel-information/baggage-rules/",
+      "quote": "If you have a Good or promotional ticket, you can add checked baggage up to 23 kg for 300 DKK per piece."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Bedre",
+        "Super Flex",
+        "Full Flex",
+        "Youth",
+        "Student",
+        "Youth/student ticket",
+        "Ungdoms-/studiebilletter",
+        "Senior",
+        "Senior ticket",
+        "Seniorbilletter"
+      ],
+      "from": [
+        "DK"
+      ],
+      "to": [
+        "DK"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://dat.dk/en/travel-information/baggage-rules/",
+      "quote": "Checked baggage up to 23 kg is included in Bedre / Super Flex / Full Flex / Youth / Student and Senior ticket types."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Commuter",
+        "Pendlerbilletter"
+      ],
+      "from": [
+        "DK"
+      ],
+      "to": [
+        "DK"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://dat.dk/pendlerbilletter/",
+      "quote": "Det er tilladt at medbringe 8 kg. håndbagage og 23 kg. indchecket bagage"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "God",
+        "Good",
+        "Campaign",
+        "Først til Mølla"
+      ],
+      "from": [
+        "NO"
+      ],
+      "to": [
+        "NO"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://dat.dk/en/overview-of-ticket-types/",
+      "quote": "✕1 piece of checked baggage (23 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Bedre",
+        "Full Flex",
+        "Student",
+        "Student ticket",
+        "Studentbilletter",
+        "Senior",
+        "Seniorbilletter",
+        "Social ticket",
+        "Sosiale rabatter"
+      ],
+      "from": [
+        "NO"
+      ],
+      "to": [
+        "NO"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://dat.dk/en/overview-of-ticket-types/",
+      "quote": "✓1 piece of checked baggage (23 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart",
+        "DAT Flash sale"
+      ],
+      "from": [
+        "DE"
+      ],
+      "to": [
+        "DE"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://dat.dk/en/overview-of-ticket-types/",
+      "quote": "✕1 piece of checked baggage (23 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "DE"
+      ],
+      "to": [
+        "DE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://dat.dk/billettyper/",
+      "quote": "✓1 stk. indchecket bagage (23 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Residenti",
+        "Residents",
+        "Non residenti",
+        "Non-residents",
+        "Studenti residenti",
+        "Student residents",
+        "Sportivi residenti",
+        "Resident athletes",
+        "Sportivi non residenti",
+        "Non-resident athletes"
+      ],
+      "from": [
+        "LMP",
+        "PNL"
+      ],
+      "to": [
+        "IT"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://dat.dk/it/le-tariffe/",
+      "quote": "La franchigia per il bagaglio in stiva è di 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart",
+        "Residenti"
+      ],
+      "from": [
+        "AOI"
+      ],
+      "to": [
+        "IT"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "except": [
+        "LMP",
+        "PNL"
+      ],
+      "source": "https://dat.dk/it/le-tariffe/",
+      "quote": "✕1 bagaglio registrato (23 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "AOI"
+      ],
+      "to": [
+        "IT"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "except": [
+        "LMP",
+        "PNL"
+      ],
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://dat.dk/it/le-tariffe/",
+      "quote": "✓1 bagaglio registrato (23 kg)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "personalPieces": 1,
+      "source": "https://dat.dk/en/travel-information/baggage-rules/",
+      "quote": "Cabin baggage up to 8 kg is included in all our ticket types."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DE"
+      ],
+      "to": [
+        "DE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "source": "https://dat.dk/en/overview-of-ticket-types/",
+      "quote": "Hand luggage 8 kg (55x40x23cm) (1)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車或安全座椅",
+      "text": "帶幼兒同行可免費攜帶嬰兒車、推車或汽車安全座椅其中 1 件，不必事先預訂。嬰兒車只有裝在 Airshell 保護箱內運送時，損壞才會理賠。",
+      "source": "https://dat.dk/en/travel-information/baggage-rules/",
+      "quote": "you can bring either a pram, stroller, or car seat free of charge and without prior booking."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單獨旅行兒童票",
+      "text": "單獨旅行兒童（UM）機票含 1 件 23 公斤託運行李和 1 件 8 公斤手提行李，只適用 DAT 自營航班。",
+      "pieces": 1,
+      "kg": 23,
+      "source": "https://dat.dk/rejseinfo/born/",
+      "quote": "Bagage: 1 indchecket bagage (maks. 23 kg) og 1 stk. håndbagage (maks. 8 kg)."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "託運行李超過 23 公斤，每公斤收 40 丹麥克朗，可向客服預訂或在機場付款。單件最重 32 公斤。",
+      "fee": "每公斤 DKK 40",
+      "source": "https://dat.dk/en/travel-information/baggage-rules/",
+      "quote": "If your baggage weighs more than 23 kg, a fee of 40 DKK per extra kilo will be charged."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "長寬高合計超過 158 公分的行李，須以特殊行李預訂。特殊行李採候補運送，一般託運行李優先，少數情況下可能沒有空間。",
+      "source": "https://dat.dk/en/travel-information/baggage-rules/",
+      "quote": "Anything exceeding these dimensions (158 cm) must be booked as special baggage."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李（丹麥、挪威）",
+      "text": "God 或促銷票不含託運，可加購 23 公斤託運行李，按件、按航段計費。",
+      "fee": "每件每航段 DKK 300",
+      "source": "https://dat.dk/en/travel-information/baggage-rules/",
+      "quote": "you can add checked baggage up to 23 kg for 300 DKK per piece."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "DE"
+      ],
+      "to": [
+        "DE"
+      ],
+      "title": "加購託運行李（德國國內線）",
+      "text": "德國國內線的 Smart 與 DAT Flash sale 不含託運，加購 1 件 23 公斤託運行李須付費。",
+      "fee": "每件 EUR 40",
+      "scope": "domestic",
+      "source": "https://dat.dk/en/overview-of-ticket-types/",
+      "quote": "For a fee EUR 40"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "AOI"
+      ],
+      "to": [
+        "IT"
+      ],
+      "title": "加購託運行李（安科納航線）",
+      "text": "安科納往返羅馬、米蘭的 Smart 與 Residenti 票種不含託運，加購 1 件 23 公斤託運行李須付費。",
+      "fee": "每件 EUR 40",
+      "scope": "domestic",
+      "source": "https://dat.dk/en/overview-of-ticket-types/",
+      "quote": "1 piece of checked baggage (23 kg) ❌ 40 EUR"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "高爾夫球具、衝浪板和滑雪器材可在訂票時線上加購；自行車、潛水器材等其他器材，須在購票後向客服登記並付費。全部採候補運送。",
+      "source": "https://dat.dk/en/travel-information/baggage-rules/",
+      "quote": "Do you need to bring golf equipment, a surfboard, or skis on your trip? You can easily purchase these online when booking your ticket."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與助行器",
+      "text": "可免費攜帶自己的折疊式輪椅。助行器通常可用到登機門，再放入貨艙。需要輪椅協助時，最晚在起飛 24 小時前聯絡客服。",
+      "source": "https://dat.dk/rejseinfo/saerlige-behov/",
+      "quote": "Du kan gratis medbringe din egen sammenklappelige kørestol."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "行動電源和備用電池只能手提，行動電源每人最多 2 個。100Wh 以下可帶，100 至 160Wh 須先經 DAT 核准，超過 160Wh 禁止。筆記型電腦也只能放手提行李。",
+      "source": "https://dat.dk/rejseinfo/bagageregler/",
+      "quote": "100-160 Watttimer (Wh): Kræver DAT-godkendelse"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "槍枝只能託運，須把槍機與槍身分開包裝並在報到時申報。彈藥每人最多 5 公斤，須用原包裝。",
+      "source": "https://dat.dk/en/travel-information/baggage-rules/",
+      "quote": "A maximum of 5 kg of ammunition in its original packaging may be brought. This must be declared at check-in."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "只接受狗、貓和家兔。客艙寵物須另購票，連袋最重 8 公斤，並符合手提尺寸；貨艙運送須先向客服申請。導盲犬、服務犬和警犬免費。",
+      "kg": 8,
+      "source": "https://dat.dk/rejseinfo/dyr/",
+      "quote": "Dyr (inkl. kasse/taske) må max. veje 8 kg."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "在其他通路購票",
+      "text": "向旅行社或其他航空公司購票時，適用的行李規則不同，須向購票處確認，以訂位確認書所載為準。",
+      "source": "https://dat.dk/en/travel-information/baggage-rules/",
+      "quote": "other rules apply if you purchased your journey from an (online) travel agency or an airline other than DAT."
+    }
+  ],
+  "gaps": [
+    "林茨—法蘭克福（LNZ–FRA）是漢莎航空共掛航線，DAT 官網沒有列出這條航線的託運額度，因此沒有寫 checked 規則。",
+    "手提行李尺寸 55×40×23 公分只出現在德國票種表，其他國家的票種表與行李頁沒有寫尺寸。",
+    "安科納航線的票種表同時列出「手提 8 公斤」與「手提 10 公斤」兩列且都打勾，行李頁與各票種頁只寫 8 公斤，本檔採 8 公斤。",
+    "運動器材的加購價格要到訂位流程才看得到，未查到金額。",
+    "官網沒有樂器的專門規則。",
+    "嬰兒本身是否有託運行李額度，官網沒有說明。"
+  ]
+}

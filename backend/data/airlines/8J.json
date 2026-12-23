@@ -1,0 +1,229 @@
+{
+ "iata": "8J",
+ "name": "EcoJet 航空",
+ "nameEn": "EcoJet",
+ "country": "BO",
+ "website": "https://flyecojet.aero",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flyecojet.aero/servicios/",
+  "https://flyecojet.aero/wp-content/uploads/2025/12/CONTRATO-TRANSPORTE-DIC-2025-1.jpg",
+  "https://flyecojet.aero/",
+  "https://en.wikipedia.org/wiki/EcoJet_(airline)"
+ ],
+ "notes": "玻利維亞國內線，使用 Avro RJ85／100，單一經濟艙。官網與 2025 年 12 月版運送契約都只列一種成人額度 20 公斤，不分票種。2 至 12 歲兒童的額度較少，請見特殊規則。代碼 8J 以維基百科核對（第三方資料）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "BO"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    95,
+    75,
+    43
+   ],
+   "source": "https://flyecojet.aero/servicios/",
+   "quote": "Ecojet S.A. ofrece una franquicia gratuita de equipaje con un peso de hasta 20 kg por pasajero adulto"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "BO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    50,
+    30,
+    20
+   ],
+   "notes": "另可手持相機、尿布包、雨傘等小物。",
+   "source": "https://flyecojet.aero/servicios/",
+   "quote": "peso máximo de 5kg y sus dimensiones no deben superar los 50x30x20cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童託運額度",
+   "text": "2 至 12 歲兒童的免費託運額度為 10 公斤，比成人少一半。",
+   "source": "https://flyecojet.aero/servicios/",
+   "quote": "la franquicia de equipaje establecida para menores entre 2 y 12 años es de 10 kg",
+   "kg": 10
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒用品",
+   "text": "未滿 2 歲嬰兒沒有託運公斤數，可帶 1 個嬰兒用品包和嬰兒車。",
+   "source": "https://flyecojet.aero/servicios/",
+   "quote": "Infantes entre 0 y 2 años de edad, se permite su bolsón y/o coche para bebé."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "付了超重費，單件仍不能超過 32 公斤，更重的只能改走貨運。",
+   "source": "https://flyecojet.aero/servicios/",
+   "quote": "El peso máximo de cada pieza de equipaje no puede exceder de 32 Kg.",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "單件尺寸上限為 95×75×43 公分，超過就要付超額行李費。",
+   "source": "https://flyecojet.aero/servicios/",
+   "quote": "las dimensiones máximas permitidas en el equipaje son: 95 cm de alto, 75 cm de ancho y 43 cm de profundidad"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額託運行李",
+   "text": "超過免費額度的重量或件數要付超額行李費，並視飛機空間決定是否收運。費率依航段而定，官網沒有公布金額。",
+   "source": "https://flyecojet.aero/wp-content/uploads/2025/12/CONTRATO-TRANSPORTE-DIC-2025-1.jpg",
+   "quote": "El transporte del Exceso de Equipaje queda sujeto a la disponibilidad de espacio de la aeronave y previo pago de la tarifa aplicable"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "多帶手提行李",
+   "text": "手提行李以 1 件為限。多帶而沒有事先登記的，登機前要以 QR code 付費。",
+   "source": "https://flyecojet.aero/servicios/",
+   "quote": "En caso de no haber registrado equipaje de mano adicional, deberá cancelar, antes de embarcar, Bs. 50.",
+   "fee": "BOB 50"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與腳踏車",
+   "text": "運動器材屬於特殊行李，要另外付費，並在 48 小時前告知。須自備紙箱或專用袋包裝。腳踏車只收無動力的單人車。",
+   "source": "https://flyecojet.aero/servicios/",
+   "quote": "cada bicicleta el costo es de $us. 25. tramos nacional",
+   "fee": "腳踏車每輛每航段 USD 25"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具與氧氣瓶",
+   "text": "拐杖、輪椅與助行器免費運送，不計入行李額度。電動輪椅的電池須先斷開並包覆保護。自備醫療用氧氣瓶上限 5 公斤，須在 48 小時前告知並附醫師證明，每班只收 1 位帶氧氣瓶的旅客。",
+   "source": "https://flyecojet.aero/servicios/",
+   "quote": "Transporte gratuito-adicional a la franquicia de equipaje- de los equipos e implementos que necesite para su uso: muletas, silla de ruedas"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源與備用鋰電池只能放手提行李，不可託運。",
+   "source": "https://flyecojet.aero/wp-content/uploads/2025/12/CONTRATO-TRANSPORTE-DIC-2025-1.jpg",
+   "quote": "Sólo se permiten baterías de litio de repuesto y cargadores móviles en el equipaje de mano."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只收 3 個月以上的貓狗，且只能進客艙，每人 1 隻、每班最多 5 隻。連籠上限 7 公斤，籠子 50×30×30 公分以內，須在 48 小時前預約。未成年旅客不能帶寵物。",
+   "source": "https://flyecojet.aero/servicios/",
+   "quote": "El animal más el canil deben pesar hasta un peso máximo de 7 kg.",
+   "fee": "依公斤計價，官網未公布費率"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍械與危險物品",
+   "text": "狩獵槍枝、隨身槍械與彈藥須在報到櫃檯申報，並出示持有許可文件。煙火、瓦斯、易燃液體與腐蝕性物品不可手提或託運。",
+   "source": "https://flyecojet.aero/wp-content/uploads/2025/12/CONTRATO-TRANSPORTE-DIC-2025-1.jpg",
+   "quote": "Para los casos de municiones, armas de caza y armas portátiles, deberán declararlas ante los agentes de Check In y presentar los respectivos documentos"
+  }
+ ],
+ "gaps": [
+  "官網沒有公布超額行李費率與寵物費率。",
+  "官網沒有樂器規定。",
+  "官網沒有說明 20 公斤可以分成幾件。",
+  "行動電源規則來自契約上的圖示說明，沒有標示瓦時上限。",
+  "契約第 4.9 條把氧氣瓶列為禁運品，服務頁則允許附醫師證明的醫療用氧氣瓶，採服務頁。"
+ ]
+}

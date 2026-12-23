@@ -79,13 +79,35 @@ export interface CarbonEmissions {
   differencePercent: number;
 }
 
+export interface CarryAllowance {
+  family: string;
+  carryPieces?: number;
+  carryKgEach?: number;
+  carryTotalKg?: number;
+  carryCm?: number[];
+  carryLinearCm?: number;
+  personalPieces?: number;
+  personalKg?: number;
+  personalItem?: number[] | 'allowed' | 'none' | 'shared';
+  notes?: string;
+}
+
 export interface BaggageGuide {
+  /** Only present when the fares of this cabin have different cabin baggage. */
+  carryRules?: CarryAllowance[];
   flightNumbers?: string[];
   verifiedFamilies?: string[];
   carrier: string;
   cabin: CabinClass;
   directOnly: boolean;
-  rules: { family: string; pieces: number | null; kgEach: number | null; totalKg: number | null }[];
+  rules: {
+    family: string;
+    pieces: number | null;
+    kgEach: number | null;
+    totalKg: number | null;
+    /** Split by booking class, which a search result does not include. */
+    rbd?: boolean;
+  }[];
   standardKg?: number;
   carryPieces?: number;
   carryKgEach?: number;

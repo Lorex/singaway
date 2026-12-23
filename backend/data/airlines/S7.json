@@ -1,0 +1,320 @@
+{
+ "iata": "S7",
+ "name": "S7 航空",
+ "nameEn": "S7 Airlines",
+ "country": "RU",
+ "website": "https://www.s7.ru",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://avia.tutu.ru/airline/s7-sibir/",
+  "https://www.aviakassa.com/airlines/s7-airlines",
+  "https://en.wikipedia.org/wiki/S7_Airlines",
+  "https://www.s7.ru/ru/pages/puteshestvovat-s-detmi/",
+  "https://www.alternativeairlines.com/s7-airlines"
+ ],
+ "notes": "官網 s7.ru 無法直接開啟，本檔以第三方資料為主：訂票平台 Tutu 的 S7 專頁，並參考 Aviakassa。官網親子頁的搜尋摘要寫明經濟艙 Standard 1 件 23 公斤、Plus 1 件 32 公斤、隨身 10 公斤與 55×40×23 公分，與 Tutu 一致；經濟艙 Basic 與商務艙未能用官網核對。S7 共 6 種票種，額度由票種決定，沒有列出航線差異。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Standard",
+    "Plus"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Basic",
+    "Standard",
+    "Plus"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Базовый",
+    "Economy Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Эконом Базовый 10 кг платно"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Стандарт",
+    "Economy Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Эконом Стандарт 10 кг 1*23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Плюс",
+    "Economy Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Эконом Плюс 10 кг 1*32 кг"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Basic",
+    "Базовый",
+    "Business Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Бизнес Базовый 15 кг 1*32 кг"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Стандарт",
+    "Business Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Бизнес Стандарт 15 кг 1*32 кг"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Plus",
+    "Плюс",
+    "Business Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Бизнес Плюс 15 кг 2*32 кг"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Габариты ручной клади не должны превышать размеры 55×40×23 см."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Бизнес Базовый 15 кг; Габариты ручной клади не должны превышать размеры 55×40×23 см."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒額度",
+   "text": "不占位嬰兒可免費託運 10 公斤行李，嬰兒車或汽車座椅另外免費。占位嬰兒依票種額度計算。",
+   "kg": 10,
+   "source": "https://www.aviakassa.com/airlines/s7-airlines",
+   "quote": "Младенец без места 10 кг + коляска/автокресло Бесплатно"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童額度",
+   "text": "兒童的免費託運額度與成人相同，嬰兒車或汽車座椅可免費載運。",
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Норма бесплатного провоза багажа для детей не отличается от нормы провоза багажа для взрослого пассажира."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "可加購 1 或 2 件各 23 公斤的託運行李，愈早買愈便宜，起飛前 3 天以上購買最划算；起飛前不到 4 小時沒有折扣。金額依航線而定。",
+   "fee": "參考價（Aviakassa）：線上 RUB 2,500 或 EUR 50，機場 RUB 3,500 或 EUR 70",
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Пассажир может докупить одно или два места дополнительного багажа до 23 кг."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李",
+   "text": "加購的 23 公斤行李或 Standard 票種超過 23 公斤即屬超重，Plus 與商務艙本身含 32 公斤。單件最高接受 50 公斤，費用依航線而定；再重須改走貨運。",
+   "fee": "23–32 公斤參考價（Aviakassa）：RUB 2,500 或 EUR 50／件",
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "вы можете перевезти багаж весом до 50 кг. Если чемодан тяжелее 23 кг, он будет считаться тяжеловесным"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "託運行李三邊合計上限 203 公分，超過視為超大行李，費用依航線而定。",
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Габариты багажа не должны превышать 203 см по сумме всех измерений.",
+   "maxLinearCm": 203
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "經濟艙 Standard 的運動器材額度為 1 件 23 公斤，經濟艙 Plus 與商務艙各票種為 1 件 32 公斤；經濟艙 Basic 須付費。",
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Спортивное снаряжение: Базовый платно; Стандарт 1*23 кг; Плюс 1*32 кг"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙寵物連籠上限 10 公斤，籠具 55×40×20 公分以內，須放得進前方座位下。加購鄰座時，籠具上限 55×40×40 公分、23 公斤。",
+   "source": "https://avia.tutu.ru/airline/s7-sibir/",
+   "quote": "Питомца можно взять в салон, если контейнер с ним весит не более 10 кг, не превышает размеры 55×40×20 см"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電子設備電池",
+   "text": "內含 100 Wh 以下電池的電子設備可隨身攜帶。行動電源另有限制，請先向航空公司確認。",
+   "source": "https://www.aviakassa.com/airlines/s7-airlines",
+   "quote": "Электронные устройства: До 100 Вт·ч - разрешены"
+  }
+ ],
+ "gaps": [
+  "官網無法直接開啟，只有經濟艙 Standard、Plus 與隨身額度有官網搜尋摘要佐證，且該摘要出自親子頁，其餘未經官網核對。",
+  "票種英文名 Basic、Standard、Plus 由俄文 Базовый、Стандарт、Плюс 對譯，未經官網英文頁核對。",
+  "第三方仍見舊票種名（Economy Flex、Business Flex）。Aviakassa 將商務艙一律寫 2 件 32 公斤，採票種較完整的 Tutu。",
+  "Aviakassa 寫客艙寵物上限 8 公斤，Tutu 寫 10 公斤，採 Tutu。",
+  "Aviakassa 提到可另帶 40×30×20 公分、5 公斤個人物品，Tutu 沒有，因此未列入隨身額度。",
+  "運動器材額度是另外加給，還是占用原託運額度，來源沒有說明。",
+  "樂器、行動電源的數量限制與會員加額查不到 S7 專屬的可靠資料。"
+ ]
+}

@@ -1,0 +1,551 @@
+{
+ "iata": "F9",
+ "name": "邊疆航空",
+ "nameEn": "Frontier Airlines",
+ "country": "US",
+ "website": "https://www.flyfrontier.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flyfrontier.com/travel/travel-info/bag-options/",
+  "https://www.flyfrontier.com/travel/travel-info/bundle-save",
+  "https://www.flyfrontier.com/optional-services/",
+  "https://faq.flyfrontier.com/help/bags-seats-general-info-what-are-the-sizes-and-weight-limits-for-bags",
+  "https://faq.flyfrontier.com/help/what-is-the-difference-between-economy-premium-and-business-bundles",
+  "https://cdn.sanity.io/media-libraries/mlXlLQiZneSN/files/containers/3Npv7YjhiRdxvEFEE9KIzIzLSJz/coc-english-202612.pdf",
+  "https://cdn.sanity.io/media-libraries/mlXlLQiZneSN/files/containers/3L6iTDL6BbvU6v92sNfpf7Nda5Y/baggage-fragile-and-special-items-october-2026.pdf",
+  "https://www.flyfrontier.com/travel-agents/",
+  "https://www.flyfrontier.com/frontiermiles/earn-and-elite-status-changes/",
+  "https://faq.flyfrontier.com/help/military-personnel-bags",
+  "https://www.flyfrontier.com/travel/travel-info/seating-options/"
+ ],
+ "notes": "美國國內線與國際線採同一套規則。所有票價只含 1 件個人物品；手提與託運靠加購或選購組合取得，費用依航線、日期與購買時間浮動。旅行社系統只販售 Standard（等於官網 Basic）與 Economy 兩種票。行李跟著票價或組合走，與座位無關；只有 Business 組合含託運，因此坐頭等艙座位也可能沒有託運。加購託運每件上限 40 磅（18.1 公斤），Business 組合每件 50 磅（23 公斤）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy",
+    "Premium",
+    "Business"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Basic",
+    "Economy",
+    "Premium",
+    "Business"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Basic Fare",
+    "Standard",
+    "Standard Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flyfrontier.com/travel-agents/",
+   "quote": "The standard product includes one personal item, which must be placed under the seat. A larger carry-on bag or checked bags can be added ... subject to payment"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy",
+    "Economy Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flyfrontier.com/travel-agents/",
+   "quote": "Additional services not included in the Economy fare, like checked bags, can be purchased also through the Frontier website"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium",
+    "Premium Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flyfrontier.com/travel/travel-info/bag-options/",
+   "quote": "Premium: Personal Item, Carry-On Bag, and Board First"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Business",
+    "Business Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "notes": "2027/3/5 起搭乘改以 First 組合販售，見即將變更",
+   "source": "https://www.flyfrontier.com/travel/travel-info/bag-options/",
+   "quote": "Business: Personal Item, Carry-On Bag, and 2 Checked Bags (up to 50 pounds each)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Basic",
+    "Basic Fare",
+    "Standard",
+    "Standard Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flyfrontier.com/travel-agents/",
+   "quote": "The standard product includes one personal item, which must be placed under the seat. A larger carry-on bag or checked bags can be added ... subject to payment",
+   "notes": "頭等艙座位可由加購 UpFront Plus 座位或會員升等取得，行李仍依原票種"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Economy",
+    "Economy Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flyfrontier.com/travel-agents/",
+   "quote": "Additional services not included in the Economy fare, like checked bags, can be purchased also through the Frontier website",
+   "notes": "頭等艙座位可由加購 UpFront Plus 座位或會員升等取得，行李仍依原票種"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Premium",
+    "Premium Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flyfrontier.com/travel/travel-info/bag-options/",
+   "quote": "Premium: Personal Item, Carry-On Bag, and Board First",
+   "notes": "頭等艙座位可由加購 UpFront Plus 座位或會員升等取得，行李仍依原票種"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Business",
+    "Business Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "notes": "2027/3/5 起搭乘改以 First 組合販售，見即將變更",
+   "source": "https://www.flyfrontier.com/travel/travel-info/bundle-save",
+   "quote": "BUSINESS BUNDLE UpFront Plus or First Class seat ... 2 Checked Bags (50lb each)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Basic Fare",
+    "Standard",
+    "Standard Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flyfrontier.com/frontiermiles/earn-and-elite-status-changes/",
+   "quote": "Basic Fare Nothing Extra: Personal Item, Carry-On Bag incurs an additional charge",
+   "personalPieces": 1,
+   "personalKg": 15.9,
+   "personalCm": [
+    45,
+    35,
+    20
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy",
+    "Economy Bundle",
+    "Premium",
+    "Premium Bundle",
+    "Business",
+    "Business Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 15.9,
+   "source": "https://www.flyfrontier.com/travel/travel-info/bag-options/",
+   "quote": "Economy: Personal Item and Carry-On Bag ... Must be equal to or less than 24in by 16in by 10in ... May weigh up to 35 pounds",
+   "maxCm": [
+    61,
+    41,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 15.9,
+   "personalCm": [
+    45,
+    35,
+    20
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Basic",
+    "Basic Fare",
+    "Standard",
+    "Standard Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flyfrontier.com/frontiermiles/earn-and-elite-status-changes/",
+   "quote": "Basic Fare Nothing Extra: Personal Item, Carry-On Bag incurs an additional charge",
+   "personalPieces": 1,
+   "personalKg": 15.9,
+   "personalCm": [
+    45,
+    35,
+    20
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Economy",
+    "Economy Bundle",
+    "Premium",
+    "Premium Bundle",
+    "Business",
+    "Business Bundle"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 15.9,
+   "source": "https://www.flyfrontier.com/travel/travel-info/bag-options/",
+   "quote": "Economy: Personal Item and Carry-On Bag ... Must be equal to or less than 24in by 16in by 10in ... May weigh up to 35 pounds",
+   "maxCm": [
+    61,
+    41,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 15.9,
+   "personalCm": [
+    45,
+    35,
+    20
+   ]
+  }
+ ],
+ "special": [
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Business 組合改為 First 組合",
+   "text": "2027 年 3 月 5 日起搭乘的航班改販售 First 組合，提供前兩排頭等艙座位、1 件手提與 2 件各 50 磅（23 公斤）託運行李。Business 組合只適用該日之前的航班。",
+   "pieces": 2,
+   "kg": 23,
+   "effectiveFrom": "2027-03-05",
+   "source": "https://www.flyfrontier.com/travel/travel-info/bundle-save",
+   "quote": "Traveling on or after March 5, 2027? Meet our new First Bundle. Enjoy a First Class seat in the first two rows, plus a carry-on bag, two checked bags (50 lbs. each)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購手提與託運行李",
+   "text": "手提與託運行李可單獨加購，價格依航線、日期與購買時間浮動，機場最貴。加購的託運行李每件上限 40 磅（18.1 公斤）、三邊合計 62 英吋。每人每趟最多託運 6 件，部分航班會更少。",
+   "kg": 18.1,
+   "maxLinearCm": 157,
+   "fee": "依航線與日期浮動，以官網行李價格查詢為準",
+   "source": "https://www.flyfrontier.com/travel/travel-info/bag-options/",
+   "quote": "Checked Bag: 62 linear inches and up to 40lb. Keep in mind that prices at the airport are higher."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "加購行李 41 至 50 磅加收 75 美元；51 至 99.99 磅加收 129 美元（2026 年 4 月 4 日前訂位為 100 美元）。滿 100 磅（45 公斤）不收，輔具除外。超重、超大費可累加。",
+   "fee": "USD 75／129（每件每方向）",
+   "source": "https://www.flyfrontier.com/optional-services/",
+   "quote": "Bags weighing 41-50 pounds will be charged $75 per bag, per direction ... for bookings made on or after April 4, 2026, bags weighing 51-99.99 pounds will be charged $129 per bag."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "託運行李三邊合計 63 至 110 英吋（約 160 至 279 公分）每件加收 75 美元，超過 110 英吋不收，輔具除外。",
+   "maxLinearCm": 279,
+   "fee": "USD 75（每件每方向）",
+   "source": "https://www.flyfrontier.com/optional-services/",
+   "quote": "Bags between 63-110 linear inches subject to charge. Bags in excess of 110 linear inches will not be accepted."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車、安全座椅與尿布包",
+   "text": "嬰兒車與汽車安全座椅可免費託運或在登機門託運，不占行李額度。帶懷抱嬰兒的大人可免費多帶 1 件個人物品，例如尿布包。",
+   "source": "https://faq.flyfrontier.com/help/will-i-be-charged-a-fee-for-bringing-a-stroller",
+   "quote": "strollers and car seats can be checked for free ... These items don’t count toward your carry-on or personal item allowances"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與醫療輔具",
+   "text": "輪椅、拐杖等輔具免費託運且不限件數，須與其他行李分開包裝。只裝醫療器材的行李也免手提與託運費。拆下的輪椅鋰電池須帶進客艙，單顆不超過 300 Wh；鋰金屬電池驅動的輔具不收。",
+   "source": "https://cdn.sanity.io/media-libraries/mlXlLQiZneSN/files/containers/3Npv7YjhiRdxvEFEE9KIzIzLSJz/coc-english-202612.pdf",
+   "quote": "There is no limit to the number of mobility aids a passenger may check. Baggage fees are waived provided the devices are packed separately."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "腳踏車",
+   "text": "腳踏車只能託運，不論票種每方向收 100 美元（2026 年 5 月 28 日前訂位為 75 美元），不另收超重或超大費。須裝入硬殼保護箱，並提早 30 分鐘報到。",
+   "fee": "USD 100（每方向）",
+   "source": "https://cdn.sanity.io/media-libraries/mlXlLQiZneSN/files/containers/3L6iTDL6BbvU6v92sNfpf7Nda5Y/baggage-fragile-and-special-items-october-2026.pdf",
+   "quote": "A checked bike fee of $100 per direction applies regardless of the fare option purchased. No other fees apply."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪、高爾夫、衝浪與其他運動器材",
+   "text": "運動器材按一般託運行李計費。滑雪或雪板袋加 1 個 25 磅以下的靴袋算 1 件，免超大費，滿 50 磅才收超重費。高爾夫球袋算 1 件。衝浪板最長 15 英尺，超重與超大費照收。",
+   "source": "https://cdn.sanity.io/media-libraries/mlXlLQiZneSN/files/containers/3L6iTDL6BbvU6v92sNfpf7Nda5Y/baggage-fragile-and-special-items-october-2026.pdf",
+   "quote": "One ski bag and one pair of boots (less than 25 pounds) = one item ... Overweight fees apply if item is 50 pounds or more. Oversize fees do not apply."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "吉他、小提琴等樂器占用手提額度，尺寸可超過手提上限，但必須放得進頭頂置物櫃，放不下就在登機門託運。大提琴等大型樂器須託運，並依規定收超重與超大費。",
+   "source": "https://cdn.sanity.io/media-libraries/mlXlLQiZneSN/files/containers/3L6iTDL6BbvU6v92sNfpf7Nda5Y/baggage-fragile-and-special-items-october-2026.pdf",
+   "quote": "A musical item may exceed the carry-on baggage dimensions as long as it fits into the overhead bin."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池與智慧行李箱",
+   "text": "備用鋰電池只能手提，須保護端子防短路，特殊物品表列散裝電池最多 2 顆。每顆上限 100 Wh，101 至 160 Wh 最多 2 顆。智慧行李箱的電池必須可拆且不超過 100 Wh，登機前拆下隨身攜帶。電子菸只能手提。",
+   "source": "https://cdn.sanity.io/media-libraries/mlXlLQiZneSN/files/containers/3L6iTDL6BbvU6v92sNfpf7Nda5Y/baggage-fragile-and-special-items-october-2026.pdf",
+   "quote": "Loose batteries (max 2) are allowed in carry-on only ... Lithium-ion: ≤ 100 Wh per battery - Spares (carry-on only): up to 2 at 101–160 Wh or 2–8g (metal)"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動載具、機器人與槍彈",
+   "text": "電動滑板、平衡車等個人電動載具一律不收，拆掉電池也不行；人形或自主機器人也不收。槍枝與彈藥只能在美國國內線託運，國際線不收；彈藥每人上限 11 磅（4.9 公斤）。",
+   "source": "https://cdn.sanity.io/media-libraries/mlXlLQiZneSN/files/containers/3Npv7YjhiRdxvEFEE9KIzIzLSJz/coc-english-202612.pdf",
+   "quote": "Recreational personal electric vehicles (PEVs) ... are not accepted for carriage as checked or carry-on baggage under any circumstances."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員與聯名卡額度",
+   "text": "2026 年訂位：Gold 含本人 1 件手提；Platinum 含同訂位每人 1 件手提與 1 件託運；Diamond 為每人 1 件手提與 2 件託運。Frontier 萬事達聯名卡持卡人直接向官網或 App 訂票，可享免費託運優惠。",
+   "source": "https://faq.flyfrontier.com/help/what-travel-benefits-are-included-with-elite-status-for-2026",
+   "quote": "Elite Platinum: 1st checked bag for each person in your booking; Carry-on bag for each person on your booking"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "2027 年會員行李調整",
+   "text": "2027 年 1 月 1 日起訂位，Platinum 會員同訂位每人 1 件、Diamond 每人 2 件的免費託運行李，單件上限提高到 50 磅（23 公斤）。",
+   "kg": 23,
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.flyfrontier.com/frontiermiles/earn-and-elite-status-changes/",
+   "quote": "ENHANCED: One checked bag up to 50 lbs. for each person on your booking"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國軍人",
+   "text": "美國現役軍人（含國民兵與後備軍人）及同行程配偶、子女，經 ID.me 驗證後可免費帶 1 件手提與 2 件託運，這 2 件也免收超重與超大費。",
+   "pieces": 2,
+   "source": "https://faq.flyfrontier.com/help/military-personnel-bags",
+   "quote": "Two free checked bags, with oversize and overweight baggage fees waived for the two free checked bags"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "US",
+    "PR",
+    "VI"
+   ],
+   "to": [
+    "US",
+    "PR",
+    "VI"
+   ],
+   "title": "寵物",
+   "text": "美國國內線可帶貓、狗、兔、天竺鼠、倉鼠或小型家鳥進客艙，每人 1 隻，每方向 149 美元。寵物不能託運，國際線只收服務犬。寵物籠占用手提額度。",
+   "fee": "USD 149（每隻每方向）",
+   "source": "https://www.flyfrontier.com/optional-services/",
+   "quote": "Pet Charge: $149 per pet, per direction (Non-Refundable)"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯營與聯程",
+   "text": "Frontier 目前沒有與其他航空公司的聯票或行李直掛協議。若搭乘聯營班號航班，全程適用原訂票航空公司的行李規則。",
+   "source": "https://www.flyfrontier.com/travel-agents/",
+   "quote": "Frontier does not currently have ticketing and baggage agreements with any other carriers."
+  }
+ ],
+ "gaps": [
+  "官網沒有逐一寫明「頭等艙座位搭配非 Business 票種」的行李；座位頁說 UpFront Plus 旅客可能坐到頭等艙，且行李只隨票種或組合附贈，故頭等艙列出全部票種。",
+  "51 磅以上超重費互相矛盾：FAQ 寫 100 美元，較完整的收費頁與行李頁寫 2026/4/4 起訂位為 129 美元，採後者。滿 100 磅的樂器，運送條款列為例外可收，特殊物品表則寫不收。",
+  "運送條款把手提長度換算成 114 公分、35 磅換算成 15 公斤，明顯與英制不符；此處依 24 英吋與 35 磅換算。",
+  "舊資料提到的組合更名已查清：2027/3/5 起由 First 組合接替 Business。機場現場加購價格依航線浮動，官網無固定價目。",
+  "官網特殊物品表與運送條款都未單獨列出行動電源的數量與機上使用規定，只能適用備用鋰電池規則。"
+ ]
+}

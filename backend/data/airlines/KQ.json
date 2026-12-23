@@ -1,0 +1,513 @@
+{
+ "iata": "KQ",
+ "name": "肯亞航空",
+ "nameEn": "Kenya Airways",
+ "country": "KE",
+ "website": "https://www.kenya-airways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+  "https://www.kenya-airways.com/en-ke/plan/baggage-information/hand-baggage/",
+  "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-restrictions/",
+  "https://www.kenya-airways.com/en-ke/plan/baggage-information/pet-carriage/",
+  "https://www.kenya-airways.com/en-KE/plan/special-care/reduced-mobility/",
+  "https://www.kenya-airways.com/en-KE/plan/special-care/medical-special-support/",
+  "https://www.kenya-airways.com/en-KE/plan/travel-services/kool-flyers-club/",
+  "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-security-guidelines/",
+  "https://www.kenya-airways.com/en-KE/plan/baggage-information/special-baggage/",
+  "https://www.kenya-airways.com/en-KE/policies/optional-fees/"
+ ],
+ "notes": "僅適用肯亞航空自營航班；聯營或聯程航班以機票或報到系統顯示的額度為準。官網依航線與艙等訂額度，未提票種差異。非洲往返美洲、歐洲、中東、亞洲及非洲內國際線皆為 2 件；奈洛比－孟買、曼谷－廣州與肯亞國內線為 1 件。官網額度表沒有列非洲以外兩地經奈洛比轉機的額度（例如歐洲往返印度），請以機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA",
+    "@US_CANADA",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@EUROPE",
+    "@MIDDLE_EAST",
+    "@CAUCASUS",
+    "@CENTRAL_ASIA",
+    "@SOUTH_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@NORTHEAST_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "2 PC 23kg/50lbs max each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "BOM"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "Nairobi <-> Mumbai | 1 PC 23kg/50lbs max each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "CAN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "1 PC 23kg/50lbs max each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KE"
+   ],
+   "to": [
+    "KE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "Domestic | 1 PC 23kg/50lbs max each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA",
+    "@US_CANADA",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@EUROPE",
+    "@MIDDLE_EAST",
+    "@CAUCASUS",
+    "@CENTRAL_ASIA",
+    "@SOUTH_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@NORTHEAST_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "2 PC 32kg/70lbs max each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "BOM"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "Nairobi <-> Mumbai | 1 PC 32kg/70lbs max each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "CAN"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "1 PC 32kg/70lbs max each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KE"
+   ],
+   "to": [
+    "KE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 32,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "Domestic | 1 PC 32kg/70lbs max each"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/hand-baggage/",
+   "quote": "1 piece (max L55xW25xH35cm each) + 1 accessory (Total weight max 10kgs/22lbs)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EU",
+    "GB",
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/hand-baggage/",
+   "quote": "1 piece (max L55xW25xH35cm each) + 1 accessory (Total weight max 12kgs/26lbs)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/hand-baggage/",
+   "quote": "2 piece (max L55xW25xH35cm each) + 1 Accessory (Total weight max 18kgs/39lbs)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與安全座椅",
+   "text": "嬰兒可另外免費攜帶 1 台折疊式嬰兒車和 1 張汽車安全座椅，不占原本的手提額度。官網將嬰兒車列為不可帶進客艙的物品，須託運。",
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "an infant is entitled to 1 collapsible stroller plus 1 car seat free of charge"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不占位嬰兒的手提行李",
+   "text": "未滿 2 歲且不占位的嬰兒可帶 1 件手提行李，最重 12 公斤，尺寸上限 55×35×25 公分。",
+   "pieces": 1,
+   "kg": 12,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/hand-baggage/",
+   "quote": "Infants < 2 years NOT occupying a seat shall be allowed 1 piece of cabin baggage MAX 12kgs."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Asante 會員加額",
+   "text": "Asante 銀卡、金卡與白金卡會員在所有航線可多託運 1 件，重量上限依搭乘艙等，經濟艙 23 公斤、商務艙 32 公斤。",
+   "pieces": 1,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "1 additional PC as per the cabin of travel"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Kool Flyers' Club 學生加額",
+   "text": "加入 Kool Flyers' Club 的 5 至 30 歲學生，搭乘肯亞航空自營航班可比一般額度多帶 1 件行李。須先完成入會。",
+   "pieces": 1,
+   "source": "https://www.kenya-airways.com/en-KE/plan/travel-services/kool-flyers-club/",
+   "quote": "Get 1 additional piece of bag above the accepted baggage allowance on our operated flights only."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "行動不便旅客可免費攜帶 1 台輪椅或行動輔具，建議至少在起飛前 48 小時預約。可折疊的手動輪椅在尺寸允許時可帶進客艙，其他輪椅須託運。",
+   "source": "https://www.kenya-airways.com/en-KE/plan/special-care/reduced-mobility/",
+   "quote": "You may bring your own wheelchair or other mobility aid or assistive devices free of charge"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "攜帶式氧氣濃縮機",
+   "text": "機上使用氧氣濃縮機須通過醫療審核，設備至少在起飛前 24 小時取得核准，電池電量要達飛行時間的 1.5 倍。只攜帶不使用時須取下電池。",
+   "source": "https://www.kenya-airways.com/en-KE/plan/special-care/medical-special-support/",
+   "quote": "All equipment that may be required in-flight must be approved by the Kenya Airways Engineering department at least 24hours before the flight."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超過 23 公斤的特殊物品",
+   "text": "一般物品以外的電動輪椅、特殊運動器材等，超過 23 公斤時須另外取得同意才可能收運。",
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "Under special conditions or authorization, non-normal item, motorized wheelchairs, special sporting equipment may be accepted"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尺寸特殊的行李",
+   "text": "尺寸、重量或性質特殊的行李須事先預約，能否收運依全程各段機型的空間而定，其中一段裝不下就整程不收。官網沒有公布尺寸上限與超大費。",
+   "source": "https://www.kenya-airways.com/en-KE/plan/baggage-information/special-baggage/",
+   "quote": "If the baggage cannot be accommodated on one of the aircraft, it cannot be accepted for the whole route."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "球棒、高爾夫球桿、曲棍球桿和撞球桿等不可帶進客艙，須託運。特殊運動器材須事先預約，並可能收取超額行李費。",
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-restrictions/",
+   "quote": "baseball/cricket bats, golf clubs, hockey sticks, billiard cues"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "同行旅客合併計算件數",
+   "text": "前往同一目的地的家庭或團體可合併計算行李件數，但每件重量上限不能合併。合計件數超過額度時須付超額行李費。",
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "Pooling of excess bags is allowed for families or a group or party travelling to a common destination"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "為物品加購座位",
+   "text": "可事先加購座位放置需手提的物品，每個座位最重 46 公斤。尺寸上限依機型而異，波音 787 為 48×73×40 公分，737 為 48×60×40 公分，E190 為 43×60×40 公分。",
+   "kg": 46,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "If a seat is used to place items on (CBBG), these items may not weigh more than 46 kg per seat."
+  },
+  {
+   "category": "route",
+   "from": [
+    "JED"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "吉達出發可帶聖水",
+   "text": "從吉達出發的旅客可免費攜帶 1 瓶密封聖水，最多 5 公升，長寬高合計不可超過 158 公分。",
+   "oneWay": true,
+   "pieces": 1,
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "Guests travelling from Jeddah are allowed to carry one free bottle of Holy Water, Max 5 Litres."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物不能帶進客艙，也不能當託運行李，只能以貨運運送。受過訓練的服務犬可免費進客艙，須事先預約；情緒支持犬不算服務犬。",
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/pet-carriage/",
+   "quote": "Live animals will not be accepted as checked-in Animal in Hold (AVIH) or Pet in Cabin (PETC) on Kenya Airways flights."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "內含鋰電池的保全箱",
+   "text": "內含鋰電池或煙火裝置的保全型手提箱，手提和託運都禁止。官網行李頁沒有寫明行動電源的規定，出發前請向航空公司確認。",
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-restrictions/",
+   "quote": "Security-type cases/boxes incorporating goods such as lithium batteries or pyrotechnics"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "打火機與噴霧",
+   "text": "官網規定打火機不得隨身、手提或託運。噴霧類須託運，每罐不超過 0.5 公斤或公升，合計不超過 2 公斤或公升。",
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-restrictions/",
+   "quote": "not exceeding 0.5KG/L per article and 2.0KG/L in total weight"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯營與聯程航班",
+   "text": "聯營或跨航空公司聯程的免費額度可能不同，以電子機票、行程單或報到系統顯示的額度為準。",
+   "source": "https://www.kenya-airways.com/en-ke/plan/baggage-information/baggage-allowance/",
+   "quote": "The free baggage allowance shown on the ticket, the trip summary or in the check in system"
+  }
+ ],
+ "gaps": [
+  "官網未公布超件、超重與超大費用；optional-fees 頁只有項目沒有金額，excess-baggage 頁為 404。",
+  "官網未寫明一般託運行李的尺寸上限，158 公分只出現在吉達聖水條款；舊資料列為通用上限，已移除。",
+  "官網列出第五航權的定義與例子（阿克拉－蒙羅維亞、阿必尚－達卡），但額度表沒有對應列，這裡依非洲－非洲列為 2 件。",
+  "曼谷－廣州同時出現在非洲－亞洲列名（2 件）與獨立列（1 件），採獨立列的 1 件。",
+  "舊資料只含部分國家；已依官網區域表擴大，並補上國內線、印度線、曼谷－廣州線與手提分區限重。",
+  "手提合計限重是否含隨身小包，官網沒有明說；依版面（限重寫在 1 件加 1 小包之後）視為包含。",
+  "各頁經網頁擷取工具讀取，引文為工具回傳的原文片段。",
+  "非洲以外兩地經奈洛比轉機（如倫敦－孟買）在官網額度表沒有對應列，未列規則。",
+  "查不到樂器、行動電源、嬰兒託運額度與運動器材的件數、重量、費用；已看過限制品、特殊行李、嬰幼兒、常見問題與旅遊公告頁，都沒有寫。"
+ ]
+}

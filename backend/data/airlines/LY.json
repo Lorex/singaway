@@ -1,0 +1,502 @@
+{
+ "iata": "LY",
+ "name": "以色列航空",
+ "nameEn": "EL AL Israel Airlines",
+ "country": "IL",
+ "website": "https://www.elal.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.elal.com/en/PassengersInfo/Baggage/Pages/Baggage-Regulations.aspx",
+  "https://www.elal.com/eng/usa",
+  "https://www.elal.com/media/d3shhvoe/batteries-en.pdf",
+  "https://aifly.one/guides/el-al-baggage-allowance/",
+  "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+  "https://www.budgetair.co.uk/airlines/el-al",
+  "https://www.opodo.co.uk/airline/LY/el-al-israel-airlines/"
+ ],
+ "notes": "官網拒絕自動化存取，無法直接開啟。搜尋引擎對官網的摘要確認：歐洲與中東線 Classic、Flex 含 1 件 23 公斤，Lite 不含託運；美國線 Classic、Flex 為 1 件 23 公斤，Premium 為 2 件 23 公斤，Business 為 2 件 32 公斤。其餘數字（手提、遠東與南非、費用）為第三方資料，取自 AiFly（標示 2026-08-18 查核）與 Upgraded Points（2025 年），請以官網或機票為準。豪經與商務艙手提 2 件合計限重，單件分別不超過 8 與 16 公斤。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Lite",
+    "Economy Classic",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Lite",
+    "Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Light Fare: 0 bags (for purchases only) Economy (Classic and Flex): 1 bag (23 kg) included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Light Fare: 0 bags (for purchases only) Economy (Classic and Flex): 1 bag (23 kg) included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Light Fare: 0 bags (for purchases only) Economy (Classic and Flex): 1 bag (23 kg) included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Lite",
+    "Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "ZA"
+   ],
+   "pieces": 0,
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Light Fare: 0 bags (for purchases only) Economy (Classic and Flex): 1 bag (23 kg) included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "ZA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Light Fare: 0 bags (for purchases only) Economy (Classic and Flex): 1 bag (23 kg) included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "ZA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Economy Flex fares to/from Far East and South Africa have a free baggage allowance of 2 x 23 kg."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Premium: 2 bags (23 kg) included"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Business: 2 bags (32 kg) included"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Lite",
+    "Lite",
+    "Economy Classic",
+    "Classic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 8,
+   "scope": "international",
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    38,
+    30,
+    18
+   ],
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Economy (Lite and Classic): 1 standard carry-on item FREE (8 kg) Economy Flex: 2 standard carry-on items FREE (12 kg total; 8 kg max individual)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "totalKg": 12,
+   "scope": "international",
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    38,
+    30,
+    18
+   ],
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Economy (Lite and Classic): 1 standard carry-on item FREE (8 kg) Economy Flex: 2 standard carry-on items FREE (12 kg total; 8 kg max individual)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "pieces": 1,
+   "kgEach": 8,
+   "scope": "international",
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    38,
+    30,
+    18
+   ],
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Flights to North America Economy: 1 standard carry-on item FREE (8 kg)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "totalKg": 12,
+   "scope": "international",
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    38,
+    30,
+    18
+   ],
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Premium: 2 standard carry-on items FREE (12 kg total; 8 kg max individual)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "totalKg": 20,
+   "scope": "international",
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    38,
+    30,
+    18
+   ],
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Business: 2 standard carry-on items FREE (20 kg total; 16 kg max individual)"
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "from": [
+    "IL"
+   ],
+   "to": [
+    "@EUROPE",
+    "AE"
+   ],
+   "title": "Lite 票種手提行李須交運",
+   "text": "（第三方資料）Economy Lite 旅客往返歐洲或阿聯時，8 公斤手提行李不能帶進客艙，須在櫃檯或登機門交運，個人物品仍可隨身。Matmid 菁英會員不受此限。",
+   "source": "https://aifly.one/guides/el-al-baggage-allowance/",
+   "quote": "Since May 2025, Economy Lite passengers flying to or from Europe or the UAE must check their cabin bag at the counter or gate rather than carry it on board."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "（第三方資料）不占位嬰兒可託運 1 件 23 公斤以內、三邊合計 158 公分以內的行李，沒有手提額度。嬰兒車可用到登機門再免費交運，抵達後於登機門領回。另據官網搜尋摘要，Lite 票種的嬰兒沒有行李額度。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "An infant for whom a seat was not purchased is entitled to 1 baggage piece weighing up to 23 kg and measuring up to 158 cm."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "（第三方資料）額度為 23 公斤的行李，重 23–32 公斤須付超重費，單件超過 32 公斤不收。起飛前 3 小時內，歐洲與中東 90 美元，遠東與非洲 140 美元，北美 130 美元。",
+   "fee": "90–140 美元，依航線；提早購買較便宜",
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "All checked bags must adhere to a max weight of 32 kg and max linear dimensions of 158 cm."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "（第三方資料）三邊合計 158–277 公分的行李須付超大件費，費用依航線與付款時間而定，北美航線最高。",
+   "fee": "歐洲與中東 65–100 美元；遠東與非洲 65–140 美元；北美 185–200 美元",
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Oversize baggage (158 to 277 cm) | $65 | $100"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "歐洲、中東、遠東與非洲加購",
+   "text": "（第三方資料）起飛 3 小時前加購的價格依航線浮動。起飛前 3 小時內，歐洲與中東每件 90 美元，遠東與非洲每件 140 美元。",
+   "except": [
+    "@US_CANADA"
+   ],
+   "fee": "起飛前 3 小時內每件 90 或 140 美元",
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Europe and the Middle East | Adding a piece of checked baggage | The fee varies | $90"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@US_CANADA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "北美航線加購",
+   "text": "（第三方資料）北美航線加購第 1 件 105 美元，第 2 件起每件 185 美元；起飛前 3 小時內分別為 130 與 200 美元。",
+   "fee": "第 1 件 105–130 美元；第 2 件起每件 185–200 美元",
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "North America | Adding 1 piece of checked baggage | $105 | $130"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Matmid 會員加額",
+   "text": "（第三方資料）Silver 以上會員通常可多託運 1 件，依航線與艙等而定。Gold、Platinum 與 Top Platinum 會員可帶 2 件手提，合計 12 公斤，單件不超過 8 公斤。",
+   "source": "https://upgradedpoints.com/travel/airlines/el-al-baggage-fees/",
+   "quote": "Silver, Gold, Platinum, and Top Platinum members are generally permitted 1 additional bag."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "（第三方資料）自行車、滑雪、高爾夫與潛水器材適用特殊行李規定，有另外的收費與包裝要求，須事先告知航空公司。",
+   "source": "https://aifly.one/guides/el-al-baggage-allowance/",
+   "quote": "El Al carries sporting equipment (bikes, skis, golf, diving gear) and musical instruments under a separate special-baggage policy"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "（第三方資料）小型樂器符合手提尺寸時可當手提行李。較大的樂器須另購座位或託運，請事先告知航空公司。",
+   "source": "https://aifly.one/guides/el-al-baggage-allowance/",
+   "quote": "a small instrument may travel as cabin baggage if it fits the size limit while larger ones need their own seat or checked handling"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "（官網搜尋摘要，電池表未標日期）100 Wh 以內的行動電源每人限 1 個，備用鋰電池與行動電源不可託運，須隨身並保護端子防止短路。101–160 Wh 另有限制，請先向航空公司確認。",
+   "source": "https://www.elal.com/media/d3shhvoe/batteries-en.pdf",
+   "quote": "搜尋摘要：one power bank per passenger; spare lithium batteries are prohibited in checked baggage"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運最多 5 件",
+   "text": "（官網搜尋摘要）每位旅客最多可託運 5 件行李，超出免費額度的件數須另外付費預購。",
+   "source": "https://www.elal.com/en/PassengersInfo/Baggage/Pages/Baggage-Regulations.aspx",
+   "quote": "搜尋摘要：Passengers may travel with a maximum of five pieces of checked baggage."
+  }
+ ],
+ "gaps": [
+  "官網 www.elal.com 對一般請求回傳驗證頁，以瀏覽器開啟則顯示 access denied，因此沒有直接讀到原文，只有搜尋摘要佐證經濟艙（歐洲、中東、美國）與美國線豪經、商務艙額度。",
+  "第三方說遠東與南非航線的 Flex 為 2 件，但沒有定義遠東。本檔以東北亞、東南亞與南非套用，印度是否適用未確認。",
+  "手提行李的北美規則有出入：Upgraded Points 列北美經濟艙一律 1 件 8 公斤，AiFly 則寫 Flex 一律 2 件 12 公斤。採較保守的前者。",
+  "嬰兒託運額度有出入：Upgraded Points 為 23 公斤，Opodo 為 10 公斤，採較新的前者；官網搜尋摘要另指出 Lite 票種的嬰兒沒有額度。",
+  "Opodo 與 BudgetAir 仍列有頭等艙 3 件 32 公斤，但兩份較新的整理都沒有頭等艙，因此未收入。Economy Lite 是否在所有航線販售未確認。",
+  "查不到運動器材與樂器費用、以色列國內線額度。官網電池表未標日期，101–160 Wh 行動電源的規定在搜尋摘要中語意不明。",
+  "WebSearch 額度用完前只查到上述官網摘要，手提行李與遠東航線未能以官網內容佐證。"
+ ]
+}

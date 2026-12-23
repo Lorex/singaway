@@ -1,0 +1,286 @@
+{
+ "iata": "DN",
+ "name": "Dan Air",
+ "nameEn": "Dan Air",
+ "country": "RO",
+ "website": "https://danair.ro",
+ "status": "suspended",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://danair.ro/en/tariff-rules",
+  "https://danair.ro/en/information-center/additional-special-services",
+  "https://danair.ro/en/terms-and-conditions",
+  "https://danair.ro/en/press-release",
+  "https://boardingpass.ro/compania-aeriana-dan-air-a-intrat-in-insolventa/",
+  "https://hotnews.ro/compania-dan-air-a-oprit-toate-zborurile-asteapta-decizia-privind-insolventa-2396685",
+  "https://en.wikipedia.org/wiki/Dan_Air_(Romania)"
+ ],
+ "notes": "目前停飛。HotNews 於 2026 年 11 月 6 日報導公司已停止所有航班，同日布加勒斯特法院裁定進入破產重整；維基百科引述 Aviation.Direct 也指 11 月起停止營運。公司當時聲明會續飛，但查無已復飛的消息。以下是官網仍刊登、適用 2024 年 10 月 27 日後出發的三種票價組合規則，復飛後可能調整。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "LIGHT",
+    "SMART",
+    "PREMIUM"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "LIGHT"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://danair.ro/en/information-center/additional-special-services",
+   "quote": "can be purchased in a fare bundle (Smart or Premium) or as a separate ancillary"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SMART"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://danair.ro/en/tariff-rules",
+   "quote": "One 23KG checked-in bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "PREMIUM"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "source": "https://danair.ro/en/tariff-rules",
+   "quote": "One 32 KG checked bag"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "LIGHT",
+    "SMART"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://danair.ro/en/information-center/additional-special-services",
+   "quote": "All fare bundles include a small cabin baggage (40cm x 30cm x 20cm) for all passengers"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "PREMIUM"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://danair.ro/en/information-center/additional-special-services",
+   "quote": "For the Premium fare passengers can carry one additional large cabin baggage item measuring 55cm x 40cm x 20cm."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "7 天至未滿 2 歲的嬰兒沒有手提行李額度，但可免費託運 1 件最重 23 公斤的行李，或改帶 1 台嬰兒車。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://danair.ro/en/information-center/additional-special-services",
+   "quote": "They have the right to transport, free of charge, one piece of checked in baggage of maximum 23 kg or a stroller."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購大型手提行李",
+   "text": "LIGHT 與 SMART 可加購 1 件大型手提行李，最重 10 公斤，尺寸 55×40×20 公分。每班數量有限，A320 收 144 件，A319 收 115 件。",
+   "fee": "30 EUR",
+   "source": "https://danair.ro/en/tariff-rules",
+   "quote": "Maxim 10 kg and 55cm x 40cm x 20cm/baggage"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購與超件託運行李",
+   "text": "超重或多帶託運行李，每人每航段每件收 30 歐元。2025 年 4 月 1 日起，在機場現場付款加購託運行李改收 50 歐元。每人最多可託運 4 件。",
+   "fee": "30 EUR／件／航段；機場付款 50 EUR",
+   "source": "https://danair.ro/en/tariff-rules",
+   "quote": "Starting April 1st 2025 the fee will be 50 EUR"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與重量不可合併",
+   "text": "託運行李分 23 與 32 公斤兩種，重量不能與其他旅客合併計算。超過所購重量，須在報到櫃檯付超額費用。",
+   "source": "https://danair.ro/en/information-center/additional-special-services",
+   "quote": "If a baggage exceeds the maximum weight or if you bring an extra piece of baggage, you will be charged the excess fee at the check-in desk",
+   "fee": "30 EUR／件／航段"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材須另外付費託運，每件上限 23 公斤、124×180×84 公分，每班最多收 4 件。潛水氣瓶必須完全排空。",
+   "fee": "45 EUR／件／航段",
+   "source": "https://danair.ro/en/information-center/additional-special-services",
+   "quote": "The sports equipment should comply with the following size and weight limitations: 124cm x 180cm x 84cm and 23 kg."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "自行車只能託運並須付費，每班最多收 4 台。前輪與踏板要拆下、把手轉到與車架同向，並將輪胎放氣，建議裝入紙箱。不收電動自行車。",
+   "fee": "50 EUR／件／航段",
+   "source": "https://danair.ro/en/information-center/additional-special-services",
+   "quote": "Bikes can be transported only in the hold of the aircraft after paying the associated fee"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "不超過 55×40×20 公分、10 公斤的樂器可代替手提行李帶上機。較大的樂器在 114×22×43 公分、75 公斤以內可加購座位；也可改用託運額度，但不超過 23 公斤。",
+   "source": "https://danair.ro/en/information-center/additional-special-services",
+   "quote": "it must not exceed the maximum dimensions of 55cm x 40cm x 20cm and weight of 10kg"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池裝置與智慧行李箱",
+   "text": "筆電、手機、平板、電子菸等含鋰電池的裝置，以及備用鋰電池，都要放在手提行李帶進客艙。智慧行李箱若未取出鋰電池，不得攜帶。",
+   "source": "https://danair.ro/en/terms-and-conditions",
+   "quote": "spare lithium batteries will be carried as cabin baggage in the passenger cabin"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "狩獵與運動槍枝",
+   "text": "只收狩獵與射擊運動用的槍枝與彈藥，須事先申請、付費託運，並在機場櫃檯申報。槍枝要拆解，與彈藥分開包裝，彈藥上限 5 公斤。",
+   "fee": "60 EUR／航段",
+   "source": "https://danair.ro/en/tariff-rules",
+   "quote": "1 container with a maximum of 2 firearms + 5 kg of ammunition"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只收貓狗。客艙含籠最重 8 公斤，籠子上限 25.5×40×40 公分，每班 5 隻。貨艙籠子上限 120×80×80 公分，含籠 32 公斤，付超重費可到 50 公斤，每班 3 隻。往返英國與敘利亞的航班不收寵物。",
+   "fee": "客艙 50 EUR、貨艙 80 EUR／航段；貨艙超重 30 EUR",
+   "source": "https://danair.ro/en/information-center/additional-special-services",
+   "quote": "For cabin transport the transport cage should not exceed 25,5 x40 x 40 cm and the total weight of 8 kg (animal + cage)."
+  }
+ ],
+ "gaps": [
+  "停飛狀況說法不一：媒體 2026-11-06 報導已停止所有航班，公司同日仍聲明會續飛，之後的實際飛航紀錄未能查證。",
+  "官網首頁仍寫每張票含 23 公斤託運與 10 公斤手提，與現行票價組合表（LIGHT 不含託運）矛盾，採票價規則頁。",
+  "現行票價組合未寫明小型手提行李的重量上限；只有 2024 年 10 月 26 日前的舊規則寫 10 公斤，故未填。",
+  "PREMIUM 所含大型手提行李的重量未單獨標示；加購同尺寸手提行李的上限為 10 公斤。",
+  "搜尋摘要顯示舊的 danair.ro/en/baggage 曾列商務艙 2 件 32 公斤，但該頁現已 404，現行票價規則也沒有商務艙，未收錄。",
+  "託運行李的一般尺寸上限只見於舊規則（100×80×30 公分），現行組合未載明。",
+  "官網查無行動電源的容量與數量上限。",
+  "超重費 30 歐元適用的重量級距，官網沒有說明。",
+  "槍枝費涵蓋的數量說法不一：票價規則頁寫 1 箱最多 2 把，行李說明頁寫 1 把。",
+  "現行規則沒有超大託運行李的收費，只有運動器材與寵物籠列出尺寸上限。"
+ ]
+}

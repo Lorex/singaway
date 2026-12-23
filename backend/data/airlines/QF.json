@@ -1,0 +1,916 @@
+{
+  "iata": "QF",
+  "name": "澳洲航空",
+  "nameEn": "Qantas Airways",
+  "country": "AU",
+  "website": "https://www.qantas.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.qantas.com/en-au/baggage/checked",
+    "https://www.qantas.com/en-au/baggage/carry-on",
+    "https://www.qantas.com/en-au/baggage/pre-purchase-additional",
+    "https://www.qantas.com/en-au/baggage/sporting-equipment",
+    "https://www.qantas.com/en-au/baggage/musical-equipment",
+    "https://www.qantas.com/en-au/baggage/dangerous-goods/spare-batteries-and-powerbanks",
+    "https://www.qantas.com/en-au/baggage/dangerous-goods/mobility-aids",
+    "https://www.qantas.com/en-us/baggage/allowances-and-fees",
+    "https://www.qantas.com/travelinsider/en/travel-tips/essentials/carry-on-luggage-rules",
+    "https://www.qantas.com/en-au/travel-information/flying-infants-children",
+    "https://www.qantas.com/en-us/travel-information/pets"
+  ],
+  "notes": "適用澳洲航空與 QantasLink 自營的 QF 航班，各票種額度相同，只看艙等與航線。美洲航線（含中美洲與加勒比海）計件，其他國際線計總重且不限件數，澳洲國內線計件。任何單件都不得超過 32 公斤。捷星執飛與其他共掛航班另依承運方規則。同一天由澳航國內線轉國際線（或反向），國內段適用國際額度。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "International (excluding North and South America) Economy 30kg. No single piece can exceed 32kg (70lb).",
+      "except": [
+        "NF",
+        "CX",
+        "CC"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "International (excluding North and South America) Premium Economy 40kg. No single piece can exceed 32kg (70lb).",
+      "except": [
+        "NF",
+        "CX",
+        "CC"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "International (excluding North and South America) Business 40kg. No single piece can exceed 32kg (70lb).",
+      "except": [
+        "NF",
+        "CX",
+        "CC"
+      ]
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 50,
+      "maxLinearCm": 158,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "International (excluding North and South America) First 50kg. No single piece can exceed 32kg (70lb).",
+      "except": [
+        "NF",
+        "CX",
+        "CC"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "International – North and South America: Economy 1 piece Up to 32kg (70lb) each"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "International – North and South America: Premium Economy 2 pieces Up to 32kg (70lb) each"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "International – North and South America: Business 2 pieces Up to 32kg (70lb) each"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 3,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "International – North and South America: First 3 pieces Up to 32kg (70lb) each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 140,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "Australian domestic: Economy 1 piece up to 23kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 140,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "Australian domestic: Premium Economy 2 pieces up to 23kg each"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 140,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "Australian domestic: Business 2 pieces up to 32kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "LDH"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 23,
+      "maxLinearCm": 140,
+      "notes": "第一件至多 14 公斤，第二件至多 9 公斤",
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "Lord Howe Island: 2 pieces, with a combined total weight of up to 23kg (50lb)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU",
+        "CX",
+        "CC"
+      ],
+      "to": [
+        "CX",
+        "CC"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "notes": "2026-10-01 起開立或變更的訂位適用；更早開立且未變更者為總重 30 公斤",
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "For bookings made or for existing bookings changed on or after 1 October 2026, a baggage allowance of one piece up to 23kg (50lb) per person"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU",
+        "CX",
+        "CC"
+      ],
+      "to": [
+        "CX",
+        "CC"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "notes": "2026-10-01 起開立或變更的訂位適用；更早開立且未變更者為總重 30 公斤",
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "For bookings made or for existing bookings changed on or after 1 October 2026, a baggage allowance of one piece up to 23kg (50lb) per person"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://www.qantas.com/en-au/baggage/carry-on",
+      "quote": "International Economy: 1 overhead bag and 1 personal item. Weight: 7kg (15lb) maximum"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "頭頂與座位下各一件，單件至多 10 公斤；座位下行李上限 48×34×23 公分",
+      "source": "https://www.qantas.com/en-au/baggage/carry-on",
+      "quote": "International First, Business and Premium Economy: 1 overhead bag, 1 underseat bag and 1 personal item. Weight: 14 kg (30lb) with a maximum of 10kg (22lb) per item"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "頭頂與座位下各一件，單件至多 10 公斤；座位下行李上限 48×34×23 公分",
+      "source": "https://www.qantas.com/en-au/baggage/carry-on",
+      "quote": "International First, Business and Premium Economy: 1 overhead bag, 1 underseat bag and 1 personal item. Weight: 14 kg (30lb) with a maximum of 10kg (22lb) per item"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "頭頂與座位下各一件，單件至多 10 公斤；座位下行李上限 48×34×23 公分",
+      "source": "https://www.qantas.com/en-au/baggage/carry-on",
+      "quote": "International First, Business and Premium Economy: 1 overhead bag, 1 underseat bag and 1 personal item. Weight: 14 kg (30lb) with a maximum of 10kg (22lb) per item"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "頭頂與座位下各一件，單件至多 10 公斤；Dash 8 航班只有 7 公斤",
+      "source": "https://www.qantas.com/en-au/baggage/carry-on",
+      "quote": "Domestic Economy and Business: 1 overhead bag, 1 underseat bag and 1 personal item. Weight: 14 kg (30lb) with a max of 10kg (22lb) per item."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "頭頂與座位下各一件，單件至多 10 公斤；Dash 8 航班只有 7 公斤",
+      "source": "https://www.qantas.com/travelinsider/en/travel-tips/essentials/carry-on-luggage-rules",
+      "quote": "passengers across all cabins ... are permitted to have one overhead bag, one underseat bag and one personal item. The combined total weight of all items must not exceed 14 kilograms"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "頭頂與座位下各一件，單件至多 10 公斤；Dash 8 航班只有 7 公斤",
+      "source": "https://www.qantas.com/en-au/baggage/carry-on",
+      "quote": "Domestic Economy and Business: 1 overhead bag, 1 underseat bag and 1 personal item. Weight: 14 kg (30lb) with a max of 10kg (22lb) per item."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "LDH"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        48,
+        34,
+        23
+      ],
+      "maxLinearCm": 105,
+      "personalPieces": 1,
+      "notes": "此航線由 Dash 8 執飛，小型登機箱放不進置物櫃，會在登機口收走",
+      "source": "https://www.qantas.com/en-us/baggage/allowances-and-fees",
+      "quote": "Dash 8 aircraft: total dimensions of each piece must not exceed 41in (105 cm), and total weight must not exceed 15lb (7kg)."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "*"
+      ],
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 0,
+      "source": "https://www.qantas.com/en-au/baggage/carry-on",
+      "quote": "All flights departing India: 1 overhead bag. Economy 7kg maximum. Additional personal items aren't permitted on these flights."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "*"
+      ],
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 0,
+      "source": "https://www.qantas.com/travelinsider/en/travel-tips/essentials/carry-on-luggage-rules",
+      "quote": "All flights departing India allow only one over head bag (7 kilos for economy; 10 kilos for business and above)."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "*"
+      ],
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 0,
+      "source": "https://www.qantas.com/en-au/baggage/carry-on",
+      "quote": "All flights departing India: 1 overhead bag. Business 10kg maximum. Additional personal items aren't permitted on these flights."
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "*"
+      ],
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 0,
+      "source": "https://www.qantas.com/travelinsider/en/travel-tips/essentials/carry-on-luggage-rules",
+      "quote": "All flights departing India allow only one over head bag (7 kilos for economy; 10 kilos for business and above)."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "嬰兒在美洲以外國際線可託運 10 公斤，另可免費託運折疊推車、可攜嬰兒床與汽車安全座椅等 3 件嬰兒用品。嬰兒沒有自己的手提額度，但同行大人可多帶一小袋尿布與食品。",
+      "scope": "international",
+      "kg": 10,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "International – rest of world: 10kg (22lb). Three infant items"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA"
+      ],
+      "title": "美洲線嬰兒託運額度",
+      "text": "往返南北美洲時，嬰兒可託運 1 件、至多 10 公斤且三邊合計不超過 115 公分，另可免費託運 3 件嬰兒用品。",
+      "scope": "international",
+      "pieces": 1,
+      "kg": 10,
+      "maxLinearCm": 115,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "1 piece up to 10kg (22lb), with total dimensions not exceeding 115cm (45in)"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "title": "國內線嬰兒只含嬰兒用品",
+      "text": "澳洲國內線嬰兒沒有一般託運額度，只能免費託運推車、嬰兒床與安全座椅等 3 件嬰兒用品。推車在 Dash 8 與 E190 上不可手提，必須託運。",
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "Australian domestic n/a Three infant items",
+      "scope": "domestic"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度",
+      "text": "2 至 11 歲兒童的手提與託運額度與成人相同，另可免費託運最多 2 件兒童用品，例如推車與安全座椅。",
+      "pieces": 2,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "Children (2-11 years) receive the same standard baggage allowance as an adult, plus up to two child items checked in free of charge."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限與重件費",
+      "text": "任何託運單件不得超過 32 公斤。澳洲國內線單件超過 23 公斤時，機場可能依艙等與會員額度收重件費；往返美洲的國際線單件 32 公斤以內不收重件費。",
+      "kg": 32,
+      "fee": "國內線每件 A$64",
+      "source": "https://www.qantas.com/en-au/baggage/pre-purchase-additional",
+      "quote": "no single item can exceed 32kgs (70lb) ... A$64 heavy charge for each piece weighing over 23kg (50lbs)."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸上限",
+      "text": "國際線每件三邊合計不得超過 158 公分，澳洲國內線不得超過 140 公分。",
+      "maxLinearCm": 158,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "Australian domestic - 140cm (55in). All international flights - 158cm (62in)."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線超重與超件費",
+      "text": "機場超額費：澳洲往返斐濟、新喀里多尼亞、紐西蘭、巴紐、薩摩亞、東加每公斤 A$21，澳洲往返亞洲 A$37，亞洲往返英國與歐洲 A$63，澳洲往返歐洲、南非與英國 A$84。前往美洲每件 A$315，自美洲出發 US$210。事先加購較便宜。",
+      "scope": "international",
+      "fee": "A$21–84／公斤；美洲線 A$315 或 US$210／件",
+      "source": "https://www.qantas.com/en-au/baggage/pre-purchase-additional",
+      "quote": "Between Australia and Asia Excess baggage fees: A$37 per kg"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "title": "國內線超件費",
+      "text": "超過免費件數時，機場每件收 A$161。可在起飛前 3 小時以前於 Manage booking 加購最多 5 件，價格較機場低。",
+      "source": "https://www.qantas.com/en-au/baggage/pre-purchase-additional",
+      "quote": "A$161 for each extra piece of baggage beyond your allowance.",
+      "scope": "domestic",
+      "fee": "A$161／件"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材計入託運額度，每樣算一件，至多 32 公斤。單車須裝箱，上限 140×30×80 公分。衝浪板與釣竿長度上限 277 公分，搭 Dash 8（Q200/300）時衝浪板袋上限 240 公分。高爾夫球袋不受三邊合計限制。",
+      "source": "https://www.qantas.com/en-au/baggage/sporting-equipment",
+      "quote": "Sporting equipment can be included as part of your checked baggage allowance ... Each item checked in is one piece."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "小型樂器可手提並計入手提額度，至多 7 公斤，三邊 85×34×23 公分以內，Dash 8 為 48×34×23 公分。吉他等較大樂器通常要託運，大提琴等可另購座位，但 Dash 8 與 E190 不適用。",
+      "maxLinearCm": 142,
+      "source": "https://www.qantas.com/en-au/baggage/musical-equipment",
+      "quote": "maximum weight of 7kg, total dimensions don't exceed: 142cm (85cm + 34cm + 23cm) on Boeing and Airbus aircraft"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源最多 2 個",
+      "text": "每人最多帶 2 個行動電源，每個不得超過 100Wh，只能手提並放在座位下或椅袋等伸手可及處，不可託運，機上全程禁止使用與充電。備用電池合計最多 18 顆，100 至 160Wh 者須事先核准且限 2 顆。",
+      "source": "https://www.qantas.com/en-au/baggage/dangerous-goods/spare-batteries-and-powerbanks",
+      "quote": "You can carry up to two power banks per person, each not exceeding 100Wh (approx 27,000 mAh)."
+    },
+    {
+      "category": "upcoming",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "2027 年起電池規定收緊",
+      "text": "2027 年 1 月 1 日起全面禁止攜帶超過 100Wh 的行動電源與充電裝置。電動輔具的鋰電池總容量（含備用電池）不得超過 300Wh，低於此值仍須事先申請。",
+      "effectiveFrom": "2027-01-01",
+      "source": "https://www.qantas.com/en-au/baggage/dangerous-goods/spare-batteries-and-powerbanks",
+      "quote": "From 1 January 2027, power banks and portable charging devices over 100Wh are prohibited."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "醫療與行動輔具免費託運",
+      "text": "本人使用的醫療設備可免費託運，不占額度。行動輔具最多 2 件免費；身障旅客搭往美國的航班則不限件數。",
+      "pieces": 2,
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "You can also check in up to two pieces of mobility equipment at no extra cost."
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "title": "Dash 8 手提限 7 公斤",
+      "text": "QantasLink Dash 8 航班手提只有 1 件加 1 件個人物品，至多 7 公斤，小型登機箱會在登機口收走，抵達後歸還。託運為 1 件 23 公斤，豪勳爵島則為 2 件合計 23 公斤，會員加額都不適用。",
+      "source": "https://www.qantas.com/en-au/baggage/carry-on",
+      "quote": "Domestic Qantas Link Dash 8 - Q400: 1 overhead bag and 1 personal item. Weight: 7kg (15lb) maximum",
+      "scope": "domestic"
+    },
+    {
+      "category": "route",
+      "from": [
+        "AU",
+        "CX",
+        "CC"
+      ],
+      "to": [
+        "CX",
+        "CC"
+      ],
+      "title": "聖誕島與可可斯群島",
+      "text": "每人含 1 件 23 公斤，另可在機場加購 1 件 23 公斤。2026 年 10 月 1 日前開立且未變更的訂位仍適用 30 公斤總重，連同加購至多 65 公斤。",
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "a baggage allowance of one piece up to 23kg (50lb) per person and one additional piece up to 23kg (50lb) per person applies"
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "捷星執飛航班",
+      "text": "由捷星執飛的航班不適用本表。QF 編號的捷星經濟艙，國內線含 1 件 23 公斤，國際線含 30 公斤；手提為 7 公斤，且不適用澳航會員加額。",
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "Jetstar Economy fares where the flight number starts with 'QF': 1 piece up to 23kg (50lb); 30kg (66lb) total"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "飛行常客加額",
+      "text": "美洲以外國際線，銀卡與 Qantas Club 會員較艙等額度多 12 公斤，金卡多 16 公斤，白金與 Platinum One 多 20 公斤。國內線與美洲線改為增加件數或每件重量，寰宇一家會員另有規定。",
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "Economy 30kg / 42kg / 46kg / 50kg"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "美加行程與聯程",
+      "text": "最終票面起點或終點在美國或加拿大時，全程依機票上第一家航空公司的行李規則。其他多段國際行程通常也依第一家承運航空公司的額度，請在 Manage Booking 逐段確認。",
+      "source": "https://www.qantas.com/en-au/baggage/checked",
+      "quote": "the first airline on your ticket determines which baggage rules apply across your entire journey"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "寵物須走貨運",
+      "text": "寵物須透過 Qantas Freight 另外訂位，搭客機貨艙運送，不算在旅客的行李額度內。建議先訂好寵物的航班，再訂自己的機票。服務犬經申請可進客艙。",
+      "source": "https://www.qantas.com/en-us/travel-information/pets",
+      "quote": "Book your pet's flight with Qantas Freight. Service dogs can be carried in the passenger cabin of the aircraft with you."
+    }
+  ],
+  "gaps": [
+    "諾福克島（NF）在官網費用頁被列為澳洲屬地島嶼，但託運頁沒有寫它適用國內或國際額度，因此託運規則排除該島，不顯示數字。",
+    "官網只寫 North and South America，沒有列國名；此處把中美洲與加勒比海也算入北美洲。",
+    "官網未說明國際經濟艙手提的 7 公斤是否含個人物品，僅標示 7 公斤上限。",
+    "美國站費用頁仍寫豪經以上手提每件 7 公斤、國內每件 7 公斤，與澳洲站手提頁的合計 14 公斤、單件至多 10 公斤不同，採澳洲站。",
+    "自印度出發的豪華經濟艙與頭等艙手提重量，官網表格沒有列；採澳航 Travel Insider 的「business and above 10 公斤」。國內豪華經濟艙手提亦取自同一篇。",
+    "聖誕島與可可斯群島託運頁沒有另列尺寸上限，加購件的機場費用也查不到，都留空。"
+  ]
+}

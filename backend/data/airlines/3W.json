@@ -1,0 +1,358 @@
+{
+  "iata": "3W",
+  "name": "馬拉威航空",
+  "nameEn": "Malawi Airlines",
+  "country": "MW",
+  "website": "https://www.malawian-airlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.malawian-airlines.com/aa/information/baggage-information/free-baggage-allowance",
+    "https://www.malawian-airlines.com/aa/information/baggage-information/carry-on-baggage",
+    "https://www.malawian-airlines.com/aa/information/baggage-information/passengers-to-from-america-and-canada",
+    "https://www.malawian-airlines.com/aa/information/baggage-information/special-baggage",
+    "https://www.malawian-airlines.com/aa/information/baggage-information/restricted-items",
+    "https://www.malawian-airlines.com/aa/information/special-needs/travelling-with-pets",
+    "https://www.malawian-airlines.com/aa/services/check-in/information",
+    "https://atta.travel/resource/malawi-airlines-adds-afternoon-lilongwe-johannesburg-service-from-24-august.html"
+  ],
+  "notes": "官網同時列出計件制與計重制兩種額度，適用國際線與馬拉威國內線，但沒有說明各航段採用哪一種，因此每個艙等以兩種額度的範圍呈現，實際額度以機票標示為準。資料中的 PIECE CONCEPT、WEIGHT CONCEPT 是官網的計算制度名稱，不是票種。商務艙名稱為 Cloud Nine（C-9）。航空公司保留因當日載重再調降額度的權利。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "PIECE CONCEPT",
+        "WEIGHT CONCEPT"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "PIECE CONCEPT",
+        "WEIGHT CONCEPT"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "PIECE CONCEPT"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/free-baggage-allowance",
+      "quote": "PIECE CONCEPT … Economy 2 @ 23Kgs each; Weight per piece 23kg (50Lb); Dimension (L+W+H) 158cm (62In)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "WEIGHT CONCEPT"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/free-baggage-allowance",
+      "quote": "WEIGHT CONCEPT … Economy 30Kgs each; Dimension (L+W+H) 158cm (62In)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "PIECE CONCEPT"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 3,
+      "kgEach": 23,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/free-baggage-allowance",
+      "quote": "PIECE CONCEPT … Business Class (C-9) 3 @ 23Kgs each; 23 Kgs (50Lb) max; 158cm (62In)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "WEIGHT CONCEPT"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 20,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/free-baggage-allowance",
+      "quote": "WEIGHT CONCEPT … Business Class (C-9) 2 @ 20Kgs each; 20Kgs (44Lb) max; 158cm (62In)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/carry-on-baggage",
+      "quote": "For economy class one (1) piece with a maximum weight of 7kgs is acceptable free of charge. … shall not exceed 115 cm … A handbag (Laptop bag), pocketbook or purse.",
+      "maxCm": [
+        55,
+        40,
+        20
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 8,
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/carry-on-baggage",
+      "quote": "For business class two (2) pieces each weighing 8 kg are acceptable free of charge."
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "改派 Q400 時額度降低",
+      "text": "若航班改派 Q-400 小型機（特別是約翰尼斯堡航線），每位旅客的免費託運額度降為 1 件、最多 30 公斤；也可能因當日載重再調降。",
+      "pieces": 1,
+      "kg": 30,
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/free-baggage-allowance",
+      "quote": "where there is equipment downgrade to a Q-400, particularly on our Johannesburg route, the free baggage allowance per passenger will be 01 piece of a maximum of 30kgs"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "不占位嬰兒可託運 10 公斤行李；計件制航段為 1 件，三邊合計不超過 115 公分。另可帶一台可完全折疊的嬰兒車，客艙有空間時可帶上機。",
+      "kg": 10,
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/free-baggage-allowance",
+      "quote": "Infants, paying 10% of the applicable fare and not occupying a seat are entitled to one checked bag (piece) weighing 10kgs … (115cms) plus one fully collapsible / pushchair"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "JNB",
+        "NBO"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "約翰尼斯堡與奈洛比航段超件費",
+      "text": "往返約翰尼斯堡、奈洛比與該公司其他航點的航段，每多一件收 75 美元；經濟艙每件上限 23 公斤，商務艙 32 公斤。其他航段費率不同，請洽航空公司。",
+      "fee": "每件 USD 75",
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "USD75.00 will apply for each additional piece (bag) weighing up to 23 kgs (50Lbs) Economy class and 32kgs (70Lbs) Business class on the sectors between all destinations to Jo’burg/Nairobi."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件超過 23 公斤",
+      "text": "件數在額度內，但單件超過 23 公斤、未滿 32 公斤時，每件另收超重費。官網沒有列出金額。",
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "when the number of pieces is within the free baggage allowance while the weight of the bags is over 23 kgs but less than 32 kgs (51 – 70Lbs), excess baggage charges will apply per each bag"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李費",
+      "text": "超大行李每件收 100 美元；體積特別大的行李須改以貨運寄送。",
+      "fee": "每件 USD 100",
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "OVERSIZED BAGGAGE - Charge USD100/per piece"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材免費條件",
+      "text": "旅客只託運 1 件行李時，運動器材可作為第 2 件免費託運，條件是重量不超過 32 公斤、三邊合計不超過 158 公分。國內線須事先與場站安排。滑雪、衝浪器材與自行車另有收費規定。",
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/special-baggage",
+      "quote": "Provided that the below three criteria's are fulfilled, any sporting equipment shall be transported for free on Malawi flights."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球具",
+      "text": "每位旅客可免費攜帶一套高爾夫球具，上限 15 公斤；超過 15 公斤的部分依超重行李費率收費。",
+      "kg": 15,
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "The policy is one golf free (max 15kgs) if accompanied by a passenger."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滑雪與衝浪裝備",
+      "text": "滑雪裝備與衝浪板即使在免費額度內也要收費：計重制航段每套 50 美元，計件制航段第一件收超件費的 50%。長度超過 2 公尺的衝浪板收全額超件費。",
+      "fee": "計重制每套 USD 50；計件制第一件為超件費的 50%",
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "Weight concept: USD50 per set of ski. Piece Concept: The charge for ski as an extra piece shall be 50% of the applicable excess baggage (piece) rate."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車與水上摩托車",
+      "text": "自行車即使在免費額度內，也依一般超額行李費率收費；水上摩托車不接受載運。",
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "Normal applicable excess baggage rates shall apply even if within the allowed baggage weight/pieces."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與助行器",
+      "text": "自備折疊輪椅或輔具可申請帶進客艙，依先到先服務安排；空間不足時改放貨艙，並安排在容易取出的位置。",
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/free-baggage-allowance",
+      "quote": "Passengers traveling with their own folding wheelchair or assistive device may request it to be carried in the passenger cabin where storage facilities are available."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李尺寸與件數",
+      "text": "報到說明頁寫明所有航線只能帶 1 件手提行李，上限 7 公斤、55 × 40 × 20 公分。商務艙在手提行李頁則列為 2 件各 8 公斤，兩頁說法不同，搭商務艙請先向航空公司確認。",
+      "source": "https://www.malawian-airlines.com/aa/services/check-in/information",
+      "quote": "one piece of hand baggage with a maximum weight of 7kgs and measuring not more than 20x40x55cms or 8x16x22inches into the cabin"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物不得進客艙",
+      "text": "所有定期航班都不接受寵物進入客艙，情緒支持動物也不例外；貓狗須裝籠放貨艙或以貨運寄送。經認證的服務犬須事先申請，由航空公司個案審核。",
+      "source": "https://www.malawian-airlines.com/aa/information/special-needs/travelling-with-pets",
+      "quote": "Malawi Airlines does not permit the carriage of pets or companion animals in the passenger cabin on any of its scheduled flights."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用鋰電池規定請先確認",
+      "text": "官網把備用鋰電池列為不可放手提行李的物品，並建議改放託運，與國際通用的「備用鋰電池不可託運」規定相反。攜帶備用電池或行動電源前，請先向馬拉威航空確認。",
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/restricted-items",
+      "quote": "Passengers are not allowed to carry the following items in their hand baggage … Spare Lithium Batteries"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不可手提的物品與液體限制",
+      "text": "刀具、剪刀等尖銳物品，以及球棒、高爾夫球桿、曲棍球桿等運動用品不可手提，須放託運行李。手提的液體每瓶上限 100 毫升，須裝入 1 公升以內的透明夾鏈袋。",
+      "source": "https://www.malawian-airlines.com/aa/information/baggage-information/restricted-items",
+      "quote": "Sporting equipment such as baseball/cricket bats, golf clubs, hockey sticks, billiard cues"
+    }
+  ],
+  "gaps": [
+    "官網沒有說明哪些航段採計件制、哪些採計重制。",
+    "計重制經濟艙的單件上限寫成「23kg (66Lb)」，公斤與磅數不符（66 磅約 30 公斤），因此不填單件上限。",
+    "手提規定矛盾：手提行李頁寫商務艙 2 件各 8 公斤，報到說明頁寫所有航線都只限 1 件 7 公斤；本檔採專門的手提行李頁。",
+    "運動器材規定矛盾：特殊行李頁寫三項條件都符合時任何運動器材都免費，超額行李頁寫滑雪、衝浪與自行車在額度內仍收費；兩者都已收錄。",
+    "限制物品頁把備用鋰電池列為不可手提並建議改託運，與國際航空安全規定相反，已加註提醒；官網沒有行動電源的 Wh 與數量規定。",
+    "官網沒有樂器規定；約翰尼斯堡、奈洛比以外航段的超件費與單件超重費金額未公布。"
+  ]
+}

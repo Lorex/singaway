@@ -1,0 +1,183 @@
+{
+ "iata": "LI",
+ "name": "利埃松航空",
+ "nameEn": "Air Liaison",
+ "country": "CA",
+ "website": "https://www.airliaison.ca",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airliaison.ca/politiques",
+  "https://www.airliaison.ca/cms-api/documents/file/Tarif_Service_Regulier_v6.pdf?prefix=documents",
+  "https://www.airliaison.ca/tarifs",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=Liaison",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=DU"
+ ],
+ "notes": "魁北克的區域航空，只飛加拿大國內線，主力為 19 人座 Beechcraft 1900。IATA 官方代碼查詢顯示 Air Liaison 為 LI，舊資料常見的 DU 目前登記給包機業者 Sky Jet M.G.，所以檔名用 LI；訂票資料若仍出現 DU，可能也是 Air Liaison。Énergie、Encore、Bravo 三種票的行李額度相同。2026-06-22 生效的運送條款把 40 磅定為每人行李總重（託運與手提合計），這裡以總重 18.1 公斤記錄。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "totalKg": 18.1,
+   "source": "https://www.airliaison.ca/cms-api/documents/file/Tarif_Service_Regulier_v6.pdf?prefix=documents",
+   "quote": "Tarif ÉNERGIE N/A 40 livres total par passager"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5.9,
+   "maxCm": [
+    38,
+    25,
+    23
+   ],
+   "source": "https://www.airliaison.ca/politiques",
+   "quote": "Chaque passager peut transporter un bagage de cabine d'un poids maximal de 13 lb (5,9 kg)."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超過 40 磅的費用",
+   "text": "託運與手提合計超過 40 磅（18.1 公斤）時，每多 1 磅收 4 加元，出發前在櫃檯付清。超額行李視機上空間與載重收運，可能改由後續航班運送。",
+   "fee": "每磅 4 加元",
+   "source": "https://www.airliaison.ca/politiques",
+   "quote": "Lorsque le poids dépasse 40 lb, des frais de 4 $ par livre supplémentaire s'appliquent."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 60 磅",
+   "text": "每件託運行李最重 60 磅（27.2 公斤），超過就不能當行李託運。",
+   "kg": 27.2,
+   "source": "https://www.airliaison.ca/politiques",
+   "quote": "Le poids maximal accepté est de 60 lb (27,2 kg) par unité."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李依機型調整",
+   "text": "手提尺寸上限 23×25×38 公分，含輪子與把手。實際限制依當天機型不同，出發前必須先聯絡航空公司確認。",
+   "source": "https://www.airliaison.ca/politiques",
+   "quote": "Ces dimensions varient selon le type d'appareil affecté au vol : la communication avec notre équipe avant le départ demeure obligatoire"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車、滑雪板與超大物品",
+   "text": "自行車、滑雪板等特殊或超大物品，出發前必須聯絡 Air Liaison，確認能否載運與載運方式。",
+   "source": "https://www.airliaison.ca/politiques",
+   "quote": "Pour le transport d'articles particuliers ou hors format, notamment les vélos, skis ou autres équipements, il est obligatoire de communiquer avec Air Liaison avant le départ"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "易損樂器帶進客艙",
+   "text": "不適合託運的易損樂器須事先告知並取得同意，才能帶進客艙，並按重量加收運費。",
+   "fee": "每磅 1.86 加元",
+   "source": "https://www.airliaison.ca/cms-api/documents/file/Tarif_Service_Regulier_v6.pdf?prefix=documents",
+   "quote": "Le passager paiera des frais additionnels de 1.86$CAN / LBS pour le transport de ces objets."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "輪椅、助行器、拐杖與小型醫療輔具列為優先行李，不受一般行李額度限制。輪椅放在貨艙，機型裝不下時會另外說明替代安排。",
+   "source": "https://www.airliaison.ca/cms-api/documents/file/Tarif_Service_Regulier_v6.pdf?prefix=documents",
+   "quote": "Le transporteur transporte les aides à la mobilité suivantes en tant que bagage prioritaire, de préférence dans la cabine"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貓狗同行",
+   "text": "只收滿 12 週且已斷奶的貓狗，須事先告知。客艙含籠限 5 公斤，貨艙含籠限 30 公斤。寵物算一件託運行李，若還有其他行李要另外付費。King Air 100 與 200 的貨艙不收超過 10 公斤的狗。",
+   "source": "https://www.airliaison.ca/politiques",
+   "quote": "L'animal compte comme un bagage de soute ; si le passager transporte d'autres bagages, des frais supplémentaires s'appliquent."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "獵槍與彈藥",
+   "text": "只收狩獵或運動用的槍枝與彈藥，限託運。槍枝須退出子彈、關上保險、妥善包裝並申報，必要文件也要出示。彈藥須放在專用攜行盒，最多 5 公斤。",
+   "source": "https://www.airliaison.ca/politiques",
+   "quote": "Les munitions doivent être transportées dans un étui de transport individuel, dans une limite de 5 kg."
+  }
+ ],
+ "gaps": [
+  "政策頁寫每件託運行李標準 40 磅，運送條款寫每人總重 40 磅。採較正式且較嚴格的運送條款。",
+  "超重費：政策頁為每磅 4 加元，運送條款為每磅 3.74 加元加稅。",
+  "寵物限制：運送條款寫客艙與貨艙都是含籠 10 公斤、三邊合計 45 公分，與政策頁不同，採政策頁。寵物費用未公布。",
+  "官網沒有嬰兒行李與嬰兒車、行動電源與鋰電池、託運尺寸上限的規則。",
+  "IATA 查詢結果為 LI（DU 登記給 Sky Jet M.G.），但官網沒有顯示航班編號，未能確認訂票系統實際使用哪個代碼。"
+ ]
+}

@@ -1,0 +1,466 @@
+{
+ "iata": "3U",
+ "name": "四川航空",
+ "nameEn": "Sichuan Airlines",
+ "country": "CN",
+ "website": "https://www.sichuanair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+  "https://www.sichuanair.com/affiche/702.html",
+  "https://www.sichuanair.com/baggage-service/carry-on-baggage.html",
+  "https://www.sichuanair.com/affiche/716.html",
+  "https://www.sichuanair.com/3utcms/baggage-restrictions/",
+  "https://www.sichuanair.com/3utcms/webfile/excel/EXCESSBAGGAGECHARGE_1118.xlsx",
+  "https://www.sichuanair.com/3utcms/webfile/pdf/Membership_Manual.pdf",
+  "https://www.sichuanair.com/affiche/810.html",
+  "https://global.sichuanair.com/information/boulbkci/wyjz8c0b",
+  "https://www.sichuanair.com/3utcms/webfile/pdf/YWYZ20261215.pdf"
+ ],
+ "notes": "適用川航實際承運的航班，共享航班依實際承運方規定。國際及地區航線採 2024 年 4 月 2 日起的標準，2026 年 12 月查詢時中英文官網仍為此版。額度不分航線，經濟艙分增值與標準兩種，英文官網稱為 Premium Economy 與 Economy。客票顯示與公布標準不同時，以客票為準。國內線依重量計算。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium Economy",
+    "Economy"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium Economy",
+    "增值经济舱",
+    "增值經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+   "quote": "增值经济舱 成人、儿童、占座婴儿 2件，23KG/件，每件三边之和≤158CM"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+   "quote": "标准经济舱 成人、儿童、占座婴儿 1件，23KG/件，每件三边之和≤158CM"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "即中文官網的增值經濟艙，英文官網列為 Premium Economy。",
+   "source": "https://global.sichuanair.com/information/boulbkci/wyjz8c0b",
+   "quote": "Premium Economy: Adult, Children, Infant occupying a seat: 2 Pieces, 23KG Per Piece, Dimension (Length+Width+Height)≤158CM"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+   "quote": "公务舱 所有舱位 成人、儿童、占座婴儿 2件，32KG/件，每件三边之和≤158CM"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+   "quote": "持成人或儿童票的公务舱旅客为30公斤，经济舱旅客为20公斤"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+   "quote": "持成人或儿童票的公务舱旅客为30公斤，经济舱旅客为20公斤"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.sichuanair.com/baggage-service/carry-on-baggage.html",
+   "quote": "经济舱旅客：国内及国际/地区航班每人只能携带一件手提行李；不超过20×40×55厘米，8公斤"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.sichuanair.com/baggage-service/carry-on-baggage.html",
+   "quote": "经济舱旅客：国内及国际/地区航班每人只能携带一件手提行李；不超过20×40×55厘米，8公斤",
+   "notes": "增值經濟艙屬於經濟艙，適用經濟艙手提額度。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.sichuanair.com/baggage-service/carry-on-baggage.html",
+   "quote": "公务舱旅客：国内及国际/地区航班每人可以携带两件手提行李；不超过20×40×55厘米，8公斤"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒託運",
+   "text": "不占位嬰兒可免費託運 1 件 10 公斤以內、三邊合計 115 公分以內的行李，另可免費託運 1 輛全折疊嬰兒車。占位嬰兒與成人額度相同。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+   "quote": "不占座婴儿 1件，10KG/件，每件三边之和≤115CM"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線嬰兒車",
+   "text": "持嬰兒票沒有免費託運額度。折疊後 55×40×20 公分以內的嬰兒車、搖籃可帶入客艙，超過者免費託運。",
+   "scope": "domestic",
+   "source": "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+   "quote": "持婴儿票的旅客无免费行李额…超过上述尺寸的婴儿车、婴儿摇篮及婴儿限制装置可免费作为托运行李运输"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線單件重量與超重費",
+   "text": "英國與大英國協國家（如加拿大、澳洲）、杜拜、赫爾辛基航線單件上限 32 公斤，其他航線上限 45 公斤。經濟艙超過 23 公斤、商務艙超過 32 公斤另收超重費。台灣出發經濟艙收新台幣 4800 元（32 公斤內）或 14400 元（45 公斤內）。",
+   "scope": "international",
+   "kg": 45,
+   "fee": "中國出發經濟艙 23–32／32–45 公斤：港澳台與亞洲多數 500／1000 元；日本、北美、歐洲、大洋洲 1000／2000 元；南美 1300／2600 元（人民幣）",
+   "source": "https://www.sichuanair.com/3utcms/webfile/excel/EXCESSBAGGAGECHARGE_1118.xlsx",
+   "quote": "自/至英国或英联邦国家、迪拜、赫尔辛基航线，单件托运行李的最大重量不得超过32千克（70磅）"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超大行李",
+   "text": "一般尺寸為三邊合計 158 公分以內，159 至 300 公分須付超大費，超過 300 公分須改走貨運。台灣出發每件收新台幣 4800 元。",
+   "scope": "international",
+   "maxLinearCm": 300,
+   "fee": "中國出發：亞洲多數航線 500 元；日本、西亞、歐洲、北美、大洋洲、非洲 1000 元；南美 1300 元（人民幣／件）",
+   "source": "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+   "quote": "一般托运行李的尺寸标准为三边之和不超过158厘米，最大可到300厘米"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超件費",
+   "text": "超過免費件數時按件收費，超件、超重與超大累加計算。境外出發收當地幣別，台灣出發第一件新台幣 4800 元，第二件起每件 9600 元。",
+   "scope": "international",
+   "fee": "中國出發第 1／2 件起：港澳台與亞洲多數航線 500／1000 元；日本、北美、歐洲、大洋洲 1000／2000 元；南美 1300／2600 元",
+   "source": "https://www.sichuanair.com/3utcms/webfile/excel/EXCESSBAGGAGECHARGE_1118.xlsx",
+   "quote": "港澳台地区、东北亚（不含日本）、东南亚… 第一件 CNY500/件 第二件及更多 CNY1000/件"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線超重費",
+   "text": "國內線不分艙等，超出免費額度的部分每公斤收當日直達航班成人經濟艙普通票價的 1.5%。單件上限 50 公斤、100×60×40 公分。",
+   "scope": "domestic",
+   "kg": 50,
+   "source": "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+   "quote": "每公斤按逾重行李票填开当日所适用的单程直达航班成人经济舱普通票价的1.5％计算"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線高爾夫、滑雪與自行車",
+   "text": "高爾夫、滑雪、滑水、釣具、保齡球或自行車，一套可抵 1 件免費行李。超出的第一套，高爾夫收超件費 50%，滑雪與滑水收 33%，其餘照一般超件費。自行車限非電動單人車。",
+   "scope": "international",
+   "pieces": 1,
+   "source": "https://www.sichuanair.com/3utcms/webfile/excel/EXCESSBAGGAGECHARGE_1118.xlsx",
+   "quote": "一套高尔夫球具可替代免费托运限额内的一件行李；超出免费限额的第一套按照逾重行李费的50%收取"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線衝浪板",
+   "text": "衝浪板與風帆板不能抵免費行李，整體尺寸須小於 277 公分。第一件收超件費 50%，第二件起照一般標準。",
+   "scope": "international",
+   "source": "https://www.sichuanair.com/3utcms/webfile/excel/EXCESSBAGGAGECHARGE_1118.xlsx",
+   "quote": "冲浪板、风帆冲浪板 不可作为免费行李额托运；第一件冲浪板设备按50%标准收取费用"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線運動器材",
+   "text": "高爾夫、自行車、滑雪與潛水用具等可用剩餘免費額度，超出部分按重量級距收費。衝浪板、獨木舟、滑翔傘與撐竿等不計入免費額度。單件上限 50 公斤、三邊合計 260 公分。",
+   "scope": "domestic",
+   "kg": 50,
+   "maxLinearCm": 260,
+   "fee": "每件人民幣 68 元（3 公斤內）、168（8 內）、298（15 內）、498（23 內）、698（32 內）、998（50 內）",
+   "source": "https://www.sichuanair.com/3utcms/baggage-restrictions/",
+   "quote": "国内航线单件特殊行李重量不得超过50kg，三边和不超过260cm"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器託運須事先申請並妥善包裝，鋼琴、豎琴、定音鼓等超過一般尺寸或重量者不收。可買占位行李票帶入客艙，每座上限 75 公斤、140×60×40 公分。",
+   "source": "https://www.sichuanair.com/3utcms/baggage-restrictions/",
+   "quote": "乐器（含包装）作为占座行李时，三边分别不得超过40X60X140厘米"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源只能隨身帶，每人最多 2 個。100Wh 內免申請，100 至 160Wh 須經川航同意，超過 160Wh 禁止。機上不得使用或充電，也不可放頭頂行李架。中國境內航班須有清楚 3C 標誌。",
+   "source": "https://www.sichuanair.com/3utcms/baggage-restrictions/",
+   "quote": "每人最多携带2个充电宝…充电宝及其他备用电池不得放置在头顶行李架内"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "依賴輔具的旅客可在免費行李額外，免費攜帶一輛折疊輪椅、柺杖、背帶或其他義肢輔具，放在客艙或貨艙。協助犬憑證明可免費同行。",
+   "source": "https://www.sichuanair.com/baggage-service/carry-on-baggage.html",
+   "quote": "一辆可折叠的轮椅和/或一双拐杖和/或一副背带或旅客用的其他肢体修复用具"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "金熊貓會員加額",
+   "text": "川航自營國際與地區線，終身白金、白金與金卡會員加 1 件。國內線終身白金與白金加 25 公斤，金卡加 15 公斤，銀卡加 5 公斤。",
+   "source": "https://www.sichuanair.com/3utcms/webfile/pdf/Membership_Manual.pdf",
+   "quote": "Lifetime Platinum and Platinum Card members receive an extra 25 kg, Gold Card members receive an extra 15 kg, and Silver Card members receive an extra 5 kg"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯程與同行合併計算",
+   "text": "國際行程中的中國境內航段適用國際線額度，國內額度較高時各段照各自標準。國際接國際的聯程票取各段最高額度，但只有區域段是商務艙時各段分開計算。同班機同行旅客一起辦理託運，額度可合併計算。",
+   "source": "https://www.sichuanair.com/baggage-service/checked-baggage.html",
+   "quote": "构成国际或地区运输的中国境内航段，每位旅客的免费行李额按适用的国际或地区航线免费行李额计算"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運與進客艙",
+   "text": "每人最多帶 2 隻，含籠上限 32 公斤、90×60×66 公分，須滿 6 個月，不計入免費額度。國際線一般按超件費兩倍計。國內直達航班經濟艙另有寵物進客艙產品，每班最多 2 隻，須用 App 預約。",
+   "fee": "成都出發洲際線每隻人民幣 4000 元（23 公斤內）、6500 元（32 公斤內）",
+   "source": "https://www.sichuanair.com/3utcms/baggage-restrictions/",
+   "quote": "国际/地区航班：川航承运旅客携带的活体动物，按普通超限行李费规定收费的两倍收取"
+  }
+ ],
+ "gaps": [
+  "中文官網把增值與標準都歸在經濟艙，英文官網則把增值經濟艙列為 Premium Economy 艙等；兩種寫法額度相同，因此兩個艙等都列。查不到增值經濟艙是否有獨立座椅。",
+  "部分舊版官網頁與舊版國內運輸條件仍寫國內商務艙 40 公斤、國際商務艙 3 件 23 公斤；現行託運行李頁為 30 公斤與 2 件 32 公斤，採現行頁。",
+  "託運與手提規則已用 2026 年 12 月 15 日版旅客行李運輸總條件（英文）核對，國內 30／20 公斤、手提 8 公斤與單件上限都一致。",
+  "國際線樂器託運收費、個人物品的具體尺寸，官網未公布。",
+  "超件收費表的檔名日期為 11 月 18 日，內文沒有生效日，並註明以現場執行標準為準。中國出發的亞洲收費列排除桃園機場、緬甸與寮國，這三處的費用未公布。",
+  "舊資料把國際線額度限定在 13 個目的地；官網表格適用全部國際及地區航線，已放寬，並補上國內線。"
+ ]
+}

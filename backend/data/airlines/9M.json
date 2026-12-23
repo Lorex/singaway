@@ -1,0 +1,304 @@
+{
+ "iata": "9M",
+ "name": "中央山脈航空",
+ "nameEn": "Central Mountain Air",
+ "country": "CA",
+ "website": "https://www.flycma.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flycma.com/terms-conditions",
+  "https://www.flycma.com/s/Domestic-Scheduled-Tariff-Manual-R05.pdf",
+  "https://www.flycma.com/tariffs"
+ ],
+ "notes": "加拿大區域航空，航線在卑詩省、亞伯達省與魁北克省，全為經濟艙國內線。公開票種有 6 種，只有 Econ 不含免費託運。規則取自官網條款頁與 2026 年 11 月 28 日生效的國內線運價規章第 5 次修訂。費用為含 GST 的加幣價格，官網以範圍標示，預付指起飛 24 小時前付清。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Econ",
+    "Flex",
+    "Flex+",
+    "Essential",
+    "Comfort",
+    "Privilege"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Econ"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.flycma.com/s/Domestic-Scheduled-Tariff-Manual-R05.pdf",
+   "quote": "Econ 1st bag: From $37-$40 2nd bag: From $58-$64"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Essential",
+    "Comfort"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycma.com/s/Domestic-Scheduled-Tariff-Manual-R05.pdf",
+   "quote": "Flex 1st bag: Free 2nd bag: From $58-$64; Essential 1st bag: Free 2nd bag: From $63-$70; Comfort 1st bag: Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex+",
+    "Privilege"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycma.com/s/Domestic-Scheduled-Tariff-Manual-R05.pdf",
+   "quote": "Flex+ 1st bag: Free 2nd bag: Free; Privilege 1st bag: Free 2nd bag: Free"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 10,
+   "personalCm": [
+    43,
+    33,
+    15
+   ],
+   "source": "https://www.flycma.com/s/Domestic-Scheduled-Tariff-Manual-R05.pdf",
+   "quote": "One (1) Standard Article One (1) Personal Article Standard: 10 kg Personal: 10 kg Standard: 23 cm x 40 cm x 55 cm (9 in x 15.5 in x 21.5 in)"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李加購與超件費",
+   "text": "Econ 第 1 件須付費；Econ、Flex、Essential、Comfort 第 2 件須付費；第 3 件所有票種都要付費。每人最多託運 3 件，報到時付款較貴。超件行李視艙位空間收運。",
+   "fee": "預付：第 1 件 CAD 37–40、第 2 件 58–70、第 3 件 105–127；報到：47–52、68–82、116–139",
+   "source": "https://www.flycma.com/terms-conditions",
+   "quote": "1st bag: From $37-$40 2nd bag: From $58-$64 3rd/Overweight/Oversize: From $105-$116"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李與單件上限",
+   "text": "單件超過 50 磅（23 公斤）須付超重費，超過 70 磅（約 32 公斤）不收，須分裝到其他行李。",
+   "kg": 32,
+   "fee": "預付 CAD 105–127；報到時 CAD 116–139",
+   "source": "https://www.flycma.com/s/Domestic-Scheduled-Tariff-Manual-R05.pdf",
+   "quote": "A single excess baggage item exceeding the weight limit of 70 pounds (31.75 kilograms) … will not be accepted"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊總和超過 158 公分須付超大費，超過 254 公分不收。自行車箱、衝浪板與立槳板可例外收運。",
+   "maxLinearCm": 254,
+   "fee": "預付 CAD 105–127；報到時 CAD 116–139",
+   "source": "https://www.flycma.com/s/Domestic-Scheduled-Tariff-Manual-R05.pdf",
+   "quote": "having dimensions greater than 100 inches (254 centimetres) will not be accepted for transportation"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒隨行用品",
+   "text": "與不占位嬰兒同行的成人，可免費託運 1 個汽車座椅與 1 台嬰兒車，並可多帶 1 件標準手提行李放嬰兒用品。嬰兒若購買座位，適用一般行李額度。",
+   "source": "https://www.flycma.com/terms-conditions",
+   "quote": "they may check a child restraint device (car seat) and stroller with no additional charges"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪板、高爾夫與冰球裝備",
+   "text": "運動器材計入託運額度。高爾夫球具與滑雪板免收超大費，但要付超件與超重費；滑雪板加雪靴算 1 件。冰球袋加兩支球桿算 1 件，尺寸超過上限時要付超大費。",
+   "source": "https://www.flycma.com/terms-conditions",
+   "quote": "Separate skis and boots will count as one checked item. The oversized bag fee will be waived."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "自行車另外收費，視艙位空間收運。須將車把轉橫、拆下踏板、輪胎部分放氣，並簽署免責文件。",
+   "fee": "每程 CAD 79–95",
+   "source": "https://www.flycma.com/terms-conditions",
+   "quote": "There is a charge of $79-$$95 per direction for the carriage of bicycles on Central Mountain Air."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "符合手提尺寸的小型樂器可計入手提額度。託運樂器計入託運額度，連箱三邊總和最多 218 公分、最重 70 磅（約 32 公斤），超過 158 公分或 23 公斤須付超額費。",
+   "maxLinearCm": 218,
+   "source": "https://www.flycma.com/s/Domestic-Scheduled-Tariff-Manual-R05.pdf",
+   "quote": "Excess baggage rates will apply to any musical instrument with weight over 50 pounds (23 kilograms) and/or having linear dimensions over 62 inches (158 centimetres).",
+   "kg": 32
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池與行動電源",
+   "text": "備用鋰電池與行動電源只能手提，且須個別防短路。未達 100 瓦時可攜帶；100 至 160 瓦時的備用電池每人最多 2 顆，須經機場人員同意。",
+   "source": "https://www.flycma.com/terms-conditions",
+   "quote": "A maximum of two (2) individually protected spare lithium ion batteries with a rating of 100 Wh but not exceeding 160 Wh may be carried per passenger"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不收電動代步工具",
+   "text": "電動平衡車、電動滑板、電動自行車、電動滑板車與電動行李箱，手提與託運都不收。",
+   "source": "https://www.flycma.com/terms-conditions",
+   "quote": "Small lithium battery-powered vehicles are not accepted in either checked baggage or carry-on baggage"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具免費託運",
+   "text": "行動輔具與其他身心障礙輔具免費託運，不占行李額度。電動輪椅與代步車尺寸受機型限制，須事先聯絡客服並告知重量與尺寸。",
+   "source": "https://www.flycma.com/s/Domestic-Scheduled-Tariff-Manual-R05.pdf",
+   "quote": "The carrier will accept for carriage, free of charge, in addition to the regular baggage allowance, and as priority baggage, mobility aids and any other assistive devices"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙寵物計入手提額度，託運寵物另計、不占託運額度。須事先登記，且不能線上報到。每年 12 月 15 日至 1 月 6 日停收託運寵物籠。",
+   "fee": "客艙每程 CAD 52.50；託運每程 CAD 105",
+   "source": "https://www.flycma.com/s/Domestic-Scheduled-Tariff-Manual-R05.pdf",
+   "quote": "The charge for transportation of a pet in the cabin (except for service dogs) and container/kennel is $52.50"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機型載運限制",
+   "text": "部分航線航程長、飛機載運量有限，機場人員可能請旅客指定一件優先行李。建議把必需品集中放在同一件。",
+   "source": "https://www.flycma.com/terms-conditions",
+   "quote": "you may be asked by the airport agent to prioritize one bag"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "與加拿大航空、西捷航空聯程",
+   "text": "同一張票聯程時，行李規定與費用依每個方向的首段承運航空公司。首段由本公司承運，全程適用本公司規定；首段為加拿大航空或西捷航空，全程適用該公司規定。",
+   "source": "https://www.flycma.com/terms-conditions",
+   "quote": "If the first flight on the ticket is operated by CMA and connects to Air Canada or WestJet, CMA’s policies, allowances and fees apply to all flights."
+  }
+ ],
+ "gaps": [
+  "個人物品厚度官網寫 6 公分，但同處英制為 6 吋，應為筆誤，資料採 6 吋換算的 15 公分。",
+  "寵物費用不一致：運價規章為客艙 CAD 52.50、託運 CAD 105；條款頁為 CAD 55–66、CAD 110–133。採較正式的運價規章。",
+  "官網未說明 Econ／Flex／Flex+ 與 Essential／Comfort／Privilege 兩組票種各在哪些航線販售。",
+  "樂器託運上限不一致：條款頁寫超過 292 公分須洽貨運部門，運價規章為 218 公分，採較正式的運價規章。",
+  "電動輪椅上限不一致：條款頁為 45 公斤、107×61×122 公分，且不收鋰電池；運價規章為 63.5 公斤、寬 129 公分、高 132 公分。文字因此只提醒先聯絡客服。",
+  "運價規章另有預付帳戶票種 MyPocket ECON 與 MyPocket FLEX，寫明託運費不同，但未列出額度，因此未收錄。"
+ ]
+}

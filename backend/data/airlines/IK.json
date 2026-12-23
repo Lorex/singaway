@@ -1,0 +1,128 @@
+{
+  "iata": "IK",
+  "name": "吉里巴斯航空",
+  "nameEn": "Air Kiribati",
+  "country": "KI",
+  "website": "https://airkiribati.com.ki",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://airkiribati.com.ki/faqs/",
+    "https://airkiribati.com.ki/conditions-of-carriage/",
+    "https://airkiribati.com.ki/cargo/",
+    "https://airkiribati.com.ki/deals-christmas-new-year-special/",
+    "https://airkiribati.com.ki/our-fleet/",
+    "https://airkiribati.com.ki/payments-and-fees/"
+  ],
+  "notes": "適用吉里巴斯航空自營國內線的成人旅客，官網只公布單一額度，沒有艙等或票種之分。官網沒有自營國際線的行李規則。塔拉瓦—聖誕島的 ON123、ON124 班次由諾魯航空代為營運，行李規則見代碼 ON。官網機隊頁只列 19 人座雙水獺機。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KI"
+      ],
+      "to": [
+        "KI"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "source": "https://airkiribati.com.ki/faqs/",
+      "quote": "On our domestic flights the baggage allowance per Adult is one piece of 15KG."
+    }
+  ],
+  "carry": [],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "KI"
+      ],
+      "to": [
+        "KI"
+      ],
+      "title": "加帶行李",
+      "text": "超出額度的行李無法事先購買，只能在報到櫃檯詢問，視當班空間決定是否接受。",
+      "scope": "domestic",
+      "source": "https://airkiribati.com.ki/faqs/",
+      "quote": "Extra luggage might be available, but it is not possible to purchase previously. Only at check in."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "KI"
+      ],
+      "to": [
+        "KI"
+      ],
+      "title": "超大行李費",
+      "text": "尺寸超過 23×24 英寸（約 58×61 公分）的物品視為超大件，依品項收費。",
+      "scope": "domestic",
+      "fee": "官網以 $ 標示、未註明幣別：大型行李箱或箱子 $50、大型保冷箱 $70、大型電視 $50、單人床墊 $30、雙人床墊 $50",
+      "source": "https://airkiribati.com.ki/cargo/",
+      "quote": "Anything that is bigger than Green Bag with sizes 23 by 24 inches all categorized as Oversized and rate applies accordingly"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "KI"
+      ],
+      "to": [
+        "KI"
+      ],
+      "title": "自行車",
+      "text": "託運自行車要付超大件費，兒童車與成人車費率不同。",
+      "scope": "domestic",
+      "fee": "兒童車 $20、成人車 $50（官網未註明幣別）",
+      "source": "https://airkiribati.com.ki/cargo/",
+      "quote": "Batika n Ataei (kid bike) $20; Batika n Ikawai (adult bike) $50"
+    },
+    {
+      "category": "other",
+      "from": [
+        "KI"
+      ],
+      "to": [
+        "KI"
+      ],
+      "title": "不可合併計算行李",
+      "text": "國內線不接受多位旅客合併計算行李額度。",
+      "scope": "domestic",
+      "source": "https://airkiribati.com.ki/conditions-of-carriage/",
+      "quote": "Pool baggage is not permitted."
+    },
+    {
+      "category": "route",
+      "from": [
+        "TRW"
+      ],
+      "to": [
+        "CXI"
+      ],
+      "title": "塔拉瓦—聖誕島",
+      "text": "塔拉瓦與聖誕島之間的 ON123、ON124 班次由諾魯航空代為營運。節慶促銷票（適用至 2027 年 2 月 4 日的航班）含 1 件 7 公斤手提與 23 公斤託運，嬰兒有 10 公斤額度；其他票種請向諾魯航空確認。",
+      "scope": "domestic",
+      "source": "https://airkiribati.com.ki/deals-christmas-new-year-special/",
+      "quote": "The offer applies to flights ON123 and ON124, operated by Nauru Airlines in partnership with Air Kiribati."
+    }
+  ],
+  "gaps": [
+    "官網沒有手提行李的件數、重量或尺寸規定。",
+    "官網沒有嬰兒與兒童額度（自營國內線）、單件重量上限、超重費率、樂器或行動電源的規定。",
+    "超大行李費只標示 $，沒有註明幣別；官網付款頁說明線上訂位一律以澳幣計價。",
+    "超大行李費列在貨運頁的附加費用表，沒有進一步說明適用條件。",
+    "貨運頁說機隊有雙水獺與 Dash 8，機隊頁只列雙水獺。",
+    "塔拉瓦—聖誕島只查到促銷票額度，一般票種的額度查不到。"
+  ]
+}

@@ -1,0 +1,262 @@
+{
+ "iata": "GR",
+ "name": "Aurigny",
+ "nameEn": "Aurigny",
+ "country": "GG",
+ "website": "https://www.aurigny.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aurigny.com/faqs",
+  "https://www.aurigny.com/information/charges-and-fees",
+  "https://guernseypress.com/news/2025/07/02/aurigny-increases-its-cabin-baggage-allowance",
+  "https://travelclosely.com/aurigny-baggage-allowance/",
+  "https://aifly.one/guides/aurigny-baggage-allowance/",
+  "https://www.alternativeairlines.com/aurigny",
+  "https://www.holidayextras.com/flights/aurigny.html",
+  "https://en.wikipedia.org/wiki/Aurigny"
+ ],
+ "notes": "官網 aurigny.com 封鎖直接讀取，標示官網網址的規則取自搜尋引擎對官網常見問題與收費頁的摘錄，其餘為第三方資料並已逐條標明，出發前請以官網為準。只有經濟艙。往返奧爾德尼（ACI）的託運額度各票種是否相同無法確認，未填入一般額度，見特殊規則。往返迪納爾（DNR）目前不在航線之列，也未填。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "LITE",
+    "SMART",
+    "FLEXI"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "LITE",
+    "LIGHT"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "ACI",
+    "DNR"
+   ],
+   "pieces": 0,
+   "source": "https://aifly.one/guides/aurigny-baggage-allowance/",
+   "quote": "The LITE fare is hand-baggage only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SMART"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "ACI",
+    "DNR"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.aurigny.com/faqs",
+   "quote": "The SMART fare includes a hold baggage allowance of one item up to 23kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "FLEXI"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "ACI",
+    "DNR"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.aurigny.com/faqs",
+   "quote": "The FLEXI fare includes a hold baggage allowance of two pieces up to 23kg each."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "ACI",
+    "DNR"
+   ],
+   "pieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    35,
+    25,
+    20
+   ],
+   "source": "https://www.aurigny.com/faqs",
+   "quote": "1 x cabin bag with the max dimensions of 55 x 40 x 23cm to fit in the overhead locker and 1 x small handbag or laptop bag to fit underneath the seat in front."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ACI"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 6,
+   "personalCm": [
+    35,
+    25,
+    20
+   ],
+   "source": "https://www.aurigny.com/faqs",
+   "quote": "the hand baggage allowance is one piece with max dimensions of 35cm x 25cm x 20cm and maximum weight up to 6kg, this is due to the size of the aircraft operating this service."
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "ACI"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "奧爾德尼航線手提行李較少",
+   "text": "往返奧爾德尼的小型機客艙空間有限，只能帶 1 件 6 公斤、35×25×20 公分的隨身行李，不能另帶登機箱。",
+   "kg": 6,
+   "source": "https://www.aurigny.com/faqs",
+   "quote": "the hand baggage allowance is one piece with max dimensions of 35cm x 25cm x 20cm and maximum weight up to 6kg, this is due to the size of the aircraft operating this service."
+  },
+  {
+   "category": "route",
+   "from": [
+    "ACI"
+   ],
+   "to": [
+    "SOU",
+    "GCI"
+   ],
+   "title": "奧爾德尼航線託運重量較低",
+   "text": "奧爾德尼往返南安普敦的託運額度為 15 公斤，往返根西為 20 公斤。小型機空間有限，這兩條航線不能加購額外託運行李。",
+   "source": "https://www.aurigny.com/faqs",
+   "quote": "You cannot add extra bags on services to/from Alderney/Southampton or Alderney/Guernsey due the smaller aircraft size."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與嬰兒用品",
+   "text": "嬰兒沒有自己的行李額度。未滿 5 歲的幼童可從折疊嬰兒車、折疊旅行床、安全座椅中，任選兩件免費攜帶。（第三方資料）",
+   "source": "https://travelclosely.com/aurigny-baggage-allowance/",
+   "quote": "infants under 5 years are allowed to carry two of the following items free of charge"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "訂位時或之後可在網上或透過客服加購 20 或 23 公斤的託運行李，含票價所附的在內，每人最多 3 件。往返奧爾德尼的航班不能加購。",
+   "fee": "20 公斤 22.99 GBP、23 公斤 26.99 GBP",
+   "source": "https://www.aurigny.com/information/charges-and-fees",
+   "quote": "£22.99 for 20kg or £26.99 for 23kg when bought online and through the call centre"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "託運行李超重按公斤計費，奧爾德尼航線每公斤 4 英鎊，其他航線每公斤 10 英鎊。",
+   "fee": "奧爾德尼 4 GBP／公斤；其他 10 GBP／公斤",
+   "source": "https://www.aurigny.com/information/charges-and-fees",
+   "quote": "Excess Baggage Alderney · £4.00 per kilo. Excess Baggage all other · £10.00 per kilo."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李過大或過重",
+   "text": "SMART 與 FLEXI 旅客若還有未使用的託運額度，過大或過重的手提行李可在登機門免費改為託運，限 1 件且不超過 23 公斤。（第三方資料）",
+   "source": "https://travelclosely.com/aurigny-baggage-allowance/",
+   "quote": "you will not be charged for oversized/overweight hand baggage at the gate"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材費只涵蓋 1 件，其餘按超額行李計費，且須視載重決定能否載運。衝浪板、風浪板等大件請先向訂位部門確認。（第三方資料）",
+   "source": "https://travelclosely.com/aurigny-baggage-allowance/",
+   "quote": "Only one piece of sporting equipment will be considered for the sporting goods charge."
+  }
+ ],
+ "gaps": [
+  "官網 aurigny.com 與 mobile.aurigny.com 都回覆封鎖頁，未能直接讀取。官網內容取自搜尋引擎摘錄，摘錄混合多個版本的常見問題頁，無法確認每句出自哪一頁與更新日期，應在官網可讀時重新核對。",
+  "加購與超重費的引文是搜尋引擎對官網收費頁的整理，不是逐字原文。",
+  "奧爾德尼航線各票種的託運件數與額度查不到，只知道重量為 15 或 20 公斤，因此未填一般額度。相關說明可能寫於多尼爾 228 時期，2025 年底起已改用 Twin Otter。",
+  "手提行李尺寸有 55×40×23 與 55×36×20 公分兩個版本，採前者，因為 2025 年 7 月當地報紙報導已放寬。報導只說適用往返英國與歐洲的航線，往返澤西是否相同未能確認。",
+  "個人物品尺寸 35×25×20 公分來自仍寫舊手提尺寸的版本，新版只寫小手提包或筆電包。",
+  "加購件數上限有每人 3 件與 6 件兩種寫法，採 3 件。",
+  "「LITE 不含託運」目前只有第三方資料直接寫明；最便宜票種的名稱有 LITE 與 LIGHT 兩種寫法。",
+  "迪納爾不在 2026 年 10 月的航點列表中；第三方舊資料寫託運上限 15 公斤，未收錄。",
+  "原列的「南安普敦共掛航班手提尺寸不同」出自 2025 年 7 月的報導，現況無法確認，已刪除。",
+  "單件重量上限、超大行李、樂器、行動電源、運動器材收費，查無可靠資料。"
+ ]
+}

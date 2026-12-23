@@ -1,0 +1,425 @@
+{
+ "iata": "GQ",
+ "name": "SKY express",
+ "nameEn": "SKY express",
+ "country": "GR",
+ "website": "https://www.skyexpress.gr",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+  "https://www.skyexpress.gr/en/sky-experience/sky-pets"
+ ],
+ "notes": "希臘航空，國內線與國際線的託運額度相同，只依票種區分。SKY Basic 只在部分國內離島與區域航線販售，例如雅典往返阿斯提帕萊阿、卡林諾斯、錫羅斯，以及多數離島之間的航線。商務艙 BLISS、BLISS+ 只在空中巴士執飛的航線販售，國內限雅典往返塞薩洛尼基、伊拉克利翁、哈尼亞、羅德島。官網的旺季收費期間為 4 月 1 日至 10 月 31 日，以及 12 月 12 日至 1 月 7 日。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "SKY offer",
+    "SKY joy",
+    "SKY joy+",
+    "SKY enjoy"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SKY offer",
+    "SKY joy",
+    "SKY joy+",
+    "SKY enjoy",
+    "SKY Basic"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "BLISS",
+    "BLISS+"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "SKY offer",
+    "SKY joy"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Fare SKY offer, SKY joy | Baggage n/a"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SKY joy+"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 156,
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Fare SKY joy+ | Baggage 15kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SKY enjoy"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 156,
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Fare SKY enjoy | Baggage 23kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "BLISS",
+    "BLISS+"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 156,
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Fare BLISS, BLISS+ | Baggage 2 x 32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SKY offer",
+    "SKY joy"
+   ],
+   "from": [
+    "GR"
+   ],
+   "to": [
+    "GR"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Fare SKY offer, SKY joy | Baggage n/a"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SKY joy+",
+    "SKY Basic"
+   ],
+   "from": [
+    "GR"
+   ],
+   "to": [
+    "GR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 156,
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Fare SKY joy+ | Baggage 15kg; Fare SKY basic | Baggage 15kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SKY enjoy"
+   ],
+   "from": [
+    "GR"
+   ],
+   "to": [
+    "GR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 156,
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Fare SKY enjoy | Baggage 23kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "BLISS",
+    "BLISS+"
+   ],
+   "from": [
+    "GR"
+   ],
+   "to": [
+    "GR"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 156,
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Fare BLISS, BLISS+ | Baggage 2 x 32kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "maximum dimensions of 55 x 40 x 23 cm and should not exceed 8 kg in economy and 13 kg in BLISS & BLISS+ (Business class)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 13,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "maximum dimensions of 55 x 40 x 23 cm and should not exceed 8 kg in economy and 13 kg in BLISS & BLISS+ (Business class)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒只能託運嬰兒車",
+   "text": "未滿 2 歲的嬰兒沒有行李額度，只能免費託運 1 台折疊式嬰兒車。抵達後會優先交還，但要視機場情況而定。",
+   "fee": "免費",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Infants (0-2 years old) are only entitled to carry a folding stroller which is checked in"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童行李額度",
+   "text": "2 至 12 歲兒童的行李額度與成人相同，另可免費託運 1 台折疊式嬰兒車，不占用票價所含額度。",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "With regard to children’s baggage (2 to 12-year-old children), the baggage limits are the same as the baggage limits for adult passengers."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "託運行李超過票價所含重量時，可按公斤加購。每件最重 32 公斤，旺季費率較高。",
+   "kg": 32,
+   "fee": "每公斤線上 EUR 5（旺季 8）；機場 EUR 7（旺季 10）",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Extra fees shall be charged in case of overweight baggage that exceeds the permissible limits and does not exceed 32 kg per item."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "GR"
+   ],
+   "to": [
+    "GR"
+   ],
+   "title": "國內線加購託運行李",
+   "text": "希臘國內線可加購 15 或 23 公斤行李，空中巴士航班另有 32 公斤。機場只賣 23 公斤。每人合計最多 5 件，線上須在起飛 3 小時前購買，費用不退。",
+   "fee": "線上每件 15 公斤 EUR 16 起、23 公斤 EUR 20 起、32 公斤 EUR 30 起；機場 23 公斤 EUR 35（旺季 50）",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Domestic (Greece) | 23Kg | Online From 20€/baggage item | Airport 35€/baggage item, 50€/baggage item*"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線加購託運行李",
+   "text": "國際線加購費依飛行時間是否超過 2 小時區分。15 與 32 公斤只能線上購買，機場只賣 23 公斤。每人合計最多 5 件，費用不退。",
+   "scope": "international",
+   "fee": "2 小時內線上 15/23/32 公斤 EUR 20/30/65 起，機場 23 公斤 EUR 40（旺季 55）；超過 2 小時線上 EUR 25/40/75 起，機場 EUR 45（旺季 60）",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "International <2 hours | 23kg | Online From 30€/baggage item; International >2 hours | 23kg | Online From 40€/baggage item"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 156 公分的行李視為特殊行李，須在超重費之外另外付費。單邊最長為 ATR 客機 150 公分、空中巴士 250 公分，每件最重 32 公斤。",
+   "kg": 32,
+   "fee": "線上 EUR 45–60；機場 EUR 50–80（依航線與季節）",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "larger than 156 cm (the total of width X + height Y + depth Z). The maximum length must be 150cm for ATRs and 250cm for Airbus."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材依長度收費，每件最重 32 公斤。長度超過 150 公分的器材只能搭空中巴士航班。沒有其他加購行李，且尺寸重量符合票價額度時，可以抵用免費託運額度。",
+   "kg": 32,
+   "fee": "150 公分以內 EUR 50；250 公分以內 EUR 95",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "The maximum permitted size for sports equipment is 150 cm for ATR and 250 cm for AIRBUS aircraft, and it should weigh up to 32 kg."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器連同琴盒不超過 55 × 40 × 23 公分時，可以代替手提行李免費帶上機。超過時可透過客服或旅行社加購相鄰座位；長度超過 150 公分則須付費託運。",
+   "fee": "超過 150 公分託運 EUR 40",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "In case the musical instrument exceeds 150 cm, it will be transported as checked baggage for an additional charge of 40€."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源、備用鋰電池與電子菸不能託運，只能放手提行李，備用電池每顆不得超過 100 Wh。雅典機場會開箱取出託運行李中的這類物品。",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "Not allowed in your checked luggage: Electronic cigarettes and vaping devices; Power banks; Spare or replacement lithium batteries"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李改為託運",
+   "text": "客艙置物櫃放滿時，手提行李可能在登機門改放貨艙。尺寸與重量符合規定就不另外收費。",
+   "fee": "免費",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "If the overhead bins are full, your carry-on may need to be checked at the gate at no extra cost"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只接受滿 12 週的犬貓，每人限 1 隻，須在起飛 48 小時前預訂，往返英國的航班不收。連籠 8 公斤以內可進客艙，籠子上限 55 × 40 × 20 公分。連籠 25 公斤以內可放貨艙，籠子上限 70 × 50 × 51.5 公分，限 ATR 客機。",
+   "fee": "客艙：國內 EUR 35、國際 EUR 65；貨艙：EUR 50",
+   "source": "https://www.skyexpress.gr/en/sky-experience/sky-pets",
+   "quote": "Dogs and cats weighing up to 8 kg (total weight including the transport cage)."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "合法槍枝與彈藥只能託運，須透過客服預訂、在櫃檯申報，並裝入專用箱，彈藥要與槍枝分開包裝。部分國家不允許攜帶，文件由旅客自行備妥。",
+   "fee": "每件 EUR 40；從拉納卡出發 EUR 120",
+   "source": "https://www.skyexpress.gr/en/sky-experience/before-fly/fare-types",
+   "quote": "The charge per weapon or ammunition carriage is 40€. The charge per carriage from Larnaca International Airport (LCA) is 120€."
+  }
+ ],
+ "gaps": [
+  "官網沒有寫明每人可帶幾個行動電源，也沒有說明飛行中能否使用。",
+  "票種頁把開羅列為短程國際線，加購行李費的說明卻把開羅列在 2 小時以上航線。",
+  "官網有些票種說明仍寫「加購行李 15 歐元起」，加購表則是 16 歐元起，本檔採加購表。",
+  "官網未說明 SKY Basic 販售的航線是否同時販售其他票種。"
+ ]
+}

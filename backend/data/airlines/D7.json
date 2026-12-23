@@ -1,0 +1,490 @@
+{
+ "iata": "D7",
+ "name": "亞洲航空長程",
+ "nameEn": "AirAsia X",
+ "country": "MY",
+ "website": "https://www.airasia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+  "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+  "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+  "https://support.airasia.com/s/article/AirAsia-Flights-Value-Pack-Lite?language=en_GB",
+  "https://support.airasia.com/s/article/Value-Pack-Bundle-of-Add-Ons?language=en_GB",
+  "https://support.airasia.com/s/article/airasia-flights-Premium-Flatbed?language=en_GB",
+  "https://www.airasia.com/aa/about-us/en/gb/fares.html",
+  "https://www.airasia.com/aa/pdf/about-us/fee-charges-d7.pdf",
+  "https://www.airasia.com/aa/pdf/about-us/checked-baggage-pick-seat-us-routes.pdf",
+  "https://support.airasia.com/s/article/Xtra-Carry-On-Cabin-Baggage-Upgrade?language=en_GB",
+  "https://support.airasia.com/s/article/Traveling-with-an-infant-or-a-child-on-a-flight?language=en_GB",
+  "https://support.airasia.com/s/article/Can-I-bring-musical-instruments-on-board-en?language=en_GB",
+  "https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB",
+  "https://support.airasia.com/s/article/Can-I-bring-my-wheelchair-on-board-en?language=en_GB",
+  "https://support.airasia.com/s/article/airasia-codeshare-flights?language=en_GB"
+ ],
+ "notes": "適用 AirAsia X 自營的 D7 航班，含馬來西亞國內線與國際線。經濟艙額度依票種區分，單買 Low Fare 不含託運，達卡－吉隆坡除外；Premium Flatbed 平躺座位對應商務艙。託運採總重計算，件數不限，單件上限 32 公斤。經 ZoneUp 升等 Premium Flatbed 不含 40 公斤額度。費用為 D7 費用表的上限價。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Low Fare",
+    "Value Pack Lite",
+    "Value Pack",
+    "Premium Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium Flatbed"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Low Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "You will receive complimentary checked baggage allowance if: Your flight booking is a Value Pack, Premium Flex, or Premium Flatbed* booking"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/AirAsia-Flights-Value-Pack-Lite?language=en_GB",
+   "quote": "20kg - applicable to all international flights and QZ domestic flight only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://www.airasia.com/aa/about-us/en/gb/fares.html",
+   "quote": "Checked baggage 15kg (Domestic) 20kg (International)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack",
+    "超值組合"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Value Pack & Premium Flex 20kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium Flex",
+    "常飛客"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Value Pack & Premium Flex 20kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium Flatbed",
+    "豪華平躺座位"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 40,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/airasia-flights-Premium-Flatbed?language=en_GB",
+   "quote": "This package includes a 40kg checked baggage allowance"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Low Fare",
+    "Value Pack Lite",
+    "Value Pack",
+    "超值組合",
+    "Premium Flex",
+    "常飛客"
+   ],
+   "from": [
+    "DAC"
+   ],
+   "to": [
+    "KUL"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Flights between Dhaka - Kuala Lumpur 30kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "source": "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+   "quote": "a maximum of two (2) pieces of cabin baggage on board an AirAsia flight, with a combined total weight of no more than 7kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "source": "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+   "quote": "a maximum of two (2) pieces of cabin baggage on board an AirAsia flight, with a combined total weight of no more than 7kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒額度與嬰兒車",
+   "text": "未滿 2 歲的嬰兒沒有託運與手提額度，滿 2 歲的兒童與成人同樣有 7 公斤手提。同行嬰幼兒使用的嬰兒車可免費託運，並可推到登機門。折疊後符合手提尺寸與重量的嬰兒車可帶上機。",
+   "source": "https://support.airasia.com/s/article/Traveling-with-an-infant-or-a-child-on-a-flight?language=en_GB",
+   "quote": "There are no baggage allowances for infants but baby strollers/buggies/prams can be carried free of charge as checked baggage"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運重量",
+   "text": "線上最晚在起飛前 2 小時加購，機場櫃台最晚在起飛前 4 小時，之後改收機場價。國際線可選 20 至 60 公斤，國內線另有 15 公斤。50 與 60 公斤只在部分航線提供，往返孟加拉與馬爾地夫不適用。",
+   "fee": "國際線訂票時加購 20 公斤最高 1,350 TWD／300 MYR，機場櫃台首 20 公斤 2,200 TWD／360 MYR；國內線 140 MYR，機場 160 MYR",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-d7.pdf",
+   "quote": "Checked Baggage (During Initial Booking) (Per Pax/Per Sector)",
+   "except": [
+    "US"
+   ]
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "託運總重超過額度時，在機場按公斤、按航段收費。價格依出發地而定。",
+   "fee": "每公斤：國際線 580 TWD／75 MYR；國內線 60 MYR",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-d7.pdf",
+   "quote": "Excess Baggage (Per KG)",
+   "except": [
+    "US"
+   ]
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量與尺寸上限",
+   "text": "每件託運行李不得超過 32 公斤，即使已加購 50 或 60 公斤也一樣，須分裝成多件。每件尺寸上限為 119×81×119 公分。",
+   "kg": 32,
+   "source": "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+   "quote": "we will NOT ACCEPT any individual item exceeding 32kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購手提 Xtra Carry-On",
+   "text": "加購後可帶 2 件手提，合計 14 公斤，單件上限 10 公斤。須在起飛前 2 小時於線上預購。未預購者在機場櫃台最多加買 3 公斤，合計上限 10 公斤。",
+   "kg": 14,
+   "fee": "國際線訂票時最高 610 TWD／80 MYR；國內線 50 MYR",
+   "source": "https://support.airasia.com/s/article/Xtra-Carry-On-Cabin-Baggage-Upgrade?language=en_GB",
+   "quote": "their combined weight should not exceed 14kg. One of these bags can weigh up to 10kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機門手提超重費",
+   "text": "手提超過額度時，在登機門按超出的重量收費，每超出 7 公斤收一次。",
+   "fee": "每次：國際線 2,300 TWD／435 MYR；國內線 225 MYR",
+   "source": "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+   "quote": "One gate baggage fee applies for every 7 kg of excess cabin baggage weight."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、衝浪板、自行車、滑雪板與潛水裝備要另購運動器材額度，不能與一般託運合併。1 件 15 公斤的衝浪板可免費託運。其他運動器材可算在一般託運額度內。",
+   "fee": "國際線訂票時加購 20 公斤最高 1,140 TWD／264 MYR；國內線 175 MYR",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-d7.pdf",
+   "quote": "travelers are now entitled to take 1 x 15kg surfboard free of charge under the Free Surfboard Policy"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器符合 56×36×23 公分與 7 公斤時可免費帶上機。超過就要加購座位，重量不得超過 75 公斤，尺寸上限依機型而定，每班最多 4 件大型樂器。也可算在託運額度內，但易碎樂器有損壞風險。",
+   "source": "https://support.airasia.com/s/article/Can-I-bring-musical-instruments-on-board-en?language=en_GB",
+   "quote": "only a maximum of four (4) large musical instruments are permitted onboard per flight"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源只能手提，每人最多 2 個，每個不得超過 100 Wh，須放在椅背袋或前方座椅下，不得放頭頂置物櫃，機上不得使用或充電。備用鋰電池也只能手提，100 Wh 以下最多 20 個；100 至 160 Wh 最多 2 個，須經航空公司同意。",
+   "source": "https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB",
+   "quote": "power banks above 100Wh are not permitted; maximum allowance: 2 power banks per guest"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "往返韓國的電池規定",
+   "text": "往返韓國的航班，行動電源、備用鋰電池與電子菸須個別裝入絕緣袋或原包裝，並隨身攜帶。從韓國出發者限帶 5 個備用電池，超過須經航空公司同意。",
+   "source": "https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB",
+   "quote": "For guests travelling outbound from Korea they are limited to 5 spare batteries"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "本人使用的輪椅、行動輔具、拐杖與助行器可免費託運。無電池的輪椅可使用到機門口。有電池的須託運，並在起飛前至少 48 小時聯絡客服安排。",
+   "source": "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+   "quote": "The items above can be carried free of charge as checked baggage"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運額度合併與轉機",
+   "text": "同一訂位且一起報到的旅客可以共用託運額度。轉機行程的超重費按每人、每公斤、每程收取。",
+   "source": "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+   "quote": "it is only allowed for those who are travelling on the same itinerary (booking number)"
+  },
+  {
+   "category": "route",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國航線按件計價",
+   "text": "往返美國的 D7 航班，加購託運行李按件計價，可選 20 或 40 公斤，不同於其他國際線的總重方式。單件仍不得超過 32 公斤。運動器材也按件收費。",
+   "source": "https://www.airasia.com/aa/pdf/about-us/checked-baggage-pick-seat-us-routes.pdf",
+   "quote": "Checked Baggage (During Initial Booking) (Per Pax/Per Sector/Per Piece)",
+   "fee": "每件最高：訂票時 20 公斤 50 USD、40 公斤 90 USD；機場櫃台 100 USD"
+  },
+  {
+   "category": "route",
+   "from": [
+    "DAC"
+   ],
+   "to": [
+    "KUL"
+   ],
+   "title": "達卡－吉隆坡航線",
+   "text": "吉隆坡與達卡之間的亞洲航空航班，機票都附 30 公斤免費託運，只買 Low Fare 也有。官網沒有指明適用的航班代碼，請以訂位顯示為準。",
+   "kg": 30,
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Flights between Dhaka - Kuala Lumpur 30kg"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "智慧行李箱的鋰電池若不可拆卸，鋰離子電池不得超過 2.7 Wh，否則手提與託運都不收。可拆卸的電池須拆下，隨身帶進客艙。",
+   "source": "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+   "quote": "If the battery is removable, it must be removed and carried separately as or in the cabin baggage."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "與飛馬航空共掛的行程",
+   "text": "經伊斯坦堡（SAW）轉乘飛馬航空的共掛行程已含託運額度，行李直掛到終點。額外行李無法線上加購，只能在第一個出發機場的櫃台購買，也不能加購 Xtra Carry-On。",
+   "source": "https://support.airasia.com/s/article/airasia-codeshare-flights?language=en_GB",
+   "quote": "Your codeshare booking includes a checked baggage allowance."
+  }
+ ],
+ "gaps": [
+  "Value Pack Lite 國內線 15 公斤：說明頁只點名 AK、FD、KT、Z2，沒有列 D7，本檔依票種總表的「15kg (Domestic)」填寫。",
+  "達卡－吉隆坡 30 公斤：官網寫成亞洲航空集團通則，沒有指明航班代碼，也沒有說明套票是否另加；本檔對經濟艙各票種一律填 30 公斤，Premium Flatbed 維持 40 公斤。D7 費用表沒有孟加拉幣別。",
+  "額度頁寫轉機行程的國內段不提供 Premium Flatbed；票種總表的 40 公斤未區分國內與國際，因此商務艙仍填全航線。",
+  "官網沒有說明免費額度在美國航線是否改為計件，仍填 20 公斤與 40 公斤。美國航線費用表把超重費寫成每公斤 150 USD，數字異常，未採用。",
+  "大型樂器的加購座位尺寸只列 A320 與 A321，未列 D7 主力機型 A330，因此未填尺寸。",
+  "官網沒有公布飛馬航空共掛行程的託運額度數字。",
+  "運動器材專頁已失效，查不到器材尺寸上限。會員加額與寵物規則未查到（搜尋額度用盡）。"
+ ]
+}

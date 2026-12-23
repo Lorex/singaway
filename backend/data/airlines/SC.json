@@ -1,0 +1,535 @@
+{
+ "iata": "SC",
+ "name": "山東航空",
+ "nameEn": "Shandong Airlines",
+ "country": "CN",
+ "website": "https://www.sda.cn",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.sda.cn/channel/free/",
+  "https://www.sda.cn/channel/baggageServe/index.html",
+  "https://www.sda.cn/channel/excess/",
+  "https://www.sda.cn/uploads/2/BaggageService.pdf",
+  "https://www.sda.cn/article/3165.html"
+ ],
+ "notes": "依 2026 年 12 月 10 日生效的運輸總條件及官網現行行李頁。中國大陸國內線按總重計算，國際及港澳台線按件計算。中國大陸與日本之間、日本經中國大陸轉往其他地區（全程須為山東航空實際營運）、往來美洲的航線，經濟艙為 2 件，其餘國際線為 1 件。鲁雁经济舱（Premium Economy）歸在豪經。臨時促銷產品可能另有規定。與國航聯運時，全程依額度較高的航段計算。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "totalKg": 20,
+   "quote": "头等舱旅客40KG(88磅)，公务舱旅客30KG（66磅），鲁雁经济舱、经济舱旅客20KG（44磅）",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.sda.cn/channel/free/"
+  },
+  {
+   "cabin": "premium_economy",
+   "totalKg": 20,
+   "quote": "头等舱旅客40KG(88磅)，公务舱旅客30KG（66磅），鲁雁经济舱、经济舱旅客20KG（44磅）",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.sda.cn/channel/free/"
+  },
+  {
+   "cabin": "business",
+   "totalKg": 30,
+   "quote": "头等舱旅客40KG(88磅)，公务舱旅客30KG（66磅），鲁雁经济舱、经济舱旅客20KG（44磅）",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.sda.cn/channel/free/"
+  },
+  {
+   "cabin": "first",
+   "totalKg": 40,
+   "quote": "头等舱旅客40KG(88磅)，公务舱旅客30KG（66磅），鲁雁经济舱、经济舱旅客20KG（44磅）",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.sda.cn/channel/free/"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.sda.cn/channel/free/",
+   "quote": "区域二：持成人或儿童客票的经济舱旅客可免费托运一件行李，每件行李的重量不得超过23千克（50磅），每件行李的三边之和不得超过158厘米（62英寸）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.sda.cn/channel/free/",
+   "quote": "区域一：持成人或儿童客票的经济舱旅客可免费托运两件行李，每件行李的重量不得超过23千克（50磅），每件行李的三边之和不得超过158厘米（62英寸）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.sda.cn/channel/free/",
+   "quote": "区域一：持成人或儿童客票的经济舱旅客可免费托运两件行李，每件行李的重量不得超过23千克（50磅），每件行李的三边之和不得超过158厘米（62英寸）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.sda.cn/channel/free/",
+   "quote": "持成人或儿童客票的头等舱、公务舱旅客可免费托运两件行李，每件行李的重量不得超过32千克（70磅），每件行李的三边之和不得超过158厘米（62英寸）"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.sda.cn/channel/free/",
+   "quote": "持成人或儿童客票的头等舱、公务舱旅客可免费托运两件行李，每件行李的重量不得超过32千克（70磅），每件行李的三边之和不得超过158厘米（62英寸）"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.sda.cn/article/3165.html",
+   "quote": "头等舱、公务舱旅客可携带的单件非托运行李重量不得超过8公斤或17磅；每位鲁雁经济舱、经济舱旅客可携带的单件非托运行李重量不超过5公斤或11磅"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.sda.cn/article/3165.html",
+   "quote": "头等舱、公务舱旅客可携带的单件非托运行李重量不得超过8公斤或17磅；每位鲁雁经济舱、经济舱旅客可携带的单件非托运行李重量不超过5公斤或11磅"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.sda.cn/article/3165.html",
+   "quote": "头等舱、公务舱旅客可携带的单件非托运行李重量不得超过8公斤或17磅；每位鲁雁经济舱、经济舱旅客可携带的单件非托运行李重量不超过5公斤或11磅"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.sda.cn/article/3165.html",
+   "quote": "头等舱、公务舱旅客可携带的单件非托运行李重量不得超过8公斤或17磅；每位鲁雁经济舱、经济舱旅客可携带的单件非托运行李重量不超过5公斤或11磅"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "嬰兒託運額度（中國大陸國內線）",
+   "text": "持嬰兒票的旅客搭中國大陸國內線，可免費託運合計 10 公斤行李。",
+   "kg": 10,
+   "scope": "domestic",
+   "source": "https://www.sda.cn/channel/free/",
+   "quote": "持国内航班婴儿客票的旅客免费行李额为10KG（22磅）"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度與嬰兒車（國際及港澳台線）",
+   "text": "持嬰兒票的旅客不分艙等可免費託運 1 件行李，限 23 公斤、三邊合計 115 公分，另可免費託運 1 件折疊式嬰兒車或搖籃。",
+   "pieces": 1,
+   "kg": 23,
+   "scope": "international",
+   "source": "https://www.sda.cn/channel/free/",
+   "quote": "持婴儿客票（无论何种舱位）的旅客可免费托运一件行李，重量不得超过23千克（50磅），三边之和不得超过115厘米（45英寸）。另可免费托运一件折叠式婴儿车或摇篮"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "一般託運行李每件至少 2 公斤。中國大陸國內線每件上限 45 公斤，國際及港澳台線每件上限 32 公斤，超過就不能當行李託運。衝浪板、撐竿等特殊行李另有上限。",
+   "source": "https://www.sda.cn/article/3165.html",
+   "quote": "每件普通托运行李重量不得小于2公斤（4磅），国内航线不得超过45公斤（99磅），国际航线不得超过32公斤（70磅）"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重費",
+   "text": "亞洲區內線（不含日本）每件超過 23 至 28 公斤收 210 元人民幣，超過 28 至 32 公斤收 520 元。日本與亞洲其他地區之間的航線分別收 280 元與 690 元。同時超件會累計收費。",
+   "scope": "international",
+   "fee": "CNY 210–690（USD 30–100）／件",
+   "source": "https://www.sda.cn/channel/excess/",
+   "quote": "超重量但不超尺寸 23KG<W≤28KG; 60CM≤S≤158CM 210 30"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尺寸上限與超大費",
+   "text": "國內線每件上限為 100 × 60 × 40 公分。國際及港澳台線三邊合計上限為 203 公分，超過 158 公分要付超大費：亞洲區內線（不含日本）520 元人民幣，日本線 690 元，同時超重則改收 830 元或 1,100 元。",
+   "fee": "CNY 520–1,100（USD 75–160）／件",
+   "source": "https://www.sda.cn/channel/excess/",
+   "quote": "不超重量但超尺寸 2KG≤W≤23KG; 158CM<S≤203CM 520 75"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線超重費",
+   "text": "中國大陸國內線超出免費額度的部分按公斤計費，每公斤收該航段經濟艙公布最高直達單程票價的 1.5%。",
+   "scope": "domestic",
+   "fee": "經濟艙最高單程票價的 1.5%／公斤",
+   "source": "https://www.sda.cn/channel/excess/",
+   "quote": "逾重行李费率以每公斤按公布的最高直达、单程、成人、经济舱运价的1.5%计算"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超件費（不含日本）",
+   "text": "亞洲區內線（不含日本）第 1 件加購行李收 830 元人民幣，第 2 件 1,100 元，第 3 件起每件 1,590 元。額外付費第 7 件起須提前申請。",
+   "scope": "international",
+   "fee": "CNY 830／1,100／1,590（USD 120／160／230）",
+   "except": [
+    "JP"
+   ],
+   "source": "https://www.sda.cn/channel/excess/",
+   "quote": "超出的第一件行李 830 120；超出的第二件行李 1100 160；超出的第三件及以上行李 1590 230"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "日本線超件費",
+   "text": "日本與亞洲其他地區之間的航線，第 1、2 件加購行李每件收 1,100 元人民幣，第 3 件起每件 1,590 元。",
+   "scope": "international",
+   "fee": "CNY 1,100／1,100／1,590（USD 160／160／230）",
+   "source": "https://www.sda.cn/channel/excess/",
+   "quote": "表1.2日本与亚洲（不含日本）之间航线：超出的第一件行李 1100 160；超出的第二件行李 1100 160；超出的第三件及以上行李 1590 230"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫、滑雪、自行車等可計入免費額度",
+   "text": "高爾夫球具、滑雪用具、自行車、潛水用具、釣具等可計入免費託運額度，超出部分按一般超額行李收費。自行車要固定車把並拆下踏板。國際線三邊合計 203 公分以內可視為一件 158 公分的行李。",
+   "source": "https://www.sda.cn/uploads/2/BaggageService.pdf",
+   "quote": "It can be included in the free checked baggage allowance, and the excess part will be charged according to the corresponding standards"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板、獨木舟與撐竿另計費",
+   "text": "衝浪板、風帆、獨木舟、撐竿等不計入免費額度，訂位時要先申請。國際線依重量收費，衝浪板 23 公斤以內 2,600 元人民幣，撐竿 23 公斤以內 1,300 元，愈重愈貴。",
+   "fee": "國際線 CNY 1,300–5,200（USD 200–800）／件",
+   "source": "https://www.sda.cn/uploads/2/BaggageService.pdf",
+   "quote": "Surfboards and windsurfing boats are not included in the passenger’s free baggage allowance, and are charged as excess baggage."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器託運與占座",
+   "text": "國際線長度 100 公分以內的手提樂器可視為一件託運行李，託運樂器要事先申請。大提琴等可另購座位帶進客艙，限 75 公斤、150 × 60 × 40 公分。鋼琴、豎琴、定音鼓等超規樂器不收。",
+   "source": "https://www.sda.cn/article/3165.html",
+   "quote": "对于大提琴等可以作为占座行李运输的特殊乐器，重量不得超过75公斤或165磅，长、宽、高三边分别不得超过150厘米或59英寸、60厘米或24英寸、40厘米或16英寸"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用電池只能隨身攜帶，不能託運。行動電源每人最多 2 個，單個不得超過 160 Wh，全程不得使用或充電，也不能放進頭頂行李架。備用鋰電池與行動電源合計最多 8 個。",
+   "source": "https://www.sda.cn/article/3165.html",
+   "quote": "您携带的锂电池移动电源额定能量不得超过160Wh，而且不论额定能量大小，您最多只能携带2个"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具免費",
+   "text": "行動不便旅客的拐杖、義肢、折疊手動輪椅等可帶進客艙，放不下時免費託運。電動輪椅須先取得同意並在櫃檯託運，拆下的鋰電池單塊不得超過 300 Wh，並要隨身攜帶。",
+   "source": "https://www.sda.cn/article/3165.html",
+   "quote": "拐杖、假肢、电子耳蜗、助听器、盲杖、盲镜、助视器、折叠手动轮椅等小型的在旅途中随时要用到的辅助设备，可带入客舱。客舱内没有存放设施或空间的，可免费托运"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貓狗託運",
+   "text": "寵物貓狗只能走貨艙，須在起飛 48 小時前申請，寵物連同籠子與食物限 32 公斤，籠子三邊合計限 203 公分，不計入免費額度。國際線 8 公斤以內收 3,900 元人民幣，23 公斤以內 5,200 元，32 公斤以內 7,800 元。短鼻與攻擊性品種不收。",
+   "fee": "國際線 CNY 3,900–7,800（USD 600–1,200）／籠",
+   "source": "https://www.sda.cn/uploads/2/BaggageService.pdf",
+   "quote": "Passengers travelling with small animals must submit an application 48 hours before the scheduled departure of the flight"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鳳凰知音會員加額",
+   "text": "搭山東航空實際營運的航班，國內線白金卡加 30 公斤，金卡與銀卡各加 20 公斤。國際及港澳台線的白金、金、銀卡都加 1 件。",
+   "source": "https://www.sda.cn/channel/free/",
+   "quote": "凤凰知音白金卡、金卡、银卡旅客在乘坐山航实际运营航班时，在原有舱位免费行李额基础上增加1件免费行李"
+  }
+ ],
+ "gaps": [
+  "官網免費額度頁與英文 PDF 只寫明鲁雁经济舱（Premium Economy）國內線 20 公斤，國際線只列頭等、公務、經濟艙的件數。超件費表雖把鲁雁经济舱與經濟艙同列為每件 23 公斤，仍沒有寫件數，因此國際線豪經不填。",
+  "官網說臨時促銷航線或產品不受一般額度限制，但查不到有哪些產品及其額度。",
+  "舊資料來源 baggageServe/free/2907.html 已失效，改用 channel/free 頁。舊資料缺國內與國際頭等艙、日本轉機及美洲航線，已補上。",
+  "特殊行李費用表只在官網 PDF（2026 年 11 月 23 日版）核對，未註明個別生效日。預付費行李頁沒有可讀取的線上加購價格。",
+  "超重、超大與超件費表只列亞洲區內及日本航線，往來歐洲、美洲的收費查不到。"
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "iata": "Q9",
+ "name": "Green Africa Airways",
+ "nameEn": "Green Africa Airways",
+ "country": "NG",
+ "website": "https://greenafrica.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://greenafrica.com/booking/select",
+  "https://greenafrica.com/_next/static/chunks/pages/booking/select-a76285ef58801951.js",
+  "https://greenafrica.com/check-in/terms",
+  "https://greenafrica.com/fare-categories",
+  "https://greenafrica.com/faq",
+  "https://www.alternativeairlines.com/green-africa-airways"
+ ],
+ "notes": "只飛奈及利亞國內線，單一經濟艙。託運與手提重量取自官網訂位選擇頁的固定說明文字，電池與禁限物品取自官網報到條款頁的對照表（皆讀自頁面程式檔；對照表的 quote 為勾選符號的文字轉述）。票種、FAQ 與條款頁的內容來自另一主機，本次無法載入。手提尺寸、個人物品、嬰兒手提、液體與單件上限為第三方資料（Alternative Airlines），該頁部分內容標示為 2020 年。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "gSaver",
+    "gClassic",
+    "gFlex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "gSaver"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://greenafrica.com/booking/select",
+   "quote": "gSaver - 7kg cabin baggage."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "gClassic"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "source": "https://greenafrica.com/booking/select",
+   "quote": "gClassic - 7kg cabin baggage + 1 item, not weighing more than 15kg check-in baggage."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "gFlex"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://greenafrica.com/booking/select",
+   "quote": "gFlex - 7kg cabin baggage + 1 item, not weighing more than 23kg check-in baggage."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    24
+   ],
+   "personalPieces": 1,
+   "source": "https://greenafrica.com/booking/select",
+   "quote": "Hand Baggage (Free 7kg)"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "title": "gSaver 加購託運行李",
+   "text": "gSaver 票價不含託運行李，需要託運時要另外付費。訂位時若無法載入加購選項，可以到機場加購。",
+   "source": "https://greenafrica.com/booking/select",
+   "quote": "Baggage options couldn't be loaded. You can add baggage at the airport."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "title": "嬰兒手提行李",
+   "text": "嬰兒可以帶 1 件手提行李，不得超過 5 公斤。此為第三方平台資料，請向航空公司確認。",
+   "source": "https://www.alternativeairlines.com/green-africa-airways",
+   "quote": "Infants are permitted to one piece of carry-on baggage weighing no more than 5kg.",
+   "pieces": 1,
+   "kg": 5
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "title": "單件託運上限 32 公斤",
+   "text": "單件超過 32 公斤的行李不能託運，須改以貨運處理。此為第三方平台資料，請向航空公司確認。",
+   "source": "https://www.alternativeairlines.com/green-africa-airways",
+   "quote": "Baggage exceeding 32kg cannot be transported as checked baggage and it would be treated as cargo.",
+   "kg": 32
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "title": "手提行李的液體",
+   "text": "手提行李中的液體每件不得超過 100 毫升，並須裝在塑膠袋內接受安檢。此為第三方平台資料，請向航空公司確認。",
+   "source": "https://www.alternativeairlines.com/green-africa-airways",
+   "quote": "any fluid exceeding 100ml and items containing fluid must be placed in a plastic bag for security check."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "title": "備用電池與電子菸",
+   "text": "備用電池和電子菸只能放手提行李，不可託運。超過 160Wh 的電子裝置和備用電池，手提與託運都不接受。",
+   "source": "https://greenafrica.com/check-in/terms",
+   "quote": "Spare Batteries: Checked Baggage ✗, Hand Baggage ✓; Electronic Devices & Spare Batteries >160Wh: ✗ / ✗"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "title": "平衡車、尖銳物品與槍枝",
+   "text": "平衡車等自動平衡裝置，手提與託運都不接受。尖銳、有刃或鈍器類工具只能託運；槍枝須先獲核准，也只能託運。",
+   "source": "https://greenafrica.com/check-in/terms",
+   "quote": "Self-Balancing Devices: ✗ / ✗; Pointed, edged or blunt tools: Checked ✓, Hand ✗; Firearms (if approved): Checked ✓, Hand ✗"
+  }
+ ],
+ "gaps": [
+  "官網 fare-categories、FAQ 與條款頁的內容由 cms.greenafrica.com 提供，該主機回應 Cloudflare 驗證頁，未能讀取。",
+  "gFlex 額度矛盾：第三方平台寫 20 公斤，官網訂位頁寫 23 公斤，採用官網。",
+  "官網訂位頁程式另列超重費每公斤 900 奈拉，無法確認是否為現行價格，未列入。",
+  "嬰兒加額：第三方平台稱帶嬰兒的旅客多 5 公斤託運額度，官網未能查證，未列入。",
+  "未逐一確認現行航班；依官網仍開放訂位與 2026 年版權標示判斷為營運中。",
+  "行動電源的個數限制與機上使用規定、100 至 160Wh 電池是否須核准、運動器材、樂器、超大行李與嬰兒車規定查不到。",
+  "第三方平台稱 2020 年 6 月起超額行李只能在機場加購，官網訂位流程則有加購行李的選項，採用官網。"
+ ]
+}

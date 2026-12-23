@@ -1,0 +1,828 @@
+{
+ "iata": "HZ",
+ "name": "極光航空（俄羅斯）",
+ "nameEn": "Aurora Airlines",
+ "country": "RU",
+ "checkedOn": "2026-12-23",
+ "website": "https://www.flyaurora.ru",
+ "status": "active",
+ "sources": [
+  "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+  "https://www.flyaurora.ru/static/information/carriage-rules/passengers-with-disabilities/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D1%8B%D1%85_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BE%D0%BA_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_%D0%B8_%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2_%D0%98%D0%B7%D0%B4._08.pdf",
+  "https://www.flyaurora.ru/services/passengers/excess-baggage/",
+  "https://www.flyaurora.ru/information/carriage-rules/sports-equipment/",
+  "https://www.flyaurora.ru/information/passengers/rules-fare-application/"
+ ],
+ "notes": "適用掛 HZ 班號的自營航班。與俄羅斯航空（Aeroflot）聯營、掛 SU 班號的航班另有規定：商務艙 Базовый 票種 1 件 32 公斤、其餘 2 件 32 公斤；經濟艙 Максимум 票種 2 件 23 公斤，Лайт、Промо Лайт 不含託運，其餘 1 件 23 公斤。額度依機型、航線與票種而異，以機票標示為準。手提限重依機型不同，此處填適用範圍內較低的數字。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "含託運的票種",
+    "不含託運的不可退票票種"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "DHC-8",
+    "DHC-6/L-410",
+    "TB2"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "DHC-6/L-410",
+    "TB2",
+    "Ми-8",
+    "不含託運的不可退票票種"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "RBD I",
+    "其他商務艙票種"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "含託運的票種"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "Международные, межрегиональные | A319, A320neo, B737, SSJ-100 | Эконом-класс: 1 место 23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "不含託運的不可退票票種"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "не предусмотрен** … Применяется для невозвратных тарифов, на которых не предусмотрена норма бесплатного провоза багажа."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "UUS",
+    "ITU",
+    "DEE",
+    "OHH",
+    "NGK"
+   ],
+   "to": [
+    "UUS",
+    "ITU",
+    "DEE",
+    "OHH",
+    "NGK"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "Внутриобластные, внутрикраевые | DHC-8 | Эконом-класс: 1 место 23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "DHC-8"
+   ],
+   "from": [
+    "VVO",
+    "KVR",
+    "TLY",
+    "DHG",
+    "NEI",
+    "AEM",
+    "ETL",
+    "EDN"
+   ],
+   "to": [
+    "VVO",
+    "KVR",
+    "TLY",
+    "DHG",
+    "NEI",
+    "AEM",
+    "ETL",
+    "EDN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "Внутриобластные, внутрикраевые | DHC-8 | Эконом-класс: 1 место 23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "DHC-6/L-410"
+   ],
+   "from": [
+    "VVO",
+    "KVR",
+    "TLY",
+    "DHG",
+    "NEI",
+    "AEM",
+    "ETL",
+    "EDN"
+   ],
+   "to": [
+    "VVO",
+    "KVR",
+    "TLY",
+    "DHG",
+    "NEI",
+    "AEM",
+    "ETL",
+    "EDN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-6, L-410 | Эконом-класс: 1 место 10 кг | ручная кладь 1 место 5 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "TB2"
+   ],
+   "from": [
+    "VVO",
+    "KVR",
+    "TLY",
+    "DHG",
+    "NEI",
+    "AEM",
+    "ETL",
+    "EDN"
+   ],
+   "to": [
+    "VVO",
+    "KVR",
+    "TLY",
+    "DHG",
+    "NEI",
+    "AEM",
+    "ETL",
+    "EDN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "TB2 | Эконом-класс: багаж 0 кг | ручная кладь 1 место 10 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "DHC-8"
+   ],
+   "from": [
+    "KHV"
+   ],
+   "to": [
+    "NLI",
+    "GVN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "Внутриобластные, внутрикраевые | DHC-8 | Эконом-класс: 1 место 23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "DHC-6/L-410"
+   ],
+   "from": [
+    "KHV"
+   ],
+   "to": [
+    "NLI",
+    "GVN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-6, L-410 | Эконом-класс: 1 место 10 кг | ручная кладь 1 место 5 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "TB2"
+   ],
+   "from": [
+    "KHV"
+   ],
+   "to": [
+    "NLI",
+    "GVN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "TB2 | Эконом-класс: багаж 0 кг | ручная кладь 1 место 10 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "DHC-6/L-410"
+   ],
+   "from": [
+    "KHV"
+   ],
+   "to": [
+    "KVR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-6, L-410 | Эконом-класс: 1 место 10 кг | ручная кладь 1 место 5 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "TB2"
+   ],
+   "from": [
+    "KHV"
+   ],
+   "to": [
+    "KVR"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "TB2 | Эконом-класс: багаж 0 кг | ручная кладь 1 место 10 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Ми-8"
+   ],
+   "from": [
+    "KHV"
+   ],
+   "to": [
+    "KVR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 203,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "Ми-8 | Эконом-класс: 1 место 20 кг | ручная кладь 1 место 10 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "不含託運的不可退票票種"
+   ],
+   "from": [
+    "KHV"
+   ],
+   "to": [
+    "KVR"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-8*, Ан-24, Ан-26, Як-40/42, Ми-8 | Эконом-класс: не предусмотрен**"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "DHC-6/L-410"
+   ],
+   "from": [
+    "UUS"
+   ],
+   "to": [
+    "GVN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-6, L-410 | Эконом-класс: 1 место 10 кг | ручная кладь 1 место 5 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "TB2"
+   ],
+   "from": [
+    "UUS"
+   ],
+   "to": [
+    "GVN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "TB2 | Эконом-класс: багаж 0 кг | ручная кладь 1 место 10 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Ми-8"
+   ],
+   "from": [
+    "UUS"
+   ],
+   "to": [
+    "GVN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 203,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "Ми-8 | Эконом-класс: 1 место 20 кг | ручная кладь 1 место 10 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "不含託運的不可退票票種"
+   ],
+   "from": [
+    "UUS"
+   ],
+   "to": [
+    "GVN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-8*, Ан-24, Ан-26, Як-40/42, Ми-8 | Эконом-класс: не предусмотрен**"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-8, Ан-24, Ан-26, Як-40/42 | Класс Комфорт: 2 места по 23 кг | 1 место 5 кг"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "其他商務艙票種"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "A319, A320neo, B737, SSJ-100 | Бизнес-класс: 2 места по 32 кг | 1 место 15 кг"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "RBD I"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "rbd": true,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "1 места по 32 кг* … * Применяется для тарифов класса «I»."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    50,
+    32,
+    18
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "此為 DHC-8 標準。A319、A320neo、B737、SSJ-100 為 10 公斤、55×40×20 公分；DHC-6、L-410 為 5 公斤、30×30×20 公分。",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-8, Ан-24, Ан-26, Як-40/42 | Эконом-класс: ручная кладь 1 место 5 кг; 50 см в длину, 32 см в ширину, 18 см в высоту … DHC-8, Ан-24, МИ-8"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    50,
+    32,
+    18
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-8, Ан-24, Ан-26, Як-40/42 | Класс Комфорт: ручная кладь 1 место 5 кг"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "A319、A320neo 的高度上限為 25 公分。",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "A319, A320neo, B737, SSJ-100 | Бизнес-класс: ручная кладь 1 место 15 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "VVO",
+    "KVR",
+    "TLY",
+    "DHG",
+    "NEI",
+    "AEM",
+    "ETL",
+    "EDN"
+   ],
+   "to": [
+    "VVO",
+    "KVR",
+    "TLY",
+    "DHG",
+    "NEI",
+    "AEM",
+    "ETL",
+    "EDN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    30,
+    30,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "此為 DHC-6、L-410 標準。DHC-8 為 5 公斤、50×32×18 公分；TB2 為 10 公斤、45×35×15 公分。",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-6, L-410 | Эконом-класс: ручная кладь 1 место 5 кг; 30 см в длину, 30 см в ширину, 20 см в высоту"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KHV"
+   ],
+   "to": [
+    "KVR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    30,
+    30,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "此為 DHC-6、L-410 標準。DHC-8 為 5 公斤、50×32×18 公分；TB2 為 10 公斤、45×35×15 公分。",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-6, L-410 | Эконом-класс: ручная кладь 1 место 5 кг; 30 см в длину, 30 см в ширину, 20 см в высоту"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "UUS"
+   ],
+   "to": [
+    "GVN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    30,
+    30,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "此為 DHC-6、L-410 標準。DHC-8 為 5 公斤、50×32×18 公分；TB2 為 10 公斤、45×35×15 公分。",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "DHC-6, L-410 | Эконом-класс: ручная кладь 1 место 5 кг; 30 см в длину, 30 см в ширину, 20 см в высоту"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運與嬰兒車",
+   "text": "未滿 2 歲且不占位的嬰兒可託運 1 件 10 公斤，三邊合計不超過 115 公分；TB2 機型不提供，Лайт 票種的嬰兒也沒有託運額度。同行嬰兒車可另外免費託運，重量不超過 23 公斤。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.flyaurora.ru/static/information/carriage-rules/passengers-with-disabilities/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D1%8B%D1%85_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BE%D0%BA_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_%D0%B8_%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2_%D0%98%D0%B7%D0%B4._08.pdf",
+   "quote": "Норма бесплатного провоза багажа для ребенка в возрасте до 2 лет … составляет 1 место весом не более 10 кг и суммой измерений не более 115 см"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "小型機的行李限制",
+   "text": "DHC-6、L-410 航班只能託運 1 件 10 公斤（三邊合計 115 公分），手提 5 公斤、30×30×20 公分。TB2 航班沒有免費託運，手提 10 公斤、45×35×15 公分。直升機 Ми-8 可託運 1 件 20 公斤，手提 10 公斤。",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "115 см в сумме 3-х измерений – на рейсах, выполняющихся на ВС DHC-6 и L-410"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "經濟艙加購行李",
+   "text": "經濟艙額外行李每件 23 公斤、三邊合計 203 公分以內，第 1 件與第 2 件起分別計費。濱海邊疆區、哈巴羅夫斯克邊疆區及薩哈林州內的航線另按公斤計費，每公斤 38 至 400 盧布。",
+   "cabins": [
+    "economy"
+   ],
+   "fee": "第 1 件 4,500 盧布／51 歐元；第 2 件起 7,000 盧布／79 歐元（國內／國際）",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "Место багажа | до 23 кг | до 203 см | Эконом | Первое место | 51 | 4 500; Второе и последующие места | 79 | 7 000"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "官網預付超額行李八折",
+   "text": "在官網付款購買超額行李可享 20% 折扣，最晚須於起飛前 3 小時完成。薩哈林州、哈巴羅夫斯克與濱海邊疆區的補貼航線不適用，超大、過重行李和動物也不適用。",
+   "source": "https://www.flyaurora.ru/services/passengers/excess-baggage/",
+   "quote": "предлагает скидку 20% при оплате сверхнормативного багажа на сайте"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件最重 50 公斤。超過 30 公斤就算過重行李，須事先取得同意，至少於起飛前 36 小時申請。經濟艙額度內的行李若超重，23 至 32 公斤收 3,500 盧布，32 至 50 公斤收 5,000 盧布。",
+   "kg": 50,
+   "fee": "額度內行李：至 32 公斤 3,500 盧布／40 歐元；至 50 公斤 5,000 盧布／57 歐元",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "Превышение веса | до 32 кг | Эконом | Место, входящее в норму багажа | 40 | 3 500; до 50 кг | 57 | 5 000"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "三邊合計超過 203 公分的行李須事先申請並付費。經濟艙額度內的行李依重量收 7,000 至 12,000 盧布，額外加購的超大行李費用更高。",
+   "maxLinearCm": 203,
+   "cabins": [
+    "economy"
+   ],
+   "fee": "額度內行李：23 公斤內 7,000、32 公斤內 10,500、50 公斤內 12,000 盧布（國際 79／119／136 歐元）",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "Превышение размера | до 23 кг | свыше 203 см | Эконом | Место, входящее в норму багажа | 79 | 7 000"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "滑雪、雪板、曲棍球、高爾夫、釣具、衝浪潛水器材與單車，各算 1 件並計入免費託運額度；沒有託運額度的機票須付費。超大器材最晚於起飛前 36 小時申請。",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/sports-equipment/",
+   "quote": "Расценивается как 1 место и входит в норму бесплатного провоза багажа следующее оборудование"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊合計不超過 135 公分的樂器可當作 1 件手提行李，重量仍須符合手提限制，且不能再帶其他手提行李。超過 135 公分的吉他須於起飛前 36 小時取得同意，每班名額有限。",
+   "maxLinearCm": 135,
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "один музыкальный инструмент с габаритами по сумме трех измерений не более 135 см"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能手提，每人最多 2 個，須防止短路，並放在前方座位下或椅背袋，不可放在頭頂置物櫃。機上不可替它充電，也不可用它為其他裝置充電。",
+   "source": "https://www.flyaurora.ru/static/information/carriage-rules/passengers-with-disabilities/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D1%8B%D1%85_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BE%D0%BA_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_%D0%B8_%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2_%D0%98%D0%B7%D0%B4._08.pdf",
+   "quote": "на одно лицо можно перевозить не более двух зарядных банков"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動平衡車等代步工具",
+   "text": "使用鋰電池的電動獨輪車、平衡車、懸浮滑板等個人代步工具不可託運，也不可手提，只能依危險品程序運送。",
+   "source": "https://www.flyaurora.ru/static/information/carriage-rules/passengers-with-disabilities/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D1%8B%D1%85_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BE%D0%BA_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_%D0%B8_%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2_%D0%98%D0%B7%D0%B4._08.pdf",
+   "quote": "Запрещена перевозка в качестве зарегистрированного багажа и ручной клади малогабаритных средств для личного передвижения"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物不計入免費行李額度，須事先申請並付費。連籠 8 公斤以內可帶進客艙，一般收 4,500 盧布；15 公斤以內須於起飛前 36 小時申請，另購隔壁座位。放在貨艙，23 公斤以內收 4,500 盧布，更重或超大者費用較高。",
+   "fee": "4,500 盧布／51 歐元起",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "Животное в салоне | до 8 кг | Бизнес/Эконом | 51 | 4 500"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "隨身免費物品",
+   "text": "除手提行李外，可另帶 1 個 5 公斤以內、三邊合計不超過 80 公分的背包，或 1 個手提包或公事包，以及外套、花束和飛行中使用的嬰兒食品。",
+   "source": "https://www.flyaurora.ru/information/carriage-rules/transportation-of-baggage-and-hand-luggage/",
+   "quote": "рюкзак, весом не более 5 кг и габаритами по сумме трех измерений не более 80 см"
+  }
+ ],
+ "gaps": [
+  "官網退改票頁列出 Эконом Лайт、Промо、Бюджет、Оптима、Оптима Плюс、Стандарт 與 Бизнес Лайт、Стандарт、Плюс 等票種，但未公布 HZ 自營航班各票種的額度，因此以有無託運及 I 艙表示。",
+  "官網未公布各航線固定使用的機型；濱海邊疆區內與 KHV–KVR、UUS–GVN 列出可能機型的額度範圍。Ulan-Ude–Khuzhir 等無法對應機場代碼的小型機航線只寫在特殊規則。",
+  "手提限重依機型而異，資料格式無法分機型。經濟艙一般填 DHC-8 的 5 公斤（噴射機為 10 公斤），可能使用 DHC-6、L-410 的航線填 30×30×20 公分。",
+  "運送規則 PDF 另提到 Aeroflot Bonus 會員加額，但寫在 SU 聯營航班條文，HZ 班號是否適用未明說。",
+  "過重行李的門檻不一致：行李頁與運送規則的定義寫超過 30 公斤，運送規則 4.2.1 條寫超過 32 公斤，採 30 公斤。",
+  "核對時官網直接連線只回傳瀏覽器驗證頁，因此以同日稍早存下的官網頁面與運送規則第 08 版 PDF 逐條核對。"
+ ]
+}

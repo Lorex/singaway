@@ -1,0 +1,307 @@
+{
+  "iata": "OI",
+  "name": "Hinterland Aviation",
+  "nameEn": "Hinterland Aviation",
+  "country": "AU",
+  "website": "https://www.hinterlandaviation.com.au",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.hinterlandaviation.com.au/flying-with-us/",
+    "https://www.hinterlandaviation.com.au/terms-conditions/",
+    "https://www.hinterlandaviation.com.au/wp-content/uploads/2024/02/dangerous-goods-info.pdf",
+    "https://www.hinterlandaviation.com.au/wp-content/uploads/2024/02/Hinterland-Disability-Plan-V1-August-2023.pdf",
+    "https://www.hinterlandaviation.com.au/wp-content/uploads/2026/09/cape-1.pdf",
+    "https://www.hinterlandaviation.com.au/wp-content/uploads/2026/05/LFS-display-Poster-BB-1J.pdf",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=OI"
+  ],
+  "notes": "僅經營澳洲昆士蘭國內線（凱恩斯、約克角、托雷斯海峽、湯斯維爾－棕櫚島），全機單一艙等。採計重制。一般航線 20 公斤為託運與隨身合計，行李原則上都要託運，只有小型軟式手提包可帶進客艙。湯斯維爾－棕櫚島依官網 FAQ 另計。費用為澳幣。IATA 官網查得代碼 OI 登記於本公司。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deal",
+        "Regular",
+        "Flex",
+        "Palm Island Shoppers Fare"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "families": [
+        "*"
+      ],
+      "totalKg": 20,
+      "notes": "20 公斤為託運與隨身行李合計。單件不得超過 25 公斤。",
+      "source": "https://www.hinterlandaviation.com.au/flying-with-us/",
+      "quote": "20kg is the permitted allowance per paid fare. This is a combined total of checked and carry-on bags."
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "TSV"
+      ],
+      "to": [
+        "PMK"
+      ],
+      "scope": "domestic",
+      "families": [
+        "Deal",
+        "Regular",
+        "Saver",
+        "Flex"
+      ],
+      "totalKg": 20,
+      "notes": "單件不得超過 25 公斤。",
+      "source": "https://www.hinterlandaviation.com.au/flying-with-us/",
+      "quote": "All passengers have an allowance of 20kg for checked in baggage, and 6kg for carry-on baggage."
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "TSV"
+      ],
+      "to": [
+        "PMK"
+      ],
+      "scope": "domestic",
+      "families": [
+        "Palm Island Shoppers Fare",
+        "Shopper Fare",
+        "Shopper"
+      ],
+      "totalKg": 35,
+      "notes": "條款列在湯斯維爾進出票價項下，不在網路販售，須電洽航空公司。單件不得超過 25 公斤。",
+      "source": "https://www.hinterlandaviation.com.au/flying-with-us/",
+      "quote": "If you are travelling on a Shopper Fare, your checked baggage limit is increased to 35kg."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "families": [
+        "*"
+      ],
+      "pieces": 0,
+      "personalPieces": 1,
+      "notes": "僅限小型軟式手提包，重量計入 20 公斤合計額度；放不進椅背袋的物品會收進貨艙。",
+      "source": "https://www.hinterlandaviation.com.au/terms-conditions/",
+      "quote": "no carry-on baggage will be allowed other than small, soft handbags. A 20kg checked baggage limit (Including Hand Luggage) applies to all scheduled services."
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "TSV"
+      ],
+      "to": [
+        "PMK"
+      ],
+      "scope": "domestic",
+      "families": [
+        "*"
+      ],
+      "totalKg": 6,
+      "source": "https://www.hinterlandaviation.com.au/flying-with-us/",
+      "quote": "All passengers have an allowance of 20kg for checked in baggage, and 6kg for carry-on baggage."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "CNS"
+      ],
+      "to": [
+        "CTN",
+        "CUQ",
+        "KWM",
+        "EDR"
+      ],
+      "title": "凱恩斯航線超額行李費",
+      "text": "往返庫克敦、科恩、科瓦尼亞馬與波姆普勞的航班，超出 20 公斤的行李每公斤收 5.50 澳幣。超額行李採候補運送，不保證與旅客同班。",
+      "fee": "AUD 5.50／公斤",
+      "source": "https://www.hinterlandaviation.com.au/flying-with-us/",
+      "quote": "Cooktown, Coen, Kowanyama and Pormpuraaw flights are all charged at $5.50/kg"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "每件行李不得超過 25 公斤，超過者不收。",
+      "kg": 25,
+      "source": "https://www.hinterlandaviation.com.au/terms-conditions/",
+      "quote": "Items must not exceed 25kg."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒無行李額度",
+      "text": "未滿 2 歲、不占位的嬰兒沒有託運行李額度，每位成人限帶 1 名。",
+      "source": "https://www.hinterlandaviation.com.au/wp-content/uploads/2024/02/Hinterland-Disability-Plan-V1-August-2023.pdf",
+      "quote": "Please note that lap-infants are not eligible for checked baggage allowances."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度與成人相同",
+      "text": "兒童的行李額度與成人相同。",
+      "source": "https://www.hinterlandaviation.com.au/terms-conditions/",
+      "quote": "Children are entitled to the same baggage allowance as adults."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具免費託運",
+      "text": "旅客所需的輪椅、柺杖或義肢可免費放入貨艙，須在訂位前告知航空公司。",
+      "source": "https://www.hinterlandaviation.com.au/terms-conditions/",
+      "quote": "Items such as wheelchairs, crutches or prosthetics required by special needs passengers may be carried in the aircraft hold at no extra charge"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "多件輔具與電動輪椅",
+      "text": "攜帶兩種不同醫療輔具不另收費，每件不得超過 40 公斤，並須在起飛 48 小時前通知；第二件同類輔具要收超額費。電動輪椅與鋰電池供電的行動輔具目前不載運。",
+      "kg": 40,
+      "source": "https://www.hinterlandaviation.com.au/wp-content/uploads/2024/02/Hinterland-Disability-Plan-V1-August-2023.pdf",
+      "quote": "Hinterland Aviation does not transport any battery operated mobility devices or lithium battery powered devices at this time."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用電池與行動電源",
+      "text": "備用鋰電池與行動電源只能隨身攜帶，端子須有防短路保護。100 Wh 以下可攜帶；超過 100 至 160 Wh 須航空公司同意，每人最多 2 顆；超過 160 Wh 禁止攜帶。",
+      "source": "https://www.hinterlandaviation.com.au/wp-content/uploads/2024/02/dangerous-goods-info.pdf",
+      "quote": "Lithium ion batteries – exceeding 100Wh up to 160Wh (rechargeable) NOTE: only two spares per passenger are permitted."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "槍枝（含弩）與彈藥須經航空公司同意並出示執照，只能託運。槍枝須退彈並置於上鎖箱盒，彈藥須另外包裝上鎖；彈藥每人毛重不得超過 5 公斤，不可與他人合併計算。",
+      "source": "https://www.hinterlandaviation.com.au/wp-content/uploads/2024/02/dangerous-goods-info.pdf",
+      "quote": "Not carry more than 5kg gross of ammunition*, (multiple passenger allowances cannot be combined)."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "CNS"
+      ],
+      "to": [
+        "CTN",
+        "CUQ",
+        "KWM",
+        "EDR",
+        "IRG"
+      ],
+      "title": "凱恩斯出發航線的寵物",
+      "text": "往返庫克敦、科恩、科瓦尼亞馬、洛克哈特河與波姆普勞的航班，寵物只能放貨艙，運輸籠高度不得超過 36 公分，訂位時須先告知並取得確認。",
+      "source": "https://www.hinterlandaviation.com.au/flying-with-us/",
+      "quote": "The maximum container height permitted is 36 centimetres."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "TSV"
+      ],
+      "to": [
+        "PMK"
+      ],
+      "title": "湯斯維爾－棕櫚島的寵物",
+      "text": "往返湯斯維爾與棕櫚島的航班可帶小型寵物，須裝在可上鎖的航空認證籠，尺寸上限 73 × 45 × 54 公分，並經機組與同機旅客同意。",
+      "source": "https://www.hinterlandaviation.com.au/flying-with-us/",
+      "quote": "The cage must measure no larger than 730 mm long x 450 mm wide x 540 mm high and must be airline-certified and lockable."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "HID"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "霍恩島與托雷斯海峽的寵物",
+      "text": "往返霍恩島與托雷斯海峽各島的航班可帶小型寵物，須裝在可上鎖的航空認證籠，尺寸上限 73 × 45 × 54 公分，並經機組與同機旅客同意。",
+      "source": "https://www.hinterlandaviation.com.au/flying-with-us/",
+      "quote": "The cage must measure no larger than 730 mm long x 450 mm wide x 540 mm high and must be airline-certified and lockable."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行李須完整封閉",
+      "text": "行李須以拉鍊、扣鎖等完整封閉，破損或未關妥的不收；鞋子、水瓶等物品不可掛在行李外面。",
+      "source": "https://www.hinterlandaviation.com.au/terms-conditions/",
+      "quote": "All baggage presented for carriage must be fully enclosed and securely sealed at the time of check-in and loading."
+    }
+  ],
+  "gaps": [
+    "運送條款稱所有定期航班均為 20 公斤（含手提），但 FAQ 寫明湯斯維爾－棕櫚島為託運 20 公斤另加隨身 6 公斤，本檔棕櫚島航線採較具體的 FAQ。",
+    "官網沒有托雷斯海峽與洛克哈特河專屬的行李額度，依條款「所有定期航班」套用 20 公斤；該條標題只列凱恩斯、約克角、棕櫚島與湯斯維爾。",
+    "凱恩斯以外航線（棕櫚島、托雷斯海峽、洛克哈特河）的超重費率官網未公布。",
+    "官網未公布行李尺寸上限、嬰兒車、運動器材與樂器的規定及收費。",
+    "票種名稱不一：條款寫 Saver (S)，票種頁寫 Regular (S)，視為同一種。",
+    "Local (L) 居民票與 Local Fare Scheme 補助票限符合資格的居民，官網未另訂行李額度，依「所有定期航班」套用 20 公斤。",
+    "槍枝與彈藥的包裝，FAQ 要求彈藥放在另一個袋子，危險物品說明 PDF 則允許同箱但彈藥須有第二層上鎖容器，本檔採較嚴格的 FAQ。"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+ "iata": "XE",
+ "name": "JSX 航空",
+ "nameEn": "JSX",
+ "country": "US",
+ "website": "https://www.jsx.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flights.jsx.com/en/club-jsx",
+  "https://flights.jsx.com/en/flights-from-los-angeles",
+  "https://sales.jsx.com/agency",
+  "https://flights.jsx.com/en/this-is-how-we-fly",
+  "https://sales.jsx.com/agency-faqs",
+  "https://sales.jsx.com/scottsdale-to-cabo-route-announcement",
+  "https://www.nerdwallet.com/travel/learn/jsx-review",
+  "https://www.going.com/guides/jsx-air-carrier",
+  "https://baggagepolicies.com/jsx-baggage-policy-breakdown-smart-rules-to-save-money-fast/",
+  "https://en.wikipedia.org/wiki/JSX_(airline)"
+ ],
+ "notes": "美國公共包機型態的定期航班業者，以 30 人座客機飛行美國境內與墨西哥，按座位售票，只有單一艙等與 Hop On、All In 兩種票種。官網行李與費用頁無法讀取。官方子網站只寫含 2 件託運、最多 3 件，與第三方資料的件數相符。各票種的重量、費用與尺寸均為第三方資料，取自 NerdWallet（2026-11-17 更新）與 baggagepolicies.com。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Hop On",
+    "All In"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Hop On"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.nerdwallet.com/travel/learn/jsx-review",
+   "quote": "Hop On fares include two checked bags of up to 50 pounds each plus a small personal item, such as a purse or backpack."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "All In"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 3,
+   "kgEach": 23,
+   "source": "https://www.nerdwallet.com/travel/learn/jsx-review",
+   "quote": "All In fares get a third free checked bag up to 50 pounds."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    28
+   ],
+   "source": "https://baggagepolicies.com/jsx-baggage-policy-breakdown-smart-rules-to-save-money-fast/",
+   "quote": "Only small personal items fitting under the seat (max 13″ W × 11″ H × 17″ D) are permitted in the cabin."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超件費",
+   "text": "超過票種免費件數的託運行李，每件收 50 美元。Hop On 與 All In 費率相同。（第三方資料）",
+   "fee": "USD 50",
+   "source": "https://www.nerdwallet.com/travel/learn/jsx-review",
+   "quote": "For both fare types, additional and overweight bags cost $50 each."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "單件超過 50 磅（23 公斤）收 50 美元，可與超件費累計。特別大或特別重的行李請在 48 小時前告知航空公司。（第三方資料）",
+   "fee": "USD 50",
+   "source": "https://baggagepolicies.com/jsx-baggage-policy-breakdown-smart-rules-to-save-money-fast/",
+   "quote": "$50 per overweight bag"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "沒有座位上方置物櫃",
+   "text": "飛機沒有座位上方置物櫃，客艙只能帶放得進前方座位下的個人物品。滾輪登機箱須託運並計入免費件數（這一點為第三方資料）。",
+   "source": "https://flights.jsx.com/en/this-is-how-we-fly",
+   "quote": "With just 30 seats on each plane and no overhead bins onboard"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、滑雪板與單板視為一般託運行李，計入免費件數。超重或超大時每項收 50 美元。（第三方資料）",
+   "fee": "USD 50",
+   "source": "https://baggagepolicies.com/jsx-baggage-policy-breakdown-smart-rules-to-save-money-fast/",
+   "quote": "Golf clubs, skis, and snowboards are treated as standard checked bags"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具",
+   "text": "輪椅等輔具可免費託運，不計入行李額度，以高 40 吋、寬 38 吋（約 102×97 公分）為限。使用電池的輔具請在出發前聯絡航空公司。（第三方資料）",
+   "source": "https://baggagepolicies.com/jsx-baggage-policy-breakdown-smart-rules-to-save-money-fast/",
+   "quote": "Checked free of charge and do not count against your baggage allowance"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "電池無法拆卸的智慧行李箱不能託運，也不能帶上機。電池可拆的行李箱託運時，須取出電池並帶進客艙。（第三方資料）",
+   "source": "https://baggagepolicies.com/jsx-baggage-policy-breakdown-smart-rules-to-save-money-fast/",
+   "quote": "Bags with non-removable lithium batteries are strictly prohibited"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "小型貓狗可放在座位下的提籠，每航段收 100 美元，提籠以 13×11×17 吋（約 33×28×43 公分）為限。79 磅（約 36 公斤）以下的較大型犬須加購座位。每班機最多 5 隻。（第三方資料）",
+   "fee": "USD 100",
+   "source": "https://www.nerdwallet.com/travel/learn/jsx-review",
+   "quote": "pets small enough to fit under incur just a $100 fee each way."
+  }
+ ],
+ "gaps": [
+  "官網 www.jsx.com 的常見問題、費用、寵物與運送契約頁都須以瀏覽器載入，但網站中斷連線，未能核對原文。官方子網站只證實含 2 件、最多 3 件託運",
+  "個人物品件數：NerdWallet 寫 1 件，baggagepolicies.com 寫 2 件，採較少的 1 件",
+  "查不到託運行李的三邊合計上限與超大費",
+  "查不到嬰兒、樂器與行動電源規定",
+  "第三方資料沒有說明墨西哥航線的額度是否不同，暫以相同額度處理"
+ ]
+}

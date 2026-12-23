@@ -1,0 +1,987 @@
+{
+  "iata": "H9",
+  "name": "喜馬拉雅航空",
+  "nameEn": "Himalaya Airlines",
+  "country": "NP",
+  "website": "https://www.himalaya-airlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.himalaya-airlines.com/services/baggage-information/658-free-baggage-allowance",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DMM.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-RUH.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DXB.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DOH.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KUL.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DAC.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KWI.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KMG.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-LXA.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-PVG.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-SZX.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-CKG.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-PKX.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-TAO.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/DAC-DOH.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/DAC-DMM.pdf",
+    "https://www.himalaya-airlines.com/images/baggage/FBA/DAC-DXB.pdf",
+    "https://www.himalaya-airlines.com/services/baggage-information/747-hand-baggage",
+    "https://www.himalaya-airlines.com/services/baggage-information/751-excess-baggage",
+    "https://www.himalaya-airlines.com/services/baggage-information/748-frequently-asked-questions",
+    "https://www.himalaya-airlines.com/during-your-trip/special-assistance",
+    "https://www.himalaya-airlines.com/services/general-conditions-of-carriage",
+    "https://www.himalaya-airlines.com/during-your-trip/health-safety",
+    "https://www.himalaya-airlines.com/services/online-check-in"
+  ],
+  "notes": "只營運國際線，官網艙等頁只列經濟艙。額度依航線、方向與訂位艙等（RBD）而定，資料取自官網各航線的額度 PDF。飛往加德滿都的部分航線依 RBD 分級，其中 U 艙不含免費託運。官網沒有對應的票種名稱，請以機票所示為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/K/L/G/V/T/S/N/H/Q/E",
+        "RBD B",
+        "RBD U"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/K/L/G/V/T/S/N/H/Q/E/B",
+        "RBD U"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/K/L/G",
+        "RBD V/T/S/N",
+        "RBD H/Q/E/B"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y",
+        "RBD M/K/L/G/V/T/S/N/H/Q/E/B",
+        "RBD U"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y",
+        "RBD M/K/L/G",
+        "RBD V/T/S/N/H/Q/E/B"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "DMM"
+      ],
+      "oneWay": true,
+      "totalKg": 25,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DMM.pdf",
+      "quote": "KTM-DMM | 25 kg | All RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "RUH"
+      ],
+      "oneWay": true,
+      "totalKg": 25,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-RUH.pdf",
+      "quote": "KTM-RUH | 25 kg | All RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "DXB"
+      ],
+      "oneWay": true,
+      "totalKg": 25,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DXB.pdf",
+      "quote": "KTM-DXB | 25 kg | All RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "DOH"
+      ],
+      "oneWay": true,
+      "totalKg": 25,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DOH.pdf",
+      "quote": "KTM-DOH | 25 kg | All RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "KUL"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KUL.pdf",
+      "quote": "KTM-KUL | 30 kg | All RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "DAC"
+      ],
+      "oneWay": true,
+      "totalKg": 20,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DAC.pdf",
+      "quote": "KTM-DAC | 20 kg | All RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "KWI"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KWI.pdf",
+      "quote": "KTM-KWI | 30 kg | All RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/K/L/G/V/T/S/N/H/Q/E"
+      ],
+      "from": [
+        "DMM"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DMM.pdf",
+      "quote": "DMM-KTM | 40 kg | Y/M/K/L/G/V/T/S/N/H/Q/E RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD B"
+      ],
+      "from": [
+        "DMM"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DMM.pdf",
+      "quote": "DMM-KTM | 30 kg | B RBD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD U"
+      ],
+      "from": [
+        "DMM"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "pieces": 0,
+      "rbd": true,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DMM.pdf",
+      "quote": "DMM-KTM | 0 kg | U RBD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/K/L/G/V/T/S/N/H/Q/E"
+      ],
+      "from": [
+        "RUH"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-RUH.pdf",
+      "quote": "RUH-KTM | 40 kg | Y/M/K/L/G/V/T/S/N/H/Q/E RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD B"
+      ],
+      "from": [
+        "RUH"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-RUH.pdf",
+      "quote": "RUH-KTM | 30 kg | B RBD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD U"
+      ],
+      "from": [
+        "RUH"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "pieces": 0,
+      "rbd": true,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-RUH.pdf",
+      "quote": "RUH-KTM | 0 kg | U RBD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/K/L/G/V/T/S/N/H/Q/E"
+      ],
+      "from": [
+        "KWI"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KWI.pdf",
+      "quote": "KWI-KTM | 40 kg | Y/M/K/L/G/V/T/S/N/H/Q/E RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD B"
+      ],
+      "from": [
+        "KWI"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KWI.pdf",
+      "quote": "KWI-KTM | 30 kg | B RBD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD U"
+      ],
+      "from": [
+        "KWI"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "pieces": 0,
+      "rbd": true,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KWI.pdf",
+      "quote": "KWI-KTM | 0 kg | U RBD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/K/L/G/V/T/S/N/H/Q/E/B"
+      ],
+      "from": [
+        "DOH"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DOH.pdf",
+      "quote": "DOH-KTM | 40 kg | Y/M/K/L/G/V/T/S/N/H/Q/E/B RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD U"
+      ],
+      "from": [
+        "DOH"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "pieces": 0,
+      "rbd": true,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DOH.pdf",
+      "quote": "DOH-KTM | 0 kg | U RBD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/K/L/G"
+      ],
+      "from": [
+        "DXB"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DXB.pdf",
+      "quote": "DXB-KTM | 40 kg | Y/M/K/L/G RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD V/T/S/N"
+      ],
+      "from": [
+        "DXB"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DXB.pdf",
+      "quote": "DXB-KTM | 35 kg | V/T/S/N RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD H/Q/E/B"
+      ],
+      "from": [
+        "DXB"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DXB.pdf",
+      "quote": "DXB-KTM | 30 kg | H/Q/E/B RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y"
+      ],
+      "from": [
+        "KUL"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KUL.pdf",
+      "quote": "KUL-KTM | 40 kg | Y RBD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD M/K/L/G/V/T/S/N/H/Q/E/B"
+      ],
+      "from": [
+        "KUL"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KUL.pdf",
+      "quote": "KUL-KTM | 35 kg | M/K/L/G/V/T/S/N/H/Q/E/B RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD U"
+      ],
+      "from": [
+        "KUL"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "pieces": 0,
+      "rbd": true,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KUL.pdf",
+      "quote": "KUL-KTM | 0 kg | U RBD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y"
+      ],
+      "from": [
+        "DAC"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DAC.pdf",
+      "quote": "DAC-KTM | 40 kg | Y RBD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD M/K/L/G"
+      ],
+      "from": [
+        "DAC"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DAC.pdf",
+      "quote": "DAC-KTM | 35 kg | M/K/L/G RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD V/T/S/N/H/Q/E/B"
+      ],
+      "from": [
+        "DAC"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "pieces": 2,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DAC.pdf",
+      "quote": "DAC-KTM | 30 KG | V/T/S/N/H/Q/E/B RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DAC"
+      ],
+      "to": [
+        "DOH"
+      ],
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/DAC-DOH.pdf",
+      "quote": "DAC-DOH | 30 kg | All RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DAC"
+      ],
+      "to": [
+        "DMM"
+      ],
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/DAC-DMM.pdf",
+      "quote": "DAC-DMM | 30 kg | All RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DAC"
+      ],
+      "to": [
+        "DXB"
+      ],
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/DAC-DXB.pdf",
+      "quote": "DAC-DXB | 30 kg | All RBDs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "KMG"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-KMG.pdf",
+      "quote": "KTM-KMG | 46 kg | All RBDs. Baggage should not exceed more than 23 kg. Maximum of 2 pieces"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "LXA"
+      ],
+      "pieces": 2,
+      "kgEach": 20,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-LXA.pdf",
+      "quote": "KTM-LXA | 40 kg | All RBDs. Each baggage should not exceed more than 20 kg. Maximum of 2 pieces"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "PVG"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-PVG.pdf",
+      "quote": "KTM-PVG | 1 PC | All RBDs. Baggage should not exceed more than 23 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "SZX"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-SZX.pdf",
+      "quote": "KTM-SZX | 1 PC | All RBDs. One baggage should not exceed more than 23 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "CKG"
+      ],
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-CKG.pdf",
+      "quote": "KTM-CKG | 20 kg | All RBDs. Maximum of 1 piece"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "PKX"
+      ],
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-PKX.pdf",
+      "quote": "KTM-PKX | 15 kg | All RBDs. Maximum of 1 piece"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "TAO"
+      ],
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-TAO.pdf",
+      "quote": "KTM-TAO | 15 kg | All RBDs. Maximum of 1 piece"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        51,
+        40,
+        23
+      ],
+      "maxLinearCm": 114,
+      "personalPieces": 1,
+      "source": "https://www.himalaya-airlines.com/services/baggage-information/747-hand-baggage",
+      "quote": "only one-piece (1pc) of cabin baggage (hand carry) not exceeding seven (7) kgs ... 114centimeter (cm) (51+40+23 cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "嬰兒的託運額度為 10 公斤。",
+      "kg": 10,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DOH.pdf",
+      "quote": "The infant baggage allowance is 10 kg."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童託運額度",
+      "text": "兒童的託運額度與成人相同。",
+      "source": "https://www.himalaya-airlines.com/services/baggage-information/748-frequently-asked-questions",
+      "quote": "The baggage allowance for child is same as that of adult."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "KTM",
+        "DAC"
+      ],
+      "to": [
+        "DMM",
+        "RUH",
+        "DXB",
+        "DOH",
+        "KWI",
+        "KUL",
+        "DAC"
+      ],
+      "title": "中東、吉隆坡與達卡航線單件上限",
+      "text": "往返波斯灣各國、吉隆坡與達卡的航班，每件託運行李不得超過 30 公斤，最多 2 件。",
+      "kg": 30,
+      "pieces": 2,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DOH.pdf",
+      "quote": "Each baggage should not exceed more than 30 kg. Maximum of 2 pieces baggage are allowed as checked-in baggage."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸上限",
+      "text": "每件託運行李長寬高合計不得超過 158 公分（62 吋）。",
+      "maxLinearCm": 158,
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-DOH.pdf",
+      "quote": "Checked-in Baggage dimension should be H+L+W= 158 cm or 62 inch."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電視可算在免費額度內",
+      "text": "多數航線允許把 49 吋以下電視算進免費託運額度，利雅德航線限 32 吋以下。機場可能另收搬運費。上海與深圳航線的規定未提到電視。",
+      "source": "https://www.himalaya-airlines.com/images/baggage/FBA/KTM-RUH.pdf",
+      "quote": "H9 facilitates television up to 32 inch under Free Baggage Allowance."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重行李費",
+      "text": "在機場付費時，加德滿都飛中東或吉隆坡每公斤 5 美元，回程 10 美元；達卡航線雙向 5 美元；北京、青島、上海、重慶、深圳航線雙向 10 美元。稅金與地勤費另計。",
+      "fee": "USD 5–10／公斤",
+      "source": "https://www.himalaya-airlines.com/services/baggage-information/751-excess-baggage",
+      "quote": "KTM-DXB 5; DXB-KTM 10; KTM-DAC 5; DAC-KTM 5; KTM-PKX 10; PKX-KTM 10 (Rate Per Kg, US Dollar)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "DXB",
+        "DOH",
+        "DMM",
+        "KUL"
+      ],
+      "title": "預購超額行李",
+      "text": "線上預購以 5 公斤為一級，最多 30 公斤。加德滿都飛杜拜、杜哈、達曼或吉隆坡 5 公斤 22 美元、30 公斤 96 美元。預購後不得退款或更改。",
+      "oneWay": true,
+      "fee": "USD 22–96",
+      "source": "https://www.himalaya-airlines.com/services/baggage-information/751-excess-baggage",
+      "quote": "KTM-DXB | 5 | 22 | 42 | 59 | 74 | 86 | 96. All our Pre-Book services are non-refundable and non-changeable."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "SZX"
+      ],
+      "title": "深圳航線加購件數",
+      "text": "加德滿都與深圳之間按件加購，每件不超過 23 公斤：第一件 130 美元、第二件 170 美元、第三件 200 美元。",
+      "fee": "USD 130／170／200",
+      "source": "https://www.himalaya-airlines.com/services/baggage-information/751-excess-baggage",
+      "quote": "KTM-SZX | USD 10 | USD 130 | USD 170 | USD 200"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提以外可另帶的物品",
+      "text": "除一件手提行李外，還可帶筆記型電腦、小型手提包、手機、外套、相機、閱讀刊物、嬰兒食品與提籃，以及折疊輪椅或拐杖。客艙空間不足時，部分物品會改放貨艙。",
+      "source": "https://www.himalaya-airlines.com/services/baggage-information/747-hand-baggage",
+      "quote": "In addition to one piece of hand baggage, passengers may also be permitted to carry the following personal items: 1 portable PC and its accessories; A small-sized purse"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能手提，機上全程禁止使用或充電。100 Wh 以下最多 20 顆，100 至 160 Wh 須經同意且最多 2 顆，超過 160 Wh 或沒有清楚標示容量的行動電源禁止攜帶。",
+      "source": "https://www.himalaya-airlines.com/services/online-check-in",
+      "quote": "For all Himalaya Airlines flights, the use of power bank and/or spare batteries on board is prohibited."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "狩獵與運動用槍械",
+      "text": "狩獵或運動用槍械可託運，但須退出子彈、關上保險並妥善包裝；彈藥依國際民航組織與國際航空運輸協會規定辦理。",
+      "source": "https://www.himalaya-airlines.com/services/general-conditions-of-carriage",
+      "quote": "Firearms and ammunition for hunting and sporting purposes may be accepted as Checked Baggage. Firearms must be unloaded with the safety catch on"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物運送",
+      "text": "寵物須事先預訂並放在貨艙，備妥出入境、健康與疫苗文件。寵物連同籠子一律另外收費，不能使用免費託運額度。",
+      "source": "https://www.himalaya-airlines.com/during-your-trip/special-assistance",
+      "quote": "Your pet plus the container will be subject to an additional charge, regardless of whether you have used the free baggage allowance or not."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "CN"
+      ],
+      "title": "中國航線單件上限",
+      "text": "往返中國的航班，每件託運行李不得超過 23 公斤；重慶、拉薩限 20 公斤，北京、青島限 15 公斤。",
+      "kg": 23,
+      "source": "https://www.himalaya-airlines.com/services/online-check-in",
+      "quote": "A single baggage weight should not exceed 30 kg. However, for China sector a single baggage weight should not exceed 23 kg."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "精緻樂器帶進客艙",
+      "text": "不適合放貨艙的物品（例如精緻樂器），若超出手提限制，須事先通知並取得同意才能帶進客艙，可能另外收費。",
+      "source": "https://www.himalaya-airlines.com/services/general-conditions-of-carriage",
+      "quote": "Objects not suitable for carriage in the cargo compartment (such as delicate musical instruments) ... will only be accepted for carriage in the cabin compartment if you have given us notice in advance"
+    }
+  ],
+  "gaps": [
+    "官網總表把杜拜、吉隆坡、達卡飛加德滿都都寫成 40 公斤，但各航線 PDF 依 RBD 分為 40／35／30 或 40／35／0 公斤，採 PDF。",
+    "阿布達比航線只出現在超重費表，免費額度未公布；拉薩、昆明航線則沒有超重費。",
+    "中文版行李頁提到商務艙，但艙等頁與額度 PDF 只有經濟艙，因此未列商務艙。",
+    "官網未提供一般運動器材的具體規定，只有狩獵與運動用槍械。",
+    "嬰兒推車是否免費託運，官網未寫。"
+  ]
+}

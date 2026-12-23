@@ -1,0 +1,147 @@
+{
+  "iata": "7J",
+  "name": "塔吉克航空",
+  "nameEn": "Tajik Air",
+  "country": "TJ",
+  "website": "https://www.tajikair.tj",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.tajikair.tj/baggage.html",
+    "https://www.tajikair.tj/children.html",
+    "https://www.tajikair.tj/special-assistance.html",
+    "https://www.tajikair.tj/pets.html",
+    "https://www.tajikair.tj/service-classes.html",
+    "https://www.tajikair.tj/js/page-content.js",
+    "https://www.tajikair.tj/js/content.js",
+    "https://en.wikipedia.org/wiki/Tajik_Air"
+  ],
+  "notes": "2020 年停飛後，自 2024 年 10 月起恢復國內線，以 17 人座 An-28 從杜尚貝飛往霍羅格、庫洛布、彭吉肯特、拉什特、霍瓦林格與萬奇，目前沒有國際線。官網只說行李件數、重量與尺寸以機票所載為準，沒有公布數字，因此未填免費額度。訂票須電洽 +992 905-100-200。",
+  "checked": [],
+  "carry": [],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "An-28 小型機額度較低",
+      "text": "國內線使用 17 人座 An-28，行李額度低於大型飛機。件數、重量與尺寸都以機票所載為準，請在訂票時確認。",
+      "source": "https://www.tajikair.tj/baggage.html",
+      "quote": "Allowances on regional flights are lower than on trunk routes — check them before you travel."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李額度",
+      "text": "未滿 2 歲嬰兒由成人抱著搭乘、不占位。嬰兒的行李額度有限，須在訂票時向航空公司確認。",
+      "source": "https://www.tajikair.tj/children.html",
+      "quote": "The infant baggage allowance is limited — confirm it when booking."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "機上空間有限，攜帶運動器材須在訂票時先與航空公司談妥。",
+      "source": "https://www.tajikair.tj/baggage.html",
+      "quote": "Arrange sports equipment, musical instruments and oversized items when booking — space for them is limited."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "機上空間有限，攜帶樂器須在訂票時先與航空公司談妥。",
+      "source": "https://www.tajikair.tj/baggage.html",
+      "quote": "Arrange sports equipment, musical instruments and oversized items when booking — space for them is limited."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "超大物品須在訂票時先與航空公司談妥，官網未公布尺寸上限與費用。",
+      "source": "https://www.tajikair.tj/baggage.html",
+      "quote": "Arrange sports equipment, musical instruments and oversized items when booking — space for them is limited."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池須手提",
+      "text": "鋰電池只能放在手提行李，不可託運。官網未寫明容量上限。",
+      "source": "https://www.tajikair.tj/baggage.html",
+      "quote": "Lithium batteries must travel in hand luggage only."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提液體",
+      "text": "手提液體每瓶不得超過 100 毫升，並須全部裝進一個透明袋。",
+      "source": "https://www.tajikair.tj/baggage.html",
+      "quote": "Liquids must be in containers of up to 100 ml in a single transparent bag."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "需要協助者請在訂票時或至少起飛前 48 小時告知，並說明輪椅的種類、尺寸與重量。使用鋰電池的輪椅須另外提供電池資料。",
+      "source": "https://www.tajikair.tj/special-assistance.html",
+      "quote": "Specify the type, dimensions and weight of the wheelchair. Battery details are required for lithium-powered chairs"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "每班可載的動物數量有限，須先取得航空公司確認再購票，否則不接受載運。需備妥堅固通風的籠子、獸醫護照與官方健康證明。",
+      "source": "https://www.tajikair.tj/pets.html",
+      "quote": "Obtain airline confirmation before buying your ticket — without it the animal cannot be accepted."
+    }
+  ],
+  "gaps": [
+    "官網未公布託運與手提的重量、件數和尺寸，因此 checked、carry 與 familySets 留空。",
+    "官網程式檔 content.js 內有 Standard 15 公斤、Flexible 25 公斤託運與 5 公斤手提的設定，但該區塊註明價格與班表為示範資料、訂票功能已隱藏，頁面也未顯示這些數字，故不採用。",
+    "查不到超重、超件與超大費用。",
+    "行李頁內容由 JavaScript 產生，原文取自同站的 page-content.js。"
+  ]
+}

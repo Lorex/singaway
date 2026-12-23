@@ -1,0 +1,646 @@
+{
+  "iata": "AV",
+  "name": "哥倫比亞航空",
+  "nameEn": "Avianca",
+  "country": "CO",
+  "website": "https://www.avianca.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+    "https://www.avianca.com/en/avianca-experience/classes-and-fares/fare-types",
+    "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage/special-baggage",
+    "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage/elite-baggage",
+    "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage/restricted-items",
+    "https://www.avianca.com/en/my-booking/accesibility-and-assistance/mobility-and-wheelchair-assistance",
+    "https://www.avianca.com/en/my-booking/accesibility-and-assistance/pets-and-service-dogs",
+    "https://ayuda.avianca.com/hc/en-us/articles/16926502855835-What-is-the-baggage-allowance-for-children-and-babies",
+    "https://www.avianca.com/en/my-booking/services/business-class-upgrade",
+    "https://www.avianca.com/es/mi-reserva/prepara-tu-viaje/equipaje"
+  ],
+  "notes": "適用 Avianca 自營航班，含哥倫比亞、厄瓜多與瓜地馬拉國內線。Basic 只在國內線販售，僅含個人物品；Light 只在國際線販售，含手提但不含託運。商務艙的 Business Classic 與 Business Flex 額度相同。嬰兒一條取自搜尋引擎對官網說明中心的摘要，未能逐字核對。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Classic",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Classic",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "1st Bag Basic/Light ... To and from North America From 85 USD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "The Classic, Flex, and Business fares include this baggage."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "scope": "all",
+      "source": "https://www.avianca.com/en/avianca-experience/classes-and-fares/fare-types",
+      "quote": "2 checked bags (32 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Light"
+      ],
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "pieces": 0,
+      "scope": "domestic",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "1st Bag Basic/Light ... Domestic flights within Colombia From 79,900 COP"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "scope": "domestic",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "The Classic, Flex, and Business fares include this baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Light"
+      ],
+      "from": [
+        "EC"
+      ],
+      "to": [
+        "EC"
+      ],
+      "pieces": 0,
+      "scope": "domestic",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "1st Bag Basic/Light ... Domestic flights within Ecuador and Guatemala From 30 USD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "EC"
+      ],
+      "to": [
+        "EC"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "scope": "domestic",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "The Classic, Flex, and Business fares include this baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Light"
+      ],
+      "from": [
+        "GT"
+      ],
+      "to": [
+        "GT"
+      ],
+      "pieces": 0,
+      "scope": "domestic",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "1st Bag Basic/Light ... Domestic flights within Ecuador and Guatemala From 30 USD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "GT"
+      ],
+      "to": [
+        "GT"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "scope": "domestic",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "The Classic, Flex, and Business fares include this baggage."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "Maximum weight: 10 kg (22 lb). ... Included in all fares except for Basic."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "Maximum weight: 10 kg (22 lb). ... Included in all fares except for Basic."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "EC"
+      ],
+      "to": [
+        "EC"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "Maximum weight: 10 kg (22 lb). ... Included in all fares except for Basic."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "EC"
+      ],
+      "to": [
+        "EC"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "Maximum weight: 10 kg (22 lb). ... Included in all fares except for Basic."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "GT"
+      ],
+      "to": [
+        "GT"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "Maximum weight: 10 kg (22 lb). ... Included in all fares except for Basic."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "GT"
+      ],
+      "to": [
+        "GT"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "Maximum weight: 10 kg (22 lb). ... Included in all fares except for Basic."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "Maximum weight: 10 kg (22 lb). ... Included in all fares except for Basic."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "Maximum weight: 10 kg (22 lb). ... Included in all fares except for Basic."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與嬰兒車",
+      "text": "每名嬰幼兒可免費帶 1 台嬰兒車到登機門，適用到 11 歲；嬰兒另可帶 1 件個人物品，例如媽媽包。嬰兒的 10 公斤託運額度只適用於 2025 年 12 月 19 日前購買、大人持 Classic、Flex 或商務艙票的行程，之後購買的票請以機票標示為準。",
+      "source": "https://ayuda.avianca.com/hc/en-us/articles/16926502855835-What-is-the-baggage-allowance-for-children-and-babies"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "經濟艙加購託運費",
+      "text": "Basic 與 Light 第 1 件：哥倫比亞國內 79,900 披索起，厄瓜多與瓜地馬拉國內 30 美元起，中美洲與加勒比 60 美元起，南美洲 80 美元起，北美洲 85 美元起，歐洲 95 美元或歐元起。第 2、3 件更高。",
+      "cabins": [
+        "economy"
+      ],
+      "fee": "COP 79,900 起／USD 30–95 起",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "To and from North America From 85 USD From 140 USD From 225 USD"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "商務艙第 3 件",
+      "text": "商務艙已含 2 件，第 3 件哥倫比亞國內 200,000 披索起，厄瓜多與瓜地馬拉國內 60 美元起，拉丁美洲國際線 140 美元起，北美洲 225 美元起，歐洲 180 美元或歐元起。",
+      "cabins": [
+        "business"
+      ],
+      "fee": "COP 200,000 起／USD 60–225 起",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "Checked baggage fees for Business Class"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "單件 25 至 32 公斤：哥倫比亞國內 150,000 披索，厄瓜多與瓜地馬拉國內 55 美元，拉丁美洲國際線 150 美元，北美洲與歐洲 160 美元。33 至 45 公斤依序為 200,000 披索、65 美元與 200 美元。往返歐洲單件上限 32 公斤，其他航線 45 公斤。",
+      "kg": 45,
+      "fee": "COP 150,000 起／USD 55 起",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "On flights to or from Europe, the maximum permitted weight is 32 kg (70 lb). On all other routes, it is 45 kg (99 lb)."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大費與尺寸上限",
+      "text": "三邊和超過 158 公分要付超大費，上限 230 公分。哥倫比亞國內 150,000 至 160,000 披索，厄瓜多與瓜地馬拉國內 55 至 60 美元，拉丁美洲國際線 150 至 175 美元，北美洲 160 至 185 美元，歐洲 160 至 170 美元，旺季較貴。",
+      "maxLinearCm": 230,
+      "fee": "COP 150,000 起／USD 55 起",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "The maximum permitted dimensions for checked baggage are 230 linear cm (height + length + width)."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "在 158 公分與艙等限重內的器材可抵用 1 件託運額度；超過就要加購運動器材，最大三邊和 300 公分，衝浪板與滑翔翼長度上限 320 公分。哥倫比亞國內 100,000 披索起，拉丁美洲國際線 120 美元起，北美洲 140 美元起。",
+      "fee": "COP 100,000 起／USD 40 起",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage/special-baggage",
+      "quote": "You may transport your sports equipment in place of one checked baggage item included in your fare or purchased separately"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "title": "Clic 營運航班限制",
+      "text": "由 Clic 營運的航班不收腳踏車，聯程中只要有一段是 Clic 也不行。波哥大往返伊瓦格、內瓦、約帕爾等部分直飛航線，全年每人最多託運 2 件。",
+      "scope": "domestic",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage/special-baggage",
+      "quote": "operated by Clic, you will not be able to transport bicycles."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "10 公斤、120 x 20 x 30 公分以內並裝硬殼箱的樂器，可代替手提行李。也可託運，23 公斤、三邊和 158 公分以內算 1 件一般託運；最重 45 公斤、300 公分，超出要付超重或超大費。加購座位放樂器上限 75 公斤、三邊和 203 公分。",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage/special-baggage",
+      "quote": "Maximum dimensions: 120 × 20 × 30 cm, including the case."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "每人最多帶 2 個行動電源，各不超過 100 Wh，只能手提，不可託運。100 至 160 Wh 的鋰離子備用電池最多 2 顆，也只能手提，並要分別保護接點。",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "Battery capacity must be 100 Wh or less. You may carry a maximum of two power banks per passenger."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍械與刀劍",
+      "text": "槍械或軍刀須在櫃檯申報並上鎖託運，連彈藥與包裝最多 5 公斤，每人最多 2 支，每支每航段收費。往返巴西以及波哥大與倫敦之間的航班不收。",
+      "fee": "哥倫比亞出發 COP 60,000；其他 USD/EUR 75",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage/special-baggage",
+      "quote": "you may transport a maximum of 5 kg including weapons, ammunition, and packaging, and up to 2 firearms or sabers per passenger"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動輔具免費",
+      "text": "個人使用的輪椅不算行李，另可免費攜帶醫療器材與最多 2 件輔具，例如手杖、助行器或拐杖，不占手提額度。",
+      "source": "https://www.avianca.com/en/my-booking/accesibility-and-assistance/mobility-and-wheelchair-assistance",
+      "quote": "You may carry medical equipment and up to two mobility aids at no additional cost"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員加額",
+      "text": "LifeMiles Silver 加 1 件、Gold 以上加 2 件（各 23 公斤，限 Classic 與 Flex）；商務艙 Gold 以上加 1 件 32 公斤。星空聯盟金卡加 1 件。Basic 與 Light 不適用。",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage/elite-baggage",
+      "quote": "The additional checked baggage benefit for Star Alliance Gold members applies to all fares, except Basic/Light."
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "限定期間最多託運 2 件",
+      "text": "2026 年 11 月 15 日至 2027 年 1 月 23 日，基多、瓜亞基爾、佩雷拉往返紐約，波哥大往返華盛頓、拉巴斯等航線，每人最多託運 2 件。2026 年 10 月 15 日至 2027 年 2 月 20 日，聖薩爾瓦多、瓜地馬拉市、馬納瓜往返紐約與舊金山也有相同限制。",
+      "scope": "international",
+      "source": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "quote": "On the dates and routes listed below, you may check in a maximum of 2 pieces of baggage.",
+      "pieces": 2
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "升等商務艙的行李額度",
+      "text": "起飛前加購升等商務艙時，官網提醒託運額度維持原票種，但同頁條款又列出升等含 2 件、每件 32 公斤，付款前請確認。LifeMiles 菁英會員的升等若在起飛 48 小時前確認，可託運 2 件、每件 32 公斤；登機門才確認的升等不增加額度。",
+      "source": "https://www.avianca.com/en/my-booking/services/business-class-upgrade",
+      "quote": "IMPORTANT! When upgrading, your baggage allowance stays the same as your original fare."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "客艙寵物連籠不超過 10 公斤，軟籠上限 55 x 35 x 25 公分；貨艙連籠不超過 70 公斤。客艙費用哥倫比亞國內 80,000 披索起，國際線 170 美元起，旺季最多加 20 美元。",
+      "kg": 10,
+      "fee": "COP 80,000 起／USD 45 起",
+      "source": "https://www.avianca.com/en/my-booking/accesibility-and-assistance/pets-and-service-dogs",
+      "quote": "Your pet and its carrier must not exceed a total weight of 10 kg."
+    }
+  ],
+  "gaps": [
+    "說明中心 ayuda.avianca.com 回應 403，嬰兒規則只看到搜尋摘要：10 公斤託運額度只適用 2025-12-19 前購買的票，之後的規則未能確認。原稿的「嬰兒沒有手提額度」與摘要的「可帶 1 件個人物品」不符，採後者；安全座椅免費一說找不到依據，已刪除。",
+    "英文行李頁頂端寫行動電源上限 10 Wh，同頁問答與西班牙文頁都是 100 Wh，判斷為誤植，採 100 Wh。",
+    "舊資料只有哥倫比亞國內經濟艙，並把 Light 列為國內票種；票種頁寫 Light 僅售國際線、Basic 僅售國內線，但費用表仍並列 Basic/Light，兩者託運皆為 0 件。",
+    "超重費級距從 25 公斤起，經濟艙額度則為 23 公斤，24 公斤如何計費官網未說明。",
+    "運動器材與超大費的旺季日期，官網行李頁未列出。",
+    "加購升等商務艙的託運額度，升等頁頂端寫維持原票種，同頁條款寫含 2 件 32 公斤，互相矛盾。",
+    "核對時官網回應 403，無法再次開啟；改以同日稍早存下的官網原始頁面逐條比對，數字全部相符。"
+  ]
+}

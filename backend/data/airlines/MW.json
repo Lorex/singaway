@@ -1,0 +1,270 @@
+{
+ "iata": "MW",
+ "name": "莫庫雷雷航空",
+ "nameEn": "Mokulele Airlines",
+ "country": "US",
+ "website": "https://www.mokuleleairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.mokuleleairlines.com/contract-of-carriage/",
+  "https://www.mokuleleairlines.com/faq/",
+  "https://www.mokuleleairlines.com/travel-info/policies/",
+  "https://www.mokuleleairlines.com/elevate-loyalty-program/",
+  "https://www.mokuleleairlines.com/pets/",
+  "https://www.mokuleleairlines.com/interline/",
+  "https://en.wikipedia.org/wiki/Mokulele_Airlines"
+ ],
+ "notes": "夏威夷島際區域航空，以 9 人座小飛機營運，只有單一艙等。它是 Southern Airways Express（9X）旗下品牌，兩者共用一份運送契約，但夏威夷航班的尺寸與運動器材費不同，因此另立本檔。MW 為品牌沿用的代碼，官網沒有標示代碼，現行航班可能以 9X 顯示。額度採 2026 年 8 月 10 日生效的契約條文，一般旅客沒有免費託運。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "General public (no Elevate status) 0"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 2,
+   "personalKg": 7,
+   "personalCm": [
+    37,
+    30,
+    25
+   ],
+   "source": "https://www.mokuleleairlines.com/faq/",
+   "quote": "Guests are permitted to bring up to two personal items (such as a purse or backpack). Each item cannot weigh more than 15 lbs."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "託運行李費",
+   "text": "每人每單程第 1 件 30 美元、第 2 件 40 美元、第 3 至 6 件每件 50 美元，最多 6 件。第 3 件起視載重空間運送，可能改搭後續航班。",
+   "fee": "USD 30／40／50",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "Third and each subsequent checked bag $50 Applies to the third through sixth bag"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件 51 至 70 磅（約 23 至 32 公斤）加收 35 美元，並與件數費累計。超過 70 磅不收。",
+   "fee": "USD 35",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "Baggage exceeding seventy (70) lbs. will not be accepted."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "託運尺寸上限",
+   "text": "每件以 29.5×14.5×48 吋（約 75×37×122 公分）為限，超大行李加收 35 美元。票價規則頁另寫長度超過 6 呎（約 183 公分）的不規則物品不收。",
+   "fee": "USD 35",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "Maximum outside dimensions for each piece of Checked Baggage are 29.5” W x 14.5” H x 48” L"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "不接受手提行李箱",
+   "text": "客艙不收一般手提行李，只能帶個人物品，每件以 37×30×25 公分、15 磅（約 7 公斤）為限，並須能放在腿上或核准的置物處。超過限制須託運或在登機門交運。",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "Carrier does not allow Carry-On Baggage in the cabins of its aircraft. Personal items are allowed"
+  },
+  {
+   "category": "member",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "Elevate 會員與夏威夷居民免費託運",
+   "text": "夏威夷居民加入免費的 Elevate 會員後，出示夏威夷證件，島際航線可免費託運 1 件。金卡會員可免費託運 2 件，白金卡會員 3 件。各項優惠不能合併。",
+   "source": "https://www.mokuleleairlines.com/elevate-loyalty-program/",
+   "quote": "Hawaiʻi residents with an Elevate account get their first checked bag free on our inter-island flights."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "嬰兒額度與嬰兒車",
+   "text": "抱在腿上的嬰兒沒有免費行李額度。契約規定與 8 歲以下兒童同行時，可免費運送 1 台嬰兒車或 1 張汽車安全座椅。常見問題頁另寫嬰兒車、嬰兒座椅與搖籃可免費託運，不計入行李額度。",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "one stroller or car seat will be carried at no cost when traveling with a Child under the age of eight (8)."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "輪椅與製氧機",
+   "text": "每人可免費託運 1 台符合尺寸的輪椅，第 2 台照一般行李收費。經 FAA 核准的可攜式製氧機不計入行李額度。",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "One (1) wheelchair per Passenger will be carried at no charge as Checked Baggage if it meets sizing requirements"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "運動器材",
+   "text": "自行車、高爾夫球具、衝浪板等每件收 35 美元，並依件數加收一般行李費，超過 50 磅（23 公斤）再加超重費。衝浪板長度以 6 呎（約 183 公分）為限，視空間運送。自行車寬度以 30 吋（約 76 公分）為限，並須拆下前輪與把手。船槳 1 對、6 呎以內免費託運。",
+   "fee": "USD 35",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "Mokulele only; in addition to the standard fee for that bag’s position"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "樂器",
+   "text": "烏克麗麗、小提琴等小型樂器若符合個人物品的尺寸與重量，且有提把，可帶上機。較大的樂器須託運並照收行李費，旅客須簽署免責聲明。",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "Small musical instruments such as a ukulele, violin, etc., will be allowed provided that they fall within the size and weight limitations and have a handle."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "鋰電池",
+   "text": "任何鋰電池超過 100 Wh 都不收。電動工具託運前須拆下電池，端子並須絕緣。不收鉛酸電池、電動平衡車與電動滑板。",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "Anything over 100 Wh cannot be transported."
+  },
+  {
+   "category": "other",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "軍人免費託運",
+   "text": "持派令出行的軍人搭乘 Mokulele 營運的航班，可免費託運 2 件。軍用行李袋每件以 70 磅（32 公斤）、76×38×114 公分為限。",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "Military Passengers traveling on orders may check, at no cost, two (2) items on Mokulele-operated flights."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "寵物",
+   "text": "未滿 16 磅（約 7 公斤）的貓狗每隻單程收 35 美元，16 磅以上照一般票價收費。須在 48 小時前致電預約，未事先告知可能收 100 美元或被拒絕登機。",
+   "fee": "USD 35",
+   "source": "https://www.mokuleleairlines.com/travel-info/policies/",
+   "quote": "Small/Lap Pets & Wikiwiki Animals (under 16 lbs): $35 per animal, each way"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "槍枝、乾冰與保麗龍箱",
+   "text": "槍枝限 18 歲以上旅客託運，須未裝彈、放在上鎖的硬殼箱並申報，彈藥以 11 磅（5 公斤）為限。是否接受由現場人員決定。乾冰以 5.5 磅（2.5 公斤）為限。不收濕冰與以保麗龍箱盛裝的物品。",
+   "source": "https://www.mokuleleairlines.com/contract-of-carriage/",
+   "quote": "Firearms will be accepted only from a customer who is 18 years of age or older."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "轉乘其他航空",
+   "text": "與合作航空以同一行程訂票時，行李可在出發地一次託運並轉運到終點。常見問題頁則要求轉往美國本土或國際線的旅客先提領，再向下一家航空託運，請在報到時向櫃檯確認。",
+   "source": "https://www.mokuleleairlines.com/interline/",
+   "quote": "check your bags just once at departure, with automatic transfer to your final destination."
+  }
+ ],
+ "gaps": [
+  "IATA 代碼：官網沒有標示 MW，維基百科也沒有列出 IATA 代碼，現行航班可能以母公司代碼 9X 銷售",
+  "託運尺寸：票價規則頁寫 30×15×45 吋與 30×14.5×45 吋，常見問題頁寫 30×14.5×45 吋，契約寫 29.5×14.5×48 吋，採用契約",
+  "運動器材費：票價規則頁與常見問題頁寫每件 35 美元，契約寫須另加一般行李費，採用契約",
+  "個人物品件數（2 件）只見於常見問題頁，契約沒有寫件數",
+  "契約的第 4 至 6 件費率仍標示待確認",
+  "寵物規定：契約另寫同籠 2 隻合計 25 磅以內可收，與票價規則頁不同，採用票價規則頁",
+  "官網沒有專門的行動電源規定",
+  "嬰兒車：契約限與 8 歲以下兒童同行且 1 件，常見問題頁沒有寫限制，兩者並列",
+  "轉機行李：聯程頁寫可直掛，常見問題頁寫須提領再託運，兩者並列"
+ ]
+}

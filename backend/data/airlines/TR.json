@@ -1,0 +1,391 @@
+{
+  "iata": "TR",
+  "name": "酷航",
+  "nameEn": "Scoot",
+  "country": "SG",
+  "website": "https://www.flyscoot.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://cdn.flyscoot.com/prod/docs/default-source/doc-agents/sales_guide.pdf",
+    "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+    "https://cdn.flyscoot.com/prod/docs/default-source/doc-travel-info/dangerous_goods.pdf",
+    "https://www.flyscoot.com/en/book/travel-essentials/baggage-information",
+    "https://www.flyscoot.com/plan/booking-your-flight/fares-fees",
+    "https://www.flyscoot.com/en/advisory/advisory-on-power-bank-usage-onboard",
+    "https://help.flyscoot.com/s/article/Can-I-bring-sports-equipment-musical-instruments",
+    "https://help.flyscoot.com/s/article/What-are-the-excess-baggage-charges-and-how-much-does-it-cost?language=en_US",
+    "https://help.flyscoot.com/s/article/How-many-and-how-much-cabin-baggage-may-I-bring-on-board",
+    "https://www.flyscoot.com/en/krisflyer/about-krisflyer"
+  ],
+  "notes": "全航網同一套規則，按總重計，按航段計算。經濟艙 Basic 不含託運，Value／Flex（通路亦稱 FlyBag／FlyBagEat）含 20 公斤。ScootPlus 只有波音 787 有，是酷航最高艙等，訂位系統可能標成商務艙或豪華經濟艙，故兩艙都列。票面只寫 Economy 時，無法判斷是否含託運。數字取自 2026-11-16 版 Sales Guide 與 2026-11-19 生效的運送條款。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Value",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "ScootPlus"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "ScootPlus"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-agents/sales_guide.pdf",
+      "quote": "BASIC: Pre-assigned seat; Hand carry baggage of up to 10KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Value Bundle",
+        "Flex",
+        "Flex Bundle",
+        "FlyBag",
+        "FlyBagEat"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-agents/sales_guide.pdf",
+      "quote": "VALUE / FLEX: 20kg check-in baggage; FlyBag & FlyBagEat [20kg inclusive]"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "ScootPlus",
+        "酷航Plus",
+        "酷航 Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-agents/sales_guide.pdf",
+      "quote": "ScootPlus: Hand carry baggage of up to 15kg; 30kg check-in baggage"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "ScootPlus",
+        "酷航Plus",
+        "酷航 Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-agents/sales_guide.pdf",
+      "quote": "ScootPlus: Hand carry baggage of up to 15kg; 30kg check-in baggage"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 10,
+      "maxCm": [
+        54,
+        38,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+      "quote": "each Economy and ScootPlus passenger are limited to 2 pieces of cabin baggage with combined weight not exceeding 10kg and 15kg respectively"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 15,
+      "maxCm": [
+        54,
+        38,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+      "quote": "each Economy and ScootPlus passenger are limited to 2 pieces of cabin baggage with combined weight not exceeding 10kg and 15kg respectively"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 15,
+      "maxCm": [
+        54,
+        38,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+      "quote": "each Economy and ScootPlus passenger are limited to 2 pieces of cabin baggage with combined weight not exceeding 10kg and 15kg respectively"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒沒有行李額度，推車另計",
+      "text": "不占位嬰兒沒有手提與託運額度。嬰兒推車、汽車安全座椅、嬰兒搖籃與學步車不可帶上機，但可免費託運，不占託運額度。",
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+      "quote": "Infants not occupying a seat have no Checked Baggage allowance."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與拐杖免費託運",
+      "text": "自備輪椅須在起飛前至少 48 小時透過客服中心告知，並於報到時託運，不占行李額度。拐杖也可免費託運，通過安檢且符合手提規定時可帶上機。",
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+      "quote": "your wheelchair will not count towards your baggage allowance"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運上限 32 公斤",
+      "text": "託運按總重計算，但單件不得超過 32 公斤，超過者酷航可拒收，請拆成多件打包。",
+      "kg": 32,
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+      "quote": "Scoot reserves the right not to accept any individual item as Checked Baggage that exceeds 32 kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件三邊合計 158 公分",
+      "text": "每件託運行李三邊合計不得超過 158 公分。超大、形狀特殊或笨重的物品可能要另付費用，也可能遭拒運，各機型可收的最大尺寸須先向酷航確認。",
+      "maxLinearCm": 158,
+      "source": "https://www.flyscoot.com/en/book/travel-essentials/baggage-information",
+      "quote": "do not exceed total linear dimensions of 158cm (the sum of length, height and width)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運與超重費",
+      "text": "託運可預購至每人 20 至 40 公斤，按航段計費。報到時超過已購額度，機場會按超出重量收取超重費，並視飛機載重決定是否收運，金額依航程與出發地而定。",
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-agents/sales_guide.pdf",
+      "quote": "CHECKED BAGGAGE ALLOWANCE 20kg [minimum] 40kg [maximum]; Excess baggage fees are charged at the airport if the actual weight exceeds the pre-purchased baggage allowance."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材計入託運額度",
+      "text": "高爾夫球具、衝浪板、潛水裝備、滑雪板與單車等，重量計入已購的託運額度，超過就付超重費。超出標準尺寸時可能另收費或拒運。運動用品不可放入手提行李。",
+      "source": "https://help.flyscoot.com/s/article/Can-I-bring-sports-equipment-musical-instruments",
+      "quote": "Sporting equipment such as golf clubs, surfboards, canoes, scuba gear, skis and bicycles counts towards your pre-purchased baggage allowance"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器與特殊尺寸物品",
+      "text": "符合手提尺寸與重量的物品可放頭頂置物櫃，重量計入手提額度。放不下就要託運，或加購一個座位固定，每架飛機最多 2 件。物品須裝在軟殼或硬殼箱內。",
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+      "quote": "an extra seat must be purchased at the prevailing fare for one guest and seat selection fee ... subject to a maximum of two (2) items per aircraft"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源最多 2 個",
+      "text": "每人最多帶 2 個行動電源，只能放手提行李，不可託運，也不要放頭頂置物櫃，全程禁止使用與充電。100Wh 以下可直接攜帶，100 至 160Wh 須先取得酷航同意。",
+      "source": "https://www.flyscoot.com/en/advisory/advisory-on-power-bank-usage-onboard",
+      "quote": "customers on Scoot flights may carry a maximum of two power banks per passenger"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池數量限制",
+      "text": "備用鋰電池只能手提，每人最多 20 顆，並個別做好防短路保護。100 至 160Wh 的備用電池須先取得酷航同意，且最多 2 顆。含鋰電池的個人電子裝置每人最多 15 件，放託運時須完全關機。",
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-travel-info/dangerous_goods.pdf",
+      "quote": "Each person is limited to a maximum of 20 spare batteries. Each person is limited to a maximum of 2 power banks."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "PPS 與 KrisFlyer 菁英會員加 5 公斤",
+      "text": "PPS Club 與 KrisFlyer 菁英會員購買 20 公斤以上託運時，可多得 5 公斤。須事先購買，資格與期限以酷航會員頁面為準。",
+      "kg": 5,
+      "source": "https://www.flyscoot.com/en/krisflyer/about-krisflyer",
+      "quote": "extra 5kg when you purchase at least 20kg check-in baggage"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提行李",
+      "text": "酷航提供付費的加購手提行李（Extra Cabin Bag），不含在票價內。加購後的重量上限與費用以訂位頁面為準。",
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-agents/sales_guide.pdf",
+      "quote": "BOARDING / ADD-ONS: Extra Cabin Bag"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機與聯程按航段計算",
+      "text": "託運額度按每個航段分開計算，每段都要確認有買行李。行李只有在同一行程內酷航轉酷航，或酷航與新加坡航空互轉時才能直掛。聯程航班的手提規定依各段實際承運航空公司。",
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+      "quote": "For interline journeys, baggage allowances are assigned for each distinct sector of your journey."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不載運寵物",
+      "text": "酷航的手提與託運都不接受動物，只有服務犬可進客艙，須在訂位時或出發至少 48 小時前申請。",
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+      "quote": "Animals (other than service dogs on flights as described in Section 3.5)"
+    }
+  ],
+  "gaps": [
+    "flyscoot.com 與 help.flyscoot.com 封鎖自動讀取，核對時搜尋額度也已用盡，因此託運 158 公分、行動電源禁用與置物位置、運動器材計入額度、會員加 5 公斤，只有整理時的搜尋摘要為據，未能二次核對。",
+    "票種額度、手提件數重量與尺寸、單件 32 公斤、嬰兒用品、輪椅、鋰電池數量，都已用官方 PDF 逐條核對。",
+    "已刪除「每人最多 15 件」與「起飛前 24 小時」：運送條款與 Sales Guide 都查無依據。加購手提後合計 17 公斤出自年代較舊的說明頁，也不採用。",
+    "超重每公斤費用未列：能取得的官方收費表 PDF 是 2018 與 2019 年版，不可當現行價格。",
+    "舊資料的中文票種名「機位加行李」「機位加行李及餐點」與票種名 Fly 查不到現行官方出處，已移除。"
+  ]
+}

@@ -1,0 +1,1304 @@
+{
+ "iata": "AR",
+ "name": "阿根廷航空",
+ "nameEn": "Aerolíneas Argentinas",
+ "country": "AR",
+ "website": "https://www.aerolineas.com.ar",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aerolineas.com.ar/tarifas-tu-medida",
+  "https://www.aerolineas.com.ar/es-ar/franquicia-de-equipaje",
+  "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=exceso-de-equipaje",
+  "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=especial",
+  "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=restringidos",
+  "https://content.services.aerolineas.com.ar/media/documents/BRANDED_FARES_19MAY2026_IT.pdf"
+ ],
+ "notes": "適用阿根廷航空自營航班，額度取自官網票種條件表。國內線與南美、加勒比海航線的前艙以 Premium Economy 名義販售；歐洲、美國、墨西哥線才有 Business。多明尼加線會依機型開賣 Premium Economy 或 Business。Economy+ 只在部分長程線販售，額度與 Plus、Flex 相同，本資料歸在經濟艙。國內線在阿根廷境內或境外購票，額度相同。官網票種表只寫目的地，長程線範圍以南美出發或抵達表示。哩程兌換票另有條件。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Plus",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Plus",
+    "Flex",
+    "Promo Economy+",
+    "Economy+"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Promo Business",
+    "Business"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Plus"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "AR"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Cabotaje: EQUIPAJE A DESPACHAR – BASE: Con cargo; PLUS: Con cargo"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "AR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Cabotaje: EQUIPAJE A DESPACHAR – FLEX: 1 pieza de 15 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "AR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Cabotaje: EQUIPAJE A DESPACHAR – PROMO PREMIUM ECONOMY / PREMIUM ECONOMY: 1 pieza de 15 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BR",
+    "CO"
+   ],
+   "pieces": 0,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Brasil y Colombia: EQUIPAJE A DESPACHAR – BASE: Con cargo"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Flex"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BR",
+    "CO"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Brasil y Colombia: EQUIPAJE A DESPACHAR – PLUS / FLEX: 1 pieza de 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BR",
+    "CO"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Brasil y Colombia: EQUIPAJE A DESPACHAR – PREMIUM ECONOMY: 1 pieza de 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Plus"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BO",
+    "CL",
+    "PY",
+    "UY",
+    "PE"
+   ],
+   "pieces": 0,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Bolivia, Chile, Paraguay, Uruguay y Perú: EQUIPAJE A DESPACHAR – BASE / PLUS: Con cargo"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BO",
+    "CL",
+    "PY",
+    "UY",
+    "PE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Bolivia, Chile, Paraguay, Uruguay y Perú: EQUIPAJE A DESPACHAR – FLEX: 1 pieza de 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BO",
+    "CL",
+    "PY",
+    "UY",
+    "PE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Bolivia, Chile, Paraguay, Uruguay y Perú: EQUIPAJE A DESPACHAR – PREMIUM ECONOMY: 1 pieza de 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "AW",
+    "CW"
+   ],
+   "pieces": 0,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Aruba y Curazao: EQUIPAJE A DESPACHAR – BASE: Con cargo"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Flex"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "AW",
+    "CW"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Aruba y Curazao: EQUIPAJE A DESPACHAR – PLUS / FLEX: 1 pieza de 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "AW",
+    "CW"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Aruba y Curazao: EQUIPAJE A DESPACHAR – PREMIUM ECONOMY: 1 pieza de 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "DO"
+   ],
+   "pieces": 0,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "República Dominicana: EQUIPAJE A DESPACHAR – BASE: Con cargo"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Flex",
+    "Promo Economy+",
+    "Economy+"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "DO"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "República Dominicana: EQUIPAJE A DESPACHAR – PLUS / FLEX / ECONOMY+: 1 pieza de 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Promo Business",
+    "Business"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "DO"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "República Dominicana: EQUIPAJE A DESPACHAR – PROMO BUSINESS / BUSINESS: 2 piezas de 23 kg c/u"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "DO"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "República Dominicana: EQUIPAJE A DESPACHAR – PREMIUM ECONOMY: 1 pieza de 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "MX"
+   ],
+   "pieces": 0,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "México: EQUIPAJE A DESPACHAR – BASE: Con cargo"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Flex",
+    "Promo Economy+",
+    "Economy+"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "MX"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "México: EQUIPAJE A DESPACHAR – PLUS / FLEX / ECONOMY+: 1 pieza de 25 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Promo Business",
+    "Business"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "MX"
+   ],
+   "pieces": 2,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "México: EQUIPAJE A DESPACHAR – PROMO BUSINESS / BUSINESS: 2 piezas de 25 kg c/u"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "US"
+   ],
+   "pieces": 0,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Estados Unidos: EQUIPAJE A DESPACHAR – BASE: Con cargo"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Flex",
+    "Promo Economy+",
+    "Economy+"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "US"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Estados Unidos: EQUIPAJE A DESPACHAR – PLUS / FLEX / ECONOMY+: 1 pieza de 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Promo Business",
+    "Business"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "US"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Estados Unidos: EQUIPAJE A DESPACHAR – PROMO BUSINESS / BUSINESS: 2 piezas de 23 kg c/u"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 0,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Europa: EQUIPAJE A DESPACHAR – BASE: Con cargo"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Flex",
+    "Promo Economy+",
+    "Economy+"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Europa: EQUIPAJE A DESPACHAR – PLUS / FLEX / ECONOMY+: 1 pieza de 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Promo Business",
+    "Business"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Europa: EQUIPAJE A DESPACHAR – PROMO BUSINESS / BUSINESS: 2 piezas de 23 kg c/u"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Base"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "AR"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Cabotaje: EQUIPAJE DE MANO – BASE: Con cargo; ARTÍCULO PERSONAL: Hasta 3 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Flex"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "AR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Cabotaje: EQUIPAJE DE MANO – PLUS / FLEX: Carry on: 8 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "AR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Cabotaje: EQUIPAJE DE MANO – PREMIUM ECONOMY: Carry on: 8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Plus",
+    "Flex"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BR",
+    "CO"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Brasil y Colombia: EQUIPAJE DE MANO: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BR",
+    "CO"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Brasil y Colombia: EQUIPAJE DE MANO: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BO",
+    "CL",
+    "PY",
+    "UY",
+    "PE"
+   ],
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Bolivia, Chile, Paraguay, Uruguay y Perú: EQUIPAJE DE MANO – BASE: Con cargo"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Flex"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BO",
+    "CL",
+    "PY",
+    "UY",
+    "PE"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Bolivia, Chile, Paraguay, Uruguay y Perú: EQUIPAJE DE MANO – PLUS / FLEX: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ],
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "BO",
+    "CL",
+    "PY",
+    "UY",
+    "PE"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Sudamérica: Bolivia, Chile, Paraguay, Uruguay y Perú: EQUIPAJE DE MANO – PREMIUM ECONOMY: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Plus",
+    "Flex"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "AW",
+    "CW"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Aruba y Curazao: EQUIPAJE DE MANO: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "AW",
+    "CW"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Aruba y Curazao: EQUIPAJE DE MANO: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Plus",
+    "Flex",
+    "Promo Economy+",
+    "Economy+"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "DO"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "República Dominicana: EQUIPAJE DE MANO: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Promo Business",
+    "Business"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "DO"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "República Dominicana: EQUIPAJE DE MANO – BUSINESS: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Promo Premium Economy",
+    "Premium Economy"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "DO"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "República Dominicana: EQUIPAJE DE MANO – PREMIUM ECONOMY: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Plus",
+    "Flex",
+    "Promo Economy+",
+    "Economy+"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "MX"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "México: EQUIPAJE DE MANO: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Promo Business",
+    "Business"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "MX"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "México: EQUIPAJE DE MANO – BUSINESS: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Plus",
+    "Flex",
+    "Promo Economy+",
+    "Economy+"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "US"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Estados Unidos: EQUIPAJE DE MANO: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Promo Business",
+    "Business"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "US"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Estados Unidos: EQUIPAJE DE MANO – BUSINESS: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Plus",
+    "Flex",
+    "Promo Economy+",
+    "Economy+"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Europa: EQUIPAJE DE MANO: 1 pieza de 10 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Promo Business",
+    "Business"
+   ],
+   "from": [
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aerolineas.com.ar/tarifas-tu-medida",
+   "quote": "Europa: EQUIPAJE DE MANO – BUSINESS: 1 pieza de 10 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度（國際線）",
+   "text": "國際線不占位嬰兒可託運 1 件 10 公斤的行李，三邊合計不超過 115 公分。另可免費託運可完全折疊的嬰兒車或兒童安全座椅 1 件。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.aerolineas.com.ar/es-ar/franquicia-de-equipaje",
+   "quote": "tendrán permitida una valija registrada (pieza) de 10 kilos de peso, cuyas dimensiones no excedan los 115cm"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "AR"
+   ],
+   "title": "嬰兒車（阿根廷國內線）",
+   "text": "阿根廷國內線不占位嬰兒沒有行李箱額度，但可免費託運可完全折疊的嬰兒車或兒童安全座椅 1 件。",
+   "scope": "domestic",
+   "source": "https://www.aerolineas.com.ar/es-ar/franquicia-de-equipaje",
+   "quote": "Vuelos de cabotaje: los infantes que no ocupen asiento podrán llevar sin cargo en bodega una silla/coche de paseo"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童額度",
+   "text": "兒童的行李額度與成人相同，另可免費託運可完全折疊的嬰兒車或兒童安全座椅 1 件。",
+   "source": "https://www.aerolineas.com.ar/es-ar/franquicia-de-equipaje",
+   "quote": "Tienen derecho a la misma franquicia de equipaje que el pasajero adulto."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "AR"
+   ],
+   "title": "加購託運行李（國內線）",
+   "text": "票價不含託運時，第 1 件依「第一件」計費，其餘依「追加件」計費，按航段收取。線上或旅行社購買比機場便宜，最晚起飛前 1 小時。含稅價依布宜諾斯艾利斯往返的目的地而定。",
+   "scope": "domestic",
+   "fee": "第 1 件線上 ARS 42,350–52,030、機場 ARS 54,450–68,970；追加件線上 ARS 48,400–60,500、機場 ARS 62,920–78,650",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=exceso-de-equipaje",
+   "quote": "Para tarifas donde no se incluya equipaje en su franquicia, aplica el cargo de 1ra pieza"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李（國際線）",
+   "text": "國際線加購託運行李按航段收費，機場價高於線上價。智利、玻利維亞、巴拉圭、烏拉圭、巴西最低，祕魯與哥倫比亞居中，美國、歐洲、墨西哥與加勒比海最高。",
+   "scope": "international",
+   "fee": "第 1 件線上 USD 40／70／100、機場 USD 60／90／130；追加件線上 USD 60／90／120、機場 USD 90／110／150",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=exceso-de-equipaje",
+   "quote": "Miami, Madrid, Roma, Cancún, Punta Cana, Aruba, Curazao | USD 100 | USD 130 | USD 120 | USD 150"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "AR",
+    "BO",
+    "CL",
+    "PY",
+    "UY",
+    "PE"
+   ],
+   "title": "加購登機箱",
+   "text": "Base 票在阿根廷國內線，以及往返智利、玻利維亞、巴拉圭、烏拉圭、祕魯的航線不含登機箱，可另外加購，按航段計費。",
+   "fee": "國內線線上 ARS 45,000–54,450、機場 ARS 65,000–78,650；區域線線上 USD 50、機場 USD 70",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=exceso-de-equipaje",
+   "quote": "Santiago de Chile, Santa Cruz de la Sierra, Asunción, Montevideo, Punta del Este | Carry-on USD 50 | USD 70"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "國內線及阿根廷與智利之間，單件最重 23 公斤；其他航線付費後最重 32 公斤。超過者須改走貨運。超重費只能在機場付，與超件、超大費用可累加。",
+   "fee": "國內線 16–23 公斤 ARS 54,450–68,970；國際線 24–32 公斤 USD 110–150（智利線不適用）",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=exceso-de-equipaje",
+   "quote": "Dentro de Argentina es de 23 kg. Entre Argentina y Chile es de 23 kg. Resto de las rutas es de 32 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計 158 至 300 公分的行李每件加收超大費，只能在機場付款；超過 300 公分須改走貨運。",
+   "fee": "國內線 ARS 79,860–100,430；南美線 USD 150；美國、歐洲、墨西哥與加勒比海 USD 200",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=exceso-de-equipaje",
+   "quote": "Por cada pieza que exceda los 158cm hasta 300cm (suma de alto, largo y ancho), se deberá abonar el cargo"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "滑雪、衝浪、潛水、自行車、高爾夫等器材不計入免費額度，每套按航段收固定費用，體積不另計。單件國內線限 15 公斤、國際線 23 公斤，哥倫比亞 20 公斤、坎昆 25 公斤，超過另收超重費。衝浪板最長 300 公分。滑翔翼、風浪板、獨木舟只能走貨運。",
+   "fee": "國內線線上 ARS 61,710–77,440、機場 ARS 79,860–100,430；南美線 USD 100／150；其他國際線 USD 150／195",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=especial",
+   "quote": "no forman parte de la franquicia permitida de equipaje, por lo tanto, se aplica un cobro adicional con valores fijos por tramo"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "長度 80 公分以內、重量不超過手提限重的樂器可帶上機，但會取代登機箱，僅能再帶個人物品。較大的樂器可託運並收特殊行李費，或至少 48 小時前透過客服加購鄰座。",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=especial",
+   "quote": "que no exceda los 80cm de largo y cuyo peso no exceda el permitido según la ruta"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人限 1 個、100 Wh 以下，只能放在隨身包並置於前座下方或椅背袋，不可放上方置物櫃，機上禁止使用與充電。備用鋰電池連同行動電源最多 4 顆，每顆 100 Wh 以下，不可託運。",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=restringidos",
+   "quote": "Máximo: 1 (un) cargador portátil (power bank) por pasajero. Capacidad máxima permitida: 100 Wh."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動載具",
+   "text": "電動滑板車、電動自行車、平衡車等以電池驅動的載具，不接受手提也不接受託運。",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=restringidos",
+   "quote": "Patinetas eléctricas, segways, monopatines, bicicletas eléctricas | Prohibido | Prohibido"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動輪椅與備用電池",
+   "text": "電動輪椅可託運，須事先向航空公司申請。鋰電池上限為 1 顆 300 Wh，或 2 顆各 160 Wh；可拆式與備用鋰電池須帶進客艙。備用乾式（非溢漏式）電池限 1 顆，以硬殼包裝託運。使用溢漏式電池的輪椅，電池不接受運送。",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=restringidos",
+   "quote": "Permitidas sillas impulsadas con baterías de hasta 300 wh o bien se pueden transportar 2 baterías de 160 wh cada una. (Requiere gestión previa con Aerolíneas)"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Aerolíneas Plus 會員加額",
+   "text": "Oro、Diamante、Platino 會員可多託運 1 件，重量與票種額度相同。Oro 可改成免費託運 1 件特殊行李；Diamante 與 Platino 可再加 1 件特殊行李。特殊行李優惠僅限阿根廷航空自營航班。",
+   "source": "https://www.aerolineas.com.ar/franquicia-de-equipaje?tab=especial",
+   "quote": "Socios Aerolíneas Plus Diamante y Platino que poseen el beneficio de 1 pieza extra"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線轉阿根廷國內線",
+   "text": "從區域或國際線轉乘阿根廷國內線時，旅客須先入境並提領行李通關，再到指定櫃檯重新交運。",
+   "source": "https://www.aerolineas.com.ar/es-ar/franquicia-de-equipaje",
+   "quote": "Retirará el equipaje para pasar por el control de aduana, y lo entregará nuevamente en los mostradores habilitados."
+  }
+ ],
+ "gaps": [
+  "舊資料只列阿根廷國內與西班牙、義大利線，已補上南美、加勒比海、墨西哥、美國與其他艙等；舊有數字經官網核實無誤，歐洲線 Base 不含託運原本漏列。",
+  "哥倫比亞線：票種表註明 2026-09-01 起開票每件上限 23 公斤，但特殊行李分頁仍寫波哥大 20 公斤。採票種表的 23 公斤。",
+  "官網未說明 Economy+ 的座位規格，無法確定訂票平台會標示為經濟或豪華經濟艙。",
+  "南美區域線與阿魯巴、古拉索的票種表沒有 Business，若以廣體機執飛並販售商務艙，額度查無官方資料。",
+  "官網一般加購條款頁仍寫線上加購截止為起飛前 3 小時，超件頁寫 1 小時；採超件頁。",
+  "未找到手動輪椅與一般輔具免費託運的說明，也未收錄寵物規則。",
+  "官網票種表以阿根廷出發的目的地分類，未說明經阿根廷轉機的南美各國之間額度（例如智利往返巴西），未收錄。"
+ ]
+}

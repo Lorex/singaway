@@ -1,0 +1,191 @@
+{
+  "iata": "6G",
+  "name": "Aeroregional",
+  "nameEn": "Aeroregional",
+  "country": "EC",
+  "website": "https://www.aeroregional.net",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.aeroregional.net/",
+    "https://www.aeroregional.net/en",
+    "https://www.aeroregional.net/itinerarios",
+    "https://www.aviacioncivil.gob.ec/wp-content/uploads/downloads/2024/07/Guia-de-Usuarios-y-Operadores-del-Transporte-Aereo-1.pdf",
+    "https://en.wikipedia.org/wiki/Aeroregional"
+  ],
+  "notes": "厄瓜多航空，法人為 Servicio Aéreo Regional Regair Cía. Ltda.，IATA 6G。官網對國內線與國際線採同一套說法：託運 1 件 23 公斤、手提 1 件 10 公斤都含在票價內。票價依訂位代碼分為 C、J、Z、Y、T、L，只有 C 註明含 2 件 23 公斤託運。該票價表在所有航線的訂位流程都會顯示，但所列每航段 110 至 170 美元較接近國內線票價，國際線的 C 票是否同樣含 2 件，請以機票為準。基多—里奧阿托航線由該公司與 Caribbean Travel 共同營運，按日期排班。官網提醒 aeroregionalsky.com 與該公司無關。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Tarifa C",
+        "Tarifa J",
+        "Tarifa Z",
+        "Tarifa Y",
+        "Tarifa T",
+        "Tarifa L"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Tarifa C",
+        "Fare C"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "rbd": true,
+      "source": "https://www.aeroregional.net/",
+      "quote": "Tarifa C … Incluye dos equipajes de bodega de 23 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Tarifa J",
+        "Fare J",
+        "Tarifa Z",
+        "Fare Z",
+        "Tarifa Y",
+        "Fare Y",
+        "Tarifa T",
+        "Fare T",
+        "Tarifa L",
+        "Fare L"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "rbd": true,
+      "source": "https://www.aeroregional.net/",
+      "quote": "1 maleta en bodega (23kg) y 1 de mano (10kg) sin costo adicional."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        50,
+        37,
+        23
+      ],
+      "source": "https://www.aeroregional.net/",
+      "quote": "Equipaje de mano 10 Kg, sin costo adicional. No deben exceder 50cm de largo, 37cm de ancho y 23cm de alto."
+    }
+  ],
+  "special": [
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物客艙與託運",
+      "text": "只接受狗與貓，含籠子最重 8 公斤。進客艙須使用軟式或可彎折的籠袋；使用硬殼籠時必須放貨艙。疫苗與健康證明須在有效期內。",
+      "source": "https://www.aeroregional.net/",
+      "quote": "Solamente se permiten perros y gatos. Peso máximo permitido 8 Kg con kennel incluido.",
+      "kg": 8
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與特殊協助",
+      "text": "提供輪椅協助、視障與聽障旅客協助，也可載運情緒支持動物。其他協助需求請在出發前先聯絡客服或售票處。",
+      "source": "https://www.aeroregional.net/",
+      "quote": "Silla de ruedas: Asistencia de movilidad en aeropuerto. Animal de soporte: Transporte de mascotas de contención emocional."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "獨自搭機兒童的行李",
+      "text": "5 歲至 17 歲 11 個月獨自搭機須使用未成年陪伴服務，不要攜帶孩子自己無法處理的行李。",
+      "source": "https://www.aeroregional.net/",
+      "quote": "Se debe evitar que el menor sin acompañar lleve equipaje que no pueda manejar por sí solo."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提液體限制",
+      "text": "國際線等受管制航班，液體、噴霧與凝膠每瓶上限 100 毫升，須全部放入 1 公升的透明密封袋。每人限帶 1 袋，不能與同行者合併。",
+      "source": "https://www.aeroregional.net/",
+      "quote": "Por envase 100 ml; Bolsa hermética 1 Litro. Se puede transportar únicamente 1 bolsa plástica por persona."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李不可放的物品",
+      "text": "依厄瓜多民航局的旅客指南，託運行李不可放違禁品、易碎品、易腐品或貴重物品。貴重物品須申報價值並付附加費，航空公司接受後才在申報額度內負責。",
+      "source": "https://www.aviacioncivil.gob.ec/wp-content/uploads/downloads/2024/07/Guia-de-Usuarios-y-Operadores-del-Transporte-Aereo-1.pdf",
+      "quote": "El usuario no debe incluir en su equipaje facturado, artículos prohibidos, frágiles o perecederos, cualquier objeto de valor o frágil"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行李延誤或損壞申訴",
+      "text": "依厄瓜多民航局的旅客指南，行李延誤、遺失、失竊或損壞，須在領取行李日起 7 天內向航空公司提出申訴。",
+      "source": "https://www.aviacioncivil.gob.ec/wp-content/uploads/downloads/2024/07/Guia-de-Usuarios-y-Operadores-del-Transporte-Aereo-1.pdf",
+      "quote": "se debe formular la petición a la compañía en un plazo no mayor a siete (7) días, a partir de la fecha de recepción del equipaje"
+    }
+  ],
+  "gaps": [
+    "官網沒有公布託運行李的尺寸上限、超重上限、超件與超重費用。",
+    "官網沒有公布嬰兒行李與嬰兒車、運動器材、樂器、鋰電池與行動電源的規則。",
+    "官網沒有說明是否可另帶個人物品。",
+    "J、Z、Y、T、L 票種的條款沒有逐一列出託運件數，1 件 23 公斤取自官網對全體旅客的說明。",
+    "官網沒有說明是否設商務艙，也沒有公布 C 或 J 是否對應不同座艙，全部列在經濟艙。",
+    "官網連結的旅客權益 PDF（Firebase）已無法下載，改用厄瓜多民航局的同名指南。"
+  ]
+}

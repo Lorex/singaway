@@ -1,0 +1,754 @@
+{
+ "iata": "BK",
+ "name": "奧凱航空",
+ "nameEn": "Okay Airways",
+ "country": "CN",
+ "website": "https://www.okair.net",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.okair.net/info.html#/helpGuide/transferIn",
+  "https://www.okair.net/info.html#/helpGuide/transferOut",
+  "https://www.okair.net/info.html#/helpGuide/baggage",
+  "https://www.okair.net/info.html#/helpGuide/Luggage",
+  "https://www.okair.net/info.html#/helpGuide/battery",
+  "https://www.okair.net/info.html#/helpGuide/cabinIn",
+  "https://www.okair.net/info.html#/helpGuide/animal",
+  "https://www.okair.net/info.html#/helpGuide/Pets",
+  "https://www.okair.net/info.html#/helpGuide/special",
+  "https://www.okair.net/ffp.html#/about/HYQY",
+  "https://www.okair.net/ffp.html#/about/HYKJS"
+ ],
+ "notes": "國內線依國內運輸總條件（2026 年 8 月第二次修訂版），經濟艙額度依訂位艙位為 15 或 20 公斤。Z／J／X／H 艙一般為 15 公斤，票價級別為「Y＋艙位字母＋100S」時是 20 公斤。國際線依國際航線行李規定（2019 年 11 月起適用，仍為官網現行頁），中韓航線計件，其餘計重。國際計重航線的手提行李與託運行李合併計重。實際額度以票面顯示為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/B/K/M/L/N/Q/E/G",
+    "RBD U/T/D/O/R/Z/J/X/H"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/B/K/M/L/N/Q/E/G"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "经济舱旅客Y/B/K/M/L/N/Q/E/G舱为20公斤；经济舱旅客U/T/D/O/R舱为15公斤；经济舱旅客Z/J/X/H舱一般情况下为15公斤，当票价级别为Y+舱位字母+100S时为20公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD U/T/D/O/R/Z/J/X/H"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 15,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "经济舱旅客Y/B/K/M/L/N/Q/E/G舱为20公斤；经济舱旅客U/T/D/O/R舱为15公斤；经济舱旅客Z/J/X/H舱一般情况下为15公斤，当票价级别为Y+舱位字母+100S时为20公斤。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "公务舱旅客为30公斤"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 40,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "持成人或儿童客票的头等舱旅客为40公斤"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "除韩国以外的其他国际航线 经济舱 20公斤 体积不得超过40×60×100厘米"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "除韩国以外的其他国际航线 高端经济舱 30公斤 体积不得超过40×60×100厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "KR"
+   ],
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferOut",
+   "quote": "持成人或儿童客票的头等舱旅客为40公斤，公务舱旅客为30公斤，经济舱旅客为20公斤。"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 40,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "除韩国以外的其他国际航线 头等舱 40公斤 体积不得超过40×60×100厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "KR"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "中国与韩国之间航线 经济舱 1件 重量不得超过23公斤；三边尺寸总和不得超过158厘米。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "中国与韩国之间航线 高端经济舱 2件 重量不得超过23公斤；三边尺寸总和不得超过158厘米。"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "中国与韩国之间航线 头等舱 2件 重量不得超过32公斤；三边尺寸总和不得超过158厘米。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "手提行李每位旅客只限1件，重量不得超过7公斤，三边尺寸分别不超过55厘米、40厘米、20厘米"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "手提行李每位旅客只限1件，重量不得超过7公斤，三边尺寸分别不超过55厘米、40厘米、20厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "手提行李每位旅客只限1件，重量不得超过7公斤，三边尺寸分别不超过55厘米、40厘米、20厘米"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "手提行李每位旅客只限1件，重量不得超过7公斤，三边尺寸分别不超过55厘米、40厘米、20厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferOut",
+   "quote": "自理行李每位旅客只限一件，重量不能超过 10 公斤，三边尺寸分别不超过55厘米、40厘米、20厘米"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferOut",
+   "quote": "自理行李每位旅客只限一件，重量不能超过 10 公斤，三边尺寸分别不超过55厘米、40厘米、20厘米"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 2,
+   "personalCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferOut",
+   "quote": "自理行李每位旅客只限一件，重量不能超过 10 公斤，三边尺寸分别不超过55厘米、40厘米、20厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.okair.net/info.html#/helpGuide/transferOut",
+   "quote": "自理行李每位旅客只限一件，重量不能超过 10 公斤，三边尺寸分别不超过55厘米、40厘米、20厘米"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線嬰兒",
+   "text": "嬰兒票沒有免費行李額，但可免費託運一輛全折疊嬰兒手推車或一個搖籃。7 公斤以內且不超過 55 × 40 × 20 公分者也可帶上機。",
+   "scope": "domestic",
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "持婴儿票的旅客，无免费行李额，但可以免费托运1件全折叠式婴儿手推车或摇篮。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒",
+   "text": "嬰兒可免費託運 10 公斤行李，另可免費託運一輛折疊嬰兒車或搖籃。中韓航線限 1 件，三邊合計不得超過 115 公分。",
+   "scope": "international",
+   "kg": 10,
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "婴儿客票免费托运行李额为10公斤。另可免费托运一辆折叠式婴儿车或摇篮"
+  },
+  {
+   "category": "student",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "KR"
+   ],
+   "title": "中韓航線留學生",
+   "text": "中國與韓國之間的留學生購買經濟艙，可多託運 1 件 23 公斤行李。購票時須提供護照與學生證或入學通知書影本，報到時須出示證明。",
+   "scope": "international",
+   "cabins": [
+    "economy"
+   ],
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "可额外增加1件（不超过23公斤）免费托运行李额。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線逾重費",
+   "text": "超過免費額度的重量，每公斤按當日單程直達經濟艙普通票價的 1.5% 計算，重量捨去小數取整公斤。",
+   "scope": "domestic",
+   "fee": "每公斤為經濟艙單程普通票價的 1.5%",
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "按逾重行李票填开当日所适用的单程直达经济舱普通票价的1.5%计算。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "KR"
+   ],
+   "title": "中韓航線超件費",
+   "text": "中國與韓國之間第 1 件超件 600、第 2 件 850、第 3 件起每件 1,200 人民幣。超件、超重與超大費用累加計收。",
+   "scope": "international",
+   "fee": "CNY 600–1,200／件（KRW 103,000–206,000）",
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "超件 第一件 600 103000；第二件 850 145000；第三件及以上 1200 206000"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際計重航線逾重費",
+   "text": "天津往東京或大阪每公斤 68 元、往青森 110 元人民幣，回程每公斤 1,150 或 1,700 日圓。其他計重國際線每公斤按經濟艙單程最高成人票價的 1.5% 計算。",
+   "scope": "international",
+   "fee": "CNY 68–110／公斤或票價的 1.5%",
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "每公斤按逾重行李票填开当日适用的经济舱单程直达最高等级成人票价的1.5%计算。",
+   "except": [
+    "KR"
+   ]
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "KR"
+   ],
+   "title": "中韓航線超重費",
+   "text": "單件超過 23 至 28 公斤加收 400 人民幣，超過 28 至 32 公斤加收 600 人民幣。單件上限 32 公斤。",
+   "scope": "international",
+   "fee": "CNY 400–600／件",
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "超重 23公斤（不含）-28公斤（含） 400 68000；28公斤（不含）-32公斤（含） 600 103000"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "KR"
+   ],
+   "title": "中韓航線超大費",
+   "text": "三邊合計超過 158 至 203 公分，每件加收 1,000 人民幣。超過 203 公分請拆開分裝。",
+   "scope": "international",
+   "fee": "CNY 1,000／件",
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "超尺寸(三边总和) 158厘米（不含）-203厘米（含） 1000 170000"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線單件上限",
+   "text": "國內線託運行李每件不得超過 50 公斤，尺寸不得超過 100 × 60 × 40 公分。超過須事先取得奧凱航空同意才能託運。",
+   "source": "https://www.okair.net/info.html#/helpGuide/transferIn",
+   "quote": "托运行李每件重量不能超过50公斤，体积不能超过40×60×100厘米。超过上述规定的行李，应事先征得奥凯的同意才能托运。",
+   "scope": "domestic"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "KR"
+   ],
+   "scope": "international",
+   "title": "國際計重航線單件上限",
+   "text": "韓國以外的國際線，託運行李每件不得超過 32 公斤，尺寸不得超過 100 × 60 × 40 公分，超過應改走貨運。",
+   "source": "https://www.okair.net/info.html#/helpGuide/transferOut",
+   "quote": "托运行李每件重量最大不能超过32公斤，体积不能超过40厘米×60厘米×100厘米。超过上述规定的普通行李，应作为货物运输。"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線隨身物品",
+   "text": "國際線除一件 10 公斤手提行李外，經濟艙與高端經濟艙可再帶一件、頭等艙可再帶兩件隨身物品，每人合計不超過 5 公斤。計重航線的手提行李會與託運行李合併計重。",
+   "scope": "international",
+   "source": "https://www.okair.net/info.html#/helpGuide/transferOut",
+   "quote": "自理行李和托运行李合并计重，超出免费行李额的部分须交逾重行李费。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、滑雪、釣具、潛水與衝浪用具可計入免費額度，超出按逾重行李收費。自行車須先取得同意，不得超過 32 公斤且須符合託運尺寸。運動槍彈不計入免費額度。",
+   "source": "https://www.okair.net/info.html#/helpGuide/Luggage",
+   "quote": "旅客携带自行车计入免费行李额，超出按照逾重行李费标准进行收费。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器與占位行李",
+   "text": "符合手提限制的樂器可帶上機，其他可託運並計入免費額度，或加購占位行李。樂器占位上限為 145 × 50 × 30 公分、75 公斤，占位行李沒有免費行李額。",
+   "source": "https://www.okair.net/info.html#/helpGuide/Luggage",
+   "quote": "乐器可计入免费行李额，超出按照我司逾重行李收费标准收费。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "每人最多帶 2 個行動電源，須逐一做好防短路保護，不得放在頭頂行李架，全程關機且不得充電。超過 160 Wh 禁止攜帶。中國境內航班禁止沒有清楚 3C 標識或已召回的行動電源。",
+   "source": "https://www.okair.net/info.html#/helpGuide/battery",
+   "quote": "每名旅客最多携带2个充电宝。不得放置在机舱头顶行李架内。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "折疊輪椅與電動輪椅可免費託運，符合手提限制的折疊輪椅可帶上機。身心障礙旅客的輔具均可免費運送，電動輪椅須符合電池規定。",
+   "source": "https://www.okair.net/info.html#/helpGuide/Luggage",
+   "quote": "合理自用折叠轮椅、电动轮椅也可以作为托运行李免费运输。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "客艙寵物",
+   "text": "天津與長沙出發的指定國內線可帶貓狗進客艙，須在 24 小時前預約。不占位標準價 1,399 人民幣，旺季 980、淡季 420。占位標準價 1,599，旺季 1,120、淡季 480。",
+   "scope": "domestic",
+   "fee": "客艙不占位 CNY 420–1,399／隻，占位 CNY 480–1,599／隻",
+   "source": "https://www.okair.net/info.html#/helpGuide/Pets",
+   "quote": "本产品仅限于奥凯航空天津、长沙出港直飞航线上实施"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運",
+   "text": "託運限貓與身長 50 公分以內的小型犬，連籠最重 15 公斤，按逾重行李收費，不計入免費額度。須在起飛 24 小時前申請，聯程與共掛班號航班無法辦理。",
+   "scope": "all",
+   "fee": "按逾重行李費計收",
+   "source": "https://www.okair.net/info.html#/helpGuide/animal",
+   "quote": "均不计算在免费行李额内，应按照逾重行李进行收费"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際聯程的國內段",
+   "text": "構成國際運輸的中國大陸國內航段，託運行李按適用的國際航線標準辦理。",
+   "source": "https://www.okair.net/info.html#/helpGuide/baggage",
+   "quote": "构成国际运输的国内航段，托运行李运输标准按其适用的国际航线标准执行。"
+  }
+ ],
+ "gaps": [
+  "國內總條件沒有寫高端經濟艙（W 艙）的託運額度，只有國際線查得到，國內線未收錄。",
+  "中韓航線的計件表未列公務艙，未收錄該組合。國際線公務艙可帶的隨身物品件數也未載明。",
+  "國際航線行李規定只說託運行李計重，2025 年 12 月版國際運輸總條件則寫手提與託運合併計重，兩頁未完全一致。",
+  "國內線除手提行李外可帶少量能放在座椅下的隨身物品，官網未給件數與尺寸。",
+  "國際線可帶的隨身物品合計 5 公斤，頭等艙兩件共用此上限，因欄位是每件重量，頭等艙未填重量。",
+  "會員權益頁（2025 年 12 月更新）只列積分優惠，沒有行李加額。會員卡介紹頁提到貴賓會員可加重免費行李額，但未給數字，未收錄。",
+  "國內線的產品艙 P、S、I、A 未列在行李額條文中，依產品文件辦理，官網未公布額度。",
+  "官網未說明目前實際營運的國際航點。"
+ ]
+}

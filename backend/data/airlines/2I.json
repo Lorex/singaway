@@ -1,0 +1,220 @@
+{
+ "iata": "2I",
+ "name": "秘魯星航空",
+ "nameEn": "Star Perú",
+ "country": "PE",
+ "website": "https://www.starperu.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://aifly.one/guides/star-peru-equipaje-permitido/",
+  "https://www.kayak.es/Star-Peru.2I.airline.html",
+  "https://es.wikipedia.org/wiki/Star_Per%C3%BA",
+  "https://qeepl.com/en/blog/complete-guide-to-star-peru-baggage-policy-and-other-rules",
+  "https://larepublica.pe/datos-lr/2024/07/05/esta-es-la-unica-aerolinea-peruana-que-ofrece-el-servicio-de-equipaje-totalmente-gratis-en-todos-sus-vuelos-evat-381945",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=2I"
+ ],
+ "notes": "全部規則為第三方資料：官網 starperu.com 有 Cloudflare 封鎖，未繞過，無法核對原文。額度取自 AiFly（2026-08-15 依官網行李頁整理），23 公斤與 8 公斤和 KAYAK 一致。只飛秘魯國內線，單一經濟艙，票種有 Simple、Flex、Star。額度依航線公布，飛 Huánuco（HUU）的小型機較低。官網附註額度可能因票種而異，另有第三方稱 Simple 不含託運，請以機票上的行李欄為準。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://aifly.one/guides/star-peru-equipaje-permitido/",
+   "quote": "1 bulto, hasta 23 kg, máx. 158 cm lineales (alto+largo+ancho) — gratis"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HUU"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://aifly.one/guides/star-peru-equipaje-permitido/",
+   "quote": "Maleta facturada incluida (Huánuco) 1 bulto, hasta 15 kg, máx. 158 cm lineales — gratis"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    45,
+    40,
+    25
+   ],
+   "source": "https://aifly.one/guides/star-peru-equipaje-permitido/",
+   "quote": "1 bulto, máx. 8 kg, 45 x 40 x 25 cm (accesorios incluidos) — incluido en todas las tarifas"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HUU"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://aifly.one/guides/star-peru-equipaje-permitido/",
+   "quote": "Equipaje de mano (ruta a Huánuco) 1 bulto, máx. 5 kg, 40 x 30 x 20 cm — avión más pequeño"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "title": "嬰兒額度與嬰兒車",
+   "text": "未滿 2 歲嬰兒可帶 1 件 10 公斤以內的行李和 1 台嬰兒車。Huánuco 航線改為 1 個尿布包和 1 台嬰兒車。此為第三方資料。",
+   "source": "https://aifly.one/guides/star-peru-equipaje-permitido/",
+   "quote": "1 bulto de hasta 10 kg + 1 carrito (en Huánuco: bolso de pañales + carrito)",
+   "pieces": 1,
+   "kg": 10
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "title": "超重與超件費",
+   "text": "超過免費額度時，每多 1 公斤或每多 1 件行李約收 30 美元，另加秘魯銷售稅（IGV）。此為第三方資料。",
+   "fee": "約 USD 30 加 IGV（第三方資料）",
+   "source": "https://aifly.one/guides/star-peru-equipaje-permitido/",
+   "quote": "~30,00 USD + IGV por cada kilo adicional o por cada maleta adicional"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "title": "單件重量上限",
+   "text": "單件行李超過 32 公斤一律不收。此為第三方資料。",
+   "kg": 32,
+   "source": "https://aifly.one/guides/star-peru-equipaje-permitido/",
+   "quote": "Ningún bulto por encima de 32 kg"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "title": "運動器材",
+   "text": "腳踏車、高爾夫、潛水、釣魚和衝浪用具不含在免費額度內，須另外付費並視艙位接受。訂位時就要申報。此為第三方資料。",
+   "source": "https://aifly.one/guides/star-peru-equipaje-permitido/",
+   "quote": "las bicicletas, el equipo de golf, buceo, pesca y surf, y los instrumentos grandes se transportan sujetos a aceptación y cargos adicionales"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "title": "大型樂器",
+   "text": "大型樂器不含在免費額度內，須另外付費並視艙位接受。訂位時就要申報。此為第三方資料。",
+   "source": "https://aifly.one/guides/star-peru-equipaje-permitido/",
+   "quote": "los instrumentos musicales grandes … se transportan sujetos a aceptación y cargos adicionales"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "title": "不收的託運物品",
+   "text": "不收電視機、未包裝的藤籃和危險物品。託運骨灰罈須附死亡證明與火化證明。此為第三方資料。",
+   "source": "https://aifly.one/guides/star-peru-equipaje-permitido/",
+   "quote": "Está prohibido facturar televisores, cestas de mimbre sin embalar y materiales peligrosos"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "title": "寵物",
+   "text": "KAYAK 稱除導盲犬與輔助犬外，寵物不得進客艙，犬、貓須以 100×80×64 公分以內的合格運輸籠託運。另有第三方稱 8 公斤以內可付費進客艙，請先向航空公司確認。短吻品種不收。此為第三方資料。",
+   "source": "https://www.kayak.es/Star-Peru.2I.airline.html",
+   "quote": "Star Perú no permite el transporte de mascotas en la cabina, salvo en el caso de perros lazarillo o de asistencia"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池不得託運，須放在手提行李。容量與數量上限查不到，請向航空公司確認。此為第三方資料。",
+   "source": "https://qeepl.com/en/blog/complete-guide-to-star-peru-baggage-policy-and-other-rules",
+   "quote": "Extra or loose lithium-ion and lithium-metal batteries … strictly forbidden in checked bags"
+  }
+ ],
+ "gaps": [
+  "官網回應 Cloudflare 封鎖頁，全部數字未能對照官網原文。",
+  "未填 familySets：AiFly 稱全部票價含託運，KAYAK 與 La República 稱所有旅客或航班都含，但 Qeepl（2025-09）稱 Simple 票不含、Flex 與 Star 才含 23 公斤。官網也保留依票種調整的權利，無法確認。",
+  "KAYAK 把一般手提尺寸寫成 40×30×20 公分，AiFly 與 Qeepl 都寫 45×40×25 公分，採後者。",
+  "寵物規則第三方說法不一：KAYAK 稱不得進客艙，Qeepl 稱 8 公斤以內可進客艙。",
+  "超大行李只有 Qeepl 提到 158 至 203 公分約收 S/110，沒有其他來源佐證，未收錄。",
+  "個人物品只有 Qeepl 提到可帶 1 件，沒有尺寸重量，未收錄。行動電源的容量與數量上限查不到。"
+ ]
+}

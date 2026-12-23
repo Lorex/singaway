@@ -1,0 +1,391 @@
+{
+  "iata": "VU",
+  "name": "越旅航空",
+  "nameEn": "Vietravel Airlines",
+  "country": "VN",
+  "website": "https://www.vietravelairlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/fare-rules",
+    "https://www.vietravelairlines.com/vn/en/booking/baggage-info/checked-baggage",
+    "https://www.vietravelairlines.com/vn/en/booking/baggage-info/carry-on-baggage",
+    "https://www.vietravelairlines.com/vn/en/booking/baggage-info/special-baggage",
+    "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/taxes-fees-charges-and-surcharges",
+    "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/battery-regulations-conditions-for-the-acceptance-of-lithium-batteries-and-power-banks-for-carriage",
+    "https://www.vietravelairlines.com/vn/en/legal/condition-of-carriage",
+    "https://www.vietravelairlines.com/vn/en/about-us/news/vietravel-airlines-launches-premium-class-614",
+    "https://www.vietravelairlines.com/vn/en/about-us/news/free-baggage-full-journey-668",
+    "https://www.vietravelairlines.com/vn/en/about-us/news/notice-on-excess-carry-on-baggage-fee-policy-at-the-airport-of-vietravel-airlines-639",
+    "https://www.vietravelairlines.com/vn/en/about-us/news/vietravel-airlines-launches-premium-economy-class-550",
+    "https://www.vietravelairlines.com/vn/vi/ho-tro/hoi-dap"
+  ],
+  "notes": "票價表列出三種票：Economy Saver 不含託運，Eco Premium 與 Premium 含 1 件 32 公斤，國內線與國際線相同。Eco Premium 坐經濟艙前排，列為經濟艙票種；Premium 是另設的客艙，列為豪華經濟艙。Saver 與 Smart 組合是 Economy Saver 的付費加購，不算免費額度。費率表的國際線只列泰國與中國。國內線價格未含增值稅。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Saver",
+        "Eco Premium"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Premium"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Saver"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.vietravelairlines.com/vn/en/booking/baggage-info/checked-baggage",
+      "quote": "Checked baggage allowance IS NOT INCLUDED in the Vietravel Airlines ticket fare."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Premium",
+        "Economy Premium",
+        "Premium Economy"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/fare-rules",
+      "quote": "Checked Baggage (3): ECO PREMIUM 1 piece ≤ 32kg; Total dimensions: ≤ 158 cm"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Premium",
+        "Premium Class"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/fare-rules",
+      "quote": "Checked Baggage (3): PREMIUM 1 piece ≤ 32kg; Total dimensions: ≤ 158 cm"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Saver"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "source": "https://www.vietravelairlines.com/vn/en/booking/baggage-info/carry-on-baggage",
+      "quote": "All other economy Class passengers are entitled to 01 piece of carry-on baggage with a maximum weight of 7 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Premium",
+        "Economy Premium",
+        "Premium Economy"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "source": "https://www.vietravelairlines.com/vn/en/about-us/news/vietravel-airlines-launches-premium-economy-class-550",
+      "quote": "Carry-on baggage: 12 kg (dimensions: 36 x 56 x 23 cm)"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Premium",
+        "Premium Class"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 2,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "source": "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/fare-rules",
+      "quote": "Carry-on baggage: 01 item ≤12kg (dimensions ≤ 56x36x23cm) and 01 small handbag ≤ 2kg (dimensions ≤ 40x30x10cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與兒童的嬰兒車",
+      "text": "每位嬰兒或未滿 6 歲兒童可免費攜帶 1 台單人折疊式嬰兒車，可託運，放得進座位上方置物櫃時也可帶上機。嬰兒沒有隨身行李額度。",
+      "source": "https://www.vietravelairlines.com/vn/en/legal/condition-of-carriage",
+      "quote": "One (01) single collapsible stroller per Infant or Child under 6 years of age is carried free of charge"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "行動不便旅客自用的輪椅、拐杖等輔具可免費載運。電動輪椅須使用可拆式電池，鋰電池上限 160 瓦時，並經機長同意。",
+      "source": "https://www.vietravelairlines.com/vn/en/legal/condition-of-carriage",
+      "quote": "We shall carry collapsible wheelchairs and mobility aids free of charge where the Passenger needs to use them."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "以件計，每件可選 15、23 或 32 公斤，每人每航段最多 3 件、合計 70 公斤。國內線須在起飛 3 小時前、國際線 4 小時前預購，機場購買較貴。",
+      "fee": "23 公斤訂位時購買：國內線 280,000 越南盾、泰國 540,000 越南盾、中國 690,000 越南盾；機場購買：650,000、1,270,000、1,380,000 越南盾",
+      "source": "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/taxes-fees-charges-and-surcharges",
+      "quote": "DOMESTIC 23 kg 280,000 / 320,000 / 650,000"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "隨身行李加重",
+      "text": "隨身超過 7 公斤時，可在機場付費提高到 10 公斤，件數與尺寸不變。每班最多受理 30 人，超過 10 公斤必須託運。",
+      "fee": "國內線 600,000 越南盾、泰國 1,000,000 越南盾、中國 1,200,000 越南盾",
+      "source": "https://www.vietravelairlines.com/vn/en/about-us/news/notice-on-excess-carry-on-baggage-fee-policy-at-the-airport-of-vietravel-airlines-639",
+      "quote": "passengers may purchase Excess Carry-on Baggage at the airport to increase the allowance from 7 kg to 10 kg/ piece/ passenger"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限與重量升級",
+      "text": "每件託運行李上限 32 公斤。已購買行李的旅客可付費升級單件重量，例如從 23 公斤升到 32 公斤，件數不會增加。",
+      "fee": "23 升 32 公斤，起飛前／機場：國內線 170,000／500,000 越南盾、泰國 240,000／770,000 越南盾、中國 400,000／850,000 越南盾",
+      "source": "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/taxes-fees-charges-and-surcharges",
+      "quote": "From 23 kg to 32 kg 170,000 / 500,000"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊總和超過 158 公分、在 250 公分以內，須在一般託運費之外另付超大費，重量仍計入託運額度。單件超過 32 公斤也視為超大行李。每人最多預購 2 件，須事先告知。",
+      "fee": "預購第 1 件：國內線 200,000 越南盾、泰國 410,000 越南盾、中國 950,000 越南盾；機場：300,000、600,000、1,300,000 越南盾",
+      "source": "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/taxes-fees-charges-and-surcharges",
+      "quote": "Applicable fee = Standard checked baggage fee + Oversized baggage fee."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球具",
+      "text": "Premium 票含 1 套 23 公斤以內的球具，其他票種須加購。每套限球桿 14 支、球 12 顆與球鞋 1 雙，剩餘重量不能放其他行李。",
+      "fee": "訂位時加購：國內線 460,000 越南盾、泰國 900,000 越南盾、中國 1,900,000 越南盾",
+      "source": "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/fare-rules",
+      "quote": "Sport Equipment: PREMIUM 1 piece GOLF ≤ 23kg"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "自行車須裝箱、放掉胎氣，並在起飛 24 小時前預訂。重量計入已購買的託運額度；超過 32 公斤，或三邊總和在 158 至 250 公分之間，另收超大費。",
+      "source": "https://www.vietravelairlines.com/vn/en/booking/baggage-info/special-baggage",
+      "quote": "Bicycles are considered oversized baggage if they exceed 32 kg per piece and/or have total dimensions (L+W+H) greater than 158 cm and up to 250 cm"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "衝浪板與其他運動器材",
+      "text": "衝浪板與風帆板長度上限 250 公分。滑雪、釣魚、保齡球與浮潛用具等可收運，超過一般託運的重量或尺寸時，按超大行李收費。潛水調節器與氣瓶不收。",
+      "source": "https://www.vietravelairlines.com/vn/en/booking/baggage-info/special-baggage",
+      "quote": "Surfboards, Wind surfboard with lengths not exceed 250cm."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "大型樂器",
+      "text": "大型樂器超過一般託運的重量或尺寸時，視為超大行李，須在託運費之外另付超大費。",
+      "source": "https://www.vietravelairlines.com/vn/vi/ho-tro/hoi-dap",
+      "quote": "Các vật dụng như thiết bị thể thao, ván lướt sóng, … xe đạp, nhạc cụ lớn … Quý khách sẽ phải trả phí hành lý quá khổ."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "每人最多 2 個行動電源，只能隨身，不可託運，須先從包內取出並個別包好。超過 100 瓦時、在 160 瓦時以內須經航空公司同意，超過 160 瓦時不收。機上不得使用或充電。",
+      "source": "https://www.vietravelairlines.com/vn/en/booking/booking-guidance/battery-regulations-conditions-for-the-acceptance-of-lithium-batteries-and-power-banks-for-carriage",
+      "quote": "Limited to a maximum of two (2) power banks per passenger."
+    },
+    {
+      "category": "student",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線學生加 1 件 23 公斤",
+      "text": "15 至 31 歲學生搭國際線，每航段可另外免費託運 1 件 23 公斤行李，團體票與獎勵機票除外。須在起飛 48 小時前以電子郵件申請，或最晚起飛 1 小時前在櫃檯出示證明。連假期間不適用，例如 2026-12-25 至 2027-01-05。",
+      "pieces": 1,
+      "kg": 23,
+      "source": "https://www.vietravelairlines.com/vn/en/about-us/news/free-baggage-full-journey-668",
+      "quote": "An additional one piece of checked baggage weighing up to 23 kg for each eligible passenger on each flight sector.",
+      "scope": "international"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機不直掛行李",
+      "text": "行李不會在航班之間直接轉運，轉機時須先領出再重新託運。官網建議分開訂票的轉機至少預留 3 小時。",
+      "source": "https://www.vietravelairlines.com/vn/vi/ho-tro/hoi-dap",
+      "quote": "Vietravel Airlines không chuyển tiếp hành lý ký gửi của quý khách giữa các chuyến bay."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不載運寵物",
+      "text": "班機不接受寵物隨客艙載運，活體動物也不能當託運行李。",
+      "source": "https://www.vietravelairlines.com/vn/en/booking/baggage-info/checked-baggage",
+      "quote": "PETC is not allowed to carriage on Vietravel Flights."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "魚露與氣味濃的食物",
+      "text": "魚露只能託運，須用塑膠瓶裝，每人最多 3 公升。榴槤、波羅蜜與魚露、蝦醬等氣味濃的食物不可帶進客艙。",
+      "source": "https://www.vietravelairlines.com/vn/en/booking/baggage-info/checked-baggage",
+      "quote": "Maximum acceptance: three (03) liters/passenger"
+    }
+  ],
+  "gaps": [
+    "超大行李的起算尺寸各頁不一：特殊行李頁與常見問答寫 203 至 250 公分，託運頁寫 158 至 250 公分。運送條款的一般上限為 158 公分，因此採 158 公分起算。",
+    "2025-11-24 公告的國際線隨身加重費為 1,000,000 越南盾，現行費率表另列中國 1,200,000 越南盾，採費率表。",
+    "嬰兒安全座椅：運送條款寫不免費，常見問答寫可免費託運，未列入特殊規則。",
+    "電池表把裝在裝置內、100 瓦時以內的電池列為不可託運，與一般做法不同，也與 100 至 160 瓦時可託運的欄位矛盾，未列入規則。",
+    "Premium 與 Eco Premium 在官網訂位說明中都曾稱為 Premium Economy，訂票平台的艙等標示可能不同。"
+  ]
+}

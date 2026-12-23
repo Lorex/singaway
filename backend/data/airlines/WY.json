@@ -1,0 +1,457 @@
+{
+ "iata": "WY",
+ "name": "阿曼航空",
+ "nameEn": "Oman Air",
+ "country": "OM",
+ "website": "https://www.omanair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+  "https://services.omanair.com/tz/en/PressRelease/oman-air-enhances-economy-fare-bundles-with-increased-baggage-allowance-on-selected-routes",
+  "https://services.omanair.com/om/en/conditions-carriage",
+  "https://services.omanair.com/om/en/baggage-policy",
+  "https://www.omanair.com/en/special-baggage-guidelines",
+  "https://www.omanair.com/en/extra-bags-weight"
+ ],
+ "notes": "適用阿曼航空自營航班。託運採總重計算，單件最重 32 公斤。經濟艙在馬尼拉、巴格達、印度、喀拉蚩、達卡、開羅、三蘭港與尚吉巴航線額度較高，其他航線用一般額度。Business Studio 是單獨販售的套房座位，這裡歸在商務艙，因此商務艙範圍為 40 至 60 公斤。共掛或聯程航班可能用其他航空公司的額度。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Saver",
+    "Comfort",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Comfort",
+    "Business Flex",
+    "Business Studio"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Saver",
+    "Economy Super Saver"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "Economy Super Saver — 0 Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "Economy Comfort — 20 Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "Economy Flex — 30 Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Saver",
+    "Economy Super Saver"
+   ],
+   "from": [
+    "MNL",
+    "BGW",
+    "BOM",
+    "CCJ",
+    "COK",
+    "DEL",
+    "GOX",
+    "HYD",
+    "LKO",
+    "MAA",
+    "BLR",
+    "TRV",
+    "KHI",
+    "DAC",
+    "CAI",
+    "DAR",
+    "ZNZ"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "source": "https://services.omanair.com/tz/en/PressRelease/oman-air-enhances-economy-fare-bundles-with-increased-baggage-allowance-on-selected-routes",
+   "quote": "can now benefit from 20kg check-in baggage allowance with the Super Saver fare, which previously only included cabin baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort"
+   ],
+   "from": [
+    "MNL",
+    "BGW",
+    "BOM",
+    "CCJ",
+    "COK",
+    "DEL",
+    "GOX",
+    "HYD",
+    "LKO",
+    "MAA",
+    "BLR",
+    "TRV",
+    "KHI",
+    "DAC",
+    "CAI",
+    "DAR",
+    "ZNZ"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://services.omanair.com/tz/en/PressRelease/oman-air-enhances-economy-fare-bundles-with-increased-baggage-allowance-on-selected-routes",
+   "quote": "the Comfort fare now includes 30kg check-in baggage, while the Flex fare includes 40kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "MNL",
+    "BGW",
+    "BOM",
+    "CCJ",
+    "COK",
+    "DEL",
+    "GOX",
+    "HYD",
+    "LKO",
+    "MAA",
+    "BLR",
+    "TRV",
+    "KHI",
+    "DAC",
+    "CAI",
+    "DAR",
+    "ZNZ"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "source": "https://services.omanair.com/tz/en/PressRelease/oman-air-enhances-economy-fare-bundles-with-increased-baggage-allowance-on-selected-routes",
+   "quote": "the Comfort fare now includes 30kg check-in baggage, while the Flex fare includes 40kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "Business Comfort — 40 Kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 50,
+   "maxLinearCm": 158,
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "Business Flex — 50 Kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Studio"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 60,
+   "maxLinearCm": 158,
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "Business Studio — 60 Kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "Hand baggage per guest of 7kg and a maximum dimension of linear 115 cm (45 in)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "Business Studio / Business Comfort / Business Flex — 2 pieces, up to 7 kg each（額度表轉述）"
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "from": [
+    "MNL",
+    "BGW",
+    "BOM",
+    "CCJ",
+    "COK",
+    "DEL",
+    "GOX",
+    "HYD",
+    "LKO",
+    "MAA",
+    "BLR",
+    "TRV",
+    "KHI",
+    "DAC",
+    "CAI",
+    "DAR",
+    "ZNZ"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加額航線",
+   "text": "經濟艙往返馬尼拉、巴格達、孟買、德里、果阿、海得拉巴、清奈、邦加羅爾、柯欽、科澤科德、特里凡德琅、勒克瑙、喀拉蚩、達卡、開羅、三蘭港、尚吉巴時，Super Saver 為 20 公斤、Comfort 30 公斤、Flex 40 公斤。",
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "*Applicable to specific routes. Asian Pacific: MNL | Iraq: BGW | Indian Subcontinent: BOM"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "帶嬰兒旅客加額",
+   "text": "帶嬰兒同行的旅客可多帶 10 公斤託運，經濟艙 Super Saver 票種除外。",
+   "kg": 10,
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "Passengers traveling with infants are allowed 10 Kg extra weight for all fares except Economy Saver."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "每件託運行李不得超過 32 公斤，超過就不收，須分裝。",
+   "kg": 32,
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "No single bag should weigh more than 32kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "每件託運三邊總和不得超過 158 公分，超過尺寸要另付行李費。",
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "Total dimensions of each bag must not exceed 158 cm（額度頁轉述，非逐字引文）"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李費",
+   "text": "超過免費額度要付費，費率須向阿曼航空或代理商查詢。官網加購頁寫每位旅客最多加購 1 件，在網站預購比機場價最多便宜 20%。飛機空間不足時，超額行李可能改由較晚的班機運送。",
+   "source": "https://services.omanair.com/om/en/conditions-carriage",
+   "quote": "You will be required to pay a charge for carriage of Baggage in excess of your free Baggage allowance."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材算在免費託運額度內，不會另外加給。重量須在機票額度內，三邊總和不超過 300 公分，更大的器材要先取得同意並付費。",
+   "source": "https://www.omanair.com/en/special-baggage-guidelines",
+   "quote": "All Sports equipment can be accepted as check-in baggage as long as it does not exceed the baggage allowances … within the total dimensions of 300 cm"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器可取代手提帶上機，上限 7 公斤、三邊總和 115 公分，並須在起飛前至少 48 小時取得同意。較大的樂器算在託運額度內，軟袋包裝不收。",
+   "kg": 7,
+   "source": "https://www.omanair.com/en/special-baggage-guidelines",
+   "quote": "instruments in soft cases will not be accepted"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與電子產品不可託運",
+   "text": "行動電源、筆電、手機與相機等個人電子產品不可放入託運行李，請隨身攜帶。",
+   "source": "https://services.omanair.com/om/en/conditions-carriage",
+   "quote": "You must not include in Checked Baggage … personal electronic devices (such as but not limited to portables, computers, mobile phones, camera, video camera, power banks, etc.)"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Sindbad 與寰宇一家會員",
+   "text": "寰宇一家綠寶石卡加 20 公斤，Sindbad 金卡與藍寶石卡加 15 公斤，Sindbad 銀卡與紅寶石卡加 10 公斤，都限 1 件。經濟艙該件上限 23 公斤，商務艙與 Business Studio 上限 32 公斤。",
+   "source": "https://www.omanair.com/en/baggage-policy/baggage-allowance",
+   "quote": "* = 1 piece of up to 32 kgs, ** = 1 piece of up to 23 kgs"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只收貓和狗，須事先申請並取得同意，備妥健康、疫苗與入出境文件。寵物連同籠子和飼料都算超額行李，不能用免費額度抵，要另外付費。協助身心障礙旅客的服務犬免費。",
+   "source": "https://services.omanair.com/om/en/conditions-carriage",
+   "quote": "only cats and dogs are likely to be accepted … shall not be included in your Baggage allowance, but shall constitute excess Baggage"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝彈藥",
+   "text": "只有打獵與運動用的槍枝和彈藥可在符合條件時託運，最晚須在 3 天前取得阿曼航空同意。槍枝要退出子彈、關上保險，彈藥要分開包裝。刀劍與古董武器只能託運，且由航空公司決定是否收運。",
+   "source": "https://services.omanair.com/om/en/conditions-carriage",
+   "quote": "Firearms and ammunition for hunting and sporting purposes may within certain conditions be accepted as Checked Baggage."
+  }
+ ],
+ "gaps": [
+  "舊資料只列阿曼飛印度單向；官網額度表寫適用於特定航線且沒有限定方向，已改為雙向，並補上其他航點與商務艙。",
+  "2026-04-22 新聞稿寫「印度次大陸」，額度表只列印度 10 個航點、喀拉蚩與達卡，本檔以額度表的機場為準。表中的機場只當作行程起點或終點，經馬斯喀特轉機的長程行程以訂位顯示為準。",
+  "services.omanair.com 的 Brand Fares 舊頁仍列 Economy Lite、Smart、Prime 30 公斤與商務、頭等 50 公斤，與現行額度表矛盾，判定為舊版，未採用。",
+  "額度表沒有單獨說明國內線（馬斯喀特往返薩拉拉、海塞卜），以「所有航線」的一般額度代入。",
+  "官網舊頁寫往返馬斯喀特可另外免費託運高爾夫球袋，現行政策頁則寫運動器材算在額度內，採後者。",
+  "行動電源的數量、瓦時上限與機上使用限制查不到；筆電包等個人物品是否另計，額度頁沒有說明。",
+  "核對時 www.omanair.com 擋自動讀取，額度頁無法再次開啟。加額航線的 20／30／40 公斤已用 2026-04-22 官方新聞稿核實；一般航線的 0／20／30 公斤與商務艙 40／50／60 公斤，依據是蒐集時讀到的額度頁與官網搜尋摘要，兩者一致。該頁當時掛有 2026-12-14 生效的公告，屬現行頁面。",
+  "超額費率表與寵物細則讀不到，因此沒有填金額。加購上限 1 件、網購最多便宜 20%、運動器材 300 公分與樂器條件，都來自搜尋引擎對官網頁面的摘要，頁面可能已超過一年未更新。",
+  "Business Studio 在訂票系統可能標成頭等艙，官網沒有說明，因此沒有另列頭等艙。"
+ ]
+}

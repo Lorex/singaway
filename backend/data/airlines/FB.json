@@ -1,0 +1,666 @@
+{
+  "iata": "FB",
+  "name": "保加利亞航空",
+  "nameEn": "Bulgaria Air",
+  "country": "BG",
+  "website": "https://www.air.bg",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://air.bg/en/baggage-policy",
+    "https://air.bg/en/extra-baggage",
+    "https://air.bg/en/fare-family-conditions-europe",
+    "https://air.bg/en/fare-family-conditions-middle-east",
+    "https://air.bg/en/home/fare-family-conditions-/fare-family-conditions-usa",
+    "https://air.bg/en/home/fare-family-conditions-/fare-family-conditions-africa-asia",
+    "https://air.bg/en/sport-equipment",
+    "https://air.bg/en/musical-instruments",
+    "https://air.bg/en/pet-transportation",
+    "https://air.bg/en/passengers-with-special-needs",
+    "https://air.bg/en/about-fly-more",
+    "https://air.bg/en/seat-selection"
+  ],
+  "notes": "適用保加利亞航空自營航班。歐洲線（含國內線）與中東線的票種名稱不同，但都有不含託運的票種。美國與亞非票價多與夥伴航空聯程，實際額度以電子機票及承運公司為準。索菲亞－里加 FB1451/1452 由波羅的海航空執飛，另有規定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy LIGHT",
+        "Economy YOUTH",
+        "Economy SAVER",
+        "Economy FLEX"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy HAND BAG",
+        "Economy YOUTH",
+        "Economy PROMO",
+        "Economy SAVER",
+        "Economy FLEX"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Class Semi-Flexible",
+        "Economy Class Flexible"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy LIGHT",
+        "LIGHT"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://air.bg/en/fare-family-conditions-europe",
+      "quote": "Economy LIGHT: Checked baggage | No free bag allowance"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy SAVER",
+        "SAVER",
+        "Economy FLEX",
+        "FLEX"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://air.bg/en/fare-family-conditions-europe",
+      "quote": "Economy SAVER / FLEX: Checked baggage | 1 piece - up to 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy YOUTH",
+        "YOUTH"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://air.bg/en/fare-family-conditions-europe",
+      "quote": "Economy YOUTH: Checked baggage | 2 pieces - up to 23 kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy HAND BAG",
+        "HAND BAG"
+      ],
+      "from": [
+        "@MIDDLE_EAST"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://air.bg/en/fare-family-conditions-middle-east",
+      "quote": "Economy HAND BAG: Checked baggage | No free bag allowance"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy PROMO",
+        "PROMO",
+        "Economy SAVER",
+        "SAVER",
+        "Economy FLEX",
+        "FLEX"
+      ],
+      "from": [
+        "@MIDDLE_EAST"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://air.bg/en/fare-family-conditions-middle-east",
+      "quote": "Economy PROMO / SAVER / FLEX: 1 piece - up to 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy YOUTH",
+        "YOUTH"
+      ],
+      "from": [
+        "@MIDDLE_EAST"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://air.bg/en/fare-family-conditions-middle-east",
+      "quote": "Economy YOUTH: Checked baggage | 2 pieces - up to 23 kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Class Semi-Flexible",
+        "Semi-Flexible",
+        "Economy Class Flexible",
+        "Flexible"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://air.bg/en/home/fare-family-conditions-/fare-family-conditions-usa",
+      "quote": "USA: Checked baggage | 1 piece- up to 23 kg | 1 piece- up to 23 kg | 2 pieces- up to 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Class Semi-Flexible",
+        "Semi-Flexible",
+        "Economy Class Flexible",
+        "Flexible"
+      ],
+      "from": [
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA",
+        "@CENTRAL_ASIA",
+        "@SOUTH_ASIA",
+        "@SOUTHEAST_ASIA",
+        "@NORTHEAST_ASIA"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "source": "https://air.bg/en/home/fare-family-conditions-/fare-family-conditions-africa-asia",
+      "quote": "Africa and Asia: Checked baggage | 20 kg | 20 kg | 20 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://air.bg/en/baggage-policy",
+      "quote": "2 pieces of checked baggage up to 32 kg and up to 158 cm each"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://air.bg/en/home/fare-family-conditions-/fare-family-conditions-usa",
+      "quote": "USA: Business 2 pieces- up to 23 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA",
+        "@CENTRAL_ASIA",
+        "@SOUTH_ASIA",
+        "@SOUTHEAST_ASIA",
+        "@NORTHEAST_ASIA"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "source": "https://air.bg/en/home/fare-family-conditions-/fare-family-conditions-africa-asia",
+      "quote": "Africa and Asia: Business Class Executive | Checked baggage 20 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SOF"
+      ],
+      "to": [
+        "RIX"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 46,
+      "notes": "波羅的海航空執飛的 FB1451/1452。另可免費託運 1 件 20 公斤以內運動器材。",
+      "source": "https://air.bg/en/baggage-policy",
+      "quote": "FB 1452 and FB 1451: Business class – 2 pcs. of baggage with total weight of 46 kg + 1 piece of a sports equipment with maximum weight of 20 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "notes": "手提行李與個人物品合計不得超過 12 公斤。",
+      "source": "https://air.bg/en/baggage-policy",
+      "quote": "1 piece of hand baggage up to 10 kg and 55x40x23 cm; 1 handbag/laptop up to 40x30x15cm. The maximum total weight of both pieces of baggage is 12 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 15,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "notes": "手提行李與個人物品合計不得超過 17 公斤。",
+      "source": "https://air.bg/en/baggage-policy",
+      "quote": "2 pcs. of hand baggage with a total weight of 15 kg and dimensions 55x40x23 cm each and 1 handbag/laptop up to 40x30x15 cm. Maximum total weight of both must be 17 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SOF"
+      ],
+      "to": [
+        "RIX"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "source": "https://air.bg/en/baggage-policy",
+      "quote": "FB 1452 and FB 1451: Economy class – 1 piece of hand baggage up to 8 kg with dimensions 55/40/20 cm. A handbag or a laptop with dimensions 30/40/10 cm."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SOF"
+      ],
+      "to": [
+        "RIX"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "source": "https://air.bg/en/baggage-policy",
+      "quote": "FB 1452 and FB 1451: Business class – 2 pcs. hand baggage up to 8 kg with dimensions 55/40/20 cm."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "notes": "票價頁只列 1 件 10 公斤，少於行李總則的 2 件合計 15 公斤。個人物品依行李總則。",
+      "source": "https://air.bg/en/home/fare-family-conditions-/fare-family-conditions-usa",
+      "quote": "USA: Business – Hand baggage | 1 piece up to 10 kg and dimensions - 55x40x23 cm max sum of 118 cm"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA",
+        "@CENTRAL_ASIA",
+        "@SOUTH_ASIA",
+        "@SOUTHEAST_ASIA",
+        "@NORTHEAST_ASIA"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "notes": "票價頁只列 1 件 10 公斤，少於行李總則的 2 件合計 15 公斤。個人物品依行李總則。",
+      "source": "https://air.bg/en/home/fare-family-conditions-/fare-family-conditions-africa-asia",
+      "quote": "Africa and Asia: Business – Hand baggage | 1 piece up to 10 kg and dimensions - 55x40x23 cm max sum of 118 cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度與嬰兒車",
+      "text": "同行成人的票價含託運行李時，2 歲以下嬰兒可託運 1 件 10 公斤。嬰兒車免費，在登機口交運並於下機時領回。嬰兒床、YOYO 嬰兒車與安全座椅不可帶進客艙，只能託運。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://air.bg/en/baggage-policy",
+      "quote": "the baby is entitled to 1 piece of checked baggage up to 10kg. Strollers are transported free of charge"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "不含託運的票種可加購第 1 件，其他票種可再加件，每件 23 公斤、三邊合計 158 公分以內。預付價適用到起飛前 3 小時，之後以機場價計算，費用不退。",
+      "kg": 23,
+      "maxLinearCm": 158,
+      "fee": "國際線預付第 1/2/3 件 50/70/120 歐元，機場 70/100/150 歐元。國內線預付 30/50/70 歐元",
+      "source": "https://air.bg/en/extra-baggage",
+      "quote": "First checked baggage up to 23kg and 158cm: 30 EUR | 50 EUR | 50 EUR | 70 EUR"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "單件超過 23 公斤、未達 32 公斤時付超重費（商務艙額度本身就是每件 32 公斤）。超過 32 公斤只能改走貨運。",
+      "kg": 32,
+      "fee": "國際線預付 80 歐元、機場 100 歐元。國內線預付 50 歐元、機場 70 歐元",
+      "source": "https://air.bg/en/extra-baggage",
+      "quote": "Excess baggage up to 32 kg | 50 EUR | 80 EUR | 70 EUR | 100 EUR; Baggage weighing over 32 kg can only be transported as cargo."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李費",
+      "text": "23 公斤以內、三邊合計超過 158 公分的行李按尺寸收費，分為 203 公分以內與 280 公分以內兩級。",
+      "maxLinearCm": 280,
+      "fee": "203／280 公分內：國際線預付 80／120、機場 100／120 歐元，國內線預付 50／70、機場 70／100 歐元",
+      "source": "https://air.bg/en/extra-baggage",
+      "quote": "Excess baggage up to 23 kg and 203 cm: 50 | 80 | 70 | 100 EUR; up to 23 kg and 280cm: 70 | 120 | 100 | 120 EUR"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滑雪、滑雪板與高爾夫球具",
+      "text": "運動器材不計入免費託運額度，須另外付費。每套上限 23 公斤、三邊合計 280 公分，滑雪袋只能放 1 副雪板、雪杖與雪靴。可在訂票時或「管理訂位」加購。",
+      "kg": 23,
+      "maxLinearCm": 280,
+      "fee": "國際線預付 60、機場 70 歐元。國內線預付 30、機場 50 歐元",
+      "source": "https://air.bg/en/sport-equipment",
+      "quote": "All types of sports equipment are not included in the standard checked baggage allowance; Pre-payment 60 EUR"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "自行車須以紙箱或專用箱包裝，尺寸上限 160×90×25 公分。必須事先申請並付費，機場不受理。",
+      "fee": "國際線 80 歐元，國內線 50 歐元",
+      "source": "https://air.bg/en/sport-equipment",
+      "quote": "Accepted for shipment only packed. Maximum package dimensions 160 x 90 x 25 cm. Domestic routes 50 EUR | International routes 80 EUR"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器放在旅客旁邊的座位運送，上限 75 公斤、160×35×50 公分，不計入免費額度，並按航段收取同艙等淨票價。須在起飛前 48 小時申請，攜帶樂器的旅客不能坐緊急出口或第 1、3 排。",
+      "kg": 75,
+      "source": "https://air.bg/en/musical-instruments",
+      "quote": "The maximum permitted weight of the instrument is 75 kg, and the maximum permitted dimensions are 160 × 35 × 50 cm."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員與聯名卡加額",
+      "text": "FLY MORE 金卡、CCB Club 會員，以及用 CCB 聯名卡或 Visa Platinum 付款的旅客，可託運 2 件 23 公斤。只限保加利亞航空自營航班，不含託運的票種不適用。",
+      "pieces": 2,
+      "kg": 23,
+      "source": "https://air.bg/en/baggage-policy",
+      "quote": "Golden card FLY MORE | 2 pieces – 23 kg and up to 158 cm each"
+    },
+    {
+      "category": "worker",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "海員票價",
+      "text": "以海員專用票價開票的旅客可託運 2 件，每件 23 公斤、三邊合計 158 公分以內。須透過客服、票務櫃檯或旅行社購買。",
+      "pieces": 2,
+      "kg": 23,
+      "source": "https://air.bg/en/baggage-policy",
+      "quote": "Seamen | 2 pieces – 23 kg and up to 158 cm each; the ticket must be issued under a special marine fare"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "只收貓狗，不計入行李額度。客艙寵物連籠限 8 公斤、48×35×22 公分。較大的寵物放貨艙，籠子上限 110×65×70 公分，須在起飛前 72 小時申請。往返英國不載運動物。往返布魯塞爾的貨艙寵物另有重量上限，請先洽航空公司。",
+      "fee": "客艙預付／機場：國際線 80／90、國內線 50／60 歐元。貨艙依重量：國際線 110 至 190、國內線 70 至 110 歐元",
+      "source": "https://air.bg/en/pet-transportation",
+      "quote": "Up to 8 kg; Up to 48 × 35 × 22 cm; The service can be requested at least 72 hours before the flight"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "旅客自己的輪椅可免費託運，須在起飛前 48 小時連同輪椅協助服務一起申請。電動輪椅須先獲核准，電池要拆開並做好絕緣，不接受可溢漏的濕式電池。",
+      "source": "https://air.bg/en/passengers-with-special-needs",
+      "quote": "you may transport it free of charge as part of your checked baggage allowance. The service must be requested no later than 48 hours before"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "獵槍與彈藥",
+      "text": "只收運動或狩獵用槍枝，須事先申請並付費，且只能託運。彈藥不得超過 5 公斤並分開包裝。往返特拉維夫不載運槍枝。",
+      "fee": "國際線 15 公斤內 60 歐元，超過 80 歐元。國內線 30、50 歐元",
+      "source": "https://air.bg/en/baggage-policy",
+      "quote": "the weight of the ammunition must not exceed 5 kg; does not carry sporting weapons and ammunition to/from Tel Aviv"
+    }
+  ],
+  "gaps": [
+    "官網的安全須知與行李頁沒有行動電源或備用鋰電池的規定。",
+    "運送條款寫單件上限 30 公斤，行李頁寫 32 公斤，採用內容較完整的行李頁。",
+    "美國票價頁列商務 2 件 23 公斤、亞非票價頁列各艙 20 公斤，與行李總則的商務 2 件 32 公斤不同，這兩頁可能是舊資料。",
+    "中東票價頁把 Business EXECUTIVE 手提寫成 1 件 10 公斤，與行李總則的 2 件不同，採用行李總則。",
+    "中東票價頁另列 HAND BAG 票種首件託運 20 或 30 歐元，與現行加購價目不同，採用現行價目。",
+    "往返布魯塞爾的貨艙寵物連籠上限，行李頁寫 25 公斤，寵物頁寫 32 公斤，未採用任一數字。",
+    "FB1451/1452 行李頁只寫經濟艙 1 件 23 公斤，沒有說明 LIGHT 與 YOUTH 票種，經濟艙沿用歐洲線各票種額度。"
+  ]
+}

@@ -1,0 +1,629 @@
+{
+ "iata": "HO",
+ "name": "吉祥航空",
+ "nameEn": "Juneyao Airlines",
+ "country": "CN",
+ "website": "https://www.juneyaoair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+  "https://www.juneyaoair.com/flight-readiness/baggage/baggage-free",
+  "https://www.juneyaoair.com/flight-readiness/baggage/baggage-personal",
+  "https://www.juneyaoair.com/flight-readiness/baggage/baggage-checked",
+  "https://mediaws.juneyaoair.com/upload/clause/General_Conditions_International_Carriage_202607.pdf"
+ ],
+ "notes": "依 2026 年 7 月 8 日生效的《行李運輸規定》。只有公務艙與經濟艙，同艙各票種額度相同。中國大陸國內線按總重計算，國際及港澳台線按件計算。國內段接國際線時，全程適用國際線額度。經中國大陸轉機且前後段件數相同時（例如台灣往歐洲都是 1 件、日本往澳洲都是 2 件），合併列為同一額度。轉機行李直掛以客票標示為準，分段報到則各段分別計算。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "totalKg": 20,
+   "quote": "普通经济舱 Y/B/M/U/H/Q/V/W/S/T/Z/E/L 20KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "totalKg": 30,
+   "quote": "公务舱 J/C/D/A/R/I 30KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "from": [
+    "CN",
+    "HK",
+    "MO",
+    "TW",
+    "@SOUTHEAST_ASIA"
+   ],
+   "to": [
+    "HK",
+    "MO",
+    "TW",
+    "RU",
+    "@SOUTHEAST_ASIA"
+   ],
+   "except": [
+    "SG"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "quote": "中国香港、澳门、台湾地区航线、俄罗斯航线、东南亚（含泰国、越南、印度尼西亚、马来西亚、菲律宾）航线遵照计件制行李规定；经济舱 1PC ≤23KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "from": [
+    "CN",
+    "HK",
+    "MO",
+    "TW",
+    "@SOUTHEAST_ASIA"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "except": [
+    "RU",
+    "SG"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "quote": "欧洲（含赫尔辛基、雅典、布鲁塞尔、曼彻斯特、米兰）航线遵照计件制行李规定；经济舱 1PC ≤23KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "from": [
+    "CN",
+    "JP",
+    "KR",
+    "SG",
+    "AU"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "SG"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "quote": "日本航线、韩国航线、新加坡航线遵照计件制行李规定；经济舱 2PC ≤23KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "from": [
+    "CN",
+    "JP",
+    "KR",
+    "SG",
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "quote": "澳洲（含悉尼、墨尔本）航线遵照计件制行李规定；经济舱 2PC ≤23KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "quote": "公务舱 2PC ≤32KG 三边之和不得超过158CM"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "quote": "每位经济舱旅客可携带1 件非托运行李,单件非托运行李重量不得超过5千克(11 磅)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "quote": "每位公务舱旅客可携带2 件非托运行李,单件非托运行李重量不得超过8千克(17 磅)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "不占位嬰兒（國內線）",
+   "text": "中國大陸國內線的不占位嬰兒沒有免費行李額度，但每名嬰兒可免費託運 1 台全折疊的輕便嬰兒車或嬰兒推車。",
+   "scope": "domestic",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "持不占座婴儿客票的旅客无免费行李额，每名婴儿可免费托运一件全折叠的轻便婴儿车或婴儿手推车"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度（國際及港澳台線）",
+   "text": "不占位嬰兒可免費託運 1 件行李，限 23 公斤、三邊合計 115 公分，另可免費託運 1 台全折疊嬰兒車。占位嬰兒與兒童的額度和成人相同。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "儿童及占座婴儿 等同于成人免费行李额；婴儿 1PC 23KG 三边之和不超过115CM"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "中國大陸國內線每件上限 50 公斤。國際及港澳台線每件至少 2 公斤、上限 45 公斤，歐洲、澳洲、馬來西亞與印尼線上限為 32 公斤。",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "托运行李的重量每件不得超过45 千克或99 磅（欧洲、澳洲、马来西亚、印度尼西亚航线不得超过32 千克或70 磅）"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重費（一般航線）",
+   "text": "除歐洲、澳洲、馬來西亞與印尼線外，24 至 32 公斤每件收 1,000 元人民幣，32 至 45 公斤每件 2,000 元。同時超件或超尺寸會累計收費。",
+   "scope": "international",
+   "fee": "CNY 1,000–2,000／件",
+   "except": [
+    "AD",
+    "AL",
+    "AT",
+    "BA",
+    "BE",
+    "BG",
+    "BY",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FO",
+    "FR",
+    "GB",
+    "GG",
+    "GI",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IM",
+    "IS",
+    "IT",
+    "JE",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MD",
+    "ME",
+    "MK",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "RS",
+    "SE",
+    "SI",
+    "SK",
+    "TR",
+    "UA",
+    "XK",
+    "AU",
+    "MY",
+    "ID"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "超重 24-32 千克（含）1000 元/件；32-45 千克（含）2000 元/件"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "國內線每件上限 100 × 60 × 40 公分。國際及港澳台線三邊合計超過 158 公分收 1,000 元人民幣，歐洲、澳洲、馬來西亞與印尼線收 600 元；超過 203 公分須事先取得同意。",
+   "fee": "CNY 600–1,000／件（國際）",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "每件三边之和不得超过203 厘米或80 英寸，包括滑轮和把手。体积超过上述规定的行李，须事先征得吉祥航空同意方能托运"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線超重費",
+   "text": "中國大陸國內線超出免費額度的部分按公斤計費，每公斤收當日成人經濟艙單程最高直達票價的 1.5%。報到前可在 App 或微信小程式預購額外額度。",
+   "scope": "domestic",
+   "fee": "經濟艙最高單程票價的 1.5%／公斤",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "单价金额以人民币元为单位；票价的1.5%计算"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超件費（一般航線）",
+   "text": "除歐洲、澳洲、馬來西亞與印尼線外，超出免費件數每件收 1,000 元人民幣。每人託運總數含免費額度以 7 件為限，第 7 件起的額外付費行李須提前申請。",
+   "scope": "international",
+   "fee": "CNY 1,000／件",
+   "except": [
+    "AD",
+    "AL",
+    "AT",
+    "BA",
+    "BE",
+    "BG",
+    "BY",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FO",
+    "FR",
+    "GB",
+    "GG",
+    "GI",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IM",
+    "IS",
+    "IT",
+    "JE",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MD",
+    "ME",
+    "MK",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "RS",
+    "SE",
+    "SI",
+    "SK",
+    "TR",
+    "UA",
+    "XK",
+    "AU",
+    "MY",
+    "ID"
+   ],
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "超件 一件及以上 1000 元/件"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "AD",
+    "AL",
+    "AT",
+    "BA",
+    "BE",
+    "BG",
+    "BY",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FO",
+    "FR",
+    "GB",
+    "GG",
+    "GI",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IM",
+    "IS",
+    "IT",
+    "JE",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MD",
+    "ME",
+    "MK",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "RS",
+    "SE",
+    "SI",
+    "SK",
+    "TR",
+    "UA",
+    "XK",
+    "AU",
+    "MY",
+    "ID"
+   ],
+   "title": "歐洲、澳洲、馬來西亞與印尼線超額費",
+   "text": "超出免費件數的第 1 件收 1,000 元人民幣，第 2 件起每件 1,200 元。每件 24 至 32 公斤或三邊合計超過 158 公分收 600 元，超重與超尺寸同時發生時只收一次。",
+   "scope": "international",
+   "fee": "CNY 600（超重或超大）／CNY 1,000–1,200（超件）",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "如同时超重、超尺寸的情况，不累计加收。超件 一件 1000 元/件 二件及以上 1200 元/件"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球具",
+   "text": "每人可有 1 套（1 個球袋與 1 雙球鞋）享優惠。國際線算 1 件行李，超額時收一般費率的 50%。國內線可單獨以 6 公斤計收超重費，超過 15 公斤的部分另加。",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "每套高尔夫器具依照1件行李计，逾重行李费率依照50%的PAT公布固定费率"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪與溜冰用具",
+   "text": "每人可有 1 套（1 對滑雪板、2 根雪杖與 1 雙雪靴）享優惠。國際線算 1 件行李，超額時收一般費率的三分之一。國內線可單獨以 3 公斤計收超重費。",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "每套滑雪/滑冰器具依照1件行李计，逾重行李费率依照1/3的PAT公布固定费率"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "只收單人座運動用自行車，必須託運。託運前要把車把轉 90 度固定、拆下車輪並放氣，以體積每 6,000 立方公分折算 1 公斤計重。",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "公司仅限承运单座的运动用自行车"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "大型樂器占位",
+   "text": "不適合放貨艙且超過手提限制的精緻樂器，可提前申請並另購座位帶進客艙。國際線經濟艙占 1 個座位時限 40 × 40 × 85 公分，最多占 3 個座位，每個座位限 75 公斤。占位行李沒有免費額度。",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/General_Conditions_International_Carriage_202607.pdf",
+   "quote": "旅客携带不适宜在航空器货舱内运输（如精致的乐器），且重量、体积超过非托运行李限制规定的物品，应提前申请占座行李，单独付费带入客舱占座"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "行動電源與鋰電池不能託運。鋰離子電池不得超過 160 Wh，超過 100 Wh 至 160 Wh 須先獲航空公司同意。飛行中禁止用行動電源替電子設備充電。",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/General_Conditions_International_Carriage_202607.pdf",
+   "quote": "在飞机运行过程中禁止使用移动电源对电子"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具免費",
+   "text": "身心障礙旅客的輪椅、手杖、義肢等不計入免費額度，可免費運送。電動輪椅必須託運並提前申請，不收使用非防漏型電池的電動輪椅。",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/Juneyao_Baggage_Carriage_Rules_202607.pdf",
+   "quote": "残疾旅客辅助设备（包括但不仅限于轮椅、手杖、假肢）不计入免费托运行李额，可以额外免费运输"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線不收寵物",
+   "text": "國際及港澳台線不收小動物，手提或託運都不行，只有服務犬例外。服務犬須先獲航空公司同意。",
+   "source": "https://mediaws.juneyaoair.com/upload/clause/General_Conditions_International_Carriage_202607.pdf",
+   "quote": "小动物（服务犬除外）"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "如意俱樂部會員加額",
+   "text": "國內線白金卡加 30 公斤、金卡加 20 公斤、銀卡加 10 公斤。國際及港澳台線的白金、金、銀卡都加 1 件 23 公斤。",
+   "source": "https://www.juneyaoair.com/flight-readiness/baggage/baggage-free",
+   "quote": "白金卡会员 国内 30KG 国际及地区 1件 限重23KG"
+  }
+ ],
+ "gaps": [
+  "經濟艙規定只列港澳台、俄羅斯、東南亞、日本、韓國、新加坡、澳洲與歐洲。中亞、南亞、中東等其他地區沒有寫明件數，因此留空。",
+  "前後段件數不同的轉機（例如台灣經上海轉日本，一段 1 件、一段 2 件），官網只寫直掛以客票標示為準、分段報到則各段分別計算，沒有寫明單一額度，因此留空。逐段查詢仍可得到各段額度。",
+  "2022 至 2023 年的低碳經濟艙沒有免費託運。現行規定的艙位表已沒有這個票種，原艙位代碼 Z/E/L 改為 20 公斤，但條文仍提到低碳經濟艙一詞。代碼 K 現列在中轉聯程艙，英文頁則仍列在一般經濟艙，額度同為 20 公斤。",
+  "英文網站的超額費用仍是 2025 年 8 月版，未把馬來西亞與印尼列入 32 公斤及 600 元費率，採用較新的中文規定。",
+  "官網行李頁與運輸總條件沒有寫明行動電源的數量上限。額外行李的線上預購價格也查不到現行版本。",
+  "官網把俄羅斯與歐洲分開列，超額費因此假定俄羅斯適用一般費率，官網沒有明說。",
+  "舊資料沒有任何額度規則，本次全部補上。",
+  "國內線寵物規定寫在《國內運輸總條件》，查無可開啟的現行版本，因此只收錄國際線規定。"
+ ]
+}

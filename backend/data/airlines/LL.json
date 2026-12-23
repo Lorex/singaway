@@ -1,0 +1,205 @@
+{
+ "iata": "LL",
+ "name": "LEVEL 航空",
+ "nameEn": "LEVEL",
+ "country": "ES",
+ "website": "https://www.flylevel.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flylevel.com/info/en-us/services/baggage",
+  "https://www.flylevel.com/info/en-us/before-booking/fares",
+  "https://www.flylevel.com/es/about-us/optional-extras",
+  "https://www.flylevel.com/en/why-level/fares",
+  "https://en.wikipedia.org/wiki/Level_(airline)"
+ ],
+ "notes": "LEVEL 是 IAG 集團的長程廉航，從巴塞隆納飛美洲。官網擋下自動讀取，額度取自搜尋引擎對官網行李頁與票種頁的摘要。經濟艙分 Light、Comfort、Extra，豪華經濟艙分 Premium Light、Premium Comfort、Premium Extra；Premium Light 的託運額度未能確認。請以機票所載額度為準。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "notes": "取自搜尋引擎對官網頁面的摘要，頁面本身無法開啟。",
+   "source": "https://www.flylevel.com/info/en-us/before-booking/fares",
+   "quote": "Light: Checked luggage is optional for a fee（搜尋摘要）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "notes": "取自搜尋引擎對官網頁面的摘要，頁面本身無法開啟。",
+   "source": "https://www.flylevel.com/info/en-us/before-booking/fares",
+   "quote": "Comfort: One 23 kg bag is included（搜尋摘要）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Extra"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "notes": "取自搜尋引擎對官網頁面的摘要，頁面本身無法開啟。較舊的官網頁寫 1 件，採較新的 2 件。",
+   "source": "https://www.flylevel.com/info/en-us/before-booking/fares",
+   "quote": "Extra: 2 bags x 23kg（搜尋摘要）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "notes": "取自搜尋引擎對官網頁面的摘要，頁面本身無法開啟。",
+   "source": "https://www.flylevel.com/info/en-us/before-booking/fares",
+   "quote": "Premium Comfort: One 23 kg bag is included（搜尋摘要）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Extra"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "notes": "取自搜尋引擎對官網頁面的摘要，頁面本身無法開啟。",
+   "source": "https://www.flylevel.com/info/en-us/before-booking/fares",
+   "quote": "Premium Extra: Two 23 kg bags are included（搜尋摘要）"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "取自搜尋引擎對官網頁面的摘要，頁面本身無法開啟。",
+   "source": "https://www.flylevel.com/info/en-us/services/baggage",
+   "quote": "56 cm in height x 40 cm in width x 25 cm in depth"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "取自搜尋引擎對官網頁面的摘要，頁面本身無法開啟。",
+   "source": "https://www.flylevel.com/info/en-us/services/baggage",
+   "quote": "56 cm in height x 40 cm in width x 25 cm in depth"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "Light 票價不含託運行李，需要時可另外付費加購。",
+   "source": "https://www.flylevel.com/info/en-us/before-booking/fares",
+   "quote": "Checked luggage is optional for a fee（搜尋摘要）"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李超重",
+   "text": "單件超過 23 公斤、32 公斤以內，在機場以超重行李收費；超過 32 公斤不收。",
+   "kg": 32,
+   "source": "https://www.flylevel.com/info/en-us/services/baggage",
+   "quote": "Anything above 23kg and up to a maximum of 32kg is charged as excess baggage at the airport（搜尋摘要）"
+  }
+ ],
+ "gaps": [
+  "flylevel.com 所有內容頁與 cms.flylevel.com 都回傳 403，未繞過；只核對到搜尋引擎對官網頁面的摘要，採用前應人工核對。",
+  "Premium Light 的託運額度，搜尋摘要沒有寫明，因此豪華經濟艙沒有列全，也沒有填 familySets；豪華經濟艙的最低額度可能低於 1 件。",
+  "Extra 的託運件數互相矛盾：較新的官網票種頁與西班牙文加購頁寫 2 件，兩年多前的官網頁寫 1 件，採 2 件。",
+  "原整理採用的第三方頁面（Alternative Airlines）仍提到已停止的歐洲短程航班，並寫 Premium 一律 2 件，已改用官網摘要。",
+  "官網靜態主機上的英文行李條款 PDF 是 2018 年的版本，已過時，未採用。",
+  "個人物品尺寸、託運尺寸上限、超重與加購費用、嬰兒、超大、運動器材、樂器與行動電源規則都未能取得。"
+ ],
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Comfort",
+    "Extra"
+   ]
+  }
+ ]
+}

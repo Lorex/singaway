@@ -1,0 +1,450 @@
+{
+ "iata": "A4",
+ "name": "Azimuth Airlines",
+ "nameEn": "Azimuth Airlines",
+ "country": "RU",
+ "website": "https://azimuth.ru",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://azimuth.ru/ru/passengers/fares",
+  "https://azimuth.ru/ru/passengers/baggage",
+  "https://azimuth.ru/ru/passengers/baggage/excess",
+  "https://azimuth.ru/ru/passengers/baggage/li-ion",
+  "https://azimuth.ru/ru/passengers/baggage/flights-with-pets",
+  "https://azimuth.ru/uploads/ckeditor/attachments/945/baggage_fares_v171225.pdf",
+  "https://azimuth.ru/ru/passengers/comfort",
+  "https://azimuth.ru/en/passengers/baggage",
+  "https://www1.ru/news/2026/09/20/437068-aviakompaniia-azimut-polucila-predosterezenie-iz-za-rucnoi-kladi-5-kg-vmesto-obiazatelnyx-10-kg.html"
+ ],
+ "notes": "適用自家定期航班，國內線與國際線額度相同。Comfort 艙在官網稱為「商務（有限制）－舒適」，兩個票種 Base 與 Leisure 額度相同；訂票平台可能標為豪經或商務，因此兩種艙等都收錄同一份規則。補貼航線另有不屬於品牌票種的票，額度以機票為準。舊網域 azimuth.aero 已無內容。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Lite",
+    "Легкий",
+    "Лёгкий"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "Легкий (LT): Без багажа; 1 место, 5 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Гибкий"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "Гибкий (FL): 1 место багажа 23 кг"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "Базовый (BS), Свободный (FR): 2 места багажа по 23 кг"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "Базовый (BS), Свободный (FR): 2 места багажа по 23 кг"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "Легкий (LT), Гибкий (FL): 1 место, 5 кг; ручная кладь не должна превышать размеры: длина - 55 см, ширина - 40 см, высота - 20 см"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "Базовый (BS), Свободный (FR): 1 место, 10 кг"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "Базовый (BS), Свободный (FR): 1 место, 10 кг"
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "手提以外可另帶的物品",
+   "text": "手提之外可免費再帶 1 個後背包（40×30×10 公分、5 公斤以內）、女用手提包或公事包，以及外套、西裝袋、花束、嬰兒用品、藥品與密封的免稅品。",
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "рюкзак, весом не более 5 кг и размеры которого не превышают: глубина - 10 см, ширина - 30 см, высота - 40 см, или дамскую сумку, или портфель"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購手提重量或第二件手提",
+   "text": "經濟艙可付費把手提提高到 10 公斤，也可加買第二件 10 公斤手提，尺寸都限 55×40×20 公分。",
+   "cabins": [
+    "economy"
+   ],
+   "kg": 10,
+   "fee": "俄國國內與白俄羅斯線：網站加到 10 公斤 865–950 盧布，第二件 5,250–5,775 盧布；其他國際線：13 歐元（或美元）、80 歐元（或美元）",
+   "source": "https://azimuth.ru/uploads/ckeditor/attachments/945/baggage_fares_v171225.pdf",
+   "quote": "при оплате на сайте авиакомпании – 865/910/950 руб. за место; второго места ... 5250/5513/5775 руб."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "未占位嬰兒行李額度",
+   "text": "未占位嬰兒可免費帶 1 件行李，重量依票種與艙等為 5 或 10 公斤，尺寸限 55×40×20 公分。",
+   "pieces": 1,
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "для младенцев (без предоставления отдельного места) составляет одно место весом 5 кг или 10 кг в зависимости от тарифа и класса обслуживания"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "兒童額度與推車",
+   "text": "12 歲以下兒童的額度與成人相同。帶孩子的旅客可在額度外免費載運推車、提籃與兒童固定裝置。",
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "разрешается перевозить бесплатно: детскую коляску, коляску-трость, удерживающую систему, детскую люльку"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購託運行李",
+   "text": "加購每件限 23 公斤、三邊合計 203 公分，網站在起飛前 3 小時以上購買較便宜。礦水城與索契的部分航線（如礦水城－烏法、索契－葉里溫），Light 票另可買 10 公斤行李。",
+   "kg": 23,
+   "maxLinearCm": 203,
+   "fee": "俄國國內與白俄羅斯線：網站起飛 3 小時前 4,199–4,619 盧布，3 小時內 4,830–5,313 盧布；其他國際線 63／74 歐元（或美元）",
+   "source": "https://azimuth.ru/uploads/ckeditor/attachments/945/baggage_fares_v171225.pdf",
+   "quote": "более 3-х часов до вылета рейса: Стоимость перевозки (не более 23 кг) – 4199/4409/4619 руб. 1 (одно) место."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重行李",
+   "text": "23 至 32 公斤的行李須補費：Flex 票的第一件較便宜，Light 票或第二件起較貴。32 至 50 公斤不適用免費額度，每件另計價，且視機上空間才收運。",
+   "kg": 50,
+   "fee": "俄國國內與白俄羅斯線：23–32 公斤 Flex 第一件 4,830–5,313 盧布，其他 9,660–10,626 盧布；32–50 公斤 9,660–10,626 盧布。國際線 32–50 公斤 142 歐元（或美元）",
+   "source": "https://azimuth.ru/uploads/ckeditor/attachments/945/baggage_fares_v171225.pdf",
+   "quote": "0CF ОТ 23 ДО 32: 9660/10143/10626 — ПЕРВОЕ (LT), 2-Е, 3-Е И ПОСЛЕДУЮЩИЕ МЕСТА; 0E2 ОТ 32 ДО 50: 9660/10143/10626"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大行李",
+   "text": "單件三邊合計超過 203 公分不適用免費額度，每件依重量另計價，且視機上空間才收運。",
+   "maxLinearCm": 203,
+   "fee": "俄國國內與白俄羅斯線：23 公斤內 9,660–10,626 盧布；23–32 公斤 14,490–15,939 盧布；32–50 公斤 19,320–21,252 盧布",
+   "source": "https://azimuth.ru/uploads/ckeditor/attachments/945/baggage_fares_v171225.pdf",
+   "quote": "0FB ДО 23, БОЛЕЕ 203: 9660/10143/10626; 0FK ОТ 23 ДО 32, БОЛЕЕ 203: 14490/15215/15939; 035 ОТ 32 ДО 50, БОЛЕЕ 203: 19320/20286/21252"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材計件方式",
+   "text": "滑雪或雪板裝備、打包好的自行車、高爾夫、曲棍球、釣具，每套算 1 件託運行李並計入免費額度；超出件數或重量須付費。",
+   "fee": "俄國國內與白俄羅斯線超件 4,830 盧布；其他國際線 74 歐元（或美元）",
+   "source": "https://azimuth.ru/uploads/ckeditor/attachments/945/baggage_fares_v171225.pdf",
+   "quote": "Входит в норму бесплатного провоза багажа, при этом 1 комплект спортивного снаряжения расценивается как 1 место."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "SVO",
+    "VKO",
+    "DME",
+    "ZIA"
+   ],
+   "to": [
+    "KVK"
+   ],
+   "scope": "domestic",
+   "title": "莫斯科－阿帕季特滑雪裝備免費",
+   "text": "莫斯科往返阿帕季特（希比內）航線，滑雪裝備免費：Light 票種可免費帶 1 件，Flex 票種可在原額度外多帶 1 件。",
+   "cabins": [
+    "economy"
+   ],
+   "pieces": 1,
+   "source": "https://azimuth.ru/uploads/ckeditor/attachments/945/baggage_fares_v171225.pdf",
+   "quote": "на направлении Москва -Апатиты-Москва лыжное оборудование перевозится бесплатно"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源",
+   "text": "行動電源只能手提，不得託運，容量上限 160 Wh。",
+   "source": "https://azimuth.ru/ru/passengers/baggage/li-ion",
+   "quote": "«Power Bank» допускается к перевозке, только в ручной клади. ... допускается к перевозке Power Bank с мощностью до 160 Втч."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "鋰電池與電動代步工具",
+   "text": "100 至 160 Wh 的電池須經航空公司同意，超過 160 Wh 禁止攜帶。備用電池不得託運。電動滑板車等須拆下電池才能託運，電池無法拆卸者不收。",
+   "source": "https://azimuth.ru/ru/passengers/baggage/li-ion",
+   "quote": "Малогабаритное средство с встроенной (не извлекаемой) литиевой батареей к перевозке не принимается."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行李占用客艙座位",
+   "text": "易碎或貴重物品可另買一張旅客票價的座位放置，單件不超過 80 公斤。",
+   "kg": 80,
+   "source": "https://azimuth.ru/uploads/ckeditor/attachments/945/baggage_fares_v171225.pdf",
+   "quote": "Перевозка багажа в пассажирском кресле (вес не более 80 кг) – стоимость перевозки оплачивается за дополнительное место по пассажирскому тарифу"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "轉機行李直掛限制",
+   "text": "國內線轉機行李可直掛到終點，但在礦水城轉機除外，且轉機時間不得超過 24 小時。含國際段的行程原則上須逐段提領重掛，部分航線例外，請向客服確認。",
+   "source": "https://azimuth.ru/ru/passengers/baggage/baggage-registration",
+   "quote": "Временно сквозная регистрация багажа до конечного пункта назначения возможна только на внутренних рейсах."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "客艙寵物連同容器限 8 公斤、三邊合計 115 公分，也可加買鄰座，連同容器限 20 公斤。貨艙限 50 公斤。寵物不計入免費額度。往返阿聯的寵物除導盲犬外只能以貨運運送。",
+   "fee": "客艙 5,140–7,500 盧布（79–116 歐元）；貨艙 9,240 盧布（142 歐元）起，起飛前 3 小時內 12,700 盧布（195 歐元）起",
+   "source": "https://azimuth.ru/ru/passengers/baggage/flights-with-pets",
+   "quote": "К перевозке в багажно-грузовом отсеке ... принимаются живые животные ..., масса которых вместе с контейнером не превышает 50 кг."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與助行輔具",
+   "text": "行動不便旅客的輪椅可在額度外免費託運。拐杖、助行器等可收納的輔具可免費帶上機。",
+   "source": "https://azimuth.ru/ru/passengers/baggage",
+   "quote": "Складную инвалидную коляску в обязательном порядке пассажир сдает в багаж бесплатно, т.е. сверх установленной нормы."
+  }
+ ],
+ "gaps": [
+  "第三方新聞：俄國消費者保護機關 2026 年 9 月就 5 公斤手提低於法規 10 公斤下限發出警告。官網截至 2026-12-23 仍寫 5 公斤，日後可能調整。",
+  "官網行李頁與費用表都沒有樂器專門規定，只查到行李占用座位的一般規則。",
+  "嬰兒額度 5 或 10 公斤的票種對應，官網未逐一列出。",
+  "費用表 PDF 為 2025-12-17 版，票種頁另寫手提加重 680 盧布起，兩處金額不同，本檔採 PDF。",
+  "行動電源的個數上限官網頁面未載明。",
+  "費用表 PDF 寫訂位代碼 W、S、Y 的手提都是 10 公斤，行李頁與票種頁則把 Y（屬 Flex 票）列為 5 公斤。本檔經濟艙採較低的 5 公斤，全價經濟艙可能有 10 公斤。"
+ ]
+}

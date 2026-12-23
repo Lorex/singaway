@@ -1,0 +1,334 @@
+{
+  "iata": "DO",
+  "name": "Sky High Dominicana",
+  "nameEn": "Sky High Dominicana",
+  "country": "DO",
+  "website": "https://skyhighdo.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://skyhighdo.com/politicas-de-equipaje/",
+    "https://skyhighdo.com/servicios-y-cargos-opcionales/",
+    "https://skyhighdo.com/contrato-de-transporte-skyhigh.pdf",
+    "https://skyhighdo.com/preguntas-frecuentes/",
+    "https://skyhighdo.com/viajando-con-mascotas/",
+    "https://skyhighdo.com/mercancia-peligrosa/",
+    "https://skyhighdo.com/asistencia-y-accesibilidad/",
+    "https://skyhighdo.com/menor-no-acompanado/",
+    "https://skyhighdo.com/itinerarios/",
+    "https://skyhighdo.com/flota-de-aviones/"
+  ],
+  "notes": "公司全名 Sky High Aviation Services Dominicana，官網品牌為 SKYhigh Dominicana。官網寫所有機票都含 1 件 70 磅託運行李與 1 件手提，沒有依票種或艙等區分；機隊頁列有經濟艙與商務艙，因此兩艙採用同一額度；運送契約也寫明兩艙同樣可帶 1 件手提。公布的班表都是國際線。費用未含稅。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://skyhighdo.com/servicios-y-cargos-opcionales/",
+      "quote": "Los boletos aéreos de SKYhigh Dominicana incluyen un equipaje registrado de 70 libras (equivalente a 32 kilos)."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://skyhighdo.com/servicios-y-cargos-opcionales/",
+      "quote": "Los boletos aéreos de SKYhigh Dominicana incluyen un equipaje registrado de 70 libras (equivalente a 32 kilos)."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        53,
+        33,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://skyhighdo.com/politicas-de-equipaje/",
+      "quote": "no debe exceder de 7 kilos o su equivalente 15 libras… (53 cm alto + 33 cm largo + 20 cm ancho)",
+      "notes": "三邊尺寸不含輪子。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        53,
+        33,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://skyhighdo.com/politicas-de-equipaje/",
+      "quote": "no debe exceder de 7 kilos o su equivalente 15 libras… (53 cm alto + 33 cm largo + 20 cm ancho)",
+      "notes": "三邊尺寸不含輪子。運送契約寫明經濟艙與商務艙同樣可帶 1 件手提。"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒用品",
+      "text": "與 0 到 23 個月的嬰兒同行時，可另帶嬰兒座椅（嬰兒須已購票占位）、折疊式嬰兒車（託運）和尿布包各 1 件。",
+      "source": "https://skyhighdo.com/politicas-de-equipaje/",
+      "quote": "Un asiento para bebé, si el bebé tiene asiento comprado. Un coche plegable para bebé registrado en la bodega. Una bolsa pañalera"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購第 2 至第 4 件託運行李",
+      "text": "第 2 件託運行李 60 美元、第 3 件 120 美元、第 4 件 180 美元，皆未含稅。喬治城（GEO）與哈瓦那（HAV）之間第 2、3 件的費率較高，官網也註明可能有其他例外。",
+      "fee": "US$60／120／180（未稅）",
+      "source": "https://skyhighdo.com/servicios-y-cargos-opcionales/",
+      "quote": "2do equipaje registrado USD$60.00 + impuestos… 3er… USD$120.00… 4to… USD$180.00"
+    },
+    {
+      "category": "route",
+      "from": [
+        "GEO"
+      ],
+      "to": [
+        "HAV"
+      ],
+      "title": "喬治城與哈瓦那航線超件費",
+      "text": "喬治城（GEO）與哈瓦那（HAV）之間，第 2 件託運行李 140 美元，第 3 件 280 美元，皆未含稅。",
+      "fee": "US$140／280（未稅）",
+      "source": "https://skyhighdo.com/servicios-y-cargos-opcionales/",
+      "quote": "* EX. GEO-HAV USD$140.00 … * EX. GEO-HAV USD$280.00"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過 70 磅",
+      "text": "每件託運行李不得超過 32 公斤（70 磅），超過時會加收費用。官網沒有公布超重費金額，請先向航空公司確認。",
+      "kg": 32,
+      "source": "https://skyhighdo.com/politicas-de-equipaje/",
+      "quote": "Los equipajes facturados que superan las 62 pulgadas o las 70 libras incurrirán en un cargo adicional."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過 62 英吋",
+      "text": "託運行李三邊總和上限為 62 英吋（約 158 公分），把手、口袋與輪子都計入。超過時會加收費用，也可能被拒絕託運。",
+      "maxLinearCm": 158,
+      "source": "https://skyhighdo.com/politicas-de-equipaje/",
+      "quote": "Ningún equipaje puede exceder las dimensiones de 62 in. El asa, los bolsillos y las ruedas están incluidas"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李超過尺寸或件數",
+      "text": "手提行李超過尺寸時會改為託運，並依超額行李收費。若在登機門又多帶 1 件未在櫃檯登記的手提行李，須支付 120 美元，而且要視機上空間決定能否載運。",
+      "fee": "US$120",
+      "source": "https://skyhighdo.com/politicas-de-equipaje/",
+      "quote": "Si el equipaje de mano excede las dimensiones permitidas, será enviado a la bodega… deberá pagar un US$120.00 por la transportación del mismo"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "可載運弓箭、自行車、保齡球、露營、高爾夫與網球用具，單程每套 150 美元，未含稅且不退費，並視機上空間接受。",
+      "fee": "US$150（未稅，單程）",
+      "source": "https://skyhighdo.com/servicios-y-cargos-opcionales/",
+      "quote": "Equipo deportivo (golf, arquería, bowling, camping, tennis) USD$150.00 + impuestos * Cargo no reembolsable, aplica por vía."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "吉他、小提琴、小號等可放進行李櫃的樂器能當作手提行李，但須裝在硬殼箱內並符合手提規定。託運的樂器須使用內有襯墊的硬殼箱，部分情況會另外收費。",
+      "source": "https://skyhighdo.com/contrato-de-transporte-skyhigh.pdf",
+      "quote": "deberán estar contenidos en estuches de cara dura… Debe cumplir con las políticas estipuladas para el equipaje de mano."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與行動輔具",
+      "text": "輪椅、拐杖、助行器與攜帶式呼吸器等旅客必需的輔具，可在免費額度之外攜帶，不另收費。自備輪椅請在機場櫃檯告知。",
+      "source": "https://skyhighdo.com/politicas-de-equipaje/",
+      "quote": "transporte de dispositivos de asistencia para pasajeros con necesidades especiales adicional al equipaje permitido"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電視機",
+      "text": "大於 29 吋、小於 55 吋的電視機每程收費 80 美元，未含稅且不退費，並視機上空間接受。",
+      "fee": "US$80（未稅，單程）",
+      "source": "https://skyhighdo.com/servicios-y-cargos-opcionales/",
+      "quote": "Televisión mayor a 29 pulgadas y menor a 55 pulgadas. USD$80.00 + impuestos"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "只接受犬貓進客艙，每位旅客 1 隻，寵物最重 20 磅（約 9 公斤）。軟式提籠不得超過 23x36x36 公分，單程 100 美元，未含稅。每班最多 3 隻，不提供貨艙託運。",
+      "fee": "US$100（未稅，單程）",
+      "source": "https://skyhighdo.com/viajando-con-mascotas/",
+      "quote": "Peso máximo de la mascota: 20 libras… 9” x 14” x 14” (23cm x 36cm x 36cm)… No manejamos mascotas en bodega."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單獨旅行的兒童",
+      "text": "使用無人陪伴兒童服務的孩童，不能攜帶超額行李，也不能加掛額外的託運行李。",
+      "source": "https://skyhighdo.com/menor-no-acompanado/",
+      "quote": "no se permite llevar exceso de equipaje ni piezas adicionales en bodega"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "聯程與他航營運航段",
+      "text": "行程含其他航空公司營運的航段時，免費額度與超件費依實際承運航空公司的規定。",
+      "source": "https://skyhighdo.com/contrato-de-transporte-skyhigh.pdf",
+      "quote": "se respetará la política de la aerolínea transportadora"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提液體",
+      "text": "手提行李中的液體每瓶不得超過 100 毫升，並須裝入容量 1 公升以內的透明袋。",
+      "source": "https://skyhighdo.com/mercancia-peligrosa/",
+      "quote": "envases individuales que no excedan los 100 ml… bolsa transparente que no supere el tamaño de 1 litro"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "禁止帶進客艙的物品",
+      "text": "腐蝕物、爆裂物與煙火、放射性物質、毒物、壓縮氣體、打火機燃料與火柴等易燃物，以及槍械，都不能帶進客艙。危險物品也不能當作行李交運。",
+      "source": "https://skyhighdo.com/mercancia-peligrosa/",
+      "quote": "Los pasajeros no deberán entregar mercancías peligrosas o mercancías potencialmente peligrosas para su transporte como equipaje."
+    }
+  ],
+  "gaps": [
+    "常見問題頁（2025-11-11 更新）仍寫託運額度 50 磅（23 公斤），與行李政策頁（2026-11-20 更新）及收費頁（2025-11-11 更新）的 70 磅（32 公斤）矛盾；本檔採較新的行李政策頁。",
+    "手提的線性尺寸官網寫 42 英吋（118 公分），換算不符（42 英吋約 107 公分），因此只收三邊尺寸。",
+    "官網沒有獨立說明商務艙託運額度；依「所有機票」的文字套用同一額度。",
+    "超重與超大費金額、個人物品尺寸、行動電源與鋰電池規定都沒有公布。",
+    "液體袋容量不一致：運送契約（2025-06 版）寫四分之一公升，危險品頁寫 1 公升。前者裝不下幾瓶 100 毫升容器，可能是誤植，本檔採危險品頁。"
+  ]
+}

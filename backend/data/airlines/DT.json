@@ -1,0 +1,612 @@
+{
+ "iata": "DT",
+ "name": "TAAG 安哥拉航空",
+ "nameEn": "TAAG Angola Airlines",
+ "country": "AO",
+ "website": "https://flytaag.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+  "https://flytaag.com/en/Plan/Luggage/Hand-luggage",
+  "https://flytaag.com/en/Plan/Luggage/Excess-luggage",
+  "https://flytaag.com/en/Plan/Luggage/Special-luggage",
+  "https://flytaag.com/en/Travelling/On-board/Electronic-devices",
+  "https://flytaag.com/en/Umbi-Umbi/Program",
+  "https://mkt.egoi.page/1eae7DwL/BagPolicyTAAG",
+  "https://www32.e-goi.com/recursos/67b39c198d3442ab5d1174241aeb5144/Image/EN-241001_Baggage_policy-PUBLIC-(VF).pdf"
+ ],
+ "notes": "額度依官網 Allowed luggage 頁，分洲際、非洲區域與安哥拉國內線。國際經濟艙 Saver 只有 1 件，其餘票種 2 件。尺寸、嬰兒與各項收費出自官網連結的行李政策 PDF（2024-10 版）；PDF 的淡旺季日期表只列到 2026-01-18，之後金額可能調整，請以櫃檯為準。聯程行李若由其他航空擔任主要承運人（MSC），適用該航空規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Basic",
+    "Classic",
+    "Flexi"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Flexi"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic",
+    "Flexi"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Deluxe"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "Saver / Hold luggage: 1 item / 23 Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Classic",
+    "Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "Basic / Hold luggage: 2 items / 23 Kg; Classic / Hold luggage: 2 items / 23 Kg; Flexi / Hold luggage: 2 items / 23 Kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic",
+    "Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "Classic / Hold luggage: 2 items/ 32 Kg; Flexi / Hold luggage: 2 items / 32 Kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Deluxe"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "Deluxe / Hold luggage: 3 items / 32 Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Flexi"
+   ],
+   "from": [
+    "AO"
+   ],
+   "to": [
+    "AO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "DOMESTIC FLIGHTS / Classic / Hold luggage: 1 item / 23 Kg; Flexi / Hold luggage: 1 item / 23 Kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic",
+    "Flexi"
+   ],
+   "from": [
+    "AO"
+   ],
+   "to": [
+    "AO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "DOMESTIC FLIGHTS / Classic / Hold luggage: 1 item / 32 Kg; Flexi / Hold luggage: 1 item / 32 Kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "maxLinearCm": 121,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "Saver / Hand luggage: 1 item / 8 Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "maxLinearCm": 121,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flytaag.com/en/Plan/Luggage/Hand-luggage",
+   "quote": "the maximum weight allowed is 8 kg (there is an exception for Brazil, where passengers can carry up to 10 kg) for all classes"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic",
+    "Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "maxLinearCm": 121,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "INTERCONTINENTAL FLIGHTS / Classic / Hand luggage: 2 items / 8 Kg; Flexi / Hand luggage: 2 items / 8 Kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "maxLinearCm": 121,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "REGIONAL FLIGHTS / Classic / Hold luggage: 2 item / 32 Kg / Hand luggage: 1 item / 8 Kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flexi"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "maxLinearCm": 121,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "REGIONAL FLIGHTS / Flexi / Hold luggage: 2 items / 32 Kg / Hand luggage: 2 item / 8 Kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Deluxe"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "maxLinearCm": 121,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flytaag.com/en/Plan/Luggage/Allowed-luggage",
+   "quote": "Deluxe / Hand luggage: 2 items / 8 Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AO"
+   ],
+   "to": [
+    "AO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "maxLinearCm": 121,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flytaag.com/en/Plan/Luggage/Hand-luggage",
+   "quote": "Domestic flights: the maximum weight allowed is 8 kg for Economy and Executive"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AO"
+   ],
+   "to": [
+    "AO"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "maxLinearCm": 121,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flytaag.com/en/Plan/Luggage/Hand-luggage",
+   "quote": "Domestic flights: the maximum weight allowed is 8 kg for Economy and Executive"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度與嬰兒車",
+   "text": "不分艙等與航線，嬰兒可託運 1 件 10 公斤、三邊合計 121 公分以內的行李，另可免費帶 1 件可完全折疊的嬰兒車、提籃或安全座椅。機上空間足夠時可帶上機，另可帶一個 40 × 30 × 15 公分的媽媽包。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 121,
+   "source": "https://www32.e-goi.com/recursos/67b39c198d3442ab5d1174241aeb5144/Image/EN-241001_Baggage_policy-PUBLIC-(VF).pdf",
+   "quote": "1 checked piece provided the sum of the 3 dimensions does not exceed 121 cm and the weight does not exceed 10 kg."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購行李",
+   "text": "加購行李按件、按單程計費，金額依航線、季節與購買時間而定。國際線可在起飛 48 小時前線上預購，價格較低。安哥拉國內線、哈瓦那與聖多美航線只能在機場購買。",
+   "fee": "每件起價：國內線 USD 35；進出羅安達的非洲線 USD 90；進出羅安達的國際線、經羅安達轉機的非洲線 USD 170；經羅安達轉機的國際線 USD 205",
+   "source": "https://flytaag.com/en/Plan/Luggage/Excess-luggage",
+   "quote": "Flights within Africa from/to Luanda (LAD): From 90 USD; International flights from/to Luanda & flights within Africa connecting in Luanda: From 170 USD; connecting in Luanda: From 205 USD"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "經濟艙託運行李單件超過 23 公斤、32 公斤以內時，在機場收一筆固定超重費，不按公斤計。商務艙與頭等艙每件本來就可到 32 公斤。單件超過 32 公斤不能託運，要改走貨運。",
+   "kg": 32,
+   "fee": "每件每程（淡季／旺季）：國內線 USD 15／18；非洲線 USD 55／60；進出羅安達的國際線 USD 80／85；經羅安達轉機 USD 90／95",
+   "source": "https://www32.e-goi.com/recursos/67b39c198d3442ab5d1174241aeb5144/Image/EN-241001_Baggage_policy-PUBLIC-(VF).pdf",
+   "quote": "Pieces of baggage weighing more than 32 kg are not allowed to be checked and must be dispatched as Cargo"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分的行李要加收超大費，與超件費、超重費累加。上限為三邊合計 330 公分。",
+   "maxLinearCm": 330,
+   "fee": "每件每程：國內線 USD 15；非洲線 USD 55；進出羅安達的國際線 USD 80；經羅安達轉機 USD 90",
+   "source": "https://www32.e-goi.com/recursos/67b39c198d3442ab5d1174241aeb5144/Image/EN-241001_Baggage_policy-PUBLIC-(VF).pdf",
+   "quote": "EXCESS DIMENSIONS FEE OVER SUM 158 CM TO MAX. 330CM (ADD ON TOP)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材在件數、重量與 158 公分尺寸內可抵用免費託運額度，超過件數就要加購。大型器材最多 32 公斤、190 × 75 × 65 公分，要在訂位時或起飛至少 24 小時前告知航空公司。",
+   "kg": 32,
+   "fee": "加購每件每程：標準件 USD 35–170；大型件 USD 40–210，依航線而定",
+   "source": "https://www32.e-goi.com/recursos/67b39c198d3442ab5d1174241aeb5144/Image/EN-241001_Baggage_policy-PUBLIC-(VF).pdf",
+   "quote": "Sports equipment can be checked in free of charge as part of baggage allowance, provided it complies with the permitted requirements"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "巴西出發的自行車",
+   "text": "從巴西出發的旅客，妥善包裝的無動力自行車可視為 158 公分內的一般託運行李。需拆下踏板、把手轉 90 度，並用保護材料或袋子包好。",
+   "oneWay": true,
+   "source": "https://www32.e-goi.com/recursos/67b39c198d3442ab5d1174241aeb5144/Image/EN-241001_Baggage_policy-PUBLIC-(VF).pdf",
+   "quote": "travelers originating in Brazil, will benefit from the transportation of a bicycle duly packed ... not motorized considered as part of limited luggage 158cm"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "8 公斤、56 × 40 × 25 公分以內的樂器可取代手提行李上機。託運時若在件數、重量與 158 公分尺寸內，可抵用免費額度。大型樂器最多 32 公斤，需至少 24 小時前告知，並用硬殼箱包裝。",
+   "kg": 32,
+   "fee": "加購每件每程：標準件 USD 35–170；大型件 USD 40–210，依航線而定",
+   "source": "https://flytaag.com/en/Plan/Luggage/Special-luggage",
+   "quote": "Special baggage can be checked in free of charge as part of the baggage allowance as long as it is not in circular format and fulfils the permitted requirements"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Umbi Umbi 會員加額",
+   "text": "Umbi Umbi 銀卡會員可多帶 5 公斤行李，金卡會員可多帶 10 公斤。",
+   "source": "https://flytaag.com/en/Umbi-Umbi/Program",
+   "quote": "Additional baggage: Classic - / Silver 5 Kg / Gold 10 Kg"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只接受貓狗，且不含在免費額度內。含籠 8 公斤以內可進經濟艙客艙，每人限 1 個，籠子上限 45 × 30 × 23 公分。託運含籠上限 45 公斤。短鼻犬貓不收，進出南非與納米比亞的動物只能走貨運。",
+   "fee": "每程：客艙 USD 20–180；託運 32 公斤內 USD 40–240；45 公斤內 USD 75–360，依航線而定",
+   "source": "https://www32.e-goi.com/recursos/67b39c198d3442ab5d1174241aeb5144/Image/EN-241001_Baggage_policy-PUBLIC-(VF).pdf",
+   "quote": "The transport by air of animals to/from South Africa and Namibia is only permitted by Cargo due to governmental regulations."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電視機",
+   "text": "電視最大收 55 吋，需用原廠包裝並簽署託運聲明。48 吋以上通常超過 158 公分，會另收超大費，也可能收超重費。",
+   "source": "https://flytaag.com/en/Plan/Luggage/Special-luggage",
+   "quote": "The acceptance of televisions is limited to a maximum size of 55 inches in the original product packaging, it can have an excess weight or oversize fee."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "槍枝彈藥只能託運，不含在免費額度內。每人最多 2 支運動或狩獵用槍，彈藥最多 5 公斤，在機場付費。",
+   "fee": "每程：國內線 USD 20；非洲線 USD 50；進出羅安達的國際線 USD 75；經羅安達轉機 USD 95",
+   "source": "https://www32.e-goi.com/recursos/67b39c198d3442ab5d1174241aeb5144/Image/EN-241001_Baggage_policy-PUBLIC-(VF).pdf",
+   "quote": "Weapons or ammunition must be charged as additional baggage and will never be included in the passenger's free baggage allowance."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯程行李規則",
+   "text": "行程含其他航空時，由主要承運人（MSC）決定行李規則。若主要承運人不是 TAAG，TAAG 航段也適用該航空的額度與收費。",
+   "source": "https://www32.e-goi.com/recursos/67b39c198d3442ab5d1174241aeb5144/Image/EN-241001_Baggage_policy-PUBLIC-(VF).pdf",
+   "quote": "If another airline is considered the Most Significant Operating Carrier, then this airline's rules and charges will apply to DT flights."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "含鋰電池的裝置",
+   "text": "所有含鋰電池的裝置都要隨身帶進客艙，不能放進託運行李。起降時要關閉電子裝置。官網沒有另列行動電源的瓦時或數量上限。",
+   "source": "https://flytaag.com/en/Travelling/On-board/Electronic-devices",
+   "quote": "All devices containing lithium batteries must be transported in the cabin, rather than the cargo hold."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "生鮮與易腐食品",
+   "text": "生鮮、海鮮、蔬果、起司等易腐品可抵用一件託運行李，超過件數要在機場加購。食物要密封防漏，大型包裝最多 32 公斤、190 × 75 × 65 公分，並在起飛至少 24 小時前告知。",
+   "kg": 32,
+   "fee": "加購每件每程：國內線 USD 35；非洲線 USD 135；進出羅安達的國際線 USD 210；經羅安達轉機 USD 255",
+   "source": "https://www32.e-goi.com/recursos/67b39c198d3442ab5d1174241aeb5144/Image/EN-241001_Baggage_policy-PUBLIC-(VF).pdf",
+   "quote": "Perishable can replace a checked baggage. If the passenger exceeds the number of pieces allowed, perishable must be purchased additionally."
+  }
+ ],
+ "gaps": [
+  "官網只規定含鋰電池的裝置要放客艙，沒有行動電源的瓦時與數量上限。",
+  "行李政策 PDF 是 2024-10 版，淡旺季日期只列到 2026-01-18，未找到更新版；收費以此版本為準但可能已調整。",
+  "非洲區域線商務艙手提：官網頁寫 Classic 1 件、Flexi 2 件，PDF 寫商務艙一律 2 件。採官網頁。",
+  "手提尺寸：官網頁寫三邊合計 121 公分（例 56×40×26），PDF 寫 56×40×25。採 PDF 的單邊尺寸。",
+  "巴西出發手提 10 公斤：官網頁寫所有艙等適用，PDF 只列在經濟艙。商務與頭等艙未另列規則。",
+  "樂器：PDF 同一節同時寫「可抵免費額度」與「不能取代託運行李」，互相矛盾。採官網特殊行李頁的可抵用說法。",
+  "艙等比較頁的託運重量（頭等 23、經濟 32 公斤）與額度頁不符，應為欄位顛倒，未採用。"
+ ]
+}

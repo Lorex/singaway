@@ -1,0 +1,752 @@
+{
+ "iata": "TS",
+ "name": "越洋航空",
+ "nameEn": "Air Transat",
+ "country": "CA",
+ "website": "https://www.airtransat.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+  "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/canada-us-transborder-tariff.pdf",
+  "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/domestic-flights-tariff.pdf",
+  "https://www.airtransat.com/en-CA/travel-information/fare-options",
+  "https://www.airtransat.com/en-CA/general-information/general-information-baggage",
+  "https://www.airtransat.com/en-CA/travel-information/baggage/weight-dimensions",
+  "https://www.airtransat.com/en-CA/book/book-a-flight/on-board-comfort/club-class",
+  "https://www.airtransat.com/en-CA/book/book-a-flight/on-board-comfort/economy-class",
+  "https://www.airtransat.com/en-CA/travel-information/baggage/restricted-prohibited-items",
+  "https://www.airtransat.com/en-CA/book/book-a-flight/on-board-comfort/option-plus",
+  "https://www.airtransat.com/en-CA/baggage-and-optional-services-fees",
+  "https://www.airtransat.com/en-CA/travel-information/special-services/pets-and-service-dogs"
+ ],
+ "notes": "適用越洋航空執飛的航班，共掛或聯程航班可能適用另一家的規則。南向指加勒比海、墨西哥、中美洲、哥倫比亞、蓋亞那等地。Club Class 在官網稱為自家的豪華經濟艙，但訂位系統以 J 艙代表，部分訂票平台會標成商務艙，所以兩個艙等都列同一份額度。Eco Promo 適用 Eco Budget 規則。套裝行程機票（Package）在各航線都含 1 件 23 公斤託運，不在一般訂票的票種內。加購 Option Plus 可多 1 件 23 公斤託運。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Budget",
+    "Eco Standard",
+    "Eco Plus",
+    "Eco Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Club Standard",
+    "Club Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Club Standard",
+    "Club Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Budget",
+    "Eco Promo",
+    "Eco Standard"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "MX",
+    "CO",
+    "GY"
+   ],
+   "pieces": 0,
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "South: ABC - ECO Budget No bag; ECO Standard No bag; ECO Plus 1 bag (23kg) each; ECO Flex 1 bag (23kg) each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Plus",
+    "Eco Flex"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "MX",
+    "CO",
+    "GY"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "South: ABC - ECO Budget No bag; ECO Standard No bag; ECO Plus 1 bag (23kg) each; ECO Flex 1 bag (23kg) each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Budget",
+    "Eco Promo"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "PE",
+    "BR"
+   ],
+   "pieces": 0,
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "Europe, Peru, Brazil and Africa: ECO Budget No bag; ECO Standard 1 bag (23kg); ECO Plus 1 bag (23kg) each; ECO Flex 1 bag (23kg) each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Standard",
+    "Eco Plus",
+    "Eco Flex"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "PE",
+    "BR"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "Europe, Peru, Brazil and Africa: ECO Budget No bag; ECO Standard 1 bag (23kg); ECO Plus 1 bag (23kg) each; ECO Flex 1 bag (23kg) each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Budget",
+    "Eco Promo",
+    "Eco Standard"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "US"
+   ],
+   "pieces": 0,
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/canada-us-transborder-tariff.pdf",
+   "quote": "ABC-ECO-BUDGET, ECO-STANDARD: FIRST CHECKED BAG UP TO 23 KGS. - $54 CAD IF PREPAID"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Plus",
+    "Eco Flex"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "US"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/canada-us-transborder-tariff.pdf",
+   "quote": "ABC-ECO-PLUS FIRST CHECKED BAG UP TO 23KGS - $0 CAD … ABC-ECO-FLEX FIRST CHECKED BAG UP TO 23KGS - $0 CAD"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Budget",
+    "Eco Promo",
+    "Eco Standard"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "pieces": 0,
+   "scope": "domestic",
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/domestic-flights-tariff.pdf",
+   "quote": "Domestic: ABC - ECO Budget No bag; ABC - ECO Standard No bag; ECO Plus 1 bag (23kg) each; ECO Flex 1 bag (23kg) each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Plus",
+    "Eco Flex"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "domestic",
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/domestic-flights-tariff.pdf",
+   "quote": "Domestic: ABC - ECO Budget No bag; ABC - ECO Standard No bag; ECO Plus 1 bag (23kg) each; ECO Flex 1 bag (23kg) each"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Club Standard",
+    "Club",
+    "Club Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "all",
+   "notes": "官網稱 Club Class 為豪華經濟艙",
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "Club: 2 bag (23kg) each; Club Flex: 2 bag (23kg) each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Club Standard",
+    "Club",
+    "Club Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "all",
+   "notes": "官網定位為豪華經濟艙，訂位系統為 J 艙",
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "Club: 2 bag (23kg) each; Club Flex: 2 bag (23kg) each"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Budget",
+    "Eco Promo"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "MX",
+    "CO",
+    "GY"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    31,
+    13
+   ],
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "maximum of one (1) piece of cabin baggage (Personal item) is permitted onto the aircraft that must not exceed 43 cm x 13 cm x 31 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Standard",
+    "Eco Plus",
+    "Eco Flex"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "MX",
+    "CO",
+    "GY"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    31,
+    13
+   ],
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "two (2) pieces of cabin baggage … Carry-on bag … 23 cm x 40 cm x 55 cm … Personal item … 43 cm x 13 cm x 31 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Budget",
+    "Eco Promo",
+    "Eco Standard",
+    "Eco Plus",
+    "Eco Flex"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "PE",
+    "BR"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    31,
+    13
+   ],
+   "source": "https://www.airtransat.com/en-CA/book/book-a-flight/on-board-comfort/economy-class",
+   "quote": "1 piece of carry-on baggage included on flights to Europe, Africa, Peru or Brazil"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Budget",
+    "Eco Promo"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    31,
+    13
+   ],
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/canada-us-transborder-tariff.pdf",
+   "quote": "FOR BASIC ECONOMY (ECO BUDGET) TICKET CATEGORY, A MAXIMUM OF ONE (1) PIECE OF CABIN BAGGAGE (PERSONAL ITEM)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Standard",
+    "Eco Plus",
+    "Eco Flex"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    31,
+    13
+   ],
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/canada-us-transborder-tariff.pdf",
+   "quote": "FOR ANY OTHER TICKETS CATEGORY, TWO (2) PIECES OF CABIN BAGGAGE ARE PERMITTED ONTO THE AIRCRAFT."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Budget",
+    "Eco Promo"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    31,
+    13
+   ],
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/domestic-flights-tariff.pdf",
+   "quote": "maximum of one (1) piece of cabin baggage (Personal item) is permitted onto the aircraft that must not exceed 43 cm x 13 cm x 31 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco Standard",
+    "Eco Plus",
+    "Eco Flex"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    31,
+    13
+   ],
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/domestic-flights-tariff.pdf",
+   "quote": "two (2) pieces of cabin baggage … Carry-on bag … 23 cm x 40 cm x 55 cm … Personal item … 43 cm x 13 cm x 31 cm"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Club Standard",
+    "Club",
+    "Club Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    31,
+    13
+   ],
+   "source": "https://www.airtransat.com/en-CA/book/book-a-flight/on-board-comfort/club-class",
+   "quote": "1 carry-on, 1 personal item and 2 checked bags"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Club Standard",
+    "Club",
+    "Club Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    31,
+    13
+   ],
+   "source": "https://www.airtransat.com/en-CA/book/book-a-flight/on-board-comfort/club-class",
+   "quote": "1 carry-on, 1 personal item and 2 checked bags"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與兒童用品",
+   "text": "不占位嬰兒沒有行李額度，但每名嬰幼兒可免費託運 1 台嬰兒車（或摺疊推車）和 1 張汽車座椅或增高座墊，不可換成其他物品。大人可多帶 1 個尿布包上機。",
+   "pieces": 0,
+   "source": "https://www.airtransat.com/en-CA/travel-information/baggage/weight-dimensions",
+   "quote": "Infants travelling on an adult's lap do not have a baggage allowance. However, 1 stroller (or one folding wagon) and 1 car or booster seat per child/infant are accepted free of charge."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "託運行李每件上限 23 公斤，24 至 32 公斤要付超重費，只能在機場付，Club Class 也適用。超過 32 公斤須改走貨運。",
+   "kg": 32,
+   "fee": "每件每航段 CAD 100／USD 100／EUR 80／GBP 65",
+   "source": "https://www.airtransat.com/en-CA/general-information/general-information-baggage",
+   "quote": "If your bag exceeds this weight (up to a maximum of 32 kg), additional fees of CA $100 (US $100 / €80 / £65) will apply."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "三邊合計上限 158 公分，超過要付超大費，最大 292 公分，Club Class 也適用。又超重又超大時兩項費用都收。",
+   "maxLinearCm": 292,
+   "fee": "每件每航段 CAD 100／USD 100／EUR 80／GBP 65",
+   "source": "https://www.airtransat.com/en-CA/general-information/general-information-baggage",
+   "quote": "If your bag exceeds this size (up to a maximum of 292 cm/115\"), additional fees of CA $100 (US $100 / €80 / £65) will apply."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "@EUROPE",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "PE",
+    "BR"
+   ],
+   "title": "加購託運：歐洲、非洲、秘魯、巴西",
+   "text": "託運行李可在起飛 24 小時前先加購，較便宜；24 小時內或到機場才買會較貴。費用按件、按航段計，未含稅。",
+   "fee": "第 1 件 CAD 78–100，第 2 件 CAD 115–145，之後每件 CAD 230",
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "EUROPE and AFRICA: Bag 1 Between $78.00 and $89.00 … if prepaid or $100.00 if purchased within 24h before departure"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "MX",
+    "CO",
+    "GY"
+   ],
+   "title": "加購託運：南向航線",
+   "text": "加拿大往返加勒比海、墨西哥、中美洲等地，託運行李提早加購較便宜。費用按件、按航段計，未含稅。",
+   "fee": "第 1 件 CAD 45–71，第 2 件 CAD 73–95，之後每件 CAD 230",
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "SOUTH: Bag 1 Between $45.00 and $60.00 … if prepaid or between $55.00 and $71.00 if purchased within 24h before departure"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "加購託運：加拿大往返美國",
+   "text": "加拿大往返美國的託運行李，提早加購較便宜。費用按件、按航段計，未含稅。",
+   "fee": "第 1 件 CAD 54–63，第 2 件最高 CAD 67–79，之後每件 CAD 230",
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/canada-us-transborder-tariff.pdf",
+   "quote": "FIRST CHECKED BAG UP TO 23 KGS. - $54 CAD IF PREPAID, $63 CAD WITHIN 24H OF DEPARTURE."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "title": "加購託運：加拿大國內線",
+   "text": "加拿大國內線的託運行李，提早加購較便宜。費用按件、按航段計，未含稅。",
+   "scope": "domestic",
+   "fee": "第 1 件 CAD 55–68，第 2 件 CAD 73–85，之後每件 CAD 120",
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/domestic-flights-tariff.pdf",
+   "quote": "Domestic: $55.00 prepaid or $68.00 if purchased within 24h before departure"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Option Plus 加購包",
+   "text": "經濟艙旅客加購 Option Plus，可多託運 1 件 23 公斤行李，每人含原有額度最多 2 件，並享優先報到、登機與行李處理。加拿大國內線不提供。",
+   "cabins": [
+    "economy"
+   ],
+   "pieces": 1,
+   "kg": 23,
+   "scope": "international",
+   "source": "https://www.airtransat.com/en-CA/book/book-a-flight/on-board-comfort/option-plus",
+   "quote": "1 piece of checked baggage of 23 kg*. *Maximum of 2 pieces of checked baggage per person."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "每輛自行車收固定費用，上限 32 公斤、292 公分，不另收超重或超大費，須預先登記。電動自行車與電動滑板車一律不收。運動器材不可搭乘共掛或他航執飛航班。",
+   "kg": 32,
+   "maxLinearCm": 292,
+   "fee": "歐非、秘魯、巴西 CAD 75–100；其他航線 CAD 50–75（每航段）",
+   "source": "https://www.airtransat.com/en-CA/general-information/general-information-baggage",
+   "quote": "Bicycle: Europe, Peru, Brazil, Senegal, and Morocco: $75 if prepaid … South, USA and within Canada: $50 if prepaid"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "其他運動器材",
+   "text": "衝浪板、立槳板、風帆收固定費用，上限 32 公斤、292 公分。滑雪、高爾夫、曲棍球、風箏衝浪裝備算入託運額度，只免超大費，超過 23 公斤仍收超重費。潛水、釣魚、露營裝備超重與超大都要收費。起飛 72 小時前可預付並登記。",
+   "kg": 32,
+   "fee": "衝浪板類每航段 CAD 100（預付）或 CAD 115（機場）",
+   "source": "https://www.airtransat.com/en-CA/general-information/general-information-baggage",
+   "quote": "Surfing, paddleboarding and windsurfing equipment: $100 if prepaid (US $100 / €80 / £65) $115 if paid at the airport"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器在 10 公斤、23×40×55 公分以內可代替手提行李，Eco Budget 不含手提的航線除外。超過就須託運並占用託運額度，超過 32 公斤改走貨運。不開放為樂器加買座位。",
+   "kg": 10,
+   "source": "https://staticcontent.transat.com/airtransat/pdf/Tariff/EN/scheduled-tariff-outside-canada-except-us.pdf",
+   "quote": "Musical instruments not exceeding a weight of 10 kg (22 lbs) and a dimension of 23 x 40 x 55 cm … are accepted in the cabin as a carry-on"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "每人最多帶 2 個行動電源，每個不超過 100 Wh，只能放客艙，須個別防短路。機上不可充電，也不應用來替其他裝置充電。手提行李在登機門改託運時要先取出。內含鋰電池的電子裝置也不可託運。101 至 160 Wh 的電池須先經航空公司同意。",
+   "source": "https://www.airtransat.com/en-CA/travel-information/baggage/restricted-prohibited-items",
+   "quote": "A maximum of two portable chargers per person is permitted. Each portable charger must not exceed 100 Wh."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動代步工具",
+   "text": "平衡車、電動滑板、電動滑板車、電動自行車等小型鋰電池代步工具，手提和託運都不收。電動輪椅等醫療輔具另有規定。",
+   "source": "https://www.airtransat.com/en-CA/travel-information/baggage/restricted-prohibited-items",
+   "quote": "Air Transat will not accept any small lithium battery-powered vehicles in neither checked baggage nor carry-on baggage"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與醫療輔具",
+   "text": "個人使用的手動輪椅不限數量，可免費託運。助行器、拐杖免費，拐杖可額外帶上機。符合手提尺寸的醫療器材，Eco Budget 旅客也能帶上機。超大輪椅須提前聯絡。",
+   "source": "https://www.airtransat.com/en-CA/travel-information/baggage/weight-dimensions",
+   "quote": "Wheelchair (manual): Quantity; No limit … Free of charge for personal use"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "每人可帶 1 隻貓或狗進客艙，連同軟式提籠不超過 8 公斤、25×24×43 公分，會占用手提額度，須於 24 小時前預訂。貨艙運送連籠上限 45 公斤。",
+   "kg": 8,
+   "source": "https://www.airtransat.com/en-CA/travel-information/special-services/pets-and-service-dogs",
+   "quote": "The total weight of the carrier and animal must not exceed 8 kilos.",
+   "fee": "客艙每航段 CAD 100（歐非、南向）或 CAD 50（美國、國內線）；貨艙 CAD 275／150（美國）／100（國內線）"
+  }
+ ],
+ "gaps": [
+  "Club Class 的艙等歸類沒有一致答案：官網稱豪華經濟艙，訂位系統標為 J 艙，因此兩個艙等各列一份。",
+  "南向以外的第三國互飛（如歐洲經加拿大往返加勒比海或墨西哥）官網沒有寫適用哪一組額度，未收錄。美國往返歐洲依「飛歐洲航班」規則列入。",
+  "手提行李沒有公布重量上限，只要求旅客能自行放上置物櫃。",
+  "嬰兒車重量上限有出入：運價規則寫 20 公斤，行李頁寫 23 公斤。條文未列重量。",
+  "客艙寵物規定有出入：國際運價規則寫 10 公斤、55×35×35 公分，寵物頁寫 8 公斤、43×24×25 公分，採較嚴的寵物頁。",
+  "行李額度查詢工具在瀏覽器中被網站封鎖，改用 2026-12-08（國際、國內）與 2026-12-22（美加）生效的官方運價規則。",
+  "更正舊資料：舊資料只有歐洲線 Eco Standard 一條，本次補齊其他票種、航線、Club 與限重。",
+  "秘魯線的自行車費有出入：運價規則列為南向（預付 CAD 50、機場 CAD 75），行李頁列為與歐洲相同（CAD 75、100）。採較新的行李頁。"
+ ]
+}

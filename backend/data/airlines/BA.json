@@ -1,0 +1,605 @@
+{
+ "iata": "BA",
+ "name": "英國航空",
+ "nameEn": "British Airways",
+ "country": "GB",
+ "website": "https://www.britishairways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.britishairways.com/content/information/baggage-essentials",
+  "https://www.britishairways.com/content/flights/japan/tokyo",
+  "https://www.britishairways.com/content/en/us/flights/ghana/accra",
+  "https://www.britishairways.com/content/en/ng/flights/usa/new-york",
+  "https://www.britishairways.com/content/information/travel-classes/world-traveller-plus",
+  "https://www.britishairways.com/content/information/travel-classes/first",
+  "https://www.britishairways.com/travel-partner-connect/our-products/fares/shorthaul-fares",
+  "https://www.britishairways.com/travel-partner-connect/our-products/fares/longhaul-fares",
+  "https://www.britishairways.com/content/information/family-travel/baggage",
+  "https://www.britishairways.com/content/information/baggage-essentials/sports-equipment",
+  "https://www.britishairways.com/content/information/baggage-essentials/musical-instruments",
+  "https://www.britishairways.com/content/information/baggage-essentials/liquids-and-restrictions",
+  "https://upgradedpoints.com/travel/airlines/british-airways-baggage-fees/"
+ ],
+ "notes": "適用英國航空、BA Cityflyer 與 BA Euroflyer 航班，含英國國內線。英航官網對自動讀取顯示流量管制頁，官網條文取自搜尋引擎對官網頁面的摘要，未能逐頁核對。短程經濟艙票種為 Basic、Plus、Plus Select、Plus Flex，長程為 Basic、Standard、Select 等，除 Basic 外都含託運。聯營或共掛班號由他航執飛時適用他航規定，實際額度以訂位紀錄為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Standard",
+    "Select",
+    "Select Pro",
+    "Fully Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Plus",
+    "Plus Select",
+    "Plus Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.britishairways.com/content/flights/japan/tokyo",
+   "quote": "hand baggage only (Economy Basic) fare ... these fares do not include checked baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Standard Economy",
+    "Select",
+    "Economy Select",
+    "Select Pro",
+    "Economy Select Pro",
+    "Fully Flex",
+    "Economy Fully Flex",
+    "Plus",
+    "Plus Select",
+    "Plus Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://www.britishairways.com/content/flights/japan/tokyo",
+   "quote": "If you choose economy standard ... each passenger can check in a bag weighing up to 23kg, in addition to a hand bag, laptop case or other small bag."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://upgradedpoints.com/travel/airlines/british-airways-baggage-fees/",
+   "quote": "Hand Baggage Only/Basic: 0 bags included",
+   "notes": "第三方資料，與官網長程航線頁的說法一致。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Plus Select",
+    "Plus Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://upgradedpoints.com/travel/airlines/british-airways-baggage-fees/",
+   "quote": "Economy: 1 bag included (51 pounds/23 kg)",
+   "notes": "歐洲區內與英國國內線票種。件數與重量另由第三方 2026/6 資料佐證。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "Basic Economy"
+   ],
+   "from": [
+    "GH"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.britishairways.com/content/en/us/flights/ghana/accra",
+   "quote": "hand baggage only (Economy Basic) fare ... these fares do not include checked baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Plus Select",
+    "Plus Flex",
+    "Standard",
+    "Economy Standard",
+    "Standard Economy",
+    "Select",
+    "Economy Select",
+    "Select Pro",
+    "Economy Select Pro",
+    "Fully Flex",
+    "Economy Fully Flex"
+   ],
+   "from": [
+    "GH"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://www.britishairways.com/content/en/us/flights/ghana/accra",
+   "quote": "economy standard passengers can check up to two bags, each up to 23kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "notes": "官網紐約航線頁寫 2 件。",
+   "source": "https://www.britishairways.com/content/en/ng/flights/usa/new-york",
+   "quote": "Premium Economy allows two 23 kg bags each"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "World Traveller Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "notes": "官網只說「多數航線」2 件，少數航線 1 件，未公布名單。",
+   "source": "https://www.britishairways.com/content/en/ng/flights/usa/new-york",
+   "quote": "Premium Economy allows two 23 kg bags each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://www.britishairways.com/content/flights/japan/tokyo",
+   "quote": "If you're flying in our business cabin, you can check in two bags weighing up to 32kg each."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://www.britishairways.com/content/en/ng/flights/usa/new-york",
+   "quote": "First class passengers can bring three 32 kg bags per person"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "須能自行放上頭頂置物櫃。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials",
+   "quote": "1 cabin bag (56 x 45 x 25cm) plus 1 hand bag with a maximum of 40 x 30 x 15cm"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "須能自行放上頭頂置物櫃。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials",
+   "quote": "1 cabin bag (56 x 45 x 25cm) plus 1 hand bag with a maximum of 40 x 30 x 15cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "須能自行放上頭頂置物櫃。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials",
+   "quote": "1 cabin bag (56 x 45 x 25cm) plus 1 hand bag with a maximum of 40 x 30 x 15cm"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "須能自行放上頭頂置物櫃。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials",
+   "quote": "1 cabin bag (56 x 45 x 25cm) plus 1 hand bag with a maximum of 40 x 30 x 15cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲嬰兒不論艙等都可託運 1 件 23 公斤，但 Economy Basic 票沒有這件額度。不占位嬰兒不能加購行李。",
+   "source": "https://www.britishairways.com/content/information/family-travel/baggage",
+   "pieces": 1,
+   "kg": 23,
+   "quote": "Their free checked baggage allowance includes one standard 23kg bag in the hold, for all cabins"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童用品",
+   "text": "每名嬰兒或兒童可另外免費託運 2 件用品，例如折疊嬰兒車、汽車安全座椅、旅行床或背架，Basic 票也適用。有座位的兒童，其他行李額度和成人相同。",
+   "source": "https://www.britishairways.com/content/information/family-travel/baggage",
+   "pieces": 2,
+   "quote": "Children and infants can check in two items free: a fully-collapsible pushchair/stroller/buggy, a car or booster seat, a travel cot, a baby back carrier"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限與超重費",
+   "text": "行李在 23 至 32 公斤之間且超出艙等額度時，每件每單程收一次超重費。單件超過 32 公斤不收。23 公斤是每件上限，不能多件合計。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials",
+   "kg": 32,
+   "fee": "65 英鎊／75 歐元／100 美元／100 加元（每件、每單程）",
+   "quote": "65 GBP / 75 EUR / 100 USD / 100 CAD per overweight bag and one-way journey"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "一般行李上限為 90×75×43 公分。190×75×65 公分以內的大型物品多可託運，須在訂票時或起飛前 48 小時告知，並在起飛前 90 分鐘送到大型行李櫃檯。更大的物品須走貨運。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials",
+   "quote": "Let us know you’re bringing an oversize item when you book your flight, or at least 48 hours before departure"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購行李",
+   "text": "最多可加購 10 件個人行李，報到前在 Manage My Booking 購買最便宜，也可用 Avios。報到後只能在機場以較高價格購買。官網不公布固定費率。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials",
+   "fee": "第三方 2026/6 試算：短程第一件線上約 25–55 英鎊、長程 65–80 歐元",
+   "quote": "You can check in up to 10 extra bags when you pay to increase your baggage allowance"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "多數運動器材裝在專用袋內、符合尺寸重量，就算在一般託運額度內。滑雪裝備袋上限 190×75×65 公分。大型衝浪板、獨木舟與槳須走貨運。Basic 票要另購行李。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials/sports-equipment",
+   "quote": "You can take skiing or snowboarding equipment as part of your checked baggage allowance so long as the bag is within 190 x 75 x 65cm."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "自行車可用硬殼箱或加厚車袋託運，上限 190×95×65 公分，視為大型行李。箱內不可放衣物或其他個人物品。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials/sports-equipment",
+   "quote": "Your bike can be transported in a hard-shell box or padded bike bag up to 190 x 95 x 65 cm"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "琴盒在 80×45×25 公分以內可取代手提行李。較大的樂器可託運，或在起飛前 48 小時加買座位，上限 140×46×46 公分。吉他不能當手提，託運須用硬殼箱。低音提琴須提前 24 小時告知。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials/musical-instruments",
+   "quote": "so long as the case is within the dimensions of 80 x 45 x 25cm"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "每人最多 2 個行動電源，連同備用電池合計最多 4 個，只能放手提。100 Wh 以內可直接攜帶，100 至 160 Wh 的鋰電池須事先核准。行動電源須放椅背袋或前方座位下，不可用座位電源充電。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials/liquids-and-restrictions",
+   "quote": "Up to 2 power banks per person and 4 spare batteries per person (of which up to 2 may be power banks)"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提臨時改託運",
+   "text": "手提行李在登機口改放貨艙時，須先取出所有備用電池與行動電源帶進客艙。鋰電池電動滑板車、平衡車等代步工具，手提與託運都不收。",
+   "source": "https://www.britishairways.com/content/information/baggage-essentials/liquids-and-restrictions",
+   "quote": "you must remove all spare batteries and power banks (portable charging devices) and carry them with you in the cabin"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "英航 Club 與寰宇一家高階會員可多託運，每件上限 32 公斤。例如金卡或綠寶石級搭頭等艙可託運 4 件。Basic 票、團體票與不占位嬰兒不適用。",
+   "source": "https://www.britishairways.com/content/information/help/faqs/get-ready-to-travel",
+   "quote": "Gold, Emerald or Concierge member travelling in First: 4 bags checked into the hold"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabins": [
+    "economy"
+   ],
+   "title": "經濟艙可能有 2 件的航線",
+   "text": "第三方 2026 年 6 月整理指出，奈及利亞、肯亞、歐洲往返日本，以及科威特出發、阿聯往美加墨、沙烏地往美加、印度與美加聯程等行程，經濟艙可託運 2 件各 23 公斤。官網拉哥斯、奈洛比、東京頁仍寫 1 件，請以訂位紀錄為準。",
+   "source": "https://upgradedpoints.com/travel/airlines/british-airways-baggage-fees/",
+   "quote": "2 bags included (23kg) for economy flights: Flights to/from Ghana, Kenya, and Nigeria; Flights between Europe and Japan"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "豪華經濟艙件數例外",
+   "text": "World Traveller Plus 在多數航線可託運 2 件，少數航線只有 1 件。官網沒有公布航線名單，請在 Manage My Booking 查詢。",
+   "source": "https://www.britishairways.com/content/information/travel-classes/world-traveller-plus",
+   "cabins": [
+    "premium_economy"
+   ],
+   "scope": "international",
+   "quote": "On most routes you can also check in up to two bags in the hold"
+  }
+ ],
+ "gaps": [
+  "官網各頁都顯示流量管制頁，複核時再次嘗試仍打不開，未繞過。官網引文來自先前的搜尋摘要；艙等件數、重量與尺寸另以第三方 2026/6/10 更新的整理交叉核對，兩者一致。",
+  "豪華經濟艙官網只說「多數航線」最多 2 件，例外航線未公布名單。美國航線有官網頁面佐證才列入 familySets，其他航線未列。",
+  "經濟艙 2 件的例外航線，第三方名單比官網多（奈及利亞、肯亞、歐洲至日本等）。官網只有阿克拉（迦納）頁寫 2 件，其餘航線頁寫 1 件，採官網並另列提醒。",
+  "阿克拉頁未註明適用哪些轉機行程，已套用到迦納往返所有國際航線。",
+  "手提單件重量：現行官網只要求能自行放上置物櫃，23 公斤僅見於第三方與舊公告，未填。",
+  "官網常見問題寫 Euro Traveller 2 件、First 4 件各 32 公斤，這是高階會員額度，不是一般票。",
+  "輔具與寵物規定未查到可核對的官網頁面。中東與北非中程航線賣短程還是長程票種未確認，兩組名稱都列，額度相同。"
+ ]
+}

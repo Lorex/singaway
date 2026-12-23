@@ -1,0 +1,757 @@
+{
+ "iata": "PN",
+ "name": "西部航空",
+ "nameEn": "West Air",
+ "country": "CN",
+ "website": "https://www.westair.cn",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+  "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+  "https://www.westair.cn/stcontent/blankpage/ef8a67cb-7a59-435a-9840-56432b193126",
+  "https://www.westair.cn/stcontent/menupage/fe61b2ec-9adb-4033-9d00-3297748aa1cc/35f6b661-64d5-464a-bfc1-ccc1feca7037/4eb23676-fc46-456a-818c-fa546be966d2"
+ ],
+ "notes": "採用 2026-11-05 生效的超限行李規則、2026-12-03 生效的運輸總條件，以及 2026-12-18 生效的產品細則。悅享經濟艙是經濟艙前三排產品，歸在經濟艙。國內精品航線的經濟艙一律 20 公斤，手提為 55 × 40 × 20 公分，但官網沒有公布航線清單。深圳出發的國內線另有優惠標準。手提尺寸不含輪子。國際行程中的國內航段適用國際線標準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "RBD Y/H/K/L/M/X",
+    "RBD V/N/A/U/T",
+    "特惠行李",
+    "RBD H/K/L/M/X 超惠行李",
+    "RBD V/N/A/U/T 超惠行李",
+    "优享福卡",
+    "退改无忧",
+    "限时抢购秒杀",
+    "往返畅行"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "RBD Y/H/K/L/M/X/V/N/A/U/T",
+    "行李惠"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "国内航线 C/D/Z 30KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "悅享經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "国内航线 W/R 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "国内航线 Y/H/K/L/M/X 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD V/N/A/U/T"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "国内航线 V/N/A/U/T 0KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "特惠行李"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "旅客在购买特惠行李产品后，享受增值服务权益,包含20公斤免费托运行李额"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "优享福卡",
+    "優享福卡"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "“优享福卡”产品为西部航空经济舱增值服务产品……提供20公斤免费托运行李额"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "退改无忧",
+    "退改無憂"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "退改无忧产品……免费托运行李额20公斤。可免费携带一件7KG内、尺寸不超过20cm*30cm*40cm的非托运行李进入客舱"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "限时抢购秒杀",
+    "限時搶購秒殺"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "旅客购买S舱特价机票秒杀类产品……非精品航线无免费托运行李额"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "往返畅行",
+    "往返暢行"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "本产品客票无免费托运行李额，可免费携带一件尺寸不超过20CM*30CM*40CM,重量不超过7KG的手提行李进入客舱"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD H/K/L/M/X 超惠行李"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "当外放舱位为H/K/L/M/X时,本产品免费托运行李额为30KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD V/N/A/U/T 超惠行李"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "当外放舱位为V/N/A/U/T时,本产品免费托运行李额为10KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SZX"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "oneWay": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "乘坐深圳出港航线的经济舱旅客，手提行李标准为尺寸不超过20*40*55cm，且重量不超过7KG。同时，现场均按20KG托运行李额度进行保障"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "国际（地区）航线 C/D/Z 30KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "悅享經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "国际（地区）航线 W/R 30KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X/V/N/A/U/T"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "国际（地区）航线 Y/H/K/L/M/X/V/N/A/U/T 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "行李惠"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "行李惠产品……旅客在购买该产品后，可享受30公斤免费托运行李额固定权益"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "每位公务舱旅客可携带2件非托运行李进入客舱，单件重量不超过7公斤，尺寸不超过20cm*40cm*55cm（尺寸不含轮）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "悅享經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "每位悦享经济舱旅客可携带1件非托运行李进入客舱，单件重量不超过7公斤，尺寸不超过20cm*40cm*55cm（尺寸不含轮）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X",
+    "RBD V/N/A/U/T",
+    "特惠行李",
+    "RBD H/K/L/M/X 超惠行李",
+    "RBD V/N/A/U/T 超惠行李",
+    "优享福卡",
+    "優享福卡",
+    "退改无忧",
+    "退改無憂",
+    "限时抢购秒杀",
+    "限時搶購秒殺",
+    "往返畅行",
+    "往返暢行"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "每位经济舱旅客可携带1件非托运行李进入客舱，单件重量不超过7公斤，尺寸不超过20cm*30cm*40cm（尺寸不含轮）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SZX"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "乘坐深圳出港航线的经济舱旅客，手提行李标准为尺寸不超过20*40*55cm，且重量不超过7KG。同时，现场均按20KG托运行李额度进行保障"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "国际（地区）航线：每位公务舱旅客可携带2件，单件重量不超过7公斤，尺寸不超过20cm*40cm*55cm的手提行李进入客舱"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "国际（地区）航线：每位经济舱旅客可免费携带一件重量在7公斤以内，尺寸不超过20cm*40cm*55cm的手提行李进入客舱"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "嬰兒票沒有免費託運額度，但可免費攜帶或託運一件 7 公斤、55 × 40 × 20 公分以內的全折疊嬰兒推車、搖籃或安全座椅。超過此標準必須託運，但不另收費。",
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "持婴儿票的旅客无免费行李额，但可以免费携带或托运一件重量不超过7公斤、体积不超过20cm×40cm×55cm的全折叠式婴儿手推车、摇篮及婴儿限制装置等"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童",
+   "text": "兒童與成人的免費額度相同。滿 2 歲、未滿 5 歲的兒童可另外免費攜帶或託運一件全折疊推車、搖籃或安全座椅，超過 7 公斤或 55 × 40 × 20 公分時須託運，不另收費。",
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "已满2周岁不满5周岁的儿童，除客票包含权益外，还可以免费携带或托运一件……全折叠式婴儿手推车、摇篮、婴儿或儿童限制装置等"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線超限行李費",
+   "text": "超過免費額度的託運行李按實際公斤數與航距收費。起飛 1 小時前且未報到時可線上預購，多數城市出發有 80% 至 95% 的折扣價。深圳出發不能預購。",
+   "fee": "每公斤 CNY 15（未滿 800 公里）／20（800 至未滿 1,600 公里）／25（1,600 公里以上）",
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "航距在0-800公里（不含）……15元/公斤；航距800-1600公里（不含）……20元/公斤；航距在1600公里以上……25元/公斤"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際與港澳線超限行李費",
+   "text": "超過免費額度的託運行李按實際公斤數與航距收費，原則上收出發地貨幣。線上預購 5 至 40 公斤為現場價的 75% 至 90%。",
+   "fee": "每公斤 CNY 24（未滿 800 公里）／27（800 至未滿 1,600 公里）／30（1,600 公里以上）",
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "人民币 CNY 24 27 30（航距 0-800公里、800-1600公里、1600公里及以上）"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線手提升級",
+   "text": "手提行李超過票種標準時，可在登機口付費升級，之後能帶 1 件 7 公斤、55 × 40 × 20 公分以內的行李上機。只在時間與安全條件允許時辦理。",
+   "fee": "每件 CNY 240",
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "可按照240元/件购行李上机升级权益，购买后旅客可携带1件重量不超过7公斤、尺寸不超过20×40×55cm的手提行李进入客舱"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線登機口超限手提行李",
+   "text": "在登機口發現手提行李超標時，每件收 CNY 700 並改放貨艙。按重量計算高於此數時，依實際重量收費。",
+   "fee": "每件 CNY 700 起",
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "按700元/件的标准收费……如登机口携带行李重量按称重计费高于700元，则按实际称重收费，该行李按照托运行李办理"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量與尺寸上限",
+   "text": "託運行李單件上限：國內線 50 公斤，國際與港澳線 32 公斤，尺寸都是 100 × 60 × 40 公分。超過者須事先取得同意，並按特殊託運行李收費。",
+   "source": "https://www.westair.cn/stcontent/blankpage/ef8a67cb-7a59-435a-9840-56432b193126",
+   "quote": "国内航空运输托运行李每件重量不能超过50公斤……国际航空运输托运行李每件重量不能超过32公斤，体积不能超过40厘米×60厘米×100厘米"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線特殊託運行李費",
+   "text": "單件超過 50 公斤或 100 × 60 × 40 公分時計入免費額度，超出額度的部分每 10 公斤一級按件收費。超出 40 公斤以上改按每公斤 CNY 25。",
+   "fee": "每件 CNY 200／400／600／800；40 公斤以上每公斤 CNY 25",
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "超出免费行李额0-10公斤（不含） 200元/件；10-20公斤 400元/件；20-30公斤 600元/件；30-40公斤 800元/件；40公斤（含）及以上 25元/公斤"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際與港澳線特殊託運行李費",
+   "text": "單件超過 32 公斤或 100 × 60 × 40 公分時，超出免費額度的部分每 10 公斤一級按件收費。超出 40 公斤以上改按每公斤 CNY 40。",
+   "fee": "每件 CNY 300／600／900／1,200；40 公斤以上每公斤 CNY 40",
+   "source": "https://www.westair.cn/stcontent/blankpage/48f68918-1a97-411b-bb37-4cbc8ab97735",
+   "quote": "人民币 CNY 300 600 900 1200 40"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "符合手提限制的樂器可帶上機。超過時可購買占位行李，大型樂器連包裝以 75 公斤、145 × 50 × 30 公分為限，每人限 1 張且沒有免費託運額度。託運樂器須用硬殼或防壓容器。",
+   "source": "https://www.westair.cn/stcontent/blankpage/ef8a67cb-7a59-435a-9840-56432b193126",
+   "quote": "占用每一座位的行李重量不得超过75公斤……超大乐器含包装在内的长、宽、高三边分别不得超过 145CM、50CM、30CM"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "只能隨身攜帶，每人最多 2 個。超過 100 至 160 Wh 須經核准，超過 160 Wh 或無法判斷容量者禁止攜帶。不得放在行李架，也不得在機上充電或供電。中國境內航班須有清晰的 3C 標示。",
+   "source": "https://www.westair.cn/stcontent/menupage/fe61b2ec-9adb-4033-9d00-3297748aa1cc/35f6b661-64d5-464a-bfc1-ccc1feca7037/4eb23676-fc46-456a-818c-fa546be966d2",
+   "quote": "额定能量≤160Wh：仅随身携带，限制2个；额定能量>100Wh 但≤160Wh：需航空公司批准；必须随身携带，严禁托运"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客的折疊輪椅與助行器可帶進客艙，放不下時免費託運。電動輪椅須經核准，鋰電池不能拆卸的電動輪椅禁止攜帶。",
+   "source": "https://www.westair.cn/stcontent/menupage/fe61b2ec-9adb-4033-9d00-3297748aa1cc/35f6b661-64d5-464a-bfc1-ccc1feca7037/4eb23676-fc46-456a-818c-fa546be966d2",
+   "quote": "不可拆卸锂电池的电动轮椅禁止携带（西部航空特别规定）"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "留學生加額",
+   "text": "留學生與其父母、配偶搭乘指定國際直營航班的普通經濟艙，可多託運 20 公斤，尺寸 100 × 60 × 40 公分以內。須向直屬售票處或 95373 購票，團隊票不適用。",
+   "kg": 20,
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "可享受普通经济舱额外20公斤免费托运行李额（总重不超过20公斤,长宽高不超过100*60*40CM）权益"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "海天無限中轉聯程",
+   "text": "購買海航集團跨航司國內中轉產品的成人與兒童，全程可免費託運 20 公斤，並可帶 1 件 7 公斤、55 × 40 × 20 公分以內的手提行李。",
+   "kg": 20,
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "购买本产品的成人/儿童旅客全程享有20KG/人的免费托运行李额度，并可免费携带一件最大尺寸不超过20×40×55CM的手提行李进入客舱，重量不超过7KG"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "指定航線的經濟艙可付費帶寵物進客艙，原則上每人 1 隻。國內線可帶犬、貓、兔等，每班最多 6 隻。國際與港澳線只收犬貓，每班最多 4 隻。須事先預約。",
+   "fee": "每航段每隻：國內 CNY 1,430；國際與港澳 CNY 3,229",
+   "source": "https://www.westair.cn/stcontent/blankpage/c464efb1-503b-4821-bc48-e79d7ed26d4b",
+   "quote": "国内航线1430元/航段/每只宠物……国际及地区航线3229元/航段/每只宠物"
+  }
+ ],
+ "gaps": [
+  "國內精品航線的範圍官網只寫「以上線為準」，無法逐線列出。這些航線的 V/N/A/U/T 艙實際有 20 公斤。",
+  "官網常見問答寫國際線經濟艙手提為 40 × 30 × 20 公分，2026-11-05 生效的正式規則寫 55 × 40 × 20 公分，採用正式規則。",
+  "官網沒有運動器材的專屬額度或收費規定。",
+  "金鵬會員的加額在這幾份文件中沒有列出。",
+  "官網沒有票種英文名稱。大客戶、政府公務等限定身分產品的額度依產品而定，未逐一收錄。"
+ ]
+}

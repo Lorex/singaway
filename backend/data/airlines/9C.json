@@ -1,0 +1,381 @@
+{
+ "iata": "9C",
+ "name": "春秋航空",
+ "nameEn": "Spring Airlines",
+ "country": "CN",
+ "website": "https://www.ch.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flights.ch.com/baggage-rule",
+  "https://flights.ch.com/general-conditions",
+  "https://en.ch.com/static/InternalTermsConditions",
+  "https://www.ch.com/News/462b2ba6e3544d45bca897321b1aa4cb.html",
+  "https://news.ch.com/news/2026-07-06-00-00.html",
+  "https://news.ch.com/news/2026-07-31-00-00.html"
+ ],
+ "notes": "只適用 9C 航班，不適用春秋航空日本（IJ）。依 2026 年 11 月 20 日生效的運輸總條件，額度適用 2026 年 3 月 29 日起售出的機票。全機為單一艙等，國內線與國際線額度相同。优选飞（SpringFlexi）分成含行李與不含行李兩種套餐，只看到「优选飞」而沒有標明套餐時，無法判斷是 0 還是 20 公斤。託運按總重計算，不限件數。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "超惠飞",
+    "优选飞（不含行李套餐）",
+    "优选飞（含行李套餐）",
+    "尊享飞"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "SpringSaver",
+    "超惠飞",
+    "超惠飛",
+    "优选飞（不含行李套餐）",
+    "優選飛（不含行李套餐）",
+    "SpringFlexi without baggage"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "适用于2026年3月29日（含）以后销售航班：超惠飞 不可免费托运；优选飞 注：不含行李的机票套餐"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "优选飞（含行李套餐）",
+    "優選飛（含行李套餐）",
+    "SpringFlexi with baggage"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "优选飞 注：含行李的机票套餐 20kg 40*60*100cm（含轮测量）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SpringPlus",
+    "尊享飞",
+    "尊享飛",
+    "尊享飞PLUS",
+    "尊享飛PLUS",
+    "商务经济座",
+    "商務經濟座"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.ch.com/News/462b2ba6e3544d45bca897321b1aa4cb.html",
+   "quote": "自 2026 年 3 月 29 日 0:00 起，“尊享飞机票”产品所含免费托运行李额度调整为 20kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "SpringSaver",
+    "超惠飞",
+    "超惠飛",
+    "优选飞（不含行李套餐）",
+    "優選飛（不含行李套餐）",
+    "SpringFlexi without baggage",
+    "优选飞（含行李套餐）",
+    "優選飛（含行李套餐）",
+    "SpringFlexi with baggage"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "每位旅客可带入客舱的非托运行李限一件，其重量不超过7公斤，尺寸不超过20*30*40厘米（不含轮/拉杆/把手尺寸）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SpringPlus",
+    "尊享飞",
+    "尊享飛",
+    "尊享飞PLUS",
+    "尊享飛PLUS",
+    "商务经济座",
+    "商務經濟座"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "购买了升级手提行李产品或尊享飞系列产品的旅客，可带入客舱的非托运行李重量不超过10公斤，尺寸不超过20*40*55厘米（不含轮/拉杆/把手尺寸）"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "不占位嬰兒沒有免費行李額度，但每名嬰兒可免費託運 1 台折疊式嬰兒車。沒有嬰兒同行時，嬰兒車要計入成人的託運重量。",
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "婴儿旅客无免费行李额，每名婴儿旅客可免费托运一件折叠式婴儿车"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童與占位嬰兒",
+   "text": "兒童的行李額度與成人相同，依票種計算。占位嬰兒可免費帶 1 件手提行李，但沒有免費託運額度，另可免費攜帶 1 個汽車安全座椅。",
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "占座婴儿无免费托运行李额，但可额外免费携带一个车式"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "託運行李不限件數，但中國大陸國內線每件不得超過 50 公斤，港澳台及國際線每件不得超過 32 公斤。",
+   "source": "https://flights.ch.com/baggage-rule",
+   "quote": "国内航线单件托运行李重量不超过50KG，港澳台及国际航线单件托运行李重量不超过32KG"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "每件託運行李以 100 × 60 × 40 公分（含輪）為限。單邊超過時，三邊合計不得超過 203 公分，最長邊不得超過 160 公分。",
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "如行李任意单边超过以上尺寸，需满足三边之和不得大于203厘米（80英寸），其中最长单边不超过160厘米"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN",
+    "HK",
+    "MO",
+    "TW"
+   ],
+   "title": "機場櫃檯加購（國內與港澳台線）",
+   "text": "2026 年 11 月 20 日起的航班，機場櫃檯按公斤計價。國內及港澳台線依航距每公斤 15、17、19 或 21 元人民幣。",
+   "scope": "all",
+   "fee": "CNY 15–21／公斤",
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "国内航线(含港澳台) 0-999公里 15；1000-1999公里 17；2000-2999公里 19；3000公里及以上 21"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場櫃檯加購（國際線）",
+   "text": "2026 年 11 月 20 日起的航班，機場櫃檯按公斤計價。國際線依航距每公斤 25、27、29 或 31 元人民幣。",
+   "scope": "international",
+   "fee": "CNY 25–31／公斤",
+   "except": [
+    "HK",
+    "MO",
+    "TW"
+   ],
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "国际航线 0-999公里 25；1000-1999公里 27；2000-2999公里 29；3000公里及以上 31"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "線上預購託運行李",
+   "text": "可在官網或 App 預購 5、10、15、20、30 或 40 公斤，國內及港澳台線另有 50 公斤。起飛前 1 小時截止，每人每航班限購一次，比機場便宜。轉機要按航段分別購買。",
+   "source": "https://news.ch.com/news/2026-07-06-00-00.html",
+   "quote": "支持提前线上购买5kg、10kg、15kg、20kg、30kg、40kg、50kg档位"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "升級手提行李",
+   "text": "超惠飛與優選飛旅客可加購升級手提行李，改為 1 件 10 公斤、55 × 40 × 20 公分。國內及港澳台線 159 元人民幣，國際線 259 元，數量有限。",
+   "fee": "CNY 159（國內及港澳台）／CNY 259（國際）",
+   "source": "https://flights.ch.com/baggage-rule",
+   "quote": "国内航线（含港澳台）价格为159元，国际航线为259元，购买升级手提行李后，手提行李尺寸可升级至20*40*55（CM）(约20寸），重量可升级至10KG"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機口超規手提行李費",
+   "text": "手提行李在登機口被發現超規，每件（10 公斤以內）收費：國內及港澳台線 300 元人民幣或 1,500 元新台幣，國際線 500 元人民幣。濟州與首爾出發的航班會直接拒絕載運。",
+   "fee": "CNY 300／TWD 1,500（國內及港澳台），CNY 500（國際）",
+   "source": "https://flights.ch.com/baggage-rule",
+   "quote": "需要注意的是：济州和首尔始发航班登机口拒绝承运超大超重行李"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、滑雪用具、釣具與其他運動器材按一般託運行李計重收費，滑雪板、衝浪板等最長邊可放寬到 180 公分。自行車須拆下車輪與踏板、固定車把、放氣並妥善包裝，重量可計入免費額度。",
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "滑雪板、冲浪板等运动器材最长单边不超过180厘米"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器符合手提規定可帶進客艙。託運須用硬殼箱等妥善包裝，重量可計入免費額度。國內線可另購 1 個座位放置樂器，限 75 公斤、100 × 60 × 40 公分；國際及港澳台線目前沒有占位行李服務。",
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "目前，国际、港澳台航线暂未开通占座行李服务"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "行動電源與備用鋰電池不能託運。行動電源每人最多 2 個，每個不得超過 160 Wh，超過 100 Wh 須先獲同意。全程禁止使用，也不能放進頭頂行李架。中國大陸境內航班須有清楚的 3C 標誌。",
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "每位旅客乘坐航班最多可携带2个移动电源（充电宝），且每个移动电源（充电宝）的额定能量不超过160Wh"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具與擔架旅客",
+   "text": "身心障礙旅客必須攜帶的折疊輪椅、手杖、義肢等不計入額度，可免費運送。電動輪椅必須託運，並在一般旅客報到截止前 2 小時到機場辦理。擔架旅客免費額度為 60 公斤。",
+   "source": "https://flights.ch.com/general-conditions",
+   "quote": "残疾人必须携带的辅助器具（折叠轮椅、手杖、假肢等）不计入免费行李额，可以额外免费运输。担架旅客的免费行李额为60公斤"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物只能進客艙",
+   "text": "貨艙不收寵物。部分航線提供「愛寵飛」，可付費帶寵物進客艙，每人限 1 隻，每班最多 4 隻，按 2 個座位計價：超惠飛票價的 2 倍，票價低於 500 元人民幣時一律 999 元。",
+   "fee": "CNY 999 起／隻",
+   "source": "https://news.ch.com/news/2026-07-31-00-00.html",
+   "quote": "超惠飞单价＜500元，爱宠飞票价统一按999元/只"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "筆記型電腦可另外攜帶",
+   "text": "每人可另外免費帶 1 台筆記型電腦進客艙，不計入手提行李額度。",
+   "source": "https://news.ch.com/news/2026-07-06-00-00.html",
+   "quote": "笔记本电脑可免费随身携带进入客舱，不计入免费手提行李额，每名旅客限携带1件"
+  }
+ ],
+ "gaps": [
+  "优选飞（SpringFlexi）兩種套餐的官方英文名稱相同，只以備註區分，資料中的 with／without baggage 是依備註整理。",
+  "2026 年 7 月 6 日的官網問答仍寫機場櫃檯以 5 公斤為單位計價，總條件與行李頁已改為 2026 年 11 月 20 日起按公斤計價，採用後者。",
+  "官網「常見特殊行李運輸提示」仍寫不受理小動物託運，總條件則另有客艙寵物服務，兩者並不衝突。寵物的體重與籠子尺寸上限查不到。",
+  "線上預購的實際價格依航線與時間變動，沒有固定價目表。",
+  "舊資料只列部分國家，總條件沒有依目的地區分額度，因此改為全航線。舊資料沒有优选飞，已補上。"
+ ]
+}

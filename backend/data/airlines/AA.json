@@ -1,0 +1,1402 @@
+{
+ "iata": "AA",
+ "name": "美國航空",
+ "nameEn": "American Airlines",
+ "country": "US",
+ "website": "https://www.aa.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+  "https://www.aa.com/web/i18n/customer-service/support/optional-service-fees.html",
+  "https://www.aa.com/web/i18n/customer-service/support/optional-service-fees.html?locale=en_CA",
+  "https://news.aa.com/news/news-details/2026/American-Airlines-updates-bag-fees-and-Basic-Economy-fares-OPS-POL-04/default.aspx",
+  "https://www.aa.com/web/i18n/travel-info/baggage/oversize-and-overweight-baggage.html",
+  "https://www.aa.com/web/i18n/travel-info/baggage/baggage-limitations.html",
+  "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+  "https://www.aa.com/web/i18n/travel-info/baggage/specialty-and-sports.html",
+  "https://www.aa.com/web/i18n/travel-info/special-assistance/traveling-children.html",
+  "https://www.aa.com/web/i18n/travel-info/baggage/restricted-items.html",
+  "https://www.aa.com/i18n/travel-info/special-assistance/pets.jsp",
+  "https://www.saleslink.aa.com/en-US/blog/2022/agency_news/an-introduction-to-flagship-business-plus-a-new-fare-product.html",
+  "https://upgradedpoints.com/travel/airlines/american-airlines-baggage-fees/",
+  "https://esim.holafly.com/trip-planning/american-airlines-baggage-allowance/"
+ ],
+ "notes": "官網拒絕自動讀取，條文取自搜尋引擎對 aa.com 頁面的摘要，未能逐頁核對；分區件數與超重、超大費另以第三方整理的官網費用表交叉比對。適用美航行銷並執飛的航班、一般旅客，不含會員、聯名卡與軍人優惠。Main Cabin Extra 只是座位加購，額度依原票種。Main Plus 只在部分航線販售。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Main Cabin",
+    "Main Plus"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business",
+    "Flagship Business Plus"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Domestic First",
+    "Flagship First"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Flagship First"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Main Cabin"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://news.aa.com/news/news-details/2026/American-Airlines-updates-bag-fees-and-Basic-Economy-fares-OPS-POL-04/default.aspx",
+   "quote": "the new bag fee for domestic flights including Alaska, Hawaii, Puerto Rico and the U.S. Virgin Islands, Canada and short-haul international flights is $50 for the first checked bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Main Cabin"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "US",
+    "CA",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "GY"
+   ],
+   "except": [
+    "CU",
+    "HT",
+    "PA"
+   ],
+   "pieces": 0,
+   "source": "https://www.aa.com/web/i18n/customer-service/support/optional-service-fees.html?locale=en_CA",
+   "quote": "Basic Economy and Main Cabin: $50 ($45 if you pay online) for tickets issued on / after April 9, 2026"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "US",
+    "CA",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "GY"
+   ],
+   "except": [
+    "CU",
+    "HT",
+    "PA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "HT"
+   ],
+   "pieces": 0,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "First checked bag is free for… Haiti*, excluding Basic Economy",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Cabin"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "HT"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "First checked bag is free for… Haiti*, excluding Basic Economy",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "HT"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2).",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "PA"
+   ],
+   "pieces": 0,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "For Basic Economy travel to / from Panama a $55 1st checked bag fee applies for tickets issued on / after May 18, 2026.",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Cabin"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "PA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "For Basic Economy travel to / from Panama a $55 1st checked bag fee applies for tickets issued on / after May 18, 2026.",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "PA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2).",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN"
+   ],
+   "to": [
+    "CU"
+   ],
+   "oneWay": true,
+   "pieces": 0,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "There is no 1st bag fee for Main Cabin. For travel to Cuba, a $200 2nd bag fee applies seasonally for travel from November 16 – January 15."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Cabin"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN"
+   ],
+   "to": [
+    "CU"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "There is no 1st bag fee for Main Cabin. For travel to Cuba, a $200 2nd bag fee applies seasonally for travel from November 16 – January 15."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN"
+   ],
+   "to": [
+    "CU"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Main Cabin",
+    "Main Plus"
+   ],
+   "from": [
+    "CU"
+   ],
+   "to": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "From Cuba | $0 | $0 | $200 | $200"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "CO",
+    "EC",
+    "PE"
+   ],
+   "pieces": 0,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "For Basic Economy travel to / from Colombia / Ecuador / Peru, a $70 1st checked bag fee applies for tickets issued on / after May 18, 2026.",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Cabin"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "CO",
+    "EC",
+    "PE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "For Basic Economy travel to / from Colombia / Ecuador / Peru, a $70 1st checked bag fee applies for tickets issued on / after May 18, 2026.",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "CO",
+    "EC",
+    "PE"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2).",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "AR",
+    "BO",
+    "BR",
+    "CL",
+    "PY",
+    "UY"
+   ],
+   "pieces": 0,
+   "notes": "Basic Economy 首件收 70 美元。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "First checked bag is free for: Argentina, Brazil, Chile, Colombia, Ecuador, Peru",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Cabin"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "AR",
+    "BO",
+    "BR",
+    "CL",
+    "PY",
+    "UY"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "First checked bag is free for: Argentina, Brazil, Chile, Colombia, Ecuador, Peru",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "AR",
+    "BO",
+    "BR",
+    "CL",
+    "PY",
+    "UY"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2).",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "VE"
+   ],
+   "pieces": 0,
+   "notes": "第三方整理的官網費用表；第二件列為 150 美元，不影響首件。",
+   "source": "https://upgradedpoints.com/travel/airlines/american-airlines-baggage-fees/",
+   "except": [
+    "CU"
+   ],
+   "quote": "Between South America (Excluding Colombia, Ecuador, Peru, Guyana, Suriname) and U.S. ... Basic Economy $70 | Main Cabin Included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Cabin"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "VE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "第三方整理的官網費用表；第二件列為 150 美元，不影響首件。",
+   "source": "https://upgradedpoints.com/travel/airlines/american-airlines-baggage-fees/",
+   "except": [
+    "CU"
+   ],
+   "quote": "Between South America (Excluding Colombia, Ecuador, Peru, Guyana, Suriname) and U.S. ... Basic Economy $70 | Main Cabin Included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "to": [
+    "VE"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "官網另一張費用表把第二件列為 150 美元，未改變首件免費。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2).",
+   "except": [
+    "CU"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@EUROPE",
+    "IL",
+    "MA"
+   ],
+   "pieces": 0,
+   "notes": "摩洛哥屬跨大西洋航線，官網未單獨列名。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "an $85 1st bag fee applies for tickets issued on / after May 18, 2026 ... There is no 1st bag fee for Main Cabin."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Cabin"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@EUROPE",
+    "IL",
+    "MA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "摩洛哥屬跨大西洋航線，官網未單獨列名。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "an $85 1st bag fee applies for tickets issued on / after May 18, 2026 ... There is no 1st bag fee for Main Cabin."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@EUROPE",
+    "IL",
+    "MA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "摩洛哥屬跨大西洋航線，官網未單獨列名。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Main Cabin"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "QA",
+    "IN",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "For travel to / from Asia, India and Qatar, free checked bag includes Basic Economy for tickets issued on / after April 23, 2026",
+   "notes": "官網以亞洲、印度與卡達概括；費用表逐一列名的亞洲地區為中國、香港、日本、南韓與印度。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "QA",
+    "IN",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2).",
+   "notes": "官網以亞洲、印度與卡達概括；費用表逐一列名的亞洲地區為中國、香港、日本、南韓與印度。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Main Cabin"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "AU",
+    "NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "flights to / from Australia or New Zealand: Dimension: 62 in / 158 cm · Weight: 70 lbs / 32 kg for free bags and 50 lbs / 23 kg for excess charged bags"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Plus"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "AU",
+    "NZ"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Main Plus includes 1 extra free checked bag in addition to the Main Cabin allowance (max of 2)."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "每件 50 磅（23 公斤）。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "First 2 checked bags are free for: Confirmed Premium Economy customers, Confirmed Business customers and Confirmed Domestic First customers"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "AU",
+    "NZ"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "flights to / from Australia or New Zealand: Dimension: 62 in / 158 cm · Weight: 70 lbs / 32 kg for free bags and 50 lbs / 23 kg for excess charged bags"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business",
+    "Flagship Business"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Business and Domestic First confirmed customers can check 2 bags up to 70 lbs / 32 kgs at no extra cost."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flagship Business Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "只在部分橫貫美國與國際長程航線販售。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "First 3 checked bags free: Flagship First and Flagship Business Plus customers"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Domestic First",
+    "First"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Business and Domestic First confirmed customers can check 2 bags up to 70 lbs / 32 kgs at no extra cost."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Flagship First"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "限 Flagship First 國際線與橫貫美國航線。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "First 3 checked bags free: Flagship First and Flagship Business Plus customers"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business",
+    "Flagship Business",
+    "Flagship Business Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CU"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/baggage-limitations.html",
+   "quote": "Each passenger traveling to Cuba may only check up to 2 bags ... 50lb / 23kgs for travel to Cuba on / after Nov. 15, 2026"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Domestic First",
+    "First",
+    "Flagship First"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CU"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/baggage-limitations.html",
+   "quote": "Each passenger traveling to Cuba may only check up to 2 bags ... 50lb / 23kgs for travel to Cuba on / after Nov. 15, 2026"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Flagship First"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "PR",
+    "VI",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@EUROPE",
+    "QA",
+    "IL",
+    "IN",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "AU",
+    "NZ"
+   ],
+   "except": [
+    "CU"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "長程國際線的頭等艙為 Flagship First，Domestic First 不在此販售。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "First 3 checked bags free: Flagship First and Flagship Business Plus customers"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+   "quote": "Dimensions should not exceed 18 x 14 x 8 inches (45 x 35 x 20 cm) ... 22 x 14 x 9 inches (56 x 36 x 23 cm) including wheels and handles"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+   "quote": "Dimensions should not exceed 18 x 14 x 8 inches (45 x 35 x 20 cm) ... 22 x 14 x 9 inches (56 x 36 x 23 cm) including wheels and handles"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+   "quote": "Dimensions should not exceed 18 x 14 x 8 inches (45 x 35 x 20 cm) ... 22 x 14 x 9 inches (56 x 36 x 23 cm) including wheels and handles"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+   "quote": "Dimensions should not exceed 18 x 14 x 8 inches (45 x 35 x 20 cm) ... 22 x 14 x 9 inches (56 x 36 x 23 cm) including wheels and handles"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒託運 1 件",
+   "text": "搭國際線、坐在大人腿上的未滿 2 歲嬰兒，可在機場櫃檯免費託運 1 件，上限 11 公斤、56 × 36 × 23 公分。",
+   "pieces": 1,
+   "kg": 11,
+   "scope": "international",
+   "source": "https://www.aa.com/web/i18n/travel-info/special-assistance/traveling-children.html",
+   "quote": "You can check 1 bag free for the infant with an airport agent. The bag cannot exceed 25 lbs (11 kgs) and 22 x 14 x 9 in (56 x 36 x 23 cm)."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與汽車座椅",
+   "text": "每位帶小孩的購票旅客，可免費託運 1 台嬰兒車和 1 張汽車座椅。兩件都可在櫃檯交運，或其中 1 件留到登機門；無法折疊且沒有內建安全帶的嬰兒車須在櫃檯交運。",
+   "source": "https://www.aa.com/web/i18n/travel-info/special-assistance/traveling-children.html",
+   "quote": "Both items may be checked at the ticket counter, or 1 item can be checked at the gate and 1 at the ticket counter."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US",
+    "CA",
+    "MX",
+    "@CARIBBEAN",
+    "@CENTRAL_AMERICA"
+   ],
+   "title": "美國境內與短程線加購託運",
+   "text": "美國境內及往返加拿大、墨西哥、多數加勒比海與中美洲，Main Cabin 首件 50 美元（線上 45）、第二件 60 美元（線上 55）；Basic Economy 各再多 5 美元。第三件起每件 200 美元。",
+   "except": [
+    "CU",
+    "HT",
+    "PA"
+   ],
+   "fee": "USD 45–65／200",
+   "source": "https://www.aa.com/web/i18n/customer-service/support/optional-service-fees.html"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@EUROPE",
+    "IL",
+    "QA",
+    "IN",
+    "CN",
+    "HK",
+    "JP",
+    "KR",
+    "AU",
+    "NZ",
+    "AR",
+    "BO",
+    "BR",
+    "CL",
+    "CO",
+    "EC",
+    "PE",
+    "PY",
+    "UY"
+   ],
+   "title": "長程國際線加購與超件費",
+   "text": "第二件多為 100 美元，第三件起每件 200 美元。Basic Economy 首件在跨大西洋線（印度、卡達除外）收 85 美元，多數南美線收 70 美元。跨大西洋與跨太平洋線最多託運 10 件，往返南美最多 5 件。",
+   "scope": "international",
+   "fee": "USD 70–200",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "Transatlantic (except India and Qatar) | $0 / $85* | $100 | $200 | $200"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "23–24 公斤收 30 美元。24–32 公斤多數航線 100 美元，古巴 200、委內瑞拉 150 美元。32–45 公斤，美加境內與拉丁美洲 200 美元、亞洲線 450 美元，歐洲、以色列、卡達與澳紐線不收。超過 45 公斤一律不收。免費額度為 32 公斤的艙等，32 公斤以內不必付。",
+   "kg": 45,
+   "fee": "USD 30–450",
+   "source": "https://upgradedpoints.com/travel/airlines/american-airlines-baggage-fees/",
+   "quote": "Over 70 pounds (32 kilograms) to 100 pounds (45 kilograms): Between Europe, Israel, Qatar and U.S. ... Not accepted"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "三邊總和 158–165 公分收 30 美元。165–292 公分：美加境內、墨西哥、加勒比海、中美洲與亞洲、澳紐線 200 美元，歐洲、以色列、卡達、南美與巴拿馬線 150 美元。超過 292 公分不收。同時超重又超大時，只收較高的一筆。",
+   "maxLinearCm": 292,
+   "fee": "USD 30／150–200",
+   "source": "https://upgradedpoints.com/travel/airlines/american-airlines-baggage-fees/",
+   "quote": "Checked bags with a total linear dimension exceeding 115 inches (292 centimeters) are not accepted"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、滑雪板、腳踏車、衝浪板等可算 1 件一般託運，不收超大費，超過 23 公斤另計超重費。跨大西洋、澳紐與古巴線，單件上限 32 公斤、292 公分。風浪板、水肺氣瓶與鹿角固定收 150 美元。",
+   "maxLinearCm": 292,
+   "fee": "特定器材 USD 150",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/specialty-and-sports.html",
+   "quote": "bags may not exceed 70 lbs / 32 kg and 115 in / 292 cm on transatlantic travel and travel to / from Australia, New Zealand, Cuba, Venezuela and South Africa"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "放得進行李櫃或前座下的樂器可當作手提。託運樂器連箱上限 75 公斤、三邊總和 381 公分，超過 23 公斤要付超重費。",
+   "kg": 75,
+   "maxLinearCm": 381,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/specialty-and-sports.html"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人最多 2 顆、每顆不超過 100 Wh，只能手提。其他備用鋰電池也須手提，100–160 Wh 最多 2 顆，且要經美航同意。手提箱在登機門改為託運時，要先把備用電池拿出來。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/restricted-items.html"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CU"
+   ],
+   "title": "前往古巴的行李限制",
+   "text": "前往古巴每人最多託運 2 件。2026/11/15 起搭乘，每件上限由 32 公斤降為 23 公斤，商務艙與頭等艙也適用。第二件 150 美元，11/16 至 1/15 為 200 美元；自古巴出發，前兩件免費。",
+   "pieces": 2,
+   "kg": 23,
+   "fee": "USD 150–200（第二件）",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/baggage-limitations.html",
+   "quote": "50lb / 23kgs for travel to Cuba on / after Nov. 15, 2026"
+  },
+  {
+   "category": "route",
+   "from": [
+    "UIO",
+    "GYE",
+    "LIM",
+    "PAP"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "基多、瓜亞基爾、利馬與太子港限 2 件",
+   "text": "往返基多、瓜亞基爾、利馬與太子港，全年每人最多託運 2 件，加購也不能超過。墨西哥、加勒比海與中南美另有城市在旺季設限，出發前請查官網限制頁。此為第三方整理。",
+   "pieces": 2,
+   "source": "https://esim.holafly.com/trip-planning/american-airlines-baggage-allowance/",
+   "quote": "Quito, Guayaquil, Lima, and Port-au-Prince have year-round two-bag caps."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "American Eagle 支線機手提",
+   "text": "支線客機的行李櫃較小，超過個人物品尺寸（45 × 35 × 20 公分）的手提行李須在登機門免費交運，下機後在空橋領回。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+   "quote": "If your carry-on is larger than the personal item dimensions, you must valet your bag before boarding."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員與聯名卡加額",
+   "text": "AAdvantage Gold 與寰宇一家 Ruby 首件免費，Platinum 與 Sapphire 前 2 件，Platinum Pro、Executive Platinum 與 Emerald 前 3 件。指定聯名卡會員國內線首件免費。往返古巴最多 2 件。",
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html",
+   "quote": "AAdvantage Executive Platinum, AAdvantage Platinum Pro and oneworld Emerald members traveling in Flagship First may check a 4th bag at no charge"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "軟式西裝袋可代替手提箱",
+   "text": "三邊總和 130 公分以內的軟式西裝袋可當作手提行李，取代登機箱。",
+   "maxLinearCm": 130,
+   "source": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+   "quote": "Your soft-sided garment bag cannot exceed 51 inches (130 cm) in total dimensions (length + width + height)."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "符合條件的貓狗可裝在提籠放前座下，占用手提額度，美國、加拿大、墨西哥、中美洲與加勒比海線每籠單程 150 美元。跨大西洋線不收客艙寵物。託運寵物僅限出任務的美軍與國務院人員。",
+   "fee": "USD 150",
+   "source": "https://www.aa.com/i18n/travel-info/special-assistance/pets.jsp",
+   "quote": "On flights with American you can bring one pet carrier as a carry-on if: You pay the carry-on pet fee. Carry-on pets are not permitted on trans-Atlantic trips"
+  }
+ ],
+ "gaps": [
+  "aa.com 與 news.aa.com 都回應 403，未能開啟原頁；引文取自搜尋摘要中引用的頁面文字，只有轉述的條目不附引文。",
+  "官網說明 Main Select 只在國內線販售，但查不到它的託運件數，未列入票種；國內線經濟艙最低仍為 0 件。",
+  "台灣、新加坡等美航未直飛的亞洲地區，費用表未逐一列名，依官網「Asia」的概括說法收錄。",
+  "蘇利南在官網的南美規則中被排除，查不到明確費用，未收錄。非洲（摩洛哥除外）、中東（以色列、卡達除外）的經濟艙額度未列名，未收錄。",
+  "委內瑞拉只有第三方整理的費用表：首件 Main Cabin 免費，第二件 150 美元。",
+  "古巴限重：舊版頁面仍寫 32 公斤，採較新的「2026/11/15 起 23 公斤」；回程是否同樣降為 23 公斤未載明。古巴與南美、中美洲之間的首件額度未明列。",
+  "短程國際線的頭等艙應為 Domestic First，但官網未逐線說明，加拿大、墨西哥與加勒比海仍並列兩種。",
+  "寵物費取自約半年前的頁面，可能已調整。",
+  "本次核對時搜尋額度用盡，行動電源、樂器與支線機條文未能再次查證。"
+ ]
+}

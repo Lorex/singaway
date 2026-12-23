@@ -1,0 +1,276 @@
+{
+ "iata": "LF",
+ "name": "康托爾航空",
+ "nameEn": "Contour Airlines",
+ "country": "US",
+ "website": "https://www.contourairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.contourairlines.com/travel-information/at-the-airport/baggage",
+  "https://www.contourairlines.com/images/pdfs/Dec21_2026/Contour_Contract_Of_Carriage_Effective_December_21_2026.pdf",
+  "https://www.contourairlines.com/travel-information/passengers/traveling-with-pets",
+  "https://www.contourairlines.com/travel-information/passengers/special-assistance"
+ ],
+ "notes": "美國區域航空，由 Corporate Flight Management 營運，飛行美國國內線，只有單一艙等。票種分 Super Saver、Standard、Flexible，只有 Flexible 含 1 件免費託運。與阿拉斯加、美國、達美、捷藍、聯合航空聯程時，可能適用對方的行李規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Saver",
+    "Standard",
+    "Flexible"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Saver",
+    "Standard"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "quote": "For Super Saver and Standard fares, the first checked bag is $45, the second checked bag is $55, and each additional checked bag is $200.",
+   "source": "https://www.contourairlines.com/travel-information/at-the-airport/baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "quote": "For Flexible fares, the first checked bag is complimentary, the second checked bag is $55, and each additional checked bag is $200.",
+   "source": "https://www.contourairlines.com/travel-information/at-the-airport/baggage"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    23
+   ],
+   "source": "https://www.contourairlines.com/images/pdfs/Dec21_2026/Contour_Contract_Of_Carriage_Effective_December_21_2026.pdf",
+   "quote": "Carry-on Baggage must not exceed the Maximum Outside Linear Dimensions of 9 inches (23 cm) x 14 inches (36 cm) x 22 inches (56 cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "託運行李費",
+   "text": "每人每航段第 1 件 45 美元（Flexible 票種免費）、第 2 件 55 美元，第 3 件起每件 200 美元，最多 5 件。2026 年 5 月 1 日起適用。",
+   "fee": "USD 45／55／200",
+   "source": "https://www.contourairlines.com/travel-information/at-the-airport/baggage",
+   "quote": "the first checked bag is $45, the second checked bag is $55, and each additional checked bag is $200."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件 51 至 70 磅（約 23 至 32 公斤）加收 100 美元，71 至 99 磅（約 32 至 45 公斤）加收 200 美元，與件數費累計。超過 100 磅不收。",
+   "fee": "USD 100／200",
+   "source": "https://www.contourairlines.com/travel-information/at-the-airport/baggage",
+   "quote": "overweight bags weighing 51–70 lbs will incur a $100 fee, and those weighing 71–99 lbs will incur a $200 fee."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "超大行李",
+   "text": "託運行李的標準尺寸為三邊合計 62 吋（158 公分），超過須付超大行李費。官網行李頁寫明總尺寸不得超過 90 吋（約 229 公分），且須放得進貨艙，有空間才運送。運送契約的上限則是 115 吋（約 292 公分）。",
+   "source": "https://www.contourairlines.com/travel-information/at-the-airport/baggage",
+   "quote": "Checked baggage must not exceed 90 inches in total dimensions (length + width + height)."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "嬰兒與兒童用品",
+   "text": "抱在腿上的嬰兒可免費託運 1 台嬰兒車或摺疊推車，加 1 張汽車安全座椅。購買座位的兒童有一般行李額度，並可另帶同樣用品。可完全收合且 20 磅（約 9 公斤）以內的嬰兒車可帶上機。",
+   "source": "https://www.contourairlines.com/images/pdfs/Dec21_2026/Contour_Contract_Of_Carriage_Effective_December_21_2026.pdf",
+   "quote": "Lap children will be granted a Baggage Allowance of one stroller or folding wagon and one car seat."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "輪椅與醫療輔具",
+   "text": "輔具與醫療器材不計入手提件數，每人可免費託運 1 台輪椅。攜帶電動輪椅請在報到前至少 48 小時通知出發機場。",
+   "source": "https://www.contourairlines.com/images/pdfs/Dec21_2026/Contour_Contract_Of_Carriage_Effective_December_21_2026.pdf",
+   "quote": "One (1) wheelchair per Passenger will be accepted as Baggage by Contour at no extra charge in addition to the Baggage Allowance."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "運動器材",
+   "text": "指定運動器材在 50 磅（23 公斤）、三邊合計 158 公分以內，每件單程收 100 美元。63 至 80 吋（約 160 至 203 公分）的器材收 200 美元。不收風箏衝浪板、滑翔翼、撐竿與空的潛水氣瓶。",
+   "fee": "USD 100／200",
+   "source": "https://www.contourairlines.com/images/pdfs/Dec21_2026/Contour_Contract_Of_Carriage_Effective_December_21_2026.pdf",
+   "quote": "accepted subject to a $100.00 USD Sports Equipment/Special Items fee."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "樂器",
+   "text": "小提琴、吉他等小型樂器若放得進頭頂置物櫃或座位下，可代替 1 件手提行李。放不下的樂器須託運並照收費用。也可為樂器加購座位，連箱以 165 磅（約 75 公斤）為限。",
+   "source": "https://www.contourairlines.com/images/pdfs/Dec21_2026/Contour_Contract_Of_Carriage_Effective_December_21_2026.pdf",
+   "quote": "a small musical instrument such as a violin or guitar can be carried in lieu of a Carry-on bag"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "鋰電池與行動電源",
+   "text": "鋰電池、行動電源與備用電池不得託運，行李在登機門交運前也須取出。智慧行李箱手提或託運都須先拆下電池，電池不能拆的不收。裝有未滿 100 Wh 鋰電池的手機與電腦可手提或託運。",
+   "source": "https://www.contourairlines.com/images/pdfs/Dec21_2026/Contour_Contract_Of_Carriage_Effective_December_21_2026.pdf",
+   "quote": "Lithium batteries, power banks, and spare batteries are not accepted as Checked Baggage."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "其他禁運物品",
+   "text": "電子菸不得託運。平衡車與自走式行李箱手提、託運都不收，也不收濕冰與保麗龍箱裝的易腐物品。",
+   "source": "https://www.contourairlines.com/images/pdfs/Dec21_2026/Contour_Contract_Of_Carriage_Effective_December_21_2026.pdf",
+   "quote": "Hoverboards, smart wheels, and any other self-balancing or self-propelled luggage, vehicles or devices are not accepted as checked or Carry-on Baggage."
+  },
+  {
+   "category": "member",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "美國現役軍人加額",
+   "text": "美國現役軍人與同行眷屬自費旅行時，可託運 3 件，每件 70 磅（32 公斤）、158 公分以內，免收超額與超重費。執行命令旅行時，每件放寬到 100 磅（約 45 公斤）、115 吋（292 公分）。",
+   "source": "https://www.contourairlines.com/images/pdfs/Dec21_2026/Contour_Contract_Of_Carriage_Effective_December_21_2026.pdf",
+   "quote": "are allowed three (3) bags up to 70 pounds each with a maximum dimension of 62 linear inches without excess or overweight charges being assessed."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "寵物",
+   "text": "貓狗可帶進客艙，每籠每航段收 150 美元，不退費，須先以電話預約。每人限 1 籠，每班機最多 3 籠，籠子須放在前方座位下。",
+   "fee": "USD 150",
+   "source": "https://www.contourairlines.com/travel-information/passengers/traveling-with-pets",
+   "quote": "Pets will incur a non-refundable $150 fee, each way."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "接續其他航空的行李規定",
+   "text": "與阿拉斯加、美國、達美、捷藍或聯合航空購買同一張聯程機票時，行李直掛目的地，可能適用對方的行李規定。分開購票時，須先領回行李，再向下一家航空重新託運並通過安檢。",
+   "source": "https://www.contourairlines.com/travel-information/at-the-airport/baggage",
+   "quote": "Baggage is automatically tagged and transferred to your final destination when travel involving both carriers is purchased as a single ticket."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "槍枝須事先安排",
+   "text": "槍枝限 18 歲以上旅客託運，須事先安排、未裝彈、放在上鎖硬殼箱並簽署聲明。每箱最多 5 把槍，彈藥以 11 磅（5 公斤）為限。電擊槍（Taser）手提、託運都不收。",
+   "source": "https://www.contourairlines.com/images/pdfs/Dec21_2026/Contour_Contract_Of_Carriage_Effective_December_21_2026.pdf",
+   "quote": "A Firearm will be accepted only from a customer who is 18 years of age or older."
+  }
+ ],
+ "gaps": [
+  "2026-12-21 生效的運送契約寫所有航班第 1 件 45 美元，未提 Flexible 票種免費，但保留依票種調整的條款。採用官網行李頁的票種規定",
+  "尺寸上限矛盾：官網行李頁為 90 吋，運送契約為 115 吋，標準行李為 62 吋",
+  "官網沒有寫手提行李的重量上限",
+  "寵物籠尺寸矛盾：官網寵物頁為 24×16×10 吋，運送契約為硬殼 17.5×12×7.5 吋、軟殼 18×11×11 吋",
+  "寵物籠是否占用手提件數，官網寵物頁說算，運送契約說不算",
+  "超過 62 吋的一般行李，官網沒有列出明確的超大費金額；運送契約寫超大或超重每件 100 美元起",
+  "運送契約定義段把手提尺寸寫成 10×16×30 吋，但換算公分與第 16 節、官網行李頁都是 9×14×22 吋，採用後者"
+ ]
+}

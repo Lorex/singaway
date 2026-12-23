@@ -1,0 +1,229 @@
+{
+ "iata": "4B",
+ "name": "精品航空（美國）",
+ "nameEn": "Boutique Air",
+ "country": "US",
+ "website": "https://www.boutiqueair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.boutiqueair.com/p/baggage",
+  "https://www.boutiqueair.com/p/faq",
+  "https://www.boutiqueair.com/p/Schedule",
+  "https://www.boutiqueair.com/pages/terms",
+  "https://en.wikipedia.org/wiki/Eastern_Oregon_Regional_Airport"
+ ],
+ "notes": "美國區域航空，以 Pilatus PC-12 小飛機飛行潘德頓—波特蘭與馬塞納—波士頓等國內線，只有單一艙等。不收任何行李費。每人可帶 1 件個人物品，另可交運 1 件登機箱大小的行李，全部合計 50 磅（23 公斤）。更多或更大的行李也免費，但視空間候補運送。中文名稱為意譯。營運狀態另參考維基百科（第三方資料）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 23,
+   "maxCm": [
+    56,
+    35,
+    22
+   ],
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "Each passenger is allowed 1 Personal Item and one of the following: 1 Gate Checked Bag OR 1 Checked Bag."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "Must be held in lap for entirety of flight. Examples: Small purse, shoulder laptop bag, small backpacks."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "額外行李免費但須候補",
+   "text": "超出 1 件個人物品加 1 件交運行李的部分不收費，但視空間候補運送。裝不下時會改搭後續有空位的航班，旅客須自行到機場領取。",
+   "fee": "USD 0",
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "We are happy to accept excess baggage at no additional cost on a space-available basis."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "合計重量與單件上限",
+   "text": "個人物品與交運行李合計以 50 磅（23 公斤）為限，超過的部分以候補方式運送。單件超過 70 磅（32 公斤）不收。",
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "Individual items over 70 lbs will not be accepted."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "超大行李",
+   "text": "超過登機箱尺寸（56×35×22 公分）的行李，三邊合計以 62 吋（約 158 公分）為限，免費但視空間候補運送。長度超過 48 吋（約 122 公分）的物品可能放不進飛機。",
+   "fee": "USD 0",
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "Items greater than 48 inches in length may not fit on the aircraft."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "客艙沒有行李空間",
+   "text": "飛機沒有座位上方或座位下方的置物空間。個人物品須全程放在腿上，其他行李一律在櫃檯或登機門交運。",
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "our flights cannot accommodate overhead or underseat luggage."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "嬰兒車與汽車安全座椅",
+   "text": "未滿 2 歲的嬰兒坐在大人腿上免費，但官網沒有列出嬰兒的行李額度。嬰兒車與汽車安全座椅列為特殊物品，免費但視空間候補運送。要在機上使用安全座椅，須另購座位或當班有空位，座椅也須有合格標示。",
+   "fee": "USD 0",
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "Includes: large suitcases, strollers, car seats, sporting equipment, snow gear, bicycles, firearms, etc."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "運動器材與樂器",
+   "text": "雪具、自行車、運動器材與樂器適用超大行李與特殊物品規定，不收費，但視空間候補運送。",
+   "fee": "USD 0",
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "Sports Equipment/ Musical Instruments: Use discretion and caution when planning to travel with large items."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "輪椅",
+   "text": "多數輪椅放不進貨艙，只有能完全摺疊的輪椅可收，並列為特殊物品。不收電動輪椅。醫療用品與輔具不計入手提件數。可攜式製氧機須經 FAA 核准。",
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "Powered wheelchairs are not accepted on Boutique Air flights."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "電子菸與電動平衡車",
+   "text": "電子菸不能放進託運或登機門交運的行李，須隨身攜帶且不得使用。不收電動平衡車。",
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "Electronic Cigarettes: Are not to be used in flight and will not be placed in any checked or gate checked luggage."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "槍枝與乾冰",
+   "text": "槍枝須在櫃檯申報並放在上鎖的硬殼箱，且須與旅客同機，託運人須年滿 18 歲。乾冰每人以 2.5 公斤為限，包裝須透氣並標示。不收一般冰塊。",
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "Dry Ice : 2.5 kg (5.5 lbs) per package and per passenger."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "轉機行李",
+   "text": "持同一訂位代號的聯合航空機票，從有安檢的機場出發時，行李可直掛轉運。從無安檢的航線（例如潘德頓—波特蘭）出發，須自行提領再向聯合航空託運。轉搭其他航空時須自行提領，並遵守該航空的行李規定。",
+   "source": "https://www.boutiqueair.com/p/baggage",
+   "quote": "If your flight originates from a non-sterile location, you must reclaim and recheck your baggage with United."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "寵物",
+   "text": "可放在腿上的小型動物免費，須全程待在軟式提籠內。不收大型犬，服務犬除外。",
+   "fee": "USD 0",
+   "source": "https://www.boutiqueair.com/p/faq",
+   "quote": "Small/lap-sized animals are allowed on board at no additional charge and must be placed in a soft-sided carrying case"
+  }
+ ],
+ "gaps": [
+  "包機條款頁另寫可託運 1 件 60 吋加 1 件 55 吋，與行李頁不同，採用行李頁",
+  "轉機說明：行李頁只寫聯合航空可轉運，常見問題頁寫聯合與美國航空都可轉運",
+  "官網沒有行動電源與備用鋰電池的規定",
+  "官網沒有嬰兒專屬行李額度"
+ ]
+}

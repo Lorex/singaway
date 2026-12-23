@@ -1,0 +1,435 @@
+{
+  "iata": "LJ",
+  "name": "真航空",
+  "nameEn": "Jin Air",
+  "country": "KR",
+  "website": "https://www.jinair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://files.jinair.com/eForm/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=24",
+    "https://files.jinair.com/documents/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=24",
+    "https://files.jinair.com/documents/%EA%B5%AD%EB%82%B4%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80.pdf#page=13",
+    "https://files.jinair.com/documents/%EC%A7%84%EC%97%90%EC%96%B4%20%EC%83%81%EC%9A%A9%EC%9A%B0%EB%8C%80%20%EC%9D%B4%EC%9A%A9%EC%95%88%EB%82%B4%EC%84%9C%282026%29.pdf#page=6",
+    "https://agent.jinair.com/announce/getDetail?seq=682",
+    "https://agent.jinair.com/announce/getDetail?seq=985",
+    "https://agent.jinair.com/announce/getDetail?seq=666",
+    "https://agent.jinair.com/announce/getDetail?seq=1145",
+    "https://agent.jinair.com/announce/getDetail?seq=415",
+    "https://agent.jinair.com/announce/getDetail?seq=1511",
+    "https://files.jinair.com/documents/%EA%B5%AD%EB%82%B4%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80.pdf#page=14",
+    "https://agent.jinair.com/announce/getDetail?seq=496"
+  ],
+  "notes": "主站行李頁有機器人驗證，未讀取；資料取自真航空官方 PDF 與官方旅行社網站公告。國際線重量與件數表來自 2022 年 10 月版運送條款，2025 年 1 月版已改為「以機票或官網為準」，不再列數字；2026 年企業優惠手冊寫加 5 公斤後最多 20 公斤，可佐證一般國際線仍為 15 公斤。各票種額度相同，套裝與加購另計。Jini Biz 只查到國內線額度。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Jini Biz"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 15,
+      "source": "https://files.jinair.com/eForm/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=24",
+      "quote": "공통 (미주, 대양주 제외) 15kg(33lbs)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "GU",
+        "AU"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://files.jinair.com/eForm/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=24",
+      "quote": "호주, 괌 1개. 23kg(50lbs)이하이며 세변의 합이 158cm(62ins) 이내"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "notes": "2 件三邊總和合計不得超過 273 公分。",
+      "except": [
+        "GU",
+        "AU"
+      ],
+      "source": "https://files.jinair.com/eForm/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=24",
+      "quote": "미주 (괌 제외) 2개. 각 수하물의 무게가 23kg(50lbs)이하이며 세변의 합이 158cm(62ins)이내"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "KR"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "source": "https://files.jinair.com/documents/%EA%B5%AD%EB%82%B4%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80.pdf#page=13",
+      "quote": "위탁수하물은 일반석은 일인당 15 킬로그램(33 파운드)까지"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Jini Biz",
+        "지니비즈",
+        "지니비즈석"
+      ],
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "KR"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "source": "https://files.jinair.com/documents/%EA%B5%AD%EB%82%B4%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80.pdf#page=13",
+      "quote": "지니비즈석은 30 킬로그램(66 파운드)까지를 무료로 운송한다"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "source": "https://files.jinair.com/documents/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=24",
+      "quote": "세변의 합이 115cm(각 변의 최대치는 가로 40cm, 세로 20cm, 높이 55cm)이하 및 무게가 10kg(22lbs) 이하"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "KR"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "source": "https://files.jinair.com/documents/%EA%B5%AD%EB%82%B4%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80.pdf#page=13",
+      "quote": "중량 10kg(22파운드) 이하인 1개에 한하여 무료로 기내 반입이 가능하다"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線嬰兒託運額度",
+      "text": "未滿 2 歲且不占位的嬰兒，可託運 1 件 10 公斤以內、三邊總和 115 公分以內的行李，另可託運折疊式嬰兒車或嬰兒汽車座椅擇一。",
+      "scope": "international",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://files.jinair.com/eForm/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=24",
+      "quote": "10kg(22ins) 이하이며 세변의 합이 115cm (45ins) 이내인 수하물 1개 및 접는 유모차 또는 유아용 카시트 중 1개"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "KR"
+      ],
+      "title": "韓國國內線嬰兒用品",
+      "text": "國內線不占位嬰兒沒有行李額度，但可免費帶折疊式嬰兒車、嬰兒提籃或嬰兒汽車座椅其中 1 件。付費占位的兒童額度與成人相同，另加 1 件嬰兒車或汽車座椅。",
+      "scope": "domestic",
+      "source": "https://files.jinair.com/documents/%EA%B5%AD%EB%82%B4%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80.pdf#page=13",
+      "quote": "접을 수 있는 유모차 1개 또는 유아 운반용 요람 또는 유아용 카시트 1개에 한하여 무료 운송이 허용된다"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "GMP",
+        "CJJ",
+        "KWJ",
+        "PUS"
+      ],
+      "to": [
+        "CJU"
+      ],
+      "title": "濟州國內線超重費",
+      "text": "金浦、清州、光州、釜山往返濟州，事先加購每 5 公斤 8,000 韓元，機場現場每公斤 2,000 韓元。價格自 2024 年 12 月 12 日起適用。",
+      "scope": "domestic",
+      "fee": "事先每 5 公斤 KRW 8,000；現場每公斤 KRW 2,000",
+      "source": "https://agent.jinair.com/announce/getDetail?seq=682",
+      "quote": "국내선 | GMP, CJJ, KWJ, PUS-CJU V.V | 10,000 | 8,000"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "ICN"
+      ],
+      "to": [
+        "HKT"
+      ],
+      "title": "普吉航線超重費",
+      "text": "仁川往返普吉，事先加購每 5 公斤 50,000 韓元，機場現場每公斤 15,000 韓元。價格自 2024 年 12 月 12 日起適用。",
+      "scope": "international",
+      "fee": "事先每 5 公斤 KRW 50,000；現場每公斤 KRW 15,000",
+      "source": "https://agent.jinair.com/announce/getDetail?seq=682",
+      "quote": "동남아 | ICN-HKT, PUS-CEB, DAD V.V | 65,000 | 50,000"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "PUS"
+      ],
+      "to": [
+        "CEB",
+        "DAD"
+      ],
+      "title": "釜山往返宿霧、峴港超重費",
+      "text": "釜山往返宿霧與峴港，事先加購每 5 公斤 50,000 韓元，機場現場每公斤 15,000 韓元。價格自 2024 年 12 月 12 日起適用。",
+      "scope": "international",
+      "fee": "事先每 5 公斤 KRW 50,000；現場每公斤 KRW 15,000",
+      "source": "https://agent.jinair.com/announce/getDetail?seq=682",
+      "quote": "동남아 | ICN-HKT, PUS-CEB, DAD V.V | 65,000 | 50,000"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "ICN",
+        "PUS"
+      ],
+      "to": [
+        "GU"
+      ],
+      "title": "關島航線加購行李",
+      "text": "仁川、釜山往返關島以件計費，事先加購每件 40,000 韓元，機場現場每件 50,000 韓元。價格自 2024 年 12 月 12 日起適用。",
+      "scope": "international",
+      "fee": "事先每件 KRW 40,000；現場每件 KRW 50,000",
+      "source": "https://agent.jinair.com/announce/getDetail?seq=682",
+      "quote": "괌(PC당) | ICN, PUS-GUM V.V | 50,000 | 40,000"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線加購行李期限",
+      "text": "國際線超額行李可在出發 4 小時前線上購買或退費，自 2026 年 2 月 25 日起適用。",
+      "source": "https://agent.jinair.com/announce/getDetail?seq=985",
+      "quote": "출발 4시간 전까지 구매/환불 가능",
+      "scope": "international"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "登機門託運手續費",
+      "text": "手提行李超過 1 件、10 公斤或尺寸上限，會在登機門改為託運並收費。國際線第 1、2、3 件為 3 萬、6 萬、9 萬韓元，國內線為 1 萬、2 萬、3 萬韓元，按件累加；最多收 3 件。",
+      "fee": "國際線 KRW 30,000／60,000／90,000；國內線 KRW 10,000／20,000／30,000",
+      "source": "https://agent.jinair.com/announce/getDetail?seq=666",
+      "quote": "첫번째 수하물 | 3만원 (미화 30달러) | 1만원"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材另計費用",
+      "text": "運動器材等特殊行李不適用一般計費，由真航空依內部規定另收超額行李費。運送條款沒有列出各項器材的金額。",
+      "source": "https://files.jinair.com/documents/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=24",
+      "quote": "스포츠 수하물 등과 같은 특수 수하물에 대해서는 진에어에서 규정한 별도의 초과수하물 요금을 부과한다"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "大型或易碎物品加購座位",
+      "text": "體積大或易碎的物品可事先洽真航空加購座位帶上機，每個座位最重 73 公斤，不占免費行李額度，費用與該航段的乘客票價相同。",
+      "scope": "international",
+      "kg": 73,
+      "source": "https://files.jinair.com/documents/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=25",
+      "quote": "1개 좌석당 수하물의 최대 중량이 73kg(161lbs)을 초과하지 않아야 하며"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源規定",
+      "text": "行動電源每人最多 2 個，每個 160Wh 以下，超過 100Wh 須先到櫃檯申請核准，且與同級備用電池合計最多 2 個。每個須做防短路保護，機上不得使用或充電，也不得放入頭頂置物櫃。未標示容量或已損壞者不得攜帶。",
+      "source": "https://agent.jinair.com/announce/getDetail?seq=1145",
+      "quote": "160Wh 이하 (43,000mAh) 최대 2개 (100Wh초과-160Wh이하는 승인 필요)"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "無線發熱電器禁止攜帶",
+      "text": "電池無法拆下的無線直髮器、加熱杯、暖手寶等，手提與託運都不行。電池可拆，或有飛航模式並經航空公司同意者，只能手提；拆下的電池要隨身保管。",
+      "source": "https://agent.jinair.com/announce/getDetail?seq=415",
+      "quote": "Wireless heating electronics with built-in batteries (e.g., hair straighteners, heated mugs, hand warmers) are not allowed in carry-on or checked baggage"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物另計費用",
+      "text": "寵物與運輸籠的重量不算在免費行李額度內，須在訂位時申請並另外付費。視障導盲犬與聽障輔助犬由旅客陪同時免費。國內線只接受狗、貓和鳥。",
+      "source": "https://files.jinair.com/documents/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=27",
+      "quote": "반려동물 및 운반용 용기의 중량은 여객의 무료 수하물 허용량에 포함되지 않으며"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "企業優惠加 5 公斤",
+      "text": "加入真航空企業優惠方案的員工及直系家屬，以優惠碼購票可多託運 5 公斤，最多 20 公斤，並優先提領行李。國內線全部票價、國際線正規票價適用；國際線特價票、共掛班號、包機與關島航線不適用。",
+      "kg": 5,
+      "source": "https://files.jinair.com/documents/%EC%A7%84%EC%97%90%EC%96%B4%20%EC%83%81%EC%9A%A9%EC%9A%B0%EB%8C%80%20%EC%9D%B4%EC%9A%A9%EC%95%88%EB%82%B4%EC%84%9C%282026%29.pdf#page=6",
+      "quote": "위탁수하물 +5kg 추가 최대 20kg까지 허용 *괌 노선제외"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "同行旅客合併計算額度",
+      "text": "同班機、同目的地的 2 位以上旅客一起報到時，可要求合併行李額度。計重航線可合併總重量；美洲與澳洲航線只能合併件數，每件仍受重量與尺寸限制。",
+      "scope": "international",
+      "source": "https://files.jinair.com/documents/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf#page=24",
+      "quote": "그 외 구간의 경우 개수에 상관없이 총 무게 합산이 가능하다"
+    },
+    {
+      "category": "other",
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "KR"
+      ],
+      "title": "國內線可另帶的隨身物品",
+      "text": "韓國國內線除 1 件手提行李外，另可免費帶筆記型電腦、公事包、手提包或化妝包各 1 件，以及外套或毯子 1 件。身障旅客使用的折疊式輪椅、拐杖等輔具也不計入額度。",
+      "scope": "domestic",
+      "source": "https://files.jinair.com/documents/%EA%B5%AD%EB%82%B4%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80.pdf#page=14",
+      "quote": "노트북 컴퓨터 1개 / 서류 가방 1개 / 핸드백 혹은 화장품 가방 1개"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "召回的行動電源禁止攜帶",
+      "text": "遭召回的 Pantone（팬톤）PBP-100 行動電源，手提與託運都禁止，自 2026 年 10 月 2 日公告起立即適用。其他疑似召回產品也可能禁止載運。",
+      "source": "https://agent.jinair.com/announce/getDetail?seq=1511",
+      "quote": "브랜드명: 팬톤 / 모델명: PBP-100 … 기내 휴대 반입 및 위탁 수하물 탑재, 운송 전면 불가"
+    }
+  ],
+  "gaps": [
+    "主站 www.jinair.com 的行李頁有機器人驗證，未讀取，因此國際線件數與重量表只有 2022 年 10 月版運送條款可引用；2025 年 1 月版已移除數字。",
+    "Jini Biz 只查到國內線 30 公斤，國際線額度，以及 2026 年是否仍販售，都查不到。",
+    "國際線超重費只查到普吉、宿霧、峴港與關島；其他國際線、濟州以外國內線的現行金額查不到。2022 年國內線條款寫每公斤 2,000 韓元，2024 年 12 月公告顯示濟州線調降前為 3,000 韓元，條款金額可能未更新。",
+    "運動器材與樂器的個別費用、單件重量上限、一般計重航線的託運尺寸上限查不到。",
+    "美國本土、夏威夷與澳洲目前是否有航班未核實；相關額度依 2022 年版條款列出。",
+    "2019 年版條款的中國航線為 20 公斤，2022 年版已取消該例外，改為共通 15 公斤。"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+ "iata": "V4",
+ "name": "Vieques Air Link",
+ "nameEn": "Vieques Air Link",
+ "country": "PR",
+ "website": "https://viequesairlink.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://viequesairlink.com/baggage-policy.html",
+  "https://viequesairlink.com/travel-information.html",
+  "https://viequesairlink.com/ticket-policy.html",
+  "https://viequesairlink.com/docs/VAL-Contract-of-Carriage-Rev-02.pdf",
+  "https://viequesairlink.com/",
+  "https://viequesairlink.com/participant-agreement.html",
+  "https://en.wikipedia.org/wiki/Vieques_Air_Link"
+ ],
+ "notes": "適用全部航線（別克斯、庫萊布拉、塞瓦、聖胡安、聖湯瑪斯），全部票價同一額度。25 磅（約 11 公斤）是託運、手提與個人物品的合計，不可相加。法律上以公共包機形式對外售票，但有固定班次，因此列為營運中。運送條款為 2026 年 10 月 6 日生效的 Rev 02。代碼 V4 依第三方資料（維基百科）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 11,
+   "maxCm": [
+    56,
+    38,
+    23
+   ],
+   "notes": "25 磅為託運、手提與個人物品合計，不可另加手提額度。總重 50 磅以內不限件數，超過 25 磅的部分要付費。",
+   "source": "https://viequesairlink.com/baggage-policy.html",
+   "quote": "All fares include 25 lbs of free baggage allowance, which includes carry-on and personal items."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 11,
+   "maxCm": [
+    56,
+    38,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    41,
+    30,
+    23
+   ],
+   "totalIncludesPersonal": true,
+   "notes": "手提袋在機邊交運、機邊領回。25 磅為與託運行李合計的免費額度。",
+   "source": "https://viequesairlink.com/docs/VAL-Contract-of-Carriage-Rev-02.pdf",
+   "quote": "one small gate-checked bag plus one personal item per passenger, as long as the carry-on bag does not exceed overall dimensions of 46 inches (22” + 15” + 9”, length + width + height) or a weight of 25 lbs."
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超過 25 磅的費用",
+   "text": "所有行李合計超過 25 磅（約 11 公斤）時，每超過 1 磅收 2 美元。超額行李視空位承運，裝不下時會改由後續航班運送。",
+   "fee": "每磅 USD 2",
+   "source": "https://viequesairlink.com/baggage-policy.html",
+   "quote": "Excess Baggage Fees: Over 25 lbs will be charged $2.00 per pound."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運件數與總重",
+   "text": "總重不超過 50 磅（約 23 公斤）時不限託運件數，但超過 25 磅的部分仍要付超重費。",
+   "source": "https://viequesairlink.com/baggage-policy.html",
+   "quote": "Passengers are not limited as to the number of pieces to check in if the total weight does not exceed 50 lbs."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行李尺寸與大型物品",
+   "text": "行李最大為 22 × 15 × 9 英吋（約 56 × 38 × 23 公分），含輪子與把手。形狀特殊、體積過大或超出貨艙容量的運動器材不予承運。",
+   "source": "https://viequesairlink.com/baggage-policy.html",
+   "quote": "Unusually shaped objects, large pieces, or sporting equipment that exceed the capacity of the compartments are not accepted for transport."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池與行動電源",
+   "text": "備用鋰電池與行動電源不可託運，也不可放在機邊交運的手提袋，必須放在個人物品中隨身攜帶。損壞的電池，以及汽車、船舶或飛機用電池一律不收。",
+   "source": "https://viequesairlink.com/docs/VAL-Contract-of-Carriage-Rev-02.pdf",
+   "quote": "Spare (uninstalled) lithium batteries, including power banks, are not accepted in checked baggage or in the carry-on bag delivered at the aircraft."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "禁運鋰電池平衡車",
+   "text": "使用鋰電池的懸浮滑板、平衡車等自平衡載具，手提與託運都不接受。",
+   "source": "https://viequesairlink.com/docs/VAL-Contract-of-Carriage-Rev-02.pdf",
+   "quote": "VAL will not accept the transport of balance gliders, hover boards, and self-balancing boards of any type which use lithium-ion batteries on board its aircraft."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "釣具與高爾夫球具",
+   "text": "釣竿須裝入硬殼箱，並簽免責標籤。高爾夫球袋須可封閉，應使用硬殼箱；使用軟殼箱須簽免責標籤。重量仍計入行李額度。",
+   "source": "https://viequesairlink.com/baggage-policy.html",
+   "quote": "We accept fishing equipment as long as the rod is encased. Must be packed in a hard-sided case."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "潛水裝備",
+   "text": "潛水氣瓶必須清空，其他裝備須一起裝在航空公司認可的容器內。訂位時要先申報，並視空位承運。",
+   "source": "https://viequesairlink.com/baggage-policy.html",
+   "quote": "The equipment must be declared during the reservation and will travel on space availability only."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "輔具不計入免費託運或手提額度。個人輪椅會放在同班機的貨艙，訂位與報到時都要提出。電動輪椅須放得進貨艙並符合危險品規定，請在起飛前至少 48 小時通知。",
+   "source": "https://viequesairlink.com/docs/VAL-Contract-of-Carriage-Rev-02.pdf",
+   "quote": "Assistive devices and mobility aids are not counted toward the free baggage or carry-on baggage allowance of disabled customers."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "抱在腿上的嬰兒",
+   "text": "未滿 2 歲嬰兒由 18 歲以上付費旅客抱著可免費搭乘，每位成人限帶 1 名；出生 14 天以內須有醫師書面同意。官網沒有另列嬰兒行李額度，也沒有說明嬰兒車是否免費託運，嬰兒車損壞不賠。",
+   "source": "https://viequesairlink.com/ticket-policy.html",
+   "quote": "Infants under two years of age travel free on an adult’s lap."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "可帶貓、狗、兔與家庭飼養鳥類，須在 48 小時前電話預約並使用硬殼籠，籠子最大 26 × 18 × 17 英吋（約 66 × 46 × 43 公分）。寵物與籠子合計上限：Islander 機型 30 磅，Cherokee 機型 15 磅。",
+   "fee": "每隻單程 USD 30；向航空公司租硬殼籠 USD 15",
+   "source": "https://viequesairlink.com/baggage-policy.html",
+   "quote": "For BNI-Islander aircraft, the total combined weight of the pet and kennel must not exceed 30 lbs."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "槍枝與彈藥只能託運，訂位時要先告知，並填寫申報表、出示有效執照。槍枝須退膛並放在上鎖的硬殼箱，彈藥每人限 11 磅（5 公斤）。未滿 18 歲不可託運槍枝。",
+   "source": "https://viequesairlink.com/docs/VAL-Contract-of-Carriage-Rev-02.pdf",
+   "quote": "Ammunition is limited to 11 lbs./5kgs. per passenger."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "轉機行李不直掛",
+   "text": "航空公司不會把行李轉交其他航空。轉機旅客須自行領取行李，再向下一家航空重新託運。",
+   "source": "https://viequesairlink.com/baggage-policy.html",
+   "quote": "Vieques Air Link is not responsible for transferring baggage to other airlines."
+  }
+ ],
+ "gaps": [
+  "官網沒有嬰兒車、汽車座椅的免費託運規則，只說明不負責其損壞。",
+  "樂器只有免責說明（未用硬殼箱不賠），沒有尺寸或費用規定。",
+  "行李政策頁寫 25 磅含手提與個人物品；運送條款的手提章節另寫手提袋上限 25 磅，未在同段重申合計，此處依合計額度解讀。"
+ ]
+}

@@ -1,0 +1,295 @@
+{
+  "iata": "RT",
+  "name": "UVT Aero",
+  "nameEn": "UVT Aero",
+  "country": "RU",
+  "website": "https://uvtaero.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://uvtaero.ru/conditions",
+    "https://uvtaero.ru/en/conditions",
+    "https://uvtaero.ru/bagazh",
+    "https://uvtaero.ru/ruchnaya-klad",
+    "https://uvtaero.ru/provoz-zhivotnyh"
+  ],
+  "notes": "俄羅斯韃靼斯坦的區域航空，以 CRJ-200 執飛，全經濟艙。國內線與國際線的免費額度相同，依票種計算。手提尺寸 45×35×15 公分，比多數航空公司小。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "Light",
+        "Optimum",
+        "Premium",
+        "Special"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "Промо",
+        "Light",
+        "Лайт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://uvtaero.ru/conditions",
+      "quote": "Промо, Лайт: Норма бесплатного провоза багажа - Без багажа"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimum",
+        "Оптимум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "source": "https://uvtaero.ru/conditions",
+      "quote": "Оптимум: Багаж 20 кг (50*50*103)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium",
+        "Премиум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 30,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "source": "https://uvtaero.ru/conditions",
+      "quote": "Премиум: Багаж 30 кг (50*50*103)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Special",
+        "Специальный"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        103,
+        50,
+        50
+      ],
+      "source": "https://uvtaero.ru/conditions",
+      "quote": "Специальный: Багаж 10 кг (50*50*103)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        45,
+        35,
+        15
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        45,
+        35,
+        15
+      ],
+      "source": "https://uvtaero.ru/conditions",
+      "quote": "Ручная кладь: 5 кг (15*35*45)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車",
+      "text": "帶未滿 2 歲嬰兒的旅客可額外免費託運 1 台嬰兒車。嬰兒本身的託運額度以機票標示為準。",
+      "pieces": 1,
+      "source": "https://uvtaero.ru/bagazh",
+      "quote": "имеют право бесплатно перевозить одну детскую коляску дополнительно к норме бесплатного провоза багажа"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "單件超過 30 公斤屬於超重行李，不適用免費額度，須事先同意並按全部重量付費。單件不得超過 50 公斤。",
+      "kg": 50,
+      "source": "https://uvtaero.ru/bagazh",
+      "quote": "Вес одного места зарегистрированного багажа не должен превышать пятьдесят килограммов"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "單件超過 50×50×103 公分屬於超大行李，不適用免費額度，訂位時就要告知航空公司，取得同意後付費託運。",
+      "source": "https://uvtaero.ru/bagazh",
+      "quote": "габаритные размеры одного места которого в упакованном виде превышают 50 х 50 х103 см"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "加購 1 件行李：10 公斤以內 1,500 盧布，20 公斤以內 2,500 盧布，30 公斤以內 4,000 盧布。加購件不能和免費額度合併計重。",
+      "fee": "1,500–4,000 RUB／件",
+      "source": "https://uvtaero.ru/bagazh",
+      "quote": "1 место до 10кг -1500 руб., 1 место до 20кг --2500руб., 1 место до 30кг — 4000рублей"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "1 副雙板雪具（含雪杖、雪靴、安全帽）計入免費託運重量。其他器材 10 公斤以內 2,500 盧布，23 公斤以內 4,500 盧布，國際線每件 40 歐元且限 10 公斤。",
+      "fee": "2,500–4,500 RUB；國際線 40 EUR",
+      "source": "https://uvtaero.ru/bagazh",
+      "quote": "Спортивное оборудование — 1 место до 10кг — 2500 руб и 1 место до 23кг — 4500руб и 1м/40евро"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器不計入免費額度，每件 2,000 盧布。也可以在買機票時加買一個座位放樂器，這時不另收樂器費，限 80 公斤、50×50×100 公分，須事先取得同意。",
+      "fee": "2,000 RUB／件",
+      "source": "https://uvtaero.ru/bagazh",
+      "quote": "Музыкальные инструменты — 1 место 2000 руб",
+      "kg": 80
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "鋰電池只能放手提。每人最多帶 2 個行動電源，每個不超過 100 瓦時，超過 100 瓦時的鋰離子電池一律禁止。機上不得充電或用來替其他裝置充電。",
+      "source": "https://uvtaero.ru/ruchnaya-klad",
+      "quote": "Один пассажир может перевозить не более двух зарядных банков с удельной мощностью до 100 Втч (Wh)"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子影音設備",
+      "text": "影音設備每件加收 3,500 盧布，手機與平板電腦除外。單件超過 10 公斤的電視、家電與辦公設備不適用免費託運額度。",
+      "fee": "3,500 RUB／件",
+      "source": "https://uvtaero.ru/bagazh",
+      "quote": "Аудио и видео оборудование — 1 место 3500 руб (кроме телефона, планшета)"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物連籠 8 公斤以內可進客艙，國內線 2,500 盧布，國際線 40 歐元。託運 30 公斤以內 5,000 盧布，30 至 50 公斤 9,500 盧布，國際線 80 歐元。客艙與貨艙各限 2 隻。",
+      "fee": "2,500–9,500 RUB；國際線 40–80 EUR",
+      "source": "https://uvtaero.ru/bagazh",
+      "quote": "Животное до 8 кг — 1 место — 2500 руб (в салоне ВС, ограничения не более двух животных в салоне)"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具",
+      "text": "旅客自用的拐杖、助行器與折疊輪椅，只要能安全放進行李櫃或前方座位下，可在手提額度外免費帶進客艙。",
+      "source": "https://uvtaero.ru/ruchnaya-klad",
+      "quote": "костыли, трости, ходунки, складные ходунки - роллаторы, складное кресло-коляску"
+    }
+  ],
+  "gaps": [
+    "行李頁說額度也可能依航線與機型調整，但沒有列出例外，實際以機票標示為準。",
+    "嬰兒的託運額度沒有公布數字。",
+    "官網未公布國際線加購一般託運行李的價格。"
+  ]
+}

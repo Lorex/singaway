@@ -1,0 +1,432 @@
+{
+ "iata": "QP",
+ "name": "Akasa Air",
+ "nameEn": "Akasa Air",
+ "country": "IN",
+ "website": "https://www.akasaair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.akasaair.com/quick-links/baggage",
+  "https://www.akasaair.com/add-ons/excess-baggage",
+  "https://www.akasaair.com/quick-links/conditions-of-carriage",
+  "https://www.akasaair.com/quick-links/international-conditions-of-carriage",
+  "https://www.akasaair.com/manage-booking/change-flight",
+  "https://www.akasaair.com/special-fares/student-discount",
+  "https://www.akasaair.com/add-ons/extra-seat",
+  "https://www.akasaair.com/quick-links/cancellation-policy"
+ ],
+ "notes": "全機經濟艙，公開票種為 Saver 與 Flexi，官網的免費託運額度以每人計，不分這兩種票。沙烏地阿拉伯飛印度另有 No Bag 票種。學生與加購座位的加額不算一般額度，列在特殊規則。國際線一般為 2 件合計 30 公斤，普吉島與河內為 1 件 20 公斤，美加共掛航班為 2 件各 23 公斤。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Flexi"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "No Bag",
+    "Saver",
+    "Flexi"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Flexi"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.akasaair.com/quick-links/baggage",
+   "quote": "15 kg per guest (1 piece only); (L + W + H) not exceeding 158 cm (62 inches)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.akasaair.com/quick-links/baggage",
+   "quote": "International (except Phuket): Up to 2 piece 30 kgs; 30 kg per guest (2 pieces only)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Flexi"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "HKT",
+    "HAN"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.akasaair.com/quick-links/baggage",
+   "quote": "Phuket & Hanoi: 1 piece 20 kgs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "No Bag"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "pieces": 0,
+   "notes": "官網只在改票費率表列出此票種，依名稱判定不含託運。",
+   "source": "https://www.akasaair.com/manage-booking/change-flight",
+   "quote": "Saudi Arabia to India — Change Fees: No Bag / Saver / Flexi"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Flexi"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.akasaair.com/quick-links/baggage",
+   "quote": "International (except Phuket): Up to 2 piece 30 kgs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Flexi"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "僅限共掛航班。段落標題寫美國／加拿大，內文只提美國市場。",
+   "source": "https://www.akasaair.com/add-ons/excess-baggage",
+   "quote": "free checked-in baggage up to 2 (two) pieces each weighing not more than 23 kgs per person for flights operating to US markets under codeshare arrangement"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "source": "https://www.akasaair.com/quick-links/conditions-of-carriage",
+   "quote": "only one Hand Baggage weighing a maximum of 7 (seven) kgs ... length - 55cm + width- 35cm + height- 25cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒行李與嬰兒車",
+   "text": "嬰兒沒有託運額度，但同行大人可多帶 1 件 7 公斤以內、三邊合計 115 公分以內的手提行李。每名嬰兒可免費帶 1 台嬰兒車。",
+   "source": "https://www.akasaair.com/quick-links/baggage",
+   "quote": "One stroller or baby pram per infant is allowed without any charge."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件上限 32 公斤",
+   "text": "每件託運行李不得超過 32 公斤。",
+   "kg": 32,
+   "source": "https://www.akasaair.com/quick-links/baggage",
+   "quote": "Weight not exceeding 32 kg per baggage"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "機場超重費",
+   "text": "在機場付超重費以每公斤計算。國內線每公斤 800 盧比，印度出發的國際線每公斤 1,500 盧比；從海外飛印度以當地貨幣計價。",
+   "fee": "國內線 INR 800／公斤；印度出發國際線 INR 1,500／公斤",
+   "source": "https://www.akasaair.com/add-ons/excess-baggage",
+   "quote": "Airport Per kg: Domestic ₹ 800; From India to Abu Dhabi ₹ 1,500"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "預購超重額度",
+   "text": "可在官網預購超重額度，比在機場付費便宜。國內線有 3 至 30 公斤方案，3 公斤 2,250 盧比；印度出發的國際線有 5 至 30 公斤方案，5 公斤中東航線 6,000 盧比，普吉島與河內 6,600 盧比。",
+   "fee": "國內線 3 公斤 INR 2,250 起；國際線 5 公斤 INR 6,000 起",
+   "source": "https://www.akasaair.com/add-ons/excess-baggage",
+   "quote": "You can pre-purchase additional baggage allowance online up to two hours before your flight departs"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超件費",
+   "text": "件數超過額度時，每多 1 件國內線收 1,000 盧比、國際線收 2,000 盧比。這筆費用只包含件數，不含重量，超重部分另計。美加共掛航班另有收費標準。",
+   "fee": "國內線 INR 1,000／件；國際線 INR 2,000／件",
+   "source": "https://www.akasaair.com/add-ons/excess-baggage",
+   "quote": "Charges below are only for the additional baggage piece and does not include any excess baggage/weight allowance."
+  },
+  {
+   "category": "route",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "title": "美加共掛航班的超件費",
+   "text": "印度飛美國、加拿大的共掛航班超過 2 件時，每多 1 件收 11,000 盧比，內含 23 公斤額度。單件超過 23 公斤時，每公斤另收 3,520 盧比。",
+   "fee": "每件 INR 11,000；超重每公斤 INR 3,520",
+   "source": "https://www.akasaair.com/add-ons/excess-baggage",
+   "quote": "Akasa Air will levy an additional piece charge as specified above, which includes a baggage allowance of 23 kgs."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大行李費",
+   "text": "託運行李長、寬、高合計超過 158 公分時，每件國內線收 2,500 盧比、國際線收 4,000 盧比。",
+   "fee": "國內線 INR 2,500／件；國際線 INR 4,000／件",
+   "source": "https://www.akasaair.com/add-ons/excess-baggage",
+   "quote": "Oversize Baggage (Dimensions exceed 158 cms) INR 2,500 per piece INR 4,000 per piece"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材處理費",
+   "text": "自行車、高爾夫球具、衝浪板、滑雪與潛水裝備等每件收處理費，重量計入託運額度，超重另計。國內線預付 2,000 盧比、機場付 2,500 盧比；國際線均為 4,000 盧比。須在 48 小時前通知航空公司。",
+   "fee": "國內線 INR 2,000（預付）／2,500（機場）；國際線 INR 4,000",
+   "source": "https://www.akasaair.com/add-ons/excess-baggage",
+   "quote": "A handling fee is levied per sports equipment. The weight of such sports equipment will count towards ... permissible baggage allowance"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池只能手提，每顆不超過 100 Wh，最多 2 顆，端子須做絕緣保護。機上不可使用行動電源或替它充電，也不可放在座位上方置物櫃。",
+   "source": "https://www.akasaair.com/quick-links/conditions-of-carriage",
+   "quote": "The customers are not allowed to use or charge power banks during the flight. Power banks and spare batteries shall not be placed in the overhead bins"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "禁帶的行動電源型號",
+   "text": "MOBIKINS MK-PB-04 行動電源禁止上機，手提、託運或帶在身上都不行。",
+   "source": "https://www.akasaair.com/quick-links/conditions-of-carriage",
+   "quote": "MOBIKINS MK-PB-04 power bank is not permitted on any Akasa flight in any manner whatsoever."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "電動輪椅電池",
+   "text": "電動輪椅須在 48 小時前通知並於櫃檯託運，不收溢漏式電池。拆下的鋰電池不可超過 300 Wh，並須帶進客艙；備用電池可帶 1 顆 300 Wh 以內，或 2 顆各 160 Wh 以內。",
+   "source": "https://www.akasaair.com/quick-links/conditions-of-carriage",
+   "quote": "The removed battery(ies) must not exceed 300 Wh."
+  },
+  {
+   "category": "student",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "title": "國內線學生票",
+   "text": "12 至 28 歲、就讀印度學校的學生購買學生優惠票（限 Saver），並在櫃檯出示學生證正本，國內線可多託運 10 公斤，即 1 件 25 公斤。",
+   "pieces": 1,
+   "kg": 25,
+   "source": "https://www.akasaair.com/quick-links/baggage",
+   "quote": "Eligible guests who have purchased student fare can carry one piece / bag up to 25 kg on domestic flights only"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購座位的加額",
+   "text": "加購相鄰座位（Extra Seat）可多得 10 公斤託運額度，但加購的座位不能用來放行李或樂器。",
+   "kg": 10,
+   "source": "https://www.akasaair.com/add-ons/extra-seat",
+   "quote": "you will get an additional baggage allowance of 10 kgs with the Extra Seat"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "與其他航空公司轉機",
+   "text": "Akasa Air 不會把行李直掛到其他航空公司，轉機時須自行領取再託運。若國內線與國際線相隔 48 小時內，可預購國際轉機行李方案，8 公斤 5,000 盧比起，機場不販售。",
+   "fee": "8 公斤 INR 5,000；30 公斤 INR 18,000",
+   "source": "https://www.akasaair.com/add-ons/excess-baggage",
+   "quote": "Applicable only for guests connecting to/from Akasa Air with other airlines. Domestic flights must be within 48 hours of the international flight."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "酒類與聖水",
+   "text": "酒精濃度高於 24%、不超過 70% 的酒，每人最多可託運 5 公升，並須為零售包裝；24% 以下不受 5 公升限制。聖水（含滲滲泉水）最多可託運 5 公升，須密封防漏，重量計入託運額度。",
+   "source": "https://www.akasaair.com/quick-links/baggage",
+   "quote": "Guests may carry up to 5 Litres of alcoholic beverages as part of their checked-in baggage"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "寵物可付費帶進客艙，連籠合計不超過 10 公斤，運輸籠不超過 48×32×25 公分。須在 24 小時前通知，且只收直飛航班；寵物不計入免費行李額度，導盲犬與服務犬免費。",
+   "kg": 10,
+   "source": "https://www.akasaair.com/quick-links/conditions-of-carriage",
+   "quote": "The weight of the Pet including the Container should not exceed 10 (ten) kgs."
+  }
+ ],
+ "gaps": [
+  "No Bag 票種只出現在官網「沙烏地阿拉伯飛印度」的改票與退票費率表，沒有額度說明，依名稱列為 0 件；其他航線是否販售查不到。",
+  "第三方網站 HappyFares 稱 Flexi 國內線可託運 20 公斤，官網行李頁只寫每人 15 公斤、不分票種，採官網。",
+  "官網行李頁寫「國際線（普吉島除外）」為 30 公斤，同頁又把河內與普吉島並列 20 公斤，採明列的 20 公斤。",
+  "預購截止時間不一致：超重行李頁寫起飛前 2 小時，運送條款寫 1 小時。",
+  "行李直掛：運送條款寫不與其他航空公司直掛，但官網有美加共掛航班額度，共掛航班能否直掛查不到。",
+  "樂器規則查不到現行官方條文；Akasa Elevate 會員等級權益頁無法開啟，未收錄會員加額。",
+  "運送條款 11.2 寫可向客服另購座位放置超尺寸手提物品，Extra Seat 頁卻寫加購座位不可放行李或樂器，兩者不一致。",
+  "美加共掛航班的額度段落標題寫 US / Canada，內文只提 US markets；加拿大沿用標題列入。"
+ ]
+}

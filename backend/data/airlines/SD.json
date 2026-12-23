@@ -1,0 +1,106 @@
+{
+ "iata": "SD",
+ "name": "蘇丹航空",
+ "nameEn": "Sudan Airways",
+ "country": "SD",
+ "website": "https://www.sudanair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.sudanair.com/manage-trip.php",
+  "https://www.sudanair.com/",
+  "https://www.sudanair.com/policy.php",
+  "https://www.sudanair.com/services.php",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=SD"
+ ],
+ "notes": "官網只說旅客可帶一件手提行李，託運行李依機票所載額度，沒有公布託運件數、公斤數與尺寸，也沒有區分艙等、票種或航線。因此只收錄手提件數，託運請看機票。",
+ "checked": [],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "notes": "官網未公布手提重量與尺寸，也沒有區分艙等。",
+   "source": "https://www.sudanair.com/manage-trip.php",
+   "quote": "Passengers are allowed one carry-on bag and checked luggage according to the ticket allowance."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "notes": "官網未公布手提重量與尺寸，也沒有區分艙等。",
+   "source": "https://www.sudanair.com/manage-trip.php",
+   "quote": "Passengers are allowed one carry-on bag and checked luggage according to the ticket allowance."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "notes": "官網未公布手提重量與尺寸，也沒有區分艙等。",
+   "source": "https://www.sudanair.com/manage-trip.php",
+   "quote": "Passengers are allowed one carry-on bag and checked luggage according to the ticket allowance."
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運額度以機票為準",
+   "text": "官網只說可帶一件手提行李，託運行李依機票所載額度，沒有公布件數或公斤數。出發前請先看機票上的行李欄位。",
+   "source": "https://www.sudanair.com/manage-trip.php",
+   "quote": "Passengers are allowed one carry-on bag and checked luggage according to the ticket allowance."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "禁止攜帶的物品",
+   "text": "行李內不可放易燃物、爆裂物與未獲准的液體。",
+   "source": "https://www.sudanair.com/manage-trip.php",
+   "quote": "Flammable, explosive items or restricted liquids are not allowed in luggage."
+  }
+ ],
+ "gaps": [
+  "官網沒有公布託運的件數與重量，也沒有手提的重量與尺寸。阿拉伯文版寫「حقيبة شحن」（託運行李），英文版寫 checked luggage according to the ticket allowance，都不足以認定為 1 件，因此 checked 留空。",
+  "官網沒有列出販售的艙等，只在消息中提到頭等艙機票。手提規定適用所有旅客，因此經濟、商務、頭等都收錄同一條。",
+  "訂票平台 Alternative Airlines 寫託運 1 件 20 公斤、手提 55×35×25 公分，但頁面沒有標日期，且官網查無佐證，未收錄。",
+  "訂位系統（ttinteractive.com）在同系統的其他航空查價時出現驗證碼，因此未嘗試核對票種額度。",
+  "官網沒有嬰兒、超重、超大、超件費、運動器材、樂器、行動電源的規定。"
+ ]
+}

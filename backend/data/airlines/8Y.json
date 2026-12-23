@@ -1,0 +1,310 @@
+{
+ "iata": "8Y",
+ "name": "錫利群島 Skybus",
+ "nameEn": "Isles of Scilly Skybus",
+ "country": "GB",
+ "website": "https://www.islesofscilly-travel.co.uk/",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.islesofscilly-travel.co.uk/flights/travel-information/luggage/",
+  "https://www.islesofscilly-travel.co.uk/flights/travel-information/restricted-items/",
+  "https://www.islesofscilly-travel.co.uk/flights/travel-information/children-and-infants/",
+  "https://www.islesofscilly-travel.co.uk/flights/travel-information/pets/",
+  "https://www.islesofscilly-travel.co.uk/wp-content/uploads/2026/03/skybus-conditions-of-carriage-2025-220125.pdf",
+  "https://www.islesofscilly-travel.co.uk/flights/the-routes/",
+  "https://www.islesofscilly-travel.co.uk/day-trips/skybus/",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=8Y",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=5Y",
+  "https://www.islesofscilly-travel.co.uk/flights/travel-information/accessibility-services/"
+ ],
+ "notes": "IATA 代碼是 8Y（IATA 代碼查詢），5Y 屬於美國 Atlas Air。Skybus 以 Twin Otter 小型機飛英國國內線：蘭茲角—聖瑪麗全年營運，艾克希特—聖瑪麗為 3–10 月，紐基—聖瑪麗自 2027 年 3 月起。單一經濟艙。一日遊票（Day Trip）只在蘭茲角出發販售，不含託運行李。代 Aurigny 飛的海峽群島航班請看 Aurigny 的規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Flexi"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Flexi",
+    "Day Trip"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Flexi"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 15,
+   "maxCm": [
+    75,
+    50,
+    30
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/luggage/",
+   "quote": "Our checked luggage allowance is two pieces per person, it must not exceed: 15 kg (combined) 75 x 50 x 30 cm",
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "GB"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Flexi"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 15,
+   "maxCm": [
+    75,
+    50,
+    30
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/luggage/",
+   "quote": "Our checked luggage allowance is two pieces per person, it must not exceed: 15 kg (combined) 75 x 50 x 30 cm",
+   "from": [
+    "LEQ"
+   ],
+   "to": [
+    "ISC"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Day Trip"
+   ],
+   "from": [
+    "LEQ"
+   ],
+   "to": [
+    "ISC"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/luggage/",
+   "quote": "Day trip tickets do not include a hold luggage allowance."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "GB"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 3,
+   "maxCm": [
+    30,
+    15,
+    15
+   ],
+   "notes": "另可帶外套、小型相機、望遠鏡與讀物。",
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/luggage/",
+   "quote": "You’re welcome to bring on board one bag, it must not exceed: 30 x 15 x 15 cm 3 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "title": "超重行李費",
+   "text": "超過免費額度的託運行李每公斤收 6 英鎊，有空位才收，行李可能另行運送。行李單獨運送時，超重費要再加增值稅。請先致電 Skybus 營運部門確認空位。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/luggage/",
+   "quote": "Excess baggage will be charged at £6.00 per kilo departing from all airports and carried on a space available basis only.",
+   "fee": "每公斤 £6.00"
+  },
+  {
+   "category": "overweight",
+   "title": "同行旅客可合併額度，單件上限 20 公斤",
+   "text": "同行旅客可以共用託運額度，兩人合計 30 公斤，但合併後任何一件都不能超過 20 公斤。嬰兒不計入額度。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/luggage/",
+   "quote": "When sharing luggage, please ensure that no single bag exceeds 20 kg.",
+   "kg": 20
+  },
+  {
+   "category": "infant",
+   "title": "嬰兒託運額度",
+   "text": "0–1 歲嬰兒票不含託運額度，可免費託運一件嬰兒推車或旅行用嬰兒床。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/luggage/",
+   "quote": "Infant tickets (0 – 1 years) do not come with a hold luggage allowance, but we are happy to carry a pushchair or travel cot for them, free of charge."
+  },
+  {
+   "category": "child",
+   "title": "兒童額度與安全座椅",
+   "text": "2–11 歲兒童票的託運額度與成人相同，為 15 公斤。安全座椅和增高墊不能在機上使用，可以託運，但要算進託運額度。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/children-and-infants/",
+   "quote": "we’re happy to take it in the hold as part of your luggage allowance",
+   "kg": 15
+  },
+  {
+   "category": "sports",
+   "title": "運動器材與超大行李須事先洽詢",
+   "text": "運動器材和超過 75 × 50 × 30 公分的行李，須先向旅客服務部門確認是否有空位。官網沒有公布收費。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/luggage/",
+   "quote": "Oversized items and sports equipment Please contact our Passenger Relations Team in advance to check if space is available."
+  },
+  {
+   "category": "battery",
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，每個不得超過 100 Wh，只能放手提行李。機上不能替行動電源充電，也不能用它替其他裝置充電。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/restricted-items/",
+   "quote": "You can bring up to two power banks per person, in hand baggage only."
+  },
+  {
+   "category": "battery",
+   "title": "備用鋰電池與電子裝置",
+   "text": "備用鋰電池只能隨身攜帶：100 Wh 以下每人最多 18 個；超過 100 Wh、未滿 160 Wh 最多 2 個，且不能同時帶行動電源。裝置內建電池為 101–160 Wh 時，報到時要告知並取得同意。超過 160 Wh 不收，電動輔具例外。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/restricted-items/",
+   "quote": "Spare batteries from 0 to 100 Wh: You can bring up to 18 per person."
+  },
+  {
+   "category": "mobility",
+   "title": "電動輔具的鋰電池",
+   "text": "電動行動輔具的鋰電池最高 300 Wh。除非輔具輕巧、未滿 20 公斤且電池有妥善保護，否則電池要拆下隨身攜帶。需要協助請在 48 小時前申請。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/restricted-items/",
+   "quote": "Electric mobility aids may have lithium batteries rated up to 300 Wh under a disability exemption."
+  },
+  {
+   "category": "mobility",
+   "title": "醫療用氧氣瓶",
+   "text": "經 Skybus 同意可帶醫療用氧氣瓶，最重 5 公斤。飛行中要用的可以帶上機，但須用帶子固定在身上，其餘放託運。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/restricted-items/",
+   "quote": "Yes, with authorisation from Skybus. The maximum weight is 5 kg.",
+   "kg": 5
+  },
+  {
+   "category": "pet",
+   "title": "狗可搭蘭茲角與紐基航線",
+   "text": "狗只能搭蘭茲角和紐基航線，須放入航空公司的運輸籠（75 × 56 × 70 公分），可容納一隻大型犬或兩隻小型犬，合計不超過 45.3 公斤。寵物另收費，不算進行李額度。其他寵物請先洽詢。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/pets/",
+   "quote": "Dogs are very welcome to travel aboard our Twin Otter aircraft on our Land’s End and Newquay routes only."
+  },
+  {
+   "category": "restricted",
+   "title": "酒類、彈藥與燃氣用品",
+   "text": "酒精濃度 24–70% 的酒只能託運，每瓶不超過 5 公升。獵槍彈藥須事先經 Skybus 同意，只能託運，每人最多 5 公斤。露營爐與露營瓦斯不收。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/restricted-items/",
+   "quote": "Must be securely packaged and is limited to 5 kg per passenger. It must be carried as checked baggage and approved by Skybus in advance."
+  },
+  {
+   "category": "mobility",
+   "title": "輔助犬免費",
+   "text": "導盲犬等輔助犬可免費進客艙，坐在旅客腳邊的地板，不占行李額度。訂位時就要告知航空公司。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/wp-content/uploads/2026/03/skybus-conditions-of-carriage-2025-220125.pdf",
+   "quote": "Guide Dogs and Assistance Dogs together with containers and food will be carried free of charge (in addition to the normal free Baggage allowance)"
+  },
+  {
+   "category": "aircraft",
+   "title": "Twin Otter 沒有輪椅登機設備",
+   "text": "Twin Otter 小型機不能推輪椅登機，也無法把旅客抬上飛機，旅客必須能自行走階梯。需要其他協助請在 48 小時前申請。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.islesofscilly-travel.co.uk/flights/travel-information/accessibility-services/",
+   "quote": "We’re afraid there is no wheelchair access and it is not possible to lift passengers onto the aircraft."
+  }
+ ],
+ "gaps": [
+  "官網查不到樂器規則。",
+  "超大行李與運動器材只寫須事先洽詢，沒有公布尺寸上限或費用。",
+  "寵物運費未在公開頁面列出。",
+  "Standard 取自運送條款中的「standard Tariff」，與 Flexi 相對，訂票流程實際顯示的票種名稱未能確認。官網行李頁只把一日遊票列為例外，其他票種額度相同。",
+  "運送條款第 9.1 條只寫 15 公斤與尺寸上限，沒有寫件數；2 件的規定取自官網行李頁。"
+ ]
+}

@@ -1,0 +1,437 @@
+{
+  "iata": "IZ",
+  "name": "阿基亞以色列航空",
+  "nameEn": "Arkia Israeli Airlines",
+  "country": "IL",
+  "website": "https://www.arkia.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://baggagepolicies.com/arkia-baggage-policy/",
+    "https://www.alternativeairlines.com/arkia-israeli-airlines",
+    "https://www.ynetnews.com/travel/article/hkem9mzngg",
+    "https://www.ynetnews.com/travel/article/bks6wcksyg",
+    "https://www.ynetnews.com/travel/article/rjsfrg6emx",
+    "https://www.ynetnews.com/travel/article/hj0ge00tdge",
+    "https://en.wikipedia.org/wiki/Arkia"
+  ],
+  "notes": "第三方資料：官網 arkia.com 封鎖自動讀取，額度與費用取自第三方行李整理網站，並以 ynet 2026 年 10 月報導的票價內容核對，未能與官網原文比對，出票前請向航空公司確認。歐洲與地中海航線的基本票價只含個人物品；美國、泰國、越南、菲律賓與塞席爾航線的最低票價已含手提與託運。紐約與馬尼拉航線有商務艙，額度查不到，未列。部分長程航班由外籍航空代飛。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "SC"
+      ],
+      "pieces": 0,
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "On most international flights, only a free under-seat personal item (20x30x40 cm) is included checked bags and cabin trolleys cost extra."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "US",
+        "TH",
+        "VN",
+        "PH"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "The ticket price includes one free 23 kg checked bag, one free 8 kg cabin trolley (25x45x56 cm), and a free under-seat personal item."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IL"
+      ],
+      "to": [
+        "SC"
+      ],
+      "pieces": 1,
+      "notes": "第三方資料。報導只說最低票價含託運行李，沒有寫件數與重量；1 件是最低保證。",
+      "source": "https://www.ynetnews.com/travel/article/hkem9mzngg",
+      "quote": "round-trip flights to Mahé in the Seychelles between July 7 and July 14 start at $798 per passenger, including a carry-on suitcase and checked baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard"
+      ],
+      "from": [
+        "IL"
+      ],
+      "to": [
+        "IL"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "Arkia domestic flights in Israel include a free under-seat handbag (40x30x20 cm) but no checked baggage on standard fares."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Full fare"
+      ],
+      "from": [
+        "IL"
+      ],
+      "to": [
+        "IL"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 158,
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "*Full-fare domestic tickets include a 20 kg suitcase and 8 kg trolley."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "SC"
+      ],
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "On most international flights, only a free under-seat personal item (20x30x40 cm) is included checked bags and cabin trolleys cost extra."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "US",
+        "TH",
+        "VN",
+        "PH"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        56,
+        45,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "The ticket price includes one free 23 kg checked bag, one free 8 kg cabin trolley (25x45x56 cm), and a free under-seat personal item."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IL"
+      ],
+      "to": [
+        "SC"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        56,
+        45,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "notes": "第三方資料。含 1 件手提出自 ynet 報導，重量與尺寸採該公司各航線共用的手提上限。",
+      "source": "https://www.ynetnews.com/travel/article/hkem9mzngg",
+      "quote": "round-trip flights to Mahé in the Seychelles between July 7 and July 14 start at $798 per passenger, including a carry-on suitcase and checked baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard"
+      ],
+      "from": [
+        "IL"
+      ],
+      "to": [
+        "IL"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "Arkia domestic flights in Israel include a free under-seat handbag (40x30x20 cm) but no checked baggage on standard fares."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Full fare"
+      ],
+      "from": [
+        "IL"
+      ],
+      "to": [
+        "IL"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        56,
+        45,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "*Full-fare domestic tickets include a 20 kg suitcase and 8 kg trolley."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線加購手提與託運行李",
+      "text": "不含行李的國際線票價可加購 8 公斤手提行李或 20 公斤託運行李。事先在官網或客服購買較便宜，機場櫃檯較貴。以上為每人每航段價格，第三方資料。",
+      "fee": "手提：預購 USD 25、機場 USD 30（歐盟機場 EUR 25）；第 1 件託運：預購 USD 50、機場 USD 90（歐盟機場 EUR 85）；第 2 件 USD 70／100；第 3 件 USD 90／120",
+      "scope": "international",
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "A cabin trolley (8 kg) costs $25 in advance, and a 20 kg checked suitcase costs $50 in advance.",
+      "except": [
+        "US",
+        "TH",
+        "VN",
+        "PH",
+        "SC"
+      ]
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "US",
+        "TH",
+        "VN",
+        "PH"
+      ],
+      "title": "美國與遠東航線超件費",
+      "text": "美國與遠東航線票價已含 1 件 23 公斤託運行李，再加購 23 公斤行李須另外付費。以上為每人每航段價格，第三方資料。",
+      "fee": "第 2 件：預購 USD 110、機場 USD 140；第 3 件：預購 USD 170、機場 USD 200",
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "Additional 23 kg bags cost $110 in advance or $140 at the airport."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "IL"
+      ],
+      "to": [
+        "IL"
+      ],
+      "title": "以色列國內線加購行李",
+      "text": "國內線標準票價可加購手提或託運行李，票價為全額票時已包含兩者。以上為每人每航段價格，第三方資料。",
+      "fee": "8 公斤手提：預購 ILS 10、機場 ILS 15；20 公斤託運：預購 ILS 20、機場 ILS 30",
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "A trolley costs 10 NIS in advance, and a 20 kg suitcase costs 20 NIS in advance.",
+      "scope": "domestic"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "託運行李超過額度時按公斤計費，單件最重 32 公斤，超過就不收。手提行李超過 12 公斤一律改為託運，除超重費外再加收 30 美元。第三方資料。",
+      "kg": 32,
+      "fee": "每公斤 USD 10；歐盟機場每公斤 EUR 10",
+      "scope": "international",
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "Excess weight costs $10 per kilogram, or €10 per kilogram at EU airports."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸上限",
+      "text": "每件託運行李的長、寬、高總和不得超過 158 公分。第三方資料。",
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "Every checked bag has a size cap: the total circumference (length + width + depth) must not exceed 158 cm."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與媽媽包免費",
+      "text": "嬰兒車、嬰兒提籃與兒童增高座墊免費運送，汽車安全座椅不在免費之列；另可帶 1 個能放進座位下方的媽媽包。第三方資料。",
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "Strollers and infant carriers; Child booster seats (not car seats); One baby bag that fits under the seat"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與醫療輔具免費",
+      "text": "行動不便旅客的輪椅與醫療輔助設備免費運送。第三方資料。",
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "Strollers, wheelchairs, and medical aids for infants and passengers with disabilities are always free."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材單程費用",
+      "text": "國際線的潛水裝備（不含氣瓶）、滑雪或單板裝備、高爾夫球具與自行車按件收費；自行車須放掉胎壓、拆下前輪並包裝。衝浪板、風浪板與風箏衝浪裝備最長 300 公分。第三方資料。",
+      "fee": "潛水、滑雪、高爾夫、自行車每件每航段 USD 50；衝浪類 USD 100，美國與遠東 USD 150",
+      "scope": "international",
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "Surfboards/windsurfers/kite gear (up to 300 cm): $100 (most destinations), $150 (USA/Far East)"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "5 公斤以內的樂器簽署免責書後可免費放在貨艙運送。較重的樂器或要帶進客艙時，請先向航空公司確認。第三方資料。",
+      "kg": 5,
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "Musical instruments up to 5 kg fly free in the hold after a liability waiver."
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "SC"
+      ],
+      "title": "塞席爾航線含手提與託運",
+      "text": "2026 年 10 月報導的塞席爾馬埃島來回最低票價，已包含手提行李與託運行李，託運件數與重量未說明，出票前請看票面標示。第三方資料。",
+      "source": "https://www.ynetnews.com/travel/article/hkem9mzngg",
+      "quote": "round-trip flights to Mahé in the Seychelles between July 7 and July 14 start at $798 per passenger, including a carry-on suitcase and checked baggage."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購期限",
+      "text": "加購或更改行李最晚須在起飛前 48 小時辦理；之後只能在線上報到或機場櫃檯購買。經客服中心辦理要另付服務費，官網自行辦理免收。透過旅行社訂位者，只能在線上報到時或經客服中心加購。第三方資料。",
+      "source": "https://baggagepolicies.com/arkia-baggage-policy/",
+      "quote": "Up to 48 hours before your flight through the Personal Area or call center.",
+      "fee": "客服中心辦理國際線：1 至 2 人 USD 10，3 人以上 USD 20"
+    }
+  ],
+  "gaps": [
+    "官網 arkia.com 與 arkia.co.il 回傳封鎖頁，未取得任何官方原文，全部規則為第三方資料",
+    "商務艙（紐約、馬尼拉等航線）的手提與託運額度查不到",
+    "歐洲與地中海等其他國際線：第三方只說「多數」票價不含行李，另有第三方指部分票種含 23 公斤託運，查不到該票種名稱與完整清單，因此這些航線只列 Basic，不宣稱列全。票種名稱都是依第三方描述取的",
+    "另一第三方（Alternative Airlines）寫手提 7 公斤 55x40x20 公分、國內線非基本票價 23 公斤，與本檔採用的 8 公斤 56x45x25 公分、20 公斤不一致",
+    "「遠東航線」只對應到已知營運的泰國、越南、菲律賓；塞席爾票價含託運但查不到件數與重量",
+    "加購費用的生效日期不明，各來源曾有調漲",
+    "查不到行動電源與鋰電池規定"
+  ],
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Full fare"
+      ]
+    }
+  ]
+}

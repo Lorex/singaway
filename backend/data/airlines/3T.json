@@ -1,0 +1,474 @@
+{
+ "iata": "3T",
+ "name": "塔科航空",
+ "nameEn": "Tarco Aviation",
+ "country": "SD",
+ "website": "https://www.tarcoaviation.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+  "https://www.tarcoaviation.com/TarcoAviation/checked-baggage-guidelines.html",
+  "https://www.tarcoaviation.com/TarcoAviation/carry-on-baggage.html",
+  "https://www.tarcoaviation.com/TarcoAviation/excess-baggage-rates.html",
+  "https://www.tarcoaviation.com/TarcoAviation/information-and-services.html",
+  "https://www.tarcoaviation.com/TarcoAviation/travel-with-pets.html",
+  "https://www.tarcoaviation.com/TarcoAviation/terms-and-conditions.html",
+  "https://www.tarcoaviation.com/TarcoAviation/faq.html",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=3T"
+ ],
+ "notes": "官網行李額度以蘇丹港（PZU）為中心逐航線列出，許多航線去程與回程額度不同，因此分方向收錄。每條航線每個艙等只列一個數字，沒有票種區分；官網同時說明額度會因票種調整，以機票所載為準。商務艙只有蘇丹港往返杜哈列出額度。官網額度表沒有喀土穆航線。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PZU"
+   ],
+   "to": [
+    "ADD",
+    "JED",
+    "RUH"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "Port Sudan ↔ Addis Ababa / Jeddah / Riyadh | Economy | Adult 2 Pieces * 23 Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PZU"
+   ],
+   "to": [
+    "CAI",
+    "DOH"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "Port Sudan ↔ Cairo / Doha | Economy | Adult 1 Piece * 23 Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PZU"
+   ],
+   "to": [
+    "DMM",
+    "DXB",
+    "SHJ",
+    "ASM",
+    "KWI",
+    "JUB"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "From Port Sudan to Dammam / Dubai / Sharjah / Asmara / Kuwait / Juba | Economy | 1 Pieces * 23 Kg",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DMM",
+    "DXB",
+    "SHJ",
+    "ASM",
+    "EBB"
+   ],
+   "to": [
+    "PZU"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "From Dammam / Dubai / Sharjah / Asmara / Entebbe to Port Sudan | Economy | 2 Pieces * 23 Kg",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KWI"
+   ],
+   "to": [
+    "PZU"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "Kuwait Int. Airport → Port Sudan Int. Airport | Economy | 2 Piece / 20 Kg",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PZU"
+   ],
+   "to": [
+    "EBB"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "Port Sudan Int. Airport → Entebbe Int. Airport | Economy | 1 Pieces * 30Kg",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PZU"
+   ],
+   "to": [
+    "MCT"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "Port Sudan Int. Airport → Muscat Int. Airport | Economy | 2 Piece * 23 Kg",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MCT"
+   ],
+   "to": [
+    "PZU"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "Muscat Int. Airport → Port Sudan Int. Airport | Economy | 1 Pieces * 23 Kg",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PZU"
+   ],
+   "to": [
+    "KSL",
+    "DOG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "Port Sudan ↔ Kassala / Dongola | Economy | 1 Pieces * 23 Kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PZU"
+   ],
+   "to": [
+    "DOH"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "Port Sudan ↔ Doha - Hamad | Business | 2 Pieces * 23 Kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "另可帶 1 件個人物品（手提包或筆電包）出自運送條款，未列尺寸。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/carry-on-baggage.html",
+   "quote": "Economy | 1 Piece | 7 kg - Maximum Dimension Not Exceed (56X45X25 cm)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "另可帶 1 件個人物品（手提包或筆電包）出自運送條款，未列尺寸。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/carry-on-baggage.html",
+   "quote": "Business | 1 Piece | 7 kg - Maximum Dimension Not Exceed (56X45X25 cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒沒有託運額度",
+   "text": "官網額度表各航線的嬰兒託運額度都是 0，也不接受以嬰兒票加購超額行李。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "Port Sudan → Addis Ababa | Economy | Infant 0",
+   "pieces": 0
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童託運額度",
+   "text": "兒童的免費託運額度與成人相同，可加購超額行李。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/baggage-allowance.html",
+   "quote": "Port Sudan → Addis Ababa | Economy | Adult 2 Pieces * 23 Kg | Child 2 Pieces * 23 Kg"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件託運重量上限",
+   "text": "每件託運行李不可超過 32 公斤，更重的必須改走貨運。機票所載額度較低時，超出部分依超額行李收費。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/checked-baggage-guidelines.html",
+   "quote": "larger than 32 kg require separate shipping as cargo",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "每件託運行李的長寬高合計以 158 公分為限；超過 158 公分、未滿 204 公分算超大行李並收費，超過 204 公分必須改走貨運。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/checked-baggage-guidelines.html",
+   "quote": "exceeding 158 cm (62 inches) but less than 204 cm (80 inches) is considered oversized",
+   "maxLinearCm": 204
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "PZU"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "蘇丹港出發的超額行李費",
+   "text": "超額行李按公斤計費，機場價為杜哈每公斤 8 美元，開羅與利雅德 7 美元，吉達、達曼、阿斯馬拉、阿迪斯阿貝巴與科威特 6 美元，恩德培 10 美元，卡薩拉與棟古拉 3 美元。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/excess-baggage-rates.html",
+   "quote": "Port Sudan → Doha | Rate From Airport 8 | USD",
+   "fee": "每公斤 USD 3–10，依航線",
+   "oneWay": true
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "PZU"
+   ],
+   "title": "飛往蘇丹港的超額行李費",
+   "text": "機場每公斤收費：利雅德 30、達曼 40 沙烏地里亞爾；杜拜 35、沙迦 40 迪拉姆；開羅 180 埃及鎊；恩德培、阿斯馬拉、阿迪斯阿貝巴 5 美元。先到營業處買較便宜，利雅德 17 里亞爾、開羅 150 埃及鎊。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/excess-baggage-rates.html",
+   "quote": "Riyadh → Port Sudan | Rate From Office 17 | Rate From Airport 30 | SAR",
+   "fee": "每公斤 SAR 30–40／AED 35–40／EGP 180／USD 5",
+   "oneWay": true
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材計入機票所載的免費託運額度，超出的部分依超額行李費率收費。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/information-and-services.html",
+   "quote": "Any sporting equipment will be accepted as checked baggage as part of the checked baggage allowance"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器占位",
+   "text": "樂器要帶進客艙必須另購座位，最重 75 公斤、最長 120 公分。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/information-and-services.html",
+   "quote": "The maximum weight allowed is 75 kg and the maximum length is 120 cm, but you need to purchase of a ticket for the seat they occupy.",
+   "kg": 75
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自備輪椅免費",
+   "text": "旅客自用的輪椅免費載運，不計入行李額度。需要協助的旅客應在訂位時或起飛前至少 48 小時告知。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/information-and-services.html",
+   "quote": "Passengers' own wheelchairs are carried at no charge and do not count towards the baggage allowance."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貓狗付費進客艙",
+   "text": "貓狗可付費帶進客艙，須滿 16 週，至少 7 天前申請。放在座位下的提籠上限為 40×40×22 公分。重量上限官網兩頁不同，一頁寫 7 公斤，另一頁寫連籠 8 公斤；其他動物走貨運。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/travel-with-pets.html",
+   "quote": "Your cat or dog must be at least 16 weeks old and weigh no more than 8kg including their carrier."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不可託運的物品",
+   "text": "現金、珠寶、電子產品等貴重物品不要放進託運行李，航空公司對這些物品的損失不負責。刀具與尖銳物品只能託運，不能帶進客艙。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/terms-and-conditions.html",
+   "quote": "Passengers shall not include valuable items (e.g., money, jewelry, electronics) in their checked baggage."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "服務性動物可進客艙",
+   "text": "協助身心障礙旅客的服務性動物可帶進客艙，須事先告知航空公司並備妥證明文件。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/terms-and-conditions.html",
+   "quote": "Service animals are permitted in the cabin to assist passengers with disabilities."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "禁運的危險物品",
+   "text": "壓縮氣體（丁烷、氧氣、液態氮、潛水氣瓶等）、爆裂物、彈藥、手槍、煙火，以及殺蟲劑、除草劑等有毒或具感染性的物質都不可放進行李。",
+   "source": "https://www.tarcoaviation.com/TarcoAviation/checked-baggage-guidelines.html",
+   "quote": "Compressed gases ... Explosives, munitions, fireworks and flares, ammunition ... Poisons and infectious substances"
+  }
+ ],
+ "gaps": [
+  "官網額度表沒有喀土穆（KRT）航線，也沒有朱巴飛蘇丹港的回程額度，因此未填。",
+  "商務艙只有蘇丹港往返杜哈列出額度，其他航線是否販售商務艙與其額度不明。",
+  "官網常見問題說託運額度依航線與票種而定，額度表卻沒有列票種。訂位系統有驗證碼防護，未進一步比對。",
+  "寵物重量上限矛盾：特殊行李頁寫 7 公斤，寵物頁寫連籠 8 公斤。",
+  "超額費率表有多處空白：吉達、杜哈飛蘇丹港沒有金額，蘇丹港飛杜拜空白、飛沙迦填 0；科威特、卡薩拉、棟古拉飛蘇丹港，以及馬斯喀特、朱巴航線沒有列入。",
+  "官網沒有行動電源與鋰電池規定，也沒有嬰兒車規定。",
+  "科威特飛蘇丹港官網寫「2 Piece / 20 Kg」，寫法與其他航線的「*」不同。蘇丹港飛科威特也用同樣寫法標示 1 件 23 公斤，因此判讀為每件 20 公斤，但不能完全排除是總重。"
+ ]
+}

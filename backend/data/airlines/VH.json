@@ -1,0 +1,66 @@
+{
+  "iata": "VH",
+  "name": "委內瑞拉郵政航空",
+  "nameEn": "Aeropostal Alas de Venezuela",
+  "country": "VE",
+  "website": "http://aeropostal.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "http://aeropostal.com/",
+    "http://aeropostal.com/manual-del-viajero/",
+    "https://aeropostal.com.ve/manual-del-viajero/",
+    "https://www.alternativeairlines.com/aeropostal",
+    "https://www.ch-aviation.com/airlines/VH",
+    "https://en.wikipedia.org/wiki/Aeropostal_Alas_de_Venezuela"
+  ],
+  "notes": "第三方資料：官網有公告卡拉卡斯、波拉馬爾、馬拉開波、瓦倫西亞航班，但沒有行李額度。數字取自訂票平台 Alternative Airlines，內文的航點與機隊資料停在 2021 年底至 2022 年初，出發前請向航空公司確認。ch-aviation 將 VH 列為本公司代碼；IATA 代碼查詢目前查不到本公司。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 157,
+      "notes": "第三方資料，內容約為 2022 年初，未能與官網核對。",
+      "source": "https://www.alternativeairlines.com/aeropostal",
+      "quote": "allows you to take 50 lbs (23 kg) of baggage per person and not exceed the overall dimension of 62 inches (157 cm)… one free checked piece of baggage"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "maxLinearCm": 114,
+      "notes": "第三方資料，內容約為 2022 年初，未能與官網核對。只有尺寸，沒有件數與重量。",
+      "source": "https://www.alternativeairlines.com/aeropostal",
+      "quote": "The airline allows you to carry no more than 44 inches (114 cm) carry on baggage."
+    }
+  ],
+  "special": [],
+  "gaps": [
+    "官網「Manual del Viajero」只有邁克蒂亞機場臨時航廈的報到步驟，aeropostal.com.ve 同名頁面是空白，兩站都沒有行李額度。",
+    "代碼有疑義：英文維基百科寫 CW，但 IATA 查詢顯示 CW 屬於 SkyWest Charter；VH 在 IATA 查詢沒有結果，ch-aviation 仍把 VH 列為本公司，因此沿用 VH。",
+    "票種名稱與最低票價是否含託運都查不到，因此沒有填 familySets。",
+    "手提重量、個人物品、嬰兒、超重、超大、超件費、運動器材、樂器、行動電源與寵物規則都查不到。",
+    "第三方頁面未區分國內外，當時仍列有哈瓦那航線；官網目前只見國內線，因此只寫國內線。"
+  ]
+}

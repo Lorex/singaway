@@ -1,0 +1,328 @@
+{
+ "iata": "HD",
+ "name": "AIRDO",
+ "nameEn": "AIRDO",
+ "country": "JP",
+ "website": "https://www.airdo.jp",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+  "https://www.airdo.jp/en/departure/baggage/carry-on-baggage/",
+  "https://www.airdo.jp/departure/baggage/instrument/",
+  "https://www.airdo.jp/news/2026/news-10505.html",
+  "https://www.airdo.jp/news/2026/news-10748.html",
+  "https://www.airdo.jp/departure/baggage/pets/",
+  "https://www.airdo.jp/departure/baggage/carry-on-baggage/",
+  "https://www.airdo.jp/plan/fare/list/",
+  "https://www.airdo.jp/en/plan/fare/list/",
+  "https://www.airdo.jp/news/2026/news-10647.html",
+  "https://www.airdo.jp/corporate/info/conditions-of-carriage/",
+  "https://www.airdo.jp/departure/baggage/caution-restriction/"
+ ],
+ "notes": "全機經濟艙，只飛日本國內線（北海道為主）。額度採日文官網現行版本：每人 2 件、每件 23 公斤。旅行社套裝票價只有 1 件。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "DO Value",
+    "DO Sale",
+    "DOMIN Fares",
+    "Shareholder's Benefit Fare",
+    "Job Hunting Discount Fare",
+    "DO Senior 65",
+    "DO Youth 25"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "フレックス",
+    "DO Value",
+    "DOバリュー",
+    "DO Sale",
+    "DOセール",
+    "DOMIN Fares",
+    "DOMIN Fare",
+    "道民割引運賃",
+    "Shareholder's Benefit Fare",
+    "株主優待割引運賃",
+    "Job Hunting Discount Fare",
+    "就活支援割引運賃",
+    "DO Senior 65",
+    "DOシニア65",
+    "DO Youth 25",
+    "DOユース25"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+   "quote": "1個当たりの重量は23㎏まで 別途超過手荷物料金にて1個あたり45kg、総重量100kgまで可能 サイズ 3辺の和158cm以内 別途超過手荷物料金にて3辺の和292cm以内まで可能 個数 合計2個まで"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "個人包括旅行運賃",
+    "包括旅行割引運賃"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "旅行社套裝行程用的票價，不單獨販售。",
+   "source": "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+   "quote": "※個人包括旅行運賃、包括旅行割引運賃は1個まで"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.airdo.jp/en/departure/baggage/carry-on-baggage/",
+   "quote": "The total sum of their three dimensions cannot exceed 115 cm (cannot exceed 55 cm × 40 cm × 25 cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "嬰兒車與安全座椅",
+   "text": "自用的折疊嬰兒車、攜帶式嬰兒籃與安全座椅免費託運。自己的嬰兒車不能帶上機，機場可借用嬰兒車到登機口。",
+   "scope": "domestic",
+   "source": "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+   "quote": "折たたみ式ベビーカー、携帯用ゆりかご、チャイルドシート、おからだが不自由なお客様が使用する車いすなどは無料でお預かりいたします。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "不占位嬰兒的行李",
+   "text": "未滿 2 歲、不占位的嬰兒沒有自己的託運額度，行李併入同行大人的額度計算。",
+   "scope": "domestic",
+   "source": "https://www.airdo.jp/corporate/info/conditions-of-carriage/",
+   "quote": "座席を使用しない幼児については、前号に規定する無料手荷物許容量の適用は受けず、当該幼児の手荷物は、同伴する旅客の手荷物とみなします。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "輪椅",
+   "text": "自用輪椅免費託運，訂位時要先告知。電動輪椅須提供尺寸、重量與電池種類，並在起飛前 60 分鐘到櫃檯。",
+   "scope": "domestic",
+   "source": "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+   "quote": "電動車いすをご利用のお客様は、ご予約の際にサイズ、重量、バッテリーの種類をお知らせください。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超件費",
+   "text": "超過免費件數時，每件收 5,500 日圓。每人最多託運 20 件。",
+   "scope": "domestic",
+   "fee": "每件 JPY 5,500",
+   "source": "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+   "quote": "許容量以上1個あたり：5,500円"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件超過 23 至 32 公斤收 1,100 日圓，超過 32 至 45 公斤收 5,500 日圓。單件上限 45 公斤，總重上限 100 公斤。",
+   "scope": "domestic",
+   "kg": 45,
+   "fee": "JPY 1,100（32 公斤內）／JPY 5,500（45 公斤內）",
+   "source": "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+   "quote": "別途超過手荷物料金にて1個あたり45kg、総重量100kgまで可能"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分時，每件收 5,500 日圓。超過 292 公分不收。",
+   "scope": "domestic",
+   "maxLinearCm": 292,
+   "fee": "每件 JPY 5,500",
+   "source": "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+   "quote": "3辺の長さの合計が292㎝を超える手荷物はお預かりできません。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "運動器材",
+   "text": "自行車、衝浪板、高爾夫球袋、滑雪板等可託運並計入件數。三邊合計 158 到 292 公分不收超尺寸費，但超重與超件仍要付費。超過 203 公分請先詢問。",
+   "scope": "domestic",
+   "maxLinearCm": 292,
+   "source": "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+   "quote": "158cm超～292cm以下 サイズ超過料金の適用なし"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "樂器",
+   "text": "琴盒三邊合計 115 公分以內可帶上機。託運時 203 公分以內不收超尺寸費，203 到 292 公分要付費並先詢問。更大的樂器可加購座位帶上機，低音提琴除外。",
+   "scope": "domestic",
+   "maxLinearCm": 203,
+   "fee": "加購座位每席 JPY 11,550",
+   "source": "https://www.airdo.jp/departure/baggage/instrument/",
+   "quote": "158cm超～203cm以下 サイズ超過料金の適用なし"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "行動電源（2026 年底前）",
+   "text": "每人最多 2 個，每個 160 Wh 以下，只能隨身攜帶，不可託運。機上不可使用或充電，也不可放上方置物櫃。",
+   "scope": "domestic",
+   "source": "https://www.airdo.jp/news/2026/news-10505.html",
+   "quote": "機内持ち込み可能なモバイルバッテリーは1名当たり2個まで（160Wh以下に限る）"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "行動電源上限降為 100 Wh",
+   "text": "2027 年 1 月 1 日起，可帶上機的行動電源上限從 160 Wh 降為 100 Wh，仍以每人 2 個為限。",
+   "scope": "domestic",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.airdo.jp/news/2026/news-10748.html",
+   "quote": "2027年1月1日ご搭乗分から：ワット時定格量100Wh以下（ひとり2個まで）"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線轉機行李直掛",
+   "text": "轉乘 ANA、Solaseed、STARFLYER、IBEX、ORC、JAL 集團、天草、FDA、天馬等國內線，轉機時間足夠時最多可直掛 3 個航段。寵物與易碎品等要在轉機地領出重掛。",
+   "scope": "domestic",
+   "source": "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+   "quote": "所定の乗り継ぎ時間を満たしている場合、最大3区間までお預かりいたします。"
+  },
+  {
+   "category": "other",
+   "from": [
+    "HND"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "羽田機場託運截止時間",
+   "text": "羽田機場出發的航班，行李最晚要在起飛前 30 分鐘交運。",
+   "scope": "domestic",
+   "oneWay": true,
+   "source": "https://www.airdo.jp/departure/baggage/check-in-baggage/",
+   "quote": "2026年9月1日より、羽田空港での手荷物のお預けは出発時刻の30分前です。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "寵物",
+   "text": "犬、貓、小鳥、倉鼠等小動物可付費託運，每籠每航段 6,600 日圓，自備籠子也要付費。未滿 4 個月的寵物不收，短鼻犬種每年 5 月到 10 月不收。",
+   "scope": "domestic",
+   "fee": "每籠每段 JPY 6,600",
+   "source": "https://www.airdo.jp/departure/baggage/pets/",
+   "quote": "ペット料金 ペットケージ1区間 1個あたり 6,600円（税込）"
+  }
+ ],
+ "gaps": [
+  "英文託運頁仍列舊制超重費（超過 20 公斤起算、每 10 公斤一級），並註明 2026-05-19 起另行公告。採日文頁的現行費率。",
+  "隨身行李尺寸在日文頁是圖片，已核對圖片並引用英文頁文字。",
+  "My AIRDO 會員是否有託運加額，官網手提與託運頁都沒有提到。",
+  "哩程兌換機票（特典航空券）的額度，官網沒有單獨列出。"
+ ]
+}

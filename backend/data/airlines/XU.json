@@ -1,0 +1,122 @@
+{
+  "iata": "XU",
+  "name": "非洲快運航空",
+  "nameEn": "African Express Airways",
+  "country": "KE",
+  "website": "https://www.africanexpress.net",
+  "status": "unknown",
+  "sources": [
+    "https://www.africanexpress.net/terms-conditions/",
+    "https://www.africanexpress.net/",
+    "https://www.africanexpress.net/conditions-of-carriage/",
+    "https://www.africanexpress.net/about-us/",
+    "https://www.africanexpress.co.ke/",
+    "https://en.wikipedia.org/wiki/African_Express_Airways"
+  ],
+  "notes": "行李額度取自官網 africanexpress.net 的 Terms & Conditions，頁面沒有標示生效日，也沒有區分航線。託運為每人總重，經濟艙 30 公斤、商務艙 40 公斤，手提 7 公斤。目前是否仍有定期載客航班無法確認：官網寫每日從奈洛比出發，但內容未註明日期；維基百科（第三方資料）列出的航點是 2024 年 7 月的資料，2026 年 7 月機隊剩一架 DC-9。出發前請向航空公司確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "source": "https://www.africanexpress.net/terms-conditions/",
+      "quote": "Baggage Allowance is 30 KGS PER PERSON for economy class and 40KGS for business class and 7 KGS hand luggage."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "source": "https://www.africanexpress.net/terms-conditions/",
+      "quote": "Baggage Allowance is 30 KGS PER PERSON for economy class and 40KGS for business class and 7 KGS hand luggage."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 7,
+      "source": "https://www.africanexpress.net/terms-conditions/",
+      "quote": "Baggage Allowance is 30 KGS PER PERSON for economy class and 40KGS for business class and 7 KGS hand luggage."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 7,
+      "source": "https://www.africanexpress.net/terms-conditions/",
+      "quote": "Baggage Allowance is 30 KGS PER PERSON for economy class and 40KGS for business class and 7 KGS hand luggage."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "託運行李超過免費額度時，超出的部分每公斤收 1.5 美元。",
+      "fee": "每公斤 USD 1.5",
+      "source": "https://www.africanexpress.net/terms-conditions/",
+      "quote": "Any Excess luggage will be charged at the rate of $1.5 per kg."
+    }
+  ],
+  "gaps": [
+    "是否仍有定期載客航班無法確認，status 因此填 unknown。africanexpress.co.ke 的主機帳號遭停用，flyafricanexpress.com 無法解析，只有 africanexpress.net 可以開啟，頁尾標示 2025 年。",
+    "官網只寫總重，沒有件數、單件重量與尺寸上限，手提也沒有尺寸與個人物品規定。",
+    "官網 Conditions of Carriage 頁只有公司簡介，沒有運送條款；查不到嬰兒、超大、運動器材、樂器、行動電源與寵物規定。",
+    "搜尋額度已用完，無法查證最新營運狀況。"
+  ],
+  "checkedOn": "2026-12-23"
+}

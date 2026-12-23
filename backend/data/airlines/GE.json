@@ -1,0 +1,319 @@
+{
+ "iata": "GE",
+ "name": "LIFT Airline",
+ "nameEn": "LIFT",
+ "country": "ZA",
+ "website": "https://www.lift.co.za",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.lift.co.za/travel-info/baggage-policy",
+  "https://support.lift.co.za/support/solutions/articles/66000435728-lift-fares",
+  "https://support.lift.co.za/support/solutions/articles/66000435801-how-do-i-purchase-checked-in-baggage-",
+  "https://support.lift.co.za/support/solutions/articles/66000532802-cabin-baggage-allowances-personal-items-and-oversized-bags",
+  "https://support.lift.co.za/support/solutions/articles/66000532673-sporting-musical-equipment",
+  "https://support.lift.co.za/support/solutions/articles/66000532674-sports-equipment-what-s-allowed-how-to-pack",
+  "https://support.lift.co.za/support/solutions/articles/66000532675-musical-instruments-cabin-or-checked-packing-special-cases",
+  "https://support.lift.co.za/support/solutions/articles/66000511331-wheelchair-requests",
+  "https://www.lift.co.za/LIFT-Extras/travelling-with-small-dogs",
+  "https://support.lift.co.za/support/solutions/articles/66000435949-what-are-the-rules-for-transporting-firearms-",
+  "https://support.lift.co.za/support/solutions/articles/66000509886-flight-extras",
+  "https://www.lift.co.za/About/lift-schedule"
+ ],
+ "notes": "由 Global Aviation Operations 營運，只飛約翰尼斯堡、開普敦、德班之間的南非國內線。官網航班時刻表的班號為 GE101、GE111 等，確認代碼是 GE。官網把 Premium 稱為獨立艙等，附貴賓室與加大座位空間，這裡歸為商務艙。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy No-Bag",
+    "Economy Bag"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy No-Bag",
+    "Economy - No Bag"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://support.lift.co.za/support/solutions/articles/66000435728-lift-fares",
+   "quote": "Economy - No Bag / Checked Baggage: Not included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Bag",
+    "Economy - Bag"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://support.lift.co.za/support/solutions/articles/66000435728-lift-fares",
+   "quote": "Economy - Bag / 1 x checked bag up to 23 kg (max 90 x 75 x 43cm)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://support.lift.co.za/support/solutions/articles/66000435728-lift-fares",
+   "quote": "Premium / 2 x checked bags up to 23 kg 1 x sporting equipment up to 23 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    20,
+    15
+   ],
+   "source": "https://support.lift.co.za/support/solutions/articles/66000532802-cabin-baggage-allowances-personal-items-and-oversized-bags",
+   "quote": "Economy No-Bag: 1 x cabin bag; Economy Bag: 1 x cabin bag. Weight: up to 7 kg. Size: may not exceed 56 x 36 x 23 cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    20,
+    15
+   ],
+   "source": "https://support.lift.co.za/support/solutions/articles/66000532802-cabin-baggage-allowances-personal-items-and-oversized-bags",
+   "quote": "Premium: 2 x cabin bags. Weight: up to 7 kg. Size: may not exceed 56 x 36 x 23 cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "加購託運行李",
+   "text": "訂位時加購每件 250 蘭特，No-Bag 票種線上最多加購 3 件，Bag 與 Premium 最多 2 件。訂位後可在起飛 1 小時前從管理訂位加購或在機場購買，每件 300 蘭特。每件上限 23 公斤，按單程計費。",
+   "scope": "domestic",
+   "kg": 23,
+   "fee": "訂位時每件 ZAR 250；訂位後或機場每件 ZAR 300",
+   "source": "https://support.lift.co.za/support/solutions/articles/66000435801-how-do-i-purchase-checked-in-baggage-",
+   "quote": "you can purchase additional bags at the airport on the day of departure for R300 per bag per flight, up to 23 kg each."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件超過 23 公斤、32 公斤以內，在機場加收 200 蘭特。超過 32 公斤不能託運，要自費走貨運。",
+   "scope": "domestic",
+   "kg": 32,
+   "fee": "每件 ZAR 200",
+   "source": "https://www.lift.co.za/travel-info/baggage-policy",
+   "quote": "If a bag weighs between 23 kg and 32 kg at check-in, an addtional fee of R200 will be levied at the Airport. Checked bags may not weigh more than 32 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "超大行李",
+   "text": "一般託運行李每件 90 × 75 × 43 公分以內。任何行李超過 200 × 80 × 75 公分都不能託運，要自費走貨運。",
+   "scope": "domestic",
+   "source": "https://www.lift.co.za/travel-info/baggage-policy",
+   "quote": "Bags weighing more than 32 kg or measuring larger than 200 × 80 × 75 cm must be sent via cargo at your own expense"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "手提行李超規",
+   "text": "手提行李過大或過重就要改為託運。No-Bag 票種收 300 蘭特；Bag 票種若尚未用掉託運額度則免費，已用掉就收 300 蘭特。",
+   "scope": "domestic",
+   "fee": "ZAR 300",
+   "source": "https://support.lift.co.za/support/solutions/articles/66000532802-cabin-baggage-allowances-personal-items-and-oversized-bags",
+   "quote": "If an item is bigger or heavier than the cabin bag limits, it must be checked in."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "運動器材",
+   "text": "運動器材每件 23 公斤、200 × 80 × 75 公分以內，算一件託運行李，額度不足時可加購。Premium 票另含 1 件運動器材。電動自行車一般不收。",
+   "scope": "domestic",
+   "kg": 23,
+   "fee": "訂位時或在管理訂位加購每件 ZAR 250",
+   "source": "https://support.lift.co.za/support/solutions/articles/66000532673-sporting-musical-equipment",
+   "quote": "You can add sporting equipment or musical instruments when you book your flight, or later via Manage Booking, for R250 per item."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "樂器",
+   "text": "小型樂器符合手提尺寸且在 7 公斤內可帶上機，算一件手提。較大的樂器要用硬殼箱託運，每件 23 公斤、200 × 80 × 75 公分以內。大提琴不能帶進客艙，也不能加購座位。",
+   "scope": "domestic",
+   "fee": "加購託運每件 ZAR 250",
+   "source": "https://support.lift.co.za/support/solutions/articles/66000532675-musical-instruments-cabin-or-checked-packing-special-cases",
+   "quote": "Due to space and safety limitations, cellos cannot be accepted in the cabin (no extra-seat option)."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "行動電源與備用鋰電池不能放託運行李，只能隨身帶上機，每個不超過 100 Wh。",
+   "scope": "domestic",
+   "source": "https://www.lift.co.za/travel-info/baggage-policy",
+   "quote": "All lithium batteries must be carried in your cabin bag only and may not exceed a maximum capacity of 100wh per item."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "輪椅與輔具",
+   "text": "旅客自己的輪椅或行動輔具免費放在貨艙。電動輪椅或輔具超過 32 公斤就不能上機，要自行安排貨運。",
+   "scope": "domestic",
+   "source": "https://support.lift.co.za/support/solutions/articles/66000511331-wheelchair-requests",
+   "quote": "A passenger's own wheelchair or mobility aid will be carried free of charge and stowed in the aircraft hold for the duration of the flight."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "小型犬進客艙",
+   "text": "只收 7 公斤以內、滿 12 週的小型犬，軟式寵物袋上限 55 × 35 × 28 公分，每位成人限帶 1 隻。要在至少 7 天前提出申請，不要先買自己的機票。",
+   "scope": "domestic",
+   "kg": 7,
+   "fee": "與同行成人票價相同（不含稅）",
+   "source": "https://www.lift.co.za/LIFT-Extras/travelling-with-small-dogs",
+   "quote": "The cost of your dog's booking will be equal to the fare paid by the accompanying adult, less taxes."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "槍枝要在起飛 48 小時前完成申請與文件，不收現場申請。每人最多 2 支，彈藥最多 5 公斤，槍枝與彈藥要分別放在可上鎖的硬殼箱。",
+   "scope": "domestic",
+   "fee": "每段 ZAR 1,265",
+   "source": "https://support.lift.co.za/support/solutions/articles/66000435949-what-are-the-rules-for-transporting-firearms-",
+   "quote": "Effective from 30 October 2026, a fee of R1265 per sector (one-way) will apply to the transportation of firearms."
+  }
+ ],
+ "gaps": [
+  "官網行李頁、客服中心與兒童票價頁都沒有嬰兒託運額度，也沒有嬰兒車、安全座椅的規則。",
+  "運動器材：行李政策頁說包含在票種額度內，客服文章另列每件 250 蘭特。解讀為可抵用一件託運額度，額度不足再加購。",
+  "Premium 對應商務艙或豪經，官網沒有明說，依貴賓室與座位內容歸為商務艙。"
+ ]
+}

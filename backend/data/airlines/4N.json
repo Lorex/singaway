@@ -1,0 +1,356 @@
+{
+  "iata": "4N",
+  "name": "北方航空（加拿大）",
+  "nameEn": "Air North, Yukon's Airline",
+  "country": "CA",
+  "website": "https://flyairnorth.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://flyairnorth.com/baggage-carry-on/",
+    "https://flyairnorth.com/fare-classes/",
+    "https://flyairnorth.com/wp-content/uploads/2026/12/Scheduled_Domestic_Tariff_2026Dec04_Revision_19.pdf",
+    "https://flyairnorth.com/route-map/",
+    "https://flyairnorth.com/faqs/",
+    "https://flyairnorth.com/pets-on-jets/",
+    "https://flyairnorth.com/wp-content/uploads/2026/08/DangerousGoodsRegulations.pdf"
+  ],
+  "notes": "只飛加拿大國內定期航線，全為經濟艙。所有票種（GoYukon、Optimum）託運額度相同，差別在機型。依官方航線圖，道森市（YDA）、伊努維克（YEV）、舊克羅（YOC）由 ATR 螺旋槳機飛航，其餘定期航線為 Boeing 737。ATR 的託運與手提限制都較小，行程只要含 ATR 航段就應以 ATR 額度準備。實際機型以行程單為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 157,
+      "notes": "Boeing 737 航線。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "Boeing Routes: Two (2). 23 kg (50 lb) per item with maximum linear dimensions (length + width + height) of 157 cm."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "YDA",
+        "YEV",
+        "YOC"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 20,
+      "maxLinearCm": 157,
+      "notes": "ATR 航線，2 件合計 20 公斤。",
+      "source": "https://flyairnorth.com/wp-content/uploads/2026/12/Scheduled_Domestic_Tariff_2026Dec04_Revision_19.pdf",
+      "quote": "ATR 42 … Pieces permitted 2; Maximum weight 20 kg combined"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "maxCm": [
+        54,
+        38,
+        22
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        41,
+        33,
+        15
+      ],
+      "notes": "未訂重量上限，但須能自行放上置物櫃。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "Carry-on dimensions cannot exceed the following: 38cm x 22cm x 54cm. Personal item dimensions cannot exceed the following: 33cm x 41cm x 15cm."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "YDA",
+        "YEV",
+        "YOC"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "maxCm": [
+        38,
+        28,
+        22
+      ],
+      "personalPieces": 1,
+      "notes": "ATR 航線；官網寫此為手提與個人物品的合併尺寸。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "ATR Routes: Combined dimensions cannot exceed the following: 28cm x 22cm x 38cm."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "嬰兒行李與用品",
+      "text": "抱乘嬰兒沒有自己的託運與手提額度，但可帶一個尿布包，並免費託運 2 件嬰兒用品，例如嬰兒車、遊戲床或安全座椅。有自己座位的嬰兒與一般票額度相同。",
+      "source": "https://flyairnorth.com/faqs/",
+      "quote": "Lap-held infants are not entitled to their own checked or carry-on baggage allowance. … we are pleased to accept two (2) pieces of infant equipment free of charge."
+    },
+    {
+      "category": "child",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "每位兒童可帶一台嬰兒車",
+      "text": "每位同行兒童可另外帶 1 台嬰兒車，不計入託運與手提額度。收折後直徑 25.5 公分、長 92 公分以內可在登機門託運；大型嬰兒車須在櫃檯託運，不另收費，但空間有限不保證收運。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "You can bring one stroller for each child you are travelling with, in addition to your carry-on and checked baggage allowance"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "超件費",
+      "text": "免費 2 件以外最多再加 2 件，總數最多 4 件，超過須走貨運。有空間才收運；多種超規同時發生時，運價規則訂每件費用合計最高 80 加元（未稅）。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "$42-$45.20 per piece to a maximum of two (2) extra pieces.",
+      "pieces": 2,
+      "fee": "每件 CAD 42–45.20（含稅）"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "超重費（Boeing 737）",
+      "text": "Boeing 航線單件超過 23 公斤、32 公斤以下要付超重費；單件超過 32 公斤不收運，須改走貨運。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "Any item weighing in excess of 23 kg (50 lb) up to 32 kg (70 lb) is subject to an overweight baggage charge of $42-45.20 per piece.",
+      "kg": 32,
+      "fee": "每件 CAD 42–45.20（含稅）"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "ATR 航線的重量限制",
+      "text": "往返道森市、伊努維克、舊克羅的 ATR 航線，2 件託運合計超過 20 公斤就要付超重費，每件 42–45.20 加元；單件超過 32 公斤不收運。ATR 的手提尺寸也只有 28×22×38 公分。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "Combined weight in excess of 20 kg (44 lb) is subject to an overweight baggage charge of $42 – $45.20 per piece.",
+      "kg": 20,
+      "fee": "每件 CAD 42–45.20（含稅）"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "超大費",
+      "text": "三邊合計超過 157 公分、203 公分以內要付超大費；超過 203 公分不收運，須改走貨運。依運價規則，渥太華與多倫多沒有貨運服務。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "An item with linear dimensions of over 157 cm up to 203 cm (length + width + height) is subject to an oversize fee of $42-$45.20.",
+      "maxLinearCm": 203,
+      "fee": "每件 CAD 42–45.20（含稅）"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "一般運動器材",
+      "text": "高爾夫球具、釣竿、曲棍球、滑雪與單板等可抵 1 件託運，須裝在硬殼箱且不可混放衣物。運價規則載明這些器材免超大費（滑雪與單板以 300×45×76 公分為限），超重費照收。最晚須在起飛 90 分鐘前託運。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "Oversize fee exempt up to a maximum of 300 cm × 45 cm × 76 cm; Overweight baggage fees apply"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "腳踏車",
+      "text": "腳踏車另收費，不能抵用免費託運件數，須事先預約。上限為 32 公斤、三邊合計 292 公分，應裝硬殼箱；用紙箱須簽免責書。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "Bicycles may be carried for a fee of $50 plus applicable tax and cannot be substituted for a standard piece of checked baggage.",
+      "kg": 32,
+      "maxLinearCm": 292,
+      "fee": "CAD 50 加稅"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "輕艇與衝浪板",
+      "text": "輕艇與衝浪板算 1 件託運，須事先預約並裝硬殼箱，上限 300×45×76 公分，可能另收超大費。輕艇限重 23 公斤；衝浪板超過 23 公斤要付超重費，最重 32 公斤。獨木舟與海洋輕艇不收託運，須走貨運。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "Kayaks count as one (1) piece of checked baggage. … canoes are not accepted as checked baggage and must be shipped as Cargo."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "樂器規定",
+      "text": "符合手提尺寸的小型樂器可帶上機並計為 1 件手提。運價規則允許以全額票價五折為樂器加購座位，上限長 162.5 公分、36 公斤，須至少 48 小時前聯絡。",
+      "source": "https://flyairnorth.com/wp-content/uploads/2026/12/Scheduled_Domestic_Tariff_2026Dec04_Revision_19.pdf",
+      "quote": "you will receive a 50% discount on full fare to accommodate the instrument in the same cabin"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "備用電池與行動電源",
+      "text": "行動電源視為備用電池，只能手提並須防短路。100 Wh 以下的備用電池每人最多 20 顆；超過 100、不超過 160 Wh 須經航空公司同意，最多 2 顆。",
+      "source": "https://flyairnorth.com/wp-content/uploads/2026/08/DangerousGoodsRegulations.pdf",
+      "quote": "Articles which have the primary purpose as a power source, e.g. power banks are considered as spare batteries."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "行動輔具免費",
+      "text": "輪椅、助行器、拐杖、義肢等輔具免費運送。電動輔具上限為 103×75×77 公分、180 公斤，搭機前須先聯絡訂位部門確認能否收運。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "Maximum dimensions: 103 cm x 75 cm x 77 cm …; Maximum weight: 180 kg (400 lb)"
+    },
+    {
+      "category": "other",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "加拿大軍人與退伍軍人優惠",
+      "text": "出示軍人證件，Boeing 航班可免費託運最多 4 件、每件 32 公斤；ATR 航班為 1 件 32 公斤，多的照收超件費。203 公分以內免超大費。",
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "Boeing flights: Up to four (4) checked bags, each weighing up to 32 kg (70 lb). … ATR flights: One (1) checked bag weighing up to 32 kg (70 lb)."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "寵物運送",
+      "text": "每位旅客可帶 1 隻犬、貓或兔進客艙，並占用手提額度。軟籠上限（長×寬×高）：Boeing 18×15×9 吋，ATR 15×11×9 吋。託運寵物依籠子大小收費，須用硬籠並事先預約。",
+      "source": "https://flyairnorth.com/pets-on-jets/",
+      "quote": "There is a $50 fee + tax. … The fee is $50–$100 + tax depending on kennel size.",
+      "fee": "客艙 CAD 50 加稅；託運 CAD 50–100 加稅"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "槍械與彈藥",
+      "text": "槍械只能託運或走貨運，須退彈、放入上鎖硬殼箱並簽署聲明書。彈藥須與槍械分開包裝，每人總重須低於 5 公斤，超過須走貨運。",
+      "kg": 5,
+      "source": "https://flyairnorth.com/baggage-carry-on/",
+      "quote": "The firearms must be in a locked hard-sided case. … weighing less than five (5) kg (11 lb) per passenger, will be accepted for carriage as checked baggage."
+    }
+  ],
+  "gaps": [
+    "ATR 託運重量說法不同：官網寫每件 10 公斤，運價規則寫 2 件合計 20 公斤；採運價規則，且官網超重費也以合計 20 公斤計",
+    "電動腳踏車規定矛盾：官網稱電池可拆且 160 Wh 以下可收，運價規則則一律不收託運",
+    "運價規則的機型表另把道森市列入 Boeing、溫哥華列入 ATR，偶有換機可能；航線機型依官方航線圖判定",
+    "訂位系統的班表頁封鎖自動讀取，無法逐班核對機型",
+    "輕艇超重規定不同：官網限重 23 公斤，運價規則允許 23–32 公斤付超重費；採較嚴格的官網"
+  ]
+}

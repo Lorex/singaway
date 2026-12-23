@@ -1,0 +1,709 @@
+{
+ "iata": "RJ",
+ "name": "皇家約旦航空",
+ "nameEn": "Royal Jordanian",
+ "country": "JO",
+ "website": "https://www.rj.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+  "https://www.rj.com/en/info-and-tips/baggage-information/carry-on-pieces",
+  "https://www.rj.com/en/info-and-tips/baggage-information/excess-baggage",
+  "https://www.rj.com/en/info-and-tips/baggage-information/oversized-baggage",
+  "https://www.rj.com/en/info-and-tips/baggage-information/what-not-to-carry",
+  "https://www.rj.com/ar/fly-rj/economy-class/premium-economy",
+  "https://www.rj.com/en/fly-rj/economy-class/premium-economy",
+  "https://www.rj.com/en/royal-club/stay-connected/checked-baggage-allowance",
+  "https://www.rj.com/en/student-promo",
+  "https://www.rj.com/en/info-and-tips/special-services/flying-with-pets",
+  "https://www.rj.com/en/info-and-tips/special-services/traveling-with-children"
+ ],
+ "notes": "適用皇家約旦航空自營航班。商務艙官網稱 Crown Class。英國、開羅、北美與澳洲出發各有例外；開羅依方向不同。豪華經濟艙只在 A320-271N 全經濟艙機型販售。促銷票額度可能更低，請以機票所列為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Saver",
+    "Save",
+    "Value (Plus)",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Zero Piece",
+    "Super Saver",
+    "其他票種 1 件 30 公斤",
+    "其他票種 2 件各 23 公斤"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "One piece, up to 23 kg to all other destinations than the routes listed above."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JO"
+   ],
+   "to": [
+    "JO"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "domestic",
+   "notes": "官網沒有單獨列安曼—亞喀巴，依「其他所有目的地」條款。",
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "One piece, up to 23 kg to all other destinations than the routes listed above."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Saver",
+    "Save",
+    "Saver",
+    "Super Special Instant Purchase"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "For Super Saver and Save Brand: Free baggage allowance for Adults or Children is limited to one (1) piece only ... weight of maximum 23 kg/50 lbs."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value (Plus)",
+    "Value Plus",
+    "Value",
+    "Flex"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "For Value (Plus) and Flex Brand: Two (2) pieces, the weight of the piece is up to 23 kg/50 lbs."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Zero Piece"
+   ],
+   "from": [
+    "JO"
+   ],
+   "to": [
+    "GB"
+   ],
+   "pieces": 0,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "Promotional bag: Tickets without checked baggage \" Zero Piece\", 85 GBP will be collected for the first checked bag."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Saver"
+   ],
+   "from": [
+    "JO"
+   ],
+   "to": [
+    "GB"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "except for Economy Super Saver Fares, the weight of the piece is up to 23 KG."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "其他票種 1 件 30 公斤"
+   ],
+   "from": [
+    "JO"
+   ],
+   "to": [
+    "GB"
+   ],
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "Except for UK: baggage allowance is: 1 Piece up to 30KG, except for Economy Super Saver Fares"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "其他票種 2 件各 23 公斤"
+   ],
+   "from": [
+    "JO"
+   ],
+   "to": [
+    "GB"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "Two pieces, the weight of each piece is up to 23 KG."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CAI"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "except": [
+    "US",
+    "CA"
+   ],
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "one piece 30 kg to other destinations."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CAI"
+   ],
+   "to": [
+    "JO"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "oneWay": true,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "from Cairo to Jordan / Two pieces, the weight of each is up to 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KW",
+    "FCO",
+    "DOH",
+    "IQ",
+    "AE",
+    "SA",
+    "AMS"
+   ],
+   "to": [
+    "CAI"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "oneWay": true,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "to Cairo from Kuwait, Rome, Doha, Iraq, UAE, Saudi Arabia, Amsterdam / Two pieces, the weight of each is up to 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "*",
+    "CAI"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "oneWay": true,
+   "except": [
+    "US",
+    "CA"
+   ],
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "Baggage allowance for tickets from Australia to Amman and beyond : two pieces /the weight of the piece is up to 23"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "US",
+    "CA"
+   ],
+   "source": "https://www.rj.com/ar/fly-rj/economy-class/premium-economy",
+   "quote": "تشمل الدرجة المميزة حقيبتين مسجّلتين (حتى 23 كغ لكل منهما) بالإضافة إلى حقيبة يد واحدة",
+   "scope": "all"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "scope": "all",
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "Two pieces, the weight of both is up to 30 kg The sum of the three dimensions of one piece must not exceed 158 cm/62 inches"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "Crown Class: Two pieces, the weight of the piece is up to 32 kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    51,
+    41,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    40,
+    35,
+    20
+   ],
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/carry-on-pieces",
+   "quote": "One piece of carry-on baggage is allowed per person ... Its weight shall not exceed 7 kgs. ... (23X41X51cm)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    51,
+    41,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    40,
+    35,
+    20
+   ],
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/carry-on-pieces",
+   "quote": "Economy Class Passengers: One piece of carry-on baggage is allowed per person ... shall not exceed 7 kgs."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    51,
+    41,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    40,
+    35,
+    20
+   ],
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/carry-on-pieces",
+   "quote": "Crown class passengers are allowed two pieces of carry-on baggage ( 7 kg each) in the cabin on all types of aircraft, except on Embraers where only one piece is allowed",
+   "notes": "Embraer 機型限 1 件。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒可託運 1 件 10 公斤、三邊合計 115 公分以內的行李，另可帶 1 台完全折疊式嬰兒車、提籃或汽車座椅；客艙空間足夠時才能帶上機。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "except": [
+    "US",
+    "CA"
+   ],
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "One piece with a maximum weight of 10 kg/22 lbs, the sum of the 3 dimensions must not exceed 115 cm/45 inches"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "往返美加的嬰兒託運額度",
+   "text": "往返美國、加拿大的嬰兒可託運 1 件 23 公斤、三邊合計 115 公分以內的行李；Super Special Instant Purchase 票價的上限為 10 公斤。",
+   "pieces": 1,
+   "kg": 23,
+   "maxLinearCm": 115,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "Free baggage allowance for Infants is limited to one (1) piece of checked luggage, the sum of the 3 dimensions must not exceed 115 cm/45 inches and weight of maximum 23kg/50 lbs."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超過 23 公斤",
+   "text": "額度為 23 公斤的行李可付費放寬到 32 公斤；額度為 1 件 30 公斤的航線不能再加重。單件最重 32 公斤，事先申報的運動器材、樂器、輪椅與寵物除外。",
+   "kg": 32,
+   "fee": "機場預付 USD 75–95；倫敦 GBP 60；貝魯特 USD 55；澳洲 USD 65",
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "The maximum weight of any piece of checked baggage on all RJ flights is 32 kgs/70 lbs.",
+   "except": [
+    "US",
+    "CA"
+   ]
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "往返美加的超重費",
+   "text": "往返美國、加拿大的行李重 23–32 公斤時須付超重費，線上購買比機場便宜。加拿大出發在機場收 145 加幣。",
+   "kg": 32,
+   "fee": "機場 USD 110、線上 USD 80、售票處 USD 90；加拿大出發機場 CAD 145",
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "Heavy baggage (From 23KGs to 32KGs): Airport $110, Online $80, Sales offices $90"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分、未超過 203 公分的行李要付超規費。超過 203 公分或 32 公斤且不屬於特殊行李者不收。",
+   "maxLinearCm": 203,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/oversized-baggage",
+   "quote": "Bags exceeding the sum of 3 dimensions of 203cm (80 inches) and/or exceeding 70LB/32KG and being not special item are not allowed to be carried."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購與超件費",
+   "text": "每多 1 件（23 公斤以內）依區域收費。安曼出發到海灣、非洲或遠東為 170 美元，到黎凡特 150 美元，到歐洲 180–190 美元，國內線 35 美元。安曼往返倫敦為 170 英鎊。",
+   "fee": "約旦出發 USD 35–190；倫敦 GBP 170；澳洲第 1 件 USD 200、之後 USD 300",
+   "except": [
+    "US",
+    "CA"
+   ],
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "From London Stansted/ Heathrow to Amman and vice versa: 170 GBP for extra additional baggage."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "往返美加的加購費",
+   "text": "只含 1 件的票種可先加購 1 件促銷行李，每航段限 1 次；已有 2 件者再加購則適用較高的超件費。價格依方向、機場與購買管道而異。",
+   "fee": "促銷行李 USD 140–170；超件機場 USD 260–275、線上 USD 248；加拿大出發 CAD 230／363–380",
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "To USA & Canada (USD) promotional bag is $160, and additional bag is $275."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "JO"
+   ],
+   "to": [
+    "GB"
+   ],
+   "title": "Zero Piece 票加購首件",
+   "text": "安曼往返倫敦有不含託運行李的 Zero Piece 促銷票，首件須另外付費；若行李重 23–32 公斤，再加收超重費。買票前請先看機票上的行李欄。",
+   "fee": "首件 GBP 85；超重 GBP 60",
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "Promotional bag: Tickets without checked baggage \" Zero Piece\", 85 GBP will be collected for the first checked bag."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪、高爾夫、自行車與潛水",
+   "text": "滑雪、高爾夫、保齡球、單車、潛水與釣具各 1 套可算 1 件免費託運。超出額度時，滑雪用具收超件費的 33%，高爾夫收 50%，其餘依一般超件費計算。",
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "One set of snow water ski equipment may be included in the free checked Baggage Allowance, if in excess it shall be charged 33% of the applicable excess baggage charges."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板與風浪板",
+   "text": "衝浪板與風浪板不能抵免費額度。第 1 片未超過 277 公分收首件超件費的一半，超過 277 公分收全額；第 2 片起依超件費計算。",
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "One board not exceeding 109in (277 cm): charged at 50% of the applicable first additional piece charges."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊合計 115 公分以內的樂器可帶上機，會占用 1 件手提額度，另可帶 1 件個人物品。放不下的樂器可加購相鄰靠窗座位，或裝硬殼箱託運。",
+   "maxLinearCm": 115,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "The instrument is considered the passenger's one allowed carry-on bag. A personal item is allowed in addition to the instrument."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池與行動電源",
+   "text": "行動電源、筆電、相機等含電池裝置應放手提行李，電子煙只能手提且不得在機上使用或充電。100–160 瓦時的鋰電池須先取得航空公司同意。平衡車等小型載具禁止攜帶。",
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/what-not-to-carry",
+   "quote": "Portable Electronic Devices including medical devices containing batteries such as (POC, cameras, mobile phones, laptops, tablets and power banks) should be carried in carry-on baggage."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Royal Club 會員加額",
+   "text": "搭乘皇家約旦自營且自售航班時，Silver Jay 與 Gold Sparrow 多 1 件 23 公斤，Platinum Hawk 多 1 件 32 公斤。北美經濟艙的 Silver Jay 改為多 10 公斤。",
+   "source": "https://www.rj.com/en/royal-club/stay-connected/checked-baggage-allowance",
+   "quote": "North America Economy: Silver Jay +10 kg, Gold Sparrow +1 piece (23 kg), Platinum Hawk +1 piece (32 kg)"
+  },
+  {
+   "category": "student",
+   "from": [
+    "AMM"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "大學生優惠票",
+   "text": "18–30 歲大學生購買學生優惠票可託運 2 件各 23 公斤，適用往返安曼的皇家約旦航線，報到時須出示學生證。官網載明優惠賣到 2026 年 12 月 31 日，可搭到 2027 年 12 月 31 日。",
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://www.rj.com/en/student-promo",
+   "quote": "Baggage Allowance: 2 pieces each up to 23kg."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客的輪椅與輔具免費載運，不占免費託運額度。客艙空間不足時會改放貨艙，並在目的地行李提領處交還。",
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage",
+   "quote": "Will be carried free of charge for passengers with reduced mobility and are not counted against your free baggage allowance."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "經濟艙可帶貓狗上機，連籠最重 7 公斤，籠子上限 50×40×26 公分，航程不得超過 5 小時 30 分，須在起飛前 48 小時訂妥。託運寵物不占行李額度，另行收費。",
+   "source": "https://www.rj.com/en/info-and-tips/special-services/flying-with-pets",
+   "quote": "Maximum Weight of animal & crate 7 kg (15 lbs); Maximum crate Dimensions 50 cm (L) × 40 cm (W) × 26 cm (H)",
+   "fee": "安曼—亞喀巴每籠 USD 60–120；國際線託運小型籠 USD 175–400"
+  },
+  {
+   "category": "other",
+   "from": [
+    "MED",
+    "JED",
+    "RUH",
+    "DMM"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "副朝旅客的滲滲泉水",
+   "text": "從麥地那、吉達、利雅德或達曼出發的副朝旅客，每人可在免費額度外多帶 1 桶 5 公升滲滲泉水，須在航廈內的販售點購買。",
+   "oneWay": true,
+   "source": "https://www.rj.com/en/info-and-tips/baggage-information/what-not-to-carry",
+   "quote": "01 bottle of ZAMZAM (05 liters purchased from the sales point at the terminals) per passenger is allowed for the below categories of Umrah passengers free of charge"
+  }
+ ],
+ "gaps": [
+  "機場加購表按區域列有「促銷行李」價（USD 55–110），倫敦段落把促銷行李定義為無託運（Zero Piece）票的首件；其他區域是否也賣 Zero Piece 票，官網沒寫明，因此其他航線的經濟艙列官網公布的額度，未標為票種已列全。",
+  "英國航線官網同時寫 1 件 30 公斤與 2 件各 23 公斤，沒有說明後者適用哪個票種；兩種都列為範圍。英國經安曼轉往第三地的額度也未說明。",
+  "商務艙英文頁寫「兩件合計 30 公斤」（weight of both），阿拉伯文、土耳其文與法文頁都寫每件 30 公斤，採每件 30 公斤。",
+  "豪華經濟艙英文頁漏寫每件重量，阿拉伯文、德文與法文頁都寫 23 公斤。",
+  "安曼飛開羅沒有單獨列出，依開羅段落的「其他目的地 1 件 30 公斤」。",
+  "美加加購費在同一頁有多個版本：促銷行李 USD 140–170；加拿大超件 363 與 380 加幣；超重 USD 110 與 115。",
+  "國內線安曼—亞喀巴沒有獨立額度說明，套用其他目的地 1 件 23 公斤。官網也沒有行動電源的數量上限。"
+ ]
+}

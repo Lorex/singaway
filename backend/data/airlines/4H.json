@@ -1,0 +1,300 @@
+{
+  "iata": "4H",
+  "name": "剛果航空(Air Congo)",
+  "nameEn": "Air Congo",
+  "country": "CD",
+  "website": "https://www.air-congo.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.air-congo.com/en/information/baggage-information/free-baggage-allowance",
+    "https://www.air-congo.com/en/information/baggage-information/carry-on-baggage",
+    "https://www.air-congo.com/en/information/baggage-information/passengers-to-from-america-and-canada",
+    "https://www.air-congo.com/en/information/baggage-information/special-baggage",
+    "https://www.air-congo.com/en/information/baggage-information/restricted-items",
+    "https://www.air-congo.com/en/book/flight-network/international",
+    "https://www.air-congo.com/en/information/special-needs/travelling-with-pets",
+    "https://www.air-congo.com/en/information/special-needs/disabled-passengers",
+    "https://en.wikipedia.org/wiki/Air_Congo_(2024-)",
+    "https://seatmaps.com/fr/airlines/4h-air-congo/",
+    "https://www.aeroroutes.com/eng/261104-4hnw26eu",
+    "https://www.afrik.com/air-congo-ouvre-paris-le-pari-d-un-meme-boeing-787-pour-bruxelles-et-paris"
+  ],
+  "notes": "2024 年底開航，剛果民主共和國政府與衣索比亞航空合資，與停飛中的 Congo Airways（8Z）是不同公司。官網載明免費託運額度適用所有國際線與剛果民主共和國國內線，並以計件表列出商務與經濟艙額度。代碼 4H 依第三方資料確認。金夏沙往布魯塞爾、巴黎航班由外籍飛機執飛並掛衣索比亞航空航班號 ET098（第三方資料），實際額度以機票記載為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 30,
+      "maxLinearCm": 158,
+      "source": "https://www.air-congo.com/en/information/baggage-information/free-baggage-allowance",
+      "quote": "Economy | 1 | 30 kg | 158 cm"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 30,
+      "maxLinearCm": 158,
+      "source": "https://www.air-congo.com/en/information/baggage-information/free-baggage-allowance",
+      "quote": "Business | 2 | 30 kg | 158 cm"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://www.air-congo.com/en/information/baggage-information/carry-on-baggage",
+      "quote": "For Economy Class: One (1) piece of cabin baggage, weighing a maximum of 7 kg, is allowed free of charge."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://www.air-congo.com/en/information/baggage-information/carry-on-baggage",
+      "quote": "For Business Class: One (1) piece of cabin baggage, weighing a maximum of 10 kg, is allowed free of charge."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度與嬰兒車",
+      "text": "不占位嬰兒可免費託運 1 件 10 公斤行李，計件制下三邊合計不得超過 115 公分。可完全摺疊的嬰兒車在客艙有空間時可帶上機。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/free-baggage-allowance",
+      "quote": "one checked baggage piece weighing up to 10 kg, with total dimensions not exceeding 45 inches (115 cm)",
+      "pieces": 1,
+      "kg": 10
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與行動輔具",
+      "text": "自備摺疊輪椅或輔具可申請帶進客艙，依空間先到先得；放不下時會改放貨艙，並安排在容易取出的位置。拐杖等助行器可帶上機。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/free-baggage-allowance",
+      "quote": "Requests will be handled on a “first-come, first-served” basis."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "超過免費額度的行李依航段收費，費率因航段而異，須在報到時向航空公司櫃檯付清。官網沒有列出各航段金額。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "The applicable rate for luggage weight exceeding the free baggage allowance varies by sector."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "每件託運行李三邊合計上限為 158 公分，超大行李每公斤加收 3 美元。體積極大的行李必須改以貨運寄送。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "Oversized Baggage: Fee of $3 per kg.",
+      "fee": "每公斤 USD 3"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材免費條件",
+      "text": "旅客只託運 1 件行李時，運動器材可作為第 2 件免費託運，條件是重量不超過 32 公斤、三邊合計不超過 158 公分。國內線須事先與場站安排。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/special-baggage",
+      "quote": "any sporting equipment shall be transported for free on Air Congo flights"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球具",
+      "text": "每位旅客可免費託運 1 組高爾夫球具，上限 15 公斤，超過部分按超額行李收費。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "The policy allows for one golf set (max 15 kg) to be transported free of charge if accompanied by a passenger.",
+      "pieces": 1,
+      "kg": 15
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滑雪與衝浪器材",
+      "text": "計重制下，滑雪用具或衝浪板每組收 50 美元；計件制下，第 1 件按超額行李費率的 50% 收費。超過 2 公尺的衝浪板按全額計費。官網註明即使在免費額度內仍要收費。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "The fee applies even if it remains within the free baggage allowance.",
+      "fee": "每組 USD 50（計重制）"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車與水上摩托車",
+      "text": "自行車即使仍在免費額度內，也按一般超額行李費率收費。水上摩托車不受理。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/passengers-to-from-america-and-canada",
+      "quote": "Normal excess baggage rates will apply even if it remains within the allowed weight/pieces."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物運送",
+      "text": "只收貓狗，須事先安排。含籠 8 公斤以下可進客艙（Q400 除外），提袋不超過 55 × 40 × 20 公分；超過 8 至 23 公斤放貨艙，超過 23 公斤改走貨運。不論免費額度是否用完都要付費。",
+      "source": "https://www.air-congo.com/en/information/special-needs/travelling-with-pets",
+      "quote": "PET/AVIH is charged the above payment regardless of whether it is within free baggage allowance or Not",
+      "fee": "單程：客艙國際線 USD 125、國內線 USD 100；貨艙國際線 USD 250、國內線為超額行李費的 500%"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "包裝要求",
+      "text": "託運行李必須妥善關閉並能保護內容物。薄紙箱、紙袋等不耐用包裝原則上不收，旅客堅持託運時會掛上限制責任標籤，損壞由旅客自行承擔。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/free-baggage-allowance",
+      "quote": "Lightweight cardboard boxes, paper bags, and other non-durable materials will not be accepted."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "導盲犬與導聾犬",
+      "text": "旅客所依賴的導盲犬與導聾犬可免費帶進客艙，須繫上胸背帶並戴口罩，且事先通知航空公司。實際能否同行仍須符合當地政府規定。",
+      "source": "https://www.air-congo.com/en/information/special-needs/travelling-with-pets",
+      "quote": "Guide dogs and for the blind and deaf that passengers depend on are transported free of charge on all Air Congo flights"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用鋰電池規定請先確認",
+      "text": "官網把備用鋰電池列為不可放手提行李的物品，並建議改放託運，與國際通用的「備用鋰電池不可託運」規定相反。攜帶備用電池或行動電源前，請先向剛果航空確認。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/restricted-items",
+      "quote": "Passengers are not allowed to carry the following items in their hand baggage … Spare Lithium Batteries"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不可手提的物品與液體限制",
+      "text": "刀具、剪刀等尖銳物品，以及球棒、高爾夫球桿、曲棍球桿等運動用品不可手提，須放託運行李。手提的液體每瓶上限 100 毫升，須裝入 1 公升以內的透明夾鏈袋。",
+      "source": "https://www.air-congo.com/en/information/baggage-information/restricted-items",
+      "quote": "Sporting equipment such as baseball/cricket bats, golf clubs, hockey sticks, billiard cues"
+    }
+  ],
+  "gaps": [
+    "官網說額度可能採計重制或計件制，並會因訂位艙等與目的地而異，但只公布計件制表格，沒有計重制的公斤數，也沒有票種名稱。",
+    "運動器材規定互相矛盾：Special Baggage 頁列出免費條件，Excess Baggage 頁則說滑雪、衝浪、自行車在免費額度內仍要收費。兩者都已收錄。",
+    "布魯塞爾、巴黎航線曾有經濟艙 3 件 23 公斤的促銷，第三方報導期限為 2026-11-15，已過期故未收錄；查不到官方公布該航線目前的個別額度。",
+    "官網沒有超額行李各航段費率、單件重量硬性上限、樂器規定，也沒有行動電源的 Wh 與數量規定。限制物品頁把備用鋰電池列為不可手提並建議改託運，與國際航空安全規定相反，已加註提醒。"
+  ]
+}

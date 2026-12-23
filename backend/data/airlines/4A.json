@@ -1,0 +1,359 @@
+{
+ "iata": "4A",
+ "name": "ATSA 航空",
+ "nameEn": "ATSA Airlines",
+ "country": "PE",
+ "website": "https://www.atsaairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.atsaairlines.com/Equipaje",
+  "https://www.atsaairlines.com/tarifas",
+  "https://www.atsaairlines.com/terminosCondiciones",
+  "https://www.atsaairlines.com/transporte-mascotas",
+  "https://www.atsaairlines.com/",
+  "https://www.kayak.com/ATSA-Airlines.4A.airline.html"
+ ],
+ "notes": "秘魯國內線，單一經濟艙，由利馬飛往安達韋拉斯（ANS）、查查波亞斯（CHH）、瓦努科（HUU）、馬薩馬里（MZA）與廷戈瑪麗亞（TGI）。Basic 只賣 CHH 與 MZA，Plus 只賣 CHH、MZA 與 HUU，Flex 各航線都有。表列為 76 座 Dash Q-402 的額度；改由 19 座 Beechcraft 1900 執飛時託運上限為 10 公斤。TGI 機場公告關閉到 2026-12-31。代碼 4A 以 KAYAK 核對（第三方資料）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Flex",
+    "Plus"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Plus"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Tarifa Basic"
+   ],
+   "from": [
+    "CHH",
+    "MZA"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "except": [
+    "ANS"
+   ],
+   "source": "https://www.atsaairlines.com/Equipaje",
+   "quote": "Para esta tarifa, no incluye equipaje de bodega."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible",
+    "Tarifa Flex"
+   ],
+   "from": [
+    "CHH",
+    "MZA"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "except": [
+    "ANS"
+   ],
+   "source": "https://www.atsaairlines.com/terminosCondiciones",
+   "quote": "Máximo 01 pieza de hasta 15 Kg para todas las rutas operadas por ATSA, excepto las siguientes: Ruta Andahuaylas (ANS)… aeronave Beechcraft 1900",
+   "notes": "由 19 座 Beechcraft 1900 執飛時上限為 10 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Tarifa Plus"
+   ],
+   "from": [
+    "CHH",
+    "MZA"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "ANS"
+   ],
+   "source": "https://www.atsaairlines.com/Equipaje",
+   "quote": "Para la Tarifa Plus: El peso máximo permitido como equipaje de bodega es de 01 pieza de 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible",
+    "Tarifa Flex"
+   ],
+   "from": [
+    "HUU"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "except": [
+    "ANS"
+   ],
+   "source": "https://www.atsaairlines.com/terminosCondiciones",
+   "quote": "Máximo 01 pieza de hasta 15 Kg para todas las rutas operadas por ATSA, excepto las siguientes: Ruta Andahuaylas (ANS)… aeronave Beechcraft 1900",
+   "notes": "由 19 座 Beechcraft 1900 執飛時上限為 10 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Tarifa Plus"
+   ],
+   "from": [
+    "HUU"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "ANS"
+   ],
+   "source": "https://www.atsaairlines.com/Equipaje",
+   "quote": "Para la Tarifa Plus: El peso máximo permitido como equipaje de bodega es de 01 pieza de 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible",
+    "Tarifa Flex"
+   ],
+   "from": [
+    "ANS"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 158,
+   "source": "https://www.atsaairlines.com/Equipaje",
+   "quote": "Ruta Andahuaylas (ANS): El peso máximo permitido como equipaje de bodega es de 01 pieza de 10 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible",
+    "Tarifa Flex"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.atsaairlines.com/terminosCondiciones",
+   "quote": "Máximo 01 pieza de hasta 15 Kg para todas las rutas operadas por ATSA, excepto las siguientes: Ruta Andahuaylas (ANS)… aeronave Beechcraft 1900",
+   "notes": "由 19 座 Beechcraft 1900 執飛時上限為 10 公斤。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PE"
+   ],
+   "to": [
+    "PE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.atsaairlines.com/Equipaje",
+   "quote": "El peso permitido como equipaje de mano es 01 pieza de 05 kg., cuyas medidas deberán ser 40 cm de largo, 20 cm de ancho y 30 cm de alto como máximo."
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "19 座小飛機託運上限 10 公斤",
+   "text": "由 Beechcraft 1900（19 座）執飛的航班，免費託運上限為 1 件 10 公斤，也不收寵物與特殊服務。機型可在官網「Mi Viaje」查詢。",
+   "source": "https://www.atsaairlines.com/terminosCondiciones",
+   "quote": "Rutas operadas con la aeronave Beechcraft 1900: Sin cargo adicional, se permite máximo 01 pieza de hasta 10 Kg.",
+   "pieces": 1,
+   "kg": 10
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不接受超重或超件行李",
+   "text": "因飛機載量有限，不接受超過票價額度的行李，也不能加購額外件數。唯一例外是 Basic 票可以加購 1 件託運。",
+   "source": "https://www.atsaairlines.com/Equipaje",
+   "quote": "Atsa no permite el exceso de equipaje debido a la capacidad limitada del avión."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CHH",
+    "MZA"
+   ],
+   "to": [
+    "PE"
+   ],
+   "title": "Basic 票加購託運",
+   "text": "Basic 票可加購 1 件 15 公斤以內的託運行李，須在官網訂票時或透過客服中心購買，按單程計價，嬰兒不適用。",
+   "source": "https://www.atsaairlines.com/Equipaje",
+   "quote": "se permite que el pasajero compre 01 pieza de equipaje de bodega de 15 Kg máximo",
+   "pieces": 1,
+   "kg": 15,
+   "fee": "往返 CHH 每程 USD 15；往返 MZA 每程 USD 10"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "所有航線的託運行李三邊和都不得超過 158 公分。家電、電視、電腦設備與機具不能當作託運行李。",
+   "source": "https://www.atsaairlines.com/Equipaje",
+   "quote": "La medida máxima permitida para los Equipajes de Bodega en todas las rutas es de 158 cm lineales",
+   "maxLinearCm": 158
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒用品",
+   "text": "未滿 2 歲嬰兒沒有行李額度，只能帶 1 個小尿布包或 1 台傘型折疊嬰兒車，兩者擇一。",
+   "source": "https://www.atsaairlines.com/Equipaje",
+   "quote": "El infante solo tiene derecho a un bolso pequeño (pañalera) o 01 coche bastón."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器不算在託運或手提行李額度內。官網沒有說明付費運送方式，請先向航空公司確認。",
+   "source": "https://www.atsaairlines.com/Equipaje",
+   "quote": "Los instrumentos musicales no son considerados como parte del equipaje de bodega o de cabina."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與鋰電池",
+   "text": "自備輪椅免費運送，須在起飛前 48 小時告知類型。鋰電池輪椅最多 2 顆電池，每顆不超過 160 Wh，且須固定在輪椅上並標示容量。",
+   "source": "https://www.atsaairlines.com/terminosCondiciones",
+   "quote": "puede transportarla hasta 2 baterías sin exceder los 160 Wh (Watts) cada una"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只收貓狗，須在 72 小時前申請並經確認。客艙連籠 6 公斤以內，籠子上限 70×34×24 公分；貨艙連籠 30 公斤以內，籠子上限 81×56×60 公分。",
+   "source": "https://www.atsaairlines.com/transporte-mascotas",
+   "quote": "Medidas del canil para cabina: 70 cm largo / 34 cm ancho / 24 cm alto – Peso: 06 kg (mascota más canil).",
+   "fee": "每程客艙 USD 36；貨艙每公斤 USD 6，最低以 5 公斤計（皆另加 IGV 稅）"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "武器與液體",
+   "text": "武器限有執照的民用手槍、左輪與霰彈槍，不可放進託運或手提行李，須在起飛前 48 小時以電子郵件申請，並於報到櫃檯申報交付。手提液體每瓶不超過 100 毫升，全部裝進 1 公升以內的透明夾鏈袋。",
+   "source": "https://www.atsaairlines.com/terminosCondiciones",
+   "quote": "Deberán ser declaradas y entregadas en los mostradores de chequeo de la aerolínea. No se aceptan armas en el equipaje de bodega ni cabina."
+  }
+ ],
+ "gaps": [
+  "官網沒有行動電源與備用鋰電池的規定，只有輪椅電池。",
+  "運動器材規則只適用利馬至蓬塔薩爾航線，該航線已不在訂票選單，未收錄。",
+  "常見問答寫不能加購行李，行李頁與條款寫 Basic 可加購 1 件，採後者。",
+  "條款的 Basic 手提段落列出瓦努科，票價頁只列 CHH 與 MZA，採票價頁。",
+  "維基百科秘魯航空公司列表把 ATSA 代碼寫成 R8，KAYAK 與 Wikidata 為 4A，採 4A；官網沒有標示代碼。",
+  "武器：行李頁寫不收狩獵用武器，條款則寫可收霰彈槍並列出狩獵彈藥上限，兩處不一致，採條款。",
+  "官網沒有公布哪些航線由 Beechcraft 1900 執飛，工具無法只憑航線判斷，改以機型特殊規則提醒。"
+ ]
+}

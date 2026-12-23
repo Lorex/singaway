@@ -1,0 +1,494 @@
+{
+ "iata": "AE",
+ "name": "華信航空",
+ "nameEn": "Mandarin Airlines",
+ "country": "TW",
+ "website": "https://www.mandarin-airlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+  "https://www.mandarin-airlines.com/Content/%E6%97%85%E5%AE%A2%E9%A0%88%E7%9F%A5-2016100014-32",
+  "https://www.mandarin-airlines.com/File/6be6058fe9058eddfbafc1999e63d5202606010946446385",
+  "https://www.mandarin-airlines.com/Content/%E5%9C%8B%E5%85%A7%E8%B2%A8%E9%81%8B-2016100032-55",
+  "https://www.mandarin-airlines.com/File/469878648d5236d77cb7bf914c0a3202607131528327564",
+  "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+  "https://www.china-airlines.com/nz/en/itinerary-booking/ticket-information/fare-family/economy-class",
+  "https://www.china-airlines.com/nl/en/itinerary-booking/ticket-information/fare-family/premium-business-class",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/carry-on-baggage?tab=BasicRegulationsTab",
+  "https://cms-externalcontent-prod.s3.ap-northeast-1.amazonaws.com/ci/announcement/20261006-EB-en.pdf",
+  "https://www.mandarin-airlines.com/Content/%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90%E6%96%B0%E8%A6%8F%E5%AE%9A-2026030006-52"
+ ],
+ "notes": "台灣國內線採計重制，依華信官網與國內線定型化契約（115.06 版）。國際線與中華航空合作，華信官網指明行李服務參照華航，因此國際線額度取自華航規定，範圍限亞洲短程線；華航頁面無法直接下載，內容取自搜尋引擎對官網頁面的摘要。實際額度以機票所示為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "特惠",
+    "基本",
+    "標準",
+    "靈活"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "maxLinearCm": 180,
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "國內線經濟艙乘客之免費託運行李額度為10KG，嬰兒行李重量等同成人之額度。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxLinearCm": 180,
+   "source": "https://www.mandarin-airlines.com/Content/%E6%97%85%E5%AE%A2%E9%A0%88%E7%9F%A5-2016100014-32",
+   "quote": "經濟艙乘客之免費託運行李額度為十公斤，商務艙乘客之免費託運行李額度為二十公斤"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "特惠",
+    "Basic",
+    "基本"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "Discount: 1 piece 23 kg (50 lbs) / piece; Basic: 1 piece 23 kg (50 lbs) / piece; Standard: 2 pieces 23 kg (50 lbs) / piece; Flex: 2 pieces 23 kg (50 lbs) / piece"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "標準",
+    "Flex",
+    "靈活",
+    "Reward Ticket",
+    "酬賓機票"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "Discount: 1 piece 23 kg (50 lbs) / piece; Basic: 1 piece 23 kg (50 lbs) / piece; Standard: 2 pieces 23 kg (50 lbs) / piece; Flex: 2 pieces 23 kg (50 lbs) / piece"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "2 pieces 32 kg (70 lbs) / piece"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "notes": "錢包、小手提包、手提電腦等個人物品另計，官網未列件數與尺寸。",
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "每位旅客只可攜帶一件手提行李進入機艙，尺寸限制：包括輪子、把手及側袋，長x寬x高不得超過 56公分x36公分x23公分，且重量不超過 7公斤。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "notes": "錢包、小手提包、手提電腦等個人物品另計，官網未列件數與尺寸。",
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "每位旅客只可攜帶一件手提行李進入機艙，尺寸限制：包括輪子、把手及側袋，長x寬x高不得超過 56公分x36公分x23公分，且重量不超過 7公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "比照中華航空規定，個人物品三邊合計上限 85 公分。",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/carry-on-baggage?tab=BasicRegulationsTab",
+   "quote": "經濟艙／豪華經濟艙：手提行李 1 件、個人物品 1 件；單件重量不可超過 7 公斤（15 磅）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "比照中華航空規定，個人物品三邊合計上限 85 公分。",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/carry-on-baggage?tab=BasicRegulationsTab",
+   "quote": "商務艙旅客手提行李單件重量不可超過 7 公斤 (15 磅)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "嬰兒託運額度（國內線）",
+   "text": "國內線嬰兒的免費託運額度與成人相同，經濟艙為 10 公斤。嬰兒籃不能在機上使用，放不進座位下或置物櫃時須託運。",
+   "scope": "domestic",
+   "kg": 10,
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "嬰兒行李重量等同成人之額度"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "國內線超重費",
+   "text": "國內線超過免費額度的部分按公斤計費，依航線每公斤 11 至 26 元。例如台北飛金門 18 元、台北飛澎湖 16 元、台北飛南竿 16 元、台北飛台東 18 元，高雄飛南竿 26 元。",
+   "scope": "domestic",
+   "fee": "每公斤 TWD 11 至 26",
+   "source": "https://www.mandarin-airlines.com/Content/%E5%9C%8B%E5%85%A7%E8%B2%A8%E9%81%8B-2016100032-55",
+   "quote": "公告運價(適用行李超重費)…台北 --- 金門 | 18元 / 公斤"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "國內線單件重量上限",
+   "text": "單件託運行李請勿超過 32 公斤，超過須分裝。",
+   "scope": "domestic",
+   "kg": 32,
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "託運行李單件切勿超過 32 公斤，如超過32公斤以上需要分裝"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "國內線單件尺寸上限",
+   "text": "國內線託運行李三邊合計不得超過 180 公分，超過就無法載運。腳踏車、衝浪板等特殊行李另有尺寸規定。",
+   "scope": "domestic",
+   "maxLinearCm": 180,
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "長+寬+高總和不超過180公分為限，超出則無法載運。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "腳踏車與衝浪板（國內線）",
+   "text": "須在起飛前 48 小時告知客服包裝後重量與尺寸，單件 32 公斤以內。腳踏車各邊上限 160×40×143 公分，每班 ATR 最多 4 部。衝浪板每袋最多 2 片、長度 190 公分以內，每班 ATR 最多 6 件。",
+   "scope": "domestic",
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "每件託運行李之長*寬*高分別不得大於160*40*143(公分)。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "樂器（國內線）",
+   "text": "小型樂器含琴箱三邊合計 125 公分、7 公斤以內，可當手提行李。較大的樂器須託運並計入重量，或在起飛前 48 小時訂位並購買全額票當占位行李，占位行李上限 75 公斤。",
+   "scope": "domestic",
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "任何小型樂器(含樂器箱，如小提琴、長笛等)之長寬高總和不超過125公分限制且重量不超過7公斤"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人最多 2 個，每個 100 瓦時以下，只能手提，不能放在座位上方行李櫃。航程中全程禁止使用，也不得充電。100 瓦時以下備用鋰電池含行動電源最多 20 個；101 至 160 瓦時須經華信同意，最多 2 個。",
+   "scope": "domestic",
+   "source": "https://www.mandarin-airlines.com/Content/%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90%E6%96%B0%E8%A6%8F%E5%AE%9A-2026030006-52",
+   "quote": "航程中全程禁止使用行動電源，亦不得為其充電。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "電池行李箱與藍牙耳機",
+   "text": "內建鋰電池不可拆卸的行李箱禁止載運；可拆卸的要取出電池並手提。藍牙耳機（含充電盒）只能隨身或手提，不可託運。",
+   "scope": "domestic",
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "鋰電池為 不可拆卸式 之行李箱,本公司 禁止載運"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "電動輪椅託運",
+   "text": "電動輪椅須在訂位時申請並填確認書，每班 ATR 最多 2 台、737-800 與 A321 最多 5 台。ATR 貨艙上限為長 115、寬 70、高 120 公分，超過就無法載運。建議起飛前 60 分鐘到櫃檯。",
+   "scope": "domestic",
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "長115cm | 寬70cm | 高120cm | *大於上述長、寬、高任一尺寸者，無法載運"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "國際線轉國內線的行李優惠",
+   "text": "國際與國內段開在同一張機票，搭華航、華信（CI、AE 班號）者，國內段比照國際線額度；搭其他航空者須在同城市 24 小時內轉機。分開開票時，只有 CI、AE 班號且 7 日內轉乘才適用。國內線轉國際線也比照辦理。",
+   "scope": "domestic",
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "於該機票國際段與國內段全程使用效期內，比照國際線票面行李欄位所示額度受理。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "寵物託運（國內線）",
+   "text": "寵物須在搭機前 1 日向客服預約，含籠 45 公斤以內，每班最多 3 籠，737-800 與 A321 不收。ATR 籠子上限 80×60×80 公分。不計入免費額度，未滿 10 公斤以 10 公斤計，依各航線貨運運價收費。",
+   "scope": "domestic",
+   "fee": "依貨運運價，每公斤 TWD 11 至 26，最低計 10 公斤",
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "寵物本身及寵物籠具不得列計於免費託運行李之額度內。"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "金紙與酒類（國內線）",
+   "text": "金紙每人限帶 5 公斤，不得合併包裝，每架飛機總量 45 公斤。酒精濃度 24% 至 70% 的酒類，每人攜帶加託運合計最多 5 公升，超過 70% 的不收。榴槤等有異味物品也不收。",
+   "scope": "domestic",
+   "source": "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30",
+   "quote": "本公司僅接受旅客每人限帶5公斤金紙(不得合併包裝)，每架飛機總收運重量45公斤。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "title": "國際線超件費（比照華航）",
+   "text": "國際線行李服務參照華航。台灣往返每件：日韓、港、中國與東南亞主要航點 160 美元，印度與其他亞洲航點 210 美元，緬甸 340 美元。預購價為 152 與 200 美元，柬埔寨與緬甸不在預購費率表內。",
+   "scope": "international",
+   "fee": "每件 USD 160 / 210 / 340；預購 USD 152 / 200",
+   "source": "https://cms-externalcontent-prod.s3.ap-northeast-1.amazonaws.com/ci/announcement/20261006-EB-en.pdf",
+   "quote": "Excess Baggage Charge (USD) Taiwan 160 210 240 270 290 340"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "scope": "international",
+   "title": "國際線單件重量上限（比照華航）",
+   "text": "國際線行李服務參照華航，單件託運行李超過 32 公斤不收。較重的特殊物品須在起飛前至少 48 小時申請並取得同意。",
+   "kg": 32,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "Checked baggage exceeding 32 kg (70 lbs) per item will not be accepted for transport according to regulations."
+  }
+ ],
+ "gaps": [
+  "舊資料只有國內線經濟艙；已補國內線商務艙，以及比照華航的國際線經濟與商務艙。",
+  "國內線商務艙 20 公斤來自定型化契約與旅客須知，但機場服務頁只列經濟艙，目前是否販售國內線商務艙無法確認。",
+  "華航官網對程式下載回 403，沒有繞過；國際線託運與手提的引文為搜尋引擎摘要的整理，不是逐字原文。",
+  "華航與華信頁面沒有另列華信國際線的航點與艙等，範圍以華航「亞洲短程」規定為準；未列豪經艙與長程線。",
+  "華信國內線個人物品只列品項，沒有件數、尺寸與重量上限。",
+  "定型化契約寫隨身行李合計不超過 7 公斤，機場服務頁寫 1 件 7 公斤且個人物品不計入，採用機場服務頁。",
+  "查不到華信國內線的學生、移工或會員行李加額，也查不到嬰兒車的免費託運規定。",
+  "國際線的嬰兒、超大、運動器材與樂器規定華信沒有另列，應參照華航（CI）的規則。",
+  "華航手提行李頁這次無法重新開啟，國際線手提額度沿用前次搜尋摘要，並與本資料庫另行核對過的華航資料一致。"
+ ]
+}

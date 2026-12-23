@@ -1,0 +1,363 @@
+{
+ "iata": "HB",
+ "name": "大灣區航空",
+ "nameEn": "Greater Bay Airlines",
+ "country": "HK",
+ "website": "https://greaterbay-airlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://greaterbay-airlines.com/tw/en_TW/book/flying-with-us/fare-options.html",
+  "https://greaterbay-airlines.com/tw/zh_TW/book/flying-with-us/fare-options.html",
+  "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+  "https://greaterbay-airlines.com/tw/en_TW/book/extras/prepaid-baggage.html",
+  "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/passengers-with-special-needs.html",
+  "https://greaterbay-airlines.com/content/dam/gba/hk/pdf/legal-and-policy/Conditions%20of%20Carriage%20For%20Passenger%20EN%20(eff.%2005Sep25).pdf",
+  "https://greaterbay-airlines.com/hk/en_HK/offers/promotions/GBA-MNL-SUB-Extra-Baggage-2026.html"
+ ],
+ "notes": "票種額度適用大灣區航空自營航班的所有航線，按每位旅客、每個航段計算。特選飛（Premium Go）屬超經艙，其餘四種為經濟艙。兩件式票種的重量為兩件合計，單件不得超過 32 公斤。與其他航空公司聯程時，超件費另有規定，且不能使用預付行李。",
+ "familySets": [
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Go"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex Go",
+    "Value Go",
+    "Go Go",
+    "Go Go Promo"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Go",
+    "特選飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "source": "https://greaterbay-airlines.com/tw/en_TW/book/flying-with-us/fare-options.html",
+   "quote": "Premium Go: Total 40kg / 2pcs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex Go",
+    "自在飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "source": "https://greaterbay-airlines.com/tw/en_TW/book/flying-with-us/fare-options.html",
+   "quote": "Flex Go: Total 40kg / 2pcs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Go",
+    "鍾意飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://greaterbay-airlines.com/tw/en_TW/book/flying-with-us/fare-options.html",
+   "quote": "Value Go: Total 30kg / 2pcs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Go Go",
+    "好想飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://greaterbay-airlines.com/tw/en_TW/book/flying-with-us/fare-options.html",
+   "quote": "Go Go: 20kg / 1pc"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Go Go Promo",
+    "優惠飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://greaterbay-airlines.com/tw/en_TW/book/flying-with-us/fare-options.html",
+   "quote": "Go Go Promo: Available for purchase"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "7kg/1 piece of cabin bag and 1 small personal item (e.g. small handbag, laptop bag or small backpack)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "7kg/1 piece of cabin bag and 1 small personal item (e.g. small handbag, laptop bag or small backpack)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運與嬰兒車",
+   "text": "不占位嬰兒沒有託運與手提額度，但可免費託運兒童安全座椅或嬰兒車。占位嬰兒依所購票種享有相同額度。可折疊且符合手提規定的嬰兒車能帶上機。",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "You may carry a Child Restraint Seat or baby stroller as free check-in baggage when travelling with infants."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預付加購行李",
+   "text": "每位旅客每航段最多加購 1 件 20 公斤，須在起飛前 4 小時完成。官網價 380 港元，客服中心 460 港元。加購後不可退款，改班機也不能轉移。",
+   "fee": "官網 HKD 380；客服中心 HKD 460",
+   "pieces": 1,
+   "kg": 20,
+   "source": "https://greaterbay-airlines.com/tw/en_TW/book/extras/prepaid-baggage.html",
+   "quote": "1 piece 20 kgs | 380 | 460 | 780"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場超件費",
+   "text": "在機場辦理時，每多 1 件託運行李收 780 港元，每件上限 23 公斤，按航段計收。登機門攔下的超件手提行李每件收 240 港元。曼谷與馬尼拉機場只收當地現金。",
+   "fee": "託運每件每航段 HKD 780；登機門攔下的手提每件 HKD 240",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "Per 1 extra Piece | HKD780 (per piece / up to 23kgs)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "託運總重超過票種額度時收 780 港元，最多涵蓋 23 公斤。單件超過 32 公斤的行李，機場不予收運。",
+   "fee": "HKD 780（最多 23 公斤）",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "Any single piece of check-in baggage that exceeds 32kg/70lbs in weight or 203cm/80in long in total dimension will not be accepted at airport."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分、不超過 203 公分者，每件加收 240 港元。超過 203 公分的一般行李不收。",
+   "fee": "每件 HKD 240",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "Per 1 piece of oversized baggage | HKD240 (per piece)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材按一般行李計算並須裝在保護箱或袋內。含包裝三邊合計超過 203 至 277 公分者，須在起飛前至少 72 小時申請；超過 277 公分不收。自行車須放掉輪胎氣，且不得有馬達。",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "Exceed 203cm/80in – Up to 277cm/109in: Pre-approval is required. Please contact our Service Centre at least 72 hours before flight departure."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器依一般託運或手提限制辦理，手提時須裝在保護箱內並能收進置物櫃或座位下。超過重量或尺寸時，須在起飛前至少 72 小時聯絡客服，並按超額行李收費。",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "If your musical instrument exceeds the weight and dimensions restrictions, please contact our Service Centre at least 72 hours prior to flight departure."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "每人最多帶 2 個行動電源，只能隨身，不可託運或放在頭頂置物櫃。飛行途中不得用它替裝置充電，也不得替它充電。100Wh 以下的備用電池最多 20 顆，超過 100Wh 至 160Wh 者最多 2 顆，超過 160Wh 禁止攜帶。",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "With effect from 28 Mar 2026, a maximum of two lithium battery power banks are allowed onboard for each passenger."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱與電動代步車",
+   "text": "鋰電池無法拆除的智慧行李箱不可手提或託運。電池可拆者須拆下並帶進客艙。平衡車、電動滑板等小型電動代步工具一律不收。",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "any smart bag with non-removable lithium battery will not be accepted as carry-on or check-in baggage on your flight"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "無法折疊的手動或電動輪椅須託運，不另收費。請在起飛前至少 48 小時聯絡客服，電動輪椅還要告知電池種類並備妥說明書與測試文件。",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "all non-foldable manual and battery-powered wheelchairs can only be accepted as check-in baggage (free-of-charge)"
+  },
+  {
+   "category": "worker",
+   "from": [
+    "HK"
+   ],
+   "to": [
+    "MNL",
+    "SUB"
+   ],
+   "title": "馬尼拉與泗水勞工優惠票",
+   "text": "在香港或澳門工作的菲律賓、印尼籍移工，往返香港與馬尼拉或泗水時，於官網或 App 用優惠碼 HBLABOR 購買好想飛票種，共可託運 2 件、每件 20 公斤。報到須出示僱員證件，否則加收 2,000 港元。優惠至 2026 年 12 月 31 日止，搭乘期至 2027 年 3 月 26 日。",
+   "pieces": 2,
+   "kg": 20,
+   "source": "https://greaterbay-airlines.com/hk/en_HK/offers/promotions/GBA-MNL-SUB-Extra-Baggage-2026.html",
+   "quote": "Total of 2 pieces of 20kg check-in baggage allowance"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "與其他航空公司聯程",
+   "text": "同一張機票接續其他航空公司往東南亞，或由東南亞接續本航班往日本、韓國時，多 1 件或超重都收 200 美元，最多涵蓋 23 公斤；超大行李與登機門攔下的手提每件 60 美元。接續他航往日本、韓國時依他航規定。預付行李不適用這類行程。",
+   "fee": "超件每件 USD 200；超重 USD 200；超大每件 USD 60",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/baggage.html",
+   "quote": "Per 1 extra Piece | USD200 per piece / up to 23kgs"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙不接受寵物，只有取得認證的導盲犬或輔助犬可陪同視障旅客登機。請先聯絡客服確認文件要求。",
+   "source": "https://greaterbay-airlines.com/tw/en_TW/manage/our-services/passengers-with-special-needs.html",
+   "quote": "While we don’t allow animals onboard, exception is made for a guide dog/assistance dog travelling with a visually impaired passenger in the cabin."
+  }
+ ],
+ "gaps": [
+  "手提尺寸：行李頁只寫三邊合計 115 公分，單邊 56×36×23 公分來自 2025 年 9 月 5 日生效的運輸條款。",
+  "票種表未限定航線，本檔視為適用所有自營航線。",
+  "勞工優惠票屬 Go Go 票種加額，限特定身分與優惠碼，因此只列在特殊規則，不列入 familySets。",
+  "官網中文行動電源公告（2026 年 3 月 28 日）只提禁止替行動電源充電；英文行李頁另禁止用它替其他裝置充電，採較嚴格且較完整的後者。"
+ ]
+}

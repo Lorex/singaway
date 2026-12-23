@@ -1,0 +1,804 @@
+{
+  "iata": "AZ",
+  "name": "義大利航空",
+  "nameEn": "ITA Airways",
+  "country": "IT",
+  "website": "https://www.ita-airways.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.ita-airways.com/en_us/fly-ita/baggage/checked-baggage.html",
+    "https://www.ita-airways.com/gb/en/book-and-prepare/travel-information/baggage/checked-baggage",
+    "https://www.ita-airways.com/it/it/book-and-prepare/travel-information/baggage/free-baggage-allowance",
+    "https://www.ita-airways.com/xx/en/manage-my-bookings/extra-services/extra-baggage/extra-baggage-terms-and-conditions",
+    "https://www.ita-airways.com/us/en/book-and-prepare/travel-information/baggage/carry-on-baggage",
+    "https://www.ita-airways.com/us/en/book-and-prepare/flightpass/all-destinations/flightpass-all-destinations-faq",
+    "https://www.ita-airways.com/us/en/support/support-faq/baggage-faq",
+    "https://www.ita-airways.com/us/en/book-and-prepare/travel-information/baggage/special-baggage",
+    "https://upgradedpoints.com/travel/airlines/ita-airways-baggage-fees/",
+    "https://baggagepolicies.com/ita-airways-baggage-policy/",
+    "https://en.wikipedia.org/wiki/ITA_Airways",
+    "https://www.ita-airways.com/ch/en/book-and-prepare/travel-information/baggage/checked-baggage",
+    "https://www.ita-airways.com/us/en/world-of-ita-airways/travel-classes/business-class-medium-haul",
+    "https://www.ita-airways.com/en_en/fly-ita/travel-classes/superior.html",
+    "https://www.ita-airways.com/us/en/book-and-prepare/travel-information/baggage/electronic-devices-and-batteries",
+    "https://www.ita-airways.com/us/en/book-and-prepare/other-requests/families-and-children/flying-with-a-baby"
+  ],
+  "notes": "官網封鎖自動存取，官方規則取自搜尋引擎對官網頁面的摘要。以下為第三方資料：歐洲與北非線 Business Classic、加納與塞內加爾出發的 Comfort、豪華經濟艙手提件數，以及會員、寵物和多數費用。Basic 只含個人物品。日本線去程與回程的 Comfort 額度不同。義大利國內線高階艙等名為 Superior。實際額度以機票為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Light",
+        "Comfort",
+        "Comfort Plus",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Light",
+        "Comfort",
+        "Comfort Plus",
+        "Green",
+        "Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Economy Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.ita-airways.com/ch/en/book-and-prepare/travel-information/baggage/checked-baggage",
+      "quote": "no checked bag for Economy Basic/Light（搜尋摘要）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.ita-airways.com/xx/en/manage-my-bookings/extra-services/extra-baggage/extra-baggage-terms-and-conditions",
+      "quote": "The Economy Light fare does not include any checked free baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort",
+        "Economy Comfort",
+        "Classic",
+        "Economy Classic",
+        "Comfort Plus",
+        "Economy Comfort Plus",
+        "Flex",
+        "Economy Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.ita-airways.com/it/it/book-and-prepare/travel-information/baggage/free-baggage-allowance",
+      "quote": "un bagaglio in stiva fino a 23 kg per le tariffe No Light"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Economy Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.ita-airways.com/ch/en/book-and-prepare/travel-information/baggage/checked-baggage",
+      "quote": "no checked bag for Economy Basic/Light（搜尋摘要）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.ita-airways.com/xx/en/manage-my-bookings/extra-services/extra-baggage/extra-baggage-terms-and-conditions",
+      "quote": "The Economy Light fare does not include any checked free baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort",
+        "Economy Comfort",
+        "Classic",
+        "Economy Classic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.ita-airways.com/en_us/fly-ita/baggage/checked-baggage.html",
+      "quote": "1 × 23 kg on flights from Italy and Europe to Japan in Economy Comfort"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort Plus",
+        "Economy Comfort Plus",
+        "Flex",
+        "Economy Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.ita-airways.com/en_us/fly-ita/baggage/checked-baggage.html",
+      "quote": "2 × 23 kg in Economy Comfort Plus and Economy Flex"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Economy Basic"
+      ],
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.ita-airways.com/ch/en/book-and-prepare/travel-information/baggage/checked-baggage",
+      "quote": "no checked bag for Economy Basic/Light（搜尋摘要）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.ita-airways.com/xx/en/manage-my-bookings/extra-services/extra-baggage/extra-baggage-terms-and-conditions",
+      "quote": "The Economy Light fare does not include any checked free baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort",
+        "Economy Comfort",
+        "Classic",
+        "Economy Classic",
+        "Comfort Plus",
+        "Economy Comfort Plus",
+        "Flex",
+        "Economy Flex"
+      ],
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.ita-airways.com/ch/en/book-and-prepare/travel-information/baggage/checked-baggage",
+      "quote": "2 × 23 kg on flights to/from Japan"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Economy Basic"
+      ],
+      "from": [
+        "GH",
+        "SN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.ita-airways.com/ch/en/book-and-prepare/travel-information/baggage/checked-baggage",
+      "quote": "no checked bag for Economy Basic/Light（搜尋摘要）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "GH",
+        "SN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.ita-airways.com/xx/en/manage-my-bookings/extra-services/extra-baggage/extra-baggage-terms-and-conditions",
+      "quote": "The Economy Light fare does not include any checked free baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort",
+        "Economy Comfort",
+        "Classic",
+        "Economy Classic"
+      ],
+      "from": [
+        "GH",
+        "SN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "notes": "第三方資料，官網頁面未能開啟核對。",
+      "source": "https://upgradedpoints.com/travel/airlines/ita-airways-baggage-fees/",
+      "quote": "Economy 1 bag (23 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort Plus",
+        "Economy Comfort Plus",
+        "Flex",
+        "Economy Flex",
+        "Green",
+        "Economy Green"
+      ],
+      "from": [
+        "GH",
+        "SN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.ita-airways.com/ch/en/book-and-prepare/travel-information/baggage/checked-baggage",
+      "quote": "2 × 23 kg on flights from Accra and Dakar in Economy Comfort Plus, Economy Green and Economy Flex"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.ita-airways.com/en_us/fly-ita/baggage/checked-baggage.html",
+      "quote": "two 23 kg bags for Premium Economy"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.ita-airways.com/us/en/book-and-prepare/flightpass/all-destinations/flightpass-all-destinations-faq",
+      "quote": "two checked bags up to a maximum of 32 kg each is allowed"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Saver",
+        "Business Saver"
+      ],
+      "from": [
+        "@EUROPE"
+      ],
+      "to": [
+        "@EUROPE",
+        "@NORTH_AFRICA"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.ita-airways.com/us/en/world-of-ita-airways/travel-classes/business-class-medium-haul",
+      "quote": "Business Saver: one free checked bag of 23 kg（搜尋摘要）"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Classic",
+        "Business Classic"
+      ],
+      "from": [
+        "@EUROPE"
+      ],
+      "to": [
+        "@EUROPE",
+        "@NORTH_AFRICA"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "notes": "第三方資料，官網頁面未能開啟核對。",
+      "source": "https://upgradedpoints.com/travel/airlines/ita-airways-baggage-fees/",
+      "quote": "Business Classic: 1 bag (32 kg) from/to Europe and North Africa"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Flex",
+        "Business Flex"
+      ],
+      "from": [
+        "@EUROPE"
+      ],
+      "to": [
+        "@EUROPE",
+        "@NORTH_AFRICA"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "notes": "官網中程商務艙頁另寫每件 23 公斤，與常見問題及行李頁的 32 公斤不一致。",
+      "source": "https://www.ita-airways.com/us/en/book-and-prepare/flightpass/all-destinations/flightpass-all-destinations-faq",
+      "quote": "For international Business Class … two checked bags up to a maximum of 32 kg each is allowed"
+    },
+    {
+      "cabin": "business",
+      "from": [
+        "IT"
+      ],
+      "to": [
+        "IT"
+      ],
+      "scope": "domestic",
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.ita-airways.com/en_en/fly-ita/travel-classes/superior.html",
+      "families": [
+        "Superior",
+        "Superior Classic"
+      ],
+      "pieces": 1,
+      "quote": "1 free 23 kg item of baggage in the hold",
+      "notes": "Superior 為國內線的高階艙等。"
+    },
+    {
+      "cabin": "business",
+      "from": [
+        "IT"
+      ],
+      "to": [
+        "IT"
+      ],
+      "scope": "domestic",
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.ita-airways.com/en_en/fly-ita/travel-classes/superior.html",
+      "families": [
+        "Superior Flex"
+      ],
+      "pieces": 2,
+      "quote": "2 free 23 kg items of baggage in the hold with Superior Flex"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Economy Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.ita-airways.com/us/en/book-and-prepare/travel-information/baggage/carry-on-baggage",
+      "quote": "the Economy Basic fare does not include hand baggage, only an accessory"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light",
+        "Comfort",
+        "Economy Comfort",
+        "Comfort Plus",
+        "Economy Comfort Plus",
+        "Flex",
+        "Economy Flex",
+        "Classic",
+        "Economy Classic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.ita-airways.com/us/en/book-and-prepare/travel-information/baggage/carry-on-baggage",
+      "quote": "If you have purchased a Light, Comfort or Flex fare, you can bring one cabin bag up to 8kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "notes": "官網只列各艙通用的手提規定，沒有單獨說明豪華經濟艙；件數為第三方資料。",
+      "source": "https://baggagepolicies.com/ita-airways-baggage-policy/",
+      "quote": "Premium Economy: 1 bag, 8 kg; 1 free personal item"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.ita-airways.com/lhg/it/en/business-class",
+      "quote": "For medium- and long-haul flights, the allowance includes 2 checked bags weighing up to 32 kg each and 2 carry-on bags weighing up to 8 kg, plus one personal item"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kg": 10,
+      "title": "不占位嬰兒與嬰兒車",
+      "text": "不占位的 2 歲以下嬰兒，同行成人可多帶 1 件 10 公斤以內的行李；買 Light 票種時只能多帶嬰兒車和一個小包。可完全折疊的嬰兒車免費託運，多數機場可推到登機門再交運。",
+      "source": "https://www.ita-airways.com/us/en/book-and-prepare/other-requests/families-and-children/flying-with-a-baby",
+      "quote": "If an infant travels on a guardian's lap, the guardian can bring an extra bag weighing up to 10 kg."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "占位嬰兒與兒童",
+      "text": "占位嬰兒與 2 至 11 歲兒童，可另有 1 件 8 公斤以內手提和 1 件 23 公斤以內託運行李。",
+      "pieces": 1,
+      "kg": 23,
+      "source": "https://www.ita-airways.com/us/en/book-and-prepare/other-requests/families-and-children/flying-with-a-baby",
+      "quote": "If the infant has their own seat, their companion is allowed to bring an additional carry-on bag (up to 8 kg) and one checked bag (up to 23 kg)."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "fee": "每段 €60–140",
+      "title": "Economy Light 加購第一件",
+      "text": "Economy Light 不含託運，可加購 23 公斤行李。金額為第三方整理：義大利國內約 €60，歐洲、阿爾及利亞與突尼西亞約 €70，其他航線約 €100–140。",
+      "source": "https://upgradedpoints.com/travel/airlines/ita-airways-baggage-fees/",
+      "quote": "Economy Light 1st piece: Italy €60, Europe, Algeria, Tunisia €70, Los Angeles €140"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "fee": "第二件約 €55–230，第三件約 €150–250",
+      "title": "超件費",
+      "text": "已含託運的票種加購第二件，義大利國內約 €55–85，歐洲約 €60–95，長程約 €90–230。第三件約 €150–250。金額依票種與購買管道不同，為第三方整理。",
+      "source": "https://upgradedpoints.com/travel/airlines/ita-airways-baggage-fees/",
+      "quote": "Economy Classic 2nd piece: Italy €85 / €65; 3rd €200 / €150"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "kg": 32,
+      "fee": "國內與歐洲約 €60，美國線約 €85，其他航線約 €75–100，美國與埃及間約 €150",
+      "title": "超重行李",
+      "text": "託運行李每件原則上經濟艙 23 公斤、商務艙 32 公斤。23 至 32 公斤要付超重費，超過 32 公斤不收。費用與不收門檻為第三方整理。",
+      "source": "https://www.ita-airways.com/us/en/support/support-faq/baggage-faq",
+      "quote": "each checked bag must not exceed 23 kg (Economy Class) or 32 kg (Business Class)"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "maxLinearCm": 203,
+      "fee": "國內約 €60，歐洲與北非約 €80，其他航線約 €250–300",
+      "title": "超大行李",
+      "text": "每件三邊合計上限為 158 公分。第三方資料列出 158 至 203 公分要付超大費，超過 203 公分須走貨運。",
+      "source": "https://www.ita-airways.com/xx/en/manage-my-bookings/extra-services/extra-baggage/extra-baggage-terms-and-conditions",
+      "quote": "A single piece of baggage cannot exceed 158 cm in total (width + height + depth)."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "maxLinearCm": 300,
+      "fee": "第三方整理：小型器材約 €40–75，大型器材約 €60–125",
+      "title": "運動器材",
+      "text": "運動器材要另外付費，並在訂票時或出發前向客服申請。三邊合計不得超過 300 公分，超過 23 公斤另付超重費。帶特殊行李不能用網路報到。",
+      "source": "https://www.ita-airways.com/us/en/book-and-prepare/travel-information/baggage/special-baggage",
+      "quote": "Equipment must not exceed 300 cm in total dimensions (length + width + height), and items over 23 kg incur excess baggage fees."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "kg": 32,
+      "title": "樂器",
+      "text": "55 × 40 × 23 公分、8 公斤以內並裝在硬盒的樂器，可以代替手提帶上機。超過就要在起飛 48 小時前向客服申請加購座位。託運依一般行李收費，最重 32 公斤，也要提前 48 小時申請。",
+      "source": "https://www.ita-airways.com/us/en/book-and-prepare/travel-information/baggage/special-baggage",
+      "quote": "If your musical instrument exceeds 55 x 40 x 23 cm in size and/or 8 kg in weight, you must contact the Customer Information Assistance Office at least 48 hours before flight departure"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "Miles & More 會員加額",
+      "text": "ITA 的 Volare 計畫已於 2026 年 3 月 31 日結束，改用 Miles & More。第三方資料列出 Frequent Traveller 會員多 1 件託運，實際件數請以機票為準。",
+      "source": "https://baggagepolicies.com/ita-airways-baggage-policy/",
+      "quote": "Frequent Traveller gets +1 checked piece on ITA"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "kg": 10,
+      "title": "寵物",
+      "text": "犬貓可進客艙，連籠上限 10 公斤，也可託運到貨艙。每班名額有限，要事先預訂。此為第三方整理的資料。",
+      "source": "https://baggagepolicies.com/ita-airways-baggage-policy/",
+      "quote": "Cats and dogs can travel in the cabin (max 10 kg / 22 lb including carrier) or in the hold."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "行動電源與備用電池",
+      "text": "每人最多帶 2 個行動電源，只能放手提，不能託運。100 Wh 以內可直接攜帶，100 至 160 Wh 要在訂票時向客服申請核准。飛行中不能用行動電源替其他裝置充電，也不能用機上電源替它充電，攜帶式醫療器材除外。",
+      "source": "https://www.ita-airways.com/us/en/book-and-prepare/travel-information/baggage/electronic-devices-and-batteries",
+      "quote": "Each passenger may carry a maximum of two power banks, regardless of their capacity (Wh)."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "電動平衡車與故障電池",
+      "text": "電動平衡車、獨輪車等以鋰電池驅動的個人代步工具一律不收，拆下電池也不行。損壞、瑕疵或遭召回的鋰電池與電子裝置，手提和託運都不能帶。",
+      "source": "https://www.ita-airways.com/us/en/book-and-prepare/travel-information/baggage/electronic-devices-and-batteries",
+      "quote": "Self-balancing devices or personal mobility devices powered by lithium batteries are not permitted for transportation, even if the battery is disconnected or removed"
+    }
+  ],
+  "gaps": [
+    "官網（含 WebFetch）全部回應 403，頁面未能親自開啟。引文取自搜尋摘要，可能不是逐字原文，部分頁面屬舊版網站。",
+    "沙烏地線可能另有額度，但查不到適用票種，未列例外。",
+    "第三方費用表顯示 Classic Plus 在義大利與歐洲線可能含第二件，舊資料的官網來源為 1 件，採 1 件。",
+    "第三方用的票種名 Classic、Classic Plus 視為官網的 Comfort、Comfort Plus，這個對應是推斷，官網未能核實。",
+    "豪華經濟艙是否分票種未能確認，官網摘要只列 2 件 23 公斤。",
+    "歐洲中程線商務艙票種未能確認列全：官網提到 Business Saver（1 件 23 公斤），第三方寫 Business Classic（1 件 32 公斤），另有 Base 票種查不到額度，因此沒有列商務艙 familySets。",
+    "商務艙中程線每件重量官網互相矛盾：中程商務艙頁寫 2 件 23 公斤，行李頁與 Flight Pass 常見問題寫 2 件 32 公斤，採後者。",
+    "國內線高階艙等：Superior 頁寫一般票 1 件、Superior Flex 2 件，各 23 公斤；Flight Pass 常見問題寫國內商務艙 2 件 23 公斤。Superior 頁屬舊版網站，是否仍為現行版本未能確認。",
+    "商務艙手提：長程商務艙頁的搜尋摘要寫 2 件各 8 公斤，Flight Pass 常見問題寫 1 件，採較低的 1 件。",
+    "Green 票種只在阿克拉與達卡出發的額度中看到，其他航線額度未能確認。",
+    "個人物品官網為 40 × 30 × 15 公分，第三方寫 45 × 36 × 20 公分，採官網。",
+    "商務艙手提件數官網說法不一：商務艙專頁與免費額度頁寫 2 件，常見問題寫 1 件，採用專頁。內容取自搜尋引擎對官網頁面的摘要。"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "iata": "IY",
+  "name": "葉門航空",
+  "nameEn": "Yemenia",
+  "country": "YE",
+  "website": "https://yemenia.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://yemenia.com/faqs",
+    "https://mumbai.yemenia.com/",
+    "https://www.alternativeairlines.com/yemenia"
+  ],
+  "notes": "官網在查詢當日無法連線（伺服器逾時），官方規則取自搜尋引擎對官網頁面的摘要。印度出發的額度來自官網孟買站的阿拉伯文頁面，未標日期。其他國際線額度為第三方資料，來自訂票平台 Alternative Airlines，頁面內容約為 2022 年，且採計件制，與孟買站的計重制不同，請以機票記載為準。國內線託運額度查不到。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://www.alternativeairlines.com/yemenia",
+      "quote": "Passengers flying in Economy Class on Yemenia flights are entitled to one item of checked baggage that must not exceed the weight of 23kg.",
+      "notes": "第三方資料，未經官網證實。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "source": "https://www.alternativeairlines.com/yemenia",
+      "quote": "Passengers flying in Business Class on Yemenia flights are entitled to two items of checked baggage. Each piece of baggage must weigh no more than 32kg per piece.",
+      "notes": "第三方資料，未經官網證實。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "totalKg": 30,
+      "source": "https://mumbai.yemenia.com/",
+      "quote": "30 kg for economy passengers（搜尋摘要，適用印度出發旅客）",
+      "notes": "官網孟買站頁面，未標日期。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "totalKg": 40,
+      "source": "https://mumbai.yemenia.com/",
+      "quote": "40 kg for business class passengers（搜尋摘要，適用印度出發旅客）",
+      "notes": "官網孟買站頁面，未標日期。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        38,
+        20
+      ],
+      "source": "https://yemenia.com/faqs",
+      "quote": "one carry-on bag with dimensions of 55 * 38 * 20 cm (maximum weight of 7 kg)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        38,
+        20
+      ],
+      "source": "https://yemenia.com/faqs",
+      "quote": "one carry-on bag with dimensions of 55 * 38 * 20 cm (maximum weight of 7 kg)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "印度出發的嬰兒託運額度",
+      "text": "從印度出發的未滿 2 歲嬰兒可託運 10 公斤。",
+      "oneWay": true,
+      "kg": 10,
+      "source": "https://mumbai.yemenia.com/",
+      "quote": "10 kg for infants under two（搜尋摘要，適用印度出發旅客）"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "*"
+      ],
+      "oneWay": true,
+      "title": "印度出發的超重費",
+      "text": "從印度出發，託運行李超過免費額度時，按每公斤收費。",
+      "fee": "每公斤 INR 725",
+      "source": "https://mumbai.yemenia.com/",
+      "quote": "the extra kilogram rate is 725 rupees（搜尋摘要，原文為阿拉伯文）"
+    }
+  ],
+  "gaps": [
+    "官網 yemenia.com 與其孟買、開羅分站當日都回應 522，無法開啟頁面核對原文。",
+    "印度出發採計重（30／40 公斤），第三方寫的一般額度採計件（1 件 23 公斤／2 件 32 公斤），無法確認孟買站的計重額度是否也適用其他航線。",
+    "兩個來源都只依艙等給單一額度，沒有提到票種，因此 familySets 以整艙一致填寫；查不到官網的票種表可佐證。",
+    "官網只寫每位旅客 1 件 7 公斤手提，沒有另列商務艙額度。",
+    "國內線託運額度查不到。",
+    "查不到單件上限、超大、印度以外的超件費、嬰兒車、運動器材、樂器與行動電源規定。"
+  ],
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ]
+}

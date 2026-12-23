@@ -1,0 +1,221 @@
+{
+  "iata": "P6",
+  "name": "Pascan Aviation",
+  "nameEn": "Pascan Aviation",
+  "country": "CA",
+  "website": "https://pascan.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://pascan.com/customer-information/baggage-information/?lang=en",
+    "https://pascan.com/informations-clients/bagages/",
+    "https://pascan.com/customer-information/pricing-options/?lang=en",
+    "https://pascan.com/?lang=en",
+    "https://pascan.com/pascan-aviation/our-fleet/?lang=en"
+  ],
+  "notes": "加拿大魁北克省的區域航空，以 33 人座 Saab 340B 飛國內線，只有經濟艙。票種有 Altitude、Access、Avantage、Promo，官網行李頁寫明每位旅客額度相同，因此不分票種。法文與英文行李頁內容一致。官網沒有說明費用是否含稅。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "1 confirmed 50lb checked bag per passenger."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 6,
+      "maxCm": [
+        38,
+        33,
+        18
+      ],
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        30,
+        25,
+        20
+      ],
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "Maximum weight of 13lbs / Maximum dimension 15in x 13in x 7in."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "超件費",
+      "text": "第 2 件 57.49 加元，第 3 件起每件 114.98 加元。超件行李視空位承運，可能搭不同班機，或先在中途站卸下。",
+      "fee": "CAD 57.49–114.98／件",
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "2nd bag $57.49 and 3rd bag or more $114.98"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "單件上限 23 公斤",
+      "text": "任何一件行李都不得超過 50 磅（23 公斤），官網沒有提供付費超重的選項。",
+      "kg": 23,
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "No individual piece of luggage should exceed 50 lbs."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "託運尺寸上限",
+      "text": "託運行李長寬高合計不得超過 158 公分（62 英吋）。",
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "The maximum dimension (length + width + height) is 62 linear inches."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "嬰兒用品免費",
+      "text": "帶未滿 2 歲、坐大人腿上的嬰兒，家長可免費多帶 2 件嬰兒用品，例如嬰兒車、遊戲床、安全座椅，每件最重 50 磅（23 公斤）。滿 2 歲的兒童額度與大人相同。嬰兒車也可機邊交運，最大 42 × 16 × 6 英吋。",
+      "pieces": 2,
+      "kg": 23,
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "entitled to two additional items of up to 50lbs each (stroller, playpen, car seat) at no charge"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "Valet 機邊交運",
+      "text": "可把手提行李改為機邊交運，限重 13 磅（約 6 公斤），尺寸 21 × 9 × 15 英吋；沒帶個人物品時可放寬到 20 磅（約 9 公斤）。選擇機邊交運後，就不能再帶手提行李進客艙。",
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "Valet baggage replaces cabin baggage, so it is impossible for a passenger to have both."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "運動器材",
+      "text": "高爾夫球袋、腳踏車、滑雪板、潛水裝備、風箏衝浪板等每件收 114.98 加元，每件最重 23 公斤，滑雪板與衝浪板最長 9 英尺（約 274 公分）。冰球袋不另收費，但占用託運額度。須在 48 小時前告知訂位中心，每班最多收 2 件。",
+      "kg": 23,
+      "fee": "CAD 114.98／件",
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "A fee of $114.98 is applicable to all sports items or equipment."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "樂器",
+      "text": "樂器每航段收 86.23 加元，不占託運額度，託運時最重 23 公斤。機邊交運最大 42 × 16 × 6 英吋、20 磅，會取代手提行李。大提琴、低音提琴等大型樂器不收。",
+      "fee": "CAD 86.23／航段",
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "Large instruments such as cellos or double basses are not permitted on board our aircraft."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "輔具與醫療器材免費",
+      "text": "拐杖、助行器等行動輔具，以及睡眠呼吸器、個人製氧機等醫療器材，可在手提額度外免費攜帶。",
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "The following items are permitted at all times free of charge, in addition to the cabin baggage allowance"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "寵物",
+      "text": "只收貓狗，每人 1 隻、每班最多 2 隻，每航段 86.23 加元，須在 72 小時前預約。籠子算手提行李，最大 15 × 13 × 9 英吋，連籠最重 20 磅（9 公斤），寵物須滿 10 週大。",
+      "fee": "CAD 86.23／航段",
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "A fee of $86.23 per segment applies to the reservation."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "運動用槍枝與彈藥",
+      "text": "旅客須滿 18 歲。槍枝只能託運，要退彈、上鎖並放進不透明硬箱，每箱最多 2 支。彈藥每人最多 11 磅（5 公斤），須與槍枝分開包裝。",
+      "source": "https://pascan.com/customer-information/baggage-information/?lang=en",
+      "quote": "The maximum ammunition weight must not exceed 11 lbs/passenger."
+    }
+  ],
+  "gaps": [
+    "首頁的區域航空補助說明（2026-12 更新）寫行李費依票種規則而定，但票種頁沒有列出行李差異，行李頁（2026-08 更新）寫每位旅客都有 1 件 50 磅。本檔採用行李頁。",
+    "查不到行動電源與備用鋰電池的規定。",
+    "官網沒有連出完整的國內線運價規章，無法核對條款。"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "iata": "PL",
+  "name": "Amazone Airlines",
+  "nameEn": "Amazone Airlines",
+  "country": "BJ",
+  "website": "https://flyamazoneair.bj",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://flyamazoneair.bj/faqs",
+    "https://flyamazoneair.bj/article/rlocz/glossaire-termes-aeriens",
+    "https://flyamazoneair.bj/informations/services/uquwo/vols-reguliers",
+    "https://flyamazoneair.bj/politic/conditions-generals-ventes",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=PL",
+    "https://en.wikipedia.org/wiki/List_of_airlines_of_Benin"
+  ],
+  "notes": "貝南的國家航空，2026 年 3 月 23 日開航，目前飛科托努至帕拉庫。IATA 官方代碼查詢把 PL 列給 Amazone Airlines，該公司官網也寫自己的代碼是 PL。維基百科仍把 PL 寫在巴哈馬的 Southern Air Charter 名下，但 IATA 查詢查不到該公司，因此本檔不收錄其規則。官網常見問題只寫託運「依艙等 23 至 30 公斤」，本檔把下限 23 公斤列為經濟艙、上限 30 公斤列為商務艙，此對應是依文意推定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://flyamazoneair.bj/faqs",
+      "quote": "1 bagage à main (7 kg) + 1 bagage en soute (23-30 kg selon la classe)."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 30,
+      "source": "https://flyamazoneair.bj/faqs",
+      "quote": "1 bagage à main (7 kg) + 1 bagage en soute (23-30 kg selon la classe)."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "source": "https://flyamazoneair.bj/faqs",
+      "quote": "1 bagage à main (7 kg) + 1 bagage en soute (23-30 kg selon la classe)."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "source": "https://flyamazoneair.bj/faqs",
+      "quote": "1 bagage à main (7 kg) + 1 bagage en soute (23-30 kg selon la classe)."
+    }
+  ],
+  "special": [
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物同行",
+      "text": "可以帶寵物搭機，但有條件限制，須在至少 48 小時前聯絡航空公司安排。",
+      "source": "https://flyamazoneair.bj/faqs",
+      "quote": "Oui, sous conditions. Contactez-nous au moins 48 heures avant pour organiser le transport."
+    }
+  ],
+  "gaps": [
+    "官網只寫託運 23 至 30 公斤依艙等而定，未逐艙列出；經濟艙 23、商務艙 30 為推定。商務艙因此未填 familySets。",
+    "官網提到促銷與 Flex 票價，但未說明各票種的託運額度是否不同。",
+    "常見問題提到「完整行李政策」，但官網找不到該頁，因此查不到託運與手提尺寸、個人物品、嬰兒、超重、超大、超件費、運動器材、樂器與行動電源規則。",
+    "訂位系統的航班查詢結果頁出現驗證碼，未繼續查各票種額度。",
+    "官網介紹的阿必尚、拉哥斯國際線是否已開航未能確認（首頁仍標示拉哥斯即將開放）。",
+    "原任務的 Southern Air Charter 沒有查到有效的 IATA 代碼（SO 與公司名稱在 IATA 查詢皆無結果），其官網行李規則無法對應到代碼，未收錄。"
+  ]
+}

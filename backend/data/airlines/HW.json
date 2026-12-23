@@ -1,0 +1,198 @@
+{
+ "iata": "HW",
+ "name": "北萊特航空",
+ "nameEn": "North-Wright Airways",
+ "country": "CA",
+ "website": "https://north-wrightairways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://north-wrightairways.com/flights/",
+  "https://north-wrightairways.com/wp-content/uploads/2023/08/NWA-Tariff-Manual-May-2021-Final.pdf",
+  "https://north-wrightairways.com/schedule/",
+  "https://north-wrightairways.com/air-passenger-protection-regulations/"
+ ],
+ "notes": "加拿大西北地區的區域航空，以諾曼韋爾斯為基地，全為加拿大國內線，只有經濟艙。免費額度是手提與託運合計 60 磅（27 公斤），帶手提行李時，託運可用的重量要扣掉手提重量。官網現行頁面與 2021 年 5 月生效的運價規章寫法不同，額度以現行頁面為準，尺寸取自運價規章。只有 Beech 1900D 可帶手提行李。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "totalKg": 27,
+   "maxLinearCm": 158,
+   "source": "https://north-wrightairways.com/flights/",
+   "quote": "The complimentary baggage allowance for North-Wright Airways allows customers to have a combined weight of 60 pounds."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    38,
+    35,
+    30
+   ],
+   "source": "https://north-wrightairways.com/flights/",
+   "quote": "Carry-on baggage is limited to 13 pounds, and must fit in the prescribed space"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "title": "只有 Beech 1900D 可帶手提行李",
+   "text": "只有 Beech 1900D 機型可帶手提行李上機，上限 13 磅（約 6 公斤），並須放得進報到處的量測框。手提重量會計入 60 磅的免費總額度。其他機型的行李一律託運。",
+   "source": "https://north-wrightairways.com/flights/",
+   "quote": "the only aircraft that allows carry-on or unchecked baggage is the Beech 1900D."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "title": "超過 60 磅須付超重費",
+   "text": "每位旅客的手提與託運行李合計超過 60 磅（27 公斤）的部分算超額行李，須另外付費。官網沒有公布每磅費率，請向航空公司查詢。",
+   "source": "https://north-wrightairways.com/flights/",
+   "quote": "Anything over 60 pounds is considered excess, and fees will apply."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "title": "單件尺寸上限",
+   "text": "託運行李每件三邊合計以 158 公分（62 吋）為限，超過須付超額行李費。超出免費額度的行李若未事先安排，可能改由後續航班運送。",
+   "source": "https://north-wrightairways.com/wp-content/uploads/2023/08/NWA-Tariff-Manual-May-2021-Final.pdf",
+   "quote": "Overweight/oversize … over 60 LB / 27 Kg or over Linear dimension of 62 inches or 158 cm"
+  },
+  {
+   "category": "other",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "title": "候補機票只有 30 磅",
+   "text": "持空位候補（standby）機票的旅客，手提與託運行李合計只有 30 磅（約 14 公斤）免費額度。",
+   "kg": 14,
+   "source": "https://north-wrightairways.com/flights/",
+   "quote": "Passengers on space-available or standby tickets have a total combined baggage allowance of 30 pounds."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "title": "輔具免費託運",
+   "text": "身心障礙旅客的輔具可在免費行李額度外另外運送，不收費。需要輪椅等特殊協助時，請在 48 小時前通知訂位人員。",
+   "source": "https://north-wrightairways.com/flights/",
+   "quote": "North-Wright will transport assistive devices for persons with disabilities in addition to the baggage allowances"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "title": "樂器加收 25 加幣",
+   "text": "攜帶樂器須在至少 48 小時前通知，並加收 25 加幣手續費，重量計入免費行李額度。託運樂器含箱以 27 公斤、三邊合計 158 公分為限。",
+   "fee": "CAD 25",
+   "source": "https://north-wrightairways.com/flights/",
+   "quote": "To transport your musical instrument, an admin fee of $25 will be charged on top of the ticket purchased."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "title": "寵物手提與託運",
+   "text": "小型寵物連籠 10 磅（約 4.5 公斤）以內可手提，收 25 加幣，僅限 Beech 1900D。連籠 100 磅（約 45 公斤）以內可託運，收 100 加幣。寵物與行李合計超過 60 磅另收超重費。須在 48 小時前通知，不接受鐵絲籠。",
+   "fee": "手提 CAD 25；託運 CAD 100",
+   "source": "https://north-wrightairways.com/flights/",
+   "quote": "Passengers that travel with their pets as checked baggage must pay a $100 carriage fee on top of the ticket price."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "只接受狩獵或運動用的槍枝與彈藥，並須託運。槍枝不得裝彈，保險須關上，且包裝妥當。",
+   "source": "https://north-wrightairways.com/wp-content/uploads/2023/08/NWA-Tariff-Manual-May-2021-Final.pdf",
+   "quote": "Firearms and ammunition for hunting and sporting purposes will be accepted as checked baggage provided the firearms are not loaded"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "title": "嬰兒座位規定",
+   "text": "未滿 24 個月的嬰兒由 18 歲以上成人抱在腿上可免費搭乘，每位成人限帶 1 名。購買座位的嬰兒須使用核准的兒童安全座椅，並照票價付費。官網沒有寫嬰兒的行李額度。",
+   "source": "https://north-wrightairways.com/wp-content/uploads/2023/08/NWA-Tariff-Manual-May-2021-Final.pdf",
+   "quote": "An infant for whom a seat is purchased must be properly secured in an approved child restraint device and will be assessed the applicable fare."
+  }
+ ],
+ "gaps": [
+  "運價規章（2021-05-01 生效）寫託運 1 件 50 磅、手提 1 件 10 磅，官網現行頁面寫合計 60 磅、手提 13 磅，採用現行頁面",
+  "超重費每磅費率列在未公開的 Table 47C",
+  "查不到嬰兒行李額度，也查不到嬰兒車與汽車座椅的免費託運規定",
+  "查不到運動器材規定",
+  "查不到旅客自帶鋰電池與行動電源規定。官網只說 UN3480/3481 鋰離子電池貨件不上客機，屬於貨運規定",
+  "運價規章的客艙寵物上限為 20 磅，官網現行頁面為 10 磅，採用現行頁面",
+  "官網對本機連線回 520 錯誤，內容由網頁擷取工具取得。班表頁當時無法載入航班資料"
+ ]
+}

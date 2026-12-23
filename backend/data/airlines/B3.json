@@ -1,0 +1,383 @@
+{
+  "iata": "B3",
+  "name": "不丹航空",
+  "nameEn": "Bhutan Airlines",
+  "country": "BT",
+  "website": "https://www.bhutanairlines.bt",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/baggage-allowance",
+    "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/excess-baggage",
+    "https://www.bhutanairlines.bt/services/in-flight-services/baggage-baggage",
+    "https://www.bhutanairlines.bt/services/ancillary-services/duplicate-of-upgrades",
+    "https://www.bhutanairlines.bt/services/ancillary-services/priority-baggage-tagging",
+    "https://www.bhutanairlines.bt/services/special-assistance/travelling-with-pets",
+    "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/restrictions",
+    "https://www.bhutanairlines.bt/assets/bhutan-airlines-images/assets/uploads/Conditions%20of%20Carriage.pdf",
+    "https://www.bhutanairlines.bt/services/ground-services/upgrades",
+    "https://www.bhutanairlines.bt/services/special-assistance/guests-and-disabilities",
+    "https://www.bhutanairlines.bt/assets/bhutan-airlines-images/pdf/SCHEDULE.pdf"
+  ],
+  "notes": "Bhutan Airlines（Tashi Air）是民營航空，與國營的雷龍航空（Drukair，KB）不同。託運採計重制，官網公布各艙標準額度，未分票種。加爾各答－曼谷、加德滿都－德里兩條不經帕羅的航段，官網說額度會因航段與票種而異，未公布數字，以機票所示為準，因此不列規則。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "PBH"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 40,
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/baggage-allowance",
+      "quote": "International Sectors for all types of Passengers: Business Class | 40 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BKK"
+      ],
+      "to": [
+        "GAY"
+      ],
+      "totalKg": 40,
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/baggage-allowance",
+      "quote": "International Sectors for all types of Passengers: Business Class | 40 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "GAY"
+      ],
+      "to": [
+        "PBH"
+      ],
+      "totalKg": 30,
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/baggage-allowance",
+      "quote": "For Gaya-Paro Sector | Business Class | 30 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "PBH"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 30,
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/baggage-allowance",
+      "quote": "International Sectors for all types of Passengers: Economy Class | 30 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BKK"
+      ],
+      "to": [
+        "GAY"
+      ],
+      "totalKg": 30,
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/baggage-allowance",
+      "quote": "International Sectors for all types of Passengers: Economy Class | 30 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "GAY"
+      ],
+      "to": [
+        "PBH"
+      ],
+      "totalKg": 20,
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/baggage-allowance",
+      "quote": "For Gaya-Paro Sector | Economy Class | 20 KG"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://www.bhutanairlines.bt/services/in-flight-services/baggage-baggage",
+      "quote": "Your hand baggage has to be smaller than 55cms X 40cms X 20 cms ... must not weigh more than 7 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://www.bhutanairlines.bt/services/in-flight-services/baggage-baggage",
+      "quote": "Your hand baggage has to be smaller than 55cms X 40cms X 20 cms ... must not weigh more than 7 kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "from": [
+        "CCU",
+        "KTM"
+      ],
+      "to": [
+        "BKK",
+        "DEL"
+      ],
+      "title": "兩條航線額度以機票為準",
+      "text": "加爾各答－曼谷與加德滿都－德里航線（雙向）的額度可能與標準額度不同，並隨票種變動，請以機票所示為準。",
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/baggage-allowance",
+      "quote": "For certain sectors and fare types—such as Kolkata–Bangkok ... Kathmandu–Delhi ... baggage allowances may vary."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "PBH"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "帕羅出發的超重行李費",
+      "text": "從帕羅出發時，超重部分每公斤收費：曼谷 240、德里 190、加爾各答與加德滿都 120 努爾特魯姆。",
+      "oneWay": true,
+      "fee": "BTN 120–240／公斤",
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/excess-baggage",
+      "quote": "PBH-BKK BTN 240/KG; PBH-CCU BTN 120/KG; PBH-DEL BTN 190/KG; PBH-KTM BTN 120/KG"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "PBH"
+      ],
+      "title": "飛往帕羅的超重行李費",
+      "text": "飛往帕羅時，超重部分每公斤收費：曼谷出發 195 泰銖、德里 260 印度盧比、加爾各答 160 印度盧比、加德滿都 280 尼泊爾盧比。印度出發另加稅。",
+      "oneWay": true,
+      "fee": "THB 195；INR 160–260；NPR 280／公斤",
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/excess-baggage",
+      "quote": "BKK-PBH THB 195/KG; CCU-PBH INR 160/KG; DEL-PBH INR 260/KG; KTM-PBH NPR 280/KG"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "CCU",
+        "DEL",
+        "GAY"
+      ],
+      "to": [
+        "BKK",
+        "KTM"
+      ],
+      "title": "不經帕羅航段的超重行李費",
+      "text": "每公斤收費：加爾各答到曼谷 430 印度盧比、回程 505 泰銖；德里到加德滿都 300 印度盧比、回程 500 尼泊爾盧比；伽耶到曼谷 355 印度盧比、回程 195 泰銖。",
+      "fee": "INR 300–430；THB 195–505；NPR 500／公斤",
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/excess-baggage",
+      "quote": "CCU-BKK INR 430/KG; BKK-CCU THB 505/KG; DEL-KTM INR 300/KG; KTM-DEL NPR 500/KG; GAY-BKK INR 355/KG; BKK-GAY THB 195/KG"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購行李優惠",
+      "text": "最晚可在起飛前 6 小時預購超額行李，折扣最高 15%。已在機場櫃檯報到就不能再買，未出現搭機也不退款。",
+      "source": "https://www.bhutanairlines.bt/services/ancillary-services/duplicate-of-upgrades",
+      "quote": "pay for excess baggage ahead of time (up to six hours before the flight departure) and enjoy discounted rates of upto 15%"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場升等不增加託運額度",
+      "text": "在機場付費升等商務艙的旅客，託運額度仍依原機票計算，也不能使用商務貴賓室。",
+      "source": "https://www.bhutanairlines.bt/services/ground-services/upgrades",
+      "quote": "Baggage Allowance will remain as per original Ticket Allowance."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "同行旅客可合併託運額度",
+      "text": "兩人以上一起搭同一班機前往同一目的地時，航空公司可允許合併計算各人的免費託運額度。",
+      "source": "https://www.bhutanairlines.bt/assets/bhutan-airlines-images/assets/uploads/Conditions%20of%20Carriage.pdf",
+      "quote": "they may be permitted to total free baggage allowance equal to the combination of their individual free baggage allowances"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "優先行李吊牌",
+      "text": "商務艙免費提供優先行李吊牌，抵達時行李會優先送出。其他旅客可加購，按每件行李計費。",
+      "fee": "BTN 500／件",
+      "source": "https://www.bhutanairlines.bt/services/ancillary-services/priority-baggage-tagging",
+      "quote": "Priority baggage tagging is free of charge for Bhutan Airlines’ passengers flying in business class."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提以外可另帶的物品",
+      "text": "除一件手提行李外，還可另帶一項隨身物品，例如手提包、大衣、相機、筆記型電腦、雨傘或手杖。尺寸不符的手提行李會在登機口改為託運。",
+      "source": "https://www.bhutanairlines.bt/services/in-flight-services/baggage-baggage",
+      "quote": "In addition to the one piece hand baggage or package, you can carry any one of the following items"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒用品袋",
+      "text": "帶嬰兒同行的旅客，可多帶一個裝衣物、尿布與嬰兒食品的袋子，尺寸須小於 55×40×20 公分。",
+      "source": "https://www.bhutanairlines.bt/services/in-flight-services/baggage-baggage",
+      "quote": "you may carry one extra bag containing a change of clothes/ nappies and baby food in addition to your hand baggage"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與醫療器材",
+      "text": "身心障礙旅客可免費攜帶醫療器材，以及最多兩件行動輔具。",
+      "pieces": 2,
+      "source": "https://www.bhutanairlines.bt/services/special-assistance/guests-and-disabilities",
+      "quote": "free carriage of medical equipment and up to two items of mobility equipment"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物運送",
+      "text": "寵物須事先取得同意，並備妥健康、疫苗與入境文件。寵物連同籠子和食物不計入免費額度，一律按超重行李收費；導盲犬與導聾犬免費。",
+      "source": "https://www.bhutanairlines.bt/services/special-assistance/travelling-with-pets",
+      "quote": "shall not be included in the free baggage allowance of the passenger but constitute excess baggage"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動球棒與球桿不得手提",
+      "text": "運動用球棒、球桿與撞球桿不得放進手提行李。",
+      "source": "https://www.bhutanairlines.bt/travel-tools/baggage-and-cargo/restrictions",
+      "quote": "The following items are forbidden in hand baggage: ... sports bats, clubs or cues"
+    },
+    {
+      "category": "child",
+      "from": [
+        "PBH"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "GAY"
+      ],
+      "title": "兒童託運額度",
+      "text": "滿 2 歲的兒童與成人額度相同：商務艙 40 公斤、經濟艙 30 公斤。官網未寫未滿 2 歲嬰兒的託運額度。",
+      "source": "https://www.bhutanairlines.bt/assets/bhutan-airlines-images/assets/uploads/Conditions%20of%20Carriage.pdf",
+      "quote": "The Free Baggage Allowance for Checked Baggage for adults and children aged 2 years and above is as follows: Business Class 40 Kgs, Economy Class 30 Kgs"
+    }
+  ],
+  "gaps": [
+    "加爾各答－曼谷、加德滿都－德里的免費託運額度官網未公布數字，只說會因航段與票種而異。",
+    "官網未公布單件託運重量與尺寸上限、超大行李費。",
+    "官網未提供運動器材託運、樂器與行動電源規定；禁限頁只提到濕式汽車電池。",
+    "官網未寫不占位嬰兒的託運額度；運送條款的額度只適用於滿 2 歲的旅客。",
+    "手提頁說隨身物品可任選一項，行李額度頁則寫成可攜帶清單上的物品，採較嚴的一項。"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+ "iata": "MV",
+ "name": "Air Mediterranean",
+ "nameEn": "Air Mediterranean",
+ "country": "GR",
+ "website": "https://www.air-mediterranean.com/",
+ "status": "charter",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.air-mediterranean.com/travel-information/baggage-info/checked-baggage",
+  "https://www.air-mediterranean.com/travel-information/baggage-info/hand-baggage",
+  "https://www.air-mediterranean.com/travel-information/baggage-info/special-baggage",
+  "https://www.air-mediterranean.com/travel-information/baggage-info/baggage-restrictions",
+  "https://www.air-mediterranean.com/travel-information/travelling-infants-children",
+  "https://www.air-mediterranean.com/destinations",
+  "https://www.air-mediterranean.com/about-us/our-services",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=MV",
+  "https://en.wikipedia.org/wiki/Air_Mediterranean"
+ ],
+ "notes": "希臘航空公司，以雅典為基地，與已停業的法國 Air Méditerranée 不同。維基百科（第三方資料）記載該公司 2018 年 2 月宣布停止定期航班，改做包機；官網目的地頁各國都標示「COMING SOON」。以下是官網仍刊登的規則，所有訂位艙等相同。包機額度請以旅行社或包機合約為準。官網首頁混有賭博廣告連結，內容可能久未維護。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/checked-baggage",
+   "quote": "The FREE checked baggage allowance for all Air Mediterranean passengers including children, in all booking classes is ONE (1) piece of maximum 20Kg",
+   "notes": "20 公斤只能放在一件行李，不能分成多件。嬰兒沒有免費託運額度。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/hand-baggage",
+   "quote": "ONE (1) piece of maximum 8Kg and maximum dimensions 56 x 45 x 25cm (22 x 18 x 10in)",
+   "notes": "手提包或筆電包須放在前方座椅下，嬰兒不能多帶這一件。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "title": "嬰兒託運額度與嬰兒車",
+   "text": "未滿 2 歲嬰兒沒有免費託運額度。帶嬰兒或兒童同行，可免費帶一台折疊式嬰兒車，通常可以推到登機門再交運。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/travelling-infants-children",
+   "quote": "You are entitled to carry a collapsible pram (or pushchair or stroller) free of charge."
+  },
+  {
+   "category": "overweight",
+   "title": "超重費與單件上限",
+   "text": "託運行李超過 20 公斤、在 32 公斤以內，歐洲航線每公斤加收 7 歐元，洲際航線每公斤 10 歐元。單件超過 32 公斤不收，須在 48 小時前安排貨運。費用按單程計算。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/checked-baggage",
+   "quote": "Baggage that exceeds the weight of 32kg will not be accepted.",
+   "kg": 32,
+   "fee": "歐洲 €7／公斤；洲際 €10／公斤"
+  },
+  {
+   "category": "oversize",
+   "title": "超大行李費",
+   "text": "長寬高合計超過 158 公分，歐洲航線收 100 歐元，洲際航線收 200 歐元。同時超過 20 公斤時，歐洲航線每公斤另加 5 歐元，洲際航線每公斤另加 10 歐元。費用按單程計算。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/checked-baggage",
+   "quote": "Circumference more than 158 cm EUR 100- Fixed Fee EUR 200- Fixed Fee",
+   "fee": "歐洲 €100；洲際 €200"
+  },
+  {
+   "category": "extra_piece",
+   "title": "加帶一件行李",
+   "text": "加帶一件 20 公斤以內、三邊合計 158 公分以內的託運行李，歐洲航線收 50 歐元，洲際航線收 100 歐元。費用按單程計算。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/checked-baggage",
+   "quote": "Extra baggage up to 20Kg and up to 158cm EUR 50- Fixed Fee EUR 100- Fixed Fee",
+   "fee": "歐洲 €50；洲際 €100"
+  },
+  {
+   "category": "sports",
+   "title": "運動器材",
+   "text": "運動器材符合尺寸與重量限制時可算進免費託運額度，超出才收費。腳踏車、滑雪板、高爾夫球具等歐洲 50 歐元、洲際 100 歐元；獨木舟、長板、風浪板、協力車、馬具等歐洲 100 歐元、洲際 200 歐元。多數大型器材須事先登記，請在 48 小時前告知。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/special-baggage",
+   "quote": "We are happy to transport your sports equipment as part of your free checked baggage allowance (but not in addition to it)",
+   "fee": "多數項目歐洲 €50、洲際 €100；大型器材歐洲 €100、洲際 €200"
+  },
+  {
+   "category": "instrument",
+   "title": "樂器",
+   "text": "樂器可以算進手提或託運額度，不另外增加額度；大提琴和低音提琴不能帶進客艙。超過託運限制要付超重或超大費，單件連箱不得超過 32 公斤。大型樂器請在 48 小時前告知。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/special-baggage",
+   "quote": "You are able to take musical instruments (except Double Basses and Cellos) on board as part of your free carry-on baggage allowance"
+  },
+  {
+   "category": "battery",
+   "title": "行動電源與鋰電池",
+   "text": "行動電源、備用電池和 100 Wh 以下的鋰電池裝置只能放手提行李，不能託運。每人最多帶 2 個手機備用電池和 1 個筆電備用電池。100–160 Wh 須事先登記，超過 160 Wh 不收。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/baggage-restrictions",
+   "quote": "Spare batteries for portable electronic devices / rechargeable battery pack (powerbank) are permitted in hand luggage only"
+  },
+  {
+   "category": "pet",
+   "title": "客艙寵物",
+   "text": "5 公斤以下的小型寵物經事先同意可以進客艙，每班最多 2 隻，籠袋上限 45 × 35 × 20 公分，每公斤收 5 歐元。貨艙不收動物，也不接受情緒支持動物。服務犬免費。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/checked-baggage",
+   "quote": "Only small pets weighing 5kg or less may be carried in the cabin.",
+   "fee": "每公斤 €5"
+  },
+  {
+   "category": "restricted",
+   "title": "禁運槍械與電動載具",
+   "text": "所有航班都不收槍械、武器和彈藥，手提和託運都不行。電動滑板車、懸浮滑板、電動自行車等鋰電池載具也不收。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/special-baggage",
+   "quote": "carriage of weapons, sporting and hunting firearms, and/or ammunition are strictly NOT accepted on all Air Mediterranean flights"
+  },
+  {
+   "category": "mobility",
+   "title": "電動輪椅、輔具與醫療氧氣瓶",
+   "text": "電動輪椅和行動輔具須事先登記。醫療用氧氣瓶也要事先登記，只能託運，每瓶最重 5 公斤。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.air-mediterranean.com/travel-information/baggage-info/baggage-restrictions",
+   "quote": "Medical oxygen bottle – max. 5 kg cylinder only in checked baggage with prior registration"
+  }
+ ],
+ "gaps": [
+  "兒童託運額度矛盾：託運行李頁寫含兒童一律 20 公斤，嬰幼兒頁寫 23 公斤。採較完整的託運行李頁。",
+  "樂器的超重門檻寫 23 公斤，與一般託運上限 20 公斤不一致。",
+  "運動器材收費矛盾：託運行李頁一律 50 歐元，特殊行李頁依項目與航線為 50–200 歐元，採後者。",
+  "官網服務頁仍寫經營航線、包機與貨運，但目的地頁都標示「COMING SOON」。目前是否有定期客運無法確認，包機狀態依維基百科判斷。",
+  "運動器材的標槍洲際費用標為 50 歐元，與其他小型項目的 100 歐元不同。"
+ ]
+}

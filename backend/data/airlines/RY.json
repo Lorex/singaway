@@ -1,0 +1,788 @@
+{
+ "iata": "RY",
+ "name": "江西航空",
+ "nameEn": "Jiangxi Air",
+ "country": "CN",
+ "website": "https://www.airjiangxi.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+  "https://www.airjiangxi.com/jiangxiair/outhelp/generalTrans.action",
+  "https://www.airjiangxi.com/jiangxiair/outhelp/generalTransOld.action",
+  "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261113001",
+  "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20260826001",
+  "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261103001",
+  "https://www.airjiangxi.com/jiangxiair/outhelp/dangerousGood.action",
+  "https://www.airjiangxi.com/jiangxiair/outhelp/passNotice.action",
+  "https://www.airjiangxi.com/jiangxiair/outhelp/specialPass.action"
+ ],
+ "notes": "國內線經濟艙依訂位艙位分 20、10、0 公斤三級，採 2026-11-17 起適用的公告與運輸總條件。部分出發城市及南昌往返北京不執行此制度，機場一律給 20 公斤。國際及地區採計件制，總條件 2026-11-04 生效。國內構成國際運輸的航段按國際額度辦理。團隊票為 20 公斤。",
+ "familySets": [
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/B/M/L/K/N/Q/V",
+    "RBD S/E/X",
+    "RBD G",
+    "RBD T/R/U/Z"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 40,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "头等舱 40千克"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261113001",
+   "quote": "商务舱 J（C、D、I、O） 30KG"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261113001",
+   "quote": "精品经济舱 W（P） 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/B/M/L/K/N/Q/V"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "rbd": true,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261113001",
+   "quote": "经济舱4折（不含）以上舱位 Y/H/B/M/L/K/N/Q/V 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD S/E/X"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "rbd": true,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261113001",
+   "quote": "特殊舱位及团队 S/E/X 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD G"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "rbd": true,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261113001",
+   "quote": "特殊舱位 G 10KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD T/R/U/Z"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "rbd": true,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261113001",
+   "quote": "经济舱4折（含）以下及特价产品 T/R/U/Z 无免费托运行李额"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CGQ",
+    "DLC",
+    "SWA",
+    "SZX",
+    "NNG",
+    "NGB",
+    "LYA",
+    "LFQ",
+    "WXN",
+    "NNY"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "oneWay": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20260826001",
+   "quote": "长春等10个城市始发航线及南昌=北京首都、南昌=北京大兴……不论票面是否有免费托运行李额，机场地服将继续执行商务舱30公斤、精品经济舱及普通经济舱20公斤免费托运行李额政策。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KHN"
+   ],
+   "to": [
+    "PEK",
+    "PKX"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20260826001",
+   "quote": "长春等10个城市始发航线及南昌=北京首都、南昌=北京大兴……不论票面是否有免费托运行李额，机场地服将继续执行商务舱30公斤、精品经济舱及普通经济舱20公斤免费托运行李额政策。"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "国际及地区航线 头等舱 3件 32千克 每件三边和≤158厘米/62英寸"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "国际及地区航线 商务舱 2件 32千克 每件三边和≤158厘米/62英寸"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "国际及地区航线 精品经济舱 2件 32千克 每件三边和≤158厘米/62英寸"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "国际及地区航线 经济舱 1件 23千克 每件三边和≤158厘米/62英寸"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/generalTrans.action",
+   "quote": "持头等舱/商务舱客票的旅客，每人可随身携带两件行李登机；持其他舱位等级客票的旅客每人只能随身携带一件……每件非托运行李重量不能超过5公斤，体积不能超过20×40×55厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/generalTrans.action",
+   "quote": "持头等舱/商务舱客票的旅客，每人可随身携带两件行李登机；持其他舱位等级客票的旅客每人只能随身携带一件……每件非托运行李重量不能超过5公斤，体积不能超过20×40×55厘米"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/generalTrans.action",
+   "quote": "持头等舱/商务舱客票的旅客，每人可随身携带两件行李登机；持其他舱位等级客票的旅客每人只能随身携带一件……每件非托运行李重量不能超过5公斤，体积不能超过20×40×55厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/generalTrans.action",
+   "quote": "持头等舱/商务舱客票的旅客，每人可随身携带两件行李登机；持其他舱位等级客票的旅客每人只能随身携带一件……每件非托运行李重量不能超过5公斤，体积不能超过20×40×55厘米"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxLinearCm": 115,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/generalTransOld.action",
+   "quote": "持头等舱客票的旅客，每人可携带两件非托运行李登机；持其他舱位等级客票的旅客每人只能携带一件……每件的重量不能超过5 千克（11 磅），长、宽、高三边之和不得超过115厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxLinearCm": 115,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/generalTransOld.action",
+   "quote": "持头等舱客票的旅客，每人可携带两件非托运行李登机；持其他舱位等级客票的旅客每人只能携带一件……每件的重量不能超过5 千克（11 磅），长、宽、高三边之和不得超过115厘米"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxLinearCm": 115,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/generalTransOld.action",
+   "quote": "持头等舱客票的旅客，每人可携带两件非托运行李登机；持其他舱位等级客票的旅客每人只能携带一件……每件的重量不能超过5 千克（11 磅），长、宽、高三边之和不得超过115厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxLinearCm": 115,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/generalTransOld.action",
+   "quote": "持头等舱客票的旅客，每人可携带两件非托运行李登机；持其他舱位等级客票的旅客每人只能携带一件……每件的重量不能超过5 千克（11 磅），长、宽、高三边之和不得超过115厘米"
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "不執行低價艙無行李規定的航線",
+   "text": "長春、大連、揭陽、深圳、南寧、寧波、洛陽、臨汾、萬州、南陽出發，以及南昌往返北京首都、大興的航線，不論票面額度，機場都按商務艙 30 公斤、經濟艙 20 公斤辦理，也不接受預付行李。",
+   "scope": "domestic",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20260826001",
+   "quote": "长春等10个城市始发航线及南昌=北京首都、南昌=北京大兴……不论票面是否有免费托运行李额，机场地服将继续执行商务舱30公斤、精品经济舱及普通经济舱20公斤免费托运行李额政策。"
+  },
+  {
+   "category": "route",
+   "from": [
+    "KHN"
+   ],
+   "to": [
+    "KUL"
+   ],
+   "scope": "international",
+   "title": "南昌往返吉隆坡可能改按公斤計算",
+   "text": "2026 年 8 月公告指出，南昌往返吉隆坡不論票面額度，機場都按商務艙 30 公斤、經濟艙與精品經濟艙 20 公斤辦理，也不接受預付行李。這與國際線計件規定（經濟艙 1 件 23 公斤）不同，建議打包以 20 公斤為準並先向航空公司確認。",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20260826001",
+   "quote": "南昌=吉隆坡往返航线旅客，不论票面是否有免费托运行李额，机场地服将继续执行商务舱30公斤、精品经济舱及普通经济舱20公斤免费托运行李额政策。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒託運額度",
+   "text": "不占位嬰兒搭乘國際及地區航線，可免費託運 1 件 10 公斤以內的行李，三邊和不得超過 115 公分。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "不占座婴儿 1 10千克（22磅） 每件三边和≤115厘米/45英寸"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車、搖籃與安全座椅",
+   "text": "不占位嬰兒可免費運送嬰兒車、搖籃或兒童安全座椅其中 1 件，國內線嬰兒票另無免費行李額。符合手提尺寸的折疊嬰兒車可帶上機，放不下時改為免費託運。兒童安全座椅一律託運。",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/generalTrans.action",
+   "quote": "支付婴儿票价的婴儿无免费行李额，但允许免费运输一辆婴儿车或摇篮，或一个儿童安全座椅。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "國內線每件不得超過 50 公斤。國際及地區航線每件不得超過 32 公斤，32 至 45 公斤須事先徵得同意，超過 45 公斤不收。",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "超过32千克，不超过45千克的单件超额托运行李……须提前咨询江西航空，征得同意后方可托运。"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "國內線每件不得超過 40×60×100 公分。國際及地區航線三邊和 203 公分以內，203 至 300 公分須事先徵得同意，超過 300 公分不收。",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "单件超过45千克或三边之和大于300厘米的托运行李不予托运。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線機場逾重費",
+   "text": "超過免費額度的重量在機場按公斤收費。",
+   "scope": "domestic",
+   "fee": "每公斤為該航段經濟艙全票價的 1.5%",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261113001",
+   "quote": "逾重行李费率以每千克按客票载明航段经济舱全票价的1.5％计算"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線預付行李",
+   "text": "起飛前 2 小時且尚未報到時，可在官網、小程序或客服加購 5 至 30 公斤，每 5 公斤一檔，每人每航段限購 1 次。共享航班與不適用航線不能購買。",
+   "scope": "domestic",
+   "fee": "T/R/U/Z 艙每 5 公斤 CNY 45；其他艙位每公斤為經濟艙全票價的 1%",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261113001",
+   "quote": "TRUZ舱及其子舱位（4折及以下）：各档位收取固定价格，即每5千克售价45元。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK",
+    "MO",
+    "TW",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "title": "短程國際及港澳台超件、超重與超大費",
+   "text": "適用中國大陸往返港澳台、東南亞、南亞與中西亞。件數、重量、尺寸同時超限時累加計收。",
+   "scope": "international",
+   "fee": "超件第 1 件 CNY 800、第 2 件起 CNY 1500；23–32 kg CNY 1000；32–45 kg CNY 3000；159–203 cm CNY 1000",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "中国大陆与中国港澳台地区/东南亚/南亚/中西亚双向之间的行程；超件第一件 800/件；超件第二件及更多 1500/件"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "KP",
+    "MN",
+    "@MIDDLE_EAST",
+    "@AUSTRALIA_NZ",
+    "@EUROPE",
+    "@US_CANADA",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "MX",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "title": "東北亞與長程國際超件、超重與超大費",
+   "text": "適用中國往返東北亞、中東、大洋洲、美洲、歐洲與非洲。件數、重量、尺寸同時超限時累加計收。",
+   "scope": "international",
+   "fee": "超件第 1 件 CNY 1200、第 2 件起 CNY 2000；23–32 kg CNY 1000；32–45 kg CNY 3000；159–203 cm CNY 1000",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "中国（含港澳台地区）与东北亚/中东/大洋洲/美洲/欧洲/非洲双向之间的行程 超件第一件 1200/件；第二件及更多 2000/件"
+  },
+  {
+   "category": "route",
+   "from": [
+    "KHN"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "南昌機場手提行李查核",
+   "text": "南昌出發航班在安檢口與登機口檢查手提行李。超過 55×40×20 公分、超重或超件時，須付費託運，登機口按件收費。",
+   "oneWay": true,
+   "fee": "登機口每件 CNY 200",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/fraudInformation.action?query=-news20261103001",
+   "quote": "登机口三超行李收费标准为200元/件。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫、滑雪與釣魚用具",
+   "text": "國內線可計入免費額度，並額外增加 10 公斤。國際線每位成人可另外免費託運一套，總重 23 公斤以內，高爾夫與釣具三邊和限 158 公分、滑雪用具限 203 公分。",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "每位成人旅客可免费托运一套钓鱼用具或高尔夫球具或滑雪用具，且不占用旅客免费行李额，用具总重量不得超过23公斤。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車與衝浪板",
+   "text": "非電動自行車可計入免費額度，須放氣並裝入硬殼專用箱。衝浪板須事先同意且不計入免費額度，國內線依周長按 5 或 8 公斤計費，國際線按超件費計收。",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "托运的自行车可计入旅客的免费行李额，超出免费行李额的部分按规定收取相应的费用"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊和 115 公分、5 公斤以內的小型樂器可帶上機。更大的樂器可購買占座行李，單一座位限 75 公斤，或計入免費額度託運。",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "长、宽、高三边之和不超过115 厘米且重量不超过5公斤的小型乐器（包括乐器箱）可作为非托运行李随身携带物品带入客舱。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能隨身攜帶，每人最多 2 個，不得放在行李架，也不得在機上使用或充電。100 Wh 以下免申請，100 至 160 Wh 須經航空公司批准。境內航班禁帶沒有清楚 3C 標誌或遭召回的產品。",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/dangerousGood.action",
+   "quote": "每名旅客携带充电宝总数不得超过2个。"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員國際線加件",
+   "text": "廈門航空集團白鷺黑鑽、白金、金、銀卡會員，以及天合聯盟超級精英與精英會員，國際線可多託運 1 件。經濟艙限 23 公斤，其他艙等限 32 公斤。",
+   "scope": "international",
+   "pieces": 1,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "免费托运行李额在一般标准上额外增加1件，重量不超过32千克（搭乘头等舱/商务舱/精品经济舱）或23千克（搭乘经济舱）"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "留學生、勞務與海員國際線加件",
+   "text": "留學生、勞務人員與海員搭乘國際線可多託運 1 件，經濟艙限 23 公斤、其他艙等限 32 公斤。須在購票時申請並帶證明正本，不能與會員加件併用。",
+   "scope": "international",
+   "pieces": 1,
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "留学生、劳务、海员的免费托运行李额在一般标准上额外增加1件"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "助行器、拐杖、折疊輪椅、義肢、助聽器與盲杖等輔具可帶上機，折疊輪椅以現場安排為準。電動輪椅必須託運，並在報到截止前 120 分鐘交運。",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/specialPass.action",
+   "quote": "可带进客舱的移动助残设备：助行器、拐杖、折叠轮椅（具体保障以现场为准）、假肢、助听设备、电子耳蜗、助听器、盲杖、盲人眼镜、助视器。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物與服務犬",
+   "text": "江西航空不收寵物作為行李。身心障礙旅客的服務犬可免費帶入客艙，最晚須在起飛前 48 小時提出申請，並備妥身分、檢疫與工作證明。",
+   "source": "https://www.airjiangxi.com/jiangxiair/outhelp/emdNotice.action",
+   "quote": "江西航不接受活体小动物（宠物）作为行李运输，残疾人使用的服务犬除外。"
+  }
+ ],
+ "gaps": [
+  "2026-08-25 公告把南昌往返吉隆坡列為經濟艙 20 公斤、商務艙 30 公斤，與行李須知及 2026-11-04 版國際總條件的計件制（經濟艙 1 件 23 公斤）不一致。額度採較新的計件制，公告內容另列為特殊規則。",
+  "頭等艙 40 公斤只見於行李須知與旅客須知，2026-11-17 版國內總條件與公告只列商務艙以下，可能已不販售頭等艙。",
+  "旅客須知寫商務艙手提 1 件，國內總條件與 2026-11-12 公告寫 2 件，採後者。國際線商務艙依國際總條件為 1 件。",
+  "官網只以訂位艙位區分國內經濟艙額度，沒有可對應的公開票種名稱。"
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "iata": "PM",
+ "name": "加納利飛航空",
+ "nameEn": "Canaryfly",
+ "country": "ES",
+ "website": "https://www.canaryfly.es",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.canaryfly.es/es/informacion-de-tarifas",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuanto-puede-pesar-y-medir-el-equipaje-de-mano",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuanto-puede-pesar-mi-equipaje-facturado",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuanto-cuesta-el-exceso-de-peso-en-mi-equipaje",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuanto-cuesta-el-exceso-de-peso-en-mi-equipaje-especial",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuanto-equipaje-deportivo-puedo-llevar-sin-coste-adicional",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuales-son-las-condiciones-para-transportar-tablas-de-surf-bicicletas-equipos-de-golf-buceo-y-armas-deportivas",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/puedo-reservar-un-asiento-extra-para-un-instrumento-musical-u-otro-objeto",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/puedo-viajar-con-una-bateria-externa-recargable-power-bank-en-el-equipaje-de-mano",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/que-pasa-si-el-equipaje-de-mano-pesa-o-mide-mas-de-lo-permitido",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/como-debo-transportar-un-carrito-de-bebe",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/que-debo-hacer-para-facturar-equipaje-especial-y-que-articulos-se-incluyen",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/necesidades-especiales/como-compro-y-confirmo-mi-vuelo-si-viajo-con-una-silla-de-ruedas-electrica-o-manual",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/tarifas/puedo-llevar-mas-de-una-maleta-si-mi-tarifa-es-antigua",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/viajar-con-tu-mascota/donde-viaja-mascota-avion",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/viajar-con-tu-mascota/tengo-que-pagar-algo-por-viajar-con-mi-mascota",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/tarifas/tarifa-con-lo-puesto",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/tarifas/tarifa-de-lowcos",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/tarifas/tarifa-fullequip",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/tarifas/tarifa-fullequip-plus",
+  "https://www.canaryfly.es/es/informacion-legal/condiciones-generales",
+  "https://www.canaryfly.es/es/preguntas-frecuentes/viajar-con-tu-mascota/que-tipo-de-animales-domesticos-puedo-transportar-con-canaryfly"
+ ],
+ "notes": "加那利群島島際航空，只有經濟艙，各航線額度相同。現行四種票價於 2026 年 5 月 19 日起適用；在那之前買的票沿用舊額度，見特殊規則。青年、學生、運動員與長者優惠票只在櫃檯、電話與旅行社販售，官網未另列行李額度。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Con lo Puesto",
+    "De LowCos",
+    "FullEquip",
+    "FullEquip +"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Con lo Puesto"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/tarifas/tarifa-con-lo-puesto",
+   "quote": "Puedes añadir (con coste extra): Una maleta de hasta 20 kg por 10 €."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "De LowCos"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/tarifas/tarifa-de-lowcos",
+   "quote": "Incluye: Un equipaje de mano de hasta 8 kg. Un equipaje facturado de hasta 20 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "FullEquip"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/tarifas/tarifa-fullequip",
+   "quote": "Un equipaje facturado (máximo 20 kg en total)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "FullEquip +",
+    "FullEquip Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/tarifas/tarifa-fullequip-plus",
+   "quote": "1 pieza para facturar de hasta 20kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    45,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.canaryfly.es/es/informacion-de-tarifas",
+   "quote": "Equipaje de mano Hasta 8 Kg … 1 maleta (45x35x25) 1 bolso bajo el asiento",
+   "notes": "官網票價表的四種票價共用同一段說明，都是 1 件手提加 1 件座位下小包。"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "每種票價都可加購 1 件 20 公斤以內的託運行李。網站、App 與電話可買到起飛前 1 小時，機場櫃檯可買到起飛前 30 分鐘。",
+   "kg": 20,
+   "fee": "每件 10 歐元",
+   "source": "https://www.canaryfly.es/es/informacion-de-tarifas",
+   "quote": "En todas las tarifas, puedes añadir 1 pieza extra facturada de hasta 20 kg con un coste de 10€."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李超重",
+   "text": "單件超過 20 公斤須付超重費，超過 32 公斤不收。能否加重視航班空間而定。",
+   "kg": 32,
+   "fee": "21–26 公斤每公斤 2 歐元；27–32 公斤固定 15 歐元",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuanto-cuesta-el-exceso-de-peso-en-mi-equipaje",
+   "quote": "De 21 a 26 kilos: 2 € por cada kilo adicional. De 27 a 32 kilos: suplemento fijo de 15 €"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李超規",
+   "text": "手提超過 1 件、8 公斤或 45 × 35 × 25 公分時，須改為託運，依票種可能收費。",
+   "fee": "最多 10 歐元",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/que-pasa-si-el-equipaje-de-mano-pesa-o-mide-mas-de-lo-permitido",
+   "quote": "Esto puede tener un coste extra de 10€ según la tarifa del billete"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒額外行李",
+   "text": "帶嬰兒同行可多帶 8 公斤免費手提行李。票價含託運時，嬰兒另有 10 公斤免費託運額度。",
+   "kg": 10,
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuanto-puede-pesar-mi-equipaje-facturado",
+   "quote": "Para bebés, el equipaje facturado gratuito puede pesar hasta 10 kg. Consulta las condiciones según tu tarifa."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車",
+   "text": "嬰兒車、推椅或提籃免費運送。向報到櫃檯說明後，可用到登機前，再由地勤在機邊收走。",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/como-debo-transportar-un-carrito-de-bebe",
+   "quote": "El carrito, la silla o la canastilla de bebé se transportan sin coste adicional."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材額度",
+   "text": "FullEquip + 可用 1 件 20 公斤以內的運動器材取代託運行李，不另收費。其他票價託運自行車、高爾夫球具、潛水等運動器材另外收費。",
+   "kg": 20,
+   "fee": "每航程 12 歐元",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuanto-cuesta-el-exceso-de-peso-en-mi-equipaje-especial",
+   "quote": "El transporte de algunos equipajes deportivos tiene un coste de 12 € por trayecto."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板、自行車與潛水器材",
+   "text": "衝浪與風帆器材須裝袋，長度不可超過 1.9 公尺。未包裝的自行車要拆踏板、轉正把手並放掉部分胎氣。潛水氣瓶須清空、拆下閥門並附證明。",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuales-son-las-condiciones-para-transportar-tablas-de-surf-bicicletas-equipos-de-golf-buceo-y-armas-deportivas",
+   "quote": "Su tamaño no puede superar los 1,9 metros; si es más grande, no podrá transportarse."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器屬特殊行李，託運須在起飛前 48 小時申請。易碎樂器可加買座位帶進客艙，每個座位限重 75 公斤，也要提前 48 小時預訂。",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/puedo-reservar-un-asiento-extra-para-un-instrumento-musical-u-otro-objeto",
+   "quote": "Llevas un objeto frágil o valioso (como un instrumento musical o un traje de novia) … El peso máximo por asiento es de 75 kg."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源每人最多 2 個，每個 100 Wh 以內，超過者禁止攜帶。備用電池 100 Wh 以內最多 20 顆，100 至 160 Wh 最多 2 顆。都只能隨身攜帶，並個別做好短路防護。",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/puedo-viajar-con-una-bateria-externa-recargable-power-bank-en-el-equipaje-de-mano",
+   "quote": "se permiten solo en equipaje de mano: máximo 2 powerbanks y hasta 20 baterías de repuesto (de hasta 100 Wh en ambos casos)"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電子菸",
+   "text": "電子菸不可託運，只能放在隨身行李。",
+   "source": "https://www.canaryfly.es/es/informacion-legal/condiciones-generales",
+   "quote": "No podrán llevarse en el equipaje facturado cigarrillos electrónicos (solo podrán ser transportados en el equipaje de mano)."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動槍枝與彈藥",
+   "text": "須在起飛前 48 小時申請，只能託運。槍枝要退彈並取得機場槍械管理單位許可，彈藥須與槍枝分開、裝在安全盒內，毛重不超過 5 公斤。",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/equipaje/cuales-son-las-condiciones-para-transportar-tablas-de-surf-bicicletas-equipos-de-golf-buceo-y-armas-deportivas",
+   "quote": "La munición debe: Estar en cajas de seguridad y no superar los 5 kg de peso bruto."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "帶手動或電動輪椅搭機，建議至少 48 小時前致電告知重量與尺寸，電動輪椅還要提供規格與電池資料，由航空公司確認能否載運。",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/necesidades-especiales/como-compro-y-confirmo-mi-vuelo-si-viajo-con-una-silla-de-ruedas-electrica-o-manual",
+   "quote": "te recomendamos que nos informes al menos con un mínimo de 48 horas de antelación"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物連同提籠 8 公斤以內可進客艙，提籠上限 45 × 35 × 25 公分；超過 8 公斤須走貨艙。須事先申請，名額有限。短鼻犬貓只能進客艙，超過 8 公斤就無法搭乘。",
+   "fee": "客艙每航程 10 歐元；貨艙 25 歐元",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/viajar-con-tu-mascota/tengo-que-pagar-algo-por-viajar-con-mi-mascota",
+   "quote": "En cabina (PETC): 10 € por trayecto. En bodega (AVIH): 25 € por trayecto"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "2026 年 5 月 19 日前購買的票",
+   "text": "2026 年 5 月 19 日前買的票沿用舊額度：託運合計 23 公斤，Completa Plus 為 30 公斤，可分成一件或多件。",
+   "source": "https://www.canaryfly.es/es/preguntas-frecuentes/tarifas/puedo-llevar-mas-de-una-maleta-si-mi-tarifa-es-antigua",
+   "quote": "Tu tarifa incluye una franquicia de equipaje de hasta 23 kg. En la tarifa Completa Plus, la franquicia es de 30 kg."
+  }
+ ],
+ "gaps": [
+  "託運行李的尺寸上限官網沒有寫。",
+  "座位下小包：票價頁對四種票價都列 1 件，但手提 FAQ 與一般條款只寫可帶 1 件手提，採票價頁。小包的尺寸與重量未公布。",
+  "運動器材：票價頁寫只有 FullEquip + 可用來抵託運額度，FAQ 則寫凡票價含託運都可抵用，特殊規則採較保守的票價頁。",
+  "官網沒有公布青年、學生、運動員與長者優惠票的行李額度。"
+ ]
+}

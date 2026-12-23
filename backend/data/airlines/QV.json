@@ -1,0 +1,520 @@
+{
+ "iata": "QV",
+ "name": "寮國航空",
+ "nameEn": "Lao Airlines",
+ "country": "LA",
+ "website": "https://www.laoairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.laoairlines.com/baggage-allowance/",
+  "https://www.laoairlines.com/baggage-optional-service-charges/",
+  "https://www.laoairlines.com/special-baggage/",
+  "https://www.laoairlines.com/dangerous-goods/",
+  "https://www.laoairlines.com/faqs/",
+  "https://booking.laoairlines.com/dx/QVDX/#/flight-selection",
+  "https://www.laoairlines.com/membership-guide/",
+  "https://www.laoairlines.com/reserve-extra-seats/",
+  "https://www.laoairlines.com/condition-of-carriage/"
+ ],
+ "notes": "適用寮國航空（QV）自營航段。運送條款規定免費託運額度以機票所載為準，官網說明頁與訂票系統不一致時，本檔採訂票系統顯示的額度。訂票系統於 2026-12-23 查詢 2026 年 12 月底至 2027 年 3 月的班次。無託運的 ECONOBAG 只在曼谷航線查到，ECOSAVING 只在首爾航線查到，其他航線以抽查日期的在售票種為準。美加規則為官網列出的往返美加行程額度。無豪華經濟艙與頭等艙。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "ECONOBAG",
+    "ECOPROMOTION",
+    "ECOSILVER",
+    "ECOGOLD"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ECOSAVING",
+    "ECOPROMOTION",
+    "ECOSILVER",
+    "ECOGOLD"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ECOPROMOTION",
+    "ECOSILVER",
+    "ECOGOLD"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "ECOSAVING",
+    "ECOPROMOTION",
+    "ECOSILVER",
+    "ECOGOLD",
+    "ECO PROMOTION",
+    "ECO SILVER",
+    "ECO GOLD"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "Economy Class | 1 piece (maximum weight 20 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ECONOBAG",
+    "EASYNOBAG"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "LA"
+   ],
+   "pieces": 0,
+   "source": "https://booking.laoairlines.com/dx/QVDX/#/flight-selection",
+   "quote": "VTE BKK ECONOBAG: Adult Traveller No Free Bag Allowance"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ECOPROMOTION",
+    "ECOSILVER",
+    "ECOGOLD",
+    "ECO PROMOTION",
+    "ECO SILVER",
+    "ECO GOLD"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "LA"
+   ],
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "Economy Class | 1 piece (maximum weight 20 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ECOSAVING",
+    "ECOPROMOTION",
+    "ECOSILVER",
+    "ECOGOLD",
+    "ECO PROMOTION",
+    "ECO SILVER",
+    "ECO GOLD"
+   ],
+   "from": [
+    "LXG"
+   ],
+   "to": [
+    "VTE"
+   ],
+   "scope": "domestic",
+   "oneWay": true,
+   "totalKg": 15,
+   "source": "https://booking.laoairlines.com/dx/QVDX/#/flight-selection",
+   "quote": "LXG VTE: Adult Traveller Free Baggage Allowance Total weight: 15 KILOGRAM"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ECOSAVING",
+    "ECOPROMOTION",
+    "ECOSILVER",
+    "ECOGOLD",
+    "ECO PROMOTION",
+    "ECO SILVER",
+    "ECO GOLD"
+   ],
+   "from": [
+    "XKH"
+   ],
+   "to": [
+    "VTE"
+   ],
+   "scope": "domestic",
+   "oneWay": true,
+   "totalKg": 15,
+   "source": "https://booking.laoairlines.com/dx/QVDX/#/flight-selection",
+   "quote": "XKH VTE: Adult Traveller Free Baggage Allowance Total weight: 15 KILOGRAM"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 30,
+   "pieces": 2,
+   "notes": "機票額度為合計 30 公斤；官網說明頁另寫 2 件、每件最多 30 公斤。",
+   "source": "https://booking.laoairlines.com/dx/QVDX/#/flight-selection",
+   "quote": "VTE BKK BUSINESS: Adult Traveller Free Baggage Allowance Total weight: 30 KILOGRAM"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@US_CANADA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "To/from USA & Canada – Economy Class | 20 kg (44 lbs) | 2 | 158 cm (62 in)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@US_CANADA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "To/from USA & Canada – Business Class | 30 kg (66 lbs) | 2 | 158 cm (62 in)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "maxLinearCm": 126,
+   "personalPieces": 1,
+   "notes": "尺寸為 A320 與 C909；ATR 機型上限為 35×30×20 公分。",
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "One (1) piece carry-on baggage, with a maximum weight of 7 kg and specific aircraft dimensions."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "maxLinearCm": 126,
+   "personalPieces": 1,
+   "notes": "尺寸為 A320 與 C909；ATR 機型上限為 35×30×20 公分。",
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "Two (2) pieces carry-on baggage allowed onboard. … Max 7 kg / piece"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "ATR 螺旋槳機手提尺寸較小",
+   "text": "ATR 機型的手提行李上限為 35×30×20 公分、三邊合計 85 公分；A320 與 C909 為 56×45×25 公分、合計 126 公分。每件都不得超過 7 公斤，超過時會要求改託運。",
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "Aircraft Type ATR | 35 cm × 30 cm × 20 cm | Sum shall not exceed 85 cm"
+  },
+  {
+   "category": "route",
+   "from": [
+    "LXG",
+    "XKH"
+   ],
+   "to": [
+    "VTE"
+   ],
+   "title": "琅南塔、川壙飛永珍額度較低",
+   "text": "訂票系統顯示琅南塔（LXG）與川壙（XKH）飛永珍的經濟艙每人免費託運 15 公斤，回程由永珍出發則為 20 公斤。行李頁寫永珍往返琅南塔雙向都是 15 公斤。FAQ 另稱這兩條航線與桑怒飛永珍的手提上限為 5 公斤，請以機票所載為準。",
+   "scope": "domestic",
+   "source": "https://www.laoairlines.com/faqs/",
+   "quote": "route LXG-VTE, XKHVTE, NEUVTE do not have VV for OW fare; the maximum weight allowance is 15 kg and 5 kg for a handbag."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度與嬰兒車",
+   "text": "不占位嬰兒可託運 1 件、最多 10 公斤的行李，另可免費託運 1 台可完全摺疊的嬰兒車。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "Infant (not occupying a seat) | 1 piece (maximum weight 10 kg) … plus one (1) fully collapsible stroller"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童與成人額度相同",
+   "text": "2 至 11 歲、購買兒童票的旅客，免費行李額度與成人相同。",
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "Children paying a child’s fare receive the same free baggage allowance as adults."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限 32 公斤",
+   "text": "每件託運行李不得超過 32 公斤。超過時須在訂位時事先告知並取得航空公司同意，或在報到時分裝成較小的行李。",
+   "kg": 32,
+   "source": "https://www.laoairlines.com/condition-of-carriage/",
+   "quote": "A single piece of checked baggage will only be accepted for carriage if it does not exceed 32 kg (70 lb) in weight and 203 cm in total linear dimensions."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限 203 公分",
+   "text": "每件託運行李三邊合計不得超過 203 公分，超過時須在訂位時事先取得航空公司同意。往返美加行程的免費託運行李，每件三邊合計上限為 158 公分。",
+   "source": "https://www.laoairlines.com/condition-of-carriage/",
+   "quote": "A single piece of checked baggage will only be accepted for carriage if it does not exceed 32 kg (70 lb) in weight and 203 cm in total linear dimensions."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重行李費",
+   "text": "國際線超出免費額度的行李按公斤計費，2026 年 8 月 14 日起適用：泰國、越南、柬埔寨航線每公斤 10 美元，中國航線 12 美元，首爾航線 15 美元。",
+   "scope": "international",
+   "fee": "USD 10–15／公斤",
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "Effective date: 14 AUG 2026 to until further notice. ROUTE: INTERNATIONAL … VTE – BKK 10.00; VTE – SEL 15.00; VTE – KMG 12.00"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "LA"
+   ],
+   "to": [
+    "LA"
+   ],
+   "title": "國內線超重行李費",
+   "text": "寮國國內線超出免費額度的行李，多數航線每公斤 2 美元或 46,000 基普；永珍－巴色與龍坡邦－巴色為 3 美元或 68,000 基普。",
+   "scope": "domestic",
+   "fee": "USD 2–3／公斤（LAK 46,000–68,000）",
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "VTE – LPQ | 2.00 | 46,000 … VTE – PKZ | 3.00 | 68,000"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球具",
+   "text": "每人可免費託運 1 個高爾夫球袋（可含 1 雙球鞋），上限 10 公斤，超過的重量按超重行李計費。第 2 個球袋起全額收費。",
+   "source": "https://www.laoairlines.com/special-baggage/",
+   "quote": "One golf bag weighing up to 10 kg is accepted free of charge on domestic and international flights."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪用具與衝浪板",
+   "text": "每人可免費託運 1 塊衝浪板。滑雪用具 1 套（雪板、雪杖、雪靴）超出免費額度時，按標準超件費的 33% 收費；第 2 套起全額收費。",
+   "source": "https://www.laoairlines.com/special-baggage/",
+   "quote": "One surfboard per passenger is accepted free of charge. … it will be charged at 33% of the applicable standard rate"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "自行車可計入免費託運額度，超出部分按超重行李計費。須裝入堅固紙箱、輪胎放氣並拆下踏板，重量上限 10 公斤。包裝尺寸上限依機型不同，ATR72 為 50×100×50 公分。",
+   "source": "https://www.laoairlines.com/special-baggage/",
+   "quote": "A bicycle may be included as part of the passenger’s free baggage allowance. … ATR72: 50 × 100 × 50 cm"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源與備用鋰電池只能隨身攜帶，不可託運，並須個別做好防短路保護。100 Wh 以下每人最多 20 顆；超過 100 Wh 至 160 Wh 最多 2 顆，且須事先取得航空公司同意。",
+   "source": "https://www.laoairlines.com/dangerous-goods/",
+   "quote": "Batteries, spare/loose (including power banks) … Lithium-ion: ≤100 Wh rating (max 20 spare batteries per person) … Checked: NO, Carry-On: YES"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "ChampaBonus 會員加額",
+   "text": "ChampaBonus 會員在國際線可加帶託運行李：銀卡 5 公斤、金卡與 VIP 10 公斤、白金卡 20 公斤，只適用寮國航空自營航段。",
+   "scope": "international",
+   "source": "https://www.laoairlines.com/membership-guide/",
+   "quote": "Extra baggage allowance — international routes | Silver 5 kg | Gold 10 kg | VIP 10 kg | Platinum 20 kg"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器帶上客艙",
+   "text": "樂器等不適合託運的物品，須事先告知並取得同意才能帶進客艙，費用另計。也可以加購額外座位放置，並以安全帶固定。",
+   "source": "https://www.laoairlines.com/condition-of-carriage/",
+   "quote": "items deemed unsuitable for check-in (e.g., musical instruments…) … can only be transported in the passenger cabin with prior notification and approval. … shall be charged separately."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購相鄰座位附 20 公斤託運",
+   "text": "加購 1 個額外座位的旅客，可另外免費託運 20 公斤行李。每人最多加購 1 席，須向票務櫃檯或客服購買，建議在起飛前 24 至 48 小時以上預訂。",
+   "kg": 20,
+   "source": "https://www.laoairlines.com/reserve-extra-seats/",
+   "quote": "Additional checked baggage allowance of 20 kg (not including your standard ticket baggage allowance)."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具免費攜帶",
+   "text": "可完全摺疊的輪椅、拐杖、支架與義肢等輔具，可在免費額度之外攜帶。輪椅必要時會改放貨艙。",
+   "source": "https://www.laoairlines.com/baggage-allowance/",
+   "quote": "A fully collapsible wheelchair.* A pair of crutches, braces, or other prosthetic devices for the passenger’s use."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運費",
+   "text": "寵物以貨艙託運，按重量分級收費，最重 32 公斤。2026 年 12 月 3 日起，泰國、越南、柬埔寨航線為 100 至 960 美元，首爾為 150 至 1,440 美元，國內線為 20 至 288 美元。官網註明中國航線不收寵物。",
+   "fee": "USD 20–1,440／隻",
+   "source": "https://www.laoairlines.com/baggage-optional-service-charges/",
+   "quote": "LAO AIRLINES PET IN HOLD FOR EFFECTIVE DATE: ON/AFTER 03 DEC 2026 ONWARD. … Pet In Hold is NOT applicable for Area China (CN)."
+  }
+ ],
+ "gaps": [
+  "商務艙額度矛盾：官網行李頁寫 2 件、每件最多 30 公斤，訂票系統（永珍－曼谷、永珍－昆明）與 FAQ 都是合計 30 公斤。依運送條款 9.1「以機票所載為準」採 30 公斤。",
+  "琅南塔航線矛盾：行李頁寫雙向 15 公斤，訂票系統顯示 LXG→VTE 為 15 公斤、VTE→LXG 為 20 公斤，本檔採訂票系統。",
+  "FAQ 稱琅南塔（LXG）、川壙（XKH）、桑怒（NEU）飛永珍為託運 15 公斤、手提 5 公斤。訂票系統顯示 LXG 與 XKH 為 15 公斤、NEU 為 20 公斤，託運額度採訂票系統。手提 5 公斤與行李頁的 7 公斤不同，僅寫在特殊規則。",
+  "FAQ 泛稱 ECONOBAG 或 EASYNOBAG 票種不含託運，沒有列適用航線。抽查結果只有永珍、龍坡邦往返曼谷有售，無法排除其他航線或日期也有。訂票系統沒有查到 EASYNOBAG。",
+  "手提尺寸：行李頁依機型列 126 或 85 公分，另一頁寫合計 115 公分（30×60×18），採依機型的版本。",
+  "嬰兒額度：同一頁的表格寫 10 公斤，內文寫 20 公斤以內且三邊合計 110 公分以內，採較低的 10 公斤。",
+  "寵物費率表列有中國航線價格，但同頁備註又說中國航線不適用。",
+  "會員加額：行李頁與會員頁的銀卡、金卡公斤數不同，採會員頁。",
+  "行李頁沒有列一般航線免費託運行李的尺寸上限，只在運送條款查到單件 32 公斤、203 公分的收運上限。超重費按公斤計，查不到單件超重或超大的另計費用。",
+  "廣州、峴港、胡志明市、暹粒、清邁等航線在部分抽查日期沒有班次，票種是否與其他國際線相同未能逐線確認。"
+ ]
+}

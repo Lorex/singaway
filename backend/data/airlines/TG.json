@@ -1,0 +1,796 @@
+{
+ "iata": "TG",
+ "name": "泰國航空",
+ "nameEn": "Thai Airways International",
+ "country": "TH",
+ "website": "https://www.thaiairways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+  "https://www.thaiairways.com/en-th/content/news-and-announcements/piece-concept/",
+  "https://www.thaiairways.com/en-th/content/baggage/checked-baggage/",
+  "https://www.thaiairways.com/en-th/content/baggage/excess-baggage/",
+  "https://www.thaiairways.com/en-th/content/baggage/carry-on-baggage/",
+  "https://www.thaiairways.com/en-th/content/baggage/special-baggage/",
+  "https://www.thaiairways.com/en-th/content/baggage/dangerous-goods/",
+  "https://www.thaiairways.com/en-th/content/status-and-benefits/",
+  "https://www.thaiairways.com/en-la/content/baggage/free-baggage/",
+  "https://thetraveltinker.com/transport/thai-airways-baggage-allowance/"
+ ],
+ "notes": "2025 年 11 月 25 日起開票、2026 年 3 月 2 日起啟程適用計件制。國際線與國內線額度取自官方業者公告與官網公告圖表；手提與多數特殊規則因官網拒絕自動讀取，依搜尋引擎摘錄的官網文字與第三方資料。國際線 Saver 在部分目的地不含託運，名單未公布，所以經濟艙最低額度以 0 件計。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Full Flex",
+    "Flexi",
+    "Standard",
+    "Saver",
+    "Saver (no-baggage destinations)"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Full Flex",
+    "Flexi",
+    "Standard",
+    "Saver"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Economy",
+    "Premium Economy Plus"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Full Flex",
+    "Economy Full Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Economy Class Full Flex (Y / B / M) 2 Pieces (23 kg/pc) 158 cm (62 inch)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi",
+    "Economy Flexi",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Economy Class Flexi (H / Q / T) 2 Pieces (23 kg/pc) 158 cm (62 inch)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Economy Class Standard (K / S / V) 1 Piece (23 kg/pc) 158 cm (62 inch)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "官方註明部分目的地不含免費託運，未公布在可讀到的文件中，請以機票為準。",
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Economy Class Saver**, Redeem & Others 1 Piece (23 kg/pc). **Condition applies in some destination with no baggage allowance"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver (no-baggage destinations)"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "rbd": true,
+   "notes": "官方註明 Saver（W、L 艙）在部分目的地不含託運，但可讀到的文件沒有列出目的地，因此最低額度以 0 件計。",
+   "source": "https://www.thaiairways.com/en-th/content/news-and-announcements/piece-concept/",
+   "quote": "*** Conditions apply in some destinations with no baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Full Flex",
+    "Economy Full Flex"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Economy Class Full Flex (Y / B / M) 2 Pieces (23 kg/pc) 158 cm (62 inch)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi",
+    "Economy Flexi",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Economy Class Flexi (H / Q / T) 2 Pieces (23 kg/pc) 158 cm (62 inch)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://thetraveltinker.com/transport/thai-airways-baggage-allowance/",
+   "quote": "Standard also has a two-piece exception on sectors to or from the US and Canada, excluding infants without seats.",
+   "notes": "第三方資料轉述官網託運行李頁註腳；2025 年 11 月的官方業者公告則列 1 件，請以機票為準。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "官方註明部分目的地不含免費託運，未公布在可讀到的文件中，請以機票為準。",
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Economy Class Saver**, Redeem & Others 1 Piece (23 kg/pc). **Condition applies in some destination with no baggage allowance"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver (no-baggage destinations)"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "rbd": true,
+   "notes": "官方註明 Saver（W、L 艙）在部分目的地不含託運，但可讀到的文件沒有列出目的地，因此最低額度以 0 件計。",
+   "source": "https://www.thaiairways.com/en-th/content/news-and-announcements/piece-concept/",
+   "quote": "*** Conditions apply in some destinations with no baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Full Flex",
+    "Economy Full Flex"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "KH",
+    "LA",
+    "MM",
+    "VN"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Economy Class Full Flex (Y / B / M) 2 Pieces (23 kg/pc) 158 cm (62 inch)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi",
+    "Economy Flexi",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "KH",
+    "LA",
+    "MM",
+    "VN"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Economy Class Flexi (H / Q / T) 2 Pieces (23 kg/pc) 158 cm (62 inch)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "KH",
+    "LA",
+    "MM",
+    "VN"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Economy Class Standard (K / S / V) 1 Piece (23 kg/pc) 158 cm (62 inch)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "KH",
+    "LA",
+    "MM",
+    "VN"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "notes": "官網頁面無法直接開啟，依搜尋引擎摘錄的官網文字，並有第三方資料佐證；請以機票為準。",
+   "source": "https://www.thaiairways.com/en-la/content/baggage/free-baggage/",
+   "quote": "No checked baggage allowance for sectors between BKK and CLMV"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Economy"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Premium Economy Class All Family (U / E) 2 Pieces (23 kg/pc)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Economy Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Premium Economy Plus Class All Family* (Z) 2 Pieces (32 kg/pc). *available on aircraft A330-300 (33C) only"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Royal Silk Class All Family (C / D / J / Z / I / R) 2 Pieces (32 kg/pc)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Royal First Class All Family (F / A / P) 3 Pieces (32 kg/pc)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TH"
+   ],
+   "to": [
+    "TH"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/en-th/content/news-and-announcements/piece-concept/",
+   "quote": "Travel with THAI Domestic Flights: Economy (all booking class codes) 1 PC (23 kgs)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TH"
+   ],
+   "to": [
+    "TH"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/en-th/content/news-and-announcements/piece-concept/",
+   "quote": "Travel with THAI Domestic Flights: Premium Economy (U / E) 1 PC (23 kgs)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TH"
+   ],
+   "to": [
+    "TH"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.thaiairways.com/en-th/content/news-and-announcements/piece-concept/",
+   "quote": "Travel with THAI Domestic Flights: Royal Silk (C / D / J / Z / I) 1 PC (32 kgs)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 1.5,
+   "personalCm": [
+    37.5,
+    25,
+    12.5
+   ],
+   "source": "https://www.thaiairways.com/en-th/content/baggage/carry-on-baggage/",
+   "quote": "maximum length of 56 cm (22 inches), width 45 cm (18 inches), and thickness 25 cm (10 inches)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 1.5,
+   "personalCm": [
+    37.5,
+    25,
+    12.5
+   ],
+   "source": "https://thetraveltinker.com/transport/thai-airways-baggage-allowance/",
+   "quote": "one cabin bag up to 7kg, plus a small personal item within its own limits",
+   "notes": "官網手提表只列 Premium Economy Plus，一般豪華經濟艙依第三方資料。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 1.5,
+   "personalCm": [
+    37.5,
+    25,
+    12.5
+   ],
+   "source": "https://www.thaiairways.com/en-th/content/baggage/carry-on-baggage/",
+   "quote": "maximum length of 56 cm (22 inches), width 45 cm (18 inches), and thickness 25 cm (10 inches)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 1.5,
+   "personalCm": [
+    37.5,
+    25,
+    12.5
+   ],
+   "source": "https://www.thaiairways.com/en-th/content/baggage/carry-on-baggage/",
+   "quote": "maximum length of 56 cm (22 inches), width 45 cm (18 inches), and thickness 25 cm (10 inches)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒可託運 1 件，三邊合計 158 公分以內：經濟艙與豪華經濟艙 23 公斤，Premium Economy Plus、皇家絲綢艙與皇家頭等艙 32 公斤。",
+   "pieces": 1,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "INFANT NOT OCCUPYING SEAT 1 Piece (23 kg/pc) / 1 Piece (32 kg/pc)",
+   "scope": "international"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與汽座",
+   "text": "每位嬰兒或兒童旅客可免費託運一件折疊嬰兒車或一張汽車安全座椅，不限重量與尺寸，多帶的視為一般行李。嬰兒車符合手提尺寸與重量時可帶上機，但機上不可展開使用。",
+   "source": "https://www.thaiairways.com/en-th/content/baggage/special-baggage/"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "每件託運行李最重 32 公斤。額度為 23 公斤的行李若重 23 至 32 公斤，按機場分區費率收一次超重費；額度本來就是 32 公斤的行李不得再超重。",
+   "kg": 32,
+   "source": "https://www.thaiairways.com/en-th/content/baggage/excess-baggage/",
+   "quote": "Charge 1x Airport Zone Rate"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計 158 至 200 公分的行李，按機場分區費率收一次超大費。",
+   "maxLinearCm": 200,
+   "source": "https://www.thaiairways.com/en-th/content/baggage/excess-baggage/",
+   "quote": "Charge 1x Airport Zone Rate"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超件費與網路加購",
+   "text": "超件按件與分區計價，泰國國內線與曼谷出發以泰銖計，泰國以外出發以美元計。網路預購較便宜，須在第一段航班起飛至少 24 小時前購買。例如泰國國內線每件網購 630、機場 755 泰銖；倫敦飛曼谷每件網購 200、機場 240 美元（第三方資料）。",
+   "fee": "泰國國內線每件 THB 630／755；倫敦→曼谷每件 USD 200／240（網購／機場）",
+   "source": "https://thetraveltinker.com/transport/thai-airways-baggage-allowance/",
+   "quote": "London to Bangkok | US$200 | US$240"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球具",
+   "text": "高爾夫球具一組（球袋含球桿、球與一雙球鞋）三邊合計 330 公分以內，且重量在免費額度內，可計為免費額度中的一件。適用 2026 年 3 月 2 日起的行程。",
+   "source": "https://www.thaiairways.com/en-th/content/baggage/special-baggage/",
+   "quote": "effective for travel on/after 02-March- 2026 until further notice"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "腳踏車與滑雪板",
+   "text": "腳踏車每人一台，三邊合計 292 公分以內可計為免費額度中的一件，須轉平把手、拆踏板、輪胎放氣，不收協力車。雪板或滑水板每件 203 公分以內，且總重在額度內，也計為一件。",
+   "source": "https://www.thaiairways.com/en-th/content/baggage/special-baggage/"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能手提，單顆 100Wh 以內，每人最多 2 個，超過 100Wh 不得攜帶；機上全程禁止使用。",
+   "source": "https://www.thaiairways.com/en-th/content/baggage/dangerous-goods/",
+   "quote": "Power bank with watt-hour rating below or equivalent 100 Wh for personal use only is Limited to a maximum of 2 power banks per passenger."
+  },
+  {
+   "category": "route",
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美加行程 Standard 為 2 件",
+   "text": "往返美國或加拿大的行程，經濟艙 Standard 票種可託運 2 件，不占位嬰兒不適用。請以機票所載額度為準。",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://www.thaiairways.com/en-th/content/baggage/checked-baggage/"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "部分目的地 Saver 不含託運",
+   "text": "經濟艙 Saver 票種（W、L 艙）在部分目的地不含免費託運行李。官方公告沒有列出目的地，泰航網頁曾載明曼谷往返柬埔寨、寮國、緬甸、越南不含託運。購票時請確認機票上的額度是 1PC 還是 0PC。",
+   "families": [
+    "Saver",
+    "Economy Saver"
+   ],
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "**Condition applies in some destination with no baggage allowance"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "限泰航營運航班。皇家蘭花銀卡加 1 件 23 公斤；金卡加 1 件，白金卡加 2 件，每件依艙等為 23 或 32 公斤。Silk 卡不加額。",
+   "source": "https://www.thaiairways.com/en-th/content/news-and-announcements/piece-concept/",
+   "quote": "Platinum 2 PCS, Gold 1 PC, Silver 1 PC (23 kgs). * Silk membership tier is not entitled to additional baggage allowance."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "頭等艙酬賓機票額度較低",
+   "text": "以里程兌換的皇家頭等艙機票可託運 2 件、每件 32 公斤，比付費頭等艙少 1 件。",
+   "cabins": [
+    "first"
+   ],
+   "pieces": 2,
+   "kg": 32,
+   "source": "https://www.thaiairways.com/content/dam/thaiairways/sa3/Baggage%20Allowance-eff%2025NOV25.pdf",
+   "quote": "Royal First Class Redeem (O) 2 Pieces (32 kg/pc)"
+  }
+ ],
+ "gaps": [
+  "官網行李各頁讀取皆回 403，未繞過。手提、超重超大、嬰兒車、運動器材與行動電源的官網引文來自搜尋摘要，本次核對只能以第三方資料佐證，尚待人工開頁確認。",
+  "Saver 不含託運的目的地沒有完整名單，已另列一條 0 件的條件規則，讓最低額度不被高估；台灣航線是否含託運請以機票為準。",
+  "官網舊版頁面對柬寮緬越航線有兩種寫法：曼谷往返該區無託運，以及 Saver 一律無託運但該區除外。此處採前者，兩者都可能早於計件制。",
+  "Standard 往返美加為 2 件，只有第三方轉述的官網註腳與搜尋摘要；業者公告 PDF 列 1 件。此處採較新的官網註腳。",
+  "超件費分區表無法完整核對，未列出台灣航線金額。",
+  "樂器與衝浪板在計件制下的規定查不到，只找到 2018 年前後的舊費率，未採用。",
+  "行動電源件數各國站說法不同（寮國站寫 20 個），此處採泰國站的 2 個。",
+  "商務艙與頭等艙手提：有第三方網站寫可帶 2 件，但官網搜尋摘要與另一份第三方資料都是 1 件，此處採 1 件。官網另寫三邊合計約 115 公分，與 56×45×25 公分不一致，因此只採三邊尺寸。"
+ ]
+}

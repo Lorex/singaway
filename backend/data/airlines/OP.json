@@ -1,0 +1,241 @@
+{
+ "iata": "OP",
+ "name": "PassionAir",
+ "nameEn": "PassionAir",
+ "country": "GH",
+ "website": "https://flypassionair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flypassionair.com/information/baggage-policy/",
+  "https://flypassionair.com/information/fees-charges/",
+  "https://flypassionair.com/pets/",
+  "https://flypassionair.com/information/special-assistance/",
+  "https://flypassionair.com/faqs/",
+  "https://flypassionair.com/general-conditions-of-carriage/"
+ ],
+ "notes": "迦納國內線航空，以 Dash 8 飛航阿克拉、庫馬西、塔科拉迪、塔馬利、蘇尼亞尼與瓦城，只有經濟艙。票種為 Promotion、Bronze、Silver、Gold，費用表列四種票的手提與託運額度相同。官網說額度會依票種而定，但目前公布的數字一致。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GH"
+   ],
+   "to": [
+    "GH"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "pieces": 5,
+   "notes": "費用表這一格橫跨 Promotion、Bronze、Silver、Gold 四欄，額度相同。最多 5 件，單件不得超過 32 公斤。",
+   "source": "https://flypassionair.com/information/fees-charges/",
+   "quote": "Checked Baggage | 25 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GH"
+   ],
+   "to": [
+    "GH"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    54,
+    34,
+    19
+   ],
+   "personalPieces": 1,
+   "source": "https://flypassionair.com/information/baggage-policy/",
+   "quote": "1 carry-on bag + 1 handbag or laptop bag | 7 Kg | Maximum: 54cmX34cmX19cm wheels and handle included"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒只有手提額度",
+   "text": "未滿 2 歲且不占位的嬰兒沒有託運額度，可帶 1 件手提行李，最重 5 公斤。",
+   "pieces": 1,
+   "kg": 5,
+   "source": "https://flypassionair.com/information/baggage-policy/",
+   "quote": "No checked baggage allowed. One (1) piece of hand luggage. Maximum weight: 5 kg"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童額度與成人相同",
+   "text": "2 至 12 歲兒童可託運 25 公斤，手提規定也與成人相同。",
+   "kg": 25,
+   "source": "https://flypassionair.com/information/baggage-policy/",
+   "quote": "Child (2-12years) | 25kg"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件行李上限 32 公斤",
+   "text": "單件託運行李不得超過 32 公斤，超過時須減重或分裝。常見問題另有一處寫單件不得超過 25 公斤，建議每件控制在 25 公斤內。",
+   "source": "https://flypassionair.com/information/baggage-policy/",
+   "quote": "PassionAir does not accept any single bag heavier than 32 kg."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費按公斤計算",
+   "text": "託運總重超過免費額度時按公斤收費，依航線不同。每人最多託運 5 件。",
+   "fee": "庫馬西、塔科拉迪、塔馬利航線每公斤 GHS 12；蘇尼亞尼、瓦城航線每公斤 GHS 20",
+   "source": "https://flypassionair.com/information/fees-charges/",
+   "quote": "Kumasi / Takoradi | Tamale | Sunyani / Wa ... GHS 12/kg | GHS 12/kg | GHS 20/kg"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運與手提的尺寸上限",
+   "text": "託運行李最長 250 公分、高 79 公分、寬 112 公分，最大周長 300 公分，超過可能拒收。手提超過 54×34×19 公分時會改為託運並收費。",
+   "source": "https://flypassionair.com/information/baggage-policy/",
+   "quote": "Length: 250 cm Height: 79 cm Width: 112 cm Maximum circumference: 300 cm"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源最多 2 個、100Wh 以內",
+   "text": "行動電源只能隨身攜帶，每人最多 2 個，超過 100Wh 不接受。機上不可替行動電源充電，也不可用它替其他裝置充電。瓦時標示須清楚，裸露的端子要個別絕緣。官網另列出禁止攜帶的 Anker、ESR、Belkin 等品牌的特定型號。",
+   "source": "https://flypassionair.com/information/baggage-policy/",
+   "quote": "Power Banks above 100Wh will not be accepted ... limited to two power banks per person."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器須事先取得同意",
+   "text": "精緻樂器不適合放貨艙，且超過手提限制時，須事先通知並獲同意才能帶進客艙，可能另外收費。若改為託運，屬易碎品，航空公司只負有限責任。",
+   "source": "https://flypassionair.com/general-conditions-of-carriage/",
+   "quote": "Objects not suitable for carriage in the cargo compartment (such as delicate musical instruments) ... permission has been granted by us"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "球棒、球桿不可手提",
+   "text": "球棒、球桿、撞球桿、硬式球類與武術器材不可放在手提行李。官網沒有公布運動器材的免費額度或收費，託運前請先洽航空公司。",
+   "source": "https://flypassionair.com/general-conditions-of-carriage/",
+   "quote": "You must not include in unchecked baggage ... sporting bats and clubs ... billiard, snooker or pool cues ... hard sporting balls or martial arts devices"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "狩獵與運動槍枝須事先核准",
+   "text": "只有狩獵或運動用的槍枝彈藥可以託運，須在報到前申請並經航空公司與機長核准。槍枝必須退彈、上保險並妥善包裝，附上法定文件。其他槍枝彈藥一律不收。",
+   "source": "https://flypassionair.com/general-conditions-of-carriage/",
+   "quote": "Firearms and ammunition for hunting and sporting purposes may be accepted only as Checked Baggage, subject to prior approval by us and by the Captain"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅免費託運，拐杖可帶上機",
+   "text": "標準尺寸輪椅免費託運，不占行李額度，改裝或非標準輪椅須先經審核。手杖、拐杖與助行器可帶進客艙。自備氧氣瓶須至少 48 小時前告知並附醫師證明，每瓶含閥門與調節器最重 5 公斤。",
+   "source": "https://flypassionair.com/information/special-assistance/",
+   "quote": "PassionAir will carry your wheelchair free of charge, in addition to your checked baggage, provided it is a standard-size wheelchair."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物只能託運，至遲 48 小時前預訂",
+   "text": "寵物不能進客艙，須裝在防漏籠內，籠子上限 100×60×75 公分。寵物連籠視為託運行李，最重 25 公斤，超重另收費。每班機最多 2 隻，須由旅客同行並在起飛 48 小時前預訂。",
+   "fee": "貨艙寵物 GHS 250",
+   "source": "https://flypassionair.com/pets/",
+   "quote": "The weight of the pet and the pet carrier is considered checked baggage and MUST not exceed 25kg. Additional weight attracts extra fees."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "打火機與鋰電池代步工具禁帶",
+   "text": "打火機不可隨身、手提或託運。平衡車、電動獨輪車等鋰電池小型代步工具也一律不接受。",
+   "source": "https://flypassionair.com/information/baggage-policy/",
+   "quote": "Any small vehicles powered by lithium batteries, such as air wheels, solo wheels, balance wheels, hoverboards, or mini Segways."
+  }
+ ],
+ "gaps": [
+  "官網同一份常見問題對單件上限有兩種說法：25 公斤與 32 公斤，採行李政策頁的 32 公斤。",
+  "官網未說明嬰兒車是否免費託運。",
+  "Product Bundles 頁沒有列出各票種內容，額度取自費用表。",
+  "寵物頁說連籠重量算在託運行李內，費用表另列 GHS 250，兩者如何併計沒有說明。",
+  "官網沒有運動器材的託運額度與收費，只有承運條款列出不可手提的球具與槍枝規定。"
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "iata": "TW",
+ "name": "德威航空",
+ "nameEn": "Trinity Airways (formerly T'way Air)",
+ "country": "KR",
+ "website": "https://www.trinityairways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+  "https://www.twayair.com/app/serviceInfo/contents/1148",
+  "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+  "https://www.trinityairways.com/"
+ ],
+ "notes": "公司已更名為 Trinity Airways（트리니티항공），代碼仍為 TW。官網行李頁拒絕自動讀取，各航線額度取自搜尋引擎對官網行李頁的摘要，複核時仍無法開啟原頁，引文標有「搜尋摘要」。採用 2026 年 10 月 25 日起的額度。美加線特殊規則取自 2026 年 9 月 15 日生效的國際運價規章，已逐條核對。國內線規則未取得。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Event",
+    "Smart",
+    "Normal"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Saver"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Event"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "SG",
+    "CGK",
+    "AU",
+    "@EUROPE",
+    "GU",
+    "MP",
+    "CA",
+    "MN",
+    "UZ",
+    "US"
+   ],
+   "pieces": 0,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Most international routes: Event no checked allowance, Smart 15kg, Normal 20kg, Business Saver 30kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "SG",
+    "CGK",
+    "AU",
+    "@EUROPE",
+    "GU",
+    "MP",
+    "CA",
+    "MN",
+    "UZ",
+    "US"
+   ],
+   "totalKg": 15,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Most international routes: Event no checked allowance, Smart 15kg, Normal 20kg, Business Saver 30kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Normal"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "SG",
+    "CGK",
+    "AU",
+    "@EUROPE",
+    "GU",
+    "MP",
+    "CA",
+    "MN",
+    "UZ",
+    "US"
+   ],
+   "totalKg": 20,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Most international routes: Event no checked allowance, Smart 15kg, Normal 20kg, Business Saver 30kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Saver",
+    "Business"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "SG",
+    "CGK",
+    "AU",
+    "@EUROPE",
+    "GU",
+    "MP",
+    "CA",
+    "MN",
+    "UZ",
+    "US"
+   ],
+   "totalKg": 30,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Most international routes: Event no checked allowance, Smart 15kg, Normal 20kg, Business Saver 30kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Event"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "SG",
+    "CGK",
+    "@EUROPE"
+   ],
+   "totalKg": 15,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Singapore/Jakarta and Europe: Event 15kg, Smart 23kg, Normal 23kg, Business 40kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "SG",
+    "CGK",
+    "@EUROPE"
+   ],
+   "totalKg": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Singapore/Jakarta and Europe: Event 15kg, Smart 23kg, Normal 23kg, Business 40kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Normal"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "SG",
+    "CGK",
+    "@EUROPE"
+   ],
+   "totalKg": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Singapore/Jakarta and Europe: Event 15kg, Smart 23kg, Normal 23kg, Business 40kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Saver",
+    "Business"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "SG",
+    "CGK",
+    "@EUROPE"
+   ],
+   "totalKg": 40,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Singapore/Jakarta and Europe: Event 15kg, Smart 23kg, Normal 23kg, Business 40kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Event"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "AU"
+   ],
+   "totalKg": 15,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Australia: From 25 October 2026 the figures drop to 15kg, 23kg, 23kg and 40kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "AU"
+   ],
+   "totalKg": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Australia: From 25 October 2026 the figures drop to 15kg, 23kg, 23kg and 40kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Normal"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "AU"
+   ],
+   "totalKg": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Australia: From 25 October 2026 the figures drop to 15kg, 23kg, 23kg and 40kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Saver",
+    "Business"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "AU"
+   ],
+   "totalKg": 40,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Australia: From 25 October 2026 the figures drop to 15kg, 23kg, 23kg and 40kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Event"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "GU",
+    "MP",
+    "CA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Guam/Saipan/Canada: Event, Smart and Normal each get one 23kg bag, and Business gets two 23kg bags"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "GU",
+    "MP",
+    "CA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Guam/Saipan/Canada: Event, Smart and Normal each get one 23kg bag, and Business gets two 23kg bags"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Normal"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "GU",
+    "MP",
+    "CA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Guam/Saipan/Canada: Event, Smart and Normal each get one 23kg bag, and Business gets two 23kg bags"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Saver",
+    "Business"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "GU",
+    "MP",
+    "CA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Guam/Saipan/Canada: Event, Smart and Normal each get one 23kg bag, and Business gets two 23kg bags"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Event"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "MN",
+    "UZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Mongolia/Uzbekistan: Event, Smart and Normal … one from 25 October. Business gets three, then two"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "MN",
+    "UZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Mongolia/Uzbekistan: Event, Smart and Normal … one from 25 October. Business gets three, then two"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Normal"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "MN",
+    "UZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Mongolia/Uzbekistan: Event, Smart and Normal … one from 25 October. Business gets three, then two"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Saver",
+    "Business"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "MN",
+    "UZ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Mongolia/Uzbekistan: Event, Smart and Normal … one from 25 October. Business gets three, then two"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Business Saver gets two carry-on pieces, and Event, Smart and Normal get one, each up to 10kg and within 115cm total dimensions"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Business Saver gets two carry-on pieces, and Event, Smart and Normal get one, each up to 10kg and within 115cm total dimensions"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "每件託運行李不得超過 32 公斤，超過要分裝。",
+   "scope": "international",
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）Each checked piece must not exceed 32kg"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "同行者合併重量",
+   "text": "同行旅客可以合併計算託運行李重量，單件仍不得超過 32 公斤。",
+   "scope": "international",
+   "source": "https://www.twayair.com/app/serviceInfo/contents/1148?regionCode=CN&langCode=zh-CN",
+   "quote": "（搜尋摘要）passengers can combine bag weights with family or travel companions"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "美加線超件與超重費",
+   "text": "韓國與美國、加拿大之間，超出件數的行李每件收 150 加幣。單件超過 70 磅（32 公斤）但在 80 磅以內，也收 150 加幣。",
+   "fee": "每件 CAD 150",
+   "source": "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+   "quote": "The charges applicable to (i) and (ii) above are CAD 150.00"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "美加線尺寸上限",
+   "text": "韓國與美國、加拿大之間，單件託運行李長、寬、高合計不得超過 203 公分（80 吋）。",
+   "source": "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+   "quote": "the sum of the outside linear dimensions of each piece not to exceed 80 inches (203 cms.)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "美加線運動器材",
+   "text": "高爾夫球具可計入免費託運額度。自行車不計入，按超件費計收。衝浪板每塊 27 加幣，三邊合計須在 203 公分內。潛水裝備未計入額度時，20 公斤內收 27 加幣。高爾夫球具與潛水裝備只能擇一計入額度。",
+   "fee": "衝浪板、潛水裝備 CAD 27；自行車 CAD 150",
+   "source": "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+   "quote": "Surfboards - CAD 27.00, per surfboard, whose sum of three dimensions does not exceed 80 inches (203 cms)"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "美加線樂器",
+   "text": "小型樂器符合登機行李尺寸，可免費帶上機，須裝硬盒。較大的樂器可託運，或另購座位，重量不得超過 75 公斤。",
+   "source": "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+   "quote": "The weight of the instrument must not exceed 75 kg, and it must be able to be safely secured using a seatbelt."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "美加線輔具免費託運",
+   "text": "輪椅、電動代步車、助行器、拐杖、義肢與醫療裝置，可在一般行李額度外免費託運，並優先處理。",
+   "source": "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+   "quote": "In addition to the regular baggage allowance, TW will accept, free of charge and as priority checked baggage, mobility aids and other assistive devices"
+  },
+  {
+   "category": "child",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "美加線兒童額度",
+   "text": "韓國與美國、加拿大之間，兒童的免費託運額度與成人相同。",
+   "source": "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+   "quote": "children will be permitted the full adult free baggage allowance"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "美加線運動用槍彈",
+   "text": "運動用彈藥只能託運，須事先取得航空公司同意。每人毛重 5 公斤以內可直接申請，超過 5 公斤、不超過 25 公斤須另附書面聲明。槍枝必須退膛、妥善包裝並申報。",
+   "source": "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+   "quote": "Small arms ammunition for sporting purposes in quantities not exceeding 5 kilograms (11 lbs.) Gross weight per passenger"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "聯程行李規則",
+   "text": "行程起點或最終目的地在美國或加拿大，且同一張機票含其他航空公司時，全程適用同一家航空公司的行李規則，由票上第一段的航空公司決定。",
+   "source": "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+   "quote": "It establishes how the carrier will determine which carrier's baggage rules apply to any passenger's entire interline itinerary."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "美加線嬰兒用品",
+   "text": "韓國與美國、加拿大之間，嬰兒在機上食用的食物，以及嬰兒提籃或搖籃，可免費隨身帶上機。",
+   "source": "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+   "quote": "Infant's food for consumption in flight; Infant's carrying basket or bassinet"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "title": "美加線寵物",
+   "text": "韓國與美國、加拿大之間，狗、貓與鳥只能放在貨艙運送，須裝在防漏籠內，並備妥健康與狂犬病疫苗證明及入境許可。航空公司可限制每班數量與種類。",
+   "source": "https://contents-image.twayair.com/contents/doc/international_tariff_rule.pdf",
+   "quote": "Dogs, cats and birds, when properly crated in leakproof containers … will be accepted for carriage in the baggage or cargo compartments only"
+  }
+ ],
+ "gaps": [
+  "官網行李頁對 curl 與 WebFetch 都回應 403，額度只能依搜尋引擎對官網頁面的摘要整理。",
+  "加拿大線有矛盾：官網行李頁摘要寫每件 23 公斤，2026 年 9 月 15 日生效的運價規章寫 1 件 32 公斤、三邊合計 203 公分。採用有分票種的行李頁數字。",
+  "摘要說 2026 年 10 月 25 日起調整澳洲、蒙古與烏茲別克額度，但沒有寫明以搭乘日或開票日為準。",
+  "韓國國內線的託運與隨身規則、商務艙國內規則未取得。",
+  "例外航線只確認韓國出發或抵達。從其他國家經韓國轉往歐洲、澳洲等地的額度未確認，因此不套用一般國際線額度。",
+  "商務艙是否另有 Business Saver 以外的票種未能確認。票種的韓文與中文名稱未取得原文，只列英文。",
+  "複核時官網 twayair.com 與 trinityairways.com 仍回應 403，搜尋額度也已用完，因此 checked 與 carry 的數字只確認與先前的搜尋摘要一致，未取得第二個獨立來源。",
+  "運價規章把美國本土與加拿大列在同一條（1 件 32 公斤、不分票種），與一般國際線的分票種額度不同。目前未確認有美國本土航線，因此一般國際線額度排除美國，也不另寫額度。",
+  "個人物品、美加線以外的嬰兒額度、運動器材、超件與超重費，以及行動電源規則未取得。"
+ ]
+}

@@ -1,0 +1,1310 @@
+{
+ "iata": "AF",
+ "name": "法國航空",
+ "nameEn": "Air France",
+ "country": "FR",
+ "website": "https://wwws.airfrance.fr",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+  "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+  "https://afkldocs.info/assets/006_zusaetzliche-service-optionen.pdf",
+  "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+  "https://wwws.airfrance.fr/en/information/bagages/bagage-cabine-soute",
+  "https://wwws.airfrance.us/information/legal/us-regulation",
+  "https://wwws.airfrance.ca/en/information/bagages/bagages-supplementaires-plus-grands-plus-lourds",
+  "https://wwws.airfrance.fr/en/information/legal/conditions-aba",
+  "https://wwws.airfrance.us/information/bagages/bagages-speciaux-hors-format-air-france/instrument-de-musique",
+  "https://wwws.airfrance.fr/en/information/bagages/bagages-speciaux-hors-format-airfrance/ski",
+  "https://wwws.airfrance.us/information/cabines/business/court-et-moyen-courrier",
+  "https://wwws.airfrance.fr/en/information/cabines/premium",
+  "https://esim.holafly.com/trip-planning/air-france-baggage-allowance/",
+  "https://upgradedpoints.com/travel/airlines/air-france-klm-baggage-fees/",
+  "https://wwws.airfrance.fr/information/offres/tarifs-jeune-etudiant",
+  "https://wwws.airfrance.fr/en/information/flyingblue/programme/comparez-avantages"
+ ],
+ "notes": "各票種額度取自法航荷航官方 PDF（2026-05-29 英文版、2026-07-08 德國版），已直接開啟核對。長程航線的 Light、Standard、Flex 細分取自德國版，自其他國家出發可能不同，請以機票記載為準。官網網頁封鎖自動讀取，其餘條文取自搜尋引擎對官網的摘要。自美國出發，各艙手提一律限 1 件加 1 件小包。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 0,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class (short-haul and medium-haul): Check-in baggage (max. 23 kg per piece) Basic 0 PC, Light 0 PC, Standard 1 PC, Flex 1 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 0,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class (short-haul and medium-haul): Check-in baggage (max. 23 kg per piece) Basic 0 PC, Light 0 PC, Standard 1 PC, Flex 1 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class (short-haul and medium-haul): Check-in baggage (max. 23 kg per piece) Basic 0 PC, Light 0 PC, Standard 1 PC, Flex 1 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "domestic",
+   "except": [
+    "AJA",
+    "BIA",
+    "CLY",
+    "FSC"
+   ],
+   "pieces": 0,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class (short-haul and medium-haul): Check-in baggage (max. 23 kg per piece) Basic 0 PC, Light 0 PC, Standard 1 PC, Flex 1 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "domestic",
+   "except": [
+    "AJA",
+    "BIA",
+    "CLY",
+    "FSC"
+   ],
+   "pieces": 0,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class (short-haul and medium-haul): Check-in baggage (max. 23 kg per piece) Basic 0 PC, Light 0 PC, Standard 1 PC, Flex 1 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "domestic",
+   "except": [
+    "AJA",
+    "BIA",
+    "CLY",
+    "FSC"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class (short-haul and medium-haul): Check-in baggage (max. 23 kg per piece) Basic 0 PC, Light 0 PC, Standard 1 PC, Flex 1 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "AJA",
+    "BIA",
+    "CLY",
+    "FSC"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class (short-haul and medium-haul): Check-in baggage (max. 23 kg per piece) Basic 0 PC, Light 0 PC, Standard 1 PC, Flex 1 PC",
+   "notes": "科西嘉航線不售 Basic；Light 件數未確認"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@MIDDLE_EAST",
+    "@AUSTRALIA_NZ",
+    "EG",
+    "ZA"
+   ],
+   "except": [
+    "BR",
+    "HT"
+   ],
+   "pieces": 0,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg",
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@MIDDLE_EAST",
+    "@AUSTRALIA_NZ",
+    "EG",
+    "ZA"
+   ],
+   "except": [
+    "BR",
+    "HT"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg",
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "BR"
+   ],
+   "oneWay": true,
+   "pieces": 0,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg",
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "BR"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg",
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "ZA",
+    "RE",
+    "YT",
+    "MU",
+    "SC"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg",
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發；北非、約翰尼斯堡、開普敦除外"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "ZA",
+    "RE",
+    "YT",
+    "MU",
+    "SC"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg",
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發；北非、約翰尼斯堡、開普敦除外"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "RE",
+    "YT"
+   ],
+   "pieces": 0,
+   "source": "https://upgradedpoints.com/travel/airlines/air-france-klm-baggage-fees/",
+   "quote": "France to French overseas departments: Standard/Flex second piece €80; Light first piece €60 to €65",
+   "notes": "第三方資料"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "RE",
+    "YT"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://upgradedpoints.com/travel/airlines/air-france-klm-baggage-fees/",
+   "quote": "France to French overseas departments: Standard/Flex second piece €80; Light first piece €60 to €65",
+   "notes": "第三方資料"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@US_CANADA"
+   ],
+   "to": [
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 0,
+   "source": "https://upgradedpoints.com/travel/airlines/air-france-klm-baggage-fees/",
+   "quote": "North America to/from Europe and North Africa: Light first piece €60",
+   "notes": "第三方資料"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "BW",
+    "ZA",
+    "NA",
+    "LS",
+    "MZ",
+    "SZ",
+    "RE",
+    "YT"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://wwws.airfrance.us/information/legal/us-regulation",
+   "quote": "to Africa (with the exception of Botswana, South Africa, Namibia, Lesotho, Mozambique, Swaziland, Algeria, Tunisia, Morocco, Libya and Egypt, for which the authorized limit is 1 piece 23kg max)",
+   "notes": "官網表列 2 件各 23 公斤，未分票種"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "BW",
+    "ZA",
+    "NA",
+    "LS",
+    "MZ",
+    "SZ",
+    "EG",
+    "LY",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://wwws.airfrance.us/information/legal/us-regulation",
+   "quote": "to Africa (with the exception of Botswana, South Africa, Namibia, Lesotho, Mozambique, Swaziland, Algeria, Tunisia, Morocco, Libya and Egypt, for which the authorized limit is 1 piece 23kg max)",
+   "notes": "官網列為 1 件 23 公斤的例外國家"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Premium Standard",
+    "Flex",
+    "Premium Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Premium and Premium Comfort: Check-in baggage (max. 23 kg per piece) Light 0 - 1 PC, Standard 2 PC, Flex 2 PC"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@MIDDLE_EAST",
+    "@AUSTRALIA_NZ",
+    "EG",
+    "ZA"
+   ],
+   "except": [
+    "BR",
+    "HT"
+   ],
+   "pieces": 0,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Premium Economy, Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 2x 23 kg",
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Premium Standard",
+    "Flex",
+    "Premium Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@MIDDLE_EAST",
+    "@AUSTRALIA_NZ",
+    "EG",
+    "ZA"
+   ],
+   "except": [
+    "BR",
+    "HT"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Premium Economy, Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 2x 23 kg",
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "ZA",
+    "RE",
+    "YT",
+    "MU",
+    "SC"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Premium Economy, Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 2x 23 kg",
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Premium Standard",
+    "Flex",
+    "Premium Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "ZA",
+    "RE",
+    "YT",
+    "MU",
+    "SC"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Premium Economy, Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 2x 23 kg",
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Business Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Business Class (long-haul): Check-in baggage (max. 32 kg per piece) Light 1 PC, Standard 2 PC, Flex 2 PC"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Business Standard",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Business Class (long-haul): Check-in baggage (max. 32 kg per piece) Light 1 PC, Standard 2 PC, Flex 2 PC"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Business Standard",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Business Class (short-haul and medium-haul): Check-in baggage (max. 32 kg per piece) Standard 2 PC, Flex 2 PC",
+   "notes": "短程與中程只售 Standard、Flex"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Business Standard",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "FR"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Business Class (short-haul and medium-haul): Check-in baggage (max. 32 kg per piece) Standard 2 PC, Flex 2 PC"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Air France La Première: Check-in baggage (max. 32 kg per piece) Standard 3 PC, Semi Flex 3 PC, Flex 3 PC"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://afkldocs.info/assets/006_zusaetzliche-service-optionen.pdf",
+   "quote": "Der Basic-Tarif von Air France und KLM beinhaltet die Möglichkeit, eine kleine Tasche mit in die Kabine zu nehmen. Maximal 40 x 30 x 15 cm.",
+   "personalKg": 12
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light",
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "quote": "0 to 1 hand baggage depending on the fare chosen + 1 small bag (maximum total weight: 12 kg/26.4 lb.)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light",
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "quote": "0 to 1 hand baggage depending on the fare chosen + 1 small bag (maximum total weight: 12 kg/26.4 lb.)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "quote": "2 hand baggage items + 1 small bag (maximum total weight: 12 kg/26.4 lb.)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "oneWay": true,
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "quote": "when departing from the United States and is limited to 1 hand baggage and 1 small bag",
+   "notes": "依美國 TSA 規定，自美國出發各艙一律 1 件手提加 1 件小包"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "quote": "2 hand baggage items + 1 small bag (maximum total weight: 18 kg/40 lb.)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "oneWay": true,
+   "pieces": 1,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "quote": "when departing from the United States and is limited to 1 hand baggage and 1 small bag",
+   "notes": "依美國 TSA 規定，自美國出發各艙一律 1 件手提加 1 件小包"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "quote": "2 hand baggage items + 1 small bag (maximum total weight: 18 kg/40 lb.)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "oneWay": true,
+   "pieces": 1,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "quote": "when departing from the United States and is limited to 1 hand baggage and 1 small bag",
+   "notes": "依美國 TSA 規定，自美國出發各艙一律 1 件手提加 1 件小包"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "未滿 2 歲嬰兒託運額度",
+   "text": "不占位的嬰兒可託運 1 件 10 公斤以內的行李，但票價不含託運時（例如 Light）不適用。嬰兒車與汽車座椅不論票種都可免費託運。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://wwws.airfrance.us/information/passagers/familles-enfants",
+   "quote": "1 baggage (max. 10 kg/22 lb) for your child, unless the conditions of your ticket do not include checked baggage."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童與占位嬰兒",
+   "text": "滿 2 歲的兒童，以及購買座位的嬰兒，行李額度與同票種、同艙等的成人相同。",
+   "source": "https://wwws.airfrance.fr/information/passagers/familles-enfants"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "加購行李每件三邊總和上限 158 公分，經濟艙與豪華經濟艙 23 公斤，商務艙與 La Première 為 32 公斤。起飛 30 小時前可線上加購，24 小時前享折扣；往返美國與加拿大的航班，線上與機場同價。",
+   "source": "https://wwws.airfrance.fr/en/information/legal/conditions-aba",
+   "quote": "Except on flights from/to Canada and USA, where the price of the Additional Baggage option is the same online as at the airport."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美加出發加購費",
+   "text": "2026/7/1 起，自美國或加拿大出發，前往歐洲加購第一件 70 歐元、第二件 85 歐元；前往其他地區第一、二件各 110 歐元。第三件起每件 240 歐元。大溪地另有費率。",
+   "oneWay": true,
+   "fee": "EUR 70–240",
+   "source": "https://wwws.airfrance.ca/en/information/bagages/bagages-supplementaires-plus-grands-plus-lourds",
+   "quote": "EUR 70 / CAD 105; EUR 85 / CAD 130; EUR 240 / CAD 370"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "經濟艙與豪華經濟艙 23–32 公斤的行李要在機場付超重費，不能線上購買。美加航線原則上固定 240 歐元，部分機場改按超重級距收費，例如歐洲飛美加為 40、80 或 120 歐元。超過 32 公斤須走貨運。",
+   "kg": 32,
+   "fee": "美加航線 EUR 40–240",
+   "source": "https://wwws.airfrance.ca/en/information/bagages/bagages-supplementaires-plus-grands-plus-lourds",
+   "quote": "the flat fee for baggage weighing between 23 and 32 kg does not apply, and a fee based on the exact excess weight is charged instead"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊總和 158–300 公分要付超大費，並在機場辦理；美國、加拿大航線每件 240 歐元（285 美元／330 加幣）。超過 300 公分須洽法航貨運。",
+   "maxLinearCm": 300,
+   "fee": "美加航線 EUR 240",
+   "source": "https://wwws.airfrance.ca/en/information/bagages/bagages-supplementaires-plus-grands-plus-lourds",
+   "quote": "Dimensions must not exceed 300 cm / 118 in."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪器材",
+   "text": "1 副雪板、1 副雪杖與雪靴裝在同一專用袋（最大 300 × 160 公分），算 1 件託運行李。若是唯一的託運行李（商務艙與 La Première 為兩件之一），免收額外費用；Light 與 Basic 票種除外。",
+   "source": "https://wwws.airfrance.fr/en/information/bagages/bagages-speciaux-hors-format-airfrance/ski",
+   "quote": "included free of charge in your ticket price (except for Light and Basic fares)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "腳踏車與大型衝浪板",
+   "text": "腳踏車與較大的衝浪板須在起飛至少 48 小時前取得法航同意，此為第三方資料。電動腳踏車須先拆下電池才能比照一般腳踏車託運，拆下的電池不能隨身也不能託運。",
+   "source": "https://wwws.airfrance.us/information/bagages/popin_produits-interdits-et-reglementes/produits-interdits-et-reglementes-8",
+   "quote": "You may travel with an electric bicycle as long as the battery has been removed."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊總和 115 公分以內的樂器可當作手提行李。更大的樂器須在起飛 48 小時前申請並加購座位，每座上限 46 公斤（法國站寫 45 公斤）。託運須用硬盒，一般上限 158 公分及該艙單件重量。",
+   "source": "https://wwws.airfrance.us/information/bagages/bagages-speciaux-hors-format-air-france/instrument-de-musique",
+   "quote": "The weight per seat must not exceed 46 kg / 101 lb."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源只能隨身，不可託運，也不可放在上方行李櫃、使用或在機上充電。100–160 Wh 的行動電源與備用電池合計每人最多 2 顆，並須事先取得法航同意；超過 160 Wh 禁止攜帶。",
+   "source": "https://wwws.airfrance.us/information/bagages/popin_produits-interdits-et-reglementes/produits-interdits-et-reglementes-3",
+   "quote": "external batteries (power banks) are prohibited in your checked baggage"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與醫療器材",
+   "text": "每位旅客可免費託運 2 台輪椅或個人行動輔具，手動或電動皆可。適用加拿大無障礙運輸規定的行程，另可免費託運 1 件 23 公斤以內的醫療器材。",
+   "source": "https://wwws.airfrance.ca/en/information/legal/atpdr-regulations"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Flying Blue 會員加額",
+   "text": "在法航與荷航行銷並執飛的班機上，銀卡與金卡可多託運 1 件，白金卡與 Ultimate 可多 2 件；其他天合聯盟航班多 1 件。銀卡以上另可免費託運 1 個只裝球具、23 公斤以內的高爾夫球袋。",
+   "source": "https://wwws.airfrance.fr/en/information/flyingblue/programme/comparez-avantages",
+   "quote": "a golf bag holding only golf equipment (max 23 kg) is also free of charge on flights marketed and operated by Air France or KLM for Ultimate, Platinum, Gold and Silver members"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Basic 票加購登機箱",
+   "text": "Basic 票只含座位下小包（40 × 30 × 15 公分）。最晚起飛 4 小時前可加購手提行李，登機箱與小包合計 12 公斤，每航段 15 歐元起。Flying Blue 金卡、白金卡與 Ultimate 會員免費。",
+   "families": [
+    "Basic",
+    "Economy Basic"
+   ],
+   "cabins": [
+    "economy"
+   ],
+   "source": "https://afkldocs.info/assets/006_zusaetzliche-service-optionen.pdf",
+   "quote": "Die Gebühr beginnt bei 15 EUR pro Flugsegment.",
+   "fee": "每航段 EUR 15 起"
+  },
+  {
+   "category": "route",
+   "from": [
+    "BR",
+    "@CARIBBEAN",
+    "GF",
+    "RE"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "巴西、加勒比海與海外省例外",
+   "text": "在巴西購票且首段自巴西出發，經濟艙可託運 2 件各 23 公斤。美國站另列往返瓜地洛普、馬丁尼克、聖馬丁、海地、法屬圭亞那與留尼旺為 2 件，聖多明哥、蓬塔卡納與哈瓦那為 1 件；適用條件請以機票記載為準。",
+   "cabins": [
+    "economy"
+   ],
+   "source": "https://wwws.airfrance.us/information/legal/us-regulation",
+   "quote": "trips whose 1st flight departs from Brazil (valid for tickets purchased in Brazil only)"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "cabins": [
+    "economy"
+   ],
+   "title": "青年與學生票",
+   "text": "青年票（12–24 歲）與學生票（18–29 歲的大專以上學生）可免費託運 2 件各 23 公斤。報到或登機時須出示年齡或學籍證明，自美國、加拿大與墨西哥出發的行程不適用。",
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://wwws.airfrance.fr/information/offres/tarifs-jeune-etudiant",
+   "quote": "Les tarifs Jeune et Étudiant permettent d'enregistrer gratuitement jusqu'à 2 bagages en soute de 23 kg chacun."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "貓狗連同提籠超過 8 公斤須改放貨艙，貨艙上限 75 公斤。須在起飛至少 24 小時前申請，運費依目的地在機場支付；太晚申請會加收費用。",
+   "source": "https://wwws.airfrance.us/information/passagers/voyager-avec-son-animal-chien-chat",
+   "quote": "You must add your pet to your booking no later than 24 hours before your departure."
+  }
+ ],
+ "gaps": [
+  "官網 airfrance 各國站拒絕自動連線，特殊規則與美國法規頁內容來自搜尋摘要，未能直接開啟原頁核對。",
+  "長程線票種細分取自德國出發的官方表；英文國際版只寫經濟艙 Light 0–1 件、Standard／Flex 1–2 件，未列各國差異。亞洲出發未找到官方專表。",
+  "官方表的「非洲」是否含留尼旺、馬約特、模里西斯、塞席爾未說明。前兩者用第三方資料，後兩者未列。",
+  "往返海地，以及自巴西出發未達 2 件條件的額度未確認，checked 未列。",
+  "美國站把瓜地洛普、馬丁尼克等列為 2 件，第三方的巴黎與邁阿密出發收費表則顯示含 1 件。歐洲出發採官方票種表的 1 件，美加出發未列。",
+  "美加墨往返非洲的 2 件取自官網美國法規頁，頁面未標日期也未分票種，Light 票未確認。",
+  "法國本土－科西嘉不售 Basic，Light 是否含託運未確認。第三方稱部分法國國內 Light 含 1 件，官方表為 0 件，採官方表。",
+  "短程與中程商務艙，官方票種表只有 Standard 與 Flex；官網客艙頁提到 Light 不含貴賓室，可能是接駁長程的票。",
+  "加勒比海島際航線據第三方也售 Basic，未列入手提規則。腳踏車與衝浪板費用、歐洲出發的超重與超大費未查到。",
+  "客艙寵物重量，寵物頁寫 8 公斤，美國法規頁寫 6 公斤，採寵物頁。"
+ ]
+}

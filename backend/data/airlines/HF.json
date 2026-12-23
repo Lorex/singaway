@@ -1,0 +1,586 @@
+{
+ "iata": "HF",
+ "name": "Air Côte d'Ivoire",
+ "nameEn": "Air Cote d'Ivoire",
+ "country": "CI",
+ "website": "https://www.aircotedivoire.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aircotedivoire.com/informations/bagages/",
+  "https://www.aircotedivoire.com/en/information/baggage/",
+  "https://www.aircotedivoire.com/experiences-voyages/classe-affaires/",
+  "https://www.aircotedivoire.com/experiences-voyages/classe-economique/",
+  "https://www.aircotedivoire.com/experiences-voyages/classe-premium-economique-2/",
+  "https://www.aircotedivoire.com/experiences-voyages/classes-affaires-internationales/",
+  "https://www.aircotedivoire.com/informations/animaux/",
+  "https://www.aircotedivoire.com/communique/partage-de-code-entre-air-cote-divoire-et-air-france/",
+  "https://www.aircotedivoire.com/smiles/depenser-des-miles/",
+  "https://www.aircotedivoire.com/experiences-voyages/easy-fly/",
+  "https://www.aircotedivoire.com/informations/objets-interdits-a-bord/",
+  "https://www.aircotedivoire.com/informations/questions-frequentes-info/"
+ ],
+ "notes": "官網依艙等與航網（國內、西非與中非區域線、國際線）公布額度，沒有依票種區分。區域線採計重制，國際線採計件制。國際線規則官網列約翰尼斯堡、卡薩布蘭卡、巴黎及日後新增的國際航點。區域線以撒哈拉以南非洲各國界定，不含南非。頭等與豪經只在長程國際線提供。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CI"
+   ],
+   "to": [
+    "CI"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Un bagage autorisé en classe économique (poids maximum par bagage : 23 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CI"
+   ],
+   "to": [
+    "CI"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 30,
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Un bagage autorisé en classe affaires ( poids maximum par bagage : 30 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "except": [
+    "ZA"
+   ],
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Sur le réseau régional : 40 kg autorisés en classe économique (poids maximum par bagage : 32 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "scope": "international",
+   "totalKg": 50,
+   "except": [
+    "ZA"
+   ],
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Sur le réseau régional : 50 kg autorisés en classe affaires (poids maximum par bagage : 32 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.aircotedivoire.com/en/information/baggage/",
+   "quote": "For the destination of Johannesburg, Casablanca and Paris: 2 pieces of baggage allowed in Economy and Premium Economy class (maximum weight per piece of baggage: 23 kg)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.aircotedivoire.com/en/information/baggage/",
+   "quote": "2 pieces of baggage allowed in Economy and Premium Economy class (maximum weight per piece of baggage: 23 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.aircotedivoire.com/en/information/baggage/",
+   "quote": "2 pieces of baggage allowed in Business class (maximum weight per piece of baggage: 32 kg)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 32,
+   "source": "https://www.aircotedivoire.com/en/information/baggage/",
+   "quote": "3 pieces of baggage allowed in First (maximum weight allowed: 32 kg)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CI"
+   ],
+   "to": [
+    "CI"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 7,
+   "maxCm": [
+    55,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Leur poids total ne doit pas dépasser 7 kg en classe économique et 10 kg en classe affaires sur le réseau domestique."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CI"
+   ],
+   "to": [
+    "CI"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Leur poids total ne doit pas dépasser 7 kg en classe économique et 10 kg en classe affaires sur le réseau domestique."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "except": [
+    "ZA"
+   ],
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Poids autorisé en cabine sur le réseau Régional : 1 bagage et 1 accessoire en classe (poids total : 10 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "except": [
+    "ZA"
+   ],
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Poids autorisé en cabine sur le réseau Régional : 1 bagage et 1 accessoire en Business (poids total :10 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "1 bagage et 1 accessoire en classe économique et Prémium économique (poids total :12 kg)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "1 bagage et 1 accessoire en classe économique et Prémium économique (poids total :12 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "2 bagages et 1 accessoire en First et en Business (poids total :18 kg)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "2 bagages et 1 accessoire en First et en Business (poids total :18 kg)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度與嬰兒車",
+   "text": "未滿 2 歲嬰兒有 10 公斤行李額度，另可帶折疊式嬰兒車、嬰兒提籃或安全座椅其中一件。",
+   "kg": 10,
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Un bébé (âgé de -2 ans) a droit à une franchise de 10 Kg. En plus, les parents sont autorisés à transporter une poussette pliante, un couffin ou un siège auto pour bébé."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童額度",
+   "text": "未滿 12 歲、以成人票價 75% 購票的兒童，行李額度與成人相同。",
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Les enfants payant 75% du tarif adulte applicable, bénéficient de la même limite de poids autorisée que les adultes."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購超額行李",
+   "text": "超過免費重量可從起飛前 24 小時到報到時加購行李。金額依目的地而定，官網沒有公布價目。",
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Au-delà du poids autorisé, le passager peut acheter une option bagage de 24h avant son départ jusqu'à son enregistrement."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "title": "區域線單件重量上限",
+   "text": "區域線的 40 或 50 公斤總額可以分裝，但每件不能超過 32 公斤。",
+   "scope": "international",
+   "kg": 32,
+   "except": [
+    "ZA"
+   ],
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "40 kg autorisés en classe économique (poids maximum par bagage : 32 kg)"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "sMiles 鑽石會員加 1 件",
+   "text": "sMiles 鑽石會員可免費多帶 1 件託運行李，重量依所搭艙等的單件上限。",
+   "pieces": 1,
+   "source": "https://www.aircotedivoire.com/informations/bagages/",
+   "quote": "Si vous êtes un passager SMILES DIAMANT, vous pouvez transporter gratuitement 1 bagage supplémentaire, selon le poids autorisé dans votre cabine."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "用里程換行李",
+   "text": "sMiles 會員可用里程換超額行李：國內線與區域線每次 10 公斤，最多累加到 30 公斤；長程線以件計。",
+   "source": "https://www.aircotedivoire.com/smiles/depenser-des-miles/",
+   "quote": "Vous pouvez ainsi bénéficier de pièces de bagages supplémentaires sur le long-courrier, ou de 10 kg d'excédent de bagage cumulables jusqu'à trois (3) fois"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只收貓狗，訂位時要告知，並至少在起飛 48 小時前聯絡航空公司。含籠 5 公斤以內、籠子 55 × 40 × 23 公分以內可帶進客艙並付費，超過就要用符合 IATA 標準的硬質籠託運。",
+   "kg": 5,
+   "fee": "客艙每隻 XOF 15,000",
+   "source": "https://www.aircotedivoire.com/informations/animaux/",
+   "quote": "d'une dimension de 55x40x23cm (L x P x l) et d'un poids total n'excédant pas 5 kg. Vous devriez dans ce cas, payer un forfait de 15.000 FCFA."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "危險物品",
+   "text": "裝有警報器的手提箱、壓縮氣體、易燃品、爆裂物、彈藥、腐蝕性物質與濕式電池，手提與託運都不能帶。",
+   "source": "https://www.aircotedivoire.com/informations/objets-interdits-a-bord/",
+   "quote": "les articles dangereux énumérés ci-dessous (liste non exhaustive), ne devront être transportés ni dans vos bagages en soute, ni dans vos bagages à main"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "CI"
+   ],
+   "to": [
+    "FR"
+   ],
+   "title": "阿比尚－巴黎共掛班號",
+   "text": "2026-10-25 起，這條航線上的 HF 班號可能由法國航空執飛。訂票時請確認執飛航空，並以機票上註明的行李額度為準。",
+   "scope": "international",
+   "source": "https://www.aircotedivoire.com/communique/partage-de-code-entre-air-cote-divoire-et-air-france/",
+   "quote": "Air Côte d'Ivoire commercialisera sous son propre code les vols opérés par Air France sur cette même liaison."
+  },
+  {
+   "category": "member",
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "ZA"
+   ],
+   "title": "Easy Fly 付費優惠卡加額",
+   "text": "持 Easy Fly 付費優惠卡搭乘卡片適用的國內線或區域線，Gold 與 Platinum 多 10 公斤行李額度，Family 多 15 公斤（限區域線）。不能與 sMiles 會員卡的優惠併用。",
+   "source": "https://www.aircotedivoire.com/experiences-voyages/easy-fly/",
+   "quote": "10 kg de franchise de bagages additionnelle par personne / 10 kg ... additionnelle / 15 kg de franchise de bagages additionnelle"
+  }
+ ],
+ "gaps": [
+  "官網沒有公布超額、超重與超大行李的收費金額。",
+  "官網沒有託運行李的尺寸上限，也查不到運動器材、樂器、行動電源與鋰電池規則。",
+  "區域線商務艙手提：同一頁一處寫 10 公斤，另一處寫 12 公斤；商務艙介紹頁寫 10 公斤。採 10 公斤。",
+  "頭等艙手提：行李頁寫 2 件合計 18 公斤，頭等艙介紹頁寫 2 × 18 公斤。採較低的合計 18 公斤。",
+  "手提長度：行李頁 55 公分，常見問題頁 56 公分。採 55 公分。",
+  "查不到各票種是否有不含託運的輕便票價，官網只依艙等列額度。",
+  "法航執飛的共掛航班適用哪一家的行李規則，公告沒有說明。"
+ ]
+}

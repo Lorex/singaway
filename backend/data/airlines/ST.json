@@ -1,0 +1,190 @@
+{
+  "iata": "ST",
+  "name": "丹倫航空",
+  "nameEn": "Air Thanlwin",
+  "country": "MM",
+  "website": "https://airthanlwin.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://airthanlwin.com/travel-policy/",
+    "https://airthanlwin.com/faqs/",
+    "https://airthanlwin.com/terms-conditions/",
+    "https://airthanlwin.com/",
+    "https://airthanlwin.com/wp-content/uploads/2026/07/MYT-baggage.jpg",
+    "https://yangonairport.aero/domestic-flight-schedules/"
+  ],
+  "notes": "原 Yangon Airways，2019 年 10 月改名，以 ATR 72 飛緬甸國內線，只有經濟艙。官網對成人與兒童採同一額度，不分票種或訂位艙等。規則以 2026 年 9 月更新的 Travel Policy 頁為主，常見問題頁為輔。往返密支那（MYT）的航班另依官網首頁公告，託運與手提各限 1 件，且不收超重行李。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MM"
+      ],
+      "to": [
+        "MM"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://airthanlwin.com/travel-policy/",
+      "quote": "20 KG ALLOWANCE FOR ADULT AND CHILD, AND NO ALLOWANCE FOR INFANT."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MYT"
+      ],
+      "to": [
+        "MM"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 20,
+      "source": "https://airthanlwin.com/wp-content/uploads/2026/07/MYT-baggage.jpg",
+      "quote": "Checked baggage for Myitkyina: will be allowed only 1 bag (not more than 20kg)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MM"
+      ],
+      "to": [
+        "MM"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "source": "https://airthanlwin.com/travel-policy/",
+      "quote": "ONLY ONE CARRY-ON BAG IS ALLOWED PER PASSENGER, NOT MORE THAN 5 KG IN WEIGHT. MAXIMUM SIZE – (LENGTH 14 INCHES x WIDTH 9 INCHES x HEIGHT 22 INCHES)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒無行李額度",
+      "text": "嬰兒票沒有免費行李額度。",
+      "source": "https://airthanlwin.com/travel-policy/",
+      "quote": "20 KG ALLOWANCE FOR ADULT AND CHILD, AND NO ALLOWANCE FOR INFANT."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童與成人額度相同",
+      "text": "兒童與成人一樣可免費託運 20 公斤。",
+      "kg": 20,
+      "source": "https://airthanlwin.com/travel-policy/",
+      "quote": "20 KG ALLOWANCE FOR ADULT AND CHILD, AND NO ALLOWANCE FOR INFANT."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費依航線計價",
+      "text": "託運超過 20 公斤會依目的地按公斤收取超重費，實際費率以機場櫃檯為準。",
+      "fee": "每公斤 USD 1–3，依目的地而定",
+      "source": "https://airthanlwin.com/faqs/",
+      "quote": "Excess baggage will be charged accordingly, USD1-3 per kg depending on the destinations.",
+      "except": [
+        "MYT"
+      ]
+    },
+    {
+      "category": "route",
+      "from": [
+        "MYT"
+      ],
+      "to": [
+        "MM"
+      ],
+      "scope": "domestic",
+      "title": "密支那航線不收超重行李",
+      "text": "往返密支那的航班，每人只能託運 1 件、最多 20 公斤，手提 1 件、最多 5 公斤，不能付費加帶超重行李。",
+      "source": "https://airthanlwin.com/wp-content/uploads/2026/07/MYT-baggage.jpg",
+      "quote": "Not allowed Excess Baggage"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機上禁用多種電子裝置",
+      "text": "官網載明飛行全程禁用手機、筆記型電腦、攜帶式影音設備、電子遊戲機、計算機與電動刮鬍刀等攜帶式電子裝置。",
+      "source": "https://airthanlwin.com/faqs/",
+      "quote": "prohibit the use of portable electronic devices in public transport aircraft during the entire flight."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李須能放進座位下方",
+      "text": "每人只能帶 1 件手提行李上機，大小與形狀須能放入座位下方，地勤人員無權通融。",
+      "source": "https://airthanlwin.com/travel-policy/",
+      "quote": "IT IS ALLOWED TO CARRY ON BOARD ONLY ONE CABIN BAGGAGE WITHIN REASONABLE SIZE AND SHAPE IN THE CABIN TO FIT UNDER PASSENGER’S SEAT."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行李遺失或損壞的賠償上限",
+      "text": "託運行李遺失或損壞時，賠償上限為每公斤 50,000 緬元。",
+      "source": "https://airthanlwin.com/travel-policy/",
+      "quote": "MAXIMUM LIABILITY FOR LOST OR DAMAGED BAGGAGE IS MMK 50,000 PER KG."
+    }
+  ],
+  "gaps": [
+    "除密支那航線外，官網沒有寫託運行李的件數；單件重量與尺寸上限也都沒寫。",
+    "各航線的確切超重費率未公布，只有每公斤 USD 1–3 的範圍；票款已改以緬元收取，機場可能以緬元計價。",
+    "嬰兒車、運動器材、樂器、行動電源規定查不到。",
+    "密支那公告是官網首頁的圖片，2026 年 7 月上傳，未寫適用方向與起訖日；公告標題只寫密支那，此處按往返都適用處理。"
+  ]
+}

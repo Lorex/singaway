@@ -1,0 +1,395 @@
+{
+ "iata": "SG",
+ "name": "SpiceJet",
+ "nameEn": "SpiceJet",
+ "country": "IN",
+ "website": "https://www.spicejet.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://corporate.spicejet.com/Baggage.aspx",
+  "https://corporate.spicejet.com/Tnc.aspx",
+  "https://corporate.spicejet.com/GeneralAirTravelFaq.aspx",
+  "https://corporate.spicejet.com/DGR.aspx",
+  "https://corporate.spicejet.com/StudentDiscountLanding.aspx",
+  "https://corporate.spicejet.com/SpecialAssistance.aspx",
+  "https://corporate.spicejet.com/FeesCharges.aspx",
+  "https://corporate.spicejet.com/SpiceFlexFare.aspx",
+  "https://corporate.spicejet.com/SpiceMax.aspx",
+  "https://corporate.spicejet.com/Schedules.aspx"
+ ],
+ "notes": "只有經濟艙。SpiceFlex 是票價，SpiceMax 和 SpicePlus 是加價座位或服務，官網介紹都沒有額外行李額度，因此各票種適用同一額度。國際線額度依目的地而定，官網只列曼谷、普吉、加德滿都、杜拜、沙迦、富吉拉和吉達。國際線每件尺寸上限 158 公分依運送條款。學生優惠票的加額列在特殊規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "Domestic flights: 1 piece of checked-in baggage, up to 15 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH",
+    "NP"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 20,
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "Flights to/from Bangkok, Kathmandu and Phuket: 2 pieces, total 20 kg.",
+   "maxLinearCm": 158
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "AE",
+    "SA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 30,
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "Flights to/from Dubai, Sharjah, Fujairah, and Jeddah: 2 pieces, total 30 kg.",
+   "maxLinearCm": 158
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TH",
+    "NP"
+   ],
+   "to": [
+    "AE",
+    "SA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 30,
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "International-to-International connections via India on SpiceJet: 2 pieces, total 30 kg.",
+   "maxLinearCm": 158
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TH"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 30,
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "International-to-International connections via India on SpiceJet: 2 pieces, total 30 kg.",
+   "maxLinearCm": 158
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "one piece of hand baggage weighing up to 7 kg, which includes the weight of an additional laptop bag, ladies' purse, or duty-free shopping bag"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Q400 手提尺寸較小",
+   "text": "搭乘 Q400 螺旋槳機時，手提行李上限為 50×35×23 公分（三邊合計 108 公分）；波音客機為 55×35×25 公分。",
+   "maxLinearCm": 108,
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "Q400 flights: 50 cm x 35 cm x 23 cm (L x W x H; total 108 cm)"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "帶嬰兒可多帶手提與嬰兒車",
+   "text": "帶嬰兒同行的旅客可多帶 1 件手提行李，最重 7 公斤，尺寸須符合手提規定。嬰兒車必須是可折疊式。",
+   "pieces": 1,
+   "kg": 7,
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "Passengers travelling with infants can carry an extra piece of hand baggage, weighing a maximum of 7 kg"
+  },
+  {
+   "category": "student",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "title": "學生票國內線 25 公斤",
+   "text": "持學生優惠票搭國內線直飛航班，報到時出示有效學生證，可託運合計 25 公斤（限 1 件）。適用 12 歲以上、就讀印度立案學校的學生。",
+   "pieces": 1,
+   "kg": 25,
+   "families": [
+    "Student",
+    "Student Discount"
+   ],
+   "source": "https://corporate.spicejet.com/StudentDiscountLanding.aspx",
+   "quote": "total baggage allowance of 25Kgs (1 pc only) including the additional allowance of 10 kgs"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "每件行李不得超過 32 公斤。超出免費額度按公斤計費，可在國內線起飛前 3 小時、國際線起飛前 6 小時預購。",
+   "kg": 32,
+   "fee": "機場每公斤：國內線 INR 775；印度出發往泰國、阿聯、吉達 INR 1,200，往加德滿都 INR 600",
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "The weight of each bag must not exceed 32 kg as per the airport's baggage restriction."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "title": "國內線加件費",
+   "text": "國內線可加買最多 2 件託運行李，只增加件數，不增加重量額度，超重費另計。",
+   "fee": "每件預購 INR 950、機場 INR 1,000",
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "charges for an additional piece of baggage are applied in addition to any applicable excess baggage fees"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "AE",
+    "SA",
+    "TH",
+    "NP"
+   ],
+   "title": "國際線加件費",
+   "text": "國際線可加買最多 2 件託運行李，超重費另計。從海外飛印度只能在機場付費。",
+   "scope": "international",
+   "fee": "印度出發每件預購／機場：阿聯與吉達 INR 2,899／3,299，泰國 1,900／2,299，加德滿都 2,399／2,799",
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "India to Dubai | INR 2899 | INR 3299"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購手提重量",
+   "text": "可加購最多 5 公斤手提重量，手提總重最多 12 公斤，起飛前 12 小時可預購。超過 12 公斤須改託運並付超重費。",
+   "kg": 12,
+   "fee": "國內線每公斤預購 INR 700、機場 INR 750",
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "The total hand baggage weight, including the 5 kg purchased under Carry More On-board, must not exceed 12 kg."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材處理費",
+   "text": "滑雪用具、高爾夫球具、單車、衝浪板等屬特殊行李，每件收處理費，超出免費重量時另付超重費。",
+   "fee": "國內線 INR 2,500、印度出發國際線 INR 3,899、杜拜／沙迦 AED 190、吉達 SAR 175、泰國 THB 1,545",
+   "source": "https://corporate.spicejet.com/GeneralAirTravelFaq.aspx",
+   "quote": "Sports/Skiing equipment, golf bags, large musical instruments, bicycles, surfboards ... will be classified as Special Baggage."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "大型樂器處理費",
+   "text": "託運大型樂器屬特殊行李，每件收處理費，超出免費重量時另付超重費。樂器帶進客艙須裝在軟盒內；不符手提規定的精緻樂器須事先取得同意，可能另外收費。",
+   "fee": "國內線 INR 2,500、印度出發國際線 INR 3,899",
+   "source": "https://corporate.spicejet.com/GeneralAirTravelFaq.aspx",
+   "quote": "large musical instruments ... will be classified as Special Baggage"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限、超大物品與電視",
+   "text": "託運行李每件三邊合計上限 158 公分。超出尺寸的大型物品和超過 39 吋的電視比照特殊行李收處理費，電視最大 55 吋。每人最多託運 2 台電視。",
+   "maxLinearCm": 158,
+   "fee": "國內線每件 INR 2,500、印度出發國際線 INR 3,899",
+   "source": "https://corporate.spicejet.com/Tnc.aspx",
+   "quote": "The dimensions of each checked baggage item must not exceed 158 cm (62 inches) when calculated as L + W + H"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源、行動充電器和備用電池只能放手提，禁止託運。飛行中不可使用、充電或放在行李櫃。備用鋰電池每顆以 100 Wh 為限，最多 20 顆；100 至 160 Wh 的備用電池最多 2 顆。每顆都須個別防短路。",
+   "source": "https://corporate.spicejet.com/Tnc.aspx",
+   "quote": "Power banks, portable mobile chargers, and spare batteries are allowed only in hand baggage and not in checked-in baggage."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱與電子煙",
+   "text": "電池不可拆的智慧行李箱、懸浮滑板和電子煙都不能攜帶。往返杜拜的航班另禁止呼叫器和對講機。",
+   "source": "https://corporate.spicejet.com/DGR.aspx",
+   "quote": "smart baggage installed with non-removable lithium batteries is not allowed"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "title": "國內接國際線額度",
+   "text": "SpiceJet 國內線與其國際線在 24 小時內銜接，國內段適用國際線免費額度。若接其他航空公司的國際線，國內段仍為每人 15 公斤。",
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "the free baggage allowance of the international sector will apply for domestic travel within 24 hours"
+  },
+  {
+   "category": "route",
+   "from": [
+    "JED"
+   ],
+   "to": [
+    "IN"
+   ],
+   "title": "吉達出發可帶滲滲泉水",
+   "text": "從吉達飛印度，除免費託運額度外，可另帶 5 公升滲滲泉水。",
+   "oneWay": true,
+   "source": "https://corporate.spicejet.com/Baggage.aspx",
+   "quote": "Additional 5 litres of Zam Zam water allowed from Jeddah to India."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與製氧機",
+   "text": "可折疊手動輪椅可使用至登機門或機門。使用溢漏式濕電池的電動輪椅不予承運。機上使用攜帶式製氧機須在起飛前至少 48 小時申請。",
+   "source": "https://corporate.spicejet.com/SpecialAssistance.aspx",
+   "quote": "battery-powered wheelchair(s) with a wet cell battery shall not be accepted"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物只能放貨艙",
+   "text": "寵物只能放在貨艙運送，且限直飛航班。國內線須滿 3 個月、國際線須滿 4 個月，並備妥健康證明與狂犬病疫苗紀錄。短鼻犬種不收。",
+   "source": "https://corporate.spicejet.com/Tnc.aspx",
+   "quote": "AVI will be carried in the cargo compartment of the aircraft."
+  }
+ ],
+ "gaps": [
+  "官網沒有列出曼谷、普吉、加德滿都、杜拜、沙迦、富吉拉、吉達以外的國際線額度，未填。",
+  "國際線預購超重行李的期限有出入：行李頁前段寫起飛前 6 小時，常見問題寫須在 24 小時前。",
+  "運送條款的國際線額度表沒有加德滿都，20 公斤採用行李頁。運動器材處理費表也沒有加德滿都出發的金額。",
+  "舊資料提到國內有只含手提的票種，現行行李頁、運送條款和費用表都沒有這個票種，未列。",
+  "官網沒有嬰兒的免費託運額度，嬰兒車只寫須可折疊，未說明是否免費。SpiceClub 會員加額查不到。",
+  "額外座位的行李加碼活動有效期到 2026-09-30，已過期，未列。"
+ ]
+}

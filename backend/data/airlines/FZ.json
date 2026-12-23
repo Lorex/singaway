@@ -1,0 +1,319 @@
+{
+  "iata": "FZ",
+  "name": "杜拜航空",
+  "nameEn": "flydubai",
+  "country": "AE",
+  "website": "https://www.flydubai.com",
+  "status": "active",
+  "sources": [
+    "https://bagfacts.com/airlines/flydubai",
+    "https://airlinesbaggage.com/flydubai",
+    "https://bagfacts.com/power-bank-rules-by-airline/",
+    "https://bagfacts.com/pets-in-cabin-by-airline/",
+    "https://bagfacts.com/sources/",
+    "https://news.flydubai.com/flydubai-operates-the-first-direct-routes-connecting-the-uae-to-atyrau-and-tyumen",
+    "https://news.flydubai.com/flydubai-expands-european-network-with-direct-flights-to-riga-salzburg-and-vilnius",
+    "https://news.flydubai.com/tips-from-flydubai-for-the-busy-summer-period"
+  ],
+  "notes": "第三方資料：官網行李頁這次拒絕連線，行李數字取自 BagFacts（註明 2026/11/7 依官網查核）與 airlinesbaggage.com（2026/11/22 更新），兩者一致，也與專案舊資料記錄的官網數字相同。營運狀態與 Lite 票種名稱取自官方新聞稿。只飛國際線。阿聯酋航空班號的共掛行程額度可能不同，以機票為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Value",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "The allowance is a total weight, shared over up to 3 pieces. Lite includes none, Value 20 kg and Flex 30 kg; Business 40 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "pieces": 3,
+      "maxLinearCm": 203,
+      "notes": "Value 與 Flex 的額度可能因航線而異，以機票標示為準。",
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "The allowance is a total weight, shared over up to 3 pieces. Lite includes none, Value 20 kg and Flex 30 kg; Business 40 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "pieces": 3,
+      "maxLinearCm": 203,
+      "notes": "Value 與 Flex 的額度可能因航線而異，以機票標示為準。",
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "The allowance is a total weight, shared over up to 3 pieces. Lite includes none, Value 20 kg and Flex 30 kg; Business 40 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "pieces": 3,
+      "maxLinearCm": 203,
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "The allowance is a total weight, shared over up to 3 pieces. Lite includes none, Value 20 kg and Flex 30 kg; Business 40 kg."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        55,
+        38,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        33,
+        25,
+        20
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "Economy: 1 bag of up to 7 kg and 55 × 38 × 20 cm, on every fare, Lite included."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        55,
+        38,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        33,
+        25,
+        20
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "單件最多 7 公斤。",
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "Business: 2 bags, 14 kg in total and no more than 7 kg each."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒額度",
+      "text": "票價含託運時，嬰兒可託運 10 公斤，另有 5 公斤手提，尺寸不超過 55×38×20 公分。Lite 票價不含託運，因此沒有這項額度。（第三方資料）",
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "An infant on a fare that includes baggage gets 10 kg of checked baggage.",
+      "kg": 10
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件須低於 32 公斤",
+      "text": "託運行李每件必須低於 32 公斤，即使總重還有剩也一樣。（第三方資料）",
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "Each piece must weigh less than 32 kg and measure no more than 203 cm",
+      "kg": 32
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "每件三邊合計最多 203 公分，除運動器材外，更大的行李只能走貨運。（第三方資料）",
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "Bigger bags go as cargo, except sporting equipment.",
+      "maxLinearCm": 203
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購與機場超重費",
+      "text": "線上加購最多比機場便宜七成，最晚起飛前 6 小時購買。機場超重費依目的地分區計算，超過 3 件另收一次處理費。（第三方資料）",
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "At the airport from Dubai, each extra kilo costs AED 50–70 by destination zone (AED 250 to Asmara)",
+      "fee": "杜拜機場出發每公斤 AED 50–70，阿斯馬拉 AED 250"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提超規費",
+      "text": "手提連同免稅品會在登機門檢查，免稅品限一袋並計入手提額度。超過尺寸或重量時每件收費，當地稅費另計。（第三方資料）",
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "A bag over the limits costs AED 200 (USD 55) per item there",
+      "fee": "每件 AED 200（USD 55）"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材與樂器",
+      "text": "運動器材與樂器通常以託運行李承運，計入託運額度，超重部分另外付費。各項目的條件請先向航空公司確認。（第三方資料）",
+      "source": "https://airlinesbaggage.com/flydubai",
+      "quote": "usually as checked baggage and counted in your checked baggage allowance, with fees for excess weight"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "每人限帶 1 個行動電源，不超過 100Wh 且須標示容量，只能隨身，不可託運。機上不可使用或充電，須關機放在座位下或前方椅袋，不可放頭頂置物櫃。（第三方資料）",
+      "source": "https://bagfacts.com/power-bank-rules-by-airline/",
+      "quote": "One power bank per passenger, rated 100 Wh or less, with the rating clearly marked on it.",
+      "pieces": 1
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物不能帶進客艙，也不能當託運行李，只能走貨運。獵鷹經特別核准可進客艙。視障旅客的導盲犬可免費進客艙，須在 72 小時前通知，其他服務犬須進貨艙。（第三方資料）",
+      "source": "https://bagfacts.com/pets-in-cabin-by-airline/",
+      "quote": "Pets aren’t accepted in the cabin or as checked baggage."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "阿聯酋航空聯程",
+      "text": "flydubai 自杜拜機場第 3 航廈營運、與阿聯酋航空共掛的行程，可用同一張機票，行李直掛到最終目的地。",
+      "source": "https://news.flydubai.com/flydubai-operates-the-first-direct-routes-connecting-the-uae-to-atyrau-and-tyumen",
+      "quote": "flydubai customers travelling through Terminal 3 can seamlessly connect on a single booking with through-checked baggage"
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "合作航空改用計件制",
+      "text": "與合作航空一起開票時可能採計件制，每件三邊合計 150 公分以內，150 至 203 公分收超大費。實際額度以機票為準。（第三方資料）",
+      "source": "https://bagfacts.com/airlines/flydubai",
+      "quote": "On bookings with partner airlines a piece concept may apply: each bag up to 150 cm",
+      "maxLinearCm": 150
+    }
+  ],
+  "gaps": [
+    "複核時官網 www.flydubai.com 以一般 HTTP、WebFetch 與瀏覽器仍全部無法連線，搜尋額度也用完。所有額度都只有第三方資料佐證，兩個獨立第三方與專案舊資料的數字一致，建議日後對官網補驗。",
+    "官網說 Value 與 Flex 額度可能因航線而異，但查不到逐航線的例外。",
+    "舊資料只列阿聯酋往返 14 國，第三方把同一組數字列為全航網標準，因此改用全部國際線。",
+    "運動器材與樂器只有概略說明，查不到各項目的重量、尺寸與費用。",
+    "查不到嬰兒推車、輪椅、會員加額的規定。",
+    "Alternative Airlines 寫手提 55×40×20 公分、經濟艙不含託運，與另外兩個較新來源不符，未採用。",
+    "商務艙是否細分票種查不到，依第三方所列單一額度 40 公斤處理。"
+  ],
+  "checkedOn": "2026-12-23"
+}

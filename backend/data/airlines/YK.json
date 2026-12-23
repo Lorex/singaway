@@ -1,0 +1,393 @@
+{
+  "iata": "YK",
+  "name": "阿維亞交通航空",
+  "nameEn": "Avia Traffic Company",
+  "country": "KG",
+  "website": "https://aero.kg",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://aero.kg/important-info/solana",
+    "https://aero.kg/rules",
+    "https://aero.kg/api/base/stories/",
+    "https://aero.kg/api/base/info/",
+    "https://aero.kg/important-info/besplatnaya-perevozka-sportivnogo-oborudovaniya",
+    "https://aero.kg/important-info/perevozka-domashnih-zhivotnyh",
+    "https://aero.kg/faq/chto-mozhno-provozit-besplatno",
+    "https://en.wikipedia.org/wiki/Avia_Traffic_Company",
+    "https://aero.kg/api/base/faq/skolko-bagazha-mozhno-provozit-na-rejse-besplatno/",
+    "https://aero.kg/api/base/faq/bagazhymda-kancha-alkogolduk-ichimdikterdi-alyp-zh/",
+    "https://aero.kg/important-info/informaciya-dlya-lyudej-s-ogranichennymi-vozmozhno"
+  ],
+  "notes": "官網只按航線公布託運額度，沒有列出票種或艙等，本檔以經濟艙記錄。未列在官網額度表的航線不填數字。官網提醒實際額度以電子機票行程單為準。單件上限 100×50×50 公分取自官網對超大行李的定義。比什凱克機場在本資料以 BSZ 表示（舊代碼 FRU）。莫斯科未指明機場，因此套用四座機場。中文名為音譯。IATA 代碼 YK 依第三方資料（維基百科）。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BSZ"
+      ],
+      "to": [
+        "VKO",
+        "SVO",
+        "DME",
+        "ZIA",
+        "KZN",
+        "KJA"
+      ],
+      "totalKg": 20,
+      "source": "https://aero.kg/important-info/solana",
+      "quote": "20 кг багажа + 5 кг ручной клади: Бишкек — Москва — Бишкек; Бишкек — Казань — Бишкек; Бишкек — Красноярск — Бишкек",
+      "maxCm": [
+        100,
+        50,
+        50
+      ],
+      "maxLinearCm": 200
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "OSS"
+      ],
+      "to": [
+        "OVB",
+        "LED",
+        "SVX",
+        "IKT",
+        "KJA"
+      ],
+      "totalKg": 20,
+      "source": "https://aero.kg/important-info/solana",
+      "quote": "20 кг багажа: Ош — Новосибирск — Ош; Ош — Санкт-Петербург — Ош; Ош — Екатеринбург — Ош; Ош — Иркутск — Ош; Ош — Красноярск — Ош",
+      "maxCm": [
+        100,
+        50,
+        50
+      ],
+      "maxLinearCm": 200
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "LED"
+      ],
+      "to": [
+        "BSZ"
+      ],
+      "oneWay": true,
+      "totalKg": 20,
+      "source": "https://aero.kg/important-info/solana",
+      "quote": "20 кг багажа + 5 кг ручной клади: Санкт-Петербург — Бишкек",
+      "maxCm": [
+        100,
+        50,
+        50
+      ],
+      "maxLinearCm": 200
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BSZ"
+      ],
+      "to": [
+        "LED"
+      ],
+      "oneWay": true,
+      "totalKg": 15,
+      "source": "https://aero.kg/important-info/solana",
+      "quote": "15 кг багажа + 5 кг ручной клади: Бишкек — Санкт-Петербург",
+      "maxCm": [
+        100,
+        50,
+        50
+      ],
+      "maxLinearCm": 200
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BSZ"
+      ],
+      "to": [
+        "OVB"
+      ],
+      "totalKg": 15,
+      "source": "https://aero.kg/important-info/solana",
+      "quote": "15 кг багажа + 5 кг ручной клади: Бишкек — Новосибирск — Бишкек",
+      "maxCm": [
+        100,
+        50,
+        50
+      ],
+      "maxLinearCm": 200
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "OSS"
+      ],
+      "to": [
+        "VKO",
+        "SVO",
+        "DME",
+        "ZIA"
+      ],
+      "totalKg": 15,
+      "source": "https://aero.kg/important-info/solana",
+      "quote": "15 кг багажа + 5 кг ручной клади: Ош — Москва — Ош",
+      "maxCm": [
+        100,
+        50,
+        50
+      ],
+      "maxLinearCm": 200
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BSZ"
+      ],
+      "to": [
+        "OSS"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "source": "https://aero.kg/important-info/solana",
+      "quote": "15 кг багажа + 5 кг ручной клади: Бишкек — Ош — Бишкек",
+      "maxCm": [
+        100,
+        50,
+        50
+      ],
+      "maxLinearCm": 200
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "notes": "女用手提包、公事包、筆電、相機、書報、藥品與盥洗用品不秤重，可另外攜帶。",
+      "source": "https://aero.kg/rules",
+      "quote": "Ручная кладь: вес — до 5 кг; размер — не более 55×40×20 см"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "BSZ",
+        "OSS"
+      ],
+      "to": [
+        "VKO",
+        "SVO",
+        "DME",
+        "ZIA",
+        "LED"
+      ],
+      "title": "不占位嬰兒託運額度",
+      "text": "不占位嬰兒在比什凱克或奧什往返莫斯科、聖彼得堡的航線，可託運 10 公斤行李。",
+      "kg": 10,
+      "source": "https://aero.kg/important-info/solana",
+      "quote": "10 кг багажа. Для младенца без предоставления отдельного места"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒推車",
+      "text": "0–5 歲兒童每人可免費託運 1 台 10 公斤以內的推車，須秤重掛牌，在登機口前交運。超過 10 公斤按超重行李收費。嬰兒提籃只能託運，不可帶進客艙。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://aero.kg/api/base/stories/",
+      "quote": "Детские коляски: до 10 кг — бесплатно на каждого ребёнка (0–5 лет)"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運上限 32 公斤",
+      "text": "每件託運行李不得超過 32 公斤。託運與手提額度分開計算，不能合併。",
+      "kg": 32,
+      "source": "https://aero.kg/api/base/stories/",
+      "quote": "максимальный вес одного места багажа — 32 кг; нормы багажа и ручной клади не суммируются"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "超過 50×50×100 公分屬於超大行李，不含在免費額度內，須事先向航空公司確認並另外付費，機艙放不下時可能拒收。",
+      "source": "https://aero.kg/api/base/stories/",
+      "quote": "Не входит в бесплатную норму: негабаритный багаж (более 50×50×100 см)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李費",
+      "text": "超過免費額度須付費，費率依航線而定，官網沒有公布金額，要向購票處、客服或當地代表處查詢。超重部分建議事先預訂，每件仍不得超過 32 公斤。",
+      "source": "https://aero.kg/api/base/stories/",
+      "quote": "Тарифы зависят от выполняемого маршрута. Уточнить информацию можно: по месту приобретения авиабилета"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "沒有託運行李時的手提",
+      "text": "沒有託運行李的旅客，手提最多可帶到 8 公斤，超出 5 公斤的部分須付費。",
+      "kg": 8,
+      "source": "https://aero.kg/api/base/stories/",
+      "quote": "без багажа — допускается до 8 кг (с оплатой сверх нормы)"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材免費額度",
+      "text": "每人可免費加帶 1 套包裝好的滑雪板、單板、自行車或登山裝備，條件是機票託運額度加上這套器材合計不超過 40 公斤，第 2 套起按超重行李收費。自行車要拆下把手與踏板並裝箱或裝袋。超大件須先徵得同意。",
+      "pieces": 1,
+      "source": "https://aero.kg/important-info/besplatnaya-perevozka-sportivnogo-oborudovaniya",
+      "quote": "если суммарный вес багажа одного пассажира, установленный билетом, с учётом веса одного комплекта спортивного снаряжения не превышает 40 кг"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "行動電源只能放手提。手機、筆電等裝置的電池在 100Wh 以下可隨身攜帶。備用電池須防短路。鋰離子電池超過 160Wh、鋰金屬電池超過 2 公克不可託運。",
+      "source": "https://aero.kg/api/base/info/",
+      "quote": "power bank — только в ручной клади; Запасные батареи должны быть защищены от короткого замыкания"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "行動不便旅客的輪椅、拐杖與其他輔具可免費運送，不計入行李額度。需要機場協助時請事先告知航空公司；莫斯科多莫傑多沃機場的輪椅與升降車服務另外收費。",
+      "source": "https://aero.kg/faq/chto-mozhno-provozit-besplatno",
+      "quote": "Инвалидное кресло-коляска, костыли и другие вспомогательные средства передвижения",
+      "fee": "多莫傑多沃機場：輪椅陪同 EUR 35、升降車 EUR 75"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "KG"
+      ],
+      "to": [
+        "RU"
+      ],
+      "title": "寵物（吉爾吉斯與俄羅斯航線）",
+      "text": "寵物須事先取得機場代表同意，費用在出發機場支付，從吉爾吉斯出發付索姆，從俄羅斯出發付盧布。客艙限連籠 8 公斤、45×35×25 公分，超過者放貨艙，籠子三邊合計上限 200 公分。",
+      "scope": "international",
+      "fee": "客艙 5,000 索姆或盧布；貨艙 12 公斤內 7,000、20 公斤內 12,000，最重一級 19,200",
+      "source": "https://aero.kg/important-info/perevozka-domashnih-zhivotnyh",
+      "quote": "До 8 кг с контейнером. Размер контейнера — до 45 × 35 × 25 см. Вылет из Кыргызской Республики 5 000 сом"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "KG"
+      ],
+      "to": [
+        "KG"
+      ],
+      "title": "寵物（國內線）",
+      "text": "國內線客艙寵物限連籠 8 公斤、45×35×25 公分，更重的放貨艙。須事先取得同意。",
+      "scope": "domestic",
+      "fee": "客艙 1,600 索姆；貨艙 12 公斤內 2,400、20 公斤內 4,000、32 公斤內 6,400 索姆",
+      "source": "https://aero.kg/api/base/stories/",
+      "quote": "На внутренних рейсах: до 8 кг (с контейнером 45×35×25): 1600 сом"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運酒類",
+      "text": "酒精濃度 23% 到 71% 的酒類，每人最多可託運 5 公升。",
+      "source": "https://aero.kg/api/base/faq/bagazhymda-kancha-alkogolduk-ichimdikterdi-alyp-zh/",
+      "quote": "бир адамга 5 литрге чейин, спирт курамы 23%тен 71%ке чейин"
+    }
+  ],
+  "gaps": [
+    "官網額度表只列特定航線，其他航線（例如克拉斯諾達爾、蘇爾古特、伊斯坦堡）沒有公布額度。",
+    "官網常見問題說額度依航線與票種而定，資訊頁列的是「標準額度」，公告也提到沒有託運行李的情況，但沒有公布票種表。無法確認是否另售不含託運或額度較高的票，因此不填 familySets。",
+    "比什凱克往聖彼得堡為 15 公斤、回程為 20 公斤，官網確實分開列出，已按單向記錄。",
+    "運動器材在官網有兩種說法：專頁為託運額度加 1 套合計 40 公斤以內免費，公告為 1 套 20 公斤以內免費，同一專頁又寫合計超過 20 公斤要付費。採用專頁的 40 公斤。",
+    "寵物貨艙最重一級，專頁寫 30 公斤，公告寫 32 公斤。",
+    "查不到超重行李費金額、樂器規定與會員加額，也沒有找到商務艙資料。"
+  ]
+}

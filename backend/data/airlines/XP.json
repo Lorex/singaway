@@ -1,0 +1,277 @@
+{
+ "iata": "XP",
+ "name": "Avelo Airlines",
+ "nameEn": "Avelo Airlines",
+ "country": "US",
+ "website": "https://www.aveloair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aveloair.com/help/checked-bags",
+  "https://www.aveloair.com/help/carry-on-bags",
+  "https://www.aveloair.com/optional-services",
+  "https://www.aveloair.com/help/excess-oversize-and-overweight-baggage",
+  "https://www.aveloair.com/help/special-baggage-and-sports-equipment",
+  "https://www.aveloair.com/help/restricted-and-prohibited-items",
+  "https://www.aveloair.com/help/young-travelers",
+  "https://www.aveloair.com/help/traveling-with-pets",
+  "https://www.aveloair.com/help/special-services-and-assistance",
+  "https://www.aveloair.com/contract-of-carriage"
+ ],
+ "notes": "全機經濟艙，只賣一種票，Stretch+、Stretch、Standard 是座位選項，不影響行李。票價只含 1 件個人物品，手提與託運都要加購，費用依航線、日期與購買時間浮動，機場最貴。美國國內線與國際線採同一套規則，差別在託運截止時間：國內線起飛前 40 分鐘、國際線 60 分鐘。50 磅（官網標示 22 公斤）是加購託運行李的單件上限，不是免費額度。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.aveloair.com/optional-services",
+   "quote": "Checked bag 62″ total & up to 50 lbs From $62 to $75 ... Each Customer may check up to ten (10) bags, for a fee per bag."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    22
+   ],
+   "notes": "手提行李須加購，上限 55×35×22 公分，官網未列重量限制",
+   "source": "https://www.aveloair.com/help/carry-on-bags",
+   "quote": "One free personal item not larger than 17″L x 13″H x 9″W (43 cm x 33 cm x 22 cm) ... One carry-on bag is permitted in the aircraft cabin for a fee."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購手提行李",
+   "text": "手提行李須另外付費，每人限 1 件，尺寸上限 55×35×22 公分，須放得進上方置物櫃。訂票時一併購買最便宜，之後與機場購買較貴。",
+   "pieces": 1,
+   "fee": "每件每航向 US$57–75，依航線與購買時間浮動",
+   "source": "https://www.aveloair.com/optional-services",
+   "quote": "Overhead bin carry-on bag 22″L x 14″H x 9″W From $57 to $75"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購託運行李",
+   "text": "票價不含託運行李，每人最多可付費託運 10 件，每件上限 50 磅（官網標示 22 公斤）、三邊合計 157 公分。訂票時一併購買最便宜。",
+   "pieces": 10,
+   "kg": 22,
+   "maxLinearCm": 157,
+   "fee": "每件每航向 US$62–75，依航線與購買時間浮動",
+   "source": "https://www.aveloair.com/optional-services",
+   "quote": "Checked bag 62″ total & up to 50 lbs From $62 to $75 ... may check up to ten (10) bags, for a fee per bag."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重費與單件上限",
+   "text": "託運行李超過 50 磅加收 100 美元，超過 70 磅（31.8 公斤）不收。同時超重又超大合計加收 200 美元。",
+   "kg": 31.8,
+   "fee": "超重 US$100；超重加超大 US$200",
+   "source": "https://www.aveloair.com/optional-services",
+   "quote": "Overweight: Additional $100 ... Overweight & oversize: Additional $200"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大費與尺寸上限",
+   "text": "託運行李三邊合計超過 157 公分加收 100 美元，超過 203 公分（80 吋）不收。輪椅與輔具不受此限，樂器與運動器材由航空公司個案決定。",
+   "maxLinearCm": 203,
+   "fee": "超大 US$100",
+   "source": "https://www.aveloair.com/help/excess-oversize-and-overweight-baggage",
+   "quote": "Baggage more than 80 inches ... and/or weighing more than 70 lbs. (31 kg) will not be accepted for carriage, except for wheelchairs, mobility or other assistive devices."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒車與安全座椅",
+   "text": "每位旅客可免費託運 1 台嬰兒車和 1 張兒童安全座椅，不計入託運件數。增高座椅與擠乳器也不收費，但增高座椅不可在機上使用。未滿 2 歲嬰兒可免費坐在大人腿上。",
+   "source": "https://www.aveloair.com/contract-of-carriage",
+   "quote": "One stroller and one Child Restraint Device per Customer will be accepted ... without charge, and they will not count toward a Customer’s Checked Bag allowance."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與輔具",
+   "text": "手動輪椅、輔具與醫療用品不計入手提額度，機上放不下時免費託運。電動輪椅與電動代步車也免費，請在該機場報到開始前 1 小時抵達，以便處理電池。",
+   "source": "https://www.aveloair.com/help/special-services-and-assistance",
+   "quote": "We’ll accept your wheelchair or other assistive device in addition to your checked baggage allowance at no additional charge."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "現役軍人免費行李",
+   "text": "現役軍人出示有效軍人證，因公或私人旅行都可免費攜帶 1 件手提並託運 2 件，不收超件、超重與超大費，單件上限 70 磅。航班若限制每人 1 件託運，免費託運也減為 1 件。",
+   "pieces": 2,
+   "kg": 31.8,
+   "source": "https://www.aveloair.com/help/checked-bags",
+   "quote": "Any active-duty military member on official or personal travel ... may check up to two (2)* bags for free and is not subject to excess, oversize, or overweight baggage charges."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材",
+   "text": "高爾夫球具、滑雪板、衝浪板、腳踏車、潛水與釣具等可以託運，按一般託運行李收費，超重或超大另計。腳踏車須裝硬殼箱並拆下踏板與把手，氣瓶必須清空。軟殼或紙箱包裝損壞時，航空公司責任有限。",
+   "source": "https://www.aveloair.com/help/special-baggage-and-sports-equipment",
+   "quote": "Bicycles ... properly packed in a hard-sided bicycle box that fall within the dimensions and weight limits established for normal checked bags"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "樂器含箱在 50 磅、三邊合計 157 公分以內，按一般託運行李收費，超過另收超重或超大費。無法當一般手提的大型樂器可以加買一個座位，票價為購票當時的最低票價，且須裝箱或包覆。",
+   "maxLinearCm": 157,
+   "source": "https://www.aveloair.com/help/special-baggage-and-sports-equipment",
+   "quote": "If the musical instrument exceeds 50 pounds (22.7 kilograms) ... or 62 linear inches (157 cm) in size ... an additional charge may apply"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "鋰電池與行動電源",
+   "text": "散裝鋰電池不可託運，須放手提並逐顆絕緣保護。100–160 Wh 的大型鋰電池最多帶 2 顆，只能手提。手提行李在登機門改託運時，須先取出鋰電池與行動電源。",
+   "source": "https://www.aveloair.com/help/restricted-and-prohibited-items",
+   "quote": "Loose lithium batteries are not allowed to be packed in checked bags. ... If you check your carry-on bag at the gate, you must remove any lithium batteries and power banks."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "智慧行李箱與電動載具",
+   "text": "鋰電池無法拆除的智慧行李箱不可帶上飛機，可拆式須先取出電池。電子菸不可放託運行李，只能隨身攜帶。電動腳踏車、電動滑板車與平衡車等載具不收。",
+   "source": "https://www.aveloair.com/help/restricted-and-prohibited-items",
+   "quote": "In the interest of everyone’s safety, we don’t allow smart bags with non-removable lithium batteries aboard the airplane."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "槍械、彈藥與乾冰",
+   "text": "槍械須退膛並裝入上鎖硬殼箱託運，彈藥每人上限 5 公斤，往返聖胡安（SJU）與國際線都不收槍彈。乾冰每人上限 2.5 公斤，容器須能排氣，不收保麗龍箱。",
+   "source": "https://www.aveloair.com/contract-of-carriage",
+   "quote": "may be transported as Checked Bags on all routes except flights to San Juan, Puerto Rico (SJU), and international flights ... ammunition weighing no more than 11 total pounds"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "客艙寵物",
+   "text": "小型貓、狗、兔與鳥可放在座位下方隨行，每人限 1 個籠子，每籠最多 2 隻，硬殼籠上限 43×33×22 公分。每班最多 8 籠，須預先加購，寵物不可託運。",
+   "fee": "每籠單程 US$125",
+   "source": "https://www.aveloair.com/help/traveling-with-pets",
+   "quote": "Pets can travel with you for $125 each way, per pet carrier."
+  }
+ ],
+ "gaps": [
+  "實際行李費須在官網以航線與日期查詢，選購服務頁只公布價格區間。",
+  "官網對 50 磅的公斤換算不一，託運頁寫 22 公斤，選購服務頁的超重起算寫 22.8 公斤，樂器寫 22.7 公斤。",
+  "官網未公布手提行李與個人物品的重量限制。",
+  "官網未提供一般行動電源的顆數與機上使用規定。"
+ ]
+}

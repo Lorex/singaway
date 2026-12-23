@@ -1,0 +1,413 @@
+{
+  "iata": "5O",
+  "name": "ASL 法國航空",
+  "nameEn": "ASL Airlines France",
+  "country": "FR",
+  "website": "https://www.aslairlines.fr",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.aslairlines.fr/wp-content/uploads/2026/09/CGV_EN_SITE.FR-W2627_10SEP26-1.pdf",
+    "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+    "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Offre-tarifaire-W2627-EN-1.pdf",
+    "https://www.aslairlines.fr/wp-content/uploads/2026/09/MAT-DE-49-09-DANGEROUS-GOODS-IN-BAGGAGE-English-version.pdf",
+    "https://www.aslairlines.fr/en/travel-information/prepare-your-trip/luggage/"
+  ],
+  "notes": "適用 ASL 法國航空自營定期航班，以法國往返阿爾及利亞、摩洛哥為主。依 2026/27 冬季版銷售條款（2026-09-10）。目前冬季票種表販售 Mini、Basic Special、Standard Special、Flex 四種，條款另保留 Basic（不含託運）與 Standard。包機的行李額度不同，須洽旅行社。加購費以每位旅客、每趟計。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Mini",
+        "Basic",
+        "Basic Special",
+        "Standard",
+        "Standard Special",
+        "Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Mini"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+      "quote": "MINI FARE: 0 piece of baggage"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/CGV_EN_SITE.FR-W2627_10SEP26-1.pdf",
+      "quote": "The Basic fare does not entitle you to register any checked baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic Special"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 15,
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/CGV_EN_SITE.FR-W2627_10SEP26-1.pdf",
+      "quote": "One piece of checked baggage up to 15 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/CGV_EN_SITE.FR-W2627_10SEP26-1.pdf",
+      "quote": "Standard: 1 piece of 23KG baggage"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard Special"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+      "quote": "STANDARD SPECIAL FARES: 1 piece of baggage of 23kg up to 158cm (height + length + width)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+      "quote": "FLEX FARES: 1 piece of baggage of 32kg up to 158cm (height + length + width)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Mini"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/CGV_EN_SITE.FR-W2627_10SEP26-1.pdf",
+      "quote": "Mini fares do not include any cabin baggage or hold baggage allowance, but only one item of luggage to be placed under the seat"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Basic Special",
+        "Standard",
+        "Standard Special",
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/CGV_EN_SITE.FR-W2627_10SEP26-1.pdf",
+      "quote": "One piece of cabin baggage not exceeding 55x35x25cm and 10kg in weight"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "title": "嬰兒行李與嬰兒車",
+      "text": "未滿 2 歲嬰兒可託運 1 件 10 公斤行李，並帶 1 件 3 公斤隨身行李。另可免費託運嬰兒車、汽車座椅或提籃 1 件，上限 10 公斤，適用至 6 歲（含）。多帶的嬰幼兒用品在機場收費。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kg": 10,
+      "fee": "第 2 件嬰幼兒用品 50 歐元或 7,500 第納爾",
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/CGV_EN_SITE.FR-W2627_10SEP26-1.pdf",
+      "quote": "1 piece of 10kg in hold baggage, 1 piece of 3kg in cabin baggage, 1 accessory (pushchair, car seat, cosy) for a maximum weight of 10kg (up to the age of 6)"
+    },
+    {
+      "category": "mobility",
+      "title": "輪椅與醫療器材",
+      "text": "行動不便旅客可在行李額度外免費託運 2 件輔具（如輪椅、助行器）及醫療器材，但須視機上空間並符合危險品規定。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/CGV_EN_SITE.FR-W2627_10SEP26-1.pdf",
+      "quote": "ASL Airlines France will carry, free of charge, in addition to the baggage allowance, two items of mobility equipment (wheelchair, walker) as well as medical equipment"
+    },
+    {
+      "category": "extra_piece",
+      "title": "加購託運行李",
+      "text": "可加購 15、23 或 32 公斤的託運行李，起飛前 3 小時截止，之後只能在機場以較高價格購買。條款中 15 公斤行李的預購期限寫為出發前一天。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "預購：15 公斤 60 歐元、23 公斤 80 歐元、32 公斤 110 歐元；機場每件一律 130 歐元",
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+      "quote": "Price for adding an extra 23kg piece of luggage: €80/DZD 12 000 after booking and up to 3 hours before the flight; €130/DZD 19 500 at the airport"
+    },
+    {
+      "category": "extra_piece",
+      "title": "Mini 票加購登機箱",
+      "text": "Mini 票只含座位下小包，可另購 1 件 55×35×25 公分、10 公斤的登機箱。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "起飛 3 小時前 25 歐元；機場 40 歐元",
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+      "quote": "Rate for the addition of a cabin baggage (valid only for the MINI fare): €25/DZD 3 750 after booking and up to 3 hours before the flight; €40/DZD 6 000 at the airport"
+    },
+    {
+      "category": "overweight",
+      "title": "超重費與單件上限",
+      "text": "託運行李超過票種重量時，在機場付超重費，只適用於票價含託運或已加購託運的行李。單件超過 32 公斤不收。每件須各自符合限重，不能多件或多人合併計算。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "70 歐元或 10,500 第納爾",
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+      "quote": "Fee for excess weight (not valid for 32kg luggage): €70/DZD 10 500 at the airport",
+      "kg": 32
+    },
+    {
+      "category": "oversize",
+      "title": "超大行李",
+      "text": "託運行李長寬高合計超過 158 公分要付超大費，最大可收到 300 公分。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "160 歐元或 24,000 第納爾",
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+      "quote": "If the main or additional baggage measures more than 158cm (height + width + height included). Maximum authorized size: 300cm",
+      "maxLinearCm": 300
+    },
+    {
+      "category": "sports",
+      "title": "運動器材與自行車",
+      "text": "自行車、高爾夫球袋、潛水裝備、滑雪裝備與釣竿可付費託運，只能在機場加購。自行車須將輪胎放氣、踏板折起或拆下，並把龍頭轉正。未列在費率表上的物品不收。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "80 歐元或 12,000 第納爾",
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+      "quote": "SPORTS EQUIPMENT / BICYCLES: Tyres deflated - Pedals folded or removed; Golf bag, diving equipment, ski equipment, fishing rod €80"
+    },
+    {
+      "category": "instrument",
+      "title": "樂器",
+      "text": "吉他與單簧管可付費帶上機，只能放客艙，並須在機場加購。官網未列出其他樂器的收費。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "60 歐元或 9,000 第納爾",
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+      "quote": "MUSIC INSTRUMENTS (GUITAR & CLARINET): In cabin only €60"
+    },
+    {
+      "category": "battery",
+      "title": "行動電源與備用鋰電池",
+      "text": "每人最多帶 2 個行動電源，須放客艙並置於座位下或前方椅袋，全程不可使用或充電。備用電池與行動電源不可託運，100 瓦時以下合計最多 20 個。超過 100 至 160 瓦時須先獲航空公司同意，最多 2 個。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/MAT-DE-49-09-DANGEROUS-GOODS-IN-BAGGAGE-English-version.pdf",
+      "quote": "All spare batteries, as well as power banks (a maximum of two per person), are prohibited in hold baggage"
+    },
+    {
+      "category": "restricted",
+      "title": "電動滑板車等小型電動載具",
+      "text": "電動滑板車、平衡車、電動滑板等小型鋰電池載具，不論有無裝電池都不能託運或帶上機。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/MAT-DE-49-09-DANGEROUS-GOODS-IN-BAGGAGE-English-version.pdf",
+      "quote": "Small lithium battery-powered vehicles such as air wheel, solo wheel, hover board, mini-Segway ... are not accepted in checked baggage or cabin"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "大型家電與影音設備",
+      "text": "大型家電、平面電視與其他影音設備不能託運，也不能帶上機。",
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/CGV_EN_SITE.FR-W2627_10SEP26-1.pdf",
+      "quote": "the carriage of heavy electrical appliances or audiovisual equipment is not permitted, either in the cabin"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子煙",
+      "text": "吸氣自動啟動的電子煙（含拋棄式）禁止上機。按鍵式電子煙只能放客艙並隨身看管，全程不可使用或充電。",
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/MAT-DE-49-09-DANGEROUS-GOODS-IN-BAGGAGE-English-version.pdf",
+      "quote": "Automatic-activation e-cigarettes, including disposable ones (puffs) are prohibited on board."
+    },
+    {
+      "category": "restricted",
+      "title": "行李包裝",
+      "text": "以保鮮膜等簡易方式包裝的行李不收，軟塑膠袋與購物袋也不能當行李。損壞或包裝不良的行李可能被拒收。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.aslairlines.fr/en/travel-information/prepare-your-trip/luggage/",
+      "quote": "Packaging made with rudimentary means (such as household stretch film) is not accepted"
+    },
+    {
+      "category": "pet",
+      "title": "寵物",
+      "text": "客艙只收貓狗，含軟袋上限 9 公斤，軟袋不得超過 40×30×24 公分。貨艙含籠上限 32 公斤。須先獲航空公司同意，部分犬種不收。服務犬免費。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "客艙 60 歐元；貨艙 100 歐元",
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/260910-Excess-luggage-W2627-1.pdf",
+      "quote": "ANIMAL IN CABIN (ONLY CAT AND DOG): Maximum weight 9kg = weight of the animal + soft bag"
+    },
+    {
+      "category": "connection",
+      "title": "轉乘其他航空",
+      "text": "行李只掛到 ASL 機票上的目的地。接續其他航空的旅客須先領行李再重新報到。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.aslairlines.fr/wp-content/uploads/2026/09/CGV_EN_SITE.FR-W2627_10SEP26-1.pdf",
+      "quote": "Checked baggage is checked through to the destination indicated on the ASL Airlines France ticket."
+    }
+  ],
+  "gaps": [
+    "Basic Special 的 15 公斤行李，官網沒有逐項標示 158 公分尺寸上限；一般超大費以 158 公分為界。",
+    "15 公斤加購行李的預購期限有兩種寫法：銷售條款為出發前一天，行李費率表為起飛前 3 小時。",
+    "條款列出 Basic（不含託運）與 Standard，但 2026/27 冬季票種表只列 Mini、Basic Special、Standard Special、Flex，無法確認 Basic 與 Standard 是否仍單獨販售。訂票平台若把 Basic Special 簡稱為 Basic，實際應含 15 公斤託運，請以機票為準。",
+    "官網沒有大型樂器（如大提琴）的規定。會員加額也查無資料。",
+    "行李頁內文連到的仍是 2026 夏季費率表，選單連到冬季版，採冬季版。",
+    "2019 年版運送條款寫手提 5 公斤、客艙寵物 6 公斤，與 2026 年銷售條款、費率表的 10 公斤與 9 公斤不同，採較新者。",
+    "行李頁說獨木舟、衝浪板等可付費託運，但費率表沒有列出，且註明未列物品不收。",
+    "阿爾及利亞出發的學生票（2 件 23 公斤）只適用至 2026-10-24，已過期，未收錄。"
+  ]
+}

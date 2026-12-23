@@ -1,0 +1,1504 @@
+{
+ "iata": "AI",
+ "name": "印度航空",
+ "nameEn": "Air India",
+ "country": "IN",
+ "website": "https://www.airindia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+  "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/europe-uk-israel.html",
+  "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/usa-canada.html",
+  "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+  "https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html",
+  "https://www.airindia.com/en-us/book-flights/international-flights",
+  "https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html",
+  "https://www.airindia.com/in/en/book/smart-fares.html",
+  "https://baggagepolicies.com/air-india-baggage-policy/"
+ ],
+ "notes": "印度航空官網封鎖自動讀取，核對時再次嘗試仍無法開啟。託運與手提額度取自搜尋引擎對官網頁面的摘要，quote 為摘要文字，非逐字原文；國內線與美加、歐洲、海灣、東南亞的經濟艙 Value、Flex 額度另有 baggagepolicies.com 佐證。國內豪華經濟艙與頭等艙，以及標示「第三方資料」的規則，出自該站。美加、歐洲、以色列、日韓、澳洲按件計算，其餘已列航線按總重計算，單件上限 32 公斤。國內線未滿 25 公斤的票種只能託運 1 件。最終以機票所載額度為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Value",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Value",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Domestic: Economy Basic 15 kg/33 lb; Value 15 kg; Classic 20 kg; Flex 25 kg; Business Value 30 kg; Business Flex 40 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Domestic: Economy Basic 15 kg/33 lb; Value 15 kg; Classic 20 kg; Flex 25 kg; Business Value 30 kg; Business Flex 40 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 25,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Domestic: Economy Basic 15 kg/33 lb; Value 15 kg; Classic 20 kg; Flex 25 kg; Business Value 30 kg; Business Flex 40 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Domestic: Economy Basic 15 kg/33 lb; Value 15 kg; Classic 20 kg; Flex 25 kg; Business Value 30 kg; Business Flex 40 kg",
+   "pieces": 2,
+   "notes": "件數上限 2 件為第三方資料（baggagepolicies.com）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "totalKg": 40,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Domestic: Economy Basic 15 kg/33 lb; Value 15 kg; Classic 20 kg; Flex 25 kg; Business Value 30 kg; Business Flex 40 kg",
+   "pieces": 2,
+   "notes": "件數上限 2 件為第三方資料（baggagepolicies.com）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "notes": "第三方資料（baggagepolicies.com，2026-08-27 更新）",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "Premium Economy Value | 15 kg / 33 lb | 1"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 25,
+   "notes": "第三方資料（baggagepolicies.com，2026-08-27 更新）",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "Premium Economy Flex | 25 kg / 55 lb | 2"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 40,
+   "notes": "第三方資料（baggagepolicies.com，2026-08-27 更新）",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "First | 40 kg / 88 lb | 2"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/usa-canada.html",
+   "quote": "India–USA/Canada: Economy Value one 23 kg piece; Classic and Flex two 23 kg pieces; Business and First two 32 kg pieces"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/usa-canada.html",
+   "quote": "India–USA/Canada: Economy Value one 23 kg piece; Classic and Flex two 23 kg pieces; Business and First two 32 kg pieces"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Value",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/usa-canada.html",
+   "quote": "Premium Economy: two 23 kg pieces"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/usa-canada.html",
+   "quote": "Business: two 32 kg pieces"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/usa-canada.html",
+   "quote": "First: two 32 kg pieces"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@EUROPE",
+    "IL"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/europe-uk-israel.html",
+   "quote": "India–Europe/UK/Israel: Economy Value one 23 kg piece; Classic and Flex two 23 kg pieces; Business and First two 32 kg pieces"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@EUROPE",
+    "IL"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/europe-uk-israel.html",
+   "quote": "India–Europe/UK/Israel: Economy Value one 23 kg piece; Classic and Flex two 23 kg pieces; Business and First two 32 kg pieces"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Value",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@EUROPE",
+    "IL"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/europe-uk-israel.html",
+   "quote": "Premium Economy: two 23 kg pieces"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@EUROPE",
+    "IL"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/europe-uk-israel.html",
+   "quote": "Business: two 32 kg pieces"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@EUROPE",
+    "IL"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/europe-uk-israel.html",
+   "quote": "First: two 32 kg pieces"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "India–Japan/South Korea: Economy Value one 23 kg piece; Economy Classic and Flex, Premium Economy two 23 kg pieces; Business and First two 32 kg pieces"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "India–Japan/South Korea: Economy Value one 23 kg piece; Economy Classic and Flex, Premium Economy two 23 kg pieces; Business and First two 32 kg pieces"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Value",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "Premium Economy: two 23 kg pieces"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "Business: two 32 kg pieces"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "First: two 32 kg pieces"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "AU"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/en-us/book-flights/international-flights",
+   "quote": "USA, Canada, UK, Europe, Australia, Japan – Economy Value: 1 Piece (up to 23 kg); Economy Classic & Flex: 2 Pieces (up to 23 kg each)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "AU"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/en-us/book-flights/international-flights",
+   "quote": "USA, Canada, UK, Europe, Australia, Japan – Economy Value: 1 Piece (up to 23 kg); Economy Classic & Flex: 2 Pieces (up to 23 kg each)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "AU"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.airindia.com/en-us/book-flights/international-flights",
+   "quote": "Premium Economy: two 23 kg pieces"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value",
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "AU"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.airindia.com/en-us/book-flights/international-flights",
+   "quote": "Business: two 32 kg pieces"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "AU"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.airindia.com/en-us/book-flights/international-flights",
+   "quote": "First: two 32 kg pieces"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Classic"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "NP",
+    "MV"
+   ],
+   "totalKg": 20,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Nepal, Maldives: Economy Value 20 kg, Classic 20 kg, Flex 30 kg; Premium Economy 20/30 kg; Business 35/40 kg; First 40 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "NP",
+    "MV"
+   ],
+   "totalKg": 30,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Nepal, Maldives: Economy Value 20 kg, Classic 20 kg, Flex 30 kg; Premium Economy 20/30 kg; Business 35/40 kg; First 40 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "NP",
+    "MV"
+   ],
+   "totalKg": 20,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Nepal, Maldives: Economy Value 20 kg, Classic 20 kg, Flex 30 kg; Premium Economy 20/30 kg; Business 35/40 kg; First 40 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "NP",
+    "MV"
+   ],
+   "totalKg": 30,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Nepal, Maldives: Economy Value 20 kg, Classic 20 kg, Flex 30 kg; Premium Economy 20/30 kg; Business 35/40 kg; First 40 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "NP",
+    "MV"
+   ],
+   "totalKg": 35,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Nepal, Maldives: Economy Value 20 kg, Classic 20 kg, Flex 30 kg; Premium Economy 20/30 kg; Business 35/40 kg; First 40 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "NP",
+    "MV"
+   ],
+   "totalKg": 40,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Nepal, Maldives: Economy Value 20 kg, Classic 20 kg, Flex 30 kg; Premium Economy 20/30 kg; Business 35/40 kg; First 40 kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "NP",
+    "MV"
+   ],
+   "totalKg": 40,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Nepal, Maldives: Economy Value 20 kg, Classic 20 kg, Flex 30 kg; Premium Economy 20/30 kg; Business 35/40 kg; First 40 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Classic"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "LK"
+   ],
+   "totalKg": 30,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Sri Lanka: Economy Value 30 kg, Classic 30 kg, Flex 40 kg; Business Value 40 kg, Flex 45 kg; First 45 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "LK"
+   ],
+   "totalKg": 40,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Sri Lanka: Economy Value 30 kg, Classic 30 kg, Flex 40 kg; Business Value 40 kg, Flex 45 kg; First 45 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "LK"
+   ],
+   "totalKg": 40,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Sri Lanka: Economy Value 30 kg, Classic 30 kg, Flex 40 kg; Business Value 40 kg, Flex 45 kg; First 45 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "LK"
+   ],
+   "totalKg": 45,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Sri Lanka: Economy Value 30 kg, Classic 30 kg, Flex 40 kg; Business Value 40 kg, Flex 45 kg; First 45 kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "LK"
+   ],
+   "totalKg": 45,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Sri Lanka: Economy Value 30 kg, Classic 30 kg, Flex 40 kg; Business Value 40 kg, Flex 45 kg; First 45 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Classic"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "BD",
+    "MM"
+   ],
+   "totalKg": 30,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Bangladesh, Myanmar: Economy Value 30 kg, Classic 30 kg, Flex 35 kg; Business Value 35 kg, Flex 40 kg; First 40 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "BD",
+    "MM"
+   ],
+   "totalKg": 35,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Bangladesh, Myanmar: Economy Value 30 kg, Classic 30 kg, Flex 35 kg; Business Value 35 kg, Flex 40 kg; First 40 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "BD",
+    "MM"
+   ],
+   "totalKg": 35,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Bangladesh, Myanmar: Economy Value 30 kg, Classic 30 kg, Flex 35 kg; Business Value 35 kg, Flex 40 kg; First 40 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "BD",
+    "MM"
+   ],
+   "totalKg": 40,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Bangladesh, Myanmar: Economy Value 30 kg, Classic 30 kg, Flex 35 kg; Business Value 35 kg, Flex 40 kg; First 40 kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "BD",
+    "MM"
+   ],
+   "totalKg": 40,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Bangladesh, Myanmar: Economy Value 30 kg, Classic 30 kg, Flex 35 kg; Business Value 35 kg, Flex 40 kg; First 40 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "HK",
+    "ID",
+    "MY",
+    "PH",
+    "VN"
+   ],
+   "totalKg": 25,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Singapore, Hong Kong, Indonesia, Malaysia, Philippines, Vietnam: Economy 25/30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "HK",
+    "ID",
+    "MY",
+    "PH",
+    "VN"
+   ],
+   "totalKg": 30,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Singapore, Hong Kong, Indonesia, Malaysia, Philippines, Vietnam: Economy 25/30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "HK",
+    "ID",
+    "MY",
+    "PH",
+    "VN"
+   ],
+   "totalKg": 35,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Singapore, Hong Kong, Indonesia, Malaysia, Philippines, Vietnam: Economy 25/30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "HK",
+    "ID",
+    "MY",
+    "PH",
+    "VN"
+   ],
+   "totalKg": 40,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Singapore, Hong Kong, Indonesia, Malaysia, Philippines, Vietnam: Economy 25/30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "HK",
+    "ID",
+    "MY",
+    "PH",
+    "VN"
+   ],
+   "totalKg": 45,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Singapore, Hong Kong, Indonesia, Malaysia, Philippines, Vietnam: Economy 25/30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "SG",
+    "HK",
+    "ID",
+    "MY",
+    "PH",
+    "VN"
+   ],
+   "totalKg": 45,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Singapore, Hong Kong, Indonesia, Malaysia, Philippines, Vietnam: Economy 25/30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "totalKg": 25,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Thailand: Economy Value 25 kg, Classic 30 kg, Flex 35 kg; Premium Economy 30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "totalKg": 30,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Thailand: Economy Value 25 kg, Classic 30 kg, Flex 35 kg; Premium Economy 30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "totalKg": 35,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Thailand: Economy Value 25 kg, Classic 30 kg, Flex 35 kg; Premium Economy 30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "totalKg": 30,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Thailand: Economy Value 25 kg, Classic 30 kg, Flex 35 kg; Premium Economy 30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "totalKg": 35,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Thailand: Economy Value 25 kg, Classic 30 kg, Flex 35 kg; Premium Economy 30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "totalKg": 40,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Thailand: Economy Value 25 kg, Classic 30 kg, Flex 35 kg; Premium Economy 30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "totalKg": 45,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Thailand: Economy Value 25 kg, Classic 30 kg, Flex 35 kg; Premium Economy 30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "totalKg": 45,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "Thailand: Economy Value 25 kg, Classic 30 kg, Flex 35 kg; Premium Economy 30/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@GCC"
+   ],
+   "totalKg": 25,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "Gulf/Middle East: Economy 25 kg Value, 30 kg Classic, 35 kg Flex; Premium Economy 25/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@GCC"
+   ],
+   "totalKg": 30,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "Gulf/Middle East: Economy 25 kg Value, 30 kg Classic, 35 kg Flex; Premium Economy 25/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@GCC"
+   ],
+   "totalKg": 35,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "Gulf/Middle East: Economy 25 kg Value, 30 kg Classic, 35 kg Flex; Premium Economy 25/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@GCC"
+   ],
+   "totalKg": 25,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "Gulf/Middle East: Economy 25 kg Value, 30 kg Classic, 35 kg Flex; Premium Economy 25/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@GCC"
+   ],
+   "totalKg": 35,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "Gulf/Middle East: Economy 25 kg Value, 30 kg Classic, 35 kg Flex; Premium Economy 25/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@GCC"
+   ],
+   "totalKg": 40,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "Gulf/Middle East: Economy 25 kg Value, 30 kg Classic, 35 kg Flex; Premium Economy 25/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@GCC"
+   ],
+   "totalKg": 45,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "Gulf/Middle East: Economy 25 kg Value, 30 kg Classic, 35 kg Flex; Premium Economy 25/35 kg; Business 40/45 kg; First 45 kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "@GCC"
+   ],
+   "totalKg": 45,
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/gulf-middle-east-africa.html",
+   "quote": "Gulf/Middle East: Economy 25 kg Value, 30 kg Classic, 35 kg Flex; Premium Economy 25/35 kg; Business 40/45 kg; First 45 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html",
+   "quote": "7 kg / 15 lb for Economy and Premium Economy; 10 kg / 22 lb for Business and First; 55 cm x 40 cm x 20 cm; combined 115 cm / 45 in",
+   "notes": "個人物品 3 公斤上限為第三方資料"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html",
+   "quote": "7 kg / 15 lb for Economy and Premium Economy; 10 kg / 22 lb for Business and First; 55 cm x 40 cm x 20 cm; combined 115 cm / 45 in",
+   "notes": "個人物品 3 公斤上限為第三方資料"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html",
+   "quote": "7 kg / 15 lb for Economy and Premium Economy; 10 kg / 22 lb for Business and First; 55 cm x 40 cm x 20 cm; combined 115 cm / 45 in",
+   "notes": "個人物品 3 公斤上限為第三方資料"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html",
+   "quote": "7 kg / 15 lb for Economy and Premium Economy; 10 kg / 22 lb for Business and First; 55 cm x 40 cm x 20 cm; combined 115 cm / 45 in",
+   "notes": "個人物品 3 公斤上限為第三方資料"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US",
+    "CA",
+    "@EUROPE",
+    "IL"
+   ],
+   "title": "嬰兒託運額度（歐美計件航線）",
+   "text": "印度往返美國、加拿大、歐洲、英國與以色列，嬰兒的託運額度為經濟艙 10 公斤、豪華經濟艙 12 公斤、商務艙與頭等艙 15 公斤。",
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance/europe-uk-israel.html",
+   "quote": "Infants: up to 10 kg in Economy, 12 kg in Premium Economy, 15 kg in Business or First"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與其他航線",
+   "text": "第三方資料：嬰兒可託運 10 公斤行李，另可免費託運一台折疊式嬰兒車。實際額度請以機票為準。",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "Infants are entitled to 10 kg of checked baggage plus a collapsible stroller."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "任何一件託運行李都不得超過 32 公斤，即使總重未超過機票額度也一樣，超過須分裝或改走貨運。",
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+   "quote": "no single piece of luggage can exceed 32 kg (70 lbs)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US",
+    "CA",
+    "@EUROPE",
+    "JP",
+    "KR"
+   ],
+   "title": "計件航線超重費",
+   "text": "第三方資料：印度往返美加、歐洲與日韓等計件航線，經濟艙與豪華經濟艙的行李單件超過 23 公斤、在 32 公斤以內，要加收超重費。",
+   "fee": "歐洲 USD 100、美國 USD 130、加拿大 CAD 190、日韓 USD 90（每件）",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "USA India | USD 250 | USD 130"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費（計重航線）",
+   "text": "第三方資料：國內線與計重的國際線按超出的公斤數收費。官網預先加購最多便宜約 20%，截止為起飛前 2 小時。",
+   "fee": "國內 INR 700／公斤；中東、非洲與南亞 USD 17／公斤；東南亞 USD 22／公斤",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "Within India | INR 700 per kg; India Middle East / Africa | USD 17 per kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "US",
+    "CA",
+    "@EUROPE",
+    "JP",
+    "KR"
+   ],
+   "title": "加購一件（計件航線）",
+   "text": "第三方資料：計件航線每多託運一件 23 公斤以內的行李，依目的地收取固定費用，機場價高於線上預購價。",
+   "fee": "歐洲 USD 210–250、美國 USD 250、加拿大 CAD 375、日韓 USD 180（每件）",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "USA India | USD 250; Canada India | CAD 375; Japan / Korea India | USD 180"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "第三方資料：三邊合計超過 158 公分要加收超大費；超過 200 公分的行李不能託運，須改走貨運。",
+   "fee": "國內 INR 2,000／件；國際 USD 125／件",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "Oversized baggage (over 158 cm combined) costs INR 2,000 per piece (domestic) or USD 125 per piece (international)."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "第三方資料：運動器材計入免費託運額度，另收處理費。持經濟艙 Flex、豪華經濟艙 Flex 或商務艙票並在起飛至少 6 小時前預訂，可免處理費。",
+   "fee": "國內 INR 2,375；國際 USD 45",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "Sports equipment counts toward your free baggage allowance but carries a handling fee: INR 2,375 (domestic) or USD 45 (international)."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "第三方資料：小型樂器可當手提行李帶上機；較大的樂器須託運，或另外購買一個座位放置。",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "Small musical instruments fly as cabin baggage; larger ones need a checked slot or a purchased extra seat."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "第三方資料：行動電源與備用鋰電池只能手提，不可託運。100 Wh 以下可攜帶，100 至 160 Wh 須先取得航空公司同意，超過 160 Wh 禁止攜帶；備用電池最多 2 顆。",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "Power banks & spare batteries: Cabin only, never checked. Lithium-ion capped at 100 Wh"
+  },
+  {
+   "category": "student",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "IN"
+   ],
+   "title": "學生票（印度國內線）",
+   "text": "在官網以學生優惠訂印度國內線，不論票種，經濟艙與豪華經濟艙可託運 25 公斤、商務艙 35 公斤。僅限學生優惠訂位。",
+   "scope": "domestic",
+   "source": "https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html",
+   "quote": "25 kg on Economy and Premium Economy, and 35 kg on Business Class for domestic bookings, regardless of the fare band"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Maharaja Club 會員加額",
+   "text": "第三方資料：Silver 會員在計重航線多 5 公斤；Gold 與 Platinum 會員多 20 公斤，計件航線則多 1 件。",
+   "source": "https://baggagepolicies.com/air-india-baggage-policy/",
+   "quote": "Silver members get +5 kg on weight routes; Gold and Platinum get +20 kg or one extra piece"
+  },
+  {
+   "category": "other",
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提以一件為限",
+   "text": "依印度民航保安規定，從印度各機場出發每人只能帶一件手提行李加一件個人物品。個人物品三邊合計超過 90 公分會被當成手提行李計算。",
+   "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html",
+   "quote": "Items over the total dimension of 90 cm/ 35 in are counted as standard cabin baggage"
+  }
+ ],
+ "gaps": [
+  "官網以 curl、WebFetch 與瀏覽器都無法開啟，核對時重試仍失敗，搜尋額度也已用完，無法逐條對照原文。國際線的 Classic、豪華經濟艙、商務艙與頭等艙額度只有官網搜尋摘要一個來源，建議日後人工開官網複核。",
+  "舊資料只有印度國內線，官網摘要仍支持其數字；已補國際線、豪華經濟艙、頭等艙與手提行李。",
+  "非洲線官網摘要只有部分票種（經濟艙 Flex 與豪華經濟艙 Flex 45 公斤、商務艙 40／45 公斤），經濟艙 Value 與 Classic 不明，未收錄。中國等其他航點查不到額度。澳洲的豪華經濟艙只查到 Flex；孟加拉、緬甸、斯里蘭卡與新加坡等線查不到豪華經濟艙額度。",
+  "官網矛盾：海灣與非洲分頁把尼泊爾、緬甸、馬爾地夫經濟艙列為 Value 25、Classic 30、Flex 35 公斤，與主表不同，採主表數字。",
+  "海灣線以海灣六國為範圍，官網摘要未能單獨確認沙烏地阿拉伯的額度。",
+  "美加往返以色列的經濟艙 Value 在官網列為 2 件 23 公斤，與印度出發的 1 件不同，未收錄為航線規則。",
+  "第三方表列澳洲與紐西蘭為計重 25 至 35 公斤，與官網訂位頁的計件說明不符。澳洲採官網；官網說明未提到紐西蘭，已移除紐西蘭額度。",
+  "日本與韓國的額度來自海灣、中東、非洲分頁的搜尋摘要，並非日韓專頁；計件制有第三方佐證。"
+ ]
+}

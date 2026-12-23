@@ -1,0 +1,1207 @@
+{
+ "iata": "UA",
+ "name": "聯合航空",
+ "nameEn": "United Airlines",
+ "country": "US",
+ "website": "https://www.united.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.united.com/en/us/fly/baggage/checked-bags.html",
+  "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+  "https://www.united.com/en/us/fly/travel/inflight/basic-economy.html",
+  "https://www.united.com/en/us/fly/travel/inflight/united-polaris.html",
+  "https://www.united.com/en/us/fly/travel/inflight/united-premium-plus.html",
+  "https://www.united.com/en/us/fly/contract-of-carriage.html",
+  "https://www.united.com/en/us/fly/baggage/sports-equipment.html",
+  "https://www.united.com/en/us/fly/baggage/dangerous-items.html",
+  "https://businesstravel.united.com/kaohsiung-narita",
+  "https://businesstravel.united.com/taipei-guam",
+  "https://cabinandlounge.com/united-airlines/baggage-fees/",
+  "https://deeparrival.com/airlines/united-airlines/baggage-fees/",
+  "https://thepointsguy.com/airline/united-airlines-baggage-fees/",
+  "https://upgradedpoints.com/travel/airlines/united-airlines-baggage-fees/",
+  "https://united.mediaroom.com/2026-04-03-United-to-Introduce-Tiered-Fare-Categories,-Giving-Customers-More-Options-Across-Every-Type-of-Ticket",
+  "https://airlinegeeks.com/2026/10/01/united-introduces-fare-levels-for-first-business-class/",
+  "https://www.theflightdeal.com/2026/12/08/united-washington-d-c-manila-philippines-900-basic-economy-1140-regular-economy-roundtrip-including-all-taxes/",
+  "https://www.theflightdeal.com/2026/12/05/united-phoenix-bangkok-thailand-846-basic-economy-1046-regular-economy-roundtrip-including-all-taxes/",
+  "https://www.theflightdeal.com/2026/09/24/united-san-francisco-singapore-696-basic-economy-936-regular-economy-roundtrip-including-all-taxes/",
+  "https://www.theflightdeal.com/2026/07/26/united-phoenix-ho-chi-minh-city-vietnam-826-basic-economy-1006-regular-economy-roundtrip-including-all-taxes/",
+  "https://www.theflightdeal.com/2026/03/02/united-philadelphia-hong-kong-757-basic-economy-957-regular-economy-roundtrip-including-all-taxes/",
+  "https://www.theflightdeal.com/2026/07/24/united-portland-auckland-new-zealand-814-basic-economy-1014-regular-economy-roundtrip-including-all-taxes/",
+  "https://www.theflightdeal.com/2026/06/29/united-los-angeles-bogota-colombia-377-basic-economy-517-regular-economy-roundtrip-including-all-taxes/"
+ ],
+ "notes": "聯合航空官網封鎖自動讀取，官網條文取自搜尋引擎對官網頁面的摘要，未能逐頁核對。經濟艙各航線件數多為第三方以官網試算器查得，已逐條標明；台灣航線取自聯合航空台灣官方活動頁。費用依開票日、航線、票種與會員身分而異，2026 年 4、5、7 月三度調整，實際額度以機票記載為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Standard",
+    "Flexible"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Base",
+    "Standard",
+    "Flexible"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Base",
+    "Standard",
+    "Flexible"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Base",
+    "Standard",
+    "Flexible"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Basic",
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://cabinandlounge.com/united-airlines/baggage-fees/",
+   "quote": "General and non-members in Economy cabin 1st Bag 2nd Bag Weight per bag Standard: $50 Prepaid: $45",
+   "notes": "第三方轉錄官網費用試算器，付費加購"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Basic",
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "CA",
+    "MX",
+    "@CARIBBEAN",
+    "BZ",
+    "CR",
+    "GT",
+    "HN",
+    "NI"
+   ],
+   "pieces": 0,
+   "source": "https://upgradedpoints.com/travel/airlines/united-airlines-baggage-fees/",
+   "quote": "Domestic U.S. and Canada, Central America (Excluding El Salvador, Panama), Caribbean (Excluding Cuba) First bag: $50",
+   "notes": "第三方資料；古巴第一件亦需付費"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Basic"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "SV",
+    "PA",
+    "@SOUTH_AMERICA",
+    "@EUROPE",
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA",
+    "@MIDDLE_EAST",
+    "IN",
+    "BR",
+    "AR",
+    "CO"
+   ],
+   "pieces": 0,
+   "source": "https://www.united.com/en/us/fly/travel/inflight/basic-economy.html",
+   "quote": "On all other flights, you'll have to pay.",
+   "notes": "官網：基本經濟艙僅多數跨太平洋國際航班含一件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://thepointsguy.com/airline/united-airlines-baggage-fees/",
+   "quote": "Europe: Standard economy passengers generally receive one free checked bag, with a $120 fee for a second bag.",
+   "notes": "第三方資料"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://thepointsguy.com/airline/united-airlines-baggage-fees/",
+   "quote": "Africa and Australia: Standard economy passengers generally receive one free checked bag",
+   "notes": "第三方資料"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@AUSTRALIA_NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.theflightdeal.com/2026/07/24/united-portland-auckland-new-zealand-814-basic-economy-1014-regular-economy-roundtrip-including-all-taxes/",
+   "quote": "is a regular economy fare with ONE checked bag and normal size carry-on included",
+   "notes": "第三方資料，2026-07-24 票價"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "BR",
+    "AR",
+    "CO"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.theflightdeal.com/2026/06/29/united-los-angeles-bogota-colombia-377-basic-economy-517-regular-economy-roundtrip-including-all-taxes/",
+   "quote": "is a regular economy fare with ONE checked bag and a normal size carry-on included",
+   "notes": "第三方資料，波哥大、聖保羅、布宜諾斯艾利斯 2026 年票價"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "SV",
+    "PA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://upgradedpoints.com/travel/airlines/united-airlines-baggage-fees/",
+   "quote": "El Salvador, Panama: First bag FREE ($50 in Basic Economy), second bag $60",
+   "notes": "第三方資料，2026-06-10 更新"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://upgradedpoints.com/travel/airlines/united-airlines-baggage-fees/",
+   "quote": "U.S. to or From India First bag: FREE ($75 in Basic Economy) Second bag: $200",
+   "notes": "第三方資料"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "CN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://deeparrival.com/airlines/united-airlines/baggage-fees/",
+   "quote": "SFO–Shanghai Economy shows one included and $120 for the second",
+   "notes": "第三方資料，舊金山－上海試算"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Basic"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "TW",
+    "HK",
+    "PH",
+    "SG",
+    "TH",
+    "VN",
+    "CN",
+    "@AUSTRALIA_NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.united.com/en/us/fly/travel/inflight/basic-economy.html",
+   "quote": "On most international flights across the Pacific, you'll get one free checked bag.",
+   "notes": "官網用語為「多數」跨太平洋國際航班"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://deeparrival.com/airlines/united-airlines/baggage-fees/",
+   "quote": "SFO–Tokyo and SFO–Seoul Economy each show two included bags",
+   "notes": "第三方資料，2026-10-03 開票試算"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "TW"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://businesstravel.united.com/kaohsiung-narita",
+   "quote": "除了基本經濟艙，搭乘經濟艙旅客還可享 2 件各 23 公斤的行李……不論是高雄飛往日本或美國",
+   "notes": "聯合航空台灣官方活動頁"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "PH"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.theflightdeal.com/2026/12/08/united-washington-d-c-manila-philippines-900-basic-economy-1140-regular-economy-roundtrip-including-all-taxes/",
+   "quote": "is a regular economy fare with TWO checked bags",
+   "notes": "第三方資料，2026-12-08 票價"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "TH"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.theflightdeal.com/2026/12/05/united-phoenix-bangkok-thailand-846-basic-economy-1046-regular-economy-roundtrip-including-all-taxes/",
+   "quote": "is a regular economy fare with TWO checked bags",
+   "notes": "第三方資料，2026-12-05 票價"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "SG"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.theflightdeal.com/2026/09/24/united-san-francisco-singapore-696-basic-economy-936-regular-economy-roundtrip-including-all-taxes/",
+   "quote": "is a regular economy fare with TWO checked bags",
+   "notes": "第三方資料，2026-09-24 票價"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "VN"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.theflightdeal.com/2026/07/26/united-phoenix-ho-chi-minh-city-vietnam-826-basic-economy-1006-regular-economy-roundtrip-including-all-taxes/",
+   "quote": "is a regular economy fare with TWO checked bags",
+   "notes": "第三方資料，2026-07-26 票價"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "HK"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.theflightdeal.com/2026/03/02/united-philadelphia-hong-kong-757-basic-economy-957-regular-economy-roundtrip-including-all-taxes/",
+   "quote": "is a regular economy fare with TWO checked bags",
+   "notes": "第三方資料，2026-03-02 票價，早於 7/21 調整"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "JP"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://businesstravel.united.com/kaohsiung-narita",
+   "quote": "除了基本經濟艙，搭乘經濟艙旅客還可享 2 件各 23 公斤的行李",
+   "notes": "高雄－東京成田官方活動頁"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "GU"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://businesstravel.united.com/taipei-guam",
+   "quote": "搭乘經濟艙旅客還可享 2 件各 23 公斤的行李額度",
+   "notes": "台北－關島官方活動頁"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Base",
+    "Premium Plus Base",
+    "United Premium Plus Base"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.united.com/en/us/fly/travel/inflight/united-premium-plus.html",
+   "quote": "Base: 1 checked bag, 1 carry-on; Standard and Flexible: 2 checked bags, 1 carry-on",
+   "notes": "單件 23 公斤為第三方查證"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Premium Plus Standard",
+    "United Premium Plus Standard",
+    "Flexible",
+    "Premium Plus Flexible",
+    "United Premium Plus Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.united.com/en/us/fly/travel/inflight/united-premium-plus.html",
+   "quote": "Base: 1 checked bag, 1 carry-on; Standard and Flexible: 2 checked bags, 1 carry-on",
+   "notes": "單件 23 公斤為第三方查證"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Base",
+    "United Polaris Base",
+    "Polaris Base",
+    "United Business Base"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.united.com/en/us/fly/travel/inflight/united-polaris.html",
+   "quote": "Base: 1 checked bag; Standard and Flexible: 2 checked bags",
+   "notes": "United Business 自 2026 年秋季起套用同一分級"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "United Polaris Standard",
+    "Polaris Standard",
+    "United Business Standard",
+    "Flexible",
+    "United Polaris Flexible",
+    "Polaris Flexible",
+    "United Business Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.united.com/en/us/fly/travel/inflight/united-polaris.html",
+   "quote": "Base: 1 checked bag; Standard and Flexible: 2 checked bags",
+   "notes": "United Business 自 2026 年秋季起套用同一分級"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Base",
+    "United First Base"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://airlinegeeks.com/2026/10/01/united-introduces-fare-levels-for-first-business-class/",
+   "quote": "The new base fare allows one checked bag... Standard covers two checked bags",
+   "notes": "媒體引述官網，2026 年秋季起實施；單件 32 公斤為第三方查證"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Standard",
+    "United First Standard",
+    "Flexible",
+    "United First Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://airlinegeeks.com/2026/10/01/united-introduces-fare-levels-for-first-business-class/",
+   "quote": "The new base fare allows one checked bag... Standard covers two checked bags",
+   "notes": "媒體引述官網，2026 年秋季起實施；單件 32 公斤為第三方查證"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    22
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "source": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+   "quote": "Carry-on bags can be no larger than 9 in x 14 in x 22 in, or 22 cm x 35 cm x 56 cm."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Basic"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "source": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+   "quote": "You can't bring a carry-on bag unless you're flying to South America, across the Atlantic or across the Pacific."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    22
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "source": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+   "quote": "Carry-on bags can be no larger than 9 in x 14 in x 22 in, or 22 cm x 35 cm x 56 cm."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Basic"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "CA",
+    "MX",
+    "@CARIBBEAN",
+    "BZ",
+    "CR",
+    "GT",
+    "HN",
+    "NI",
+    "SV",
+    "PA"
+   ],
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "source": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+   "quote": "You can't bring a carry-on bag unless you're flying to South America, across the Atlantic or across the Pacific."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "CA",
+    "MX",
+    "@CARIBBEAN",
+    "BZ",
+    "CR",
+    "GT",
+    "HN",
+    "NI",
+    "SV",
+    "PA"
+   ],
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    22
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "source": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+   "quote": "Carry-on bags can be no larger than 9 in x 14 in x 22 in, or 22 cm x 35 cm x 56 cm."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "Basic",
+    "Standard",
+    "United Economy",
+    "Economy",
+    "Economy Standard",
+    "Flexible",
+    "Economy Flexible"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@SOUTH_AMERICA",
+    "@EUROPE",
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA",
+    "@MIDDLE_EAST",
+    "@SOUTH_ASIA",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@AUSTRALIA_NZ"
+   ],
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    22
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "source": "https://www.united.com/en/us/fly/travel/inflight/basic-economy.html",
+   "quote": "On trans-Atlantic and trans-Pacific flights, your carry-on bag allowance is the same as for standard Economy tickets."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    22
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "source": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+   "quote": "Carry-on bags can be no larger than 9 in x 14 in x 22 in, or 22 cm x 35 cm x 56 cm."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    22
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "source": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+   "quote": "Carry-on bags can be no larger than 9 in x 14 in x 22 in, or 22 cm x 35 cm x 56 cm."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    35,
+    22
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    25,
+    22
+   ],
+   "source": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+   "quote": "Carry-on bags can be no larger than 9 in x 14 in x 22 in, or 22 cm x 35 cm x 56 cm."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與汽車座椅",
+   "text": "每名同行兒童可免費託運 1 張汽車安全座椅，以及 1 台嬰兒車或折疊推車。一般尺寸可推到登機門再託運。美國國內線未占位嬰兒不能以其名義託運行李；國際線持有機票的嬰兒，額度與同行成人相同。",
+   "source": "https://www.united.com/en/ca/fly/travel/accessibility-and-assistance/traveling-with-children.html",
+   "quote": "You can check one car seat and one stroller or folding wagon per child you're traveling with, for free."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US",
+    "CA",
+    "MX",
+    "@CARIBBEAN",
+    "BZ",
+    "CR",
+    "GT",
+    "HN",
+    "NI"
+   ],
+   "title": "美國國內與鄰近國際線加購費",
+   "text": "2026/4/3 起開票，經濟艙第一件提前 24 小時預付 45 美元、機場 50 美元；第二件 55／60 美元，第三件起每件 200 美元。適用美國國內，加拿大、墨西哥、加勒比海等鄰近航線大致相同。第三件為第三方資料。",
+   "fee": "USD 45–60；第三件起 USD 200",
+   "source": "https://cabinandlounge.com/united-airlines/baggage-fees/",
+   "quote": "General and non-members in Economy cabin 1st Bag 2nd Bag Weight per bag Standard: $50 Prepaid: $45"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "跨大西洋經濟艙加購費",
+   "text": "第三方以官網試算器查芝加哥－倫敦：一般經濟艙第二件 120 美元，基本經濟艙第一件 90 美元、第二件 120 美元，第三件起每件 300 美元。其他航線請用官網試算。",
+   "fee": "USD 90–300",
+   "source": "https://cabinandlounge.com/united-airlines/baggage-fees/",
+   "quote": "Trans-Atlantic Economy, ORD-LHR example: 1st / 2nd bag $0 / $120"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "經濟艙與 Premium Plus 每件 23 公斤，頭等艙與商務艙 32 公斤。美國國內線 24–32 公斤加收 100 美元，33–45 公斤加收 200 美元；國際線較高，例如芝加哥－倫敦 24–32 公斤加收 200 美元。超過 45 公斤不收，樂器與輔具除外。",
+   "kg": 45,
+   "fee": "美國國內 USD 100–200，國際線較高",
+   "source": "https://www.united.com/en/us/fly/baggage/checked-bags.html",
+   "quote": "We can't accept bags weighing more than 100 pounds (45 kilograms). Musical instruments and assistive devices are exceptions."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "每件含把手與輪子的三邊總和上限 158 公分。160–292 公分每件加收約 200 美元（部分航線較高），超過 292 公分不收。超大、超重與超件費會分別計算並累加。",
+   "maxLinearCm": 292,
+   "fee": "約 USD 200",
+   "source": "https://cabinandlounge.com/united-airlines/baggage-fees/",
+   "quote": "Oversized bags $200 extra per bag 63 to 115 linear inches (160 to 292 cm)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "腳踏車、高爾夫球具、滑雪與單板器材免收超大費，但計入託運件數，仍可能收託運費與超重費。電動腳踏車不收。往返加州的旅客，最多 2 件衝浪板免超大費，在加州轉機不適用；主線班機上限為 292 公分。",
+   "source": "https://www.united.com/en/us/fly/baggage/sports-equipment.html",
+   "quote": "We don't charge oversize bag fees for ski and snowboard equipment."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器放得進行李櫃或座位下，可當手提行李或個人物品。託運樂器上限 75 公斤、三邊總和 381 公分，並受機型限制；超過一般尺寸或重量仍可能收費。",
+   "kg": 75,
+   "maxLinearCm": 381,
+   "source": "https://www.united.com/en/us/fly/contract-of-carriage.html",
+   "quote": "cannot exceed 165 pounds and 150 linear inches (or the applicable weight/size restriction for the aircraft)"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池只能隨身，不可託運，也不要放在上方行李櫃，應放在身上或個人物品內。超過 100 Wh 至 160 Wh 的電池每人最多 2 顆。",
+   "source": "https://www.united.com/en/ca/fly/baggage/electronic-devices.html",
+   "quote": "Do not place them in overhead bins."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "輪椅、助行器與其他輔具不計入隨身或託運額度。託運輪椅、電動代步車等行動輔具最多 2 件免費。",
+   "source": "https://www.united.com/en/ca/fly/travel/accessibility-and-assistance/wheelchair-assistance.html",
+   "quote": "It's free to check up to two wheelchairs, scooters or mobility devices"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "MileagePlus 會員加額",
+   "text": "經濟艙銀卡、金卡、白金卡與 1K 會員在北美及鄰近航線可免費託運 1、2、3、3 件，每件 32 公斤；長程線部分級別更多。高等艙位的菁英會員可託運 3 件。基本經濟艙票的菁英會員可帶登機箱。",
+   "source": "https://www.united.com/en/us/fly/mileageplus/premier/benefits.html",
+   "quote": "Free checked bags in Economy, up to 70 lbs (32 kg): 1 Premier Silver, 2 Premier Gold, 3 Premier Platinum and 1K"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯航快運小飛機",
+   "text": "由 CommutAir 執飛的班機只能帶 1 件個人物品上機。其他聯航快運班機可帶登機箱，但行李櫃空間有限，常會在登機門改為託運。",
+   "source": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+   "quote": "If you're flying CommutAir, you're only allowed one personal item."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "基本經濟艙帶登機箱的費用",
+   "text": "票價不含登機箱卻帶到登機門，須改託運。2026/4/3 起開票，登機門收費 75 美元，機場大廳託運第一件 50 美元，提前預付 45 美元。",
+   "families": [
+    "Basic Economy",
+    "Basic"
+   ],
+   "cabins": [
+    "economy"
+   ],
+   "fee": "USD 45–75",
+   "source": "https://www.united.com/en/us/fly/travel/inflight/basic-economy.html",
+   "quote": "For tickets purchased on or after April 3, 2026, bag fees start at $45 if you prepay, $50 in the lobby and $75 at the gate."
+  },
+  {
+   "category": "route",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@SOUTH_AMERICA",
+    "@MIDDLE_EAST"
+   ],
+   "title": "南美與中東航線",
+   "text": "一般經濟艙前往哥倫比亞、巴西、阿根廷含 1 件免費託運，南美其他國家依航點不同，部分第一件要付費。中東航線據第三方含 2 件，尚未獲官網證實。購票前請以官網行李費試算器或機票記載為準。",
+   "cabins": [
+    "economy"
+   ],
+   "source": "https://upgradedpoints.com/travel/airlines/united-airlines-baggage-fees/",
+   "quote": "South America: $0 to $70; Middle East: Free"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "目的地行李限運",
+   "text": "部分國外航點全年或在特定期間不收超大、超重或超件行李。購買加購行李前，請先查官網的國際託運行李限制。",
+   "source": "https://www.united.com/en/us/fly/baggage/international-checked-bag-limits.html",
+   "quote": "If you are flying to or from these places, you can only check oversized, overweight and extra bags if you follow certain rules."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客艙寵物",
+   "text": "寵物隨身搭機每程 150 美元。軟式提籠上限 46 × 28 × 28 公分，硬式 44 × 30 × 19 公分，須能放在前方座位下；波音 737 MAX 的提籠高度上限為 25 公分。",
+   "fee": "USD 150／程",
+   "source": "https://www.united.com/en/us/fly/contract-of-carriage.html",
+   "quote": "service charge of 150 USD each way"
+  }
+ ],
+ "gaps": [
+  "官網 united.com 拒絕自動連線，規則與引文來自搜尋摘要或第三方頁面，未能直接開啟原頁核對；新聞稿與台灣活動頁已直接開啟。",
+  "2026/7/21 起美國往返日本、香港、菲律賓及亞洲區內航線調整費用，官網未列新額度。日本、菲律賓的 2 件已有調整後的第三方資料，香港只有 3 月資料。",
+  "高雄－成田、台北－關島的 2 件來自官方活動頁，頁面未標更新日；基本經濟艙在這兩線的額度未查到。",
+  "美國－南美僅哥倫比亞、巴西、阿根廷有逐線佐證，其他國家未列。中東據第三方含 2 件，只有單一來源，未列入 checked。",
+  "一般經濟艙往非洲、薩爾瓦多與巴拿馬的 1 件只有第三方資料，未獲官網證實。美國本土－關島的經濟艙額度未查到。",
+  "Upgraded Points 於 2026/6/10 更新，印度第二件費用有 200 與 240 美元兩說。",
+  "Base／Standard／Flexible 分級自 2026 年 4 月起分批上線，頭等艙與 United Business 為秋季起。未分級的舊票多為 2 件。",
+  "官網對手提行李厚度有 22 與 23 公分兩種寫法，採較小者。衝浪板在聯航快運的長度上限有 203 與 234 公分兩說。",
+  "各國際航線超重與超大費未逐線核實。"
+ ]
+}

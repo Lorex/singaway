@@ -1,0 +1,402 @@
+{
+  "iata": "OU",
+  "name": "克羅埃西亞航空",
+  "nameEn": "Croatia Airlines",
+  "country": "HR",
+  "website": "https://www.croatiaairlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.croatiaairlines.com/Baggage/Checked-baggage",
+    "https://www.croatiaairlines.com/Baggage/Hand-baggage",
+    "https://www.croatiaairlines.com/comparison-of-fare-families",
+    "https://www.croatiaairlines.com/Comparison-of-fare-families/Comparison-of-fare-families-international-flights",
+    "https://www.croatiaairlines.com/Baggage/Special-baggage",
+    "https://www.croatiaairlines.com/resources/documents/excess_baggage_charges.pdf",
+    "https://www.croatiaairlines.com/resources/documents/dokument-o-prijevozu-uredjaja-s-litijskim-baterijama.pdf",
+    "https://www.croatiaairlines.com/Baggage/Animals"
+  ],
+  "notes": "國內線與國際線都賣 FlyEasy、FlyOpti、FlyFlexi（經濟艙）與 FlyBWise、FlyBizz（商務艙），額度相同。加拿大與新加坡票價另有組合，不賣 FlyEasy。本表適用克羅埃西亞航空自營航班。共掛班號航班依實際承運公司規定，與他社航班聯程時可能依主要航段的航空公司規定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "FlyEasy",
+        "FlyOpti",
+        "FlyFlexi"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FlyOpti",
+        "FlyFlexi"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FlyOpti"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "FlyEasy",
+        "Fly Easy"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.croatiaairlines.com/Baggage/Checked-baggage",
+      "quote": "FlyEasy | Adults / Children | x"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FlyOpti",
+        "Fly Opti",
+        "FlyFlexi",
+        "Fly Flexi"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.croatiaairlines.com/Baggage/Checked-baggage",
+      "quote": "Adults / Children | x | 1 x 23 kg | 1 x 23 kg | 2 x 32 kg | 2 x 32 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FlyOpti",
+        "Fly Opti",
+        "FlyFlexi",
+        "Fly Flexi"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.croatiaairlines.com/comparison-of-fare-families",
+      "quote": "Fare families on flights to Canada: Checked baggage | 1 x 23kg | 1 x 23kg | 2 x 32kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FlyOpti",
+        "Fly Opti"
+      ],
+      "from": [
+        "SG"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.croatiaairlines.com/comparison-of-fare-families",
+      "quote": "Fare families on flights to Singapore: Checked Baggage | 1 x 23kg | 2 x 32kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.croatiaairlines.com/Baggage/Checked-baggage",
+      "quote": "Adults / Children | x | 1 x 23 kg | 1 x 23 kg | 2 x 32 kg | 2 x 32 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalKg": 4,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "source": "https://www.croatiaairlines.com/Baggage/Hand-baggage",
+      "quote": "Economy Class | 1 - max 8 kg | max 118 cm (55x40x23 cm); Additional handbag 1 - max 4 kg | 40x30x10 cm"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalKg": 4,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "notes": "其中一件可為 57×54×15 公分的折疊西裝袋。部分機型可能只能帶 1 件。",
+      "source": "https://www.croatiaairlines.com/Baggage/Hand-baggage",
+      "quote": "Business Class | 2* - max 8 kg (per piece) | max 118 cm (55x40x23 cm) and 57x54x15 cm (foldable garment bag)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度與嬰兒車",
+      "text": "不占位嬰兒除 FlyEasy 票種外可託運 1 件 23 公斤。4 歲以下兒童另可免費託運 1 台折疊式嬰兒車。帶嬰兒的旅客還可攜帶嬰兒食品，嬰兒車、安全座椅或提籃擇一帶到登機門交運。",
+      "source": "https://www.croatiaairlines.com/Baggage/Checked-baggage",
+      "quote": "Infants | x | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg; children under 4 are entitled to transport of one collapsible buggy",
+      "pieces": 1,
+      "kg": 23
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "FlyEasy 加購第一件託運",
+      "text": "FlyEasy 票價不含託運，可加購 1 件 23 公斤、三邊合計 158 公分以內的行李。起飛前 24 小時內購買較貴，網站最晚起飛前 2 小時購買，費用不退。",
+      "families": [
+        "FlyEasy"
+      ],
+      "pieces": 1,
+      "kg": 23,
+      "fee": "單程國際線 40 歐元、國內線 24 歐元加稅。24 小時內為 65 歐元、32 歐元加稅",
+      "source": "https://www.croatiaairlines.com/Baggage/Checked-baggage",
+      "quote": "per direction up to 24 hours before flight | 24 € + 25 % VAT | 40 €; within 24 hours before departure | 32 € + 25 % VAT | 65 €"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超件費",
+      "text": "超出免費件數時按件計費。經濟艙每件限 23 公斤、158 公分，商務艙每件限 32 公斤、158 公分。國際線於出發當天在克羅埃西亞或波士尼亞與赫塞哥維納購買，另加收 10 歐元。",
+      "fee": "每件國際線（EU）65 歐元、國內線 40 歐元。商務艙兩者皆 65 歐元",
+      "source": "https://www.croatiaairlines.com/resources/documents/excess_baggage_charges.pdf",
+      "quote": "Extra piece (up to 23 kg / up to 158 cm) 65 € 40 €"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "經濟艙單件超過 23 公斤、未達 32 公斤要付超重費，FlyEasy 加購的行李超重時費用較高。單件上限 32 公斤，超過就不能當行李託運。",
+      "kg": 32,
+      "fee": "免費件超重：國際線（EU）60 歐元、國內線 40 歐元。FlyEasy 加購件：125 歐元、65 歐元",
+      "source": "https://www.croatiaairlines.com/resources/documents/excess_baggage_charges.pdf",
+      "quote": "Free piece heavy (23-32 kg / do 158 cm) 60 € 40 €; MAXIMUM HANDLING WEIGHT IS 32 KG (70 LB)."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李費",
+      "text": "三邊合計超過 158 公分要付超大費。同時超重又超大時，經濟艙免費件的費用為國際線 125 歐元、國內線 56 歐元。",
+      "fee": "免費件超大（EU／國內線）：經濟艙 60／40 歐元、商務艙 60／65 歐元。FlyEasy 加購件 125／65 歐元",
+      "source": "https://www.croatiaairlines.com/resources/documents/excess_baggage_charges.pdf",
+      "quote": "Free piece bigger (do 23 kg / veći od 158 cm) 60 € 40 €; Free piece bigger & heavy 125 € 56 €"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "訂票時須先告知。器材可計入免費託運額度，且不受 158 公分限制，超出重量或件數才收費。小型為 200 公分以內，大型為 201 至 315 公分。超過 32 公斤或 315 公分須改走貨運。自行車必須包裝，電動自行車不算運動器材，改收超件費。",
+      "kg": 32,
+      "fee": "歐洲線小型 70 歐元、大型 120 歐元。國內線 40、60 歐元，另加 25% 稅",
+      "source": "https://www.croatiaairlines.com/Baggage/Special-baggage",
+      "quote": "Small sports equipment max 200 cm | Large sports equipment 201 - 315 cm | Flights within Europe | EUR 70 | EUR 120"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滑雪與滑雪板裝備免費",
+      "text": "每位旅客可免費託運 1 套滑雪或滑雪板裝備，含雪板、雪杖、雪靴與安全帽。星空聯盟金卡、Senator 與 HON Circle 會員另可免費託運 1 套高爾夫球具。",
+      "source": "https://www.croatiaairlines.com/Baggage/Special-baggage",
+      "quote": "A set of ski/snowboard equipment can be transported free of charge on Croatia Airlines flights."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "訂票時須告知樂器種類。航空公司建議為貴重樂器加購鄰座，須透過票務櫃檯或客服購買。放在座椅上的尺寸上限：A319/A320 為 110×42×50 公分，A220 為 105×42×40 公分，Dash 8 Q400 為 80×42×50 公分。",
+      "source": "https://www.croatiaairlines.com/Baggage/Special-baggage",
+      "quote": "we recommend that you buy an extra ticket for the seat next to yours, where you will place the instrument during the flight"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源每人最多 2 個，只能隨身，單顆上限 160 瓦時，機上不可替行動電源充電，也不建議用它替裝置充電。備用電池不可託運。101 至 160 瓦時的備用電池最多 2 顆，與行動電源合計也以 2 個為限。",
+      "source": "https://www.croatiaairlines.com/resources/documents/dokument-o-prijevozu-uredjaja-s-litijskim-baterijama.pdf",
+      "quote": "The limit of no more than two power banks per passenger is absolute. POWER BANKS MUST NOT BE RECHARGED ON BOARD AIRCRAFT."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員加額",
+      "text": "Miles & More 銀卡（FF）在 FlyOpti、FlyFlexi 可託運 2 件 23 公斤。HON Circle、Senator 與星空聯盟金卡再享 FlyEasy 1 件 23 公斤，商務艙 3 件 32 公斤。",
+      "source": "https://www.croatiaairlines.com/Baggage/Checked-baggage",
+      "quote": "HON Circle, Senator and Star Gold | 1 x 23 kg | 2 x 23 kg | 2 x 23 kg | 3 x 32 kg | 3 x 32 kg"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "只收貓狗，不計入行李額度且須預約。客艙寵物連軟袋限 8 公斤、三邊合計 118 公分，每人 1 袋，同班最多 3 隻。較大的寵物放貨艙。克羅埃西亞飛往英國的航班不載運寵物。",
+      "kg": 8,
+      "maxLinearCm": 118,
+      "fee": "客艙：國內線 32 歐元加稅、歐洲線 50、歐洲以外 70 歐元。貨艙：國內線 40 至 56 加稅、歐洲線 100 至 200、歐洲以外 150 至 300 歐元",
+      "source": "https://www.croatiaairlines.com/Baggage/Animals",
+      "quote": "The maximum weight of the bag with the pet is 8 kg."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "拐杖與輔具",
+      "text": "生病或行動不便的旅客可額外攜帶 1 副拐杖、支架或其他義肢輔具，不計入手提額度。",
+      "source": "https://www.croatiaairlines.com/Baggage/Hand-baggage",
+      "quote": "For the ill and the disabled, hand baggage allowance also includes: 1 pair of crutches and/or a support brace or any other prosthetic device."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動槍枝與彈藥",
+      "text": "運動或狩獵用槍枝只能託運，須在訂票時告知。彈藥每人最多 5 公斤，並須分開包裝。往返英國與愛爾蘭的航班不載運槍枝與彈藥。",
+      "source": "https://www.croatiaairlines.com/Baggage/Special-baggage",
+      "quote": "max. 5 kg per passenger and separately packed. The transport of weapons / ammunition is not permitted on flights to / from the United Kingdom and Ireland."
+    }
+  ],
+  "gaps": [
+    "超件費 PDF 只列歐盟與國內價目，歐洲以外航線的超件費未公布。",
+    "超件費 PDF 的國內線金額未說明是否含稅，票務頁的國內線加購價另加 25% 稅。"
+  ]
+}

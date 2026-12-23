@@ -1,0 +1,230 @@
+{
+  "iata": "4M",
+  "name": "Mavi Gök 航空",
+  "nameEn": "Mavi Gök Airlines",
+  "country": "TR",
+  "website": "https://mga.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=4M",
+    "https://mga.aero/en/travel/baggage/standard-free-baggage",
+    "https://mga.aero/en/faq",
+    "https://mga.aero/en/travel/baggage/excess-baggage-and-seat-fees",
+    "https://mga.aero/en/travel/baggage/sports-and-music-equipments",
+    "https://mga.aero/en/travel/baggage/carrying-pet",
+    "https://mga.aero/en/travel/baggage/firearms-and-ammunition",
+    "https://mga.aero/en/travel/baggage/excess-or-oversize-baggage",
+    "https://mga.aero/en/travel/special-passengers",
+    "https://s205.q4cdn.com/986550758/files/doc_financials/2025/ar/D2-20-F-Ingl-s-LATAM-12-2025-5.pdf",
+    "https://mga.aero/en/about-us/corporate/our-company",
+    "https://mga.aero/en/travel/check-in"
+  ],
+  "notes": "4M 原屬 LATAM Argentina，該公司 2020 年 6 月 17 日宣布無限期停止客貨運，IATA 現把 4M 登記給土耳其 Mavi Gök Airlines（MGA），本檔收錄後者。MGA 以安塔利亞為基地，在官網售票，也承接包機與濕租；官網列出的客機都只有經濟艙。機票一般不含託運，所購組合或旅行社套票可能含託運，額度以訂位紀錄為準。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "不含行李票價"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "rbd": true,
+      "source": "https://mga.aero/en/travel/baggage/standard-free-baggage",
+      "quote": "Our tickets generally do not include baggage allowance."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "source": "https://mga.aero/en/faq",
+      "quote": "A maximum of 8 kg of cabin baggage is allowed, one piece per person. The dimensions of the luggage should not exceed 55x40x20 cm."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "超出機票額度時依重量收費。官網或旅行社預購：1–5 公斤 15 歐元、6–10 公斤 20 歐元、11–15 公斤 30 歐元、16–20 公斤 35 歐元、21–25 公斤 45 歐元。機場櫃檯每級多 10 歐元，英國機場為 20 至 50 英鎊。",
+      "fee": "EUR 15–45（預購）／EUR 25–55、GBP 20–50（機場）",
+      "source": "https://mga.aero/en/travel/baggage/excess-baggage-and-seat-fees",
+      "quote": "*21-25 kg | 45 € | 55 € | £50"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李單件重量上限",
+      "text": "託運行李最重 32 公斤，即使已付超重費也不能超過。",
+      "kg": 32,
+      "source": "https://mga.aero/en/faq",
+      "quote": "The baggage allowance granted to the passenger cannot exceed 32 kg even if the excess baggage fee has been paid."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸",
+      "text": "每件託運行李的長、寬、高合計不超過 158 公分。官網沒有公布超大行李的加收金額。",
+      "maxLinearCm": 158,
+      "source": "https://mga.aero/en/faq",
+      "quote": "The sum of the standard dimensions (width + lenght + height) of 1 piece of luggage belonging to the passenger should be 158 cm."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車",
+      "text": "一般嬰兒車與推車免費，須放貨艙。請先裝入保護袋、收合鎖好，並拆下杯架、遮陽罩等配件，否則外觀損傷或配件遺失，航空公司不負責。汽車安全座椅則要收費。",
+      "source": "https://mga.aero/en/travel/baggage/excess-baggage-and-seat-fees",
+      "quote": "Standard baby stroller and Wagon stroller | - | FREE | FREE"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "不含在託運額度內，須事先預訂並付費。20 公斤以內的釣具、潛水、單板滑雪或高爾夫用具預購 45 歐元，腳踏車、風浪板或風箏衝浪板 55 歐元；20–50 公斤的腳踏車 75 歐元。機場櫃檯各多 15 歐元。超過 32 公斤須分裝，每件分開計費。",
+      "fee": "EUR 35–75（預購）／EUR 50–90（機場）",
+      "source": "https://mga.aero/en/travel/baggage/sports-and-music-equipments",
+      "quote": "Sports equipment weighing more than 32 kg must be divided into two or more pieces; each piece will be charged separately"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "小型樂器連同個人物品 8 公斤內可帶上機，但會用掉免費手提額度。較大的樂器可付費加購座位，上限 75 公斤、140 x 42 x 25 公分。更大的須裝入堅固的箱子託運並付費。樂器費預購 55 歐元，機場 70 歐元，英國機場 65 英鎊。",
+      "fee": "EUR 55（預購）／EUR 70、GBP 65（機場）",
+      "source": "https://mga.aero/en/travel/baggage/sports-and-music-equipments",
+      "quote": "The instrument must weigh no more than 75 kg with maximum dimensions of 140 x 42 x 25 cm."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源視為備用電池，只能手提，須個別保護以防短路，單顆不超過 100 Wh，備用電池每人最多 20 顆。100–160 Wh 的備用電池最多 2 顆，須先經航空公司同意。",
+      "source": "https://mga.aero/en/travel/baggage/firearms-and-ammunition",
+      "quote": "Articles which have the primary purpose as a power source, e.g. power banks are considered as spare batteries."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍械與彈藥",
+      "text": "須在起飛至少 48 小時前書面申請並獲准，且要付費。槍械須退彈並裝入上鎖的箱子；運動用彈藥每人最多 5 公斤，須與槍械分開包裝。",
+      "fee": "EUR 55–95（預購）／EUR 70–110（機場）",
+      "source": "https://mga.aero/en/travel/baggage/firearms-and-ammunition",
+      "quote": "Sporting ammunition up to a maximum of 5 kg per passenger is allowed."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "不含在免費額度內，須在起飛 48 小時前申請並獲准。客艙限貓、狗、籠鳥，連籠 8 公斤、32 x 32 x 50 公分以內；貨艙最重 35 公斤，不收軟籠。",
+      "fee": "客艙 EUR 50／貨艙 EUR 70（預購）；機場各加 EUR 10",
+      "source": "https://mga.aero/en/travel/baggage/carrying-pet",
+      "quote": "Carrying pet in the cabin weight is up to 8 kg, including the case"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "機場輪椅服務與手杖免費，輪椅服務請在起飛至少 48 小時前申請。使用液態電池的電動輪椅（WCHBW）不接受載運。",
+      "source": "https://mga.aero/en/travel/special-passengers",
+      "quote": "wheelchairs that work with liquid batteries (WCHBW) are not accepted on our flights"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "內建鋰電池的行李箱",
+      "text": "電池可拆的行李箱，託運前須取下電池並帶進客艙。電池不可拆且超過 2.7 Wh（鋰金屬電池為 0.3 公克）的行李箱不能攜帶。",
+      "source": "https://mga.aero/en/travel/baggage/firearms-and-ammunition",
+      "quote": "Batteries must be removed if baggage is to be checked. Removed batteries must be carries in the cabin."
+    }
+  ],
+  "gaps": [
+    "官網未公布票價組合名稱與各組合所含託運重量，只說依票種與組合而定，因此未提供 familySets，也無法給出最高額度；要到訂位流程才看得到。checked 的票種名稱是描述，不是官方票種名。",
+    "旅行社套票的託運額度由旅行社決定，官網未列數字。",
+    "一般手提以外是否另可免費帶一件個人物品不明確：行李頁列出手提包、筆電等可帶物品，但常見問答只寫每人一件。",
+    "超大行李的加收金額未公布；嬰兒的託運額度也未說明。",
+    "超額行李費表另列機場「1 公斤」10 歐元，未說明與分級費用如何搭配。",
+    "電動輪椅規定不一致：危險品頁寫獲准後可載可溢漏電池輪椅，特殊旅客頁寫不接受液態電池輪椅，採後者。",
+    "官網沒有說明航班中定期與包機的比例，status 依官網公開售票判定為 active。",
+    "運動器材頁說超過 32 公斤須分裝，費用表卻列有 20–50 公斤的腳踏車，兩者如何搭配官網未說明。",
+    "費用表沒有說明是單程還是來回計價。"
+  ]
+}

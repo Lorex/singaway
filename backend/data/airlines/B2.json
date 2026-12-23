@@ -1,0 +1,321 @@
+{
+ "iata": "B2",
+ "name": "白俄羅斯航空",
+ "nameEn": "Belavia",
+ "country": "BY",
+ "website": "https://belavia.by",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://avia.tutu.ru/airline/belavia/",
+  "https://www.aviakassa.com/airlines/belavia",
+  "https://en.wikipedia.org/wiki/Belavia"
+ ],
+ "notes": "官網 belavia.by 顯示封鎖頁，未能開啟，本檔全部為第三方資料：以訂票平台 Tutu 的白俄羅斯航空專頁為主，並以 Aviakassa 核對，兩者的託運額度一致。額度由票種決定，兩個平台都沒有列出航線差異。出發前請向航空公司確認。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Light",
+    "Smart",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Промо"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "Промо 10 кг платно"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Лайт"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "Лайт 10 кг платно"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart",
+    "Смарт"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "Смарт 10 кг 1*23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Флекс"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "Флекс 10 кг 1*32 кг"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "Бизнес 2*10 кг 2*32 кг"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 120,
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "Размеры ручной клади не должны превышать 120 см по сумме всех измерений (55 ×40×25)."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 120,
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "Бизнес 2*10 кг 2*32 кг"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒額度",
+   "text": "不占位的 2 歲以下嬰兒，所有票種都可帶 1 件 10 公斤隨身行李；Smart、Flex 與商務艙另可託運 1 件 10 公斤、三邊合計 115 公分的行李。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "В тарифах «СМАРТ», «ФЛЕКС» и «БИЗНЕС» младенцы до 2-х лет (INF) могут провезти одно место зарегистрированного багажа весом не более 10 кг.",
+   "maxLinearCm": 115
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車、汽車座椅與兒童額度",
+   "text": "嬰幼兒的嬰兒車或汽車座椅可免費載運。2–12 歲兒童的行李額度依購買的票種計算。",
+   "source": "https://www.aviakassa.com/airlines/belavia",
+   "quote": "Коляска/автокресло перевозится бесплатно во всех случаях"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "額度外每多 1 件託運行李須付費，線上購買比機場便宜。",
+   "fee": "第一件 23 公斤內：線上 EUR 50 起，機場 EUR 60 起",
+   "source": "https://www.aviakassa.com/airlines/belavia",
+   "quote": "Первое доп. место (до 23 кг) от 50 € / от 60 €"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "託運行李超過票種重量上限須付超重費。",
+   "fee": "EUR 50",
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "Плата за превышение веса или габаритов багажа, а также за дополнительное место багажа — 50 €."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "單件超過 32 公斤的行李不能當託運行李，須改以貨運方式載運。",
+   "source": "https://www.aviakassa.com/airlines/belavia",
+   "quote": "Вес более 32 кг Перевозится как груз"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大費",
+   "text": "託運行李每件三邊合計上限 158 公分，超過須付超大費。",
+   "fee": "EUR 50",
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "Максимальный размер одного места багажа не должен превышать в сумме трёх измерений 158 см",
+   "maxLinearCm": 158
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "Flex 與商務艙的運動器材額度為 1 件 23 公斤，其他票種須付費。運動器材三邊合計上限 210 公分。",
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "спортивный инвентарь — 210 см",
+   "maxLinearCm": 210
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "載運寵物須在起飛前至少 48 小時取得同意並付費。客艙寵物連籠上限 8 公斤，籠具 55×40×20 公分以內；8–50 公斤須託運。",
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "В салоне самолёта можно провозить животное весом не более 8 кг вместе с контейнером."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "BY"
+   ],
+   "to": [
+    "GB"
+   ],
+   "oneWay": true,
+   "title": "前往英國不接受寵物",
+   "text": "從白俄羅斯飛往英國的航班不接受寵物，反方向可以載運。",
+   "source": "https://avia.tutu.ru/airline/belavia/",
+   "quote": "Перевозка животных на рейсах «Белавиа» из Республики Беларусь в Великобританию (Лондон, Манчестер) не разрешена."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電子設備電池",
+   "text": "內含 100 Wh 以下電池的電子設備可隨身攜帶，也可放託運行李。行動電源另有限制，請先向航空公司確認。",
+   "source": "https://www.aviakassa.com/airlines/belavia",
+   "quote": "Электроника До 100 Вт·ч (в ручной клади и багаже)"
+  }
+ ],
+ "gaps": [
+  "官網 belavia.by 顯示驗證頁，沒有任何一條規則經官網核對，建議日後重查。",
+  "商務艙隨身行李：Tutu 寫 2 件各 10 公斤，Aviakassa 寫 12 公斤，採較完整的 Tutu，實際可能較少。",
+  "Alternative Airlines 頁面寫經濟艙 20 公斤、商務艙 30 公斤的計重制，與另外兩個平台不符，判斷為舊資料，未採用。",
+  "Aviakassa 提到可另帶 40×30×10 公分、5 公斤個人物品，Tutu 沒有，因此未列入隨身額度。",
+  "Flex 與商務艙的運動器材額度是另外加給，還是占用原託運額度，來源沒有說明；Aviakassa 只寫在額度內免費。",
+  "樂器、行動電源的數量限制與會員加額查不到可靠資料。"
+ ]
+}

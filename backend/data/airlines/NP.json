@@ -1,0 +1,424 @@
+{
+ "iata": "NP",
+ "name": "尼羅航空",
+ "nameEn": "Nile Air",
+ "country": "EG",
+ "website": "https://www.nileair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.nileair.com/baggage-allowance",
+  "https://www.nileair.com/checked-baggage",
+  "https://www.nileair.com/cabin-baggage",
+  "https://www.nileair.com/additional-baggage",
+  "https://www.nileair.com/non-standard-baggage",
+  "https://www.nileair.com/restrictions",
+  "https://www.nileair.com/mobility-aids",
+  "https://www.nileair.com/travel-children",
+  "https://www.nileair.com/travelling-pets",
+  "https://www.nileair.com/our-fleet"
+ ],
+ "notes": "額度按航線與艙等訂定，官網沒有區分票種。所有航線都往返埃及，因此一般額度套用在往返埃及的航線；赫加達與德國之間的航線另有較低額度，且沒有商務艙。商務艙只設於部分 A321，多數 A320 是全經濟艙。官網對商務艙手提重量與託運件數的說法不一，本資料採額度表的數字，詳見缺口說明，實際以機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.nileair.com/baggage-allowance",
+   "quote": "To / From Egypt | Business Class 40 KG | Economy Class 30 KG | Handbag 7 KG | Infant 10 KG",
+   "scope": "all",
+   "totalKg": 30,
+   "notes": "官網另寫最多可託運 2 件，也寫額度為 1 件 30 公斤，件數以機票為準。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HRG"
+   ],
+   "to": [
+    "DE"
+   ],
+   "source": "https://www.nileair.com/baggage-allowance",
+   "quote": "From Hurghada to Germany | Business - | Economy 20 KG | Handbag 5 KG | Infant 10 KG",
+   "scope": "international",
+   "totalKg": 20
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.nileair.com/baggage-allowance",
+   "quote": "To / From Egypt | Business Class 40 KG | Economy Class 30 KG | Handbag 7 KG | Infant 10 KG",
+   "scope": "all",
+   "totalKg": 40,
+   "notes": "官網另寫最多可託運 2 件，每件須在 32 公斤以內，件數以機票為準。德國航線的額度表沒有商務艙。",
+   "except": [
+    "DE"
+   ]
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.nileair.com/baggage-allowance",
+   "quote": "To / From Egypt | Business Class 40 KG | Economy Class 30 KG | Handbag 7 KG | Infant 10 KG",
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 3
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HRG"
+   ],
+   "to": [
+    "DE"
+   ],
+   "source": "https://www.nileair.com/baggage-allowance",
+   "quote": "From Hurghada to Germany | Business - | Economy 20 KG | Handbag 5 KG | Infant 10 KG",
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 3
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.nileair.com/baggage-allowance",
+   "quote": "To / From Egypt | Business Class 40 KG | Economy Class 30 KG | Handbag 7 KG | Infant 10 KG",
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "notes": "額度表寫 7 公斤，官網常見問答則寫商務艙 10 公斤，本資料採較低者。",
+   "personalPieces": 1,
+   "personalKg": 3,
+   "except": [
+    "DE"
+   ]
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "title": "嬰兒託運額度",
+   "text": "帶嬰兒同行可多託運 1 件行李，重量不超過 10 公斤，尺寸不超過 55 x 38 x 20 公分。",
+   "source": "https://www.nileair.com/additional-baggage",
+   "quote": "permitted one extra piece of checked-in baggage that may not exceed 55 x 38 x 20 cm in size and weighs not more than 10kg",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kg": 10
+  },
+  {
+   "category": "infant",
+   "title": "嬰兒推車與提籃",
+   "text": "可免費攜帶 1 個嬰兒提籃或 1 台可完全折疊的推車。客艙有空間時可帶進客艙，沒有空間就改為託運，不計入行李額度。",
+   "source": "https://www.nileair.com/additional-baggage",
+   "quote": "permitted to bring one carry-cot or one fully collapsible stroller into the cabin if there is room",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1
+  },
+  {
+   "category": "child",
+   "title": "兒童額度",
+   "text": "2 到 12 歲兒童即使購買優惠票，行李額度也與成人相同。",
+   "source": "https://www.nileair.com/travel-children",
+   "quote": "The baggage allowance for child passengers travelling on discounted tickets is the same as that for adult passengers.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "overweight",
+   "title": "單件託運上限 32 公斤",
+   "text": "單件託運行李不得超過 32 公斤，超過時須重新分裝或改走貨運。",
+   "source": "https://www.nileair.com/checked-baggage",
+   "quote": "a single piece of checked baggage must not exceed 32kg; bags heavier than this must be repacked or sent as cargo",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "title": "超大行李",
+   "text": "超大尺寸行李須另外付費，金額在報到櫃檯查詢。官網對單件尺寸有兩種寫法：1 件 30 公斤為 90 x 75 x 60 公分；分成 2 件時為 56 x 45 x 25 公分。",
+   "source": "https://www.nileair.com/additional-baggage",
+   "quote": "Nile Air will also charge an extra fee for outsized dimensions and special-purpose equipment",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "extra_piece",
+   "title": "超重費：埃及出發",
+   "text": "按公斤收費，線上預購較便宜，須在起飛 24 小時前購買。飛沙烏地阿拉伯線上 3 美元、機場 200 埃及鎊；飛德國、義大利、瑞典與阿聯線上 5 美元、機場 350 埃及鎊；埃及國內線上 1 美元、機場 50 埃及鎊。",
+   "source": "https://www.nileair.com/additional-baggage",
+   "quote": "Egypt → Saudi Arabia | EGP 200.00 | USD 3.00 … Domestic Shipping (Within Egypt) | EGP 50.00 | USD 1.00",
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "fee": "每公斤線上 USD 1–5，機場 EGP 50–350"
+  },
+  {
+   "category": "extra_piece",
+   "title": "超重費：國外飛埃及",
+   "text": "按公斤收費，線上預購較便宜。沙烏地阿拉伯出發線上 30、機場 35–45 里亞爾；科威特線上 1.5、機場 3 第納爾；阿聯線上 20、機場 40 迪拉姆；歐洲、土耳其與伊拉克線上 7、機場 10 美元。",
+   "source": "https://www.nileair.com/additional-baggage",
+   "quote": "Saudi Arabia (KSA) | SAR 45.00 | SAR 30.00; Kuwait | KWD 3.000 | KWD 1.500; Germany | USD 10.00 | USD 7.00; Sharjah (UAE) | AED 40.00 | AED 20.00",
+   "from": [
+    "SA",
+    "KW",
+    "AE",
+    "IQ",
+    "TR",
+    "IT",
+    "SE",
+    "DE"
+   ],
+   "to": [
+    "EG"
+   ],
+   "oneWay": true,
+   "fee": "每公斤線上 SAR 30／KWD 1.5／AED 20／USD 7"
+  },
+  {
+   "category": "extra_piece",
+   "title": "沙烏地阿拉伯出發的第 3 件行李",
+   "text": "從沙烏地阿拉伯飛埃及，要多託運第 3 件行李時，收 700 沙烏地里亞爾。",
+   "source": "https://www.nileair.com/additional-baggage",
+   "quote": "Third package (1 Extra package) | From KSA to Egypt | SAR 700.00",
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "EG"
+   ],
+   "oneWay": true,
+   "fee": "SAR 700"
+  },
+  {
+   "category": "oversize",
+   "title": "沙迦出發的烤箱、電視等特殊物品",
+   "text": "從沙迦出發，託運烤箱、電視等特殊物品時，收 150 美元。",
+   "source": "https://www.nileair.com/additional-baggage",
+   "quote": "Special Load (Oven, TV, etc.) | From Sharjah | USD 150.00",
+   "from": [
+    "SHJ"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "fee": "USD 150"
+  },
+  {
+   "category": "extra_piece",
+   "title": "米蘭出發的加帶手提行李",
+   "text": "從米蘭出發，要多帶 1 件手提行李時，收 100 美元。",
+   "source": "https://www.nileair.com/additional-baggage",
+   "quote": "Extra Handbag | From Milan | USD 100.00",
+   "from": [
+    "BGY"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "fee": "USD 100"
+  },
+  {
+   "category": "sports",
+   "title": "運動器材",
+   "text": "潛水、滑雪、高爾夫、衝浪等器材可託運，但要另外付費，金額在報到櫃檯查詢。須事先通知航空公司，並以專用保護箱包裝。",
+   "source": "https://www.nileair.com/non-standard-baggage",
+   "quote": "requiring passengers to notify the airline in advance and ensure items are packed in recognized protective cases",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "instrument",
+   "title": "樂器",
+   "text": "樂器可託運，也可帶進客艙，但須包裝妥當並符合重量與尺寸限制。大型或易損的物品可加購座位放置。",
+   "source": "https://www.nileair.com/non-standard-baggage",
+   "quote": "allows passengers to carry musical instruments either as checked baggage or in the cabin, provided they are securely packed",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "battery",
+   "title": "行動電源",
+   "text": "每人最多帶 2 個，每個不得超過 100Wh，只能手提。機上不可替行動電源充電，也不可用它替其他裝置充電。手提行李若在登機門改放貨艙，須先取出行動電源與鋰電池。",
+   "source": "https://www.nileair.com/restrictions",
+   "quote": "You are not allowed to carry more than two power banks. Capacity: The wattage of each power bank must not exceed 100 Wh.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2
+  },
+  {
+   "category": "restricted",
+   "title": "電動代步工具與智慧行李箱",
+   "text": "電動滑板車、平衡車、懸浮滑板等鋰電池代步工具，手提或託運都不接受。智慧行李箱與電動嬰兒車託運時，須拆下電池帶進客艙，每顆不得超過 100Wh；電池不可拆的不能託運。",
+   "source": "https://www.nileair.com/restrictions",
+   "quote": "Do not carry personal transportation devices (e.g., hoverboards, electric scooters, or balance wheels) powered by lithium batteries",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "mobility",
+   "title": "輪椅與輔具",
+   "text": "自備輪椅、助行器、電動代步車等輔具不計入免費額度，須放貨艙。輪椅使用電池時，請在起飛 48 小時前聯絡當地辦公室。",
+   "source": "https://www.nileair.com/mobility-aids",
+   "quote": "please note that they will not be included in your free baggage allowance",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "other",
+   "title": "滲滲泉水",
+   "text": "可託運最多 5 公升妥善包裝的滲滲泉水，重量計入託運額度。手提最多 100 毫升。",
+   "source": "https://www.nileair.com/restrictions",
+   "quote": "You can carry up to 5 litres of suitably packed Zamzam water as checked baggage included in your applicable baggage weight allowance.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "pet",
+   "title": "寵物規定須先確認",
+   "text": "寵物頁寫可帶貓狗進客艙，寵物加籠子不超過 7 公斤，並在 72 小時前通知，較大的寵物可放貨艙。限制物品頁則寫除導盲犬外一律不收動物。兩頁不一致，請先向航空公司確認。",
+   "source": "https://www.nileair.com/travelling-pets",
+   "quote": "permits small cats and dogs to travel in the cabin with their owners, as long as the total weight of the pet and its container does not exceed the airline's specified limit of 7kg",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  }
+ ],
+ "gaps": [
+  "商務艙手提：額度表寫 7 公斤，同頁與手提頁的常見問答寫 10 公斤，已採 7 公斤。",
+  "託運件數與尺寸：託運頁寫 1 件 30 公斤（90 x 75 x 60 公分），加購頁寫最多 2 件（56 x 45 x 25 公分，每件 32 公斤以內），因此未填件數與尺寸。",
+  "個人物品：加購頁寫筆電包或配件包 3 公斤（36 x 27 公分），手提頁寫手提包、筆電包等擇一，每件上限 36 x 56 x 23 公分，因此只填 3 公斤，不填尺寸。",
+  "額度表沒有單獨列出土耳其、義大利、烏茲別克與埃及國內線，已套用「往返埃及」一列。",
+  "寵物規定兩頁互相矛盾，已在特殊規則中說明。",
+  "運動器材與超大行李的費用官網沒有公布，須在報到櫃檯查詢。",
+  "各票種是否有不同額度，官網沒有說明；查不到會員加額。",
+  "加購頁的預購折扣寫 10% 到 25%，同頁問答寫最多 20%，因此只列費率表金額。"
+ ]
+}

@@ -1,0 +1,909 @@
+{
+ "iata": "EK",
+ "name": "阿聯酋航空",
+ "nameEn": "Emirates",
+ "country": "AE",
+ "website": "https://www.emirates.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+  "https://www.emirates.com/sc/english/before-you-fly/baggage/checked-baggage/",
+  "https://www.emirates.com/us/english/before-you-fly/baggage/cabin-baggage-rules/",
+  "https://www.emirates.com/us/english/information/optional-services/",
+  "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/are-there-additional-baggage-allowances-if-i-m-travelling-with-an-infant/",
+  "https://www.emirates.com/english/before-you-fly/baggage/purchase-additional-baggage-allowance/",
+  "https://www.emirates.com/us/english/before-you-fly/baggage/unusual-baggage-and-special-allowances/",
+  "https://www.emirates.com/media-centre/emirates-safety-rules-for-customer-usage-of-power-banks-onboard---now-in-full-effect/",
+  "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/can-i-carry-smart-bags-on-emirates-flights/",
+  "https://www.emirates.com/th/english/help/accessibility-hub/your-emirates-journey/before-the-flight/?section=Travelling+with+a+wheelchair",
+  "https://www.emirates.com/ae/english/skywards/emirates-skywards-programme-rules/",
+  "https://www.emirates.com/us/english/special-offers/student-special-fares/",
+  "https://www.emirates.com/ae/english/special-offers/additional-checked-baggage/",
+  "https://www.emirates.com/us/english/travel-partners/flydubai/",
+  "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travellingwith-animals/",
+  "https://c.ekstatic.net/ecl/documents/conditions-of-carriage/ROW/English/conditions-of-carriage.pdf",
+  "https://c.ekstatic.net/ecl/documents/condition-of-contract/conditions-of-contract-en.pdf",
+  "https://www.emirates.com/media-centre/emirates-customers-can-pack-more-into-their-africa-trip-with-updated-free-baggage-policy/",
+  "https://esim.holafly.com/trip-planning/emirates-baggage-allowance/",
+  "https://upgradedpoints.com/travel/airlines/emirates-baggage-fees/"
+ ],
+ "notes": "官網拒絕程式讀取，網頁條文取自先前搜尋引擎對官網的摘要；二次核對以 2026 年第三方整理比對數字，運送條款與契約須知則直接讀官方 PDF。多數航線以總重計算，往返美洲與非洲以件數計算。沒有國內線。票種以機票上的 Special、Saver、Flex、Flex Plus 為準，實際額度以機票記載為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Special",
+    "Saver",
+    "Flex",
+    "Flex Plus"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Special",
+    "Economy Special"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 20,
+   "maxLinearCm": 203,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 25,
+   "maxLinearCm": 203,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "maxLinearCm": 203,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex Plus",
+    "Economy Flex Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 35,
+   "maxLinearCm": 203,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 35,
+   "maxLinearCm": 203,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 40,
+   "maxLinearCm": 203,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 50,
+   "maxLinearCm": 203,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Special",
+    "Economy Special"
+   ],
+   "from": [
+    "AU",
+    "NZ"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 20,
+   "maxLinearCm": 203,
+   "oneWay": true,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "except": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "AU",
+    "NZ"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "maxLinearCm": 203,
+   "oneWay": true,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "except": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "notes": "限行程自澳洲或紐西蘭出發、2019 年 11 月 26 日起開立的機票。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "AU",
+    "NZ"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "maxLinearCm": 203,
+   "oneWay": true,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "except": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex Plus",
+    "Economy Flex Plus"
+   ],
+   "from": [
+    "AU",
+    "NZ"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 35,
+   "maxLinearCm": 203,
+   "oneWay": true,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "except": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Special",
+    "Economy Special"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 150,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "quote": "One piece up to 23 kg for Special fares"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Economy Saver",
+    "Flex",
+    "Economy Flex",
+    "Flex Plus",
+    "Economy Flex Plus"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 150,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "quote": "Two pieces up to 23 kg each for Saver, Flex, and Flex Plus fares."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Special",
+    "Economy Special",
+    "Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 150,
+   "source": "https://www.emirates.com/sc/english/before-you-fly/baggage/checked-baggage/",
+   "quote": "One piece up to 23 kg for Special and Saver fares"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex",
+    "Flex Plus",
+    "Economy Flex Plus"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 150,
+   "source": "https://www.emirates.com/sc/english/before-you-fly/baggage/checked-baggage/",
+   "quote": "Two pieces up to 23 kg each for Flex and Flex Plus fares."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Special",
+    "Economy Special",
+    "Saver",
+    "Economy Saver"
+   ],
+   "from": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 150,
+   "source": "https://www.emirates.com/sc/english/before-you-fly/baggage/checked-baggage/",
+   "quote": "One piece up to 23 kg for Special and Saver fares"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex",
+    "Flex Plus",
+    "Economy Flex Plus"
+   ],
+   "from": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 150,
+   "source": "https://www.emirates.com/sc/english/before-you-fly/baggage/checked-baggage/",
+   "quote": "Two pieces up to 23 kg each for Flex and Flex Plus fares."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 150,
+   "source": "https://www.emirates.com/sc/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 150,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 150,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    38,
+    22
+   ],
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/cabin-baggage-rules/"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    38,
+    22
+   ],
+   "notes": "限巴西出發且在巴西購票。",
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/cabin-baggage-rules/",
+   "quote": "Customers traveling from Brazil with tickets purchased in Brazil may carry up to 10 kg (22 lbs)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    38,
+    22
+   ],
+   "maxLinearCm": 115,
+   "notes": "印度登機的旅客，三邊合計限 115 公分。",
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/cabin-baggage-rules/"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    38,
+    22
+   ],
+   "source": "https://www.emirates.com/us/english/information/optional-services/",
+   "quote": "1 piece (handbag or laptop bag) · Max 55 x 38 x 22 cm · Up to 10 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    38,
+    22
+   ],
+   "maxLinearCm": 115,
+   "notes": "印度登機的旅客，三邊合計限 115 公分。",
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/cabin-baggage-rules/"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    38,
+    22
+   ],
+   "personalPieces": 1,
+   "personalKg": 7,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "兩件為公事包加手提袋，或公事包加折疊後厚度 20 公分以內的衣物袋。",
+   "source": "https://www.emirates.com/us/english/information/optional-services/",
+   "quote": "Up to 7 kg per piece"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    38,
+    22
+   ],
+   "personalPieces": 1,
+   "personalKg": 7,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "兩件為公事包加手提袋，或公事包加折疊後厚度 20 公分以內的衣物袋。",
+   "source": "https://www.emirates.com/us/english/information/optional-services/",
+   "quote": "Up to 7 kg per piece"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "不占位嬰兒在計重航線可託運 10 公斤；往返美洲、非洲可託運 1 件 23 公斤，三邊合計 150 公分以內。另可帶 5 公斤以內的嬰兒用品手提袋，以及一台可完全收折的嬰兒車或提籃。",
+   "source": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/are-there-additional-baggage-allowances-if-i-m-travelling-with-an-infant/",
+   "quote": "Infants have a baggage allowance of up to 10 kg (22 lb), which is included as part of the infant ticket price."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "任何一件託運行李都不能超過 32 公斤。往返美洲、非洲的航線以件數計算，經濟艙與豪華經濟艙每件超過 23 公斤要另付超重費。",
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "quote": "Each individual bag must not weigh more than 32kg (70.5lb)."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "每件三邊合計超過 203 公分不能當託運行李，必須改走貨運。往返美洲、非洲的航線，超過 150 公分但未達 203 公分要付超大行李費。",
+   "maxLinearCm": 203,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "quote": "Individual items with total dimensions exceeding 203cm (79.92 inches) cannot be transported as checked baggage and must be sent as cargo or freight."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "計重航線加購",
+   "text": "計重航線可在網路上以每 5 公斤為單位加購，最多 50 公斤；網路與客服中心的優惠價在起飛前 4 小時截止，折扣依航線不同。嬰兒票不能加購。",
+   "source": "https://www.emirates.com/english/before-you-fly/baggage/purchase-additional-baggage-allowance/"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美洲線超件費",
+   "text": "往返美洲、2026 年 9 月 8 日起開立的機票，機場加購每件 125 至 350 美元，依目的地而定。該件若超重再加 75 美元、超大再加 175 美元，兩者皆有再加 250 美元。",
+   "fee": "每件 USD 125–350（美洲 125、歐洲 200、中東 225、南亞與非洲 250、遠東 325、澳紐 350）；超重 USD 75、超大 USD 175、兩者 USD 250",
+   "source": "https://www.emirates.com/english/before-you-fly/baggage/purchase-additional-baggage-allowance/"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、自行車、滑雪用具與衝浪板等算在一般託運額度內，超過額度要付超額行李費。整組器材三邊合計超過 300 公分必須走貨運。球桿、球棒與硬球不能帶進客艙。",
+   "maxLinearCm": 300,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/unusual-baggage-and-special-allowances/",
+   "quote": "All sports equipment including golf equipment, bicycles, and ski equipment fall under standard checked baggage"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器沒有額外的免費額度，可依一般規定託運或手提。超過手提限制時，須另外購買同艙等座位放置。託運樂器三邊合計不能超過 300 公分。",
+   "maxLinearCm": 300,
+   "source": "https://www.emirates.com/us/english/before-you-fly/baggage/unusual-baggage-and-special-allowances/",
+   "quote": "There is no special free baggage allowance for the carriage of musical instruments."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人限帶一個 100 瓦時以內的行動電源，須清楚標示容量。機上不能使用，也不能充電。請放在前方座椅下或椅背置物袋，不能放頭頂置物櫃，也不能託運。",
+   "source": "https://www.emirates.com/media-centre/emirates-safety-rules-for-customer-usage-of-power-banks-onboard---now-in-full-effect/",
+   "quote": "Emirates customers may carry one power bank that is under 100 Watt Hours."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "電池可拆的智慧行李箱，託運時要先取下電池並隨身帶上機。電池無法拆除的一律不能託運或手提。可騎乘的電動行李箱也不收。",
+   "source": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/can-i-carry-smart-bags-on-emirates-flights/"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與醫療用品",
+   "text": "行動不便的旅客可帶醫療用品與最多兩件輔具進客艙，不占手提額度，仍須視尺寸與重量而定。客艙放不下的輪椅改放貨艙。電動輪椅請先聯絡阿聯酋航空。",
+   "source": "https://www.emirates.com/th/english/help/accessibility-hub/your-emirates-journey/before-the-flight/?section=Travelling+with+a+wheelchair"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Skywards 會員加額",
+   "text": "計重航線銀卡加 12 公斤、金卡加 16 公斤、白金卡加 20 公斤。計件航線只有金卡與白金卡可加 1 件，總件數不超過 3 件。限阿聯酋與杜拜航空的航班。",
+   "source": "https://www.emirates.com/ae/english/skywards/emirates-skywards-programme-rules/",
+   "quote": "The maximum allowance in any cabin shall not exceed three pieces of checked baggage."
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "學生加額",
+   "text": "16 到 31 歲全日制學生用學生優惠購票，可在一般額度外多帶 10 公斤或 1 件。往返美國、加拿大依一般額度。須加入 Skywards 會員，並備妥學生證或入學許可。",
+   "source": "https://www.emirates.com/us/english/special-offers/student-special-fares/"
+  },
+  {
+   "category": "route",
+   "from": [
+    "DXB"
+   ],
+   "to": [
+    "DAC"
+   ],
+   "title": "杜拜往返達卡優惠額度",
+   "text": "在阿聯酋購買、從杜拜出發往返達卡的經濟艙指定票價（Saver 以上），可託運 40 公斤。2027 年 6 月 30 日前購票、10 月 31 日前搭乘，以訂位頁顯示為準。",
+   "cabins": [
+    "economy"
+   ],
+   "kg": 40,
+   "source": "https://www.emirates.com/ae/english/special-offers/additional-checked-baggage/",
+   "quote": "40 KG free baggage allowance on all EK flights"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "與杜拜航空共掛班號",
+   "text": "用阿聯酋航空的共掛班號轉乘杜拜航空時，全程適用阿聯酋航空的行李額度與收費。",
+   "source": "https://www.emirates.com/us/english/travel-partners/flydubai/",
+   "quote": "Emirates baggage allowances and charges (where applicable) will apply for the full journey"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙只收往返杜拜與巴基斯坦部分城市的獵鷹。其他寵物走貨艙，費用依動物加籠子的重量與尺寸計算，不能用免費行李額度抵。",
+   "fee": "23 公斤以內 USD 500；24–32 公斤 USD 650；超過 32 公斤 USD 800",
+   "source": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travellingwith-animals/"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍械與刀劍類",
+   "text": "槍械、彈藥須在起飛至少 3 天前取得阿聯酋航空核准才能託運，並備妥出發地、目的地與停留地要求的文件。古董槍、刀劍、弓箭與仿真槍也要事先核准。以上都不能帶進客艙。",
+   "source": "https://c.ekstatic.net/ecl/documents/conditions-of-carriage/ROW/English/conditions-of-carriage.pdf",
+   "quote": "will not be accepted as Checked Baggage, unless approved by us no less than 3 Days before your flight"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提不合規定的處理費",
+   "text": "手提行李超過規定而不能帶上機時，會改放貨艙，每件可能收取 50 阿聯酋迪拉姆的處理費。",
+   "fee": "每件 AED 50",
+   "source": "https://c.ekstatic.net/ecl/documents/condition-of-contract/conditions-of-contract-en.pdf",
+   "quote": "If cabin baggage is not accepted by Emirates ground staff a handling fee of AED 50 per item may apply."
+  }
+ ],
+ "gaps": [
+  "二次核對時官網與官方同業網站仍拒絕程式讀取，搜尋額度也已用完，網頁條文未能重開原頁；引文可能不是逐字原文。只有運送條款與契約須知兩份 PDF 重新下載並核對。",
+  "阿聯酋與印度之間的 Special：第三方（Upgraded Points，2026 年 6 月）寫 25 公斤，先前整理的官網阿聯酋站為 20 公斤，無法重開官網確認，採 20 公斤。",
+  "Flex Plus 計重額度：官網摘要與 Upgraded Points 為 35 公斤，Holafly 寫 30 公斤，採 35 公斤。",
+  "Saver 在美國–歐洲與美洲境內：官網一版寫 1 件，另一版只寫 Saver 以上 2 件；2026 年 6 月與 11 月兩份第三方整理都寫 1 件，採 1 件。加購費頁另說 2026/9/7 前開票的 Saver 第二件免費。",
+  "計重航線單件尺寸：美國、印度站與 Holafly 寫 203 公分，象牙海岸站與 Upgraded Points 寫 300 公分，採 203 公分。",
+  "商務、頭等手提：網頁寫每件 7 公斤，契約須知 PDF 寫兩件合計 12 公斤，採網頁。手提厚度網頁為 22 公分，PDF 為 20 公分，採網頁。",
+  "巴西出發的 10 公斤手提，第三方說各艙等都適用；商務、頭等本來就可帶兩件各 7 公斤，沒有另列。",
+  "官網沒有逐國列出「歐洲」範圍，土耳其、俄羅斯與美國之間是否適用 1 件規則不明。",
+  "查不到各區每公斤超重費的完整表格；非洲線加購價兩版不同，沒有列出。",
+  "舊資料的美國線 Saver 原為 2 件，已補上美國–歐洲與美洲境內的例外，也補上澳紐出發的 Saver 30 公斤。",
+  "特殊規則「美洲線超件費」：各目的地金額為第三方資料（Holafly，2026 年 11 月）。"
+ ]
+}

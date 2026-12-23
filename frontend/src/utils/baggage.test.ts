@@ -277,7 +277,7 @@ it('keeps CI 121 cabin references when Expedia markets the selected return as JL
     rows.map((b) => [b.label, b.hand, b.hold]),
     [
       ['去程', '10 kg', '2 × 23 kg'],
-      ['回程', '1 × 7 kg', '至少 1 × 23 kg'],
+      ['回程', '1 × 7 kg', '1–2 × 23 kg'],
     ],
   );
   assert.ok(rows[1].details[0].guide?.marketingMismatch);
@@ -286,7 +286,7 @@ it('keeps CI 121 cabin references when Expedia markets the selected return as JL
     { ...quotes, options: [ticket] },
     'returning',
   );
-  assert.match(detail.checked, /至少含 1 件免費託運行李，每件 23 kg/);
+  assert.match(detail.checked, /依票種含 1–2 件免費託運行李，每件 23 kg/);
   assert.equal(
     comparisonBaggage(fareTerms(ticket), 'TWD', undefined, 'returning', guides, ticket).託運行李,
     detail.checked,
@@ -294,16 +294,16 @@ it('keeps CI 121 cabin references when Expedia markets the selected return as JL
   const check = (baggagePrices: string[]) =>
     vendorBaggage({ ...ticket, optionTitle: '標準', baggagePrices }, 'round_trip', guides).at(-1)!
       .hold;
-  assert.equal(check([]), '至少 1 × 23 kg');
+  assert.equal(check([]), '1–2 × 23 kg');
   assert.equal(check(['No checked bags']), '無');
   assert.equal(check(['1st checked bag: 1200']), '另購');
   assert.equal(check(['2 free checked bags 20 kg each']), '2 × 20 kg');
 });
 
-it('highlights comparable differences, not missing weights, alternate units or uncertain minima', () => {
+it('highlights comparable differences, not missing weights, alternate units or fare-dependent ranges', () => {
   assert.equal(allowanceDiffers(['1 件', '1 × 7 kg']), false);
   assert.equal(allowanceDiffers(['10 kg', '1 × 7 kg']), false);
-  assert.equal(allowanceDiffers(['2 × 23 kg', '至少 1 × 23 kg', 'N/A']), false);
+  assert.equal(allowanceDiffers(['2 × 23 kg', '1–2 × 23 kg', 'N/A']), false);
   assert.equal(allowanceDiffers(['1 件', '2 × 23 kg']), true);
   assert.equal(allowanceDiffers(['1 × 20 kg', '1 × 23 kg']), true);
   assert.equal(allowanceDiffers(['20 kg', '25 kg']), true);

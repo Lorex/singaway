@@ -1,0 +1,431 @@
+{
+  "iata": "Y7",
+  "name": "北星航空",
+  "nameEn": "NordStar Airlines",
+  "country": "RU",
+  "website": "https://www.nordstar.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.nordstar.ru/passengers/conditions-fares/",
+    "https://www.nordstar.ru/en/passengers/conditions-fares/",
+    "https://www.nordstar.ru/cn/passengers/conditions-fares/",
+    "https://www.nordstar.ru/passengers/baggage/baggage-hand-luggage/",
+    "https://www.nordstar.ru/passengers/baggage/baggage-children/",
+    "https://www.nordstar.ru/passengers/baggage/sports-equipment/",
+    "https://www.nordstar.ru/passengers/regulations/12/",
+    "https://www.nordstar.ru/passengers/regulations/13/",
+    "https://www.nordstar.ru/passengers/charter-flights/",
+    "https://www.nordstar.ru/services/animals/"
+  ],
+  "notes": "俄羅斯諾里爾斯克與克拉斯諾亞爾斯克的航空公司。規則適用定期航班的國內線與國際線。官網說明個別航線或期間的託運額度可能增減，以機票標示為準。共掛班號航班適用實際營運航空的規則，包機另有額度。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Profitable",
+        "Economy Easy",
+        "Эконом Максимум"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Profitable",
+        "Business Easy"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Profitable",
+        "Эконом Выгодно",
+        "经济有利可图"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.nordstar.ru/passengers/conditions-fares/",
+      "quote": "Эконом Выгодно: Без багажа"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Easy",
+        "Эконом Легко",
+        "经济易"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.nordstar.ru/passengers/conditions-fares/",
+      "quote": "Эконом Легко: 1 место до 23 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Эконом Максимум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "source": "https://www.nordstar.ru/passengers/conditions-fares/",
+      "quote": "Эконом Максимум: 1 место до 30 кг"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Profitable",
+        "Бизнес Выгодно",
+        "商业利益"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "source": "https://www.nordstar.ru/passengers/conditions-fares/",
+      "quote": "Бизнес Выгодно: 1 место до 30 кг"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Easy",
+        "Бизнес Легко",
+        "商务易"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "source": "https://www.nordstar.ru/passengers/conditions-fares/",
+      "quote": "Бизнес Легко: 2 места до 30 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Profitable",
+        "Эконом Выгодно",
+        "经济有利可图"
+      ],
+      "from": [
+        "NSK"
+      ],
+      "to": [
+        "KJA"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.nordstar.ru/passengers/conditions-fares/",
+      "quote": "Эконом Выгодно: Без багажа"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Easy",
+        "Эконом Легко",
+        "经济易",
+        "Эконом Максимум"
+      ],
+      "from": [
+        "NSK"
+      ],
+      "to": [
+        "KJA"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.nordstar.ru/passengers/conditions-fares/",
+      "quote": "При выполнении перелета по маршруту Норильск – Красноярск количество мест не учитывается. Суммарный вес: «Эконом» до 23 кг, «Бизнес» до 30 кг"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Profitable",
+        "Бизнес Выгодно",
+        "商业利益",
+        "Business Easy",
+        "Бизнес Легко",
+        "商务易"
+      ],
+      "from": [
+        "NSK"
+      ],
+      "to": [
+        "KJA"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "maxLinearCm": 203,
+      "source": "https://www.nordstar.ru/passengers/conditions-fares/",
+      "quote": "При выполнении перелета по маршруту Норильск – Красноярск количество мест не учитывается. Суммарный вес: «Эконом» до 23 кг, «Бизнес» до 30 кг"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        36,
+        30,
+        23
+      ],
+      "source": "https://www.nordstar.ru/passengers/regulations/12/",
+      "quote": "1 место весом не более 10 кг для тарифов экономического класса"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        36,
+        30,
+        23
+      ],
+      "source": "https://www.nordstar.ru/passengers/regulations/12/",
+      "quote": "1 место не более 15 кг для тарифов бизнес класса"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與嬰兒車",
+      "text": "未滿 2 歲不占位的嬰兒可託運 1 件 10 公斤（三邊和 203 公分內），另有 5 公斤手提。嬰兒車、提籃與固定裝置可額外免費託運。",
+      "pieces": 1,
+      "kg": 10,
+      "maxLinearCm": 203,
+      "source": "https://www.nordstar.ru/passengers/baggage/baggage-children/",
+      "quote": "Для детей до 2 лет, летящих без отдельного места: Ручная кладь До 5 кг; Багаж До 10 кг"
+    },
+    {
+      "category": "route",
+      "from": [
+        "NSK"
+      ],
+      "to": [
+        "KJA"
+      ],
+      "title": "諾里爾斯克—克拉斯諾亞爾斯克",
+      "text": "這條航線不限件數，只算總重：經濟艙合計 23 公斤，商務艙合計 30 公斤。",
+      "source": "https://www.nordstar.ru/passengers/conditions-fares/",
+      "quote": "При выполнении перелета по маршруту Норильск – Красноярск количество мест не учитывается. Суммарный вес: «Эконом» до 23 кг, «Бизнес» до 30 кг"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "單件超過 30 公斤屬於超重行李，不適用免費額度，按重量、尺寸與件數付費，有空位才收。單件超過 50 公斤不收，旅客自用輪椅除外。",
+      "kg": 50,
+      "source": "https://www.nordstar.ru/passengers/regulations/12/",
+      "quote": "Багаж, вес одного места которого превышает 50 кг, за исключением кресла-коляски, используемого пассажиром из числа инвалидов"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊和超過 203 公分屬於超大行李，不適用免費額度，須付費且貨艙放得下才收。",
+      "maxLinearCm": 203,
+      "source": "https://www.nordstar.ru/passengers/regulations/12/",
+      "quote": "размеры в сумме трех измерений 203см (негабаритный багаж)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購超額行李",
+      "text": "超出票面額度的行李可在官網或售票處預購，價格依航線與購買時間而定，起飛前 24 小時以上購買較便宜。費用要用官網行李計算器查詢。",
+      "source": "https://www.nordstar.ru/services/extra-baggage/",
+      "quote": "Система скидок при покупке более чем за 24 часа до вылета рейса"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "票價含託運的旅客可額外免費託運 1 套清單內的運動器材，經濟艙限 23 公斤、商務艙限 30 公斤。最低經濟票（Выгодно）須付費。電動自行車與電動滑板車不適用。",
+      "pieces": 1,
+      "source": "https://www.nordstar.ru/passengers/baggage/sports-equipment/",
+      "quote": "По тарифу с багажом на регулярных рейсах вы можете провезти один комплект спортивного снаряжения"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "一件裝在專用盒內、三邊和不超過 135 公分的樂器可取代手提行李，更大的須事先同意。也可加買座位帶進客艙，單件不超過 80 公斤。",
+      "maxLinearCm": 135,
+      "source": "https://www.nordstar.ru/passengers/regulations/12/",
+      "quote": "музыкальный инструмент в специализированном чехле с габаритами по сумме трех измерений не более 135 см"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能放手提，每人最多 2 個，每個不超過 100 瓦時，端子須防短路。機上不得充電，也不得用來供電給其他裝置。須放在前方座位下或椅背袋，不得放進上方行李櫃。",
+      "source": "https://www.nordstar.ru/passengers/regulations/12/",
+      "quote": "запрещено использовать для зарядки или питания других портативных электронных устройств на борту"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "內建電池的行李箱",
+      "text": "內建鋰電池超過 2.7 瓦時的行李箱只能當手提。電池若已拆下，電池按備用電池攜帶。",
+      "source": "https://www.nordstar.ru/passengers/baggage/baggage-hand-luggage/",
+      "quote": "Чемоданы и сумки со встроенными литиевыми батареями (если батарея превышает 2,7 Втч) перевозятся только в ручной клади"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輪椅",
+      "text": "輪椅以託運方式運送。電池保護不足的電動輪椅須拆下電池帶進客艙，每顆不超過 300 瓦時，報到時要提供輪椅與電池的技術文件。",
+      "source": "https://www.nordstar.ru/passengers/baggage/baggage-hand-luggage/",
+      "quote": "Энергоемкость батареи не должна превышать 300 Втч"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物連籠 10 公斤以內、籠子三邊和 118 公分且高度 23 公分以內可進客艙，須另外付費。連籠 23 公斤以內、籠子 55×40×40 公分以內可在買票時加買鄰座。託運時連籠不超過 50 公斤。",
+      "source": "https://www.nordstar.ru/services/animals/",
+      "quote": "ваш питомец весит не более 10 кг (вместе с контейнером или клеткой для перевозки птиц)"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "包機行李額度",
+      "text": "包機不看票種：成人與 2 歲以上兒童可託運 1 件 15 公斤，未滿 2 歲 1 件 10 公斤，手提 10 公斤。",
+      "pieces": 1,
+      "kg": 15,
+      "source": "https://www.nordstar.ru/passengers/charter-flights/",
+      "quote": "1 место до 15 кг - для взрослого пассажира и ребенка в возрасте старше 2 лет"
+    }
+  ],
+  "gaps": [
+    "「Эконом Максимум」只出現在俄文票價表，英文版與中文版尚未更新，查不到官方英文票名。",
+    "諾里爾斯克—克拉斯諾亞爾斯克線的註記只寫「經濟票 23 公斤」，經濟最高票種（一般 30 公斤）在此線按註記列為 23 公斤。",
+    "100 至 160 瓦時的裝置電池：行李頁寫須事先同意；備用電池與行動電源在運送條款第 12.6.7 條上限為 100 瓦時，採用條款。",
+    "超額與超重費用只能用互動計算器查詢，沒有公開價目表。",
+    "運動器材的 203 公分限制：器材頁寫適用，運送條款第 12.3.9 條寫不適用。"
+  ]
+}

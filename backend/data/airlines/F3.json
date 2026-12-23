@@ -1,0 +1,330 @@
+{
+  "iata": "F3",
+  "name": "阿德爾航空",
+  "nameEn": "flyadeal",
+  "country": "SA",
+  "website": "https://www.flyadeal.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://help.flyadeal.com/hc/en-us/articles/360022477433-Hold-Baggage",
+    "https://help.flyadeal.com/hc/en-us/articles/360010229700-Carry-On",
+    "https://help.flyadeal.com/hc/en-us/articles/360022293754-What-are-the-fees-for-adding-baggage-to-my-booking",
+    "https://help.flyadeal.com/hc/en-us/articles/360022607814-What-am-I-allowed-to-carry-in-my-cabin-baggage",
+    "https://help.flyadeal.com/hc/en-us/articles/360022293934-I-want-to-add-an-infant-or-a-child",
+    "https://help.flyadeal.com/hc/en-us/articles/360022478073-I-need-a-wheelchair-while-travelling",
+    "https://help.flyadeal.com/hc/en-us/articles/360022478593-I-want-to-travel-with-an-Assistance-Dog",
+    "https://help.flyadeal.com/hc/en-us/articles/360022478213-I-need-to-travel-with-medical-equipment"
+  ],
+  "notes": "全機經濟艙，票種為 fly、fly+、flyMax，國內線與國際線額度相同。內容取自官方說明中心（help.flyadeal.com）於 2026-12-23 公開的文章資料，英文版與阿拉伯文版的額度一致；主網站拒絕自動讀取，未能比對。加購與超重費取自說明中心的費用圖表，線上價與超重費以「起」標示，實際以訂位頁為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "fly",
+        "fly+",
+        "flyMax"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "fly",
+        "فلاي"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022477433-Hold-Baggage",
+      "quote": "For fly: Free hold baggage is not included"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "fly+",
+        "فلاي +"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxCm": [
+        75,
+        50,
+        35
+      ],
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022477433-Hold-Baggage",
+      "quote": "For fly+: You can check-in one bag not larger than 35x50x75 cm and up to 20kg for free at our counters."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "flyMax",
+        "fly Max",
+        "فلاي ماكس"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxCm": [
+        75,
+        50,
+        35
+      ],
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022477433-Hold-Baggage",
+      "quote": "For flyMax: You can check-in one bag not larger than 35x50x75 cm and up to 32kg for free at our counters."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360010229700-Carry-On",
+      "quote": "one cabin bag not larger than 55×40×20 cm and up to 7 Kg is allowed"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒隨身袋與託運額度",
+      "text": "嬰兒沒有自己的託運額度。帶嬰兒同行的旅客可多帶 1 個小袋上機，須放在前方座位下。",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022293934-I-want-to-add-an-infant-or-a-child",
+      "quote": "infants do not have their own hold baggage allowance. However, if you are travelling with your infant, you may carry one additional small bag"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車免費",
+      "text": "帶嬰兒或 2 至 11 歲兒童的旅客，報到時可免費加帶 1 台嬰兒車。嬰兒車可推到登機前再交給工作人員放入貨艙，抵達後在行李轉盤領取。",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022293934-I-want-to-add-an-infant-or-a-child",
+      "quote": "he will be allowed to add a stroller without any fees for his infant/child during check in"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "SA"
+      ],
+      "title": "國內線加購託運行李",
+      "text": "沙烏地國內線加購 1 件託運行李，線上購買比機場便宜。",
+      "scope": "domestic",
+      "fee": "線上起價／機場價：15 公斤 SAR 70／180；20 公斤 SAR 95／200；25 公斤 SAR 115／240；32 公斤 SAR 150／300",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022293754-What-are-the-fees-for-adding-baggage-to-my-booking",
+      "quote": "1 piece up to 15kg: Starting from 70 SAR online, 180 SAR at the airport"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線加購託運行李",
+      "text": "開羅以外的國際線加購 1 件託運行李，線上購買比機場便宜。",
+      "scope": "international",
+      "except": [
+        "CAI"
+      ],
+      "fee": "線上起價／機場價：15 公斤 SAR 100／200；20 公斤 SAR 120／220；25 公斤 SAR 150／260；32 公斤 SAR 220／320",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022293754-What-are-the-fees-for-adding-baggage-to-my-booking",
+      "quote": "1 piece up to 15kg: Starting from 100 SAR online, 200 SAR at the airport"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CAI"
+      ],
+      "title": "開羅航線加購託運行李",
+      "text": "往返開羅的航班另有加購價格，比其他國際線高。",
+      "scope": "international",
+      "fee": "線上起價／機場價：15 公斤 SAR 160／250；20 公斤 SAR 200／365；25 公斤 SAR 250／480；32 公斤 SAR 320／640",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022293754-What-are-the-fees-for-adding-baggage-to-my-booking",
+      "quote": "Excess Hold Baggage Fees for CAI flights: 1 piece up to 15kg: Starting from 160 SAR online, 250 SAR at the airport"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費",
+      "text": "託運行李超過免費或已購買的重量時，按每公斤加收費用。單件加購最高到 32 公斤。",
+      "fee": "每公斤起價：國內線 SAR 23；國際線 SAR 40；開羅航線 SAR 60",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022293754-What-are-the-fees-for-adding-baggage-to-my-booking",
+      "quote": "Additional weight: Domestic flights 23 SAR; International flights 40 SAR; Cairo flights 60 SAR"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "託運行李超過 75×50×35 公分要加收超大行李費。最大只收 140×85×65 公分，超過就不能託運。",
+      "fee": "國內線 SAR 115；國際線 SAR 200；開羅航線 SAR 500",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022293754-What-are-the-fees-for-adding-baggage-to-my-booking",
+      "quote": "The maximum acceptable size for Hold Bag is 140 x 85 x 65 cm. Bags larger than the maximum size will not be accepted for travel."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李在登機門改託運",
+      "text": "登機前會檢查手提行李。尺寸或重量超過規定就不能帶進客艙，必須改為託運並付費。",
+      "fee": "國內線與國際線 SAR 275；開羅航線 SAR 500",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022293754-What-are-the-fees-for-adding-baggage-to-my-booking",
+      "quote": "Fees for check-in bag at the Gate: Domestic flights 275 SAR; International flights 275 SAR; Cairo flights 500 SAR"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源視為備用電池，和其他備用鋰電池一樣只能放手提行李，不可託運，每顆都要個別保護以防短路。",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022607814-What-am-I-allowed-to-carry-in-my-cabin-baggage",
+      "quote": "power banks, are considered as spare batteries and must be individually protected to avoid short circuit"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提液體限制",
+      "text": "手提行李中的液體、噴霧與凝膠每瓶不得超過 100 毫升，須裝入 1 個容量 1 公升以內、可重複密封的透明袋。藥品、嬰兒奶與特殊飲食可能例外。",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022607814-What-am-I-allowed-to-carry-in-my-cabin-baggage",
+      "quote": "individual containers with a capacity not greater than 100 millilitres"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "自備的手動折疊輪椅可免費託運。攜帶電動輪椅須在出發前至少 48 小時致電訂位。",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022478073-I-need-a-wheelchair-while-travelling",
+      "quote": "your own manual folding wheelchair, this should be checked in as hold baggage. No additional fees will be charged"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "醫療設備",
+      "text": "攜帶擔架、洗腎機、攜帶式氧氣瓶或其他醫療設備，須在出發前至少 48 小時致電客服安排。",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022478213-I-need-to-travel-with-medical-equipment",
+      "quote": "stretchers, dialysis machines, portable oxygen cylinders and / or other medical equipment, please call our Customer Engagement Centre"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不接受寵物",
+      "text": "客艙與貨艙都不接受動物，協助犬除外。",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360010229700-Carry-On",
+      "quote": "We don't accept animals for carriage in the cabin or in the hold of our flights."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "協助犬",
+      "text": "協助犬可免費同行，須在出發前至少 14 天致電申請並附上訓練證明。體重上限 45 公斤，頸部到尾根的身長上限 86 公分。可另帶 1 小盒狗食上機。",
+      "source": "https://help.flyadeal.com/hc/en-us/articles/360022478593-I-want-to-travel-with-an-Assistance-Dog",
+      "quote": "you must call us at least fourteen (14) days in advance... Maximum weight of 45kg; Maximum length of 86cm (neck to tailbone)... There is no charge for travelling with your Assistance Dog."
+    }
+  ],
+  "gaps": [
+    "主網站 www.flyadeal.com 回應 403，無法比對訂票頁的票種說明與運送條款。",
+    "說明中心沒有運動器材與樂器的規定。",
+    "朝覲、副朝與滲滲泉水的特殊額度在說明中心查不到。",
+    "加購與超重費圖表沒有標示生效日，文章內文最後編輯於 2025-02-24。",
+    "說明中心未明列單件託運行李的重量上限，只能從加購級距與 flyMax 額度看出最高 32 公斤。",
+    "核對時說明中心網頁改為要求瀏覽器驗證，因此以同日稍早取得的官方文章資料與費用圖表比對。"
+  ]
+}

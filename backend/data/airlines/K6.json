@@ -1,0 +1,630 @@
+{
+  "iata": "K6",
+  "name": "柬埔寨航空（Air Cambodia）",
+  "nameEn": "Air Cambodia",
+  "country": "KH",
+  "website": "https://www.aircambodia.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.aircambodia.com/en/baggage",
+    "https://www.aircambodia.com/en/ancillary-services",
+    "https://www.aircambodia.com/en/fare-conditions",
+    "https://www.aircambodia.com/en/fare-conditions/domestic-intineraries/economy",
+    "https://www.aircambodia.com/en/fare-conditions/thailand/economy",
+    "https://www.aircambodia.com/en/fare-conditions/japan/economy",
+    "https://www.aircambodia.com/en/fare-conditions/istanbul/business",
+    "https://www.aircambodia.com/en/fare-conditions/abu-dhabi/economy",
+    "https://www.aircambodia.com/en/fare-conditions/china/economy",
+    "https://www.aircambodia.com/en/special-need",
+    "https://www.aircambodia.com/en/terms-conditions",
+    "https://www.aircambodia.com/en/offer/-lots-of-luggage-no-need-to-worry"
+  ],
+  "notes": "柬埔寨國家航空，原名柬埔寨吳哥航空（Cambodia Angkor Air）。託運為計件制，同一艙等內各訂位代碼額度相同，只依航線不同。經濟艙一般為 1 件 23 公斤，往返日本與泰國為 1 件 32 公斤。伊斯坦堡與阿布達比有獨立額度，官網只列商務與經濟艙。票價條款適用 2026 年 7 月 11 日起出票與搭乘的機票。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Other routes | Business | 2 | 32 kg (70lbs) | 158cm (62 LI)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KH"
+      ],
+      "to": [
+        "KH"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.aircambodia.com/en/fare-conditions/domestic-intineraries/business",
+      "quote": "Checked baggage allowance: 2 pieces with a maximum 32kg for each piece."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "except": [
+        "IST",
+        "AUH"
+      ],
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Other routes | Premium Economy | 1 | 32 kg (70lbs) | 158cm (62 LI)"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KH"
+      ],
+      "to": [
+        "KH"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.aircambodia.com/en/fare-conditions/domestic-intineraries/premium-economy",
+      "quote": "Checked baggage allowance: 1 piece with a maximum 32kg for each piece."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Other routes | Economy | 1 | 23 kg (50lbs) | 158cm (62 LI)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KH"
+      ],
+      "to": [
+        "KH"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.aircambodia.com/en/fare-conditions/domestic-intineraries/economy",
+      "quote": "Checked baggage allowance: 1 piece with a maximum 23kg for each piece."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KH",
+        "CN"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Between Cambodia and Japan / Between China and Japan | Business | 2 | 32 kg (70lbs) | 203cm (80 LI)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KH"
+      ],
+      "to": [
+        "TH"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.aircambodia.com/en/fare-conditions/thailand/business",
+      "quote": "Checked baggage allowance: 2 pieces with a maximum 32kg for each piece."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KH",
+        "CN"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Between Cambodia and Japan / Between China and Japan | Premium Economy | 1 | 32 kg (70lbs) | 203cm (80 LI)"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KH"
+      ],
+      "to": [
+        "TH"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.aircambodia.com/en/fare-conditions/thailand/premium-economy",
+      "quote": "Checked baggage allowance: 1 piece with a maximum 32kg for each piece."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KH",
+        "CN"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Between Cambodia and Japan / Between China and Japan | Economy | 1 | 32 kg (70lbs) | 203cm (80 LI)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KH"
+      ],
+      "to": [
+        "TH"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.aircambodia.com/en/fare-conditions/thailand/economy",
+      "quote": "Checked baggage allowance: 1 piece with a maximum 32kg for each piece."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "IST"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "notes": "單件仍不得超過 32 公斤，超過須分成兩件以上。",
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Regarding the 40 Kg maximum checked baggage allowance, a single piece of baggage cannot exceed 32 Kg. Baggage that exceeds 32 Kg must be divided and carried in two or more pieces."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "IST"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Between KTI and IST | Economy | 1 | 23 Kg (50lbs) | 158cm (62 LI)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "AUH"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Between KTI and AUH | Business | 1 | 32 Kg (70lbs) | 203cm (80 LI)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "AUH"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 25,
+      "maxLinearCm": 203,
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Between KTI and AUH | Economy | 1 | 25 Kg (55lbs) | 203cm (80 LI)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "source": "https://www.aircambodia.com/en/fare-conditions/china/business",
+      "quote": "Hand baggage allowance: 1 piece with a maximum is 7kg."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "source": "https://www.aircambodia.com/en/fare-conditions/china/premium-economy",
+      "quote": "Hand baggage allowance: 1 piece with a maximum is 7kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "source": "https://www.aircambodia.com/en/fare-conditions/china/economy",
+      "quote": "Hand baggage allowance: 1 piece with a maximum is 7kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "IST"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 8,
+      "notes": "官網未說明 8 公斤是每件或合計，此處依字面視為每件。",
+      "source": "https://www.aircambodia.com/en/fare-conditions/istanbul/business",
+      "quote": "Hand baggage allowance: 2 pieces with a maximum is 8kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "IST"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 8,
+      "source": "https://www.aircambodia.com/en/fare-conditions/istanbul/economy",
+      "quote": "Hand baggage allowance: 1 piece with a maximum is 8kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與嬰兒車",
+      "text": "嬰兒沒有免費託運額度，但每名嬰兒可免費攜帶 1 台摺疊式嬰兒車。",
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Infants (INF) will not be entitled to this policy -For each Infant may bring a collapsible stroller free of charge"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度",
+      "text": "兒童的免費託運額度與成人相同。",
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Children (CHD) will have the same check-in baggage allowance as adult"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購加購託運行李",
+      "text": "最晚起飛前 4 小時可在官網、票務辦事處或代理商預購整件託運行李，分 15、23、32 公斤三種。23 公斤票種也可付費把單件升級到 32 公斤。",
+      "fee": "23 公斤 1 件：國內 USD 35、越南與泰國 USD 46、中國 USD 80、日本與印度 USD 100、其他 USD 73",
+      "source": "https://www.aircambodia.com/en/ancillary-services",
+      "quote": "Prepaid baggage allows passengers to purchase additional checked baggage at least 4 hours before departure time"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場加購託運行李",
+      "text": "在機場加購整件託運行李比預購貴，價格依航線與重量計算。從中國、日本、印度出發時改收當地貨幣。",
+      "fee": "23 公斤 1 件：國內 USD 69、越南與泰國 USD 65、柬埔寨飛中國 USD 90、飛日本與印度 USD 120、其他 USD 100",
+      "source": "https://www.aircambodia.com/en/ancillary-services",
+      "quote": "Passengers who require additional checked baggage at the airport may purchase extra baggage at the applicable airport rate."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "任何單件行李超過 32 公斤都不能當作託運行李運送。",
+      "kg": 32,
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Any piece/single item heavier than 32kg is not transported as baggage."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "超過標準尺寸的託運行李，在機場按件收超大費。任一邊超過 119 公分須事先申請，並視機型與艙位安排。總和超過 320 公分一律不收。",
+      "fee": "每件：國內線 USD 80、國際線 USD 100",
+      "maxLinearCm": 320,
+      "source": "https://www.aircambodia.com/en/ancillary-services",
+      "quote": "An oversized baggage fee applies to checked baggage exceeding the standard permitted dimensions."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提重量",
+      "text": "手提行李超過 7 公斤時，可付費把手提額度升級為 1 件 10 公斤，預購比機場購買便宜。",
+      "fee": "預購 USD 12、機場 USD 20",
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "All routes operate by K6 | 10Kg/ 1 hand baggage | $12"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "高爾夫球具、滑雪、衝浪板與潛水裝備可託運，最晚起飛前 24 小時預約，費用依一般超額託運行李計算。一組球具最多 14 支球桿，總重 20 公斤內。潛水氣瓶等危險品不收。",
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "The request for transport of SPEQ must be booked in advance at least 24 hours before the flight’s estimated time of departure."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "腳踏車與大型物品",
+      "text": "腳踏車須裝箱，把手轉正、拆下踏板並將輪胎洩氣，費用依一般超額託運行李計算。能否載運仍受機型與起降機場規定限制。",
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "BULK/BIKE transport fare is applied as normal access checked baggage."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "大型樂器與占位行李",
+      "text": "大型樂器等易碎或貴重物品可買座位帶進客艙，最晚起飛前 24 小時申請。上限為 75 公斤、40×50×95 公分，須與旅客同班機、同艙等。",
+      "fee": "該航段同艙等單程成人全額票價的 100%",
+      "kg": 75,
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Articles too large or of weight over 75 kg per seat ... shall not be accepted. The three-dimension size of CBBG should not exceed 40cm x 50cm x 95cm"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具",
+      "text": "行動不便旅客的輪椅、手杖等輔具免費運送，不占免費行李額度。電動輪椅須符合 IATA 規定的條件。",
+      "source": "https://www.aircambodia.com/en/terms-conditions",
+      "quote": "There is no charge for transporting any assistive device, such as a wheelchair or a cane, and such assistive device will not be counted towards your free Baggage allowance."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能手提。100 Wh 以下每人最多 10 個，超過 100 至 160 Wh 最多 2 個，更大的禁止攜帶。須隨身或放在前方椅袋、座位下的包內，不可放頭頂置物櫃，機上禁止使用或充電。",
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Use or charging of spare batteries/power banks is strictly prohibited throughout the flight."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子菸與智慧行李箱",
+      "text": "電子菸只能手提，機上不得使用或充電。智慧行李箱託運前須拆下電池帶進客艙；電池不可拆且超過 2.7 Wh 的行李箱不收。",
+      "source": "https://www.aircambodia.com/en/baggage",
+      "quote": "Batteries with more than 0.3g metallic lithium or a capacity of over 2.7 Wh: Are not accepted for transport"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "柬埔寨旅客限時優惠",
+      "text": "官網公告柬埔寨旅客到 2026 年 12 月 31 日止，可免費託運 2 件、每件不超過 23 公斤，適用該公司所有航班。條件可能隨時調整，訂票前請向航空公司確認。",
+      "pieces": 2,
+      "kg": 23,
+      "source": "https://www.aircambodia.com/en/offer/-lots-of-luggage-no-need-to-worry",
+      "quote": "ផ្តល់ជូនវ៉ាលីឥតគិតថ្លៃ ចំនួន០២ (ទម្ងន់វ៉ាលីនីមួយៗមិនលើសពី ២៣ គីឡូក្រាម)"
+    }
+  ],
+  "gaps": [
+    "泰國航線矛盾：行李頁只寫曼谷為經濟艙 32 公斤，票價條款頁把其他泰國航線也列為 32 公斤，採票價條款。",
+    "行李頁與票價條款頁都沒有手提行李的尺寸上限，也沒有寫能否另帶個人物品。",
+    "伊斯坦堡線手提 8 公斤沒有說明是每件或合計。",
+    "行李頁的大型物品門檻寫總和 203 公分，託運標準多為 158 公分，超大費從哪個尺寸開始收沒有明說。",
+    "英文行李頁已沒有寵物運送規定，只有其他語言頁殘留舊文，未收錄。"
+  ]
+}

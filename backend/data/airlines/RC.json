@@ -1,0 +1,186 @@
+{
+ "iata": "RC",
+ "name": "大西洋航空",
+ "nameEn": "Atlantic Airways",
+ "country": "FO",
+ "website": "https://www.atlanticairways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.atlanticairways.com/travel-information/before-your-flight/booking-information/fares/",
+  "https://www.atlanticairways.com/travel-information/in-flight-service/atlantic-review/new-fare-types-light-standard-and-flex-1/",
+  "https://www.atlanticairways.com/travel-information/before-your-flight/luggage/luggage-allowance/",
+  "https://www.atlanticairways.com/travel-information/before-your-flight/luggage/hand-luggage/",
+  "https://atlanticairways.com/da/helikopter/priser-betingelser",
+  "https://www.atlanticairways.com/en-us/travel-info/optional-services-and-fees"
+ ],
+ "notes": "法羅群島的航空公司。官網對自動讀取顯示封鎖頁，本檔依搜尋引擎對官網頁面的摘要與引文整理，未直接開啟原頁。Light、Standard、Flex 適用 2026-09-03 後購買、2026-11-01 起出發的機票；較早購買的 LOW、FLEX 舊票依原條件，分別為 1 件與 2 件 23 公斤。國內線為直升機。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.atlanticairways.com/travel-information/before-your-flight/booking-information/fares/",
+   "quote": "Underseat bag 1 x (40x30x25cm) · Cabin baggage 1 x 8 kg (55x40x25cm)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.atlanticairways.com/travel-information/before-your-flight/booking-information/fares/",
+   "quote": "Checked baggage 1 piece of 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.atlanticairways.com/travel-information/before-your-flight/booking-information/fares/",
+   "notes": "依搜尋引擎對官網票價表的摘要，未取得原文引文；官網舊 FLEX 票種的說明同為 2 件 23 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "FO"
+   ],
+   "to": [
+    "FO"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://atlanticairways.com/da/helikopter/priser-betingelser",
+   "notes": "依搜尋引擎對官網頁面的摘要，未取得原文引文。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    25
+   ],
+   "source": "https://www.atlanticairways.com/travel-information/before-your-flight/booking-information/fares/",
+   "quote": "Underseat bag 1 x (40x30x25cm) · Cabin baggage 1 x 8 kg (55x40x25cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "各票種都可加購 23 公斤以內的託運行李，Light 訂票後也能再加。起飛 3 小時前於線上購買較便宜。官網說明頁的機場價為 DKK 349，與票價頁差 1 克朗；美國版費用頁另以美元標價。",
+   "scope": "international",
+   "fee": "線上每件 DKK 249（US$58），機場每件 DKK 350（US$73）",
+   "source": "https://www.atlanticairways.com/travel-information/before-your-flight/booking-information/fares/",
+   "quote": "Extra luggage, 1 piece up to 23 kg: booked online up to three hours before departure 249 DKK/piece; at the airport at check-in 350 DKK/piece."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件 23.1 至 32 公斤須付超重費，單件最重 32 公斤。",
+   "scope": "international",
+   "kg": 32,
+   "fee": "每件加收 DKK 250",
+   "source": "https://www.atlanticairways.com/travel-information/before-your-flight/booking-information/fares/",
+   "quote": "One item of luggage may weigh a maximum of 32 kg. … Heavy luggage from 23.1–32 kg: +250 DKK."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "FO"
+   ],
+   "to": [
+    "FO"
+   ],
+   "title": "直升機國內線",
+   "text": "法羅群島境內的直升機航班每人行李額度為 20 公斤，不適用定翼機的 Light、Standard、Flex 額度。",
+   "kg": 20,
+   "scope": "domestic",
+   "source": "https://atlanticairways.com/da/helikopter/priser-betingelser"
+  }
+ ],
+ "gaps": [
+  "官網回應封鎖頁，複核時再次開啟仍為 403，未能直接核對原文；引文來自搜尋摘要，所屬頁面可能有出入。Flex 額度、直升機額度與美元價格只有摘要，沒有原文引文。",
+  "搜尋額度用盡，嬰兒、超大尺寸、運動器材、樂器、行動電源、寵物與會員加額都未查到。",
+  "官網部分頁面仍列舊票種 LOW、FLEX、FLEX+，與 2026-11-01 起的新票種並存。",
+  "直升機的 20 公斤是否含手提、手提尺寸限制均未確認。",
+  "託運行李每件尺寸上限未查到。"
+ ]
+}

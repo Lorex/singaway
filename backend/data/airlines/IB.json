@@ -1,0 +1,424 @@
+{
+ "iata": "IB",
+ "name": "西班牙國家航空",
+ "nameEn": "Iberia",
+ "country": "ES",
+ "website": "https://www.iberia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.iberia.com/us/fare-classes/economy/",
+  "https://www.iberia.com/us/fare-classes/premium-economy/",
+  "https://www.iberia.com/us/fare-classes/business/",
+  "https://www.airnostrum.es/es/iberiaregional/informacionpractica/",
+  "https://www.airnostrum.es/es/iberiaregional/serviciosanadidos/",
+  "https://upgradedpoints.com/travel/airlines/iberia-baggage-fees/"
+ ],
+ "notes": "Iberia 官網擋下自動讀取，託運件數取自搜尋引擎對官網票種頁的摘要，並以第三方資料（Upgraded Points，2026-06 更新）對照。豪經與商務艙最低票種兩者不一致，採官網摘要的 1 件，因此顯示 1 至 2 件。單件尺寸重量、經濟艙手提與行動電源引用 Iberia Regional Air Nostrum 官網。伏林等他社營運航班不適用。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Optimal",
+    "Comfort",
+    "Optional Flex",
+    "Flexible"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Optimal",
+    "Executive",
+    "Comfort",
+    "Flexible"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Optimal",
+    "Executive",
+    "Comfort",
+    "Flexible"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "notes": "件數取自搜尋引擎對官網票種頁的摘要，頁面無法開啟，日期不明。第三方資料（2026-06 更新）相符。",
+   "source": "https://www.iberia.com/us/fare-classes/economy/",
+   "quote": "Checked baggage Purchase 1 piece 1 piece 1 piece 1 piece"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Optimal",
+    "Comfort",
+    "Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "件數取自搜尋引擎對官網票種頁的摘要，頁面無法開啟，日期不明。第三方資料（2026-06 更新）相符。每件 23 公斤、三邊合計 158 公分取自 Air Nostrum 官網與第三方資料。",
+   "source": "https://www.iberia.com/us/fare-classes/economy/",
+   "quote": "Checked baggage Purchase 1 piece 1 piece 1 piece 1 piece"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Optional Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "第三方資料（2026-06 更新），票種名稱照原文。",
+   "source": "https://upgradedpoints.com/travel/airlines/iberia-baggage-fees/",
+   "quote": "Economy Optional/Comfort/Optional Flex/Flexible | 1 checked bag | 1 checked bag"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Optimal",
+    "Executive"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "件數取自搜尋引擎對官網票種頁的摘要，頁面無法開啟，日期不明。第三方資料寫所有票種都是 2 件，部分國家可能含第 2 件。每件 23 公斤、三邊合計 158 公分取自 Air Nostrum 官網與第三方資料。",
+   "source": "https://www.iberia.com/us/fare-classes/premium-economy/",
+   "quote": "Optimal: 1 pieza de equipaje facturado; Executive: 1 pieza; Comfort: 2 piezas; Flexible: 2 piezas（搜尋摘要）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Comfort",
+    "Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "件數取自搜尋引擎對官網票種頁的摘要，頁面無法開啟，日期不明。每件 23 公斤、三邊合計 158 公分取自 Air Nostrum 官網與第三方資料。",
+   "source": "https://www.iberia.com/us/fare-classes/premium-economy/",
+   "quote": "Optimal: 1 pieza de equipaje facturado; Executive: 1 pieza; Comfort: 2 piezas; Flexible: 2 piezas（搜尋摘要）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Optimal",
+    "Executive"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "件數取自搜尋引擎對官網票種頁的摘要，頁面無法開啟，日期不明。第三方資料寫長程 Optimal 為 2 件、短中程 1 件。每件 23 公斤、三邊合計 158 公分取自 Air Nostrum 官網與第三方資料。",
+   "source": "https://www.iberia.com/us/fare-classes/business/",
+   "quote": "Optimal y Executive incluyen 1 pieza; Comfort y Flexible incluyen 2 piezas（搜尋摘要）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Comfort",
+    "Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "件數取自搜尋引擎對官網票種頁的摘要，頁面無法開啟，日期不明。第三方資料相符。每件 23 公斤、三邊合計 158 公分取自 Air Nostrum 官網與第三方資料。",
+   "source": "https://www.iberia.com/us/fare-classes/business/",
+   "quote": "Optimal y Executive incluyen 1 pieza; Comfort y Flexible incluyen 2 piezas（搜尋摘要）"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "個人物品尺寸為第三方資料。",
+   "source": "https://www.airnostrum.es/es/iberiaregional/informacionpractica/",
+   "quote": "MEDIDAS: 56 cm X 40 cm X 25 cm PESO: 10 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第三方資料；豪華經濟艙以經濟艙的 10 公斤計。",
+   "source": "https://upgradedpoints.com/travel/airlines/iberia-baggage-fees/",
+   "quote": "Personal: 15.7 x 11.8 x 5.9 inches (40 x 30 x 15 cm). ... Maximum weight: 22 pounds (10 kg) for economy and 30 pounds (14 kg) for business"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 14,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第三方資料；商務艙部分航程可帶 2 件，此處列至少 1 件。",
+   "source": "https://upgradedpoints.com/travel/airlines/iberia-baggage-fees/",
+   "quote": "Maximum weight: 22 pounds (10 kg) for economy and 30 pounds (14 kg) for business"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超重（區域航線官方說明）",
+   "text": "Iberia Regional Air Nostrum 航班的託運行李每件標準 23 公斤，超過 23 至 32 公斤可付超重費託運，超過 32 公斤不收。",
+   "kg": 32,
+   "fee": "每件 60 EUR／60 USD 起",
+   "source": "https://www.airnostrum.es/es/iberiaregional/informacionpractica/",
+   "quote": "Se acepta el sobrepeso entre más de 23 kg y 32 kg aplicando una tarifa desde 60€ / 60 USD por pieza."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費參考",
+   "text": "第三方整理：經濟艙與豪華經濟艙單件超過 23 公斤要付超重費。往返美國、加拿大、墨西哥每件約 75 歐元，往返拉丁美洲、亞洲、南非每件約 100 歐元或每公斤 15 歐元，歐洲、北非與中東航線按公斤計費；商務艙免收。",
+   "fee": "美加墨 75 EUR／100 USD；拉美、亞洲、南非 100 EUR／110 USD；歐洲、北非、中東每公斤 12–15 EUR",
+   "source": "https://upgradedpoints.com/travel/airlines/iberia-baggage-fees/",
+   "quote": "From/to U.S., Mexico, and Canada | Economy/Premium Economy: €75/$100/£65 | Business: FREE"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購與超件費",
+   "text": "費用依航線、日期與購買時間而定，線上先買比機場便宜。第三方查得美國往返馬德里：Basic 第 1 件線上 65 美元、機場 70 美元；已含 1 件的經濟艙票種加第 2 件 80 至 90 美元，再多每件 150 至 180 美元；豪經與商務艙每件 150 至 180 美元。",
+   "fee": "美國航線 65–180 USD／件（第三方查價）",
+   "source": "https://upgradedpoints.com/travel/airlines/iberia-baggage-fees/",
+   "quote": "Boston – Madrid | Economy | Basic – first bag | $65 | $70"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "每件託運行李三邊合計上限 158 公分，把手、口袋與輪子都算在內。",
+   "maxLinearCm": 158,
+   "source": "https://www.airnostrum.es/es/iberiaregional/informacionpractica/",
+   "quote": "MEDIDAS: 158 cm máximo (alto + ancho + largo)"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與兒童",
+   "text": "第三方整理：購買兒童或嬰兒優惠票的旅客，託運額度與成人相同，另可免費託運一台折疊嬰兒車或一張安全座椅。嬰兒車可在櫃檯或登機門交運。",
+   "source": "https://upgradedpoints.com/travel/airlines/iberia-baggage-fees/",
+   "quote": "will have the same allowance as an adult and the airline will also check a foldable stroller or a car seat free of charge"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "Iberia Regional Air Nostrum 航班每人最多帶 2 個行動電源，須隨身攜帶，機上不能使用。受損的電池不能充電。",
+   "source": "https://www.airnostrum.es/es/iberiaregional/informacionpractica/",
+   "quote": "El número de power Banks por pasajero se limita a 2."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電子菸與電子用品",
+   "text": "電子菸只能放在隨身行李，機上不能使用。放進託運行李的電子用品必須關機，AirTag 一類的追蹤器除外。",
+   "source": "https://www.airnostrum.es/es/iberiaregional/informacionpractica/",
+   "quote": "Cigarrillos electrónicos (solo pueden transportarse en el equipaje de mano)"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "旅客必須使用的電動輪椅視為個人用品，不收超額行李費，但只能放貨艙。電池須斷開、端子絕緣並固定，建議事先聯絡航空公司。",
+   "source": "https://www.airnostrum.es/es/iberiaregional/serviciosanadidos/",
+   "quote": "no estarán sujetas a cargos de exceso de equipaje, siempre que sea indispensable la utilización de la misma"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "區域小型機的手提行李",
+   "text": "由 Iberia Regional Air Nostrum 的 CRJ 與 ATR 執飛時，手提行李可在登機門免費交給地勤放進貨艙，抵達後在機邊領回。",
+   "source": "https://www.airnostrum.es/es/iberiaregional/informacionpractica/",
+   "quote": "Solo tienes que entregar tu equipaje de mano en la puerta del avión antes de embarcar y podrás recogerlo a pie de pista tras el aterrizaje."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "第三方整理：Iberia 會員銀級以上或寰宇一家藍寶石、翡翠級會員，可依等級多託運 1 件，高級別會員搭商務艙可多 2 件。金、銀級的加件只適用於原額度 0 至 1 件的票。",
+   "source": "https://upgradedpoints.com/travel/airlines/iberia-baggage-fees/",
+   "quote": "Economy | 1 additional piece. Overweight free¹ | 1 additional piece. Overweight free² | 1 additional piece. Overweight free²"
+  }
+ ],
+ "gaps": [
+  "iberia.com、agencias.iberia.com、iberiaexpress.com、grupo.iberia.com 都回傳封鎖頁（403），未繞過；件數只核對到搜尋引擎對官網頁面的摘要，摘要註明部分頁面年代較舊，系統採用前應人工核對。",
+  "豪經與商務艙互相矛盾：官網美國站摘要為 Optimal、Executive 1 件，Comfort、Flexible 2 件；第三方寫豪經全部 2 件、商務艙長程全部 2 件。採官網摘要，最低額度可能低估。",
+  "官網豪經頁摘要提到部分國家可免費託運第 2 件；團體票公告也把往返美國、墨西哥、波多黎各、加拿大、日本及哥倫比亞出發列為例外。散客的適用國家未能確認，未寫成航線規則。",
+  "官網巴西站商務艙 Flexible 在同一頁分別寫 3 件與 2 件，採 2 件。",
+  "原整理的豪經與商務艙票種 Promotional、Promotional Flex 只見於第三方，官網摘要沒有，已刪除；經濟艙的 Optional Flex 也只見於第三方，額度與同艙其他含託運票種相同，暫時保留。",
+  "商務艙手提件數：第三方寫集團航班、商務艙與長程旅客可帶 2 件，但也寫從美國出發只能帶 1 件；依航程的件數未確認，先列 1 件。",
+  "第三方稱 Air Nostrum 手提限 8 公斤、45×35×20 公分，與 Air Nostrum 官網的 10 公斤、56×40×25 公分不同，採官網。",
+  "運動器材、樂器、寵物、學生與海員規則只公布在 iberia.com，未能讀取，故未列。",
+  "國內線沒有單獨的官方表格，沿用同一組票種額度。"
+ ]
+}

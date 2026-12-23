@@ -1,0 +1,408 @@
+{
+  "iata": "ON",
+  "name": "諾魯航空",
+  "nameEn": "Nauru Airlines",
+  "country": "NR",
+  "website": "https://www.nauruair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.nauruair.com/travel-info/baggage",
+    "https://www.nauruair.com/travel-info/excess-baggage",
+    "https://www.nauruair.com/library/images/Excess%20Baggage/nauruairlinesexcessbaggagerates-effective25-aug-2025.jpg",
+    "https://www.nauruair.com/travel-info/dangerous-goods",
+    "https://www.nauruair.com/library/files/bannedpowerbanksonnauruairlines-posterr_2.pdf",
+    "https://www.nauruair.com/travel-info/conditions-of-carriage",
+    "https://www.nauruair.com/travel-info/before-you-fly/special-requests/travelling-with-children",
+    "https://www.nauruair.com/travel-info/before-you-fly/special-requests/mobility-assistance",
+    "https://airkiribati.com.ki/deals-christmas-new-year-special/"
+  ],
+  "notes": "適用諾魯航空國際線的一般成人。託運採計重制，依票種為 23、30 或 45 公斤，單件上限 32 公斤、三邊合計 158 公分，全部行李尺寸合計不超過 270 公分。官網票種表沒有標示艙等，Premium Business 列為商務艙，其餘列為經濟艙。手提限重是全部手提行李的合計，手提包、外套、小型相機等能否另外帶上機由航空公司決定。塔拉瓦—聖誕島是吉里巴斯國內線，與吉里巴斯航空合作營運，只查到節慶促銷票（2026 年 12 月 31 日止售，適用至 2027 年 2 月 4 日的航班）的額度。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Full flexible",
+        "Flexi Saver",
+        "Pacific Saver",
+        "Sale/other"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Premium Business"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "business",
+      "families": [
+        "Premium Business"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 45,
+      "maxLinearCm": 158,
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "Premium Business 45kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Full flexible"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 45,
+      "maxLinearCm": 158,
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "Full flexible 45kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi Saver"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "Flexi Saver 30kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Pacific Saver"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "Pacific Saver 23kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Sale/other"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "Sale/other 23kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Festive 55 Special"
+      ],
+      "from": [
+        "TRW"
+      ],
+      "to": [
+        "CXI"
+      ],
+      "totalKg": 23,
+      "scope": "domestic",
+      "source": "https://airkiribati.com.ki/deals-christmas-new-year-special/",
+      "quote": "Your festive fare includes: Economy Class travel; One cabin bag up to 7 kg; 23 kg checked baggage allowance"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 10,
+      "maxCm": [
+        48,
+        34,
+        23
+      ],
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "Business 10kg 48(l) x 34(h) x 23(d) cm"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 7,
+      "maxCm": [
+        48,
+        34,
+        23
+      ],
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "Economy 7kg 48(l) x 34(h) x 23(d) cm"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Festive 55 Special"
+      ],
+      "from": [
+        "TRW"
+      ],
+      "to": [
+        "CXI"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 7,
+      "source": "https://airkiribati.com.ki/deals-christmas-new-year-special/",
+      "quote": "One cabin bag up to 7 kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒額度",
+      "text": "帶未滿 2 歲嬰兒的成人可多帶 10 公斤行李，並可免費託運嬰兒車、嬰兒床或汽車安全座椅其中 1 件。這些用品若要用到登機口，須在起飛前 45 分鐘送達登機口。機上沒有嬰兒掛床。",
+      "kg": 10,
+      "source": "https://www.nauruair.com/travel-info/before-you-fly/special-requests/travelling-with-children",
+      "quote": "accompanying adults may carry 10kg of baggage and check-in one (1) of the following for free: stroller or bassinet or car seat"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度",
+      "text": "2 至 11 歲兒童的行李額度與成人相同。",
+      "source": "https://www.nauruair.com/travel-info/before-you-fly/special-requests/travelling-with-children",
+      "quote": "The baggage allowance for children is the same as for adult passengers."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "每件託運行李不可超過 32 公斤。",
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "The maximum weight per piece of Baggage must not exceed 32 kilograms"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸上限",
+      "text": "每件三邊合計不可超過 158 公分，全部託運行李的尺寸合計不可超過 270 公分；超過 270 公分須以貨運運送。",
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "Total dimensions of Baggage must not exceed 270cm with no one piece exceeding 158cm."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "超出免費額度的行李在機場按公斤計費，費率依航線與出發地而定。只有在有空間時才收，也可能改由下一班有空位的航班運送。",
+      "fee": "每公斤 AUD 16–61；例：布里斯本—諾魯 AUD 18、諾魯—楠迪 AUD 20",
+      "source": "https://www.nauruair.com/library/images/Excess%20Baggage/nauruairlinesexcessbaggagerates-effective25-aug-2025.jpg",
+      "quote": "PER KILO Excess Baggage Airport Rate: BRISBANE-NAURU 18.00 AUD; EFFECTIVE 25-AUG-2025"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購加重",
+      "text": "可在訂票時或到 My Booking 預購 5、10、15、20 或 25 公斤，價格比機場便宜；行李頁寫明最晚在起飛前 24 小時購買，視空間而定，購買後不退費。前往聖誕島的航線不提供預購。",
+      "fee": "每 5 公斤 AUD 60–230；例：布里斯本—諾魯 AUD 70",
+      "source": "https://www.nauruair.com/travel-info/excess-baggage",
+      "quote": "Purchase additional baggage in increments of 5kg, 10kg, 15kg, 20kg, or 25kg"
+    },
+    {
+      "category": "route",
+      "from": [
+        "TRW"
+      ],
+      "to": [
+        "CXI"
+      ],
+      "scope": "domestic",
+      "title": "塔拉瓦—聖誕島超重費",
+      "text": "塔拉瓦與聖誕島之間的班次在費率表標為吉里巴斯航空航班，不能預購加重，超重行李只能在機場按公斤付費。",
+      "fee": "每公斤 AUD 30",
+      "source": "https://www.nauruair.com/library/images/Excess%20Baggage/nauruairlinesexcessbaggagerates-effective25-aug-2025.jpg",
+      "quote": "TARAWA-KIRITIMATI CHRISTMAS: AIR KIRIBATI FLIGHT 30.00 AUD"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材沒有額外免費額度，全部計入託運行李；要託運前請先聯絡訂位部門。官網把運動器材列為易碎品，未經書面同意，航空公司不負遺失或損壞責任。",
+      "source": "https://www.nauruair.com/travel-info/conditions-of-carriage",
+      "quote": "There is no free sporting equipment baggage allowance and all sporting equipment is added to your baggage allowances."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器屬易碎品，未經書面同意不接受託運，航空公司也不負損壞責任。較大的樂器若要帶進客艙，須事先安排，並可能另外收費。",
+      "source": "https://www.nauruair.com/travel-info/conditions-of-carriage",
+      "quote": "Nauru Airlines may accept larger items (such as musical instruments) which would normally not be suitable as Carry-on Baggage if you make prior arrangements with us."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具",
+      "text": "每位旅客可另外免費託運 2 件自用輔具，每件不超過 32 公斤（可直立推行的除外）。波音 737-300 的輔具尺寸上限為寬 100、高 84、長 125 公分。電動輪椅請事先告知電池種類。",
+      "pieces": 2,
+      "kg": 32,
+      "source": "https://www.nauruair.com/travel-info/before-you-fly/special-requests/mobility-assistance",
+      "quote": "two (2) pieces of Mobility Equipment per person will be carried free of charge as checked baggage in addition to your other checked baggage."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源、電子菸與備用電池只能放手提行李。行動電源與電子菸在機上不可使用或充電，須隨身、放在前方座位下的手提行李或座椅口袋。100 至 160 瓦時的備用鋰電池最多 2 顆。",
+      "source": "https://www.nauruair.com/travel-info/dangerous-goods",
+      "quote": "Power banks and electronic cigarettes must not be used or charged on board the aircraft at any time."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "禁止攜帶的行動電源",
+      "text": "遭安全召回的行動電源與電子產品，除非已依原廠指示維修或更換，否則不可手提或託運。禁帶清單包括 Anker A1257、A1647、A1681、A1689、Baseus BS-30KP365、ESR 無線行動電源、Zap Pad 5000mAh、SnapWireless PowerPack Slim（第一代）與 Belkin 自動追蹤充電座。",
+      "source": "https://www.nauruair.com/library/files/bannedpowerbanksonnauruairlines-posterr_2.pdf",
+      "quote": "Due to safety recalls and fire-risk hazards, the following power banks are NOT permitted for air travel"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "禁止攜帶的電子產品",
+      "text": "Samsung Galaxy Note 7 與平衡車等自平衡載具不可託運，也不可手提。所有 MacBook 只能放手提行李，且必須關機。",
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "ALL Apple MacBooks must be placed in carry-on baggage only and must be turned off."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子菸入境限制",
+      "text": "電子菸在諾魯、吉里巴斯、馬紹爾群島、波納佩（密克羅尼西亞）與帛琉不得攜入，出發前請先查明當地法規。",
+      "source": "https://www.nauruair.com/travel-info/dangerous-goods",
+      "quote": "These items are not permitted in Nauru, Kiribati, the Marshall Islands (RMI), Pohnpei (FSM) or Palau."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "合併計算行李",
+      "text": "只有同一訂位代號的家人可以合併計算行李額度。",
+      "source": "https://www.nauruair.com/travel-info/baggage",
+      "quote": "Pooling of baggage is only permitted where passengers are part of a family group and have been booked on the same booking reference number (PNR)."
+    }
+  ],
+  "gaps": [
+    "票種表沒有標示艙等，Full flexible 列為經濟艙是依名稱判斷；若它也用於商務艙，額度同樣是 45 公斤。",
+    "塔拉瓦—聖誕島（吉里巴斯國內線）只查到促銷票額度，一般票種的額度查不到。",
+    "預購加重的截止時間不一致：網頁寫起飛前 24 小時，費率表圖片寫 4 小時，這裡採網頁說法。",
+    "官網沒有寫手提行李的件數上限。",
+    "官網只說帶嬰兒的成人可帶 10 公斤行李，沒有說明屬於手提或託運。"
+  ]
+}

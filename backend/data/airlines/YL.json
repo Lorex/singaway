@@ -1,0 +1,322 @@
+{
+  "iata": "YL",
+  "name": "利比亞之翼航空",
+  "nameEn": "Libyan Wings",
+  "country": "LY",
+  "website": "https://libyanwings.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://libyanwings.ly/",
+    "https://libyanwings.ly/travel-information/",
+    "https://libyanwings.ly/baggage/",
+    "https://libyanwings.aero/",
+    "https://libyanwings.aero/?page_id=13",
+    "https://libyanwings.ly/faqs/",
+    "https://en.wikipedia.org/wiki/Libyan_Wings"
+  ],
+  "notes": "libyanwings.ly 與較新的 libyanwings.aero 都是官網。商務艙 40 公斤、經濟艙 Economy Class（Y）30 公斤，採官方訂位系統對 2027 年 1、2 月米提加往返伊斯坦堡、突尼斯航班顯示的額度，與旅遊資訊頁一致。Economy B、Economy S 的額度只見於行李頁；Economy Flexible（W）沒有個別標示，採旅遊資訊頁的經濟艙通則 30 公斤。經濟艙最便宜的票種可能只有 20 公斤，請以機票所載為準。",
+  "familySets": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Class",
+        "Economy B",
+        "Economy S",
+        "Economy Flexible"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "source": "https://libyanwings.ly/",
+      "quote": "訂位系統 MJI-IST YL0102：Business Class, 40kg Checked baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Class",
+        "Economy Y"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "source": "https://libyanwings.ly/",
+      "quote": "訂位系統 MJI-IST YL0102：Economy Class Y, 30kg checked baggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy B"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "source": "https://libyanwings.aero/?page_id=13",
+      "quote": "Economy B class 30 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy S"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "source": "https://libyanwings.aero/?page_id=13",
+      "quote": "Economy S class 20 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Flexible"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "Following are the allowances for free baggage as per the cabin class: Business Class: 40 Kgs. Economy Class: 30 Kgs.",
+      "notes": "訂位系統沒有標示此票種額度，採旅遊資訊頁的經濟艙通則。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "does not exceed the dimensions of 55cm * 40cm * 20 cm and a total weight of 7 kgs"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "does not exceed the dimensions of 55cm * 40cm * 20 cm and a total weight of 7 kgs"
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運上限 30 公斤",
+      "text": "每件託運行李最重 30 公斤。額度較高的商務艙旅客也要分裝成兩件以上。",
+      "kg": 30,
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "The maximum weight permissible for a single piece of baggage is 30 kg."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費按公斤計算",
+      "text": "超過免費額度時，各艙等都按每位旅客超出的公斤數收費。官網沒有公布費率。",
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "The excess baggage will be charged per additional kilo per passenger, across all cabin classes."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李與嬰兒車",
+      "text": "嬰兒沒有手提行李額度。提籃式嬰兒床或可完全折疊的嬰兒車可以託運，嬰兒在機上要用的食物、奶瓶與提籃可帶上飛機。",
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "This, however, is not applicable in case of infants ... collapsible pushchairs/stroller, you can carry them as checked-in baggage."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童手提額度與成人相同",
+      "text": "同行兒童的手提行李額度與成人相同，嬰兒除外。",
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "If you are traveling with children, they are entitled to the same cabin baggage allowance as adults."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "個人輪椅免費載運",
+      "text": "個人輪椅免費載運，但機場或地勤公司可能另外收費。可收手動或折疊輪椅，以及使用防漏電池的電動輪椅；濕電池輪椅只能託運。電動輪椅須事先核准，請在訂位時或至少 48 小時前提出。",
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "We will also carry your personal wheelchairs on board without any extra charges."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提尺寸不符須改託運",
+      "text": "手提行李超過 55×40×20 公分就不能帶進客艙，會改放貨艙。",
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "An odd sized cabin baggage not conforming to the specified dimension will not be allowed in the cabin."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "球棒、球桿等不可手提",
+      "text": "棒球棒、板球棒、高爾夫球桿、曲棍球棍、撞球桿、滑雪杖、弓箭與魚槍等運動器材不可帶進客艙。",
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "Baseball Bats, Bows and Arrows, Cricket Bats, Golf Clubs, Hockey Sticks, Lacrosse Sticks, Pool Cues, Ski Poles, Spear Guns."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝彈藥須申報",
+      "text": "符合資格的旅客最多可託運 1 把有執照的槍枝與 50 發子彈，須在報到櫃檯申報、填表並支付處理費。請事先聯絡航空公司。",
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "can carry one licensed revolver, pistol or shotgun and fifty cartridges in registered baggage after declaring them at check-in counter"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "導盲犬可進客艙",
+      "text": "各艙等都接受導盲犬，請在訂位時告知。導盲犬須受過訓練、配戴牽繩、不占座位，腳下要鋪吸水墊，必要時戴口套。",
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "We accept seeing-eye dogs in every cabin class on our aircraft."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物只能放貨艙",
+      "text": "寵物只能放貨艙載運，服務犬除外。貓狗須滿 8 週且未懷孕。部分品種不收，請事先聯絡航空公司確認。",
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "Pets will be only carried in the cargo hold ... Your cat/dog must be at least 8 weeks of age"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提液體每瓶 100 毫升以內",
+      "text": "手提的液體、凝膠與噴霧每瓶不可超過 100 毫升，須裝進一個 1 公升的透明夾鏈袋。藥品、附處方的吸入劑與嬰兒食品除外。",
+      "source": "https://libyanwings.ly/travel-information/",
+      "quote": "liquids, gels, or aerosols exceeding 100ml ... one clear transparent re-sealable, one litre size plastic bag"
+    }
+  ],
+  "gaps": [
+    "官網互相矛盾：兩站的行李頁寫商務艙 45 公斤、經濟艙 Y 40 公斤；旅遊資訊頁寫商務 40、經濟 30 公斤，訂位系統實際也是 40 與 30。新站行李頁註明應以訂位流程為準，所以採訂位系統。",
+    "Economy Flexible（W）在訂位系統沒有標示額度，30 公斤來自旅遊資訊頁的經濟艙通則。它在部分航班與 Economy S 同價，實際額度可能較低。",
+    "經濟艙 B、S 的額度只有行李頁一個來源，而該頁的 Y 與商務額度已和訂位系統不符，可能也過時。",
+    "旅遊資訊頁要求散裝電池放託運，與國際通行的鋰電池規定相反，也沒提到行動電源，因此未收錄。",
+    "查不到超重費率、樂器與付費運動器材規則。常見問題頁部分內容是未改的範本文字，未採用。",
+    "安曼、班加西、塞卜哈、圖卜魯格航線在查詢日期查不到票價，額度未逐線核對。"
+  ]
+}

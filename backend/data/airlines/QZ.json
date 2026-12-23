@@ -1,0 +1,462 @@
+{
+ "iata": "QZ",
+ "name": "印尼亞洲航空",
+ "nameEn": "Indonesia AirAsia",
+ "country": "ID",
+ "website": "https://www.airasia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+  "https://support.airasia.com/s/article/Value-Pack-Bundle-of-Add-Ons?language=en_GB",
+  "https://support.airasia.com/s/article/AirAsia-Flights-Value-Pack-Lite?language=en_GB",
+  "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+  "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+  "https://www.airasia.com/aa/about-us/en/gb/fares.html",
+  "https://www.airasia.com/aa/pdf/about-us/fee-charges-qz.pdf",
+  "https://support.airasia.com/s/article/Xtra-Carry-On-Cabin-Baggage-Upgrade?language=en_GB",
+  "https://support.airasia.com/s/article/Checked-Baggage-Allowance-50kg-60kg?language=en_GB",
+  "https://support.airasia.com/s/article/Traveling-with-an-infant-or-a-child-on-a-flight?language=en_GB",
+  "https://support.airasia.com/s/article/Can-I-bring-musical-instruments-on-board-en?language=en_GB",
+  "https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB",
+  "https://support.airasia.com/s/article/Travelling-with-fresh-frozen-oversized-or-fragile-goods?language=en_GB"
+ ],
+ "notes": "適用印尼亞洲航空（QZ）執飛的航班。全機為經濟艙，託運採總重計算，件數不限。印尼國內線即使只買 Low Fare 也含 15 公斤；國際線的 Low Fare 不含託運。手提與個人物品合計 7 公斤。費用取自 QZ 費用表，為單程直飛的最高價，實際價格依航線與旅行日期而定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Low Fare",
+    "Value Pack Lite",
+    "Value Pack",
+    "Premium Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Low Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "You will receive complimentary checked baggage allowance if: Your flight booking is a Value Pack, Premium Flex, or Premium Flatbed* booking; OR ... travelling Indonesia Domestic Flight (QZ)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Low Fare"
+   ],
+   "from": [
+    "ID"
+   ],
+   "to": [
+    "ID"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Indonesia Domestic Flight (QZ) 15kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/AirAsia-Flights-Value-Pack-Lite?language=en_GB",
+   "quote": "20kg - applicable to all international flights and QZ domestic flight only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Value Pack & Premium Flex 20kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Value Pack & Premium Flex 20kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack Lite"
+   ],
+   "from": [
+    "ID"
+   ],
+   "to": [
+    "ID"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/AirAsia-Flights-Value-Pack-Lite?language=en_GB",
+   "quote": "20kg - applicable to all international flights and QZ domestic flight only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value Pack"
+   ],
+   "from": [
+    "ID"
+   ],
+   "to": [
+    "ID"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Value Pack & Premium Flex 20kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium Flex"
+   ],
+   "from": [
+    "ID"
+   ],
+   "to": [
+    "ID"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    119,
+    81,
+    119
+   ],
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Value Pack & Premium Flex 20kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "source": "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+   "quote": "a maximum of two (2) pieces of cabin baggage on board an AirAsia flight, with a combined total weight of no more than 7kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒額度與嬰兒車",
+   "text": "未滿 2 歲的嬰兒沒有託運與手提額度。嬰兒車供同行嬰幼兒使用時可免費託運，並可推到登機門。口袋型或可折疊的嬰兒車符合手提尺寸與重量時可帶上機。",
+   "source": "https://support.airasia.com/s/article/Traveling-with-an-infant-or-a-child-on-a-flight?language=en_GB",
+   "quote": "There are no baggage allowances for infants but baby strollers/buggies/prams can be carried free of charge as checked baggage"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童手提額度",
+   "text": "滿 2 歲的兒童與成人相同，可帶 1 件手提加 1 件個人物品，合計 7 公斤。",
+   "source": "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+   "quote": "Children aged 2 years and above get the same 7kg cabin baggage allowance as adults."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運重量（國際線）",
+   "text": "線上最晚在起飛前 2 小時加購，機場櫃台最晚在起飛前 4 小時，越早買越便宜。可選 20 至 60 公斤，依航線而定。訂票時加購 20 公斤最高 631,000 印尼盾、40 新元或 61 美元，起飛當天在機場櫃台為 835,000 印尼盾。",
+   "scope": "international",
+   "fee": "20 公斤最高 IDR 631,000／SGD 40／AUD 50／USD 61（訂票時）",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-qz.pdf",
+   "quote": "Checked Baggage (During Initial Booking) 20 KG: AUD 50.00, IDR 631,000.00, MYR 190.00, SGD 40.00, USD 61.00"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "ID"
+   ],
+   "to": [
+    "ID"
+   ],
+   "title": "加購託運重量（印尼國內線）",
+   "text": "國內線可加購到 20 至 60 公斤。官網費用表列出飛行超過 2 小時的航線，訂票時加購 20 公斤最高 578,000 印尼盾，訂票後最高 810,000 印尼盾。",
+   "scope": "domestic",
+   "fee": "20 公斤最高 IDR 578,000（訂票時）",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-qz.pdf",
+   "quote": "Domestic Route: Checked Baggage (During Initial Booking) Flight > 2 hours IDR 20 KG 578,000.00"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "託運總重超過額度時，在機場按公斤、按航段收費。國際線每公斤 255,000 印尼盾、28 新元、24 澳幣或 23 美元，國內線每公斤 155,000 印尼盾。",
+   "fee": "每公斤：國際 IDR 255,000／SGD 28；國內 IDR 155,000",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-qz.pdf",
+   "quote": "Excess Baggage (Per KG): IDR 255,000.00 / AUD 24.00 / SGD 28.00 / USD 23.00; Domestic IDR 155,000.00"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量與尺寸上限",
+   "text": "每件託運行李不得超過 32 公斤，即使已加購 50 或 60 公斤也須分裝。每件尺寸上限為 119×81×119 公分。額度內件數不限。",
+   "kg": 32,
+   "source": "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+   "quote": "MAXIMUM DIMENSION PER BAG 119cm (H) x 81cm (W) x 119cm (L); we will NOT ACCEPT any individual item exceeding 32kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購手提 Xtra Carry-On",
+   "text": "國際線可加購，讓 2 件手提合計達 14 公斤，單件上限 10 公斤，須在起飛前 2 小時以前線上購買，機場櫃台不賣。未預購者在部分航線的機場櫃台最多加買 3 公斤。印尼國內線不提供。",
+   "scope": "international",
+   "fee": "訂票時 IDR 348,000／SGD 24；訂票後 IDR 402,000／SGD 28",
+   "source": "https://support.airasia.com/s/article/Xtra-Carry-On-Cabin-Baggage-Upgrade?language=en_GB",
+   "quote": "Xtra Carry-On is subject to availability and is not available on Indonesia AirAsia (QZ) domestic flights."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機門手提超重費",
+   "text": "手提超過額度時，在登機門按超出的重量收費，每超出 7 公斤收一次。",
+   "fee": "每次：國際 IDR 1,005,000／SGD 119；國內 IDR 620,000",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-qz.pdf",
+   "quote": "Any Cabin baggage exceeding the standard 7 kg allowance will be charged based on the applicable GBAG rate and in multiples of 7 kg"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、衝浪板、自行車、滑雪板與潛水裝備要另購運動器材額度，不能與一般託運合併。1 件 15 公斤的衝浪板可免費託運。其他運動器材可算在一般託運額度內。機場櫃台首 20 公斤為國際線 670,000、國內線 415,000 印尼盾。",
+   "fee": "訂票時 20 公斤：國際 IDR 505,000；國內 IDR 345,000",
+   "source": "https://www.airasia.com/aa/pdf/about-us/fee-charges-qz.pdf",
+   "quote": "travelers are now entitled to take 1 x 15kg surfboard free of charge under the Free Surfboard Policy"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器符合 56×36×23 公分與 7 公斤時可免費帶上機。超過就要加購座位，重量不得超過 75 公斤，A320 上限約 75.8×38.2×42 公分，每班最多 4 件大型樂器。也可算在託運額度內，但易碎樂器有損壞風險。",
+   "source": "https://support.airasia.com/s/article/Can-I-bring-musical-instruments-on-board-en?language=en_GB",
+   "quote": "A320: 75.8cm (H) x 38.2cm (L) x 42.0cm (W)"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源只能手提，每人最多 2 個，每個不得超過 100Wh，須隨身或放在椅背袋、前方座椅下，不得放頭頂置物櫃，機上不得使用或充電。備用鋰電池也只能手提，100Wh 以下最多 20 顆；超過 100 至 160Wh 須經航空公司同意，最多 2 顆。",
+   "source": "https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB",
+   "quote": "Power banks below 100Wh are permitted; power banks above 100Wh are not permitted; maximum allowance: 2 power banks per guest."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "旅客本人使用的輪椅、行動輔具、拐杖與助行器可免費託運。無電池者可使用到登機門。電動輪椅可收運，但電池須符合官網要求。",
+   "source": "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+   "quote": "The items above can be carried free of charge as checked baggage provided they are being used"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "額度合併與轉機",
+   "text": "同一訂位且一起報到的旅客可以共用託運額度。轉機行程中，印尼國內線的 15 公斤免費額度只適用國內航段，不適用國際航段；Value Pack 與 Premium Flex 兩段都適用。",
+   "source": "https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB",
+   "quote": "Indonesia Domestic Flights (QZ): Domestic Yes, International No"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱與平衡車",
+   "text": "智慧行李箱的電池可拆時，託運前須拆下並隨身攜帶；不可拆的鋰離子電池超過 2.7Wh 就不能帶。平衡車、電動滑板等自平衡載具手提與託運都不收。",
+   "source": "https://support.airasia.com/s/article/What-I-need-to-know-about-checked-baggage?language=en_GB",
+   "quote": "If the batteries are non-removable, they must not exceed 0.3g for lithium metal or 2.7Wh (watt-hours) for lithium ion."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場購買的物品",
+   "text": "在機場買的東西也算進 7 公斤手提額度。只有裝在密封防拆袋（STEB）並附購買證明的免稅品不計入，袋子要到最終目的地才能拆。",
+   "scope": "all",
+   "source": "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB",
+   "quote": "Only duty-free items packed in a Security Tamper-Evident Bag (STEB) with proof of purchase are exempted from your cabin baggage allowance."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "生鮮與冷凍海鮮",
+   "text": "生鮮或冷凍海鮮不能託運，只能在符合手提尺寸、重量與目的地檢疫規定時帶上機。使用乾冰保冷時，每人最多 2.5 公斤。是否收運由航空公司決定。",
+   "scope": "all",
+   "source": "https://support.airasia.com/s/article/Travelling-with-fresh-frozen-oversized-or-fragile-goods?language=en_GB",
+   "quote": "Fresh or frozen seafood ... Cannot be accepted as checked baggage. May be accepted as hand carry baggage, subject to the destination's quarantine regulations."
+  }
+ ],
+ "gaps": [
+  "舊資料只列印尼往返 4 國的套票，本檔依官網擴為所有國際線，並補上國內線與 Low Fare。",
+  "Value Pack Lite 國內線：票種總表寫 15 公斤（Domestic），2026-10-29 更新的說明頁指名 QZ 國內線為 20 公斤，採說明頁。",
+  "免費額度頁標示日期為 2023-09-27，今日仍在線上；國內 15 公斤以此頁與託運行李頁為準。",
+  "國內費用表只列飛行超過 2 小時的加購價，短程加購價未公布。",
+  "官網兩頁的大型樂器座位尺寸不同，採樂器專頁的 A320 尺寸。",
+  "未在行李相關頁找到會員加額；寵物規則未查到。"
+ ]
+}

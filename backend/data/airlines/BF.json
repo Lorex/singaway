@@ -1,0 +1,390 @@
+{
+ "iata": "BF",
+ "name": "French bee",
+ "nameEn": "French bee",
+ "country": "FR",
+ "website": "https://www.frenchbee.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.frenchbee.com/en/services-fares/fares",
+  "https://www.frenchbee.com/en/services-fares/our-services/checked-baggage",
+  "https://www.frenchbee.com/en/services-fares/our-services/carry-on-baggage",
+  "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/children-babies",
+  "https://www.frenchbee.com/fr/tarif-jeune",
+  "https://www.frenchbee.com/en/fare-conditions",
+  "https://www.frenchbee.com/en/services-fares/our-services/pieces-sporting-equipment",
+  "https://www.frenchbee.com/en/services-fares/our-services/large-pieces-sporting-equipment",
+  "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/batteries-electronic-devices",
+  "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/animals",
+  "https://www.frenchbee.com/en/services-fares/our-services/second-checked-baggage",
+  "https://www.frenchbee.com/fr/conditions-generales-vente-transport",
+  "https://www.frenchbee.com/en/organize-my-trip/at-the-airport/prohibited-items"
+ ],
+ "notes": "全航網同一套規則，額度依票種而定。Bee Light+ 只在留尼旺航線販售。巴黎與帕皮提之間的航程算兩段（以舊金山為界），加購行李與器材費用按段計。升等到豪經時，行李額度仍依原票種。費用依出發地分歐元、美元、加幣、太平洋法郎計價。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Bee Light",
+    "Bee Light+",
+    "Bee Smart",
+    "Bee Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Smart",
+    "Premium Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Bee Light",
+    "Bee Light+",
+    "Bee Light +"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.frenchbee.com/en/services-fares/fares",
+   "quote": "About BEE LIGHT / BEE LIGHT +: Checked baggage: If booking >48h before departure: from $70"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Bee Smart",
+    "Bee Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.frenchbee.com/en/services-fares/our-services/checked-baggage",
+   "quote": "INCLUDED in the price for Bee Smart, Bee Flex… Maximum weight per checked bag: 23kg (50lbs). Maximum total dimension of baggage: 158 cm."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Smart",
+    "Premium Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.frenchbee.com/en/services-fares/fares",
+   "quote": "About PREMIUM SMART / PREMIUM FLEX: Checked baggage: 2 checked bags included"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.frenchbee.com/en/services-fares/our-services/carry-on-baggage",
+   "quote": "The total weight of the carry-on bag and its personal item must not exceed 26 lbs (12 kg).",
+   "maxLinearCm": 115
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.frenchbee.com/en/services-fares/our-services/carry-on-baggage",
+   "quote": "The total weight of the carry-on bag and its personal item must not exceed 26 lbs (12 kg).",
+   "maxLinearCm": 115
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "兩歲以下嬰兒的行李",
+   "text": "經濟艙 Smart、Flex 與豪經票種，嬰兒可託運 1 件 10 公斤；Bee Light 與 Light+ 沒有託運額度。嬰兒沒有手提行李額度，只能帶飛行中需要的食物與尿布，另可免費帶一台折疊嬰兒車。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/children-babies",
+   "quote": "Smart / Flex: 1 bag (22 lbs / 10 kg)… Premium: 1 bag (22 lbs / 10 kg)… A baby may bring only one folding stroller OR one car seat for free, not both."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "兒童的嬰兒車與安全座椅",
+   "text": "2 歲以上兒童的行李額度與成人相同。嬰兒車或安全座椅只能取代手提行李；若還要帶手提行李，就按額外配件收費並改為託運。",
+   "fee": "每件 30 EUR / 35 USD / 45 CAD / 3,600 XPF",
+   "source": "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/children-babies",
+   "quote": "the car seat or stroller then replaces the carry-on bag. Otherwise, these items will be charged as an additional accessory."
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "青年票含 2 件託運行李",
+   "text": "官網以「Jeune」旅客身分販售的經濟艙青年票，含 2 件各 23 公斤的託運行李，另有手提行李。報到時會查驗證件上的出生日期。",
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://www.frenchbee.com/fr/tarif-jeune",
+   "quote": "le tarif jeune inclut 2 bagages en soute de 23 kg chacun, plus un bagage cabine, sans frais supplémentaires."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購第一件託運行李",
+   "text": "Bee Light 與 Light+ 可加購 23 公斤託運行李，訂位時買最便宜，報到開放後改收機場價。留尼旺航線單程 60 至 100 歐元，美國航線 70 至 140 美元，蒙特婁航線 70 至 140 加幣，帕皮提航線 100 至 200 歐元。",
+   "families": [
+    "Bee Light",
+    "Bee Light+"
+   ],
+   "fee": "單程：留尼旺 60–100 EUR；美國 70–140 USD；蒙特婁 70–140 CAD；帕皮提 100–200 EUR",
+   "source": "https://www.frenchbee.com/en/services-fares/our-services/checked-baggage",
+   "quote": "To/from Réunion 60€ … 80€ … 100€; To/from New York, Miami, Los Angeles, San Francisco 70$ … 90$ … 140$"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購第 2、3 件託運行李",
+   "text": "已有 1 件託運行李時，可再加購，每件上限 23 公斤。每位旅客最多託運 3 件，合計不得超過 64 公斤。",
+   "fee": "單程 75–140 EUR / 100–150 USD / 100–150 CAD / 9,000–17,900 XPF",
+   "source": "https://www.frenchbee.com/en/fare-conditions",
+   "quote": "2nd and 3rd bag (Reunion Island) 75 – 120 €; (United States) 75 – 140 € / 100 – 150 $; (Canada) 100 – 150 $CAD"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件超重費",
+   "text": "託運行李超過 23 公斤須在機場付超重費，單件最重 32 公斤。多件行李的重量不能合併計算。",
+   "kg": 32,
+   "fee": "50 EUR / 60 USD / 75 CAD / 5,970 XPF",
+   "source": "https://www.frenchbee.com/en/fare-conditions",
+   "quote": "Excess weight, paid at the airport: 50 € / 60 $ / 75 $CAD / 5 970 XPF"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大行李費",
+   "text": "託運行李的長寬高合計超過 158 公分，須在機場付超大行李費。",
+   "maxLinearCm": 158,
+   "fee": "125 EUR / 160 USD / 190 CAD / 14,920 XPF",
+   "source": "https://www.frenchbee.com/en/fare-conditions",
+   "quote": "Oversize bag, paid at the airport: 125 € / 160 $ / 190 $CAD / 14 920 XPF"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "一般運動器材",
+   "text": "高爾夫球具、潛水、釣魚與滑雪裝備每件上限 23 公斤，尺寸上限 90 × 75 × 55 公分，可按件加購。自行車須略為放氣、拆下或收起踏板，並裝入專用箱袋；包裝後 23 至 32 公斤另收超重費，超過 32 公斤不收。",
+   "kg": 23,
+   "fee": "單程 75–120 EUR / 100–145 USD / 100–150 CAD / 9,000–12,000 XPF",
+   "source": "https://www.frenchbee.com/en/services-fares/our-services/pieces-sporting-equipment",
+   "quote": "Standard sports equipment: 23kg maximum, conforming to the planned dimensions of 90 cm x 75 cm x 55 cm"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "衝浪板",
+   "text": "衝浪板最重 32 公斤，須另外加購，不能抵用一般託運行李額度。板袋內只能放衝浪板。",
+   "kg": 32,
+   "fee": "單程 100–140 EUR / 110–155 USD / 155–220 CAD / 12,000–15,000 XPF",
+   "source": "https://www.frenchbee.com/en/services-fares/our-services/large-pieces-sporting-equipment",
+   "quote": "We allow surfboards up to a maximum of 32 kg without any extra charge. No other items besides surfboards are permitted in the transport bags."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用電池",
+   "text": "行動電源限 100 Wh 以下且只能手提，機上禁止使用或充電，也不能放頭頂置物櫃。每人最多 5 顆備用電池。100 至 160 Wh 的備用電池須先取得同意，最多 2 顆；超過 100 Wh 的行動電源一律禁帶。",
+   "source": "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/batteries-electronic-devices",
+   "quote": "Power banks (external batteries) with a power rating exceeding 100 Wh are, however, entirely prohibited, both in checked baggage and in the cabin"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "智慧行李箱與電子菸",
+   "text": "行李箱的鋰電池若超過 2.7 Wh 且無法拆下，手提與託運都不收。按鍵式電子菸只能隨身攜帶；吸氣自動啟動的電子菸與拋棄式電子菸禁止帶上機。",
+   "source": "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/batteries-electronic-devices",
+   "quote": "Baggage containing non-removable lithium batteries (exceeding 0.3 g of lithium metal or 2.7 Wh): Not permitted"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "電動輪椅",
+   "text": "附電池的輪椅可以託運，但須先取得航空公司同意並告知電池種類。可拆下的鋰電池要帶進客艙，放在前方座位下。",
+   "source": "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/batteries-electronic-devices",
+   "quote": "Removable battery…: It travels in the cabin… stowed under the seat in front of the passenger, and never in the overhead locker."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "貓狗的客艙與貨艙運送",
+   "text": "貓狗連同提籠 8 公斤以下可進客艙，提籠上限 43 × 35 × 20 公分。較大的貓狗走貨艙，連籠最重 75 公斤。巴哥、鬥牛犬、波斯貓等短鼻品種一律不收。寵物不計入行李額度，需事先預約。",
+   "fee": "客艙 75 EUR / 100 USD / 115 CAD；貨艙 150 EUR / 195 USD / 225 CAD",
+   "source": "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/animals",
+   "quote": "Dogs and cats with a maximum weight of 8kg (17 lbs) inclusive of their cage. The dimensions of the container cannot exceed 43x35x20cm."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "不收的行李外型與槍械",
+   "text": "球形行李、包膜過厚的行李箱與貨運用桶狀容器都不收。狩獵與運動用槍枝只能託運，須在起飛前 72 小時申報並取得同意，彈藥另外包裝，毛重上限 5 公斤。",
+   "source": "https://www.frenchbee.com/en/organize-my-trip/at-the-airport/prohibited-items",
+   "quote": "We do not accept spherical-shaped baggage (\"balls\"), suitcases wrapped in excessive plastic film, or freight-type containers (barrels)."
+  }
+ ],
+ "gaps": [
+  "Bee Light+：票種頁與兒童頁都寫不含託運，加購第二件行李的頁面卻說已含 1 件；採較新的票種頁。",
+  "一般運動器材頁同時寫「計入行李額度」與「需加購」，也列出 302 公分的合計上限，說法不一；採加購費率表與單件尺寸。",
+  "第一件行李的票價表與總費率表上限略有差異（美國航線歐元價 100 或 120）。",
+  "官網未說明樂器規則，也未說明軍人或會員加額。",
+  "青年票年齡寫法不一（18-24 歲、未滿 24 歲），訂位選單另有 18-29 歲學生身分；學生票行李額度未列明。",
+  "馬爾地夫與斯里蘭卡航線的加購行李費用，官網費率表沒有列出。",
+  "運動槍枝的申報期限，禁限物品頁寫 72 小時，運動器材頁寫 48 小時，採較嚴的 72 小時。"
+ ]
+}

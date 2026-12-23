@@ -1,0 +1,485 @@
+{
+  "iata": "CD",
+  "name": "科倫登荷蘭航空",
+  "nameEn": "Corendon Dutch Airlines",
+  "country": "NL",
+  "website": "https://www.corendon.nl",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://images.corendonresources.com/NL/Vervoersvoorwaarden-CND-2026.pdf",
+    "https://www.corendon.nl/bagage",
+    "https://www.corendon.nl/voordeelpakketten",
+    "https://www.corendon.nl/flexibele-pakketten",
+    "https://www.corendon.nl/vluchtinformatie",
+    "https://www.corendon.de/gepaeck",
+    "https://www.corendon.de/sondergepaeck",
+    "https://www.corendon.nl/curacao-business-class",
+    "https://www.corendon.nl/assistentie-en-medische-bagage"
+  ],
+  "notes": "依據荷蘭航空公司的運送條款（2026-05-20 版）與 Corendon 官網。經濟艙基本票價不含託運；2026-04-10 起，訂位時可加選 Trolley Prio、Bagage 20 kg、All-in Prio 三種優惠套餐，本檔把套餐當作票種列出。往返庫拉索與波奈的航班另有較寬的手提額度。Comfort Plus 是付費選位，仍屬經濟艙。商務艙只查到杜塞道夫－庫拉索航線（2026-12-14 至 2027-04-03）。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standaard",
+        "Trolley Prio",
+        "Bagage 20 kg",
+        "All-in Prio"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "families": [
+        "Standaard",
+        "Pakketreis",
+        "Pauschalreise"
+      ],
+      "pieces": 0,
+      "notes": "託運須付費加購。",
+      "source": "https://www.corendon.nl/voordeelpakketten",
+      "quote": "Standaard is inbegrepen: 1 stuk Persoonlijke Bagage van max. 3 kg, 40x30x15 cm en Online Inchecken."
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "families": [
+        "Trolley Prio"
+      ],
+      "pieces": 0,
+      "source": "https://www.corendon.nl/voordeelpakketten",
+      "quote": "Trolley Prio: 1 stuk handbagage, max. gewicht: 10 kg, max. afmeting: 55x40x25 cm; Stoelkeuze; Priority Boarding"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "families": [
+        "Bagage 20 kg"
+      ],
+      "pieces": 1,
+      "kgEach": 20,
+      "source": "https://www.corendon.nl/voordeelpakketten",
+      "quote": "1 stuk ruimbagage 20 kg, per persoon per vlucht"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "families": [
+        "All-in Prio"
+      ],
+      "pieces": 1,
+      "kgEach": 30,
+      "source": "https://www.corendon.nl/voordeelpakketten",
+      "quote": "1 stuk ruimbagage 30 kg, per persoon per vlucht"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DUS"
+      ],
+      "to": [
+        "CW"
+      ],
+      "totalKg": 30,
+      "source": "https://www.corendon.nl/curacao-business-class",
+      "quote": "Bagage inclusief: 30 kg ruimbagage + handbagage (max. 10 kg en 55 x 40 25 cm) + kleine tas (max. 3 kg en 40 x 30 20 cm)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "families": [
+        "Standaard",
+        "Pakketreis",
+        "Pauschalreise",
+        "Bagage 20 kg"
+      ],
+      "pieces": 0,
+      "notes": "個人物品尺寸依運送條款與行李頁；優惠套餐頁寫 40 × 30 × 15 公分、3 公斤。",
+      "source": "https://images.corendonresources.com/NL/Vervoersvoorwaarden-CND-2026.pdf",
+      "quote": "De vrij toegestane hoeveelheid Bagage heeft de maximale afmeting van 40x30x20 cm en dient onder de zitplaats te passen."
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "families": [
+        "Trolley Prio",
+        "All-in Prio"
+      ],
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "notes": "個人物品尺寸依運送條款與行李頁；優惠套餐頁寫 40 × 30 × 15 公分、3 公斤。",
+      "source": "https://www.corendon.nl/voordeelpakketten",
+      "quote": "1 stuk handbagage, max. gewicht: 10 kg, max. afmeting: 55x40x25 cm"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CW",
+        "BQ"
+      ],
+      "scope": "all",
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "families": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "source": "https://www.corendon.nl/bagage",
+      "quote": "Iedere passagier vanaf 2 jaar mag 1 stuk handbagage én 1 persoonlijk item meenemen op Corendon vluchten naar Curaçao en Bonaire."
+    },
+    {
+      "cabin": "business",
+      "from": [
+        "DUS"
+      ],
+      "to": [
+        "CW"
+      ],
+      "scope": "all",
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "families": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "source": "https://www.corendon.nl/curacao-business-class",
+      "quote": "handbagage (max. 10 kg en 55 x 40 25 cm) + kleine tas (max. 3 kg en 40 x 30 20 cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "可在訂位時或出發前 12 小時（部分頁面寫 5 小時）前線上加購託運，每人最多 60 公斤、分成最多 3 件。逾時只能在機場以較高價格購買；沒有事先加購時，機場託運 20 公斤收 50 歐元。",
+      "pieces": 3,
+      "kg": 60,
+      "fee": "單程起價：10 公斤 €25、20 公斤 €50、30 公斤 €65、40 公斤 €85、50 公斤 €110、60 公斤 €135",
+      "except": [
+        "CW",
+        "BQ",
+        "AE"
+      ],
+      "source": "https://www.corendon.nl/bagage",
+      "quote": "Tegen betaling mag je per persoon max. 60 kg bagage bijboeken (met uitzondering van de bestemming Dubai). Dit gewicht mag verdeeld worden over max. 3 stuks bagage per persoon."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CW",
+        "BQ"
+      ],
+      "title": "庫拉索與波奈線加購託運",
+      "text": "往返庫拉索與波奈的航班從 20 公斤起購買，最多 60 公斤。若未事先加購，在機場託運每 20 公斤單程收 75 歐元。",
+      "kg": 60,
+      "fee": "單程起價：20 公斤 €70、30 公斤 €85、40 公斤 €135、50 公斤 €150、60 公斤 €165",
+      "source": "https://www.corendon.nl/bagage",
+      "quote": "betaal je op de luchthaven € 75 per 20 kg, per enkele reis"
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "DXB",
+        "DWC"
+      ],
+      "title": "杜拜航線託運上限",
+      "text": "飛往杜拜的旅客每人最多加購 20 公斤託運，不收超重行李。",
+      "kg": 20,
+      "source": "https://www.corendon.nl/bagage",
+      "quote": "Voor de bestemming Dubai geldt max. 20 kg p.p. Overbagage is niet toegestaan."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購 10 公斤手提",
+      "text": "基本票價只含座位下小包。客艙有空位時可付費加帶 1 件手提，上限 10 公斤、55 × 40 × 25 公分。置物櫃滿了會改放貨艙。",
+      "pieces": 1,
+      "kg": 10,
+      "except": [
+        "CW",
+        "BQ"
+      ],
+      "source": "https://images.corendonresources.com/NL/Vervoersvoorwaarden-CND-2026.pdf",
+      "quote": "Daarnaast kan de Passagier, tegen betaling van een toeslag, één stuk handbagage van maximaal 10 kg en met afmetingen van 55x40x25 cm in de cabine meenemen."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限與超重費",
+      "text": "每件託運行李最重 32 公斤。實際重量超過加購額度時，在機場按公斤付超重費；荷蘭站標示每公斤 15 歐元，德國站標示每公斤 10 歐元。",
+      "kg": 32,
+      "fee": "單程每公斤 €15（荷蘭站）；€10（德國站）",
+      "source": "https://images.corendonresources.com/NL/Vervoersvoorwaarden-CND-2026.pdf",
+      "quote": "Eén stuk Geregistreerde bagage mag nooit zwaarder zijn dan 32 kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸上限",
+      "text": "每件託運行李最高 89 公分、最寬 115 公分。高爾夫球袋、衝浪板與自行車等超大物品須另外購買特殊行李。",
+      "source": "https://www.corendon.nl/bagage",
+      "quote": "Grotere bagagestukken mogen max. 89 cm hoog en 115 cm breed zijn."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒手提與食品",
+      "text": "免費手提額度只給滿 2 歲的旅客。旅途所需的嬰兒食品與藥品可放在手提行李內，藥品須能證明途中需要。",
+      "source": "https://www.corendon.nl/bagage",
+      "quote": "Het is altijd toegestaan om medicijnen en babyvoeding die voor de duur van de reis nodig zijn, mee te nemen in je handbagage."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源、備用鋰電池與電子菸不得託運，只能隨身帶上機。數量較多或容量較大時，須事先取得航空公司同意，否則可能拒收。",
+      "source": "https://images.corendonresources.com/NL/Vervoersvoorwaarden-CND-2026.pdf",
+      "quote": "Losse lithium batterijen (bijvoorbeeld powerbanks, reservebatterijen of elektrische sigaretten) mogen niet als ruimbagage worden vervoerd."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器要帶進客艙，須事先告知並取得航空公司同意，可能另收費用。未經同意也不得把樂器當託運行李；即使載運，損壞或遺失航空公司不賠償。",
+      "source": "https://images.corendonresources.com/NL/Vervoersvoorwaarden-CND-2026.pdf",
+      "quote": "Zaken die naar het oordeel van Vervoerder niet geschikt zijn om als handbagage vervoerd te worden (waaronder muziekinstrumenten) worden alleen geaccepteerd voor vervoer in de cabine indien de Passagier Vervoerder hier vooraf over heeft geïnformeerd"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具與醫療行李",
+      "text": "身心障礙或行動不便的旅客，每人可免費託運最多 2 件輔具，含電動輪椅，須在出發前至少 48 小時通知。持醫療證明也可免費多帶醫療行李，同樣須在 48 小時前申報。",
+      "pieces": 2,
+      "source": "https://images.corendonresources.com/NL/Vervoersvoorwaarden-CND-2026.pdf",
+      "quote": "maximaal twee mobiliteitshulpmiddelen, inclusief elektrische rolstoelen, kosteloos vervoeren"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "自行車、衝浪板、獨木舟、潛水與滑翔傘裝備須預先申報並付費，經同意後才載運，按件單程計費。不接受電動自行車。",
+      "fee": "單程每件：自行車、潛水裝備、獨木舟 €55；衝浪板、滑翔傘 €60（德國站 2023-11-01 起價目）",
+      "source": "https://www.corendon.de/sondergepaeck",
+      "quote": "* Elektrische Fahrräder sind leider nicht erlaubt."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球袋",
+      "text": "高爾夫球袋須預先加購，23 公斤以內每件單程 45 歐元，超過部分每公斤加收 10 歐元。",
+      "kg": 23,
+      "fee": "單程 €45，超過 23 公斤每公斤 €10（德國站 2023-11-01 起價目）",
+      "source": "https://www.corendon.de/sondergepaeck",
+      "quote": "Golftasche Bis 23 kg: € 45 Über 23 kg: € 10 pro kg"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "須事先取得同意，每人可帶 1 隻寵物進客艙，連袋不到 8 公斤，外袋最大 55 × 40 × 25 公分，每班最多 4 隻。往返維德角與甘比亞的航班不適用這項規定。",
+      "kg": 8,
+      "fee": "單程每隻 €50",
+      "except": [
+        "CW",
+        "BQ",
+        "CV",
+        "GM"
+      ],
+      "source": "https://images.corendonresources.com/NL/Vervoersvoorwaarden-CND-2026.pdf",
+      "quote": "Huisdieren lichter dan 8 kg (inclusief reistas) en hulpdieren mogen worden vervoerd in de cabine."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "AMS"
+      ],
+      "to": [
+        "CW",
+        "BQ"
+      ],
+      "title": "庫拉索與波奈線客艙寵物",
+      "text": "阿姆斯特丹往返庫拉索與波奈的航班，每人可帶 1 隻寵物進客艙，連袋不到 10 公斤，外袋最大 45 × 35 × 25 公分，每班最多 3 隻，須事先取得同意。",
+      "kg": 10,
+      "fee": "單程每隻 €50",
+      "source": "https://images.corendonresources.com/NL/Vervoersvoorwaarden-CND-2026.pdf",
+      "quote": "Huisdieren lichter dan 10 kg (inclusief reistas) en hulpdieren mogen worden vervoerd in de cabine."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CW",
+        "BQ"
+      ],
+      "title": "2026 年 4 月 9 日以前的庫拉索與波奈訂位",
+      "text": "2026 年 4 月 9 日以前訂的庫拉索、波奈機票適用舊套餐：Eco 不含託運，Flex 含 1 件 20 公斤，Premium 含 1 件 30 公斤。三種都含 1 件 10 公斤手提與 1 件小包。",
+      "source": "https://www.corendon.nl/flexibele-pakketten",
+      "quote": "de informatie over flexibele pakketten geldt voor boekingen die zijn gemaakt tot en met 9 april 2026"
+    }
+  ],
+  "gaps": [
+    "corendonairlines.com 與 fly.corendon.com 拒絕自動化存取（403），faq.corendon.nl 的 robots.txt 不允許抓取，未讀取。該站販售 CD 航班時是否另用 Lite、Comfort 等票種名稱，未能確認。",
+    "個人物品厚度：運送條款與行李頁寫 20 公分，優惠套餐頁寫 15 公分；採用前者。",
+    "庫拉索與波奈線：行李頁寫每人免費 1 件 10 公斤手提加 1 件小包，優惠套餐頁則寫基本只含小包，且未註明排除這兩條航線。採用行李頁的航線專屬規定。",
+    "德國站另有比利時與德國出發免費 1 件 8 公斤手提（55 × 40 × 25 公分）的段落，但同頁較新的段落寫大件手提須付費，比利時站現行頁面也沒有這項規定，判斷為舊內容，未採用。",
+    "超重費兩站不同：荷蘭站每公斤 €15，德國站 €10。庫拉索線加購 20 公斤也不同：荷蘭站 €70，德國站 €55；採荷蘭站。",
+    "貨艙寵物運費：運送條款寫最低 €110，德國站寫 €80；兩者不一致，未收錄。",
+    "杜塞道夫至庫拉索的商務艙頁面未載明執飛代碼；德國站將庫拉索航班列為 CD 執飛。",
+    "嬰兒車與嬰兒託運額度、滑雪器材、行動電源的個數與瓦時上限，在可讀頁面查不到。",
+    "運動器材價目標示自 2023-11-01 起，頁面寫 Corendon Airlines，未單獨註明 CD。",
+    "前次整理記載集團 2026 年 11 月宣布拆分旅行社與航空公司，此次未能重新查證。"
+  ]
+}

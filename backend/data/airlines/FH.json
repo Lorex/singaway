@@ -1,0 +1,226 @@
+{
+ "iata": "FH",
+ "name": "自由鳥航空",
+ "nameEn": "Freebird Airlines",
+ "country": "TR",
+ "website": "https://www.freebirdairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.freebirdairlines.com/fare-bundles",
+  "https://www.freebirdairlines.com/additional-services-requirements",
+  "https://www.freebirdairlines.com/how-much-fee-is-charged-for-excess-baggage-or-excess-weight",
+  "https://www.freebirdairlines.com/de/informationen-zum-flug",
+  "https://www.freebirdairlines.com/how-long-do-i-have-to-notify-the-additional-services-that-i-preferred",
+  "https://www.freebirdairlines.com/special-baggage-transportation-of-animals",
+  "https://www.freebirdairlines.com/can-i-transport-my-sport-equipment",
+  "https://en.wikipedia.org/wiki/Freebird_Airlines"
+ ],
+ "notes": "只有經濟艙，票種為 EasyBird、EcoBird、SmartBird、PremiumBird。2022 年起有定期航班，以土耳其往返德國為主，其餘多為包機。包機與旅行社套裝行程的額度以訂位確認書為準。官網擋自動化讀取，額度取自搜尋結果顯示的官網摘要。子公司 Freebird Airlines Europe 使用代碼 MI，不在此列。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "EasyBird",
+    "EcoBird",
+    "SmartBird",
+    "PremiumBird"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "EasyBird"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.freebirdairlines.com/fare-bundles",
+   "quote": "EasyBird: 8 Kg Cabin Baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoBird"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://www.freebirdairlines.com/fare-bundles",
+   "quote": "EcoBird: 8 Kg Cabin Baggage, 20 Kg Baggage Allowance"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SmartBird"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 25,
+   "source": "https://www.freebirdairlines.com/fare-bundles",
+   "quote": "SmartBird: 8 Kg Cabin Baggage, 25 Kg Baggage Allowance"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "PremiumBird"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://www.freebirdairlines.com/fare-bundles",
+   "quote": "PremiumBird: 8 Kg Cabin Baggage, 30 Kg Baggage Allowance"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.freebirdairlines.com/de/informationen-zum-flug",
+   "quote": "only one piece of hand luggage with a maximum weight of 8 kg may be carried (55 x 40 x 20 cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運重量",
+   "text": "可以事先加購託運重量，起飛前 16 小時截止。加購後取消不退費，也不能轉讓。",
+   "source": "https://www.freebirdairlines.com/how-long-do-i-have-to-notify-the-additional-services-that-i-preferred",
+   "quote": "You can purchase special baggage, extra weight allowances, order menus and special meals up to 16 hours prior to the scheduled departure time."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場超重費",
+   "text": "行李超過機票上的額度時，在報到櫃檯按公斤付超重費。",
+   "source": "https://www.freebirdairlines.com/how-much-fee-is-charged-for-excess-baggage-or-excess-weight",
+   "quote": "If your baggage exceeds the mentioned limit in the way-bill, you will be charged at the counter for each kilo."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "單件託運行李超過 32 公斤不收，請分裝成多件，或改用貨運寄送。",
+   "kg": 32,
+   "source": "https://www.freebirdairlines.com/de/informationen-zum-flug",
+   "quote": "registered single-piece bags weighing more than 32 kg are not accepted"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李超標",
+   "text": "每人限帶 1 件手提行李。重量或尺寸超過上限時，航空公司可以另外收費。",
+   "source": "https://www.freebirdairlines.com/de/informationen-zum-flug",
+   "quote": "maximum of 8 kg and dimensions of 55 x 40 x 20 cm; reserves the right to charge extra if the limit is exceeded"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "嬰兒可免費託運 10 公斤行李。",
+   "kg": 10,
+   "source": "https://www.freebirdairlines.com/de/informationen-zum-flug",
+   "quote": "Babypassagiere have a right to 10 kg of free baggage"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、潛水裝備、自行車、衝浪板、滑雪用具等可以託運，但要另付運動器材費，可事先在網站加購。請用硬殼箱包裝，未用硬殼箱的器材受損時不在賠償範圍內。",
+   "source": "https://www.freebirdairlines.com/can-i-transport-my-sport-equipment",
+   "quote": "you can transport your sporting equipment with Freebird Airlines for an additional sporting equipment fee"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客艙寵物",
+   "text": "帶進客艙的寵物連同提籠合計不得超過 8 公斤。",
+   "kg": 8,
+   "source": "https://www.freebirdairlines.com/special-baggage-transportation-of-animals",
+   "quote": "A pet carrier's total weight, including the carrier, must not exceed 8 kg."
+  }
+ ],
+ "gaps": [
+  "官網有 Cloudflare 驗證，核對時仍無法直接開啟。四種票種額度、8 公斤手提、32 公斤單件上限與 16 小時加購期限已用另一次官網搜尋摘要核對一致，quote 為摘要文字。",
+  "EasyBird 頁面摘要只列 8 公斤手提，沒有列託運額度，因此記為不含託運。",
+  "手提尺寸、嬰兒 10 公斤、運動器材與寵物規則只有先前的搜尋摘要，未能再次核對。",
+  "原稿寫加購上限 20 公斤，找不到依據，已刪除。",
+  "官網有危險物品 PDF，但無法開啟，行動電源規則查不到。",
+  "每公斤超重費金額、嬰兒車、運動器材費用、樂器尺寸與超大行李尺寸都查不到。",
+  "土耳其國內線規則查不到，本表只涵蓋國際線。"
+ ]
+}

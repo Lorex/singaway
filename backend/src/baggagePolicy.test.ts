@@ -73,10 +73,17 @@ it('installs the policy catalogue twice, preserves stars, and resolves by flight
       20,
     );
     assert.equal(query({ flightNumber: 'IT 200' })?.carryTotalKg, 10);
-    assert.equal(query({ flightNumber: 'UO 111', destinationCode: 'HKG' })?.standardKg, undefined);
-    assert.equal(
-      query({ flightNumber: 'AM 123', originCode: 'MEX', destinationCode: 'CUN' })?.standardKg,
-      undefined,
+    const uo = query({ flightNumber: 'UO 111', destinationCode: 'HKG' });
+    assert.equal(uo?.standardKg, undefined);
+    assert.deepEqual(uo?.verifiedFamilies, ['Ultra Lite', 'Lite', 'Essential', 'Max']);
+    // Cabin baggage depends on the fare, so the shared fields leave it out.
+    assert.ok(uo?.carryRules?.length);
+    assert.equal(uo?.carryPieces, undefined);
+    // A subsidiary uses the rules of the code that it follows.
+    const wizz = { originCode: 'LTN', destinationCode: 'BUD' };
+    assert.deepEqual(
+      query({ ...wizz, flightNumber: 'W9 1' })?.rules,
+      query({ ...wizz, flightNumber: 'W6 1' })?.rules,
     );
     assert.equal(
       query({ flightNumber: 'AM 123', originCode: 'MEX', destinationCode: 'LAX' })?.standardKg,
@@ -123,7 +130,12 @@ it('installs the policy catalogue twice, preserves stars, and resolves by flight
     assert.equal(nu?.carryKgEach, undefined);
     assert.equal(nu?.carryLinearCm, 115);
     assert.equal(nu?.linearCm, 203);
-    assert.equal(query({ flightNumber: 'NU 302', destinationCode: 'NRT' }), undefined);
+    const batteries = store
+      .special('CI', 'TPE', 'NRT', 'economy')
+      ?.rules.filter((r) => r.category === 'battery');
+    assert.ok(batteries?.length && batteries.every((r) => r.text && r.source.startsWith('http')));
+    assert.equal(store.special('W9', 'LTN', 'BUD', 'economy')?.policy, 'W6');
+    assert.equal(store.special('99', 'TPE', 'NRT', 'economy'), undefined);
     assert.equal(query({ travelClass: '' }), undefined);
     assert.equal(query({ originCode: 'ZZZ' }), undefined);
     assert.equal(store.lookup({ ...offer, segments: [segment, segment] }), undefined);

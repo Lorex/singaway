@@ -1,0 +1,354 @@
+{
+  "iata": "U8",
+  "name": "TUS 航空",
+  "nameEn": "TUS Airways",
+  "country": "CY",
+  "website": "https://www.tusairways.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.tusairways.com/wp-json/wp/v2/pages/13890",
+    "https://www.tusairways.com/baggage/",
+    "https://www.tusairways.com/dangerous-articles-in-baggage/",
+    "https://www.tusairways.com/traveling-with-an-infant/",
+    "https://www.tusairways.com/passengers-with-special-needs/",
+    "https://www.tusairways.com/wp-content/uploads/2022/03/LITHIUM-BATTERIES.png",
+    "https://www.tusairways.com/",
+    "https://en.wikipedia.org/wiki/TUS_Airways"
+  ],
+  "notes": "適用 TUS Airways 全部航線，只有經濟艙。票種為 Lite、Flex、Classy；官網首頁把 Lite 寫成舊稱 Saver。Lite 只含個人物品，Flex 加手提行李，Classy 再加 1 件 20 公斤託運行李。特拉維夫出發的機場費用以新謝克爾收取，其他機場以歐元收取。該公司也經營包機，包機額度以票面為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Flex",
+        "Classy"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "LITE",
+        "Saver"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.tusairways.com/wp-json/wp/v2/pages/13890",
+      "quote": "LITE – Checked Baggage: Not included"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex",
+        "FLEX"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.tusairways.com/wp-json/wp/v2/pages/13890",
+      "quote": "FLEX – Checked Baggage: Not included"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classy",
+        "CLASSY"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "source": "https://www.tusairways.com/wp-json/wp/v2/pages/13890",
+      "quote": "Checked bag up to 20kg - (dimensions 80x50x28 cm) - INCLUDED",
+      "maxLinearCm": 158
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "LITE",
+        "Saver"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 4,
+      "personalCm": [
+        40,
+        30,
+        18
+      ],
+      "source": "https://www.tusairways.com/wp-json/wp/v2/pages/13890",
+      "quote": "One personal item – small handbag or laptop case ..., up to 4Kg, dimensions 40x30x18 cm - INCLUDED; Trolley: Not included"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex",
+        "FLEX"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalKg": 4,
+      "personalCm": [
+        40,
+        30,
+        18
+      ],
+      "source": "https://www.tusairways.com/wp-json/wp/v2/pages/13890",
+      "quote": "Trolley of up to 8kg (dimensions 55x40x23 cm) - INCLUDED"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classy",
+        "CLASSY"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalKg": 4,
+      "personalCm": [
+        40,
+        30,
+        18
+      ],
+      "source": "https://www.tusairways.com/wp-json/wp/v2/pages/13890",
+      "quote": "Trolley of up to 8kg (dimensions 55x40x23 cm) - INCLUDED"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提與第 1 件託運行李",
+      "text": "票價不含的手提行李（8 公斤）或託運行李（20 公斤、80x50x28 公分）可以加購，事先購買比在機場便宜。不符合免費規格的個人物品，也會當成手提行李收費。",
+      "fee": "手提：EUR 25，機場 EUR 33／ILS 130；託運：EUR 52，機場 EUR 99／ILS 320",
+      "source": "https://www.tusairways.com/baggage/",
+      "quote": "TROLLEY Max: 8 kg Regular fare: EUR 25 Airport Fare: EUR 33; CHECKED BAG Max: 20 kg Regular fare: EUR 52 Airport Fare: EUR 99"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "第 2 至 4 件託運行李",
+      "text": "額外的託運行李每件上限 20 公斤，件數愈多單價愈高。特拉維夫出發收新謝克爾，其他機場收歐元。",
+      "fee": "第 2 件 EUR 99／ILS 370；第 3 件 EUR 149／ILS 550；第 4 件 EUR 198／ILS 745",
+      "source": "https://www.tusairways.com/baggage/",
+      "quote": "Extra baggage (2nd) Up to 20 kg €99 / $114 / ₪370"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "託運行李超過 20 公斤時按公斤計費，單件最重 32 公斤。",
+      "kg": 32,
+      "fee": "21 至 32 公斤，每公斤 EUR 10／USD 11／ILS 40",
+      "source": "https://www.tusairways.com/baggage/",
+      "quote": "Excess baggage 21 kg – 32 kg €10 / $11 / ₪40 (per kg)"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李費",
+      "text": "三邊總和 158 至 203 公分的行李按件收費，同時超重（最多 32 公斤）另有較高費率。",
+      "fee": "20 公斤以內 EUR 99／ILS 370；32 公斤以內 EUR 173／ILS 645",
+      "source": "https://www.tusairways.com/baggage/",
+      "quote": "Oversized Item (158-203 cm) Up to 20 kg €99 / $114 / ₪370; Oversized & Heavy Up to 32 kg €173 / $200 / ₪645"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材費用",
+      "text": "運動器材須事先預訂並妥善包裝，單件不得超過 32 公斤、長度 2 公尺。自行車限非電動，須固定車把、拆下或內折踏板並裝箱。",
+      "kg": 32,
+      "fee": "高爾夫、滑雪、釣具、保齡球 EUR 74；自行車、風箏衝浪、寬板滑水、降落傘 EUR 111；風浪板 EUR 173",
+      "source": "https://www.tusairways.com/baggage/",
+      "quote": "Sporting equipment should not exceed 32kgs"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器須先向客服預訂。放貨艙視同託運行李並應使用硬殼箱；符合手提尺寸 55x40x23 公分、8 公斤以內並付手提費用者可帶進客艙。另購靠窗座位時，上限為 23 公斤、85x40x22 公分。",
+      "fee": "機場辦理貨艙託運 EUR 99／USD 114",
+      "source": "https://www.tusairways.com/baggage/",
+      "quote": "max weight 23 kilos ... provided that a window seat will be reserved and pre-paid"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池與備用電池",
+      "text": "備用鋰電池只能放手提行李，並須防止短路。100Wh 以下每人最多 4 顆；100 至 160Wh 須經航空公司同意，最多 2 顆；超過 160Wh 不收。裝在設備內的鋰電池可以託運。",
+      "source": "https://www.tusairways.com/wp-content/uploads/2022/03/LITHIUM-BATTERIES.png",
+      "quote": "Spare lithium batteries are NOT PERMITTED to be in checked-in (Hold) baggage."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子菸與手提液體",
+      "text": "電子菸不可放進託運行李，只能隨身攜帶。手提行李中的液體每瓶上限 100 毫升，全部裝進 1 個容量不超過 1 公升的可封口透明袋。",
+      "source": "https://www.tusairways.com/dangerous-articles-in-baggage/",
+      "quote": "E – cigarettes are not allowed in hold bag."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒汽車座椅",
+      "text": "不占位嬰兒由成人抱坐。要在機上使用汽車座椅，須為嬰兒另購座位，只限 6 個月至 2 歲使用核可的座椅，裝在靠窗座位並面向後方，不能裝在緊急出口排及其前後排。官網沒有列出嬰兒行李額度。",
+      "source": "https://www.tusairways.com/traveling-with-an-infant/",
+      "quote": "An approved car seat may only be used by infants between the ages of 6 months and 2 years and must be secured in an aft facing position only."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅免費",
+      "text": "輪椅免費運送，不計入行李額度。需要協助的旅客應在起飛前至少 48 小時通知客服。攜帶製氧機須提前 72 小時辦理。",
+      "source": "https://www.tusairways.com/passengers-with-special-needs/",
+      "quote": "Wheelchairs are carried free of charge and are not counted as part of the standard baggage allowance."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "導盲犬與協助犬免費",
+      "text": "受過訓練的導盲犬與導聾犬可免費帶進客艙，每位旅客限 1 隻、每班最多 2 隻，最晚須在起飛前 48 小時聯絡客服並取得同意。不接受情緒支持動物，往返杜拜的航班不接受犬貓。",
+      "source": "https://www.tusairways.com/baggage/",
+      "quote": "Guide/assistance dogs are carried free of charge, TUS Airways accepts up to 02 guide/assistance dogs per flight"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "客艙接受小型犬貓，連同提籠不得超過 8 公斤，提籠最大 45x35x23 公分，須在起飛前 48 小時預訂。每位成人限 1 隻，帶嬰兒同行者不可攜帶寵物；往返杜拜不接受犬貓。",
+      "kg": 8,
+      "fee": "每航段 EUR 105／USD 121，限在機場付款",
+      "source": "https://www.tusairways.com/baggage/",
+      "quote": "The total gross weight of the pet (i.e., including the container) must not exceed 8kgs"
+    }
+  ],
+  "gaps": [
+    "票種頁 the-tus-fares 目前直接開啟會轉回首頁；內容仍以「已發布」狀態存在官網資料介面（2026-07-25 修改），首頁也仍連往此頁，因此採用並以介面網址為來源",
+    "超重費兩頁不一致：票種頁寫每公斤 EUR 8，行李頁寫每公斤 EUR 10；取修改日期較新的行李頁（2026-08-24）",
+    "票種頁的手機版區塊仍留有舊費用（每公斤 EUR 5、機場 20 公斤 EUR 55），未採用",
+    "查不到不占位嬰兒的行李額度與嬰兒車規定",
+    "網站有提到包機，但沒有包機專屬行李額度",
+    "鋰電池規定為 2022 年上傳的圖表，目前仍掛在危險品頁面；行動電源沒有單獨說明"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+ "iata": "HM",
+ "name": "塞席爾航空",
+ "nameEn": "Air Seychelles",
+ "country": "SC",
+ "website": "https://www.airseychelles.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "special": [],
+ "checked": [],
+ "sources": [
+  "https://seatmaps.com/airlines/hm-air-seychelles/",
+  "https://www.alternativeairlines.com/air-seychelles",
+  "https://www.seyvillas.com/en/guide/travel-info/on-site/local-transfers",
+  "https://en.wikipedia.org/wiki/Air_Seychelles"
+ ],
+ "notes": "塞席爾的國家航空，以 A320neo 飛國際線（商務、經濟兩艙），以 Twin Otter 飛馬埃島與普拉蘭島等國內線。官網有瀏覽器驗證，未能取得官方行李頁。這裡只有國際線手提規定，屬第三方資料，兩個來源的重量一致但都沒標日期。託運額度因第三方說法互相矛盾而留空，請以機票或官網為準。",
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "notes": "第三方資料，非官網。重量與 Alternative Airlines 一致，尺寸只有 seatmaps.com 一個來源。",
+   "source": "https://seatmaps.com/airlines/hm-air-seychelles/",
+   "quote": "maximum dimensions of 55cm x 40cm x 20cm (115cms) and not exceed 7kgs in weight in Economy Class and 12kgs in Business Class"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "notes": "第三方資料，非官網。重量與 Alternative Airlines 一致，尺寸只有 seatmaps.com 一個來源。",
+   "source": "https://seatmaps.com/airlines/hm-air-seychelles/",
+   "quote": "maximum dimensions of 55cm x 40cm x 20cm (115cms) and not exceed 7kgs in weight in Economy Class and 12kgs in Business Class"
+  }
+ ],
+ "gaps": [
+  "官網 www.airseychelles.com 回應 429 驗證頁，核對時直接開行李頁 /en/travel-info/baggage-information 仍讀不到。搜尋工具額度已用完，無法改查官網摘要。",
+  "國際線託運額度未收錄：Alternative Airlines 寫經濟艙 30 公斤、商務艙 40 公斤，seatmaps.com 寫 20 公斤與 30 公斤。",
+  "國內線託運額度未收錄：Alternative Airlines 寫兩艙皆 23 公斤，SeyVillas 寫單買國內票約 20 至 23 公斤，與國際線一起購買時應依國際線額度。",
+  "國內線手提只有 Alternative Airlines 一個來源寫兩艙皆 5 公斤，未收錄。",
+  "手提件數與個人物品沒有官方說明。票種名稱、嬰兒、超重、超大、超件費、運動器材、樂器與行動電源規則都沒有查到官方資料。"
+ ]
+}

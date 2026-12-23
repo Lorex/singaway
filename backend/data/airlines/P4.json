@@ -1,0 +1,653 @@
+{
+ "iata": "P4",
+ "name": "和平航空",
+ "nameEn": "Air Peace",
+ "country": "NG",
+ "website": "https://flyairpeace.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flyairpeace.com/baggage-policy/",
+  "https://flyairpeace.com/terms-and-conditions/",
+  "https://flyairpeace.com/online-extra-baggage/",
+  "https://flyairpeace.com/faqs/",
+  "https://flyairpeace.com/peace-advantage/",
+  "https://flyairpeace.com/destinations/regional-routes/",
+  "https://flyairpeace.com/pt-br/politica-de-bagagem/"
+ ],
+ "notes": "官網只按艙等列額度，沒有依票種區分。國內線計重，區域與國際線計件。區域線指象牙海岸、迦納、甘比亞、貝南、塞內加爾、喀麥隆、獅子山、多哥、賴比瑞亞等西非與中非航點；倫敦、孟買、約翰尼斯堡、吉達與加勒比海屬國際線。單件一律不得超過 32 公斤，同一訂位可合併計算額度。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Baggage Allowance on Domestic Flights: 20kg in Economy Class and 30kg in Business Class."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Baggage Allowance on Domestic Flights: 20kg in Economy Class and 30kg in Business Class."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Baggage Allowance on International Flights: 2 pieces of 23kg each in Economy Class, 2 pieces of 32kg in Business and 3 pieces of 32kg in First class"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Baggage Allowance on International Flights: 2 pieces of 23kg each in Economy Class, 2 pieces of 32kg in Business and 3 pieces of 32kg in First class"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 32,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Baggage Allowance on International Flights: 2 pieces of 23kg each in Economy Class, 2 pieces of 32kg in Business and 3 pieces of 32kg in First class"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG",
+    "CI",
+    "GH",
+    "GM",
+    "BJ",
+    "SN",
+    "CM",
+    "SL",
+    "TG",
+    "LR"
+   ],
+   "to": [
+    "NG",
+    "CI",
+    "GH",
+    "GM",
+    "BJ",
+    "SN",
+    "CM",
+    "SL",
+    "TG",
+    "LR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Baggage Allowance on Regional Flights: 2 pieces of 23kg each in Economy Class, 2 pieces of 32 kg each in Business Class."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG",
+    "CI",
+    "GH",
+    "GM",
+    "BJ",
+    "SN",
+    "CM",
+    "SL",
+    "TG",
+    "LR"
+   ],
+   "to": [
+    "NG",
+    "CI",
+    "GH",
+    "GM",
+    "BJ",
+    "SN",
+    "CM",
+    "SL",
+    "TG",
+    "LR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Baggage Allowance on Regional Flights: 2 pieces of 23kg each in Economy Class, 2 pieces of 32 kg each in Business Class."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "DXB"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 25,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "except for Dubai, which is 2 pieces of 25kg each in Economy Class and 2 pieces of 32kg in Business and 3 pieces of 32kg in First class"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    45,
+    33,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 2,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "only one piece of hand luggage weighing not more than 6kg in Economy class and 10kg in Business class (on Domestic and Regional Flights) with a size not exceeding 45x33x20cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    45,
+    33,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 2,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "only one piece of hand luggage weighing not more than 6kg in Economy class and 10kg in Business class (on Domestic and Regional Flights) with a size not exceeding 45x33x20cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG",
+    "CI",
+    "GH",
+    "GM",
+    "BJ",
+    "SN",
+    "CM",
+    "SL",
+    "TG",
+    "LR"
+   ],
+   "to": [
+    "NG",
+    "CI",
+    "GH",
+    "GM",
+    "BJ",
+    "SN",
+    "CM",
+    "SL",
+    "TG",
+    "LR"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    45,
+    33,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 2,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "only one piece of hand luggage weighing not more than 6kg in Economy class and 10kg in Business class (on Domestic and Regional Flights) with a size not exceeding 45x33x20cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG",
+    "CI",
+    "GH",
+    "GM",
+    "BJ",
+    "SN",
+    "CM",
+    "SL",
+    "TG",
+    "LR"
+   ],
+   "to": [
+    "NG",
+    "CI",
+    "GH",
+    "GM",
+    "BJ",
+    "SN",
+    "CM",
+    "SL",
+    "TG",
+    "LR"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    45,
+    33,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 2,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "only one piece of hand luggage weighing not more than 6kg in Economy class and 10kg in Business class (on Domestic and Regional Flights) with a size not exceeding 45x33x20cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 10,
+   "personalPieces": 1,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "For international flights, allowable hand luggage shall be 10kg a small handbag for Economy Class, and 14kg + a small handbag for First and Business Class not exceeding a weight limit of 4 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 14,
+   "personalPieces": 1,
+   "personalKg": 4,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "For international flights, allowable hand luggage shall be 10kg a small handbag for Economy Class, and 14kg + a small handbag for First and Business Class not exceeding a weight limit of 4 kg."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 14,
+   "personalPieces": 1,
+   "personalKg": 4,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "For international flights, allowable hand luggage shall be 10kg a small handbag for Economy Class, and 14kg + a small handbag for First and Business Class not exceeding a weight limit of 4 kg."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李額度與嬰兒車",
+   "text": "嬰兒不分艙等可帶 10 公斤行李，託運或手提皆可。官網沒有寫嬰兒車能否免費託運，只聲明嬰兒車託運途中損壞不負賠償責任。",
+   "kg": 10,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Infants ... are entitled to a maximum of 10kg of luggage in either Economy class or Business Class. This infant luggage can be checked in or used as carry-on baggage."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限與經濟艙超重費",
+   "text": "各艙單件都不得超過 32 公斤。經濟艙每件最多加購 9 公斤，奈及利亞往倫敦每公斤 20 美元，倫敦往奈及利亞 15 英鎊，區域線 15 美元。超重 10 公斤以上要另買一件，商務與頭等不能按公斤加購。",
+   "fee": "每公斤 USD 15–20／GBP 15",
+   "kg": 32,
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "In Economy cabin, only a max of 9 extra kg can be paid on a single bag since 23+9 gives 32kg, which is the max weight of a bag."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大物品",
+   "text": "官網沒有公布託運尺寸上限與超大費。超大物品能否承運，要看航線與當天機型，建議先洽航空公司；航空公司可因尺寸、形狀或重量拒收。",
+   "source": "https://flyairpeace.com/faqs/",
+   "quote": "For oversized Items, carriage depends on the route and the operating Aircraft"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "title": "國內線超重費",
+   "text": "國內線超出免費額度，每公斤 1,000 奈拉，須在報到前於機場付清。",
+   "fee": "每公斤 NGN 1,000",
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Baggage in excess of the weight specified above is subject to a fee of N1000 per kilogram to be paid at the Airport and before check-in."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "NG",
+    "CI",
+    "GH",
+    "GM",
+    "BJ",
+    "SN",
+    "CM",
+    "SL",
+    "TG",
+    "LR"
+   ],
+   "to": [
+    "NG",
+    "CI",
+    "GH",
+    "GM",
+    "BJ",
+    "SN",
+    "CM",
+    "SL",
+    "TG",
+    "LR"
+   ],
+   "scope": "international",
+   "title": "區域線超件費",
+   "text": "區域線多帶一件，兩種艙等都是 150 美元，單件上限 32 公斤。",
+   "fee": "USD 150",
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "An additional piece is charged at USD 150 for both cabins."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "GB"
+   ],
+   "title": "倫敦線超件費",
+   "text": "奈及利亞往倫敦，機場加購每件 200 美元，線上 150 美元；倫敦往奈及利亞，機場 150 英鎊，線上 100 英鎊。線上價須在起飛 6 小時前購買。加購行李頁另有逐件遞增的新價目，以訂位畫面為準。",
+   "fee": "USD 150–200／GBP 100–150",
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Extra bag at the airport – 200 USD per 23kg or 32kg (Lagos/Abuja-London Gatwick/London Heathrow) and 150 GBP per 23kg or 32kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線線上加購遞增計價",
+   "text": "線上加購時，經濟艙第 1 件 100 美元，商務艙第 1 件 130 美元，之後每多一件再加 50 美元。國際線須在起飛 6 小時前完成購買。",
+   "fee": "USD 100／130 起，每件遞增 50",
+   "source": "https://flyairpeace.com/online-extra-baggage/",
+   "quote": "Economy Class First extra bag: USD 100; Business Class First extra bag: USD 130 ... A fixed increment of USD 50 is added to each subsequent bag"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "JNB",
+    "DXB",
+    "BOM"
+   ],
+   "title": "其他國際線機場超件費",
+   "text": "在機場加購，約翰尼斯堡線每件 100 美元，杜拜線 150 美元，孟買線 220 美元。",
+   "fee": "USD 100–220",
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "$100 per bag to be paid at the Airport for Johannesburg, $150 per bag to be paid at the Airport for Dubai, and $220 per bag to be paid at the Airport for Mumbai"
+  },
+  {
+   "category": "route",
+   "from": [
+    "LOS"
+   ],
+   "to": [
+    "SN"
+   ],
+   "title": "拉哥斯－達卡以總重計",
+   "text": "拉哥斯與達卡之間以總重標示額度：經濟艙 46 公斤，商務艙 64 公斤，與區域線 2 件的總重相同。",
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Lagos-Dakar-Lagos shall allow 46KG in economy class and 64KG in Business class."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內線接國際線",
+   "text": "國內段與國際段開在同一張票，且轉機不超過 30 小時，全程適用國際線額度。除非另有說明，行李只掛到第一個抵達站，須領出後重新報到。",
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "the international baggage allowance will apply to the entire journey, provided that the connection time between the domestic and international flights does not exceed 30 hours"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池與行動電源",
+   "text": "官網把備用鋰電池、行動電源、筆電、手機等列為不應放託運的物品，請隨身攜帶。放在託運而遺失或損壞，航空公司不負責。",
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Electronic devices (including but not limited to laptops, cameras, mobile phones, tablets, spare lithium batteries, ear pods, chargers, power banks)"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "接受手動與電動輪椅。電動輪椅須在 48 小時前告知尺寸、重量與電池種類，並提早 1 小時報到。醫療器材與最多 2 件核准上機的輔具，不計入手提件數。",
+   "source": "https://flyairpeace.com/terms-and-conditions/",
+   "quote": "Medical equipment and up to two assistive devices which are approved for transportation in cabin do not count towards the number of carry-on baggage"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "寵物",
+   "text": "寵物只在區域與國際線承運，放在加壓貨艙，須有旅客同行並在 48 小時前通知。每隻 100 美元，超過 10 公斤每公斤加 10 美元。拉哥斯／阿布札往返倫敦目前不收寵物。",
+   "fee": "USD 100，逾 10 公斤每公斤 USD 10",
+   "source": "https://flyairpeace.com/terms-and-conditions/",
+   "quote": "Animal(s) or/and pet(s) are charged $100 per live animal, with $10 for every KG more than 10KG"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Peace Advantage 會員",
+   "text": "銀卡（Silver）、金卡（Gold）、白金卡（Platinum）會員分別多 5、10、15 公斤託運額度，藍卡（Blue）沒有。會員也可用里程兌換超額行李。",
+   "source": "https://flyairpeace.com/peace-advantage/",
+   "quote": "Silver Tier: Extra Baggage 5KG; Gold Tier: Extra Baggage 10KG; Platinum Tier: Extra Baggage 15KG"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "塑膠編織袋須包膜",
+   "text": "俗稱「Ghana Must Go」的塑膠編織袋，報到櫃檯收件後必須再包上氣泡膜。",
+   "source": "https://flyairpeace.com/baggage-policy/",
+   "quote": "Polypropylene bags (commonly known as ‘Ghana Must Go’) must be bubble-wrapped after acceptance at the check-in counter."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李不可帶液體",
+   "text": "官網常見問答寫明手提行李不可放液體；藥品與嬰兒食品則可隨身攜帶。",
+   "source": "https://flyairpeace.com/faqs/",
+   "quote": "Can I carry liquids in my hand luggage? NO. Liquids are not allowed in the hand luggage"
+  }
+ ],
+ "gaps": [
+  "國內線經濟艙：行李政策與運送條款寫 20 公斤，常見問答與葡萄牙文版仍寫 15 公斤，採前者。",
+  "區域線：常見問答仍列舊制（經濟 30、商務 40 公斤，部分航線另訂），採行李政策與運送條款一致的 2 件制。",
+  "區域線超件費：行李政策與加購頁寫 150 美元、可按公斤加購；運送條款寫 100 美元且不按公斤，採前者。",
+  "倫敦線超件費在行李政策與加購頁的計價方式不同，兩者都列出。",
+  "國際線手提沒有寫尺寸與件數，經濟艙小手提包的重量上限也不明確，未填。",
+  "官網沒有託運行李尺寸上限與超大行李費，也沒有運動器材、樂器、嬰兒車免費託運的規定，特殊協助頁內容是空白範本。",
+  "官網沒有列出行動電源的容量與數量上限。",
+  "杜拜額度仍寫在行李政策，但國際航點頁目前沒有杜拜，是否仍有航班未確認。",
+  "舊資料只有國內線，已補上區域線、國際線與頭等艙。",
+  "運送條款的收費清單另寫區域線超重每公斤 6 美元，與同頁及行李政策不一致，未採用。"
+ ]
+}

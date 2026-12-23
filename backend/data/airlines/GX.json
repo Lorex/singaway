@@ -1,0 +1,1025 @@
+{
+ "iata": "GX",
+ "name": "北部灣航空",
+ "nameEn": "GX Airlines",
+ "country": "CN",
+ "website": "https://www.gxairlines.com",
+ "status": "active",
+ "sources": [
+  "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+  "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+  "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+  "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+  "https://www.gxairlines.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+  "https://www.gxairlines.com/stdair/tcms?directoryName=head&fileName=CWTY",
+  "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_248",
+  "https://www.gxairlines.com/stdair/tcms?directoryName=head&fileName=CarryingDangerousGoods"
+ ],
+ "notes": "國內線依 2026-11-26 生效的運輸總條件，國際線依 2026-07-01 版，票種額度依官網 2026-11-27 產品表。悅享、舒享是經濟艙前排產品，歸在經濟艙；國際版只列泰國、寮國、越南、新加坡線。國內精品航線為南寧往返西安、成都天府。特價經濟另有含 20 公斤的 GCMS 版本，這裡取不含託運的版本。次卡、套票與團體票未列。",
+ "familySets": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "高舱高返",
+    "特惠行李",
+    "海天无限",
+    "异航联程",
+    "全价经济",
+    "自由飞",
+    "特惠行",
+    "舒享经济舱",
+    "往返自由行",
+    "特惠飞",
+    "特价经济",
+    "青老特惠",
+    "惠飞八桂",
+    "飞飞乐闪促",
+    "RBD Y/H/K/L/M/X",
+    "RBD V/N/A/U/T"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱",
+    "B舱特价",
+    "国际早鸟"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱",
+    "悦享国际舱",
+    "舒享国际舱",
+    "B舱特价",
+    "国际早鸟"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD 除 V/N/A/U/T 以外",
+    "RBD V/N/A/U/T",
+    "悦享国际舱",
+    "舒享国际舱",
+    "B舱特价",
+    "国际早鸟"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "臻选经济舱",
+    "超惠经济舱",
+    "简惠经济舱",
+    "悦享国际舱",
+    "舒享国际舱",
+    "B舱特价",
+    "国际早鸟"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "购买北部湾航空公务舱机票的旅客免费托运行李额为30公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "高舱高返",
+    "特惠行李",
+    "海天无限",
+    "异航联程",
+    "全价经济",
+    "自由飞",
+    "特惠行"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+   "quote": "全价经济 Y：20KG免费托运行李额；自由飞 H/K/L/M/X：20KG免费托运行李额；特惠行 V/N/A/U/T：20KG免费托运行李额"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "舒享经济舱"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+   "quote": "舒享经济舱 R：10KG免费托运行李额（精品航线为20KG）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "往返自由行"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+   "quote": "往返自由行：G舱免费托运行李额10KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "特惠飞",
+    "特价经济",
+    "青老特惠",
+    "惠飞八桂",
+    "飞飞乐闪促"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+   "quote": "特惠飞：0KG免费托运行李额（精品航线按20KG执行）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+   "quote": "明折明扣：Y/H/K/L/M/X舱位免费行李额为20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD V/N/A/U/T"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+   "quote": "明折明扣：V/N/A/U/T免费行李额为0KG（精品航线按20KG执行）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "高舱高返",
+    "特惠行李",
+    "海天无限",
+    "异航联程",
+    "全价经济",
+    "自由飞",
+    "特惠行",
+    "舒享经济舱",
+    "特惠飞",
+    "特价经济",
+    "青老特惠",
+    "惠飞八桂",
+    "飞飞乐闪促"
+   ],
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "XIY",
+    "TFU"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+   "quote": "特惠飞：0KG免费托运行李额（精品航线按20KG执行）；舒享经济舱：10KG（精品航线为20KG）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "往返自由行"
+   ],
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "XIY",
+    "TFU"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+   "quote": "往返自由行：G舱免费托运行李额10KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X",
+    "RBD V/N/A/U/T"
+   ],
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "XIY",
+    "TFU"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+   "quote": "V/N/A/U/T免费行李额为0KG（精品航线按20KG执行）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "公务舱 不区分舱位 两件（每件行李重量不超过32公斤，三边之和不超过203厘米）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "中国=其他国家及地区 经济舱 不区分舱位 一件（每件行李重量不超过23公斤，三边之和不超过203厘米）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享国际舱",
+    "舒享国际舱"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "TH",
+    "LA",
+    "VN",
+    "SG"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+   "quote": "2件免费托运行李，每件23KG(总重量不超过46KG)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "TH",
+    "LA",
+    "VN",
+    "SG"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "中国=其他国家及地区 经济舱 不区分舱位 一件（每件行李重量不超过23公斤，三边之和不超过203厘米）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "B舱特价",
+    "国际早鸟"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "TH",
+    "LA",
+    "VN",
+    "SG"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+   "quote": "B舱特价：适用行李额：0KG；国际早鸟：适用行李额：0KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "B舱特价",
+    "国际早鸟"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+   "quote": "B舱特价：适用行李额：0KG；国际早鸟：适用行李额：0KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD 除 V/N/A/U/T 以外"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "rbd": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "中国=曼谷 经济舱 除V/N/A/U/T以外 一件（每件行李重量不超过23公斤，三边之和不超过203厘米）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD V/N/A/U/T"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "中国=曼谷 经济舱 V/N/A/U/T 无免费托运行李额"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享国际舱",
+    "舒享国际舱"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+   "quote": "2件免费托运行李，每件23KG(总重量不超过46KG)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "B舱特价",
+    "国际早鸟"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+   "quote": "B舱特价：适用行李额：0KG；国际早鸟：适用行李额：0KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "臻选经济舱"
+   ],
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+   "quote": "（臻选经济舱WIS）免费托运行李2件共46KG，每件行李三边之和不超过203CM"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "超惠经济舱"
+   ],
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+   "quote": "（超惠经济舱PER）免费托运行李1件23KG，每件行李三边之和不超过203CM"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "简惠经济舱"
+   ],
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "notes": "與運輸總條件的低價艙等無免費託運互相矛盾，以票面為準。",
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+   "quote": "（简惠经济舱VAL）免费托运行李2件共46KG，每件行李三边之和不超过203CM"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享国际舱",
+    "舒享国际舱"
+   ],
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+   "quote": "2件免费托运行李，每件23KG(总重量不超过46KG)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "B舱特价",
+    "国际早鸟"
+   ],
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_173",
+   "quote": "B舱特价：适用行李额：0KG；国际早鸟：适用行李额：0KG"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "持公务舱客票的旅客，每人可随身携带两件手提行李,每件尺寸不超过20厘米×40厘米×55厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "舒享经济舱",
+    "海天无限"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=announcement&fileName=announcement_171",
+   "quote": "7KG以内的手提行李（20×40×55CM）一件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱",
+    "高舱高返",
+    "特惠行李",
+    "异航联程",
+    "全价经济",
+    "自由飞",
+    "特惠行",
+    "往返自由行",
+    "特惠飞",
+    "特价经济",
+    "青老特惠",
+    "惠飞八桂",
+    "飞飞乐闪促",
+    "RBD Y/H/K/L/M/X",
+    "RBD V/N/A/U/T"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "持经济舱客票的旅客，每人可随身携带一件手提行李,每件尺寸不超过20厘米×40厘米×30厘米；重量每件不超过7公斤"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "XIY",
+    "TFU"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "精品航线每位旅客可免费携带一件重量不超过7公斤，尺寸不超过20厘米×40厘米×55厘米的手提行李进入客舱。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "单件重量不能超过7公斤，体积最大不能超过20厘米×40厘米×55厘米。公务舱旅客每位旅客可携带2件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "单件重量不能超过7公斤，体积最大不能超过20厘米×40厘米×55厘米。……经济舱每位旅客可携带1件"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線嬰兒行李",
+   "text": "按成人票價 10% 購票的嬰兒沒有免費託運額度，可免費帶 1 台折疊推車。推車在 20×40×55 公分、7 公斤以內可帶進客艙，超過則免費託運。",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "按适用成人普通票价10%购票的婴儿旅客无免费行李额"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線嬰兒行李",
+   "text": "國際及地區線嬰兒票可免費託運 1 件 10 公斤、三邊和 115 公分以內的行李，另可免費帶 1 台折疊嬰兒車。中國往返曼谷的 V、N、A、U、T 艙嬰兒票沒有託運額度。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "除中国=曼谷航线经济舱V/N/A/U/T舱无免费托运行李额外，其他均享有一件10公斤免费托运行李额，单件托运行李三边之和不超过115厘米。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線單件上限",
+   "text": "國內線託運行李每件不可超過 50 公斤、100×60×40 公分，超過須事先徵得航空公司同意。",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "每件重量不能超过50公斤，体积不能超过40厘米×60厘米×100厘米。超过上述规定的行李，应事先征得北部湾航空的同意才允许托运。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線單件上限",
+   "text": "國際及地區線託運行李每件不可超過 32 公斤，三邊和不可超過 203 公分。超過須分裝或改走貨運。",
+   "maxLinearCm": 203,
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "托运行李每件重量不能超过32公斤（70磅），三边尺寸之和不得超过203厘米（80英寸）。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線線上預購",
+   "text": "可在官網、App、小程式或客服中心預購，5 公斤起、單次最多 40 公斤，須在起飛 60 分鐘前且尚未報到時購買。南寧出發的費率較高。",
+   "fee": "每公斤 CNY 12／16／20（依航距）；南寧出發 CNY 14／18／23",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "南宁0-800公里（不含）14元/公斤……其他航点0-800公里（不含）12元/公斤800-1600公里(不含)16元/公斤1600公里及以上20元/公斤"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線機場加購",
+   "text": "報到櫃檯按公斤加購，費率依航距。到登機門才補買按件收費，行李可能改由下一班運送。",
+   "fee": "櫃檯每公斤 CNY 15／20／25；登機門每件 CNY 240",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "机场值机柜台 0-800公里（不含）15元/公斤800-1600公里（不含）20元/公斤1600公里及以上25元/公斤……登机口240元/件"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線超額行李",
+   "text": "東南亞、日韓與港澳台航線的超額行李按公斤計費，線上與機場同價。",
+   "fee": "每公斤 CNY 20",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "适用航线 价格（人民币：元）东南亚、日韩、港澳台地区航线 20元/公斤"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "加價帶較大手提上機",
+   "text": "國內經濟艙可付費，把手提尺寸升級為 20×40×55 公分。悅享、舒享旅客則可多帶 1 件。限南寧、洛陽、濟南、西安、瀋陽、哈爾濱、青島、重慶，在報到櫃檯或登機門購買。",
+   "fee": "每件 CNY 240",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "可升级携带一件尺寸不超过20厘米×40厘米×55厘米的行李进入客舱……收费标准为240元/件"
+  },
+  {
+   "category": "route",
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "XIY",
+    "TFU"
+   ],
+   "scope": "domestic",
+   "title": "精品航線加額",
+   "text": "南寧往返西安、南寧往返成都天府的航班，國內低價票也有 20 公斤託運額度，經濟艙手提尺寸放寬到 20×40×55 公分。",
+   "kg": 20,
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "精品航线南宁=西安、南宁=成都天府携带手提行李, 每件尺寸不得超过20×40×55厘米。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源",
+   "text": "行動電源只能隨身帶，每人最多 2 個，不可放頭頂行李架。100 至 160 Wh 須先經同意，超過 160 Wh 或標示不明者禁止。中國國內線不可帶沒有 3C 標識或已召回的產品。機上不可使用或充電。",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "禁止在机上使用充电宝为设备充电，或对充电宝充电。……每名旅客不应携带超过2个。"
+  },
+  {
+   "category": "member",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "金鵬會員加額",
+   "text": "持金鵬白金卡或金卡可多託運 30 公斤，銀卡可多 20 公斤，限本人，在票種原有額度外加計。",
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "白金卡、金卡旅客本人可享受额外30公斤免费托运行李额,银卡旅客本人可享受额外20公斤免费托运行李额。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "樂器與占座行李",
+   "text": "不適合放貨艙的精緻樂器，須先取得同意並另購占座票。每個占座行李最重 75 公斤，不超過 145×50×30 公分，每人限購 1 張占座行李票。",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "占用每一座位的行李重量不得超过75公斤，总体积不得超过145CM×50CM×30CM"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輔具",
+   "text": "拐杖、折疊輪椅、義肢、助聽設備等可帶進客艙，放不下時免費託運。另外還可免費託運 1 件輔具。",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtctInter.pdf",
+   "quote": "客舱内没有存放设施或空间的，可免费托运。除上述设备以外，还可另外免费托运一件助残设备。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "NNG"
+   ],
+   "to": [
+    "TNA"
+   ],
+   "scope": "domestic",
+   "title": "寵物託運",
+   "text": "目前只在南寧往返濟南開放寵物託運，限狗、貓、兔、鴨，每人最多 2 隻，含籠每件不超過 32 公斤。須在 48 小時前致電預約，重量不計入免費額度。另有寵物客艙運輸服務，可洽客服 95370。",
+   "fee": "每公斤為經濟艙單程直達票價的 1.5%",
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=head&fileName=CWTY",
+   "quote": "适用航线：南宁=济南……每名旅客最多可托运2只宠物"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "國際聯程的國內段",
+   "text": "同一張國際聯程票的國內段，免費額度按國際段計算。國內與國際段都由北部灣航空承運但分開開票時，國內轉機在 24 小時內也按國際段標準。",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "构成国际运输联程客票的国内航段，每位旅客的免费行李额按适用的国际航线免费行李额计算。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "自行車與運動槍枝",
+   "text": "自行車須事先經航空公司批准才能託運。運動槍枝須有運輸許可證與體育主管機關證明，卸下子彈並妥善包裝後託運。官網沒有列出其他運動器材的收費規則，出發前請洽客服 95370。",
+   "source": "https://www.gxairlines.com/gxair/webfile/static_term/dtct.pdf?siteId=4&v=20260329",
+   "quote": "《须经公司批准的特殊物品项目》……2 体育运动用枪支 3 自行车"
+  },
+  {
+   "category": "child",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線兒童行李",
+   "text": "以公布全價 5 折購買兒童票者，額度比照該艙等全價票，經濟艙為 20 公斤、商務艙為 30 公斤。以其他艙位價格購票的兒童，依該艙位額度。",
+   "source": "https://www.gxairlines.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "儿童票若按照对应服务等级成人适用普通票价50%的价格销售、且运价基础为CCH50/YCH50的，行李规则参照C/Y舱规则办理。"
+  }
+ ],
+ "gaps": [
+  "南寧－曼谷「簡惠經濟艙」產品表寫 2 件共 46 公斤，比票價較高的「超惠」還多。運輸總條件則寫曼谷線 V/N/A/U/T 艙無免費託運。已照較新的產品表列出，實際以票面為準。",
+  "國際線三邊和上限：行李須知與運輸總條件寫 203 公分，收費標準頁仍寫 158 公分，已採前者。",
+  "登機門費用：國內運輸總條件寫 240 元，收費標準頁寫 300 元，已採較新的 240 元。",
+  "行李須知寫全服務航線的 G 艙有 20 公斤，產品表的往返自由行只寫 10 公斤。全服務航線是否等於精品航線，官網沒有說明。",
+  "「明折明扣」同名產品依訂位艙等有不同額度，因此以 RBD 列出。官網沒有公布英文票種名稱。",
+  "官網沒有公布一般運動器材的收費方式，只說自行車與運動槍枝須經批准。",
+  "悅享、舒享國際艙的舊頁面寫 1 件 23 公斤，產品表寫 2 件，已採產品表。",
+  "官網只在泰國、寮國、越南、新加坡線列出悅享、舒享國際艙，其他國際線是否販售無法確認，因此未列。",
+  "國內機票「往返自由行」在精品航線是否放寬到 20 公斤，產品表沒有註明，仍列 10 公斤。"
+ ],
+ "checkedOn": "2026-12-23"
+}

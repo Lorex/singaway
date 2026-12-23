@@ -1,0 +1,272 @@
+{
+ "iata": "JV",
+ "name": "熊皮航空／佩里梅特航空",
+ "nameEn": "Bearskin Airlines / Perimeter Aviation",
+ "country": "CA",
+ "website": "https://perimeter.ca",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://perimeter.ca/allowance/",
+  "https://perimeter.ca/special-items/",
+  "https://perimeter.ca/service-fees/",
+  "https://perimeter.ca/fare-options/",
+  "https://perimeter.ca/restricted-and-prohibited-items/",
+  "https://perimeter.ca/travelling-with-pets/",
+  "https://perimeter.ca/children-and-family/",
+  "https://perimeter.ca/wp-content/uploads/2024/07/Domestic_-Tariff_0817.pdf",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=JV"
+ ],
+ "notes": "Perimeter Aviation 與旗下 Bearskin Airlines 共用代碼 JV 與同一份行李規則，只飛加拿大曼尼托巴與安大略國內線。Fixed、Flex、Plus、Freedom 與 Connecting Rewards 各票種額度相同。31 公斤（70 磅）是個人物品、手提與託運全部加總的上限。小型機放不下手提時，會改為登機口寄放（Valet）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 3,
+   "totalKg": 31,
+   "maxLinearCm": 157,
+   "source": "https://perimeter.ca/allowance/",
+   "quote": "Maximum combined weight of entire allowance is 31 kg (70 lbs)."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "maxCm": [
+    40,
+    33,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://perimeter.ca/allowance/",
+   "quote": "Carry-on baggage must fit in the baggage sizer located at check-in and the gate. … 40 x 33 x 20 cm (16 x 13 x 8 in) or less"
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "全部行李合計 70 磅",
+   "text": "個人物品、手提與託運行李加起來不得超過 31 公斤（70 磅），手提沒有另外的重量額度。",
+   "source": "https://perimeter.ca/service-fees/",
+   "quote": "When personal item, carry-on, and checked baggage are combined, they do not exceed 70 lbs."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李",
+   "text": "超重、超過 157 公分或超過 3 件的部分都算超額行李，最多 2 件、合計 31 公斤，每件三邊合計不超過 292 公分，按磅計費。Bearskin 航線每磅 3.28 加元，溫尼伯到 Thompson 每磅 3.58 加元。視空間收運，可能不與旅客同班。",
+   "fee": "依航線每磅 1.15–6.41 加元，另加稅",
+   "source": "https://perimeter.ca/service-fees/",
+   "quote": "Excess bag fees are applied for items overweight, oversize, and over piece count. Excess is calculated per pound when the size and weight restrictions are met, plus applicable taxes."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與超大改走貨運",
+   "text": "單件超過 31 公斤，或長寬高合計超過 292 公分，都不能當行李託運，必須改走貨運並付貨運費。",
+   "kg": 31,
+   "source": "https://perimeter.ca/allowance/",
+   "quote": "Items considered overweight or oversize must be shipped as cargo, and cargo rates apply."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機口寄放（Valet）",
+   "text": "部分小型機放不下手提行李，可改在登機口寄放 1 件，上限 55×40×23 公分，下機後立即領回。這件會計入託運額度，須先在櫃檯秤重掛牌；證件、現金、電子產品與藥品不可放在裡面。",
+   "source": "https://perimeter.ca/allowance/",
+   "quote": "Valet Service forms part of the checked baggage allowance and will be stowed in the aircraft baggage compartment."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒用品",
+   "text": "抱在腿上的嬰兒沒有自己的行李額度，但可免費帶 1 件嬰兒用品，限安全座椅、遊戲床或嬰兒車，登機時可在登機口寄放。四輪拖車或推車式拖車不能替代。",
+   "pieces": 1,
+   "source": "https://perimeter.ca/special-items/",
+   "quote": "One piece of child/infant equipment (infant restraint system, playpen or stroller) are permitted at no charge"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "付費兒童",
+   "text": "已購票占位的兒童享有與成人相同的行李額度。",
+   "source": "https://perimeter.ca/special-items/",
+   "quote": "Fare-paying children are permitted regular baggage allowance."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "釣具、高爾夫與運動器材",
+   "text": "釣具、高爾夫球具等須裝在運輸用硬殼箱，並受一般行李的重量與尺寸限制。包裝不符時要簽免責標籤才收運。",
+   "source": "https://perimeter.ca/special-items/",
+   "quote": "All sporting equipment is subject to the Baggage Allowance weight and size restrictions."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器符合手提尺寸就能帶上機。較大的可登機口寄放或託運，須裝硬殼箱，並計入託運的重量與尺寸額度；軟殼箱要簽免責標籤。",
+   "source": "https://perimeter.ca/special-items/",
+   "quote": "Musical instruments must be packed in a hard-sided case for protection."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與醫療輔具",
+   "text": "可在行李額度外免費帶 1 件個人輪椅、行動輔具或醫療器材。含電池的器材請事先聯絡確認。",
+   "source": "https://perimeter.ca/special-items/",
+   "quote": "you can bring one such item at no extra charge, beyond the standard baggage allowance."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源與備用鋰電池只能放手提，須個別包裝或貼住電極，不可託運或登機口寄放。160 Wh 以下的鋰電池每人最多 2 顆，超過 160 Wh 一律禁止。Anker A1647、A1681、A1689 行動電源因召回禁止攜帶。",
+   "source": "https://perimeter.ca/restricted-and-prohibited-items/",
+   "quote": "Spare lithium batteries of any type are prohibited in checked baggage and carry-out because of the potential fire hazard."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "須在 24 小時前向客服預訂。客艙寵物 50 加元，占手提額度。託運寵物算 1 件託運行李，含籠上限 120 磅、三邊合計 90 吋；23–50 磅 70 加元，51 磅以上 100 加元。均另加稅。10/15 至 4/15 有低溫限制，Metro 機型期間不收託運寵物。",
+   "fee": "50–100 加元，另加稅",
+   "source": "https://perimeter.ca/travelling-with-pets/",
+   "quote": "Pets count toward your carry-on baggage allowance and must fit under the seat in front of you."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "與加拿大航空聯程",
+   "text": "同一張票第一段由加拿大航空執飛時，全程適用加航的託運規則與費用；第一段由 Bearskin 執飛時，全程適用 Perimeter/Bearskin 的規則。",
+   "source": "https://perimeter.ca/allowance/",
+   "quote": "If the first flight segment on your ticket is operated by Air Canada, their checked baggage guidelines, allowances, and fees will apply for that flight and all other flights in your itinerary."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "酒類與毒品",
+   "text": "酒類與毒品在所有航班都禁止攜帶，手提、託運與超額行李皆同，被查到可能遭拒絕登機。",
+   "source": "https://perimeter.ca/restricted-and-prohibited-items/",
+   "quote": "Alcohol and illegal drugs are strictly prohibited on all flights, in checked baggage, excess baggage, or carry-on."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "獵槍與彈藥",
+   "text": "槍枝、槍枝零件與彈藥只能託運，不能放手提或登機口寄放。彈藥屬危險物品，須符合危險物品運送規定。",
+   "source": "https://perimeter.ca/restricted-and-prohibited-items/",
+   "quote": "Guns and Firearms … Ammunition: Carry-on Prohibited, Valet Service Prohibited, Checked Baggage Allowed"
+  }
+ ],
+ "gaps": [
+  "官網上的國內運送條款（該頁 2020-06-18 生效）仍寫合計 60 磅、託運 4 件、每件三邊合計 228 公分，與現行行李頁不同。採較新的行李頁。",
+  "官網同頁對 70 磅的公制寫 31 公斤，依官網數字記錄。",
+  "免費託運每件上限為三邊合計 157 公分，超額行李表寫 160–292 公分，157 至 160 公分之間沒有說明。",
+  "官網沒有公布手提行李單獨的重量上限，只有全部行李合計 31 公斤。"
+ ]
+}

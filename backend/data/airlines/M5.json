@@ -1,0 +1,347 @@
+{
+  "iata": "M5",
+  "name": "Kenmore Air",
+  "nameEn": "Kenmore Air",
+  "country": "US",
+  "website": "https://kenmoreair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://kenmoreair.com/terms-conditions-flights/",
+    "https://kenmoreair.com/faq/",
+    "https://kenmoreair.com/seattle-boeing-field/",
+    "https://kenmoreair.com/friday-harbor/",
+    "https://kenmoreair.com/eastsound/",
+    "https://kenmoreair.com/tacoma/",
+    "https://kenmoreair.com/international-tariffs/",
+    "https://kenmoreair.com/wp-content/uploads/2022/03/Tariff-for-International-Scheduled-Service.pdf",
+    "https://kenmoreair.com/wp-content/uploads/2026/11/BaggageChart_1.jpg"
+  ],
+  "notes": "西雅圖的水上飛機與小型陸上飛機航空，飛聖胡安群島及加拿大卑詩省。額度依機型而定，不分票種：水上飛機 25 磅，陸上飛機 50 磅。陸上飛機由波音機場（BFI）飛往 Friday Harbor 機場（FRD）與 Eastsound（ESD），另有季節性洛佩茲島航班，其餘航線以水上飛機計。所有隨身物品都要過磅並計入額度。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 11,
+      "maxLinearCm": 127,
+      "notes": "水上飛機額度，所有託運、手提與個人物品合併計算，不限件數。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Seaplane: 25 lbs (11 kg) per person. No single item may exceed 50 linear inches (127 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "totalKg": 11,
+      "maxLinearCm": 127,
+      "notes": "水上飛機額度，所有託運、手提與個人物品合併計算，不限件數。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Seaplane: 25 lbs (11 kg) per person. No single item may exceed 50 linear inches (127 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BFI",
+        "ESD",
+        "FRD"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "maxLinearCm": 157,
+      "notes": "陸上飛機額度，所有託運、手提與個人物品合併計算，不限件數。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Land plane: 50 lbs (23 kg) per person. No single item may exceed 62 linear inches (157 cm)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 11,
+      "maxLinearCm": 127,
+      "totalIncludesPersonal": true,
+      "notes": "水上飛機沒有另外的手提額度，重量與託運行李合併計算。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Everything you bring is weighed, including purses, backpacks, laptops and other personal items."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "totalKg": 11,
+      "maxLinearCm": 127,
+      "totalIncludesPersonal": true,
+      "notes": "水上飛機沒有另外的手提額度，重量與託運行李合併計算。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Everything you bring is weighed, including purses, backpacks, laptops and other personal items."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BFI",
+        "ESD",
+        "FRD"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "maxLinearCm": 157,
+      "totalIncludesPersonal": true,
+      "notes": "陸上飛機沒有另外的手提額度，重量與託運行李合併計算。個人物品三邊合計上限 91 公分。",
+      "source": "https://kenmoreair.com/faq/",
+      "quote": "Personal items may not exceed 36 linear inches (91cm) (length + width + height)."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "現場支付超額行李",
+      "text": "報到時才付費的超額行李每磅 1 美元，依航段分別計費，有空位才運送，可能改搭後續航班。國際線行李必須與旅客同機，機上有空位才收。",
+      "fee": "每磅 USD 1（2027 年起 USD 2）",
+      "source": "https://kenmoreair.com/faq/",
+      "quote": "flown on a strictly standby basis for a fee of $1/lb. ($2.20/kg)"
+    },
+    {
+      "category": "upcoming",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "現場超額費調漲",
+      "text": "2027 年 1 月 1 日之後，報到時支付的超額行李費由每磅 1 美元調為 2 美元。",
+      "fee": "每磅 USD 2",
+      "effectiveFrom": "2027-01-01",
+      "source": "https://kenmoreair.com/faq/",
+      "quote": "NOTE: $2/lb after Jan 1, 2027"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "預購保證超額行李",
+      "text": "超出額度的部分可事先預購，保證同機。聖胡安群島、維多利亞及陸上飛機航線，超出 50 磅以內收 75 美元、51–100 磅收 199 美元；卑詩內灣航線分別收 175、399 美元。超出 100 磅請洽客服。",
+      "fee": "每人每航段 USD 75–399",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Guaranteed excess travels on your flight. It is extra weight on top of your allowance"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件重量上限",
+      "text": "所有航班的單件行李都不可超過 50 磅（23 公斤）。",
+      "kg": 23,
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "On all flights, no single item may weigh more than 50 lbs (23 kg)."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件尺寸上限",
+      "text": "水上飛機單件三邊合計上限為 50 吋（127 公分），陸上飛機為 62 吋（157 公分）。超過的物品可能放不進飛機，請先聯絡客服。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Items larger than the size limits above may not fit our aircraft."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒與兒童用品",
+      "text": "抱在腿上的嬰兒沒有行李額度。安全座椅不能在客艙使用，須放行李艙，並與嬰兒車一起計入同行成人的額度。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Infants on a lap do not receive a baggage allowance. Car seats and strollers count toward the accompanying adult’s allowance."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "不收運的運動器材",
+      "text": "定期航班不收運滑雪板、單板、自行車和一般尺寸的高爾夫球袋。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Skis, snowboards, bicycles and full-size golf bags cannot be accommodated on scheduled flights."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "輕便高爾夫球袋",
+      "text": "每人可帶 1 個輕便球袋，約裝 6 支球桿，上限 25 磅（11 公斤）。水上飛機不占行李額度，但須預訂並付費；陸上飛機免費，但行李總重須在 50 磅內。",
+      "kg": 11,
+      "fee": "水上飛機每航段 USD 25",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Sunday golf bags: one lightweight bag (about 6 clubs, 25 lbs maximum) per passenger."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "同行旅客合併額度",
+      "text": "同一訂位且一起報到的旅客可以合併計算額度，例如 2 位水上飛機旅客共可帶 50 磅。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Passengers on the same reservation who check in together may combine their allowances."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "鋰電池",
+      "text": "散裝鋰電池列為禁止攜帶的危險物品，託運或隨身都不行。官網未另外說明行動電源。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "scuba tanks, propane cylinders and loose lithium batteries"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "槍械",
+      "text": "攜帶槍械請在訂位時告知，登機前須填寫槍械申報表。往返加拿大須遵守美加兩國的槍械規定。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Passengers carrying firearms must complete a Firearms Declaration before boarding"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "寵物",
+      "text": "犬貓須事先預訂，每班原則上只收 1 隻。水上飛機 25 磅內、陸上飛機 50 磅內免費，但計入主人的行李額度。更重者單程收 85 或 189 美元；水上飛機超過 100 磅須洽客服。國際線須附疫苗紀錄與健康證明。",
+      "fee": "超過免費重量者單程 USD 85 或 189",
+      "source": "https://kenmoreair.com/faq/",
+      "quote": "Pets up to the weights below travel at no charge, but their weight counts toward the owner’s baggage allowance."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "輔具",
+      "text": "機艙空間小，部分行動輔具無法載運，航站與碼頭也不提供輪椅。旅客須能在少許協助下上下飛機，有需求請在訂位前聯絡客服。",
+      "source": "https://kenmoreair.com/terms-conditions-flights/",
+      "quote": "Cabins are small, and some mobility devices cannot be carried."
+    }
+  ],
+  "gaps": [
+    "預購超額行李：條款頁（2026-11-20）的圖表寫超出額度 50 磅以內、51–100 磅兩級；常見問題頁的表格寫水上飛機 26–50、51–100 磅，陸上飛機 51–100、101–150 磅。各級金額相同，採條款頁的級距。",
+    "現場超額費：條款頁（2026-11-20）直接寫每磅 USD 2，常見問題頁（2026-11-23 更新）寫目前 USD 1、2027-01-01 後 USD 2。採常見問題頁。",
+    "官網仍掛 2011 年生效的國際線運價規章，水上飛機額度寫 24 磅，與現行條款頁的 25 磅不同。採條款頁。",
+    "官網沒有樂器與行動電源的專門規定。",
+    "季節性洛佩茲島陸上飛機航班：以波音機場（BFI）為起訖點者依陸上飛機計算。同一地點也可能有水上飛機停靠，實際額度依機型而定。"
+  ]
+}

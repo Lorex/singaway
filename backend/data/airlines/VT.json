@@ -1,0 +1,179 @@
+{
+  "iata": "VT",
+  "name": "大溪地航空",
+  "nameEn": "Air Tahiti",
+  "country": "PF",
+  "website": "https://www.airtahiti.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://airtahiti.com/checked-baggage",
+    "https://www.airtahiti.com/carry-on-baggage",
+    "https://www.airtahiti.com/en/fares-overview",
+    "https://www.alternativeairlines.com/air-tahiti",
+    "https://www.budgetair.co.uk/airlines/air-tahiti",
+    "https://baggagepolicies.com/air-tahiti-baggage-policy/",
+    "https://us.airtahitinui.com/baggage-allowances"
+  ],
+  "notes": "官網有機器人驗證，無法開啟原頁；標準票與 Premium 額度取自搜尋引擎對官網頁面的摘要，Z 艙 46 公斤與隨身物品規定是第三方訂票平台資料，請以機票記載為準。適用法屬玻里尼西亞離島航線。Premium（C 艙）歸為商務艙。經濟艙只憑艙等時為 23 至 46 公斤，一般票是 23 公斤。與國際線的 Air Tahiti Nui（TN）是不同公司。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/S/V"
+      ],
+      "from": [
+        "PF"
+      ],
+      "to": [
+        "PF"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "rbd": true,
+      "source": "https://airtahiti.com/checked-baggage",
+      "quote": "allowance of 23 kg (50 lb) per passenger on standard Y, S or V class tickets, or two 23 kg pieces in Premium (class C)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Z"
+      ],
+      "from": [
+        "PF"
+      ],
+      "to": [
+        "PF"
+      ],
+      "scope": "domestic",
+      "totalKg": 46,
+      "rbd": true,
+      "notes": "第三方資料：Z 艙是加重額度的特別票，官網原文未能核對。",
+      "source": "https://www.budgetair.co.uk/airlines/air-tahiti",
+      "quote": "Seats are available in Y (Standard) and Z (Special) classes … Size and bag number allowances are the same in Special Class, although you have a higher weight limit of 46 kg (100 lb)."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Premium"
+      ],
+      "from": [
+        "PF"
+      ],
+      "to": [
+        "PF"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://airtahiti.com/checked-baggage",
+      "quote": "allowance of 23 kg (50 lb) per passenger on standard Y, S or V class tickets, or two 23 kg pieces in Premium (class C)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "PF"
+      ],
+      "to": [
+        "PF"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "source": "https://www.airtahiti.com/carry-on-baggage",
+      "quote": "5 kg (11 lb) for the islands of French Polynesia in Eco and 10 kg in Premium"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "PF"
+      ],
+      "to": [
+        "PF"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "source": "https://www.airtahiti.com/carry-on-baggage",
+      "quote": "5 kg (11 lb) for the islands of French Polynesia in Eco and 10 kg in Premium"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "PF"
+      ],
+      "to": [
+        "PF"
+      ],
+      "scope": "domestic",
+      "title": "小飛機沒有額外個人物品額度",
+      "text": "機隊以小型螺旋槳飛機為主，筆電、相機、手提包與外套都要算進手提額度，不像國際線可另帶個人物品（第三方資料）。",
+      "source": "https://www.alternativeairlines.com/air-tahiti",
+      "quote": "do not allow them to grant additional cabin allowance for your accessories such as laptops, cameras, handbags, clothes etc."
+    },
+    {
+      "category": "other",
+      "from": [
+        "PF"
+      ],
+      "to": [
+        "PF"
+      ],
+      "scope": "domestic",
+      "title": "手提超規會改為託運",
+      "text": "手提行李超過重量或尺寸時，即使已完成報到也可能改放貨艙，航空公司以有限責任方式收運；併計後超過託運額度則須付費（第三方資料）。",
+      "source": "https://www.alternativeairlines.com/air-tahiti",
+      "quote": "If your hand baggage exceeds the permitted weight and size limits, it may be transferred to the hold, even after check-in."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "PF"
+      ],
+      "to": [
+        "PF"
+      ],
+      "scope": "domestic",
+      "title": "與大溪地努伊航空聯程的額度",
+      "text": "離島航段與大溪地努伊航空（TN）國際線開在同一張票時，依主要承運人規則適用 TN 的行李額度；分開購票則離島航段照大溪地航空自己的額度計算。",
+      "source": "https://us.airtahitinui.com/baggage-allowances",
+      "quote": "BORA BORA – AUCKLAND | Air Tahiti | Air Tahiti Nui | The MSC is Air Tahiti Nui because it is the 1st carrier to operate an international route"
+    }
+  ],
+  "gaps": [
+    "官網 airtahiti.com 與 airtahiti.pf 均被機器人驗證或封鎖頁擋下，複核時重試仍為 403，沒有讀到原頁",
+    "familySets 依官網摘要（Y/S/V、C）與第三方訂票平台（Y 標準、Z 特別）合併列出，未能用官網票價表確認已列全",
+    "官網票價比較表摘要另有 46 公斤／手提 10 公斤與 64 公斤／手提 12 公斤兩欄，無法確認對應票種，未採用",
+    "Premium 手提重量來源不一：官網摘要為 10 公斤，第三方網站寫 5 公斤，採官網摘要",
+    "手提尺寸來源不一：訂票平台寫 45×35×20 公分，2026 年的部落格寫 55×35×25 公分，未採用",
+    "託運件數（1 或 3 件）與單件尺寸（150 或 158 公分）來源不一，未填；嬰兒額度查無資料",
+    "單件上限 25 公斤、超重費依航線與公斤計算、衝浪板 1.8 公尺內可託運、潛水員多 5 公斤，只見於單一部落格，未收錄為規則",
+    "樂器、鋰電池與行動電源規定查無資料",
+    "庫克群島拉羅東加航線的額度與是否仍營運未能確認，未列入"
+  ],
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/S/V",
+        "RBD Z"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Premium"
+      ]
+    }
+  ]
+}

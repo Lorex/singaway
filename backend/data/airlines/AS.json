@@ -1,0 +1,1240 @@
+{
+  "iata": "AS",
+  "name": "阿拉斯加航空",
+  "nameEn": "Alaska Airlines",
+  "country": "US",
+  "website": "https://www.alaskaair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+    "https://www.alaskaair.com/content/travel-info/baggage/carry-on-luggage",
+    "https://www.alaskaair.com/content/travel-info/baggage/baggage-fee-waivers-exceptions",
+    "https://www.alaskaair.com/content/travel-info/baggage/special-baggage/traveling-with-sporting-equipment",
+    "https://www.alaskaair.com/content/travel-info/baggage/special-baggage/traveling-with-musical-instruments",
+    "https://www.alaskaair.com/content/travel-info/baggage/prohibited-items/spare-batteries-electronic-devices",
+    "https://www.alaskaair.com/content/legal/contract-of-carriage/rule-15",
+    "https://www.alaskaair.com/content/travel-info/optional-services-fees"
+  ],
+  "notes": "適用由阿拉斯加航空或夏威夷航空行李規則管轄的行程；AS 班號但由美國航空、英航、日航、卡達等夥伴營運的班次，可能改用營運航司規則。官網的北美洲含中美洲與夏威夷。Premium Class 是加大腿部空間的經濟座位，額度同 Main；豪華經濟艙與洲際頭等艙只在共掛班次販售。額度採 2026-04-10 起開票的國內標準，以及 2026-11-16 起開票的 Saver 國際標準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Main"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Main",
+        "Main Cabin",
+        "Main Preferred",
+        "Premium Class"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "pieces": 0,
+      "scope": "domestic",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Standard bag | Free | $45 USD | $55 USD"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "scope": "domestic",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "First Class | Free | Free up to 70 lbs. | Free up to 70 lbs."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "scope": "domestic",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Purchase up to Business/First Class and receive 2 free bags at 70 lbs."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Main",
+        "Main Cabin",
+        "Main Preferred",
+        "Premium Class"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "pieces": 0,
+      "scope": "international",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Standard bag | Free | $45 USD | $55 USD"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "scope": "international",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "First Class | Free | Free up to 70 lbs. | Free up to 70 lbs."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "scope": "international",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Purchase up to Business/First Class and receive 2 free bags at 70 lbs."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Main",
+        "Main Cabin",
+        "Main Preferred",
+        "Premium Class"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Main | Free | Free up to 50 lbs. | $100 USD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 0,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Saver (Ticketed on or after 11/16/26) | Free | $75 USD | $100 USD"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Premium Economy (Codeshare Only) | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Business Class | Free | Free up to 70 lbs. | Free up to 70 lbs."
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 3,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "First Class | Free | Free up to 70 lbs. | Free up to 70 lbs. | Free up to 70 lbs."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Main",
+        "Main Cabin",
+        "Main Preferred",
+        "Premium Class"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@NORTHEAST_ASIA",
+        "@SOUTHEAST_ASIA",
+        "@SOUTH_ASIA"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Main | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@NORTHEAST_ASIA",
+        "@SOUTHEAST_ASIA",
+        "@SOUTH_ASIA"
+      ],
+      "pieces": 0,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Saver (Ticketed on or after 11/16/26) | Japan / Other | Free | $75 USD | $100 USD"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@NORTHEAST_ASIA",
+        "@SOUTHEAST_ASIA",
+        "@SOUTH_ASIA"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Premium Economy (Codeshare Only) | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@NORTHEAST_ASIA",
+        "@SOUTHEAST_ASIA",
+        "@SOUTH_ASIA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Business Class | Free | Free up to 70 lbs. | Free up to 70 lbs."
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@NORTHEAST_ASIA",
+        "@SOUTHEAST_ASIA",
+        "@SOUTH_ASIA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "First Class | Free | Free up to 70 lbs. | Free up to 70 lbs. | $200 USD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Main",
+        "Main Cabin",
+        "Main Preferred",
+        "Premium Class"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "KR"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Main | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "KR"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Saver | Korea | Free | Free up to 50 lbs | $100 USD / 100,000 KRW"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Main",
+        "Main Cabin",
+        "Main Preferred",
+        "Premium Class"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@AUSTRALIA_NZ",
+        "@PACIFIC_ISLANDS"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Main | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@AUSTRALIA_NZ",
+        "@PACIFIC_ISLANDS"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Premium Economy (Codeshare Only) | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@AUSTRALIA_NZ",
+        "@PACIFIC_ISLANDS"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Business Class | Free | Free up to 70 lbs. | Free up to 70 lbs."
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@AUSTRALIA_NZ",
+        "@PACIFIC_ISLANDS"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "First Class | Free | Free up to 70 lbs. | Free up to 70 lbs. | $200 USD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Main",
+        "Main Cabin",
+        "Main Preferred",
+        "Premium Class"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "AU"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Main | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "AU"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Saver | Australia | Free | Free up to 50 lbs. | $200 USD/ 300 AUD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Main",
+        "Main Cabin",
+        "Main Preferred",
+        "Premium Class"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "PF"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Main | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "PF"
+      ],
+      "pieces": 0,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Saver | French Polynesia | Free | $75 USD | $100 USD"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "AU",
+        "NZ",
+        "CK"
+      ],
+      "pieces": 3,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "First Class (Codeshare Only) | Australia | Free | Free up to 70 lbs. | Free up to 70 lbs. | Free up to 70 lbs."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Main",
+        "Main Cabin",
+        "Main Preferred",
+        "Premium Class"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@MIDDLE_EAST",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Main | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@MIDDLE_EAST",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "pieces": 0,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Saver | Free | $75 USD | $100 USD"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@MIDDLE_EAST",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Premium Economy (Codeshare Only) | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@MIDDLE_EAST",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Business Class | Free | Free up to 70 lbs. | Free up to 70 lbs."
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@MIDDLE_EAST",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "First Class | Free | Free up to 70 lbs. | Free up to 70 lbs. | $200 USD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Main",
+        "Main Cabin",
+        "Main Preferred",
+        "Premium Class"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Main | Free | Free up to 50 lbs. | $100"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 0,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Saver | Free | $75 USD | $100"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Premium Economy (Codeshare Only) | Free | Free up to 50 lbs. | Free up to 50 lbs."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Business Class | Free | Free up to 70 lbs. | Free up to 70 lbs."
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 3,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "First Class | Free | Free up to 70 lbs. | Free up to 70 lbs. | Free up to 70 lbs."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/carry-on-luggage",
+      "quote": "One piece of carry-on sized luggage (maximum dimension 22\" x 14\" x 9\" or 45 linear inches, including wheels and handle) will be allowed free of charge."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/carry-on-luggage",
+      "quote": "One piece of carry-on sized luggage (maximum dimension 22\" x 14\" x 9\" or 45 linear inches, including wheels and handle) will be allowed free of charge."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/carry-on-luggage",
+      "quote": "One piece of carry-on sized luggage (maximum dimension 22\" x 14\" x 9\" or 45 linear inches, including wheels and handle) will be allowed free of charge."
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/carry-on-luggage",
+      "quote": "One piece of carry-on sized luggage (maximum dimension 22\" x 14\" x 9\" or 45 linear inches, including wheels and handle) will be allowed free of charge."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與兒童座椅免費託運",
+      "text": "帶嬰幼兒同行時，嬰兒車與汽車安全座椅可免費託運，不計入行李額度。電動嬰兒車的電池必須能徒手拆下並帶上飛機。",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/baggage-fee-waivers-exceptions",
+      "quote": "Strollers and car seats - when traveling with infants or children."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "BS"
+      ],
+      "title": "北美洲行李費",
+      "text": "北美洲（含中美洲與夏威夷）經濟艙第 1 件 45 美元、第 2 件 55 美元，第 3 件起每件 200 美元；每件上限 23 公斤、三邊和 158 公分。",
+      "fee": "USD 45／55／200（2026-04-10 起開票）",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Standard bag | Free | $45 USD | $55 USD | $200 USD | $200 USD per bag"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "HNL",
+        "OGG",
+        "KOA",
+        "LIH",
+        "ITO"
+      ],
+      "to": [
+        "HNL",
+        "OGG",
+        "KOA",
+        "LIH",
+        "ITO"
+      ],
+      "title": "夏威夷島際線行李費",
+      "text": "全程在夏威夷州內的航程，第 1 件 30 美元、第 2 件 40 美元，第 3 件起每件 50 美元；超重 32 公斤以內 35 美元、32 至 45 公斤 70 美元，超大 35 美元。",
+      "scope": "domestic",
+      "fee": "USD 30／40／50",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Passengers traveling wholly in the state of Hawaii | Free | $30 USD | $40 USD | $50 USD"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線加購與超件費",
+      "text": "Saver 多數國際線第 1 件 75 美元、第 2 件 100 美元；Main 往返歐洲與南美洲第 2 件 100 美元。超出額度的件數多為每件 200 美元，非洲與中東 250 美元，部分太平洋航點 150 美元。",
+      "scope": "international",
+      "fee": "USD 75–250，依地區而定",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Main | Great Britain | Free | Free up to 50 lbs. | $100 USD/£75 | $200 USD/£150"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Saver 國際線舊票沿用 Main 額度",
+      "text": "Saver 國際線的收費標準適用 2026 年 11 月 16 日起開立的機票；在此之前開立的 Saver 機票，託運額度比照 Main。",
+      "scope": "international",
+      "cabins": [
+        "economy"
+      ],
+      "families": [
+        "Saver"
+      ],
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Saver ticketed on or before 11/15/26 to follow main cabin baggage rates"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "北美洲航線 23 至 32 公斤收 100 美元，32 至 45 公斤收 200 美元；頭等艙前 2 件可達 32 公斤免費。超過 45 公斤不收；歐洲、澳洲、紐西蘭、庫克群島與法屬玻里尼西亞航線超過 32 公斤就不收。",
+      "kg": 45,
+      "fee": "USD 100／200 每件（北美洲）",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Overweight bag (51-70 lbs.) $100 USD per bag; Overweight bag (71-100 lbs.) $200 USD per bag"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李費",
+      "text": "三邊和超過 158 公分（62 吋）、不超過 292 公分（115 吋）的行李，多數航線每件收 200 美元，部分太平洋航點 150 美元。行李費、超重費與超大費會分別計算後相加。",
+      "maxLinearCm": 292,
+      "fee": "USD 200 每件（多數航線）",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Overweight and Oversize fees compound with base bag fees, and with each other"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "腳踏車、滑雪板、高爾夫球具等可託運，按一般行李收費，三邊和上限 292 公分。滑雪板與高爾夫球具在此上限內免收超大費；腳踏車超過 32 公斤才收超重費，其他多數器材為 23 公斤。衝浪板另有機型尺寸限制。",
+      "maxLinearCm": 292,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/special-baggage/traveling-with-sporting-equipment",
+      "quote": "Oversize fees are waived for select sporting equipment (see individual item requirements)"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "小型樂器可當作 1 件手提，只要能安全收納，尺寸可略超標準。大型樂器可加購座位，或裝入專用箱託運，重量上限約 75 公斤（165 磅）；編號 1–1999 航班三邊和上限 381 公分，支線航班 292 公分，並加收超重或超大費。",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/special-baggage/traveling-with-musical-instruments",
+      "quote": "Small musical instruments may count as your one carry-on bag and may exceed the Standard carry-on dimensions"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "每人最多 2 個行動電源，各不超過 100 Wh，須放在伸手可及處，不可放頭頂置物櫃、不可託運，也不可用機上電源充電，滑行與起降時不可使用。100 至 160 Wh 的備用電池每人最多 2 顆，只能手提。",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/prohibited-items/spare-batteries-electronic-devices",
+      "quote": "Rated at 100 wh. per power banks. No more than 2 power banks per guest Placed within arm's reach of guest while onboard"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動滑板與智慧行李箱",
+      "text": "平衡車、電動滑板等含鋰電池的代步玩具不可手提或託運。智慧行李箱的電池必須不用工具就能拆下，否則不收；託運時電池要拆下帶上飛機。",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/prohibited-items/spare-batteries-electronic-devices",
+      "quote": "Bags with non-removable lithium batteries, power banks, or that require a tool for removal will not be accepted as checked or carry-on baggage."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動輔具免費",
+      "text": "輪椅等行動輔具與醫療輔助器材可免費託運，不計入行李額度。",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/baggage-fee-waivers-exceptions",
+      "quote": "Mobility aids and medical assistive devices"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員、卡友與居民免費行李",
+      "text": "Atmos Rewards Silver（寰宇一家 Ruby）免費 1 件、Gold（Sapphire）2 件、Platinum 以上（Emerald）3 件，每件 23 公斤。符合資格的聯名卡友 1 件；阿拉斯加居民 Club 49 與夏威夷居民 Huaka‘i 會員另有優惠。各項免費額度不可累加。",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags",
+      "quote": "Highest applicable allowance applies—benefits do not stack."
+    },
+    {
+      "category": "route",
+      "from": [
+        "BIL",
+        "BZN",
+        "JAC",
+        "FCA",
+        "SUN",
+        "EGE",
+        "YLW",
+        "BET",
+        "ADQ",
+        "OME",
+        "OTZ",
+        "BRW",
+        "DLG",
+        "AKN"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "部分機場限制託運件數",
+      "text": "滑雪季（11 月 15 日至隔年 3 月 1 日）往返比靈斯、博茲曼、傑克遜霍爾、卡利斯佩爾、太陽谷每人限託運 1 件，基洛納到 3 月 31 日。傑克遜霍爾 6 至 8 月、韋爾（EGE）全年也限 1 件。貝塞爾、科迪亞克、諾姆等阿拉斯加航點全年限 2 件，多出的件數候補運送。",
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/baggage-fee-waivers-exceptions",
+      "quote": "No more than 1 checked bag per person Additional baggage may be checked and accepted on a standby, space-available basis."
+    },
+    {
+      "category": "route",
+      "from": [
+        "GDL",
+        "GUA"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "瓜地馬拉市與瓜達拉哈拉限託運 2 件",
+      "text": "從瓜地馬拉市出發的航班全年每人最多託運 2 件（飛往瓜地馬拉市不受限）；往返瓜達拉哈拉的航班在 11 月 15 日至隔年 1 月 15 日也是最多 2 件。兩者都不收超件、超大與超重行李。",
+      "pieces": 2,
+      "source": "https://www.alaskaair.com/content/travel-info/baggage/baggage-fee-waivers-exceptions",
+      "quote": "No more than 2 checked bags per person No excess, oversize, or overweight bags allowed."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物費單程計算：客艙每籠 100 美元，貨艙每籠 200 美元；全程在夏威夷州內為 35 與 60 美元。",
+      "fee": "USD 100（客艙）／200（貨艙）",
+      "source": "https://www.alaskaair.com/content/travel-info/optional-services-fees",
+      "quote": "Pet in cabin: $100 USD per kennel"
+    }
+  ],
+  "gaps": [
+    "舊資料只有美國國內頭等艙 2 件、未列重量；官網確認每件 32 公斤，並補上經濟艙、商務艙與各國際區域。",
+    "官網大洋洲表的 Saver 只列澳洲與法屬玻里尼西亞，紐西蘭、庫克群島、美屬薩摩亞及其他航點的 Saver 額度未公布，因此留空。",
+    "Saver 新制的起算日，同頁註腳有 2026-11-15 與 2026-11-16 兩種寫法；欄位標題為 11/16 起開票，採此日期。",
+    "官網飛行體驗頁仍寫 Saver 飛歐洲 1 件、日韓 2 件，與託運行李頁新制不同，採較新的託運行李頁。",
+    "超大行李上限：託運行李頁為 292 公分（115 吋），運送條款國際線寫 206 公分（80 吋），兩者不一致。",
+    "官網未逐一列出加勒比海航點屬於哪一區，巴哈馬依地理位置歸入北美洲。",
+    "高加索與中亞未列入官網區域說明，未收錄。",
+    "官網未提供不占位嬰兒的託運件數與重量，只說明嬰兒車與安全座椅免費。",
+    "核對時官網回應 406，無法再次開啟；改以同日稍早存下的官網原始頁面逐條比對，數字全部相符。"
+  ]
+}

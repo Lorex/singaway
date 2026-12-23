@@ -1,0 +1,222 @@
+{
+ "iata": "WU",
+ "name": "Western Air",
+ "nameEn": "Western Air (Bahamas)",
+ "country": "BS",
+ "website": "https://www.westernairbahamas.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.westernairbahamas.com/travel-guide/",
+  "https://www.westernairbahamas.com/wp-content/uploads/2026/10/International-Baggage-oct-2026.jpg",
+  "https://www.westernairbahamas.com/conditions-of-carriage/",
+  "https://www.westernairbahamas.com/policies-legal/"
+ ],
+ "notes": "巴哈馬的航空公司，使用 Embraer 145，官網沒有區分艙等與票種。國際線為飛往美國羅德岱堡的航線。規則採 2026 年 10 月更新的 Travel Info 頁，2022 年的政策頁與運送條款金額較舊。磅數換算：40 磅約 18 公斤、20 磅約 9 公斤、10 磅約 4.5 公斤。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 18,
+   "source": "https://www.westernairbahamas.com/travel-guide/",
+   "quote": "Maximum weight per bag is 40lbs. First Checked Bag : FREE (up to 40lbs)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BS"
+   ],
+   "to": [
+    "BS"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 18,
+   "source": "https://www.westernairbahamas.com/travel-guide/",
+   "quote": "Domestic: First Checked Bag : FREE (up to 40lbs)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 9,
+   "personalPieces": 1,
+   "notes": "同頁文字寫 15 磅（約 6.8 公斤），與圖卡不一致",
+   "source": "https://www.westernairbahamas.com/wp-content/uploads/2026/10/International-Baggage-oct-2026.jpg",
+   "quote": "ONE CARRY-ON (UP TO 20 LBS) & ONE PERSONAL ITEM INCLUDED"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BS"
+   ],
+   "to": [
+    "BS"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 4.5,
+   "personalPieces": 1,
+   "source": "https://www.westernairbahamas.com/travel-guide/",
+   "quote": "Carry-Ons must not exceed 10lbs and must fit in the overheard bin or below the seat in front of you."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線第 2 件託運行李",
+   "text": "每位旅客最多託運 2 件，第 2 件 40 磅（18 公斤）以內 30 美元。更多件數有空間才收，放不下的會改由後續航班運送。",
+   "scope": "international",
+   "fee": "30 美元",
+   "source": "https://www.westernairbahamas.com/travel-guide/",
+   "quote": "Second Checked Bag: $30 (up to 40lbs)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "BS"
+   ],
+   "to": [
+    "BS"
+   ],
+   "title": "國內線第 2 件託運行李",
+   "text": "每位旅客最多託運 2 件，第 2 件 40 磅（18 公斤）以內 25 美元。更多件數有空間才收，可能改由後續航班運送。",
+   "scope": "domestic",
+   "fee": "25 美元",
+   "source": "https://www.westernairbahamas.com/travel-guide/",
+   "quote": "Second Checked Bag: $25 (up to 40lbs)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重行李",
+   "text": "單件超過 40 磅（18 公斤）就要付超重費，超過 60 磅（約 27 公斤）不收。",
+   "scope": "international",
+   "kg": 27,
+   "fee": "41 至 50 磅 30 美元、51 至 60 磅 55 美元",
+   "source": "https://www.westernairbahamas.com/wp-content/uploads/2026/10/International-Baggage-oct-2026.jpg",
+   "quote": "Bags over 60 lbs not accepted"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "BS"
+   ],
+   "to": [
+    "BS"
+   ],
+   "title": "國內線超重行李",
+   "text": "單件超過 40 磅（18 公斤）就要付超重費，超過 60 磅（約 27 公斤）不收。",
+   "scope": "domestic",
+   "kg": 27,
+   "fee": "41 至 50 磅 25 美元、51 至 60 磅 50 美元",
+   "source": "https://www.westernairbahamas.com/travel-guide/",
+   "quote": "Overweight Bags 41-50lbs: Additional $25"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李要掛標籤",
+   "text": "手提行李登機前要掛上航空公司的手提標籤，並放得進上方置物櫃。皮包、小背包、筆電包等 1 件個人物品不受此限。",
+   "source": "https://www.westernairbahamas.com/travel-guide/",
+   "quote": "Carry ons must have a carry- on tag prior to boarding."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動用品不可託運",
+   "text": "官網把運動用品與相機鏡頭、珠寶、現金等列在一起，不接受作為託運行李。攜帶球具或潛水裝備前請先向票務櫃檯確認。",
+   "source": "https://www.westernairbahamas.com/travel-guide/",
+   "quote": "sporting goods, camera lens and other similar valuables, will not be accepted as checked baggage"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "藥品一定要隨身帶",
+   "text": "所有藥品都必須由旅客隨身攜帶。放在託運行李中遺失或損壞，航空公司不負責。",
+   "source": "https://www.westernairbahamas.com/travel-guide/",
+   "quote": "All medicines must be hand carried by the passenger."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物名額有限，須事先預約。進客艙的提籠不超過 17×12.5×8.5 吋（約 43×32×22 公分），寵物加提籠不超過 20 磅（約 9 公斤）。",
+   "kg": 9,
+   "fee": "單程 100 美元",
+   "source": "https://www.westernairbahamas.com/travel-guide/",
+   "quote": "There is a pet fee of $100 one way at the desk."
+  }
+ ],
+ "gaps": [
+  "國際線手提行李重量互相矛盾：2026 年 6 月與 10 月的圖卡都寫 20 磅，同頁文字寫 15 磅（與 2022 年舊頁通則相同），2022 年運送條款寫 12 磅。採最新圖卡的 20 磅。",
+  "國內線手提行李：國內線條文寫 10 磅，同頁通則寫 15 磅，取國內線條文。",
+  "2022 年運送條款寫手提行李 12×6×14 吋，未見於較新的頁面，因此不列入尺寸。",
+  "現行頁面沒有託運行李尺寸與超大行李費，舊版的 40×24×18 吋與相關費用已從頁面隱藏。",
+  "查不到嬰兒與嬰兒車、樂器、行動電源的規定。"
+ ]
+}

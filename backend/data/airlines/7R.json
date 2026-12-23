@@ -1,0 +1,579 @@
+{
+  "iata": "7R",
+  "name": "俄羅斯航線航空（RusLine）",
+  "nameEn": "RusLine",
+  "country": "RU",
+  "website": "https://www.rusline.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.rusline.aero/read/rules_tariff/brand_tariffes/",
+    "https://www.rusline.aero/read/rules_tariff/brand_tariffes/light_brand",
+    "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_classic/",
+    "https://www.rusline.aero/read/rules_tariff/brand_tariffes/optimum_brand",
+    "https://www.rusline.aero/read/rules_tariff/brand_tariffes/premium_brand",
+    "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_special/",
+    "https://www.rusline.aero/en/read/rules_tariff/brand_tariffes/brand_special/",
+    "https://www.rusline.aero/read/rules_of_transportation/payment_baggage",
+    "https://www.rusline.aero/read/rules_of_transportation/perevozka-bagaja/",
+    "https://www.rusline.aero/read/rules_of_transportation/transportation_sports_and_musical_instruments",
+    "https://www.rusline.aero/read/rules_of_transportation/perevozka-ptic-i-jivotnih/",
+    "https://www.rusline.aero/services/service_classes/",
+    "https://www.rusline.aero/about/news/"
+  ],
+  "notes": "適用 RusLine 自營航班，國內與國際線同一套票種規則；轉機票價的 Light、Classic、Optimum 額度相同。Premium 票種官網稱為「經濟－豪華」（Премиум-эконом），列為豪華經濟艙。與夥伴共掛班號時，可能適用實際營運航空的規則。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Classic",
+        "Optimum",
+        "Special fare without baggage",
+        "Special fare with baggage"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Premium"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "LIGHT",
+        "Лайт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/light_brand",
+      "quote": "Норма бесплатного провоза багажа: нет"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Классик"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_classic/",
+      "quote": "1 место весом до 20 кг. Габариты 1 места багажа не должны превышать 203 см по сумме 3-х измерений."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimum",
+        "Оптимум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/optimum_brand",
+      "quote": "1 место весом до 20 кг. Габариты 1 места багажа не должны превышать 203 см по сумме 3-х измерений."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Special fare without baggage",
+        "Special without baggage",
+        "Специальные без багажа"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_special/",
+      "quote": "Норма бесплатного провоза багажа: Нет"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Special fare with baggage",
+        "Special with baggage",
+        "Специальные с багажом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_special/",
+      "quote": "1 место весом до 20 кг. Габариты 1 места багажа не должны превышать 203 см по сумме 3-х измерений."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "LIGHT",
+        "Лайт"
+      ],
+      "from": [
+        "HMA"
+      ],
+      "to": [
+        "SUI"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/light_brand",
+      "quote": "Норма бесплатного провоза багажа: нет"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Классик"
+      ],
+      "from": [
+        "HMA"
+      ],
+      "to": [
+        "SUI"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxLinearCm": 203,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_classic/",
+      "quote": "Для направления Ханты-Мансийск - Сухум норма бесплатного провоза багажа для бренда \"Классик\" составляет 10 кг."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimum",
+        "Оптимум"
+      ],
+      "from": [
+        "HMA"
+      ],
+      "to": [
+        "SUI"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/optimum_brand",
+      "quote": "1 место весом до 20 кг. Габариты 1 места багажа не должны превышать 203 см по сумме 3-х измерений."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Special fare without baggage",
+        "Special without baggage",
+        "Специальные без багажа"
+      ],
+      "from": [
+        "HMA"
+      ],
+      "to": [
+        "SUI"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_special/",
+      "quote": "Норма бесплатного провоза багажа: Нет"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Special fare with baggage",
+        "Special with baggage",
+        "Специальные с багажом"
+      ],
+      "from": [
+        "HMA"
+      ],
+      "to": [
+        "SUI"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_special/",
+      "quote": "1 место весом до 20 кг. Габариты 1 места багажа не должны превышать 203 см по сумме 3-х измерений."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Premium",
+        "Премиум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/premium_brand",
+      "quote": "1 место весом до 30 кг. Габариты 1 места багажа не должны превышать 203 см по сумме 3-х измерений."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "LIGHT",
+        "Лайт",
+        "Classic",
+        "Классик"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        40,
+        30,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/",
+      "quote": "1 место до 5 кг, 40*30*20 см"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimum",
+        "Оптимум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/optimum_brand",
+      "quote": "1 место не более 10 кг. с габаритами не превышающими размеры 55*40*25 см."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Special fare without baggage",
+        "Special without baggage",
+        "Специальные без багажа"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        40,
+        30,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_special/",
+      "quote": "1 место не более 10 кг. с габаритами не превышающими размеры 40*30*20 см."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Special fare with baggage",
+        "Special with baggage",
+        "Специальные с багажом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        40,
+        30,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_special/",
+      "quote": "1 место не более 5 кг. с габаритами не превышающими размеры 40*30*20 см."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Premium",
+        "Премиум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/premium_brand",
+      "quote": "1 место не более 10 кг. с габаритами не превышающими размеры 55*40*25 см."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒額度與嬰兒車",
+      "text": "未滿 2 歲且不占位的嬰兒沒有免費託運額度，可帶 1 件 5 公斤、40×30×20 公分以內的手提行李。嬰兒車秤重掛牌後免費託運，不計入額度。Premium 票種不售予帶不占位嬰兒的旅客。",
+      "pieces": 0,
+      "source": "https://www.rusline.aero/read/rules_of_transportation/perevozka-bagaja/",
+      "quote": "Детская коляска при перевозке ребенка взвешивается при регистрации, оформляется багажными бирками, перевозится бесплатно сверх нормы бесплатного провоза багажа."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅免費託運",
+      "text": "行動不便旅客的輪椅與輔具免費託運，不計入額度。手動輪椅可在登機前交運，電動輪椅須在報到櫃檯託運並符合危險品規定。",
+      "source": "https://www.rusline.aero/read/rules_of_transportation/perevozka-bagaja/",
+      "quote": "Инвалидное кресло-коляска при перевозке пассажира с ограниченной подвижностью ... перевозятся бесплатно сверх нормы бесплатного провоза багажа."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運與手提行李",
+      "text": "可加購 20 公斤、30 公斤的託運行李，或 1 件 10 公斤、55×40×25 公分以內的手提行李。葉卡捷琳堡、聖彼得堡、納里揚馬爾等部分航線的價格較高。",
+      "fee": "直飛每段：20 kg 線上 3,250／機場 3,750 盧布；30 kg 5,000／6,000；手提 3,500／4,000",
+      "source": "https://www.rusline.aero/read/rules_of_transportation/payment_baggage",
+      "quote": "Дополнительное место багажа габаритами до 203 см ... весом до 20 кг 3750 5500"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "每件超過 30 公斤屬超重行李，須事先取得航空公司同意並付費。單件上限 50 公斤，超過須改以貨物託運。",
+      "kg": 50,
+      "fee": "直飛每段：20 kg 額度增至 30 kg 線上 3,000／機場 3,500 盧布；30–50 kg 5,500／6,000",
+      "source": "https://www.rusline.aero/read/rules_of_transportation/perevozka-bagaja/",
+      "quote": "Багаж, перевозимый в багажном отделение ВС, не должен превышать 50 кг."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊合計超過 203 公分屬超大行李，不包含在免費額度內，須事先取得航空公司同意並付費。",
+      "maxLinearCm": 203,
+      "fee": "直飛每段：線上 5,500／機場 6,000 盧布",
+      "source": "https://www.rusline.aero/read/rules_of_transportation/payment_baggage",
+      "quote": "негабаритный багаж (габариты которого по сумме трёх измерений превышают 203 см), принимается к перевозке только по предварительному согласованию"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "雪具免費，其他器材付費",
+      "text": "可免費多託運 1 套 20 公斤以內的滑雪或單板裝備，須事先通知航空公司。1 組釣具可在重量額度內託運，釣竿收起後不超過 200 公分。其他運動器材須付費。",
+      "pieces": 1,
+      "kg": 20,
+      "fee": "其他器材 20 kg 以內直飛每段：線上 3,500／機場 4,000 盧布",
+      "source": "https://www.rusline.aero/read/rules_of_transportation/transportation_sports_and_musical_instruments",
+      "quote": "Возможно бесплатно перевезти одно дополнительное место регистрируемого багажа, включающее в себя комплект сноубордического или лыжного снаряжения весом до 20 кг"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器與易碎品占位",
+      "text": "樂器、電子設備等易碎品可帶進客艙，放在另購的座位上。重量不得超過 80 公斤，尺寸最大約 90×42×30 公分，包裝須能用安全帶固定。",
+      "kg": 80,
+      "source": "https://www.rusline.aero/read/rules_of_transportation/perevozka-bagaja/",
+      "quote": "Вес перевозимого в салоне багажа не должен превышать 80 кг ... что составляет максимально 90х42х30 см."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池與行動電源",
+      "text": "行動電源與備用鋰電池只能放手提行李，並逐一防止短路。電器電池以 100 Wh 為限；100 至 160 Wh 的備用電池每人最多 2 顆，超過 160 Wh 不可攜帶。",
+      "source": "https://www.rusline.aero/read/rules_of_transportation/perevozka-bagaja/",
+      "quote": "power banks с удельной энергоёмкостью не более 160 Вт/ч), должны перевозиться только в ручной клади."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不載運平衡車與電動單輪車",
+      "text": "電動單輪車、平衡車、懸浮滑板等使用鋰電池的個人移動工具，不接受託運，也不可帶上飛機。",
+      "source": "https://www.rusline.aero/read/rules_of_transportation/perevozka-bagaja/",
+      "quote": "АК не осуществляет воздушную перевозку указанных средств в качестве зарегистрированного багажа и/или ручной клади."
+    },
+    {
+      "category": "route",
+      "from": [
+        "VKO"
+      ],
+      "to": [
+        "NNM"
+      ],
+      "title": "莫斯科—納里揚馬爾加額",
+      "text": "搭乘 149、150 號班機並購買含行李的特價票（WBGOW）時，託運額度為 23 公斤，手提為 10 公斤、40×30×20 公分以內。",
+      "families": [
+        "Special fare with baggage",
+        "Special with baggage",
+        "Специальные с багажом"
+      ],
+      "pieces": 1,
+      "kg": 23,
+      "source": "https://www.rusline.aero/read/rules_tariff/brand_tariffes/brand_special/",
+      "quote": "Для тарифа WBGOW ... на направлении Москва-Нарьян-Мар (для рейсов 149-150) установлена норма багажа 23 кг и норма ручной клади 10 кг (40х30х20)."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物連籠 8 公斤以內可帶進客艙，硬籠不超過 46×28×20 公分，每人限 1 籠。貨艙託運含籠上限 50 公斤。",
+      "kg": 8,
+      "fee": "客艙每段 5,000 盧布；貨艙 8 kg 以內 2,500、9–30 kg 6,000、30–50 kg 12,000 盧布",
+      "source": "https://www.rusline.aero/read/rules_of_transportation/perevozka-ptic-i-jivotnih/",
+      "quote": "Габариты жесткого контейнера по длине, ширине, высоте не должны превышать 46*28*20 см."
+    }
+  ],
+  "gaps": [
+    "英文版票種表註明莫斯科、聖彼得堡往返沃羅涅日、基洛夫等航線的 Light、Classic 手提可到 10 公斤、55×40×25 公分；俄文現行票種表與行李規則未列這項例外，採俄文版較低的額度。",
+    "Premium 的訂位代碼為 J／Z／D，訂票平台可能標示為商務艙；官網稱為經濟－豪華艙。",
+    "加購促銷頁與收費表的價格不同，採用收費表。",
+    "莫斯科—納里揚馬爾例外未寫明莫斯科機場，依官網貴賓室服務所在的伏努科沃機場標示。"
+  ]
+}

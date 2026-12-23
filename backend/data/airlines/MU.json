@@ -1,0 +1,1248 @@
+{
+ "iata": "MU",
+ "name": "中國東方航空",
+ "nameEn": "China Eastern Airlines",
+ "country": "CN",
+ "website": "https://www.ceair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+  "https://global.ceair.com/global/static/Announcement/ScheduledGuidelines/OtherDetails/ChinaEasternAirlinesBrandTariffRules/",
+  "https://www.ceair.com/global/en_USD/Announcement/BaggageService/FreeBaggageAllowanceandSpecifications/",
+  "https://global.ceair.com/global/static/Announcement/BaggageService/CarryingLuggageWithYou/",
+  "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/Standardbaggagecharges/",
+  "https://global.ceair.com/global/static/Announcement/TravelTips/dsGeneralCondition/chinaEasternLuggageRules/domesticRules/",
+  "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/Specialbaggagechargerules/",
+  "https://global.ceair.com/global/static/Announcement/BaggageService/restrictedluggageandspecialitems/erlithiumBattery/",
+  "https://global.ceair.com/global/static/Announcement/TravelTips/SpecialPassengerServiceNotice/LittleAnimal/",
+  "https://easternmiles.ceair.com/member/huiyuanshouce/app/zlxz/vipRight2.html",
+  "https://global.ceair.com/global/static/Announcement/TravelTips/dsGeneralCondition/zh_chinaEasternLuggageRules/chinaEasternticketbaggageregulations/"
+ ],
+ "notes": "適用東航與上海航空實際承運的航班。中國大陸國內線按總重計算，國際與港澳台線按件計算。經濟艙與頭等艙依中國大陸往返地區區分。非品牌運價的 Y、B 艙與靈活經濟艙額度相同。經中國轉機的第三地往返行程，官網只說明按東航與 IATA 規定計算，請以機票票面為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "Standard Economy",
+    "Basic Economy"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "未列明航線（最低）",
+    "未列明航線（最高）"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "未列明航線（最低）",
+    "未列明航線（最高）"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "国内航线统一遵照计重制行李规定；超级经济舱、经济舱 20kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "国内航线统一遵照计重制行李规定；超级经济舱、经济舱 20kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "国内航线统一遵照计重制行李规定；豪华公务舱、公务舱 30kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 40,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "国内航线统一遵照计重制行李规定；头等舱 40kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "超级经济舱 2件 三边和≤158cm ≤23kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "豪华公务舱、公务舱 2件 三边和≤158cm ≤32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "US",
+    "CA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@MIDDLE_EAST",
+    "SG"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.2 非洲、美洲、加拿大、中东、新加坡航线：灵活经济舱、标准经济舱 2件 ≤23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "US",
+    "CA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@MIDDLE_EAST",
+    "SG"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.2 非洲、美洲、加拿大、中东、新加坡航线：基础经济舱 1件"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "US",
+    "CA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@MIDDLE_EAST",
+    "SG"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.2 非洲、美洲、加拿大、中东、新加坡航线：头等舱 2件 ≤32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.3 欧洲(含俄罗斯、土耳其）航线：灵活经济舱、标准经济舱 1件 ≤23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 0,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.3 欧洲(含俄罗斯、土耳其）航线：基础经济舱 0件"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.3 欧洲(含俄罗斯、土耳其）航线：头等舱 3件 ≤32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "AU",
+    "NZ",
+    "JP"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.4 澳洲、新西兰、日本航线：灵活经济舱、标准经济舱 2件 ≤23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "AU",
+    "NZ",
+    "JP"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.4 澳洲、新西兰、日本航线：基础经济舱 1件"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "AU",
+    "NZ",
+    "JP"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.4 澳洲、新西兰、日本航线：头等舱 3件 ≤32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.4 悉尼与奥克兰之间航线：灵活经济舱、标准经济舱 2件 ≤23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.4 悉尼与奥克兰之间航线：基础经济舱 1件"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.4 悉尼与奥克兰之间航线：头等舱 3件 ≤32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "LK"
+   ],
+   "to": [
+    "MV"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.5 科伦坡与马累之间航线：灵活经济舱、标准经济舱 1件 ≤23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "LK"
+   ],
+   "to": [
+    "MV"
+   ],
+   "pieces": 0,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.5 科伦坡与马累之间航线：基础经济舱 0件"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "LK"
+   ],
+   "to": [
+    "MV"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.5 科伦坡与马累之间航线：头等舱 2件 ≤32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "NZ"
+   ],
+   "to": [
+    "AR"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.5 奥克兰与布宜诺斯艾利斯之间航线：灵活经济舱、标准经济舱 1件 ≤23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "NZ"
+   ],
+   "to": [
+    "AR"
+   ],
+   "pieces": 0,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.5 奥克兰与布宜诺斯艾利斯之间航线：基础经济舱 0件"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NZ"
+   ],
+   "to": [
+    "AR"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.5 奥克兰与布宜诺斯艾利斯之间航线：头等舱 2件 ≤32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK",
+    "MO",
+    "TW",
+    "KR",
+    "KP",
+    "MN",
+    "BN",
+    "ID",
+    "KH",
+    "LA",
+    "MM",
+    "MY",
+    "PH",
+    "TL",
+    "VN",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.6 港澳台、东南亚（除泰国、新加坡）、南亚、北亚、中亚、西亚、韩国航线：Y舱、B舱、灵活经济舱 2件 ≤23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK",
+    "MO",
+    "TW",
+    "KR",
+    "KP",
+    "MN",
+    "BN",
+    "ID",
+    "KH",
+    "LA",
+    "MM",
+    "MY",
+    "PH",
+    "TL",
+    "VN",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.6 港澳台、东南亚（除泰国、新加坡）、南亚、北亚、中亚、西亚、韩国航线：标准经济舱 1件 ≤23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK",
+    "MO",
+    "TW",
+    "KR",
+    "KP",
+    "MN",
+    "BN",
+    "ID",
+    "KH",
+    "LA",
+    "MM",
+    "MY",
+    "PH",
+    "TL",
+    "VN",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "pieces": 0,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.6 港澳台、东南亚（除泰国、新加坡）、南亚、北亚、中亚、西亚、韩国航线：基础经济舱 0件"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK",
+    "MO",
+    "TW",
+    "KR",
+    "KP",
+    "MN",
+    "BN",
+    "ID",
+    "KH",
+    "LA",
+    "MM",
+    "MY",
+    "PH",
+    "TL",
+    "VN",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.6 港澳台、东南亚（除泰国、新加坡）、南亚、北亚、中亚、西亚、韩国航线：头等舱 2件 ≤32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.7 泰国航线：Y舱、B舱、灵活经济舱 2件 ≤23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.7 泰国航线：标准经济舱 1件 ≤23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.7 泰国航线：基础经济舱 1件"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.7 泰国航线：头等舱 2件 ≤32kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "未列明航線（最低）"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "rbd": true,
+   "notes": "官網只列各區航線，未列本航線。這裡以各區公布額度的最低與最高表示，實際以票面為準。",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.3、1.5、1.6 基础经济舱 0件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "未列明航線（最高）"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "rbd": true,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "官網只列各區航線，未列本航線。這裡以各區公布額度的最低與最高表示，實際以票面為準。",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.2、1.4、1.6、1.7 灵活经济舱 2件 ≤23kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "未列明航線（最低）"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "rbd": true,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "官網只列各區航線，未列本航線。這裡以各區公布額度的最低與最高表示，實際以票面為準。",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.2、1.5、1.6、1.7 头等舱 2件 ≤32kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "未列明航線（最高）"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "rbd": true,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "官網只列各區航線，未列本航線。這裡以各區公布額度的最低與最高表示，實際以票面為準。",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "1.3、1.4 头等舱 3件 ≤32kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    35,
+    32,
+    18
+   ],
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/CarryingLuggageWithYou/",
+   "quote": "超级经济舱、经济舱 1件 ≤8kg A≤55CM B≤40CM C≤20CM"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    35,
+    32,
+    18
+   ],
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/CarryingLuggageWithYou/",
+   "quote": "超级经济舱、经济舱 1件 ≤8kg A≤55CM B≤40CM C≤20CM"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    35,
+    32,
+    18
+   ],
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/CarryingLuggageWithYou/",
+   "quote": "豪华公务舱、公务舱 2件 ≤8kg A≤55CM B≤40CM C≤20CM"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    35,
+    32,
+    18
+   ],
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/CarryingLuggageWithYou/",
+   "quote": "头等舱 2件 ≤10kg A≤55CM B≤40CM C≤20CM"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線嬰兒",
+   "text": "國內線不占位嬰兒沒有免費託運額度，但每名嬰兒可免費託運一輛嬰兒推車。",
+   "scope": "domestic",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "国内航线：持不占座婴儿客票的旅客，无免费行李额。每个婴儿可免费托运婴儿手推车一辆。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際與港澳台線嬰兒",
+   "text": "不占位嬰兒可免費託運 1 件 10 公斤、三邊合計 115 公分的行李，另可免費託運一輛嬰兒推車。但歐洲、韓國、東南亞（泰國、新加坡除外）、南亞、北亞、中亞、西亞與港澳台航線，以及科倫坡－馬累、奧克蘭－布宜諾斯艾利斯線的基礎經濟艙嬰兒票沒有託運額度。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "其他持不占座婴儿客票的旅客可免费托运1件、每件行李三边之和不超过115厘米、重量不超过10千克。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒用品與推車帶上機",
+   "text": "攜帶嬰兒的旅客可在手提額度外，另帶旅途所需食物與尿布、一輛折疊後不超過 55 × 40 × 20 公分的嬰兒車，以及占位時使用的嬰兒固定裝置。超過尺寸的嬰兒車須託運。",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/CarryingLuggageWithYou/",
+   "quote": "一辆可带入客舱的便携式可折叠婴儿车，折叠后长、宽、高分别不超过55厘米、40厘米、20厘米"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "學生與海員、勞務人員",
+   "text": "國際與港澳台線的學生（12 歲以上）、海員與中國籍外派勞務旅客，購買靈活、標準或非品牌運價經濟艙時，可託運 2 件各 23 公斤。購買基礎經濟艙時以票面額度為準。",
+   "scope": "international",
+   "pieces": 2,
+   "kg": 23,
+   "maxLinearCm": 158,
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+   "quote": "当使用灵活、标准经济舱或非品牌运价经济舱时，每人可免费托运2件行李，每件托运行李三边之和不超过158CM，重量不超过23KG。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線逾重費",
+   "text": "國內線超過免費額度的重量，每公斤按當日經濟艙單程直達最高公布票價的 1.5% 計算。",
+   "scope": "domestic",
+   "fee": "每公斤為經濟艙單程最高直達公布票價的 1.5%",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/Standardbaggagecharges/",
+   "quote": "每千克按当日所适用的成人旅客经济舱单程最高直达公布票价的1.5%计算。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際與港澳台線超件費",
+   "text": "中國大陸出發或抵達航線的第一件超件費：美洲 1,300、澳紐 1,100、歐洲／非洲（埃及除外）／日韓 1,000、港澳台與東南亞／南亞／中東等 800 人民幣。第二件起港澳台 1,000、東南亞等 1,200，其餘 2,000 人民幣。每件以 23 公斤、158 公分為限。",
+   "scope": "international",
+   "fee": "第一件 CNY 800–1,300；第二件起 CNY 1,000–2,000",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/Standardbaggagecharges/",
+   "quote": "中国大陆与港澳台地区航线之间：超件第一件 ≤23kg ≤158cm 800/件；超件第二件及更多 1000/件"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際與港澳台線超重費",
+   "text": "經濟艙單件超過 23 公斤到 32 公斤，每件加收 1,000 人民幣。中國大陸往返美洲的公務艙單件超過 32 公斤到 45 公斤，每件加收 2,700 人民幣，但加拿大與南美洲單件上限為 32 公斤。超件、超重與超大費用累加計收。",
+   "scope": "international",
+   "fee": "經濟艙 CNY 1,000／件；美洲公務艙 CNY 2,700／件",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/Standardbaggagecharges/",
+   "quote": "超重 经济舱23kg-32kg 1000；公务舱32kg-45kg（含） 2700；南美洲、加拿大航线单件行李重量不超32千克"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量與尺寸上限",
+   "text": "國內線單件不得超過 50 公斤、100 × 60 × 40 公分。國際與港澳台線單件不得超過 32 公斤，涉及美國的航線為 45 公斤，三邊合計上限 203 公分。",
+   "source": "https://global.ceair.com/global/static/Announcement/TravelTips/dsGeneralCondition/chinaEasternLuggageRules/domesticRules/",
+   "quote": "国际或地区航线（非涉美）：每件不能超过32 千克，三边之和不超过203厘米；（涉美）：每件不能超过45 千克"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際與港澳台線超大費",
+   "text": "單件三邊合計 159 至 203 公分加收 1,000 人民幣，超過 203 公分加收 2,000 人民幣，美洲航線超過 203 公分為 2,700 人民幣。",
+   "scope": "international",
+   "fee": "CNY 1,000–2,700／件",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/Standardbaggagecharges/",
+   "quote": "超大 159cm-203cm（含） 1000；203cm以上 2000（美洲航线 2700）"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線運動器材",
+   "text": "自行車、高爾夫球具、滑雪與滑水用具、釣具、潛水用具等最多 1 件可計入免費額度，超大仍收費。衝浪板、滑翔傘、撐竿、皮划艇等不計入額度，須另付費。單件上限 32 公斤，美國航線 45 公斤，最長邊超過 203 公分須先取得同意。",
+   "scope": "international",
+   "fee": "僅超件時，美洲 CNY 1,000、日韓歐澳 CNY 2,000、其他 CNY 1,000／件",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/Specialbaggagechargerules/",
+   "quote": "本类特殊行李最多仅限1件计入免费行李额；滑翔伞、冲浪板、标枪、撑杆：否"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線運動器材",
+   "text": "國內線的自行車、保齡球、潛水、射箭等用具可計入免費額度，超出部分按實際重量收費。皮划艇、滑翔傘、撐竿與標槍不計入額度。高爾夫、滑雪與釣具可按特別運價或一般逾重費計算，取較低者。",
+   "scope": "domestic",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/Specialbaggagechargerules/",
+   "quote": "皮划艇、滑翔伞、撑杆、标枪 否 按实际重量收取逾重行李费"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "符合手提限制的樂器可帶上機。國際線託運時最多 1 件可計入免費額度。需要座位的樂器可加購占位行李，上限為 75 公斤、140 × 60 × 40 公分，每人限 1 件，且沒有額外免費託運額度。",
+   "source": "https://global.ceair.com/global/static/Announcement/TravelTips/dsGeneralCondition/chinaEasternLuggageRules/domesticRules/",
+   "quote": "每件占座行李体积不得超过40×60×100厘米（乐器占座行李运输尺寸体积不得超过40×60×140厘米），且重量不得超过75千克。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源與備用鋰電池只能隨身攜帶。行動電源每人最多 2 個，100 Wh 以下可直接攜帶，超過 100 至 160 Wh 須經核准，超過 160 Wh 禁止攜帶。機上不得充電或對外供電，也不得放在行李架。",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/restrictedluggageandspecialitems/erlithiumBattery/",
+   "quote": "每位旅客和机组成员最多可携带两个充电宝；不得将充电宝、备用锂电池放置在客舱行李架中"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "中國境內航班須有 3C 標識",
+   "text": "中國境內航班禁止攜帶沒有 3C 標識、標識不清，或屬於已召回型號與批次的行動電源。",
+   "scope": "domestic",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/restrictedluggageandspecialitems/erlithiumBattery/",
+   "quote": "自2025年6月28日起，禁止旅客携带没有3C标识、3C标识不清晰、已被召回型号或者批次的充电宝乘坐境内航班"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "身心障礙旅客的輔具，包括輪椅，不計入免費額度，可以額外免費運送。電動輪椅須事先取得東航同意。拆下的電池每顆不得超過 300 Wh，須隨身攜帶。折疊輪椅可帶進客艙，每航班限 1 輛，尺寸上限為 106 × 91 × 33 公分。",
+   "source": "https://global.ceair.com/global/static/Announcement/TravelTips/dsGeneralCondition/chinaEasternLuggageRules/domesticRules/",
+   "quote": "轮椅不计入免费行李额，可以额外免费运输；每个航班仅限1辆，应不大于33 × 91 × 106厘米"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物須事先申請並經東航同意，只收東航與上航實際承運的直達航班。連同籠子與食物不得超過 32 公斤，不計入免費額度，須付逾重行李費。短鼻犬貓與未滿 6 個月的寵物不收。飛往美國的航班暫停收運犬隻。",
+   "source": "https://global.ceair.com/global/static/Announcement/TravelTips/SpecialPassengerServiceNotice/LittleAnimal/",
+   "quote": "仅受理东、上航实际承运的直达航班；合计重量不得超过32千克；目前，我们已在赴美航班上暂停收运犬只"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "東方萬里行會員加額",
+   "text": "中國大陸國內線，白金卡與金卡加 40 公斤、銀卡加 20 公斤。國際與港澳台計件航線可多託運 1 件：白金卡與金卡限重 32 公斤，銀卡限重與所乘艙等相同（經濟艙 23 公斤、公務艙與頭等艙 32 公斤）。",
+   "source": "https://easternmiles.ceair.com/member/huiyuanshouce/app/zlxz/vipRight2.html",
+   "quote": "额外免费托运行李：计重制：中国大陆40公斤；计件制：1件（32公斤以内）"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際聯程的國內段",
+   "text": "同一國際行程中的中國大陸國內航段，適用該國際航線的免費託運額度，不按國內線計重。",
+   "source": "https://global.ceair.com/global/static/Announcement/TravelTips/dsGeneralCondition/zh_chinaEasternLuggageRules/chinaEasternticketbaggageregulations/",
+   "quote": "构成国际运输的国内航段，每位旅客的免费行李额按适用的国际航线免费行李额计算。"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "CN"
+   ],
+   "title": "經中國大陸轉機的超件費",
+   "text": "起點不在中國大陸、經中國大陸轉機的國際聯程，每件 23 公斤以內的第一件超件費為 1,200 人民幣，第二件起為 2,000 人民幣。單件不得超過 32 公斤。免費額度官網只說明按東航與國際航協規定計算，請以票面為準。",
+   "scope": "international",
+   "fee": "第一件 CNY 1,200；第二件起 CNY 2,000",
+   "source": "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/Standardbaggagecharges/",
+   "quote": "起始点非中国大陆、经中国大陆中转的国际联程航线：超件第一件 1200/件；超件第二件及更多 2000/件"
+  }
+ ],
+ "gaps": [
+  "悠享經濟艙（線上販售）附加額外行李、Wi-Fi 等權益，內容依航班而異，官網未公布固定件數，因此未列入。",
+  "英文版行李頁顯示封鎖訊息，英文票種名稱取自搜尋引擎對該官網頁面的摘要，額度以中文版頁面核實。",
+  "另一份較舊的客票行李規定寫公務艙手提限 1 件，與現行手提行李頁及運輸條件的 2 件不同，採用後者。",
+  "官網把「中東」列為 1.2 區、「西亞」列為 1.6 區，未列國家清單。中東國家按 1.2 區處理，高加索三國歸屬不明，以未列明航線的範圍表示。",
+  "第三地經中國轉機（例如台灣到歐洲）的免費額度，官網未給明確對照。經濟艙以 0 至 2 件、頭等艙以 2 至 3 件的公布範圍表示，並非該行程的確切額度。",
+  "核對時搜尋額度已用完，英文版行李頁仍顯示封鎖訊息，因此英文票種名稱未能再次核實。",
+  "網頁未載明寵物進客艙的條件，運輸條件只提到須事先申請，已刪除原先「國內線可帶入客艙」的敘述。"
+ ]
+}

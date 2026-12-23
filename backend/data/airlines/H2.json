@@ -1,0 +1,332 @@
+{
+  "iata": "H2",
+  "name": "SKY Airline",
+  "nameEn": "SKY Airline",
+  "country": "CL",
+  "website": "https://www.skyairline.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.skyairline.com/es/chile/tarifas-y-servicios",
+    "https://www.skyairline.com/es/peru/tarifas-y-servicios",
+    "https://www.skyairline.com/en/unitedstates/tarifas-y-servicios",
+    "https://www.skyairline.com/es/chile/equipaje",
+    "https://www.skyairline.com/es/chile/tarifario-de-productos",
+    "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+    "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/153",
+    "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/6",
+    "https://cdn.buttercms.com/cache=expiry:31506000/eWHZcFI4R8WpUqlBccfB"
+  ],
+  "notes": "單一經濟艙廉航。智利、秘魯與美國站的票種說明相同，運送契約也未區分航線，因此國內線與國際線額度一致。Economy Premier 是加購的前三排座位，不是另一個艙等，不影響行李額度。費用為智利站公布的起價，實際依航線與購買時間而定。2 至 13 歲兒童的額度與成人相同。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Light",
+        "Standard",
+        "Max",
+        "Max Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://cdn.buttercms.com/cache=expiry:31506000/eWHZcFI4R8WpUqlBccfB",
+      "quote": "El Pasajero podrá transportar como equipaje solo un Bolso de Mano. Para llevar Equipaje adicional, éste deberá ser comprado por separado como producto adicional."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Max",
+        "Max Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.skyairline.com/es/chile/tarifas-y-servicios",
+      "quote": "Tarifa Standard: Vuela con tu bolso de mano/artículo personal y lleva todo lo que necesitas para tu viaje en tu equipaje de bodega de 23 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Standard"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 10,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "Basic y Standard: un bolso de mano. Debe medir máximo 20 x 35 x 45 cms. Peso máximo 10 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Max",
+        "Max Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 10,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "Light, Max y Max Flex: un bolso de mano y un equipaje de mano. Debe medir máximo 25 x 35 x 55 cms. Su peso no debe superar los 12 kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與嬰兒車",
+      "text": "未滿 2 歲嬰兒沒有託運額度，同行成人可多帶 1 件 45×35×20 公分的隨身包，例如媽媽包。嬰兒車最多 2 件部件可免費託運，也可在機門口交付；第 3 件部件或汽車安全座椅要付費。",
+      "pieces": 0,
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "No tienen derecho a equipaje en bodega. Niños e infantes: podrán llevar 1 coche de hasta 2 piezas (coche más un porta bebé) ... sin costo adicional."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具與醫療用品",
+      "text": "輪椅、拐杖、義肢、胰島素保冷盒、攜帶式製氧機與透析機可免費攜帶，不計入行李額度。透析機建議在起飛前至少 48 小時告知航空公司，機上不可使用。",
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "Podrás transportar sin costo adicional: silla de ruedas, muletas, bastones, prótesis, órtesis, contenedor de insulina, POC (concentrador de oxígeno), máquina de diálisis y coches."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提行李",
+      "text": "票價不含手提行李時可加購 1 件，上限 12 公斤、55×35×25 公分。越早買越便宜，到登機門才買最貴。",
+      "fee": "國內線 CLP 13,990–35,000 起；國際線 CLP 26,990–70,000 起",
+      "source": "https://www.skyairline.com/es/chile/tarifario-de-productos",
+      "quote": "Durante la compra del pasaje (Web / App) | Desde CLP 13.990 ... En la puerta de embarque | Desde CLP 35.000"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "每人最多加購 5 件託運行李，每件 23 公斤、三邊和 158 公分。網站與 App 的價格比機場櫃檯低。",
+      "fee": "第 1 件線上／機場：國內線 USD 22／39 起，國際線 USD 42／80 起；第 3 至 5 件國內線 USD 32／45 起，國際線 USD 63／94 起",
+      "source": "https://www.skyairline.com/es/chile/tarifario-de-productos",
+      "quote": "1er Equipaje | Desde USD $42 | Desde USD $80; 2do equipaje | Desde USD $52 | Desde USD $82"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "託運行李超過 23 公斤要在櫃檯付超重費。付費後單件仍有上限：智利與秘魯 45 公斤；阿根廷、巴西、哥倫比亞、美國、墨西哥、多明尼加與烏拉圭 32 公斤。更重只能走貨運。",
+      "fee": "依超重級距：國內線 USD 33–80 起，國際線 USD 40–56 起",
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "Chile y Perú: hasta 45 kg. Argentina, Brasil, Colombia, México, Estados Unidos, República Dominicana y Uruguay: hasta 32 kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊和超過 158 公分的行李要改買特殊行李服務，上限 230 公分、23 公斤，衝浪板可到 300 公分。每人最多 3 件，超過 23 公斤另收超重費。往返美國的航班不提供這項服務。",
+      "kg": 23,
+      "maxLinearCm": 230,
+      "fee": "每件 USD 48–57 起（國內線），USD 48–78 起（國際線）",
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "Si tu equipaje mide más de 158 cm lineales, podrás llevarlo como equipaje especial (hasta un máximo de 230 cm lineales)."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材要加購特殊行李，每件 23 公斤、三邊和 230 公分以內，衝浪板可到 300 公分，每人最多 3 件。腳踏車須拆下踏板、固定車手把、拆一輪並放掉胎壓後裝箱。滑翔翼、風浪板、獨木舟與標槍不收。",
+      "fee": "每件 USD 48 起",
+      "source": "https://www.skyairline.com/es/chile/equipaje",
+      "quote": "No se aceptan equipos deportivos tales como: alas delta, windsurf, kayak, canoa y remos, garrocha y jabalina"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "小型樂器可當手提行李，尺寸須在 55×35×25 公分以內。託運樂器必須用硬盒；三邊和 158 公分以內可使用票價內含的託運額度，更大者要買特殊行李，上限 230 公分、23 公斤。",
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "hasta 230 cm. lineales (ancho + largo + alto) y máximo 23 kg. de peso. Para su protección, deberá ser embalado en un estuche rígido."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源只能放在隨身包或手提行李，不可託運，並要個別保護以防短路；手提行李在登機門改託運時，要先把它取出。鋰離子電池上限 100 Wh。機上不可把行動電源接到座位插座，也不建議用它替其他裝置充電。",
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "Puedes llevar cargadores portátiles (power banks) solo en tu bolso o equipaje de mano ... no debe exceder los 100 Wh."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動平衡車、電子菸與酒類",
+      "text": "鋰電池電動平衡車一律禁止。電子菸每人限 1 支，須放在隨身包，不可託運或充電。酒類上限為智利與秘魯國內線 5 公升、國際線 3 公升，酒精濃度不超過 70 度。",
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "Para vuelos nacionales dentro de Chile y Perú podrás llevar máximo 5 litros ... Para vuelos internacionales, no deben sobrepasar los 3 litros"
+    },
+    {
+      "category": "route",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "往返美國航班的加購限制",
+      "text": "往返美國的航班，額外行李只能透過網站、App 或客服中心加購，機場不販售，也不提供特殊行李服務。樂器須符合手提或一般託運的尺寸。",
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "En esta ruta, el equipaje adicional solo puede adquirirse a través de nuestros canales digitales o Contact Center. No está disponible su compra en aeropuerto."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉乘其他航空公司要重新託運",
+      "text": "轉乘其他航空公司時，行李不會直掛。抵達轉機點後要先領回行李，再到下一家航空公司的櫃檯重新託運，請預留足夠時間。",
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/37",
+      "quote": "deberás retirar tu equipaje desde la cinta de SKY y despacharlo nuevamente en el counter de la otra compañía"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "SKY Plus 會員免費行李",
+      "text": "SKY Plus Platino 會員可依票種免費帶 1 件託運或 1 件手提行李，國內外 SKY 自營航班都適用；超過 23 公斤仍要付超重費。Oro 會員也有機場禮遇，免費行李的條件請向航空公司確認。",
+      "source": "https://cda.skyairline.com/es/chile/servicios/centro-de-ayuda/category/153",
+      "quote": "1 equipaje en bodega o 1 equipaje de mano sin costo, dependiendo de la tarifa de tu pasaje."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "客艙只收貓狗，每人 1 隻，連同軟籠不超過 10 公斤，須在起飛前 48 小時申請；往返美國的航班不收客艙寵物。貨艙可收狗、貓或觀賞鳥，連籠上限為往返智利與秘魯 45 公斤、其他航線 32 公斤。短鼻犬貓只能進客艙。",
+      "fee": "客艙 USD 49 起（智利國內線）、USD 85 起（國際線）；貨艙 USD 53／95 起",
+      "source": "https://cdn.buttercms.com/cache=expiry:31506000/eWHZcFI4R8WpUqlBccfB",
+      "quote": "Se puede llevar en cabina siempre y cuando el peso máximo de la mascota más el de su contenedor no excedan los 10 kg."
+    }
+  ],
+  "gaps": [
+    "舊資料只收智利國內線的 Standard 與 Max；官網確認所有航線適用，並補上 Basic、Light、Max Flex。",
+    "手提行李重量：票種頁、行李頁與運送契約寫 12 公斤，說明中心的超重段落、行李頁的樂器段落與英文站 Max Flex 段落寫 10 公斤，採 12 公斤。",
+    "三邊和超過 158 公分的行李：行李頁寫須走貨運，說明中心寫可買特殊行李，採說明中心與運送契約的寫法。",
+    "價目表的改票費仍出現舊票種 Zero、Plus、Full；票種頁與運送契約已無這些名稱，未收錄。",
+    "SKY Plus 各等級的機場禮遇以圖片呈現，只有 Platino 的免費行李有文字說明，Oro 的行李額度未能確認。",
+    "運送契約 PDF 未標示版本日期。費用只核對智利站，其他國家站的幣別與價格可能不同。",
+    "手提行李加購費：價目表以智利披索標示，行李頁另列美元價（國內線 USD 16–40 起、國際線 USD 42–50 起），兩頁不一致，採價目表。",
+    "樂器：說明中心與行李頁寫可使用票價內含的託運額度，運送契約寫一律另外加購，採說明中心與行李頁。"
+  ]
+}

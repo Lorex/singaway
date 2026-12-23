@@ -1,0 +1,516 @@
+{
+ "iata": "XQ",
+ "name": "太陽快運航空",
+ "nameEn": "SunExpress",
+ "country": "TR",
+ "website": "https://www.sunexpress.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+  "https://www.sunexpress.com/en-gb/information/get-in-touch/faq/",
+  "https://www.alternativeairlines.com/sunexpress",
+  "https://www.corendon.dk/bagageinfo"
+ ],
+ "notes": "只有經濟艙。國際線票種為 SunLight、SunValue、SunEco+、SunComfort；土耳其國內線為 SunEco、SunClassic、SunPremium。託運採計重制。官網主站擋自動化讀取，託運額度取自官方票種說明 PDF（2024-10-23 版，適用 2025-03-30 起的行程），手提尺寸取自搜尋結果顯示的官網 FAQ。透過旅行社購票時，原則上比照 SunValue，另有約定者以旅行社確認書為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "SunLight",
+    "SunValue",
+    "SunEco+",
+    "SunComfort"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunEco",
+    "SunClassic",
+    "SunPremium"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "SunLight"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "The SunLight fare does not include a checked baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunValue"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "SunValue, our economic basic fare for international flights, includes one larger piece of hand baggage up to 8 kg and a checked baggage allowance of 20 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunEco+"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "To and from all international flights, except Antalya, Bodrum, Dalaman & flights between Izmir/Trabzon and Ercan, Beirut, Dubai, Kuwait and Bahrain), you have a free baggage allowance of 30 kg (SunEco+) or 35 kg (SunComfort)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunComfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 35,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "To and from all international flights, except Antalya, Bodrum, Dalaman & flights between Izmir/Trabzon and Ercan, Beirut, Dubai, Kuwait and Bahrain), you have a free baggage allowance of 30 kg (SunEco+) or 35 kg (SunComfort)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunLight"
+   ],
+   "from": [
+    "AYT",
+    "BJV",
+    "DLM"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "The SunLight fare does not include a checked baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunValue"
+   ],
+   "from": [
+    "AYT",
+    "BJV",
+    "DLM"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "SunValue, our economic basic fare for international flights, includes one larger piece of hand baggage up to 8 kg and a checked baggage allowance of 20 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunEco+"
+   ],
+   "from": [
+    "AYT",
+    "BJV",
+    "DLM"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "On international flights to and from Antalya, Bodrum, Dalaman & flights between Izmir/Trabzon and Ercan, Beirut, Dubai, Kuwait and Bahrain, the free baggage allowance is 20 kg (SunEco+) or 25 kg (SunComfort)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunComfort"
+   ],
+   "from": [
+    "AYT",
+    "BJV",
+    "DLM"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 25,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "On international flights to and from Antalya, Bodrum, Dalaman & flights between Izmir/Trabzon and Ercan, Beirut, Dubai, Kuwait and Bahrain, the free baggage allowance is 20 kg (SunEco+) or 25 kg (SunComfort)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunLight"
+   ],
+   "from": [
+    "ADB",
+    "TZX"
+   ],
+   "to": [
+    "ECN",
+    "BEY",
+    "DXB",
+    "KWI",
+    "BAH"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "The SunLight fare does not include a checked baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunValue"
+   ],
+   "from": [
+    "ADB",
+    "TZX"
+   ],
+   "to": [
+    "ECN",
+    "BEY",
+    "DXB",
+    "KWI",
+    "BAH"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "SunValue, our economic basic fare for international flights, includes one larger piece of hand baggage up to 8 kg and a checked baggage allowance of 20 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunEco+"
+   ],
+   "from": [
+    "ADB",
+    "TZX"
+   ],
+   "to": [
+    "ECN",
+    "BEY",
+    "DXB",
+    "KWI",
+    "BAH"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "On international flights to and from Antalya, Bodrum, Dalaman & flights between Izmir/Trabzon and Ercan, Beirut, Dubai, Kuwait and Bahrain, the free baggage allowance is 20 kg (SunEco+) or 25 kg (SunComfort)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunComfort"
+   ],
+   "from": [
+    "ADB",
+    "TZX"
+   ],
+   "to": [
+    "ECN",
+    "BEY",
+    "DXB",
+    "KWI",
+    "BAH"
+   ],
+   "scope": "international",
+   "totalKg": 25,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "On international flights to and from Antalya, Bodrum, Dalaman & flights between Izmir/Trabzon and Ercan, Beirut, Dubai, Kuwait and Bahrain, the free baggage allowance is 20 kg (SunEco+) or 25 kg (SunComfort)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunEco"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "Domestic flights | SunEco | SunClassic | SunPremium — Checked baggage allowance 15 kg | 20 kg | 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunClassic"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "Domestic flights | SunEco | SunClassic | SunPremium — Checked baggage allowance 15 kg | 20 kg | 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunPremium"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "Domestic flights | SunEco | SunClassic | SunPremium — Checked baggage allowance 15 kg | 20 kg | 25 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "SunLight"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 4,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "SunLight ... includes one small hand baggage of up to 4 kg (max. dimensions: 40cmx30cmx20cm) and does not include a checked baggage allowance"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunValue",
+    "SunEco+",
+    "SunComfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.sunexpress.com/en-gb/information/get-in-touch/faq/",
+   "quote": "allowed to bring one (1) piece of carry-on baggage weighing up to 8 kg at no additional cost. The maximum dimensions for your carry-on baggage are 55 cm x 40 cm x 20 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "SunEco",
+    "SunClassic",
+    "SunPremium"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.sunexpress.com/en-gb/information/get-in-touch/faq/",
+   "quote": "allowed to bring one (1) piece of carry-on baggage weighing up to 8 kg at no additional cost. The maximum dimensions for your carry-on baggage are 55 cm x 40 cm x 20 cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線預購加購託運",
+   "text": "國際線可事先加購 5、10、15 或 20 公斤的託運重量，按航段計費，比機場便宜。從貝魯特出發的航班不適用加購。",
+   "fee": "SunLight 每公斤 €1.25 起，其他票種每公斤 €3.50 起",
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "Excess baggage fee (Per route / advance purchase) From 1,25 € / kg | From 3,50 € / kg ... Only bookable as a 5/10/15 or 20 kg package"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線機場超重費",
+   "text": "國際線在機場報到時才發現超過託運額度，按公斤、按航段計收超重費。",
+   "fee": "每公斤 €10 起",
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "Excess baggage fee From 10 € / kg (Per route / purchase at Check-in)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "title": "土耳其國內線超重費",
+   "text": "國內線可預購 5、10、15 或 20 公斤，也可在機場按公斤付超重費，兩者都按航段計算，預購較便宜。",
+   "fee": "機場每公斤 60 TRY；預購每公斤 35 TRY 起（2024-10 版價目）",
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "Excess baggage fee 60 ₺ / kg (Per route / purchase at Check-in) ... From 35 ₺ / kg (Per route / advance purchase)"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李超標罰款",
+   "text": "登機時會檢查手提行李。重量或尺寸超過上限，須在登機前付費，否則航空公司可以拒絕載運。",
+   "fee": "€80",
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "Non-adherence to the maximum weight or maximum dimension is subject to an excess hand baggage fee of € 80.00 payable before boarding."
+  },
+  {
+   "category": "other",
+   "families": [
+    "SunLight"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "SunLight 只含小件手提",
+   "text": "SunLight 只能帶 1 件 4 公斤以內的小型手提。需要較大的 8 公斤手提或託運行李時，要另外付費加購，也不能事後升級到較高票種。",
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "you can upgrade to a larger piece of hand baggage (up to 8kg) or choose one of our checked baggage packages ... An upgrade to a higher fare is not possible."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內接國際的轉機行程",
+   "text": "同一行程由國內段接國際段時，全程適用國際段的免費託運額度。轉機前往貝魯特的行程，免費託運額度為 30 公斤。SunLight 不含託運。",
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "On a connecting flight (one domestic and one international flight), the free baggage allowance of the international flight applies. For connecting flights to Beirut, a free baggage allowance of 30 kg applies."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "旅行社套裝機票",
+   "text": "透過旅行社購買的機票適用 SunValue 的額度，但旅行社的行程確認書另有記載時，以確認書為準。",
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "Unless stated otherwise in the tour operator's travel confirmation, the SunValue baggage allowance also applies to tickets purchased via tour operators."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "第三方資料：未滿 2 歲嬰兒可免費帶 1 個尿布包和 1 台嬰兒推車，推車在報到櫃檯或登機門交運。嬰兒是否有託運額度，各來源說法不一，出發前請向航空公司確認。",
+   "source": "https://www.corendon.dk/bagageinfo",
+   "quote": "Børn under 2 år kan medbringe en pusletaske og én klapvogn/barnevogn uden beregning. Det er ikke muligt at tilkøbe indtjekket bagage til børn under 2 år."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "自行車、衝浪板等運動器材屬於特殊行李，不含在票價內，要另外付費加購，可在官網、App 或客服中心預訂。航空公司可能因安全或營運因素拒收。",
+   "source": "https://static.sunexpress.com/media/cxubhzq5/fares.pdf",
+   "quote": "choose one of our checked baggage packages or special baggage (such as sports equipment) ... can be booked separately on sunexpress.com, via the SunExpress App or our Customer Service Center"
+  }
+ ],
+ "gaps": [
+  "官網行李頁與 FAQ 有 Cloudflare 驗證，核對時仍無法開啟；運動器材費用、樂器、行動電源、單件重量上限與會員加額都查不到。",
+  "手提尺寸：官方票種 PDF（2024-10）寫 55x40x23 公分，先前搜尋結果顯示的官網 FAQ 寫 55x40x20 公分。無法重開 FAQ 確認，暫採較小的 FAQ 數字。",
+  "官方 PDF 的國內線 SunEco 說明文字寫 20/30 公斤，同份文件的國內線票種表寫 15 公斤，採用表格。",
+  "託運額度與費用出自 2024-10-23 版 PDF，核對時檔案仍在線上，但之後是否改版未能確認。",
+  "嬰兒託運額度互相矛盾：訂票平台寫 20 公斤，丹麥旅行社 Corendon 寫嬰兒不可託運，因此不列數字。"
+ ]
+}

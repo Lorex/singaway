@@ -1,0 +1,308 @@
+{
+ "iata": "UN",
+ "name": "聯合奈及利亞航空",
+ "nameEn": "United Nigeria Airlines",
+ "country": "NG",
+ "website": "https://flyunitednigeria.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flyunitednigeria.com/faqs/",
+  "https://flyunitednigeria.com/terms-and-conditions/",
+  "https://booking.flyunitednigeria.com/VARS/public/deeplink.aspx?Adult=1&Child=0&Infant=0&UserLanguage=en&UserCurrency=NGN&TripType=OneWay&Slice1=1&Cabin1=Economy&Carrier1=UN&DepartureDate1=2027-01-20&Origin1=LOS&Destination1=ABV&BookingCode1=Y",
+  "https://flyunitednigeria.com/baggage-declaration/",
+  "https://flyunitednigeria.com/unity-rewards/",
+  "https://flyunitednigeria.com/f-a-q/",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=UN"
+ ],
+ "notes": "IATA 代碼查詢與官網訂位系統均確認代碼為 UN。航點為奈及利亞國內及迦納阿克拉。託運額度取自訂位頁的票種說明（拉哥斯至阿布加、拉哥斯至阿克拉，2027-01-20 查詢，兩線相同），並與官網 FAQ 一致。Premium Class 官方沒有說明屬於哪個艙等，這裡對應為豪華經濟艙。Premium Class 手提重量 8 公斤取自訂位頁，尺寸與隨身小包採 FAQ、條款頁的一般規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Promo",
+    "Economy Saver",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Class"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "BUSINESS CLASS"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Promo",
+    "Economy Saver",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "source": "https://booking.flyunitednigeria.com/VARS/public/deeplink.aspx?Adult=1&Child=0&Infant=0&UserLanguage=en&UserCurrency=NGN&TripType=OneWay&Slice1=1&Cabin1=Economy&Carrier1=UN&DepartureDate1=2027-01-20&Origin1=LOS&Destination1=ABV&BookingCode1=Y",
+   "quote": "Free Baggage Allowance 20kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Class"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 30,
+   "source": "https://booking.flyunitednigeria.com/VARS/public/deeplink.aspx?Adult=1&Child=0&Infant=0&UserLanguage=en&UserCurrency=NGN&TripType=OneWay&Slice1=1&Cabin1=Economy&Carrier1=UN&DepartureDate1=2027-01-20&Origin1=LOS&Destination1=ABV&BookingCode1=Y",
+   "quote": "Free Baggage Allowance 30kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "BUSINESS CLASS",
+    "Business Class"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 30,
+   "source": "https://booking.flyunitednigeria.com/VARS/public/deeplink.aspx?Adult=1&Child=0&Infant=0&UserLanguage=en&UserCurrency=NGN&TripType=OneWay&Slice1=1&Cabin1=Economy&Carrier1=UN&DepartureDate1=2027-01-20&Origin1=LOS&Destination1=ABV&BookingCode1=Y",
+   "quote": "Free Baggage Allowance 30kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    45,
+    33,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://flyunitednigeria.com/faqs/",
+   "quote": "Economy Class: 1 hand luggage up to 6kg … Maximum size allowed: 45 × 33 × 20 cm. Passengers may also carry a purse, handbag, or laptop."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "source": "https://booking.flyunitednigeria.com/VARS/public/deeplink.aspx?Adult=1&Child=0&Infant=0&UserLanguage=en&UserCurrency=NGN&TripType=OneWay&Slice1=1&Cabin1=Economy&Carrier1=UN&DepartureDate1=2027-01-20&Origin1=LOS&Destination1=ABV&BookingCode1=Y",
+   "quote": "Hand Luggage Allowance is one piece 8kg",
+   "maxCm": [
+    45,
+    33,
+    20
+   ],
+   "personalPieces": 1
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    45,
+    33,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://flyunitednigeria.com/faqs/",
+   "quote": "Business Class: 1 hand luggage up to 10kg. Maximum size allowed: 45 × 33 × 20 cm. Passengers may also carry a purse, handbag, or laptop."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李額度",
+   "text": "嬰兒不分艙等都有 10 公斤行李額度，可以託運，也可以帶上飛機。",
+   "kg": 10,
+   "source": "https://flyunitednigeria.com/faqs/",
+   "quote": "Infants are entitled to 10kg of luggage in either class, which may be checked in or carried onboard."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "title": "國內線超重費",
+   "text": "奈及利亞國內線行李超過免費額度時，每多 1 公斤收 1,000 奈拉。",
+   "fee": "NGN 1,000／公斤",
+   "source": "https://flyunitednigeria.com/faqs/",
+   "quote": "Domestic flights: ₦1,000 per extra 1kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "GH"
+   ],
+   "title": "阿克拉航線超重費",
+   "text": "往返迦納阿克拉的航班，行李超過免費額度時，每多 1 公斤收 4 美元。",
+   "fee": "USD 4／公斤",
+   "source": "https://flyunitednigeria.com/faqs/",
+   "quote": "Accra flights: $4 per extra 1kg"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李可能改搭後續航班",
+   "text": "沒有事先安排的超額行李可能改用後續航班運送。因飛安重量限制而無法同機載運時，額度內的行李也可能改由下一班機運送。",
+   "source": "https://flyunitednigeria.com/baggage-declaration/",
+   "quote": "Unless advance arrangements for its carriage have been made with us, we may carry on later flights, baggage which is in excess of the applicable free allowance."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "接受手動與電動輪椅。電動輪椅或其他電池輔具須至少在 48 小時前通知，並提供尺寸、重量與電池種類。不可折疊輪椅、電動輪椅與電動代步車以託運方式運送。",
+   "source": "https://flyunitednigeria.com/terms-and-conditions/",
+   "quote": "Please provide United Nigeria with at least 48 hours advance notice of your requirement and advice on the dimensions and weight, and the type of battery used"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "醫療器材不占手提件數",
+   "text": "獲准帶進客艙的醫療器材與最多 2 件輔具，不計入免費手提行李件數。",
+   "source": "https://flyunitednigeria.com/terms-and-conditions/",
+   "quote": "Medical equipment and up to two assists devices which are approved for transportation in cabin do not count towards the number of carry-on baggage"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池與電子產品",
+   "text": "備用鋰電池、筆電、相機、手機與平板屬於不應託運的物品，若未申報就放進託運行李，航空公司不負遺失或損壞責任。官網要求貴重物品隨身攜帶，但沒有列出行動電源的容量與數量上限。",
+   "source": "https://flyunitednigeria.com/baggage-declaration/",
+   "quote": "Electronic devices such as laptops, cameras, mobile phones, tablets, and spare lithium batteries."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "武器與彈藥須先申報",
+   "text": "攜帶武器或彈藥須在登機前交給航空公司檢查；若同意載運，可能由航空公司保管到目的地航廈。",
+   "source": "https://flyunitednigeria.com/baggage-declaration/",
+   "quote": "he shall present them to United Nigeria Airlines for inspection prior to commencement of carriage"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Unity Rewards 會員加額",
+   "text": "Ruby 會員列有 5 公斤行李優惠，Diamond 會員可多帶 10 公斤行李。",
+   "source": "https://flyunitednigeria.com/unity-rewards/",
+   "quote": "10kg extra baggage allowance"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "過大或過重行李可拒收",
+   "text": "航空公司可因尺寸、形狀、重量或性質拒收行李。官網沒有公布託運行李的單件重量與尺寸上限。",
+   "source": "https://flyunitednigeria.com/terms-and-conditions/",
+   "quote": "United Nigeria may refuse to carry as baggage any item because of its size, shape, weight or character."
+  }
+ ],
+ "gaps": [
+  "條款頁（2026-07 更新）仍寫國內線經濟艙 20 公斤、商務艙 40 公斤，區域線 30／40 公斤，國際線以 23／32 公斤計件，與 FAQ（2026-08 更新）及訂位頁的 20／30 公斤不同；採用後兩者。",
+  "超重費互相矛盾：FAQ 為國內線每公斤 1,000 奈拉、阿克拉線 4 美元；條款頁為 500 奈拉、3 美元；舊版 FAQ 頁的阿克拉線為 30 美元。採用 FAQ。",
+  "商務艙手提重量矛盾：FAQ 與條款頁為 10 公斤，訂位頁票種說明為 8 公斤。",
+  "Premium Class 所屬艙等官方沒有說明；FAQ 與條款頁只分經濟艙與商務艙，手提尺寸與隨身小包是依一般規定套用。",
+  "託運單件重量上限、超大行李、運動器材、樂器、寵物與行動電源容量，官網沒有公布。"
+ ]
+}

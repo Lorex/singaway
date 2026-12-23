@@ -1,0 +1,451 @@
+{
+ "iata": "Q6",
+ "name": "Volaris 哥斯大黎加航空",
+ "nameEn": "Volaris Costa Rica",
+ "country": "CR",
+ "website": "https://www.volaris.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+  "https://cms.volaris.com/globalassets/pdfs/eng/contract-carriage-domestic-int-q6.pdf",
+  "https://cms.volaris.com/en/travel-info/fare-types/",
+  "https://cms.volaris.com/en/travel-info/baggage-policy/",
+  "https://cms.volaris.com/en/travel-info/baggage-policy/musical-instruments-and-sports-equipment/",
+  "https://cms.volaris.com/en/travel-info/baggage-policy/restricted-and-forbidden-items/",
+  "https://cms.volaris.com/en/travel-info/optional-services/fly-with-your-pet/",
+  "https://cms.volaris.com/en/travel-info/special-services/minors-under-2-years-old/",
+  "https://cms.volaris.com/en/travel-info/baggage-policy/invex/",
+  "https://cms.volaris.com/globalassets/pdfs/eng/ancillariesandfees.en.pdf",
+  "https://en.wikipedia.org/wiki/Volaris_Costa_Rica"
+ ],
+ "notes": "Volaris 集團子公司（Vuela Aviación, S.A.），與墨西哥 Volaris（Y4）共用網站，但有自己的航空服務條款，行李依該條款。全機經濟艙，只飛國際線。2026/10/26 起官網與 App 賣 Zero、Flex、Plus，客服中心、機場與其他官方通路賣 Zero、Basic、Plus。Flex 的行李是自選福利，因此以未選行李的 0 件列為保底額度，選了託運才有 15 公斤。條款載明福利以官方通路購買為準，透過旅行社或其他通路購買時部分福利可能不含。營運狀態參考維基百科（第三方資料）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Zero",
+    "Flex",
+    "Plus"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Zero",
+    "Basic",
+    "Plus"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Zero",
+    "Vuela Zero"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+   "quote": "This is a preferred fare that allows you to travel without baggage and includes transportation of one (1) personal item"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Vuela Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "notes": "2026/10/26 起官網與 App 停售，只在客服中心、機場櫃檯與其他官方通路販售",
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+   "quote": "one (1) checked bag weighing up to 15 kg and not exceeding 158 linear cm."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "notes": "訂票時可在 15 公斤託運、1 件手提或選位三者擇一，選了託運才有 15 公斤",
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+   "quote": "The Customer must select one (1) of the following benefits: • One (1) checked bag weighing up to 15 kg and not exceeding 158 linear cm."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Vuela Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+   "quote": "one (1) checked bag weighing up to 25 kg and not exceeding 158 total linear cm."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Zero",
+    "Vuela Zero",
+    "Basic",
+    "Vuela Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+   "quote": "one (1) personal item (which must fit underneath the seat in front of you) with dimensions not exceeding 35 cm length x 45 cm width x 20 cm height"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "訂票時可選 1 件手提（55×40×25 公分）作為行李或座位福利",
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+   "quote": "One (1) personal item (which must fit underneath the seat in front of you) with dimensions not exceeding 35 cm length x 45 cm width x 20 cm height."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Vuela Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "notes": "手提上限 10 公斤，手提加個人物品合計不得超過 20 公斤",
+   "source": "https://cms.volaris.com/en/travel-info/baggage-policy/",
+   "quote": "It must not exceed 55 × 40 × 25 cm (length × width × height) and must have a maximum weight of 10 kg . Important: The combined weight of your carry-on baggage and personal item must not exceed 20 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "Flex 票要自選行李福利",
+   "text": "Flex 票在官網與 App 訂票時，從 15 公斤託運 1 件、手提 1 件、標準選位三者擇一，再從不限次改期、旅行保險、託運加 10 公斤三者擇一。兩類都選行李時，託運可達 25 公斤。",
+   "families": [
+    "Flex"
+   ],
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+   "quote": "If the Customer selected the 15 kg checked baggage benefit ... the additional 10 kg may be applied to that bag"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購託運行李",
+   "text": "每位旅客最多加購 5 件託運，每件上限 25 公斤、三邊合計 158 公分。訂票時買通常比到機場便宜。",
+   "pieces": 5,
+   "kg": 25,
+   "maxLinearCm": 158,
+   "fee": "首件最高（訂票／機場）：中美洲各國間及中南美洲間 US$90／132；往返墨西哥 US$102／180；往返美國 US$144／264。第 2 件起較貴，機場最高 US$300",
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/ancillariesandfees.en.pdf",
+   "quote": "International routes IntraCAM, SAM-CAM ... First checked baggage ... Booking LS up to $90 USD ... Airport LS up to $132 USD"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "Zero 與 Basic 加購手提",
+   "text": "Zero 與 Basic 票不含手提，可加購 1 件，上限 55×40×25 公分、10 公斤，手提加個人物品合計 20 公斤。到登機門才買最貴。",
+   "pieces": 1,
+   "kg": 10,
+   "families": [
+    "Zero",
+    "Vuela Zero",
+    "Basic",
+    "Vuela Basic"
+   ],
+   "fee": "最高（訂票／登機門）：中美洲各國間及中南美洲間 US$84／120；往返墨西哥、美國 US$102／180",
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/ancillariesandfees.en.pdf",
+   "quote": "Carry on (only Zero and Basic fare) ... Boarding gate LS up to $120 USD"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重費與單件上限",
+   "text": "託運超過票種額度要在機場付超重費，分 16–25、26–35、36–45 公斤三級。單件含超重部分最多 45 公斤。",
+   "kg": 45,
+   "fee": "最高：中美洲各國間及中南美洲間 US$84／120／200；往返墨西哥、美國 US$180／204／276",
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/ancillariesandfees.en.pdf",
+   "quote": "Excess baggage (checked baggage of 16 to 25 kg) up to $84 USD ... 26 to 35 kg ... $120 USD ... 36 to 45 kg ... HS up to $200 USD"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大行李",
+   "text": "一般託運行李三邊合計上限 158 公分，超過須付超大費。樂器最大 200 公分，運動器材最大 280 公分。貨艙空間不足時，超大或超重行李可能改由後續航班運送，不另收費。",
+   "maxLinearCm": 158,
+   "source": "https://cms.volaris.com/en/travel-info/baggage-policy/",
+   "quote": "Musical instruments: up to 200 linear cm . Sports equipment: up to 280 linear cm ."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒與嬰兒車",
+   "text": "未滿 2 歲、不占位的嬰兒沒有行李額度，但可免費帶 1 台嬰兒車，推到登機門再交給地勤。加購 Baby Combo 可多帶 1 個 10 公斤以內的尿布包，並託運汽座、旅行床或嬰兒背帶其中 1 件。",
+   "fee": "Baby Combo 最高 US$49.99–70",
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+   "quote": "you will be entitled to carry a stroller (stroller) for an infant at no additional charge ... an infant under the age of two is not entitled to occupy a seat or baggage allowance."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材",
+   "text": "可付費加購運動器材託運，上限 25 公斤、三邊合計 250 公分，超過另計，超過 280 公分或 45 公斤不收。器材須裝在完整保護的專用箱。已加購的託運行李也可改裝運動器材，在額度內不另收費。",
+   "kg": 25,
+   "maxLinearCm": 250,
+   "fee": "最高：中美洲各國間及中南美洲間 US$108–144；往返墨西哥、美國 US$170–240",
+   "source": "https://cms.volaris.com/en/travel-info/baggage-policy/musical-instruments-and-sports-equipment/",
+   "quote": "Your sports equipment must weigh a maximum of 55 lb. The sum of its width, length, and height must not exceed 98 in."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "樂器在 55×40×25 公分以內可當手提。較大的須付費託運，超過 25 公斤或三邊合計 158 公分另計費，最大不得超過 200 公分，並應裝在合適的硬殼箱。",
+   "kg": 25,
+   "maxLinearCm": 200,
+   "source": "https://cms.volaris.com/en/travel-info/baggage-policy/musical-instruments-and-sports-equipment/",
+   "quote": "If your musical instrument measures a maximum of 22 x 16 x 10 in, you may take it as carry-on baggage. ... the maximum permitted size for a checked instrument is 78.7 in"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源",
+   "text": "行動電源只能手提，每人最多 2 顆，每顆須低於 100 Wh，並放在前方座位下方看得到的位置。機上禁止替行動電源充電，也不能用它替其他裝置充電。",
+   "source": "https://cms.volaris.com/en/travel-info/baggage-policy/restricted-and-forbidden-items/",
+   "quote": "Limit: Maximum of 2 power banks per passenger. Maximum capacity: Less than 100 Wh ... Charging a power bank or using it to charge other devices during the flight is strictly prohibited."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "備用鋰電池與電子裝置",
+   "text": "備用鋰電池不可託運，100 Wh 以下每人最多 20 顆；100–160 Wh 最多 2 顆，須先經航空公司同意。手機、筆電等 100 Wh 以下裝置每人最多 15 台，放託運時須完全關機。手提改託運時須先取出所有電池。",
+   "source": "https://cms.volaris.com/en/travel-info/baggage-policy/restricted-and-forbidden-items/",
+   "quote": "All spare batteries and power banks are strictly prohibited in checked baggage ... Limit: Maximum of 20 units per passenger."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "槍彈、智慧行李箱與電子菸",
+   "text": "槍械只能在墨西哥國內線託運，國際線一律不收。電池無法拆除的智慧行李箱不可託運。電子菸每人限 1 支，只能手提。電動平衡車不收。酒類只能託運，每人 5 公升、酒精濃度 70% 以下。飛往美國時，粉末合計超過 350 毫升須放託運。",
+   "source": "https://cms.volaris.com/en/travel-info/baggage-policy/restricted-and-forbidden-items/",
+   "quote": "Firearms are not accepted on international flights or connecting flights."
+  },
+  {
+   "category": "route",
+   "from": [
+    "CR",
+    "SV",
+    "GT",
+    "HN",
+    "NI",
+    "BZ",
+    "PA"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "international",
+   "title": "往返美國的隨身件數",
+   "text": "往返美國的航班，依美國運輸安全管理局規定，通過安檢時最多帶 2 件隨身行李。",
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+   "quote": "on flights to and from that country, it is only allowed to access security filters with up to two carry ons"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅",
+   "text": "旅客自用輪椅免費託運，第 2 台須算入行李額度或付超件費。電動輪椅只收乾式防漏電池，須帶原廠拆卸說明，國際線起飛前 4 小時到機場。",
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/1-terms-and-conditions-of-air-passenger-service-central-america.pdf",
+   "quote": "Wheelchairs shall be checked in as baggage, at no additional cost to the passenger."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "貓狗可進客艙，每人 1 隻，籠子上限 44×30×19 公分，連籠 26 磅（約 12 公斤）以內，放在座位下方。也可託運，連籠上限 45 公斤、籠高 90 公分，須用硬殼防漏籠。飛美國須滿 6 個月，其他航線滿 8 週。比特犬、拳師犬、杜賓、羅威納等官網列名犬種不收。",
+   "fee": "客艙最高 US$192；託運最高 US$190",
+   "source": "https://cms.volaris.com/en/travel-info/optional-services/fly-with-your-pet/",
+   "quote": "a maximum of 44 cm long, 30 cm wide, and 19 cm high ... weigh up to 26 lb between the container and your pet. ... must not exceed 45 kg (100 lb)."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "聯程航班",
+   "text": "與其他航空公司聯程（interline）時，條款規定行李依所購票種與航線的規則計算，各段超件費可能不同，請以機票上標示的額度為準。",
+   "source": "https://cms.volaris.com/globalassets/pdfs/eng/contract-carriage-domestic-int-q6.pdf",
+   "quote": "The Passenger can carry checked baggage and carry-on baggage that complies with the size, weight and volume policies established on the Ticket issued by the Selling Airline"
+  }
+ ],
+ "gaps": [
+  "Flex 託運為 0 或 15 公斤（加選 10 公斤福利可達 25 公斤），取決於訂票時的選擇，票種名稱無法判斷。",
+  "費用表只公布各時段最高價，實際金額須在訂票時查詢。超大費沒有單獨列價。",
+  "手提單件 10 公斤只寫在集團行李政策頁，本公司條款只寫與個人物品合計 20 公斤。",
+  "運動器材改裝託運行李的免費尺寸，官網同頁內文寫 158 公分、常見問題寫 250 公分。",
+  "Volaris INVEX 信用卡的行李優惠頁沒有寫明是否適用本公司營運的航班，因此未列入。",
+  "2026/10/26 前售出的舊票種額度，官網已不列出。",
+  "運送契約 PDF 為 2025 年 8 月版，仍寫 Vuela Zero、Basic、Plus 三種票；票種額度採 2026 年 10 月 26 日版服務條款。",
+  "樂器帶上機的尺寸，樂器頁寫 55×40×25 公分，行李政策頁常見問題寫三邊合計 130 公分、10 公斤以內，採較嚴的樂器頁。",
+  "濕式電池輪椅：服務條款寫依危險物品規定辦理，較新的禁限物品頁寫一律不收，採後者。"
+ ]
+}

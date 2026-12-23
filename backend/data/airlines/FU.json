@@ -1,0 +1,397 @@
+{
+ "iata": "FU",
+ "name": "福州航空",
+ "nameEn": "Fuzhou Airlines",
+ "country": "CN",
+ "website": "https://www.fuzhou-air.cn",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+  "https://www.fuzhou-air.cn/micro/main/help/640de5a7b008a77243c6b5d0",
+  "https://www.fuzhou-air.cn/micro/main/help/65a9f2cc9067c84378433074",
+  "https://www.fuzhou-air.cn/micro/main/help/6423ce761b93c102a97d8314",
+  "https://www.fuzhou-air.cn/micro/main/help/65a4d90d8e079047e323a9c3",
+  "https://www.fuzhou-air.cn/micro/main/help/6423cfc41b93c102a97dbe5e"
+ ],
+ "notes": "國內線依官網「行李須知」（適用 2026-03-29 起銷售與航班）及 2026-12-22 生效的運輸總條件。2026-12-09 起的國內艙位表只有經濟艙，因此國內線不列商務艙。產品艙（B、Q、E、S、F、G、O 等）依產品銷售頁規定。舊資料引用的 2024-10-10 版總條件已被取代，經濟艙不再是「R 艙以外一律 20 公斤」。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "舒享经济舱",
+    "悦享经济舱",
+    "RBD Y/H/K/L/M/X",
+    "RBD V/N/A/U/T/P"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "舒享经济舱",
+    "舒享经济"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+   "quote": "R 舒享经济舱 30KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "悦享经济"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+   "quote": "W 悦享经济舱 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X"
+   ],
+   "rbd": true,
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+   "quote": "Y/H/K/L/M/X 经济舱 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD V/N/A/U/T/P"
+   ],
+   "rbd": true,
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+   "quote": "V/N/A/U/T/P 0KG"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "舒享经济舱",
+    "舒享经济",
+    "悦享经济舱",
+    "悦享经济"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+   "quote": "每位悦享经济舱（W）、舒享经济舱（R）旅客可免费携带一件重量在7公斤以内，尺寸不超过20cm*40cm*55cm的手提行李进入客舱。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱",
+    "普通经济舱",
+    "RBD Y/H/K/L/M/X",
+    "RBD V/N/A/U/T/P"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+   "quote": "每位普通经济舱旅客可免费携带一件重量在7公斤以内，尺寸不超过20cm*30cm*40cm的手提行李进入客舱。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.fuzhou-air.cn/micro/main/help/640de5a7b008a77243c6b5d0",
+   "quote": "国际航班公务舱旅客可携带两件非托运行李、经济舱旅客可携带一件非托运行李。每位旅客带入客舱的单件非托运行李重量不超过10公斤（22磅），长、宽、高三边总和不超过115厘米（45英寸）。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.fuzhou-air.cn/micro/main/help/640de5a7b008a77243c6b5d0",
+   "quote": "国际航班公务舱旅客可携带两件非托运行李、经济舱旅客可携带一件非托运行李。每位旅客带入客舱的单件非托运行李重量不超过10公斤（22磅），长、宽、高三边总和不超过115厘米（45英寸）。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "持嬰兒票的旅客沒有免費行李額，但可免費攜帶一件 7 公斤以內、20×40×55 公分以內的折疊嬰兒推車或搖籃。超過標準時改為免費託運。",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+   "quote": "持婴儿票的旅客无免费行李额，但可以免费携带一件重量不超过7公斤、尺寸不超过20cm×40cm×55cm的折叠式婴儿手推车或摇篮。"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童票行李額",
+   "text": "按 Y 艙全價 50% 購買的兒童票（票價基礎 YCH50）適用 Y 艙行李規則。以其他艙位價格購票時，適用該艙位的行李規則。",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/640de5a7b008a77243c6b5d0",
+   "quote": "运价基础为YCH50的，行李规则参照Y舱规则办理。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線機場櫃檯超限行李費",
+   "text": "超過免費額度的託運行李在機場櫃檯按公斤與航距收費，總額捨去小數。",
+   "fee": "每公斤 CNY 15（未滿 800 公里）／20（800 至未滿 1600 公里）／25（1600 公里以上）",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+   "quote": "三个档次每公斤单价依次为：15元/20元/25元。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線網路預購行李",
+   "text": "起飛前 60 分鐘且尚未報到時，可在官網、海航 App、小程序或客服預購 5 至 40 公斤，每 5 公斤一檔。嬰兒票與聯程票不能線上預購。",
+   "fee": "每公斤 CNY 12／16／20（依航距三檔）",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+   "quote": "提前在线上购买托运行李额比机场值机柜台办理托运行李更优惠！"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "登機口超限手提行李",
+   "text": "在登機口發現手提行李不符艙位標準時，可付費將標準提高到 1 件 20×40×55 公分，但僅限時間與安全條件允許時辦理。機票內剩餘的託運額度不能在登機口使用。",
+   "fee": "每件 CNY 240",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/63f7442c86c1341bcacb6d73",
+   "quote": "可按240元/件的标准收取费用后（仅限在时间、安全等条件允许的情况下可办理"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "國內線託運行李每件不得超過 50 公斤，國際線每件不得超過 32 公斤。超過時應拆開分裝或改辦貨運。",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/640de5a7b008a77243c6b5d0",
+   "quote": "国内航空运输托运行李每件重量不能超过50公斤，体积不能超过40×60×100厘米。国际航空运输托运行李每件重量最大不能超过32公斤（70磅）"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "國內線託運行李每件不得超過 40×60×100 公分，國際線每件三邊和不得超過 203 公分。國內線量測尺寸時不含輪子。",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/640de5a7b008a77243c6b5d0",
+   "quote": "国际航空运输托运行李每件重量最大不能超过32公斤（70磅），三边尺寸之和不得超过203厘米（80英寸）。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "箭術器材、滑浪板、釣具等可計入免費行李額，超出部分按超限行李收費。三邊和超過 203 公分的器材須在訂位或購票時提出並取得同意。自行車須先徵得同意，32 公斤以下才可當行李託運。",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/6423ce761b93c102a97d8314",
+   "quote": "箭术器材、滑浪板、钓具等体育用品重量可以计算在免费行李额内，超出部分按超限行李收费标准收取运输费用。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器與占座行李",
+   "text": "20×40×55 公分以內的樂器可帶上機。更大但不超過 40×60×100 公分、50 公斤的樂器可託運，重量不計入免費額度而另外收費。也可買占座行李票，限 75 公斤、145×50×30 公分。",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/6423ce761b93c102a97d8314",
+   "quote": "乐器的重量不得计算在免费行李额内，应按超限行李收费标准单独收取超限行李费。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源不得託運，每人最多 2 個。100 Wh 以下可攜帶，超過 100 至 160 Wh 須經航空公司批准。機上不得使用行動電源充電，也不得放在頭頂行李架。中國境內航班禁帶無 3C 標示、標示不清或已召回的中國製行動電源。",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/6423cfc41b93c102a97dbe5e",
+   "quote": "每位旅客最多可携带两个充电宝，对于超100Wh但不超过160Wh的充电宝需经公司批准。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客必須使用的折疊輪椅、手杖、義肢等可免費攜帶。必須依賴輪椅者，可在免費行李額之外再免費託運 1 台輪椅。",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/6423ce761b93c102a97d8314",
+   "quote": "允许旅客在免费托运行李限额之外，再给予免费托运一张轮椅的关爱服务。"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加贈行李額",
+   "text": "金鵬俱樂部白金卡、金卡會員加 30 公斤，銀卡會員加 20 公斤。",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/640de5a7b008a77243c6b5d0",
+   "quote": "白金卡、金卡会员可享受额外30公斤免费行李，银卡会员可享受额外20公斤免费行李。"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際聯程的國內段",
+   "text": "同一張國際聯程票中的福州航空國內段，免費託運額度、手提標準與超限收費都按國際段規則。分開購票時，各段依各自票面規定。",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/640de5a7b008a77243c6b5d0",
+   "quote": "构成国际中转联程客票的福州航空国内航段，国内航段免费行李额及超限行李收费按照国际段标准执行。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "寵物運送",
+   "text": "國內線寵物託運不計入免費行李額，按航距與重量收費，須在起飛前 24 小時提出申請。部分機場出發的國內直飛經濟艙可帶寵物進客艙。",
+   "fee": "進客艙且不占座每隻 CNY 1,399；託運依航距與重量分級，800 公里以內每隻 CNY 358／658／858",
+   "source": "https://www.fuzhou-air.cn/micro/main/help/65a4d90d8e079047e323a9c3",
+   "quote": "1.不占座宠物：1399元/只。"
+  }
+ ],
+ "gaps": [
+  "官網只公布國內線行李表，查不到國際及地區航線各艙等的免費託運件數與公斤數，因此國際線不列 checked。總條件只說國際線分計重制與計件制，詳見官網。",
+  "B、Q、E、S、F、G、O 等產品艙的額度依產品頁規定，官網沒有統一數字。B 艙在行李表中只寫「按產品規則執行」。",
+  "官網只有悅享經濟艙與舒享經濟艙兩個票種名稱，其餘以訂位代碼區分，也查不到英文票種名稱。",
+  "舊資料來源 FUYZ0416.pdf 是 2024-10-10 版，官網現行版為 2026-12-22 生效，已改用新版與行李須知。",
+  "現行國內艙位表沒有商務艙，因此國內線不列商務艙。運輸總條件仍寫明國際線商務艙手提 2 件，已列入手提規則；國際線商務艙的託運額度查不到。"
+ ]
+}

@@ -1,0 +1,1301 @@
+{
+  "iata": "LO",
+  "name": "波蘭航空",
+  "nameEn": "LOT Polish Airlines",
+  "country": "PL",
+  "website": "https://www.lot.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+    "https://www.lot.com/gb/en/journey/baggage/short-haul-baggage",
+    "https://www.lot.com/gb/en/regulations/e-service/terms-and-conditions-of-lot-extra-services",
+    "https://www.lot.com/gb/en/journey/additional-services/extra-baggage",
+    "https://www.lot.com/gb/en/help-center/baggage/what-is-the-cost-of-the-excess-baggage",
+    "https://www.lot.com/gb/en/journey/baggage/sport-equipment-and-musical-instruments/sports-equipment",
+    "https://www.lot.com/gb/en/journey/baggage/sport-equipment-and-musical-instruments/musical-instruments",
+    "https://www.lot.com/gb/en/help-center/electric-devices/can-i-take-powerbank-on-board",
+    "https://www.lot.com/gb/en/journey/special-services/traveling-with-pets/pet-in-cabin",
+    "https://www.lot.com/gb/en/journey/special-services/traveling-with-pets"
+  ],
+  "notes": "依波蘭航空官網長程與短中程行李頁整理，只適用波蘭航空自己執飛的航班，包機由旅行社另訂額度。官網依行程出發地區分件數，資料以單向規則表示；來回票的回程額度以行程起點為準。短程區域依官方附加服務條款，包含歐洲、以色列、黎巴嫩、埃及、亞塞拜然、亞美尼亞、喬治亞與摩洛哥。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Standard",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Standard",
+        "Flex",
+        "Full-Flex"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "PL"
+      ],
+      "to": [
+        "PL"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/short-haul-baggage",
+      "quote": "Domestic flights (in Poland) | not applicable | not applicable | Saver 0 | Standard/Flex 1 x 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex"
+      ],
+      "from": [
+        "PL"
+      ],
+      "to": [
+        "PL"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/short-haul-baggage",
+      "quote": "Domestic flights (in Poland) | not applicable | not applicable | Saver 0 | Standard/Flex 1 x 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA"
+      ],
+      "to": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/short-haul-baggage",
+      "quote": "Short-haul flights in Europe, Middle East | 2 x 32 kg | not applicable | Saver 0 | Standard/Flex 1 x 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex"
+      ],
+      "from": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA"
+      ],
+      "to": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/short-haul-baggage",
+      "quote": "Short-haul flights in Europe, Middle East | 2 x 32 kg | not applicable | Saver 0 | Standard/Flex 1 x 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA",
+        "AE",
+        "SA"
+      ],
+      "to": [
+        "AE",
+        "SA",
+        "KZ",
+        "UZ"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/short-haul-baggage",
+      "quote": "flights to/from United Arab Emirates, Saudi Arabia, Uzbekistan, Kazakhstan | not applicable | 2 x 23 kg | Saver 0 | Standard/Flex 1 x 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex"
+      ],
+      "from": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA",
+        "AE",
+        "SA"
+      ],
+      "to": [
+        "AE",
+        "SA",
+        "KZ",
+        "UZ"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/short-haul-baggage",
+      "quote": "flights to/from United Arab Emirates, Saudi Arabia, Uzbekistan, Kazakhstan | not applicable | 2 x 23 kg | Saver 0 | Standard/Flex 1 x 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "@EUROPE",
+        "AZ",
+        "IL",
+        "AE"
+      ],
+      "to": [
+        "CA",
+        "US"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Europe, Azerbaijan, Israel, United Arab Emirates to Canada and the USA | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex",
+        "Full-Flex",
+        "Full Flex",
+        "Economy Full-Flex"
+      ],
+      "from": [
+        "@EUROPE",
+        "AZ",
+        "IL",
+        "AE"
+      ],
+      "to": [
+        "CA",
+        "US"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Europe, Azerbaijan, Israel, United Arab Emirates to Canada and the USA | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "EG",
+        "LB"
+      ],
+      "to": [
+        "CA",
+        "US"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Egypt and Lebanon to the USA and Canada | 3 x 32 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex",
+        "Full-Flex",
+        "Full Flex",
+        "Economy Full-Flex"
+      ],
+      "from": [
+        "EG",
+        "LB"
+      ],
+      "to": [
+        "CA",
+        "US"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Egypt and Lebanon to the USA and Canada | 3 x 32 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "CA",
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Canada and the USA | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex",
+        "Full-Flex",
+        "Full Flex",
+        "Economy Full-Flex"
+      ],
+      "from": [
+        "CA",
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Canada and the USA | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "@EUROPE",
+        "EG",
+        "AZ",
+        "IL",
+        "LB",
+        "AE"
+      ],
+      "to": [
+        "JP",
+        "CN"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Europe, Egypt, Azerbaijan, Israel, Lebanon, United Arab Emirates to Japan and China | 3 x 32 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard"
+      ],
+      "from": [
+        "@EUROPE",
+        "EG",
+        "AZ",
+        "IL",
+        "LB",
+        "AE"
+      ],
+      "to": [
+        "JP",
+        "CN"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "notes": "由日本或中國出發的行程，來回程每段都是 2 件；歐洲等地出發的行程，Standard 來回程都是 1 件。",
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Europe, Egypt, Azerbaijan, Israel, Lebanon, United Arab Emirates to Japan and China | 3 x 32 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex",
+        "Full-Flex",
+        "Full Flex",
+        "Economy Full-Flex"
+      ],
+      "from": [
+        "@EUROPE",
+        "EG",
+        "AZ",
+        "IL",
+        "LB",
+        "AE"
+      ],
+      "to": [
+        "JP",
+        "CN"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "notes": "由日本或中國出發的行程，來回程每段都是 2 件；歐洲等地出發的行程，Standard 來回程都是 1 件。",
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Europe, Egypt, Azerbaijan, Israel, Lebanon, United Arab Emirates to Japan and China | 3 x 32 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "JP",
+        "CN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Japan and China | 3 x 32 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex",
+        "Full-Flex",
+        "Full Flex",
+        "Economy Full-Flex"
+      ],
+      "from": [
+        "JP",
+        "CN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "notes": "由日本或中國出發的行程，來回程每段都是 2 件；歐洲等地出發的行程，Standard 來回程都是 1 件。",
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Japan and China | 3 x 32 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "@EUROPE",
+        "EG",
+        "AZ",
+        "IL",
+        "LB",
+        "AE"
+      ],
+      "to": [
+        "IN",
+        "KR"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Europe, Egypt, Azerbaijan, Israel, Lebanon, United Arab Emirates to India, Kazakhstan, Uzbekistan and South Korea | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex",
+        "Full-Flex",
+        "Full Flex",
+        "Economy Full-Flex"
+      ],
+      "from": [
+        "@EUROPE",
+        "EG",
+        "AZ",
+        "IL",
+        "LB",
+        "AE"
+      ],
+      "to": [
+        "IN",
+        "KR"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Europe, Egypt, Azerbaijan, Israel, Lebanon, United Arab Emirates to India, Kazakhstan, Uzbekistan and South Korea | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from India | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex",
+        "Full-Flex",
+        "Full Flex",
+        "Economy Full-Flex"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from India | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "CA",
+        "US"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from India to Canada and the USA | 3 x 32 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex",
+        "Full-Flex",
+        "Full Flex",
+        "Economy Full-Flex"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "CA",
+        "US"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from India to Canada and the USA | 3 x 32 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 2 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from South Korea | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex",
+        "Full-Flex",
+        "Full Flex",
+        "Economy Full-Flex"
+      ],
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from South Korea | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver",
+        "LOT Economy Saver"
+      ],
+      "from": [
+        "KZ",
+        "UZ"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 0,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Kazakhstan and Uzbekistan | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard",
+        "LOT Economy Standard",
+        "Flex",
+        "Economy Flex",
+        "LOT Economy Flex",
+        "Full-Flex",
+        "Full Flex",
+        "Economy Full-Flex"
+      ],
+      "from": [
+        "KZ",
+        "UZ"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights from Kazakhstan and Uzbekistan | 3 x 32 kg | 2 x 23 kg | 1 x 23 kg | 1 x 23 kg | 1 x 23 kg | 0"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "JP",
+        "CN",
+        "IN",
+        "KR",
+        "KZ",
+        "UZ",
+        "AE",
+        "SA"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "LOT Premium Economy：長程表各列皆為 2 x 23 kg；中程（UAE, Saudi Arabia, Uzbekistan, Kazakhstan）2 x 23 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA"
+      ],
+      "to": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/short-haul-baggage",
+      "quote": "Short-haul flights in Europe, Middle East | LOT Business Class 2 x 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US",
+        "CA",
+        "JP",
+        "CN",
+        "IN",
+        "KR",
+        "KZ",
+        "UZ"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 3,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "LOT Business Class：長程表各列皆為 3 x 32 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalKg": 2,
+      "personalCm": [
+        40,
+        35,
+        12
+      ],
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "LOT Economy Class | 1 x 8 kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA",
+        "AE",
+        "SA"
+      ],
+      "to": [
+        "AE",
+        "SA",
+        "KZ",
+        "UZ"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 9,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalKg": 2,
+      "personalCm": [
+        40,
+        35,
+        12
+      ],
+      "source": "https://www.lot.com/gb/en/journey/baggage/short-haul-baggage",
+      "quote": "flights to/from United Arab Emirates, Saudi Arabia, Uzbekistan, Kazakhstan | not applicable | 2 x 9 kg | 1 x 8 kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "TH",
+        "IN",
+        "JP",
+        "CA",
+        "KR"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "US"
+      ],
+      "pieces": 2,
+      "totalKg": 12,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalKg": 2,
+      "personalCm": [
+        40,
+        35,
+        12
+      ],
+      "notes": "2 件合計 12 公斤，官網另標示其中 1 件 8 公斤。",
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights to/from Thailand, India, Japan, Canada, South Korea | 2 x 9 kg | 2 x up to 12 kg in total (1 x 8 kg) | 1 x 8 kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalKg": 2,
+      "personalCm": [
+        40,
+        35,
+        12
+      ],
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights to/from the United States of America | 1 x 12 kg | 1 x 10 kg | 1 x 8 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA"
+      ],
+      "to": [
+        "@EUROPE",
+        "IL",
+        "LB",
+        "EG",
+        "AZ",
+        "AM",
+        "GE",
+        "MA"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 9,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalKg": 2,
+      "personalCm": [
+        40,
+        35,
+        12
+      ],
+      "source": "https://www.lot.com/gb/en/journey/baggage/short-haul-baggage",
+      "quote": "Short-haul flights in Europe, Middle East | 2 x 9 kg | not applicable | 1 x 8 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "TH",
+        "IN",
+        "JP",
+        "CA",
+        "KR"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "US"
+      ],
+      "pieces": 2,
+      "kgEach": 9,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalKg": 2,
+      "personalCm": [
+        40,
+        35,
+        12
+      ],
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights to/from Thailand, India, Japan, Canada, South Korea | 2 x 9 kg | 2 x up to 12 kg in total (1 x 8 kg) | 1 x 8 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalKg": 2,
+      "personalCm": [
+        40,
+        35,
+        12
+      ],
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Flights to/from the United States of America | 1 x 12 kg | 1 x 10 kg | 1 x 8 kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "from": [
+        "JP",
+        "CN"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "日本、中國航線依行程起點計件",
+      "text": "經濟艙 Standard 往返日本、中國，件數看行程從哪裡開始：由日本或中國出發，來回程每段都有 2 件 23 公斤；由歐洲等地出發，來回程都是 1 件。Flex 與 Full-Flex 都是 2 件。",
+      "cabins": [
+        "economy"
+      ],
+      "scope": "international",
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "if your journey begins in Japan or China (i.e., your first flight is from Japan or China to Poland), you are entitled to 2 pieces of baggage each way in LOT Economy Standard"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "未滿 2 歲嬰兒行李",
+      "text": "嬰兒可帶 1 件 8 公斤手提、1 件 2 公斤個人物品和 1 袋嬰兒用品；除 Saver 外，另可託運 1 件 23 公斤。不占位嬰兒可免費帶折疊式嬰兒車或汽車座椅擇一，登機前交運；占位者兩樣都可帶。",
+      "kg": 23,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "In the LOT Economy Saver tariff, children are eligible to: carry-on baggage up to 8 kg … In addition to the above, other tariffs include checked baggage up to 23 kg."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "2 歲以上兒童額度",
+      "text": "2 歲以上兒童的免費行李額度與同艙等成人相同。2 至 12 歲兒童另可免費帶折疊式嬰兒車和汽車座椅各 1 件。",
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "Children above 2 years of age: The same free-of-charge baggage limit as for adults in every cabin class."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "超額行李指單件超過 23 公斤或三邊總和超過 158 公分，須付超額費，金額依航線與票價而定，可洽客服中心或在機場付款，提早購買較便宜。付費後單件仍不得超過 32 公斤。",
+      "kg": 32,
+      "source": "https://www.lot.com/gb/en/help-center/baggage/what-is-the-cost-of-the-excess-baggage",
+      "quote": "The maximum weight of a single piece of baggage after purchasing excess baggage is 32 kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "託運行李三邊總和超過 158 公分須付超額費，且最晚要在出發前 24 小時洽客服中心、售票處或旅行社辦理，不能在網站加購。衝浪板、自行車等大型物品要到專用櫃檯託運。",
+      "maxLinearCm": 158,
+      "source": "https://www.lot.com/gb/en/regulations/e-service/terms-and-conditions-of-lot-extra-services",
+      "quote": "In the case of baggage that does not meet the size requirements … the Service can only be purchased via the LOT Polish Airlines’ Contact Center … no later than 24 hours before the scheduled journey."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "加購行李每件 23 公斤、三邊總和 158 公分以內，Saver 旅客也可加購。沒有固定價格，訂票或管理訂位時才顯示。長程線最晚在起飛前 3 小時、其他航線 2 小時線上購買，機場價格最高。",
+      "kg": 23,
+      "source": "https://www.lot.com/gb/en/journey/additional-services/extra-baggage",
+      "quote": "no later than 3 hours before departure for long-haul flights, no later than 2 hours before departure for short- and medium-haul flights"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員加額",
+      "text": "經濟艙 Saver 旅客具 Miles & More 飛行常客、SEN、HON 或星空聯盟金卡資格，可免費託運 1 件 23 公斤。其他票種與艙等，SEN、HON、金卡會員可多帶 1 件行李，另加高爾夫球具與滑雪用具；飛行常客僅經濟艙多 1 件 23 公斤。",
+      "pieces": 1,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "LOT Economy Saver | 1 piece of baggage up to 23 kg | 1 piece of baggage up to 23 kg"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材換用託運額度",
+      "text": "滑雪、滑雪板、高爾夫、潛水、釣魚、球拍等指定器材，可事先洽客服中心換用 1 件免費託運額度，限 23 公斤、203 公分以內。其他器材依大小計費，價格在訂票時顯示。最重 32 公斤，超過只能走貨運。",
+      "kg": 23,
+      "source": "https://www.lot.com/gb/en/journey/baggage/sport-equipment-and-musical-instruments/sports-equipment",
+      "quote": "request to exchange your checked baggage for sports equipment. The maximum weight is 23 kg and the maximum dimensions are 203 cm"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "自行車一律另外收費，不能抵用免費託運額度。須拆下前輪並包裝，最重 32 公斤，尺寸在 130 x 30 x 70 公分以內。電動自行車不收。",
+      "kg": 32,
+      "maxLinearCm": 230,
+      "source": "https://www.lot.com/gb/en/journey/baggage/sport-equipment-and-musical-instruments/sports-equipment",
+      "quote": "A fee for transporting a bicycle applies regardless of whether it fits within the baggage allowance included in your ticket."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器連盒三邊總和在 118 公分以內可當手提；158 公分以內可用免費託運額度。更大的樂器要另外付費，長度不超過 200 公分。也可洽客服中心與機票同時加購座位帶進客艙，樂器最重 75 公斤。",
+      "source": "https://www.lot.com/gb/en/journey/baggage/sport-equipment-and-musical-instruments/musical-instruments",
+      "quote": "The flight ticket and the instrument transport service must be booked at the same time. The maximum weight for the instrument is 75 kg."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源規定",
+      "text": "行動電源只能手提，每人最多 2 個，每個 100Wh 以下，須分開包裝並防短路。機上不得充電，也不得用來替其他裝置充電。官網建議放在座椅前方口袋，不要放頭頂置物櫃。",
+      "source": "https://www.lot.com/gb/en/help-center/electric-devices/can-i-take-powerbank-on-board",
+      "quote": "You can carry up to two power banks in your carry-on baggage, each with an energy rating of up to 100 Wh (approximately 25,000 mAh)."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具與醫療用品",
+      "text": "除手提行李外，身障旅客可免費多帶最多 2 件輔具，例如拐杖、助行器或輪椅。攜氧機、呼吸器等個人醫療設備也可帶上機，須在出發前 48 小時通知客服中心。",
+      "pieces": 2,
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "for passangers with disabilities: up to two mobility aids, such as crutches, a walker, a cane, or a wheelchair"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物帶進客艙",
+      "text": "狗、貓、雪貂連籠 8 公斤以內可付費帶進客艙。籠子上限：B787、B737、B777 為 55 x 40 x 20 公分，E70 至 E95 為 45 x 30 x 20 公分。最晚出發前 12 小時預訂。飛往冰島、倫敦、杜拜不能帶寵物同行。",
+      "kg": 8,
+      "source": "https://www.lot.com/gb/en/journey/special-services/traveling-with-pets/pet-in-cabin",
+      "quote": "The total weight of your pet and its carrier must not exceed 8 kg when travelling in the cabin."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "升等後的行李額度",
+      "text": "以 LOT Upgrade 付費升等，行李額度仍依原票價；以 Miles & More 哩程或電子升等券升等，則適用新艙等的額度。",
+      "source": "https://www.lot.com/gb/en/journey/baggage/long-haul-baggage",
+      "quote": "If you upgrade your ticket, the baggage allowance from your original fare applies."
+    }
+  ],
+  "gaps": [
+    "泰國、越南航線的託運額度，官網表格沒有列出（泰國只列手提），因此沒有寫規則；由美、加、日、中、印、韓出發者除外。",
+    "中國與越南航線的豪經、商務艙手提額度，官網表格沒有列出。",
+    "亞美尼亞、喬治亞、摩洛哥、沙烏地阿拉伯前往長程航點，官網託運表沒有列出這些出發地，經濟艙未寫規則。",
+    "哈薩克、烏茲別克的商務艙，短中程頁寫不適用，長程頁寫 3 件 32 公斤。採長程頁數字。",
+    "短程航線與波蘭國內線沒有豪經，阿聯與沙烏地航線沒有商務艙，官網標示不適用。",
+    "超重、超大、加購、運動器材與寵物的費用沒有固定價目，官網只在訂票流程顯示。"
+  ]
+}

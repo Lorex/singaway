@@ -1,0 +1,225 @@
+{
+ "iata": "PE",
+ "name": "People's",
+ "nameEn": "People's Airline",
+ "country": "AT",
+ "website": "https://www.peoples.ch",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/gepaeck",
+  "https://www.peoples.ch/ch-de/peoples-airline/linienfluege-altenrhein-wien/tarife",
+  "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/spezielle-betreuung/tiere-an-bord",
+  "https://www.peoples.ch/XooWebKit/bin/download.php/73de_88a2204b47/AGBs_Altenrhein%20Luftfahrt%20GmbH.pdf",
+  "https://www.peoples.ch/ch-de/peoples-airgroup/people-s-news/26-10-2026-people-s-airline-neuer-flugzeugtyp-und-taeglich-drei-fluege-altenrhein-wien-charterangebot-wird-von-partner-airlines-uebernommen"
+ ],
+ "notes": "People's 目前的定期航線只有聖加侖阿爾滕萊茵（ACH）到維也納（VIE），單一經濟艙，以總重計算託運。夏季度假包機的規定依目的地而異，未收錄。2026/10/27 至 2027/3/27 由 Helvetic Airways 的 Embraer 190 代飛，班表不變。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Special",
+    "People's",
+    "Frühbucher",
+    "Saver",
+    "Familien",
+    "65+",
+    "Studenten",
+    "Full Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Special",
+    "People's",
+    "Frühbucher",
+    "Saver",
+    "Familien",
+    "65+",
+    "Studenten"
+   ],
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "totalKg": 20,
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/linienfluege-altenrhein-wien/tarife",
+   "quote": "Inkl. Gepäck 20 kg, Handgepäck 8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Full Flex",
+    "Flex",
+    "Ticketblock"
+   ],
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "totalKg": 30,
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/gepaeck",
+   "quote": "Premium-Tarif (Flex oder Ticketblock): Freigepäck 30 kg pro Person"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/gepaeck",
+   "quote": "1 Gepäckstück à 8 kg (Format 55cm x 40cm x 23cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "title": "嬰兒託運額度與嬰兒車",
+   "text": "未滿 2 歲嬰兒沒有免費託運額度。嬰兒與兒童都可以在額度外免費帶 1 台嬰兒車或折疊推車。",
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/gepaeck",
+   "quote": "Baby 0 – 2 Jahre: kein Freigepäck ... zusätzlich zum Freigepäck einen Kinderwagen oder Buggy kostenlos"
+  },
+  {
+   "category": "child",
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "title": "兒童額度",
+   "text": "2 歲以上兒童的託運額度和成人相同，一般票價 20 公斤，Full Flex 票價 30 公斤。",
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/gepaeck",
+   "quote": "Kinder ab 2 Jahren: Freigepäck 20 kg pro Person"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "title": "超出免費額度",
+   "text": "託運超過免費額度要付費，每多 20 公斤收一次費用。",
+   "fee": "50 歐元或 50 瑞士法郎（20 公斤）",
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/gepaeck",
+   "quote": "Es wird eine Gebühr von EUR/CHF 50.- für weitere 20 kg Freigepäck verrechnet."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "title": "單件重量上限",
+   "text": "每件託運行李最重 32 公斤，加購額度也一樣。",
+   "kg": 32,
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/gepaeck",
+   "quote": "Das Maximalgewicht pro Gepäcksstück beträgt 32 kg."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "title": "滑雪、高爾夫與自行車",
+   "text": "在免費額度外另外攜帶滑雪裝備、高爾夫球具或自行車，須事先向客服中心登記，視艙位接受並按航段收費。",
+   "fee": "每航段 50 歐元或 50 瑞士法郎",
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/gepaeck",
+   "quote": "Skiausrüstung / Golfgepäck / Fahrrad EUR/CHF 50.- pro Strecke"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "title": "運動與狩獵槍枝",
+   "text": "攜帶槍枝須事先登記並付費，還要提供身分證件或護照影本與持槍證明，獵槍需另附書面邀請。運動用槍枝與彈藥必須退彈並妥善包裝後託運，不可放手提。",
+   "fee": "每航段 50 歐元或 50 瑞士法郎",
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/gepaeck",
+   "quote": "Waffe EUR/CHF 50.- pro Strecke"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "title": "樂器帶進客艙",
+   "text": "樂器等不適合放貨艙的物品，最晚要在起飛前 48 小時告知航空公司，取得明確同意後才能帶進客艙。",
+   "source": "https://www.peoples.ch/XooWebKit/bin/download.php/73de_88a2204b47/AGBs_Altenrhein%20Luftfahrt%20GmbH.pdf",
+   "quote": "Gegenstände, die für den Transport im Laderaum nicht geeignet sind (z.B. Musikinstrumente) können nur dann in der Kabine mitgenommen werden, wenn ... spätestens 48 Stunden"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源、電子菸與備用電池只能隨身或放手提，並做好防短路包裝。上限 100 Wh，100 至 160 Wh 須經航空公司同意。機上用行動電源充電沒有禁止，但航空公司不建議，使用時要隨時看顧。電子菸不可在機上充電。",
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/gepaeck",
+   "quote": "Die Nutzung von Powerbanks zum Laden während des Flugs ist nicht verboten, wird aber ausdrücklich nicht empfohlen."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "ACH"
+   ],
+   "to": [
+    "VIE"
+   ],
+   "title": "寵物進客艙",
+   "text": "寵物不含提籠 8 公斤以內可帶進客艙，提籠上限 45×35×20 公分，滿 12 週的貓狗才能搭乘。名額有限，最晚在起飛前 48 小時登記。輔助犬免費，不限體型。",
+   "fee": "每隻每航段 50 歐元或 50 瑞士法郎",
+   "source": "https://www.peoples.ch/ch-de/peoples-airline/fluggast-informationen/spezielle-betreuung/tiere-an-bord",
+   "quote": "Tiere bis max. 8 Kg. exklusive Box ... EUR 50.- / CHF 50.- pro Tier und Strecke"
+  }
+ ],
+ "gaps": [
+  "官網沒有公布單件託運尺寸上限與超大行李費。",
+  "手提說明只列 1 件 8 公斤，沒有提到能否另帶個人物品。",
+  "行李頁寫「Flex 或 Ticketblock」30 公斤，票價頁的對應名稱是 Full Flex，視為同一種。Ticketblock 是多張票的組合，沒有列在票價頁，額度同為 30 公斤。團體票價沒有公布額度。",
+  "2027/3/28 起改飛 Dornier 328（32 座），官網尚未公布手提規定是否調整。"
+ ]
+}

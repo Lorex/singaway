@@ -1,0 +1,248 @@
+{
+  "iata": "ZV",
+  "name": "札格羅斯航空",
+  "nameEn": "Zagros Airlines",
+  "country": "IR",
+  "website": "https://zagrosairlines.ir",
+  "status": "active",
+  "sources": [
+    "https://zagrosairlines.ir/pages/passenger-services",
+    "https://zagrosairlines.ir/pages/refund-rules",
+    "https://zagrosairlines.ir/pages/faq",
+    "https://zagrosairlines.ir/pages/fare-classes",
+    "https://www.flytoday.ir/airline/%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D9%84%DB%8C%D8%B7-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7-%D8%B2%D8%A7%DA%AF%D8%B1%D8%B3",
+    "https://www.trip.ir/blog/209/%D8%B2%D8%A7%DA%AF%D8%B1%D8%B3",
+    "https://ghasedak24.com/mag/travel-guide/flight-extra-baggage-fees/",
+    "https://respina24.ir/zagrosair",
+    "https://www.alibaba.ir/airlines/zagrosair",
+    "https://en.wikipedia.org/wiki/Zagros_Airlines",
+    "https://www.booking.ir/articles/available-international-flights-from-iran-155095/"
+  ],
+  "notes": "官網已改用 zagrosairlines.ir。代碼採 flytoday、trip.ir 與波斯文維基清單所列的 ZV，英文維基寫 ZO，IATA 代碼查詢查無此公司。經濟艙託運額度出自官網。手提的 5 公斤與合計 112 公分，官網是以「多數航空公司」的一般說法列出，訂票平台另列 5 公斤佐證。國內線商務艙、超重費率、合計 158 公分為第三方資料。實際額度以機票所載為準，並可能因票價等級而異。國際線目前以土耳其、伊拉克、烏茲別克為主。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD L/P/V/Y/K/H/Q",
+        "RBD B/D/E/S/M/N/R/I/T/U/A/F/Z/X"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD L/P/V/Y/K/H/Q"
+      ],
+      "from": [
+        "IR"
+      ],
+      "to": [
+        "IR"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "rbd": true,
+      "source": "https://zagrosairlines.ir/pages/refund-rules",
+      "quote": "کلاس‌های L/P/V/Y/K/H/Q: … بار مجاز ۱۵ کیلوگرم است."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD B/D/E/S/M/N/R/I/T/U/A/F/Z/X"
+      ],
+      "from": [
+        "IR"
+      ],
+      "to": [
+        "IR"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "rbd": true,
+      "source": "https://zagrosairlines.ir/pages/refund-rules",
+      "quote": "کلاس‌های B/D/E/S/M/N/R: … بار مجاز ۲۰ کیلوگرم است. کلاس‌های I/T/U/A/F/Z/X: … بار مجاز ۲۰ کیلوگرم است."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 25,
+      "source": "https://zagrosairlines.ir/pages/passenger-services",
+      "quote": "بار مجاز در پروازهای داخلی ۲۰ کیلوگرم و در پروازهای خارجی ۲۵ کیلوگرم است."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IR"
+      ],
+      "to": [
+        "IR"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "source": "https://ghasedak24.com/mag/travel-guide/flight-extra-baggage-fees/",
+      "quote": "حداکثر وزن بار مجاز در کلاس بیزینس را 30 کیلوگرم اعلام کرده است."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxLinearCm": 112,
+      "source": "https://zagrosairlines.ir/pages/faq",
+      "quote": "برای اکثر شرکت‌های هواپیمایی، مجموع ابعاد بار کابین نباید از ۱۱۲ سانتی‌متر بیشتر و وزن آن معمولاً کمتر از ۵ کیلوگرم باشد."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxLinearCm": 112,
+      "source": "https://zagrosairlines.ir/pages/faq",
+      "quote": "برای اکثر شرکت‌های هواپیمایی، مجموع ابعاد بار کابین نباید از ۱۱۲ سانتی‌متر بیشتر و وزن آن معمولاً کمتر از ۵ کیلوگرم باشد."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李",
+      "text": "行李只能帶到機票所載的額度，超出部分要在航班還有餘裕時付費才會收運。訂票平台列出的費率是每公斤收該航線票價的 1%（第三方資料）。",
+      "fee": "每公斤約為票價的 1%（第三方資料）",
+      "source": "https://zagrosairlines.ir/pages/refund-rules",
+      "quote": "حمل بار مازاد در صورت امکان و با پرداخت هزینه انجام می‌شود."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸上限",
+      "text": "訂票平台列出的託運行李尺寸上限為長寬高合計 158 公分（第三方資料，官網未載明）。",
+      "maxLinearCm": 158,
+      "source": "https://www.trip.ir/blog/209/%D8%B2%D8%A7%DA%AF%D8%B1%D8%B3",
+      "quote": "مجموع طول، عرض و ارتفاع آن از 158 سانتی‌متر تجاوز نکند."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子菸只能隨身",
+      "text": "電子菸不得放入託運行李或以貨物寄送，只能由旅客隨身帶進客艙。",
+      "source": "https://zagrosairlines.ir/pages/passenger-services",
+      "quote": "حمل هرگونه سیگار الکترونیکی در بار تحویلی یا محموله هوایی ممنوع است؛ مسافر می‌تواند آن را در کابین همراه خود داشته باشد."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "貴重物品與電子產品不要託運",
+      "text": "相機、手機、筆記型電腦、貴重物品與重要文件不要放進託運行李。放在託運行李內的貴重物品若遺失或損壞，航空公司不負責。",
+      "source": "https://zagrosairlines.ir/pages/passenger-services",
+      "quote": "دوربین، تلفن همراه، لپ‌تاپ، اشیای ارزشمند و اسناد مهم را در بار تحویلی قرار ندهید."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "藥品隨身與醫療限制",
+      "text": "旅途中需要的藥品必須放在手提行李。航空公司不接受腿部打長石膏（腳踝到大腿以上）以及需要擔架的旅客。",
+      "source": "https://zagrosairlines.ir/pages/passenger-services",
+      "quote": "داروهای مورد نیاز باید در بار دستی مسافر حمل شوند."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "活體動物",
+      "text": "是否收運活體動物要看該航班條件，購票前請先向航空公司確認。",
+      "source": "https://zagrosairlines.ir/pages/refund-rules",
+      "quote": "پذیرش حیوان زنده نیز منوط به شرایط پرواز خواهد بود."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行李遺失或損壞",
+      "text": "行李遺失或受損時，請在離開行李提領大廳前填妥並交出申報表，再於法定期限內提出書面申訴。",
+      "source": "https://zagrosairlines.ir/pages/refund-rules",
+      "quote": "در صورت خسارت یا مفقودی بار، پیش از خروج از سالن تحویل بار فرم مربوط را تکمیل و تحویل دهید"
+    }
+  ],
+  "gaps": [
+    "官網旅客服務頁寫國內線一律 20 公斤，退票規則頁寫 L/P/V/Y/K/H/Q 艙為 15 公斤，採較細的退票規則頁。該頁沒有說明哪些訂位代碼屬於商務艙，全部列在經濟艙。",
+    "官網說明國際線額度也可能因票價等級而異，但只公布 25 公斤一個數字，無法確認票種列全，familySets 的經濟艙只涵蓋國內線。",
+    "官網沒有商務艙額度，國內線 30 公斤為第三方資料（ghasedak24、flytoday）；trip.ir 只說商務艙「通常 30 公斤」、未分航線，國際線商務艙因此沒有列出。",
+    "手提尺寸：官網寫合計 112 公分，trip.ir 寫 55×40×23 公分，採官網；重量 respina24 有一處寫 6 公斤，其他平台寫 5 公斤。",
+    "alibaba.ir 寫託運 30 公斤，與官網不符，未採用。",
+    "寵物：trip.ir 寫不收活體動物，與官網「視航班條件」不一致，採官網。",
+    "查不到嬰兒託運額度、單件重量上限、運動器材、樂器與行動電源規定；trip.ir 只提到大容量鋰電池另有運送限制，沒有數字。"
+  ],
+  "checkedOn": "2026-12-23"
+}

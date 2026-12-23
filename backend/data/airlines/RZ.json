@@ -1,0 +1,190 @@
+{
+  "iata": "RZ",
+  "name": "SANSA 航空",
+  "nameEn": "SANSA Airlines",
+  "country": "CR",
+  "website": "https://www.flysansa.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.flysansa.com/travelinfo/baggage",
+    "https://www.flysansa.com/FAQs/frequent-questions-baggage",
+    "https://www.flysansa.com/travelinfo/sports-equipment",
+    "https://www.flysansa.com/travelinfo/pets-guide-dogs",
+    "https://www.flysansa.com/travelinfo/wheel-chairs",
+    "https://www.flysansa.com/travelinfo/travel-child-infant",
+    "https://www.flysansa.com/about/fleet",
+    "https://storage.aerocrs.com/404/system/terms-and-conditions-sansa-25ago26.pdf"
+  ],
+  "notes": "哥斯大黎加區域航空，使用 Cessna Grand Caravan 小型機，飛哥斯大黎加國內線，以及馬納瓜與巴拿馬 Bocas del Toro。只有經濟艙。託運重量依購買的票價而定，官網公開頁面與 2026-08-25 版運送條款都沒有列出各票價的件數與公斤數，請以機票或訂位確認單為準。",
+  "checked": [],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 4.5,
+      "personalCm": [
+        50,
+        30,
+        20
+      ],
+      "source": "https://www.flysansa.com/travelinfo/baggage",
+      "quote": "each passenger may carry a single personal item at no additional cost."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與折疊嬰兒車",
+      "text": "2 歲以下嬰兒的票價不含座位與行李額度。嬰兒提籃或折疊嬰兒車視機上空間受理，重量上限 7.2 公斤（16 磅）。",
+      "kg": 7.2,
+      "source": "https://www.flysansa.com/travelinfo/baggage",
+      "quote": "The maximum weight allowed for these devices is sixteen (16) pounds or 7.2 kilograms."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提超重",
+      "text": "手提物品 4.5 公斤以內免費，4.5–6.8 公斤可能收取超重費，超過 6.8 公斤必須託運。",
+      "source": "https://www.flysansa.com/travelinfo/baggage",
+      "quote": "Items weighing more than 6.8 kg must be checked as checked baggage."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸上限",
+      "text": "每件託運行李上限為 76×46×34 公分，含輪子與把手。超過此尺寸或三邊合計超過 157 公分，可能被拒收、加收費用，或改由後續航班運送。",
+      "source": "https://www.flysansa.com/travelinfo/baggage",
+      "quote": "Baggage that exceeds the maximum permitted dimensions or sixty-two (62) linear inches (157 cm) may be refused or transported only subject to operational availability."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李視艙位運送",
+      "text": "超過票價額度的行李須付費，並受機上空間與重量平衡限制，不保證與旅客同班抵達。延後運送時，旅客要自行到目的地機場領取。",
+      "source": "https://www.flysansa.com/travelinfo/baggage",
+      "quote": "SANSA Airlines does not guarantee that excess baggage will travel on the same flight as the passenger."
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "小型機限制",
+      "text": "SANSA 使用 Cessna Grand Caravan 小型機，客艙與行李艙空間有限，每人只能帶 1 件個人物品上機，手提行李、小背包與托特包都算在這 1 件內。",
+      "source": "https://www.flysansa.com/about/fleet",
+      "quote": "we operate the Cessna Grand Caravan"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材費用",
+      "text": "運動器材不含在行李額度內，每件每航段 40 美元起，另加稅，並視空間受理。高爾夫球具、釣具與潛水裝備只能託運。風浪板、獨木舟與潛水氣瓶不收。",
+      "fee": "USD 40 起／件／航段，另加稅",
+      "source": "https://www.flysansa.com/travelinfo/sports-equipment",
+      "quote": "will be subject to charges starting at USD $40.00 per leg plus applicable taxes."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "衝浪板",
+      "text": "衝浪板長度上限 6.7 英尺（2.04 公尺），按塊數收費，每班最多 8 塊。須拆下尾舵，板袋內不可放衣物等其他物品，只能託運。",
+      "fee": "USD 40 起／塊／航段，另加稅",
+      "source": "https://www.flysansa.com/travelinfo/sports-equipment",
+      "quote": "Maximum length allowed: 6.7 feet (2.04 meters)."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "每班最多 1 輛自行車，須拆下車輪並放氣，使用軟式車袋，尺寸上限為高 76 公分、長 135 公分，硬殼箱不收。",
+      "fee": "USD 40 起／輛／航段，另加稅",
+      "source": "https://www.flysansa.com/travelinfo/sports-equipment",
+      "quote": "A maximum of one (1) bicycle per aircraft is allowed."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與電動輪椅",
+      "text": "可折疊的輪椅免費託運。電動輪椅限乾電池或密封式電池，受行李艙尺寸限制，請先提供規格給航空公司確認。",
+      "source": "https://www.flysansa.com/travelinfo/wheel-chairs",
+      "quote": "Mobility devices‚ such as wheelchairs‚ may be transported at no additional charge when carried as checked baggage."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "只收犬與貓，須付費並裝在合適的籠子內，含籠重量上限 40 公斤，每班最多 2 隻動物，不保證每班都有空間，請提早申請。導盲犬與精神輔助犬可免費進客艙，上限 40 公斤。",
+      "source": "https://www.flysansa.com/travelinfo/pets-guide-dogs",
+      "quote": "The maximum combined weight of the pet and its carrier is 40 kg."
+    }
+  ],
+  "gaps": [
+    "各票價的託運件數與公斤數：官網只說依購買票價而定，未公布數字，因此 checked 與 familySets 留空。訂位查詢結果頁出現 hCaptcha 驗證，已停止，未取得票種名稱與額度。",
+    "超重費與超件費金額未公布。",
+    "官網沒有樂器規定。",
+    "官網沒有鋰電池與行動電源的一般規定，只有電動輪椅電池的說明；運送條款僅概括禁止有起火風險的電池或裝置。",
+    "核對時也查過官網首頁、常見問題各頁、旅遊建議頁與 2026-08-25 版運送條款，都沒有各票價的託運公斤數。搜尋額度用完，未能找第三方資料。",
+    "自行車說明自相矛盾：同頁寫須「outside of its case」運送，又要求使用軟式車袋並限制車袋尺寸，採後者。"
+  ]
+}

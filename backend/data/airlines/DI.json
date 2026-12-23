@@ -1,0 +1,420 @@
+{
+ "iata": "DI",
+ "name": "Marabu Airlines",
+ "nameEn": "Marabu Airlines",
+ "country": "EE",
+ "website": "https://www.flymarabu.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flymarabu.com/en/cabin-baggage",
+  "https://flymarabu.com/en/checked-baggage",
+  "https://flymarabu.com/en/economy-class",
+  "https://flymarabu.com/en/business-class",
+  "https://flymarabu.com/en/airport-service-fees",
+  "https://flymarabu.com/en/pets-onboard",
+  "https://flymarabu.com/en/mobility-aid",
+  "https://flymarabu.com/en/medical-equipment",
+  "https://flymarabu.com/api/media/file/Marabu%20Airlines%20OU%CC%88_General%20Conditions%20of%20Carriage%20(ENG%20version%20dated%202026-03-31).pdf"
+ ],
+ "notes": "愛沙尼亞籍度假航空，主要從德國出發，訂位系統使用 Condor，有經濟艙與商務艙。託運以總重計算，每件不得超過 32 公斤。自 2027/5/1 起飛的航班改為計件，搭乘日期在那之後的旅客要看新額度。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Zero",
+    "Classic",
+    "Choice",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Zero",
+    "Economy Zero"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://flymarabu.com/en/checked-baggage",
+   "quote": "Economy Zero: not included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic",
+    "Choice",
+    "Economy Choice",
+    "Green",
+    "Economy Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "source": "https://flymarabu.com/en/checked-baggage",
+   "quote": "Adults & Children: Economy Classic/Green/Flex 20 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://flymarabu.com/en/checked-baggage",
+   "quote": "Adults & Children: Business Classic/Green/Flex 30 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Zero",
+    "Economy Zero"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 8,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flymarabu.com/en/cabin-baggage",
+   "quote": "Carry-on max. 55 x 40 x 23 cm not included (bookable from €9,99) ... Max. total weight 8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic",
+    "Choice",
+    "Economy Choice",
+    "Green",
+    "Economy Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://flymarabu.com/api/media/file/Marabu%20Airlines%20OU%CC%88_General%20Conditions%20of%20Carriage%20(ENG%20version%20dated%202026-03-31).pdf",
+   "quote": "Maximum weight (all pieces combined) 8 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 16,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "notes": "單件手提不得超過 10 公斤。",
+   "source": "https://flymarabu.com/api/media/file/Marabu%20Airlines%20OU%CC%88_General%20Conditions%20of%20Carriage%20(ENG%20version%20dated%202026-03-31).pdf",
+   "quote": "16 kg, whereby the individual items of hand luggage must not weigh more than 10 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "effectiveFrom": "2027-05-01",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Classic",
+    "Economy Classic",
+    "Choice",
+    "Economy Choice",
+    "Green",
+    "Economy Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "title": "2027/5/1 起經濟艙改為計件",
+   "text": "2027 年 5 月 1 日起出發的航班，Economy Classic、Choice 與 Flex 的託運額度改為 1 件，上限 23 公斤。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://flymarabu.com/en/economy-class",
+   "quote": "For flights departing on or after 1 May 2027, the baggage allowance for Economy Classic, Choice and Flex fares is 1x checked bag of up to 23 kg per passenger."
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "effectiveFrom": "2027-05-01",
+   "cabins": [
+    "business"
+   ],
+   "title": "2027/5/1 起商務艙改為計件",
+   "text": "2027 年 5 月 1 日起出發的航班，商務艙的託運額度改為 2 件，每件上限 32 公斤。",
+   "pieces": 2,
+   "kg": 32,
+   "source": "https://flymarabu.com/en/business-class",
+   "quote": "For flights departing on or after 1 May 2027, the Business Class baggage allowance is two checked bags of up to 32 kg each per passenger."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒託運與嬰兒車",
+   "text": "未滿 2 歲嬰兒可託運 10 公斤，Economy Zero 除外，嬰兒沒有手提額度。嬰兒車、嬰兒床與汽車座椅可免費託運，每名孩童最多 2 件，不必事先登記，慢跑推車與自行車拖車除外。",
+   "kg": 10,
+   "source": "https://flymarabu.com/en/checked-baggage",
+   "quote": "Infants (under 2 years): not included / 10 kg / 10 kg ... Strollers, buggies, baby beds, and car seats can be transported free of charge"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件重量上限",
+   "text": "每件託運行李最重 32 公斤，買再多額度也一樣。",
+   "kg": 32,
+   "source": "https://flymarabu.com/en/checked-baggage",
+   "quote": "each checked baggage item must not exceed a maximum weight of 32 kg—regardless of your booked baggage allowance"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大行李",
+   "text": "託運行李三邊合計不得超過 158 公分，超過要付超大行李費。",
+   "maxLinearCm": 158,
+   "fee": "機場每件 100 歐元（2025 夏季表）",
+   "source": "https://flymarabu.com/en/airport-service-fees",
+   "quote": "Bulky baggage (per item) 100€ 100€"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超出託運額度的費用",
+   "text": "託運以總重計算，超過免費額度在機場按公斤收費，官網建議事先加購，價格較划算。Economy Zero 不含託運，要另外加購。",
+   "fee": "機場每公斤 12 歐元；往返加那利群島、埃及、希臘 15 歐元（2025 夏季表）",
+   "source": "https://flymarabu.com/en/airport-service-fees",
+   "quote": "Excess baggage (per kg) 12€ 15€"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購手提行李",
+   "text": "Economy Zero 只含 1 件小型隨身物品，手提要另外加購，9.99 歐元起。到機場才處理會貴很多，在登機門加收的費用最高。",
+   "fee": "報到櫃檯 30 歐元、登機門 75 歐元（2025 夏季表）",
+   "source": "https://flymarabu.com/en/airport-service-fees",
+   "quote": "Additional cabin baggage at check-in 30€; at gate 75€",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Zero",
+    "Economy Zero"
+   ]
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材",
+   "text": "運動器材要另外付費，最晚起飛前 8 小時登記，並與一般行李分開包裝。商務艙可免費帶 1 件，上限 30 公斤，尺寸 200×40×100 或 300×40×60 公分以內，同樣要登記。",
+   "kg": 30,
+   "fee": "機場每件 120 歐元（2025 夏季表）",
+   "source": "https://flymarabu.com/api/media/file/Marabu%20Airlines%20OU%CC%88_General%20Conditions%20of%20Carriage%20(ENG%20version%20dated%202026-03-31).pdf",
+   "quote": "we will convey one piece of sports equipment up to 30 kg ... without a surcharge"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "易碎樂器",
+   "text": "不適合放貨艙的易碎樂器，須事先登記並經航空公司確認，才能帶進客艙，並要付費。",
+   "source": "https://flymarabu.com/api/media/file/Marabu%20Airlines%20OU%CC%88_General%20Conditions%20of%20Carriage%20(ENG%20version%20dated%202026-03-31).pdf",
+   "quote": "fragile musical instruments are accepted for carriage in the cabin only in cases where they have been registered with us in advance and we have confirmed their carriage"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與鋰電池",
+   "text": "鋰電池只能放手提，不可託運。超過 100 Wh 的行動電源，須先取得航空公司同意。電子菸也只能放手提，機上不可使用或充電。",
+   "source": "https://flymarabu.com/en/cabin-baggage",
+   "quote": "Heavy power banks exceeding approved capacity (over 100 Wh without airline approval)"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輔具與醫療器材",
+   "text": "可免費託運 2 件輔具，例如手動輪椅或助行器，拐杖可帶上機且不占手提額度。洗腎機與呼吸器免費，但手提時仍受手提尺寸重量限制。輔具與醫療器材都要在起飛前 48 小時登記，電動輪椅的電池另有規定。",
+   "pieces": 2,
+   "source": "https://flymarabu.com/en/mobility-aid",
+   "quote": "we will gladly transport up to two mobility aids free of charge (such as manual wheelchairs, walking frames, or crutches)"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物進客艙",
+   "text": "每人可帶 1 隻貓或狗進客艙，須滿 4 個月大，連籠 8 公斤以內，籠子上限 55×40×23 公分，不占手提額度。官網寫最晚起飛前 24 小時預訂，條款寫 48 小時，建議提早。貨艙不收寵物，短鼻品種與部分犬種不收。",
+   "source": "https://flymarabu.com/en/pets-onboard",
+   "quote": "the total weight of the carrier plus pet must not exceed 8 kg ... Transport of pets in the cargo hold is not permitted on Marabu flights."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動與狩獵槍枝",
+   "text": "攜帶運動或狩獵用槍枝與彈藥，須在起飛前至少 72 小時送出申請表並取得同意。槍枝必須退彈、裝在上鎖的標準槍箱內託運。",
+   "source": "https://flymarabu.com/en/checked-baggage",
+   "quote": "submit it ... at least 72 hours prior to departure"
+  }
+ ],
+ "gaps": [
+  "機場費用表標示為 2025 夏季，仍掛在官網，未找到更新版本。",
+  "條款另列 Light、Best 與探親票價（VFR）的手提，官網票價頁沒有販售這幾種，託運額度也查不到，未收錄。Light 與探親票價的手提和 Classic 相同，Best 合計上限 10 公斤。",
+  "行李頁寫 Green，票價頁改稱 Choice，額度相同，兩個名稱都列入。",
+  "手提總重是否含小型隨身物品：條款寫所有件數合計，商務艙票價頁寫 16 公斤另加 1 件小物，採條款。",
+  "行動電源數量上限、機上能否使用，官網沒有寫。線上預購行李費由 Condor 訂位系統提供，未查。",
+  "寵物登記期限，官網寫起飛前 24 小時，條款寫 48 小時。寵物費用未公布。"
+ ]
+}

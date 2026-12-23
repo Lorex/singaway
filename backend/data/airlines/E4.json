@@ -1,0 +1,367 @@
+{
+ "iata": "E4",
+ "name": "Enter Air",
+ "nameEn": "Enter Air",
+ "country": "PL",
+ "website": "https://enterair.pl",
+ "status": "charter",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://static.r.pl/linie-czarterowe/7994c5f4-501c-458b-8b46-49e9f0163596/Enter_Air_Ogolne_Warunki_przewozu_13_05_2025.pdf",
+  "https://static.r.pl/linie-czarterowe/bcbf28d3-6eff-4d3a-b0b0-bd5b76c29586/TabelaoplatdodatkowychENTER_v4_01_01_2023.pdf",
+  "https://www.itaka.pl/linie-lotnicze/enter-air/",
+  "https://r.pl/linie-lotnicze",
+  "https://www.katowice-airport.com/pl/dla-pasazera/linie-lotnicze",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=E4",
+  "https://en.wikipedia.org/wiki/Enter_Air",
+  "https://s.content4travel.com/itkpl/Enter_Air_Ogolne_Warunki_Przewozu_obowiazuje_od_13_maja_2025_329e8a6279.pdf",
+  "https://aifly.one/guides/enter-air-freigepaeck/",
+  "https://www.anker.com/eu-pl/blogs/power-banks/power-bank-on-an-enter-air-flight"
+ ],
+ "notes": "波蘭包機航空，機位多由旅行社隨行程販售。自家網站擋下自動讀取，規則取自該公司 2025-05-13 版運送條款（旅行社 Rainbow 與 Itaka 目前都提供同一份）與 2023 年版費用表（Rainbow 轉載）。16 公斤航線與行動電源屬第三方資料（旅行社 Itaka、aifly.one、Anker）。旅行社合約所列額度若不同，請以合約為準。IATA 代碼 E4 與巴西 ATA Aerotáxi Abaeté 共用，這裡只收規模較大的 Enter Air，並排除巴西航線。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "maxCm": [
+    120,
+    100,
+    80
+   ],
+   "source": "https://static.r.pl/linie-czarterowe/7994c5f4-501c-458b-8b46-49e9f0163596/Enter_Air_Ogolne_Warunki_przewozu_13_05_2025.pdf",
+   "quote": "nie może przekraczać 20 kg, a jego rozmiary nie mogą być większe niż 80 x 120x100 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PL"
+   ],
+   "to": [
+    "ZNZ",
+    "SLL",
+    "MCT",
+    "CV"
+   ],
+   "scope": "international",
+   "totalKg": 16,
+   "maxCm": [
+    120,
+    100,
+    80
+   ],
+   "source": "https://www.itaka.pl/linie-lotnicze/enter-air/",
+   "quote": "Wyjątek stanowią loty: … Zanzibar: 16 kg … Wyspy Zielonego Przylądka: 16 kg … Salalah: 16 kg … Muskat: 16 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PL"
+   ],
+   "to": [
+    "DXB",
+    "RKT",
+    "FJR",
+    "CMB"
+   ],
+   "scope": "international",
+   "totalKg": 16,
+   "maxCm": [
+    120,
+    100,
+    80
+   ],
+   "source": "https://aifly.one/guides/enter-air-freigepaeck/",
+   "quote": "16 kg auf Flügen über Flughäfen wie Dubai (DXB), Ras Al Khaimah (RKT), Colombo (CMB), Sansibar (ZNZ), Salalah (SLL), Sal (SID) und Fudschaira (FJR)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "source": "https://static.r.pl/linie-czarterowe/7994c5f4-501c-458b-8b46-49e9f0163596/Enter_Air_Ogolne_Warunki_przewozu_13_05_2025.pdf",
+   "quote": "nie może przekroczyć 5 kg, a suma trzech wymiarów nie może przekraczać 115 cm (np. 55x40x20 cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "from": [
+    "PL"
+   ],
+   "to": [
+    "ZNZ",
+    "SLL",
+    "MCT",
+    "CV",
+    "DXB",
+    "RKT",
+    "FJR",
+    "CMB"
+   ],
+   "title": "長程航線託運只有 16 公斤",
+   "text": "從波蘭飛尚吉巴、維德角、薩拉拉、馬斯喀特、杜拜、拉斯海瑪、富查伊拉與可倫坡，每人託運額度是 16 公斤，不是一般的 20 公斤。運送條款只說部分航班會降低額度，航線名單來自旅行社與第三方網站，請以旅行文件為準。",
+   "kg": 16,
+   "source": "https://www.itaka.pl/linie-lotnicze/enter-air/",
+   "quote": "Wyjątek stanowią loty: … Zanzibar: 16 kg … Wyspy Zielonego Przylądka: 16 kg … Salalah: 16 kg … Muskat: 16 kg"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "超重費與單件上限",
+   "text": "託運超過額度時，按每公斤收費。單件行李不得超過 32 公斤。",
+   "kg": 32,
+   "fee": "每公斤單程 35 PLN／7 EUR／7 USD／6 GBP；北歐往希臘、西班牙每公斤 77 SEK／75 NOK／52 DKK",
+   "source": "https://static.r.pl/linie-czarterowe/bcbf28d3-6eff-4d3a-b0b0-bd5b76c29586/TabelaoplatdodatkowychENTER_v4_01_01_2023.pdf",
+   "quote": "Opłata za przewóz dodatkowego bagażu (za każdy dodatkowy kilogram)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "加購一件託運行李",
+   "text": "可以付費多託運一件行李。丹麥、芬蘭、瑞典、挪威往希臘與西班牙的航班另有克朗價格。費用表沒有寫加購這件的重量額度。",
+   "fee": "每件單程 175 PLN／35 EUR／35 USD／32 GBP；北歐往希臘、西班牙 385 SEK／371 NOK／262 DKK",
+   "source": "https://static.r.pl/linie-czarterowe/bcbf28d3-6eff-4d3a-b0b0-bd5b76c29586/TabelaoplatdodatkowychENTER_v4_01_01_2023.pdf",
+   "quote": "Opłata za dodatkowy bagaż rejestrowany 175 350 35 70"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "同行旅客可合併託運額度",
+   "text": "一起旅行的人在同一櫃檯、同一時間報到，可以合併免費託運重量，但任何一件都不能超過 32 公斤。",
+   "kg": 32,
+   "source": "https://static.r.pl/linie-czarterowe/7994c5f4-501c-458b-8b46-49e9f0163596/Enter_Air_Ogolne_Warunki_przewozu_13_05_2025.pdf",
+   "quote": "mogą połączyć swoje darmowe limity bagażowe, z zastrzeżeniem, że pojedyncza sztuka bagażu nie przekroczy 32 kg"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "託運單件尺寸上限",
+   "text": "託運行李不得超過 80×120×100 公分。官方費用表沒有列出一般行李的超大件費。",
+   "source": "https://static.r.pl/linie-czarterowe/7994c5f4-501c-458b-8b46-49e9f0163596/Enter_Air_Ogolne_Warunki_przewozu_13_05_2025.pdf",
+   "quote": "jego rozmiary nie mogą być większe niż 80 x 120x100 cm"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "坐在大人腿上的嬰兒可帶 5 公斤手提行李，沒有託運額度，另可免費託運一台折疊嬰兒車。加買座位並使用安全座椅的嬰兒，享有一般託運額度。",
+   "fee": "嬰兒車免費",
+   "source": "https://static.r.pl/linie-czarterowe/7994c5f4-501c-458b-8b46-49e9f0163596/Enter_Air_Ogolne_Warunki_przewozu_13_05_2025.pdf",
+   "quote": "bezpłatnie prawo do 5 kg Bagażu Podręcznego oraz przewóz składanego wózka dziecięcego w luku bagażowym"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "較大兒童的嬰兒車計入額度",
+   "text": "2 歲以上兒童的行李額度和成人相同，但嬰兒車的重量會計入託運額度。",
+   "source": "https://static.r.pl/linie-czarterowe/7994c5f4-501c-458b-8b46-49e9f0163596/Enter_Air_Ogolne_Warunki_przewozu_13_05_2025.pdf",
+   "quote": "Wózek dla Dziecka jest przewożony jako Bagaż Rejestrowany, przy czym waga wózka wliczona jest do wagi Bagażu Rejestrowanego."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "滑雪、高爾夫與自行車",
+   "text": "運動器材不算在免費額度內，一律另外收費，並須妥善包裝。滑雪或雪板組上限 32 公斤，高爾夫球具上限 18 公斤，自行車上限 15 公斤。費用表沒列名的其他運動器材按公斤計費。",
+   "fee": "單程：滑雪或高爾夫 200 PLN／40 EUR，自行車 275 PLN／55 EUR，其他器材每公斤 35 PLN／7 EUR",
+   "source": "https://static.r.pl/linie-czarterowe/bcbf28d3-6eff-4d3a-b0b0-bd5b76c29586/TabelaoplatdodatkowychENTER_v4_01_01_2023.pdf",
+   "quote": "Przewóz sprzętu narciarskiego (narty, kije i buty lub snow board i buty) o wadze do 32 kg"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "水上運動器材",
+   "text": "衝浪板、風箏衝浪與潛水器材另外收費，上限 32 公斤。潛水氣瓶必須是空的。帶桅杆的風浪板須事先登記，每個航班最多載 5 套。",
+   "kg": 32,
+   "fee": "單程：無桅杆的衝浪板或趴板 200 PLN／40 EUR，風浪板或風箏衝浪 275 PLN／55 EUR，潛水器材 150 PLN／30 EUR",
+   "source": "https://static.r.pl/linie-czarterowe/bcbf28d3-6eff-4d3a-b0b0-bd5b76c29586/TabelaoplatdodatkowychENTER_v4_01_01_2023.pdf",
+   "quote": "Sprzęt do nurkowania – butle mogą być przewożone wyłącznie puste o wadze do 32 kg"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "樂器等易損物品",
+   "text": "部分樂器、畫作等託運容易受損的物品，可以改當手提行李，但必須先寫信給 Enter Air 並取得同意。",
+   "source": "https://static.r.pl/linie-czarterowe/7994c5f4-501c-458b-8b46-49e9f0163596/Enter_Air_Ogolne_Warunki_przewozu_13_05_2025.pdf",
+   "quote": "mogą być przewożone jako Bagaż Podręczny po wcześniejszym zgłoszeniu"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "輪椅與醫療器材",
+   "text": "行動不便旅客可在行李額度外，免費攜帶醫療器材與最多兩件行動輔具（含電動輪椅），須在 48 小時前通知。電池內含腐蝕性液體的輪椅不能載運。可完全折疊的輪椅免費託運。",
+   "fee": "免費",
+   "source": "https://static.r.pl/linie-czarterowe/7994c5f4-501c-458b-8b46-49e9f0163596/Enter_Air_Ogolne_Warunki_przewozu_13_05_2025.pdf",
+   "quote": "maksymalnie dwóch urządzeń do poruszania się, w tym elektrycznych wózków inwalidzkich"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "貓狗",
+   "text": "只收貓狗，且只能進客艙，須事先申請。籠子上限 48×33×25 公分，連同寵物上限 8 公斤，並能放在座椅下方。貨艙不載運寵物。導盲犬等協助犬免費。",
+   "kg": 8,
+   "fee": "單程 300 PLN／60 EUR／60 USD／55 GBP",
+   "source": "https://static.r.pl/linie-czarterowe/7994c5f4-501c-458b-8b46-49e9f0163596/Enter_Air_Ogolne_Warunki_przewozu_13_05_2025.pdf",
+   "quote": "Enter Air nie oferuje usługi przewozu zwierząt w luku bagażowym."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "BR"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能隨身攜帶，不能託運，每個上限 100 Wh；100 至 160 Wh 須先取得航空公司同意，超過 160 Wh 不能帶。這是第三方資料（Anker 整理的歐洲通用規定），不是 Enter Air 原文，數量上限請向航空公司確認。",
+   "source": "https://www.anker.com/eu-pl/blogs/power-banks/power-bank-on-an-enter-air-flight",
+   "quote": "Standardowy limit wynosi 100 Wh na urządzenie. Powerbank od 100 Wh do 160 Wh wymaga wcześniejszej zgody przewoźnika."
+  }
+ ],
+ "gaps": [
+  "官網 enterair.pl 與 fly.enterair.pl 都有 Cloudflare 驗證頁，沒有開啟，無法確認費用表是否有更新版本。每公斤 35 PLN 的超重費與 Itaka 現行頁面一致；捷克網站 Cestujlevne 寫 50 PLN，未採用。",
+  "轉載的運送條款不含危險品附件，查不到官方的行動電源與鋰電池規定，只有第三方說明，個數上限不明。",
+  "16 公斤航線沒有官方名單。Itaka 逐一列出華沙、波茲南、弗羅茨瓦夫、卡托維茲、格但斯克的部分航線（尚吉巴、維德角、薩拉拉、馬斯喀特），這裡推及全波蘭出發；杜拜、拉斯海瑪、富查伊拉、可倫坡只有 aifly.one 一個來源。Rainbow 只寫 20 或 16 公斤，視航線而定。",
+  "手提尺寸不一致：運送條款舉例 55×40×20 公分，Itaka 寫 55×40×23 公分，這裡採用運送條款。",
+  "隨身小包沒有官方的尺寸與重量上限。",
+  "加購一件託運行李的重量額度，費用表沒有寫。"
+ ]
+}

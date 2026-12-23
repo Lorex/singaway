@@ -1,0 +1,836 @@
+{
+ "iata": "UQ",
+ "name": "烏魯木齊航空",
+ "nameEn": "Urumqi Air",
+ "country": "CN",
+ "website": "https://www.urumqi-air.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.urumqi-air.com/micro/main/help/63ef3a37a609290fe2cb66ff",
+  "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+  "https://www.urumqi-air.com/micro/main/help/655f23d7bd7c91074294b634",
+  "https://www.urumqi-air.com/micro/main/help/63db6a54257effa4641ba47d",
+  "https://www.urumqi-air.com/micro/main/help/63edffeb736a425b29be6574",
+  "https://www.urumqi-air.com/micro/main/help/63ef37eeef32b80fd6a082b5",
+  "https://www.urumqi-air.com/micro/main/help/63ef4cc0a609290fe2cb67d4",
+  "https://www.urumqi-air.com/micro/main/help/63ef0a5cc08d190fcbb31fe4",
+  "https://www.urumqi-air.com/micro/main/help/657039359067c84378e65695",
+  "https://www.urumqi-air.com/micro/main/article/662a303a13363e5ae677b39e",
+  "https://www.urumqi-air.com/micro/main/extraalone/enter?id=63db6a54257effa4641ba472"
+ ],
+ "notes": "國內額度採 2026-03-29 起出票的艙位表與產品權益頁，國內總條件 2026-12-08 生效。經濟艙低價艙沒有託運額度。國際及地區依航線表，曼谷、芽莊、香港以外才用 2026-09-11 版國際總條件的預設額度（經濟艙 23 公斤、公務艙 32 公斤）。國內團隊票（G 艙）10 公斤，未列入散客額度。",
+ "familySets": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X/O",
+    "RBD V/N/A/U/T",
+    "RBD W",
+    "RBD R",
+    "RBD E",
+    "改期优享 QCA1",
+    "改期优享 QCB1"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef3a37a609290fe2cb66ff",
+   "quote": "公务舱旅客 C/D/Z/I/J舱 30kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X/O"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef3a37a609290fe2cb66ff",
+   "quote": "持经济舱 4.8（不含）折以上舱位客票的旅客 Y/H/K/L/M/X/O 20kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD V/N/A/U/T"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef3a37a609290fe2cb66ff",
+   "quote": "持经济舱 4.8（含）折以下舱位及特价舱位旅客 V/N/A/U/T 无免费托运行李额"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD W"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/655f23d7bd7c91074294b634",
+   "quote": "W WCY1……（六）免费托运行李额：30KG。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD R"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/655f23d7bd7c91074294b634",
+   "quote": "R RCCJ……（五）免费托运行李额：20KG。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD E"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/655f23d7bd7c91074294b634",
+   "quote": "E ECYJ 20KG托运行李额、退改优惠。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "改期优享 QCA1"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/655f23d7bd7c91074294b634",
+   "quote": "QCA1 购买“改期优享”产品……适用航线：差异化航线。免费托运行李额：20KG。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "改期优享 QCB1"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/655f23d7bd7c91074294b634",
+   "quote": "QCB1 购买“改期优享”产品……适用航线：差异化航线。免费托运行李额：10KG。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 32,
+   "source": "https://www.urumqi-air.com/micro/main/help/63edffeb736a425b29be6574",
+   "quote": "按适用的公务舱、商务舱票价购票的成人旅客，享有32公斤的免费行李额；按适用的经济舱票价购票的成人旅客，享有23公斤的免费行李额。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 23,
+   "source": "https://www.urumqi-air.com/micro/main/help/63edffeb736a425b29be6574",
+   "quote": "按适用的公务舱、商务舱票价购票的成人旅客，享有32公斤的免费行李额；按适用的经济舱票价购票的成人旅客，享有23公斤的免费行李额。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "URC",
+    "LYA"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "曼谷航线 公务舱 2件，每件不超过32KG（70磅），每件三边尺寸总和不得超过158厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "URC",
+    "LYA"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "曼谷航线 经济舱 1件，不超过23KG（50磅），三边尺寸总和不得超过158厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "URC",
+    "LHW"
+   ],
+   "to": [
+    "CXR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "芽庄航线 公务舱 2件，每件不超过32KG（70磅），每件三边尺寸总和不得超过158厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "URC",
+    "LHW"
+   ],
+   "to": [
+    "CXR"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "芽庄航线 经济舱 1件，不超过23KG（50磅），三边尺寸总和不得超过158厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "内地=香港 公务舱 2件，每件不超过32KG（70磅），每件三边尺寸总和不得超过158厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "内地=香港 经济舱 1件，每件不超过20KG（44磅），每件三边尺寸总和不得超过158厘米"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef3a37a609290fe2cb66ff",
+   "quote": "公务舱旅客 2件 20×40×55cm，7kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD W",
+    "RBD R"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/63db6a54257effa4641ba47d",
+   "quote": "持经济舱（W/R舱）客票的旅客，每人可以随身携带一件物品；体积不得超过20*40*55厘米，重量不得超过7KG。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X/O",
+    "RBD V/N/A/U/T",
+    "RBD E",
+    "改期优享 QCA1",
+    "改期优享 QCB1"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/63db6a54257effa4641ba47d",
+   "quote": "持乌鲁木齐航空经济舱客票的旅客，每人可以随身携带一件物品；体积不得超过20*40*30厘米，重量不得超过7KG。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/63edffeb736a425b29be6574",
+   "quote": "每位旅客所携带入客舱的非托运行李重量：公务舱总重量不能超过7公斤，单件不超过7公斤；经济舱不能超过7公斤。单件行李体积最大不能超过20厘米×40厘米×55厘米。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.urumqi-air.com/micro/main/help/63edffeb736a425b29be6574",
+   "quote": "每位旅客所携带入客舱的非托运行李重量：公务舱总重量不能超过7公斤，单件不超过7公斤；经济舱不能超过7公斤。单件行李体积最大不能超过20厘米×40厘米×55厘米。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "URC",
+    "LYA"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxLinearCm": 115,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "曼谷 公务舱 2 每件不超过5公斤 三边之和不超过115厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "URC",
+    "LYA"
+   ],
+   "to": [
+    "BKK",
+    "DMK"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxLinearCm": 115,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "曼谷 经济舱 1 每件不超过5公斤 三边之和不超过115厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "URC",
+    "LHW"
+   ],
+   "to": [
+    "CXR"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "芽庄 公务舱 1 每件不超过7公斤 三边之和不超过115厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "URC",
+    "LHW"
+   ],
+   "to": [
+    "CXR"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "芽庄 经济舱 1 每件不超过7公斤 三边之和不超过115厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "香港 公务舱 2 每件不超过7公斤 三边之和不超过115厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "香港 经济舱 1 每件不超过7公斤 三边之和不超过115厘米"
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "精品航線與不執行差異化的機場",
+   "text": "高端精品航線、快線，以及不執行行李差異化的機場，經濟艙一律有 20 公斤託運額度，精品航線手提可放寬到 20×40×55 公分。官網沒有列出航線與機場名單，請以票面為準。",
+   "cabins": [
+    "economy"
+   ],
+   "scope": "domestic",
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef3a37a609290fe2cb66ff",
+   "quote": "针对不执行乌鲁木齐航空行李差异化的机场，以及乌鲁木齐航空精品航线、快线，出港航班每位旅客按20KG免费托运行李额进行保障。"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內中轉聯程產品",
+   "text": "購買海航集團國內中轉聯程產品（GHLC）的成人與兒童，全程有 20 公斤託運額度，並可帶 1 件 20×40×55 公分、7 公斤以內的手提行李。",
+   "scope": "domestic",
+   "kg": 20,
+   "source": "https://www.urumqi-air.com/micro/main/help/655f23d7bd7c91074294b634",
+   "quote": "购买本产品的成人/儿童旅客全程享有 20KG/人的免费托运行李额度"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "嬰兒票沒有免費託運行李額，可免費託運 1 輛折疊嬰兒車或搖籃。折疊後 55×40×20 公分、7 公斤以內時可帶上機。",
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef0a5cc08d190fcbb31fe4",
+   "quote": "婴儿旅客无免费托运行李额，可免费托运一辆折叠式婴儿手推车或摇篮。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線機場逾重費",
+   "text": "超過免費額度的重量在機場按公斤與航距收費。精品航線與不執行差異化的機場，改按經濟艙公布票價的 1.5% 計收。",
+   "scope": "domestic",
+   "fee": "每公斤 CNY 15（800 公里以下）／20（800–1600 公里）／25（1600 公里以上）",
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef3a37a609290fe2cb66ff",
+   "quote": "800KM以下 15元/Kg；800KM-1600KM 20元/Kg；1600KM以上 25元/Kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線網路預購行李",
+   "text": "起飛前 1 小時且尚未報到時可線上預購，每 5 公斤一檔，未使用可整筆退款。實際價格以銷售頁為準，國際航班不適用此方式。",
+   "scope": "domestic",
+   "fee": "每公斤 CNY 12／16／20（依航距三檔）",
+   "source": "https://www.urumqi-air.com/micro/main/help/63db6a54257effa4641ba47d",
+   "quote": "800KM以下收费标准为12元/kg；800KM-1600KM收费标准为16元/kg；1600KM以上收费标准20元/kg。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "登機口付費手提行李",
+   "text": "在安檢口或登機口發現手提行李超規時，可付費帶上機，最大尺寸為 20×40×55 公分。",
+   "scope": "domestic",
+   "fee": "每件 CNY 240",
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef3a37a609290fe2cb66ff",
+   "quote": "登机口付费上机行李以“1件”为基础销售单位，以240元/件价格计算，可销售最大上机行李尺寸20*40*55cm。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "URC",
+    "LYA",
+    "LHW"
+   ],
+   "to": [
+    "BKK",
+    "DMK",
+    "CXR"
+   ],
+   "title": "曼谷與芽莊航線超限費",
+   "text": "超件、超重與超大同時發生時累加計收。曼谷航線可隨票在官網預購 1 至 2 件，每件 CNY 700。",
+   "scope": "international",
+   "fee": "超件第 1 件 CNY 800、第 2 件起 CNY 1100；超重或 159–203 cm 各 CNY 800",
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "超件第一件 800人民币/件；超件第二件及更多 1100人民币/件"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK"
+   ],
+   "title": "香港航線超限費",
+   "text": "超件、超重與超大同時發生時累加計收。",
+   "scope": "international",
+   "fee": "超件每件 CNY 800／HKD 900；超重 CNY 800／HKD 900；159–203 cm CNY 1100／HKD 1200",
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "超件第一件 800人民币/900港币；超尺寸 159CM-203CM 1100人民币/1200港币"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "國內線每件不得超過 50 公斤，超過須事先徵得同意。國際及地區航線經濟艙每件不得超過 32 公斤，公務艙一般不得超過 45 公斤。",
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef37eeef32b80fd6a082b5",
+   "quote": "国内航班托运行李每件重量不能超过50千克，体积不能超过40×60×100厘米，最小体积不能小于5x15x20厘米。"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "國內線每件不得超過 40×60×100 公分，國際及地區航線三邊和超過 203 公分不收。國內手提尺寸不含輪子與把手，但任何一邊超過就算超規。",
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef48487002ce0fdc7d5f2d",
+   "quote": "尺寸超限行李长宽高三边之和超过203cm不予托运。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與自行車",
+   "text": "高爾夫、滑雪用具與釣具按一般行李規定託運。三邊和超過 203 公分須在訂位或購票時提出並取得同意。非電動自行車可計入免費額度，須放氣並妥善包裝。",
+   "source": "https://www.urumqi-air.com/micro/main/help/63db6a54257effa4641ba47d",
+   "quote": "如旅客携带的体育用品超过普通托运行李尺寸（三边之和203CM），必须在定座或购票时提出，经承运人事先同意。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器與占座行李",
+   "text": "20×30×40 公分、7 公斤以內的樂器可帶上機。40×60×100 公分、50 公斤以內可計入免費額度託運。更大的樂器可事先申請購買占座，重量與尺寸另有上限。",
+   "source": "https://www.urumqi-air.com/micro/main/help/63db6a54257effa4641ba47d",
+   "quote": "乐器作为行李托运，可计入免费行李额内。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能隨身攜帶，不得在機上使用或充電。100 Wh 以下免申請，100 至 160 Wh 須經航空公司批准且每人最多 2 個，超過 160 Wh 禁止攜帶。境內航班禁帶沒有清楚 3C 標誌或遭召回的產品。",
+   "source": "https://www.urumqi-air.com/micro/main/help/63ef4cc0a609290fe2cb67d4",
+   "quote": "额定能量超过100Wh但不超过160Wh，经航空公司批准后方可携带，但每名旅客不得携带超过两个充电宝。"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "金鵬會員加額",
+   "text": "金鵬白金、金與銀卡會員國內線可依卡別增加託運額度。國際線金鵬貴賓會員可多託運 1 件。",
+   "source": "https://www.urumqi-air.com/micro/main/help/63edffeb736a425b29be6574",
+   "quote": "金鹏贵宾会员旅客在享受客票对应正常免费行李额的同时，额外增加1件免费行李额。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "寵物進客艙",
+   "text": "部分國內直飛航班的一般經濟艙，每人最多帶 2 隻小型寵物進客艙，其中 1 隻須占座。原則上須在起飛前 24 小時向客服 95334 預約，並備妥檢疫證明。2026-12-31 前搭機，每隻寵物加贈 10 公斤託運額度。寵物不能託運。",
+   "scope": "domestic",
+   "source": "https://www.urumqi-air.com/micro/main/article/662a303a13363e5ae677b39e",
+   "quote": "每名旅客最多可将两只宠物带入客舱。其中，一人携带两只宠物的，仅支持“一只占座、一只不占座”的运输模式。",
+   "fee": "每隻每航段 CNY 1399，占座另付一張經濟艙票價"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客必須使用的折疊輪椅、手杖、義肢等輔具可免費攜帶。電動輪椅須先經航空公司批准，拆下的備用鋰電池只能手提上機。",
+   "source": "https://www.urumqi-air.com/micro/main/help/63edffeb736a425b29be6574",
+   "quote": "特殊旅客乘坐民航班机，对其必须携带的辅助器具（折叠轮椅、手杖、假肢等）给予免费携带"
+  }
+ ],
+ "gaps": [
+  "官網提到「悅享／舒享經濟艙」，但沒有說明對應 W 或 R 艙，因此只以訂位艙位標示。",
+  "高端精品航線、快線，以及不執行行李差異化的機場都沒有公布名單，無法寫成航線規則。",
+  "S、P、B 等產品艙位以業務通告為準，產品權益頁沒有寫明行李額。",
+  "香港航線經濟艙免費額度為 20 公斤，但超限費用表以 15 公斤為界，官網前後不一致。",
+  "樂器占座上限在國內總條件為 72 公斤，占座行李頁為 75 公斤，尺寸也不同。",
+  "「改期優享」QCY1 只在精品航線與快線販售，額度 20 公斤，因航線名單未公布，未列入 checked。"
+ ]
+}

@@ -1,0 +1,735 @@
+{
+  "iata": "VS",
+  "name": "維珍航空",
+  "nameEn": "Virgin Atlantic",
+  "country": "GB",
+  "website": "https://www.virginatlantic.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+    "https://www.virginatlantic.com/en-US/help/articles/what-is-my-hand-baggage-allowance----a5a24d4c-a652-4fbd-925d-57d0ead2ed5e",
+    "https://www.virginatlantic.com/en-US/help/articles/how-much-is-an-extra-bag----f1102355-6499-427d-94c4-6b36630f4785",
+    "https://www.virginatlantic.com/en-US/help/articles/what-if-my-checked-in-bag-is-oversized----04f626dd-5b03-4c55-95c1-e764e04d3cbe",
+    "https://www.virginatlantic.com/en-US/help/articles/what-if-my-checked-in-bag-is-overweight----fe8b1491-509a-48e1-8544-4e4a6d18f706",
+    "https://www.virginatlantic.com/en-US/help/articles/can-i-take-sports-equipment-as-part-of-my-checked-in-baggage-allowance----6856eaa6-a272-471d-97f7-795911348828",
+    "https://www.virginatlantic.com/en-US/help/articles/can-i-take-a-musical-instrument-as-part-of-my-checked-in-baggage-allowance----1268e330-e95d-4b47-bcb9-c29015242f0d",
+    "https://www.virginatlantic.com/en-US/help/articles/what-is-the-checked-in-baggage-allowance-for-my-infant----5b88b63d-f4d1-4ddd-9948-f8eae9e95828",
+    "https://www.virginatlantic.com/en-US/help/articles/what-is-the-hand-baggage-allowance-for-my-infant----cc23ac43-851e-4292-bcd2-db422504ca16",
+    "https://www.virginatlantic.com/en-US/help/articles/can-i-check-in-a-pushchair-and-car-seat-for-my-infant----9de0c09e-131b-4328-90eb-0e1dfd1a17f1",
+    "https://www.virginatlantic.com/en-US/help/articles/what-is-the-checked-in-baggage-allowance-for-my-child----0b691053-f077-4b44-ac77-3b782304ac1d",
+    "https://www.virginatlantic.com/en-US/help/articles/are-there-any-virgin-atlantic-routes-that-allow-extra-baggage-free-of-charge----198ea115-ecd3-4bc2-bb37-3bc332671b9d",
+    "https://www.virginatlantic.com/policies/dangerous-or-restricted-items",
+    "https://www.virginatlantic.com/en-US/help/articles/can-i-travel-with-my-electric-mobility-aid----a089e9a2-0536-46e0-9e8e-63d737a4f9d1",
+    "https://www.virginatlantic.com/en-US/help/articles/can-i-travel-with-my-manual-mobility-aid----ba4d10d3-02d3-4bea-8f5b-0562905fba38",
+    "https://www.virginatlantic.com/en-US/help/articles/can-i-travel-with-firearms-and-ammunition----869e0eb8-7e79-407a-934d-9274fe76254b",
+    "https://www.virginatlantic.com/en-US/experience/economy",
+    "https://www.virginatlantic.com/en-US/experience/premium",
+    "https://www.virginatlantic.com/en-US/experience/upper-class"
+  ],
+  "notes": "艙等為 Economy、Premium（對應豪華經濟艙）與 Upper Class（對應商務艙），沒有頭等艙。Economy 依 Light、Classic、Delight 三種票價區分，其餘艙等同艙一致。英國與愛爾蘭往返奈及利亞、迦納、印度，以及美國與加拿大往返印度、黎巴嫩，Classic 與 Delight 可託運 2 件。美加往返奈及利亞直飛 1 件、經倫敦轉機 2 件。往返基韋斯特（EYW）的行程各艙最多 1 件。行程中若有其他航空公司編號的航段，須另查該公司規定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Light",
+        "Economy Classic",
+        "Economy Delight"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Light",
+        "Classic／Delight（美加直飛奈及利亞）",
+        "Classic／Delight（經倫敦轉機往奈及利亞）"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Light",
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Economy Light: No checked in bags included."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Classic",
+        "Classic",
+        "Economy Delight",
+        "Delight"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        90,
+        75,
+        43
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Economy Classic / Economy Delight | 1 bag | 23kg each | 90 × 75 × 43cm"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxCm": [
+        90,
+        75,
+        43
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Premium | 2 bags | 23kg each | 90 × 75 × 43cm"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxCm": [
+        90,
+        75,
+        43
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Upper Class | 2 bags | 32kg each | 90 × 75 × 43cm"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Light",
+        "Light"
+      ],
+      "from": [
+        "GB",
+        "IE"
+      ],
+      "to": [
+        "NG",
+        "GH",
+        "IN"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Economy Light: No checked in bags included."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Classic",
+        "Classic",
+        "Economy Delight",
+        "Delight"
+      ],
+      "from": [
+        "GB",
+        "IE"
+      ],
+      "to": [
+        "NG",
+        "GH",
+        "IN"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxCm": [
+        90,
+        75,
+        43
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "When you fly in Economy (excluding Economy Light), some routes include a generous two bag allowance: UK/Ireland – Nigeria; UK/Ireland - Ghana; UK/Ireland - India"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Light",
+        "Light"
+      ],
+      "from": [
+        "US",
+        "CA"
+      ],
+      "to": [
+        "IN",
+        "LB"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Economy Light: No checked in bags included.",
+      "except": [
+        "EYW"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Classic",
+        "Classic",
+        "Economy Delight",
+        "Delight"
+      ],
+      "from": [
+        "US",
+        "CA"
+      ],
+      "to": [
+        "IN",
+        "LB"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxCm": [
+        90,
+        75,
+        43
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "When you fly in Economy (excluding Economy Light), some routes include a generous two bag allowance: USA/Canada – India; USA/Canada – Lebanon",
+      "except": [
+        "EYW"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Light",
+        "Light"
+      ],
+      "from": [
+        "US",
+        "CA"
+      ],
+      "to": [
+        "NG"
+      ],
+      "scope": "international",
+      "except": [
+        "EYW"
+      ],
+      "pieces": 0,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Economy Light: No checked in bags included."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic／Delight（美加直飛奈及利亞）"
+      ],
+      "from": [
+        "US",
+        "CA"
+      ],
+      "to": [
+        "NG"
+      ],
+      "scope": "international",
+      "except": [
+        "EYW"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        90,
+        75,
+        43
+      ],
+      "rbd": true,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Bookings made from 15th April 2026 will have one bag when travelling directly from USA/Canada to Nigeria."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic／Delight（經倫敦轉機往奈及利亞）"
+      ],
+      "from": [
+        "US",
+        "CA"
+      ],
+      "to": [
+        "NG"
+      ],
+      "scope": "international",
+      "except": [
+        "EYW"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxCm": [
+        90,
+        75,
+        43
+      ],
+      "rbd": true,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "USA/Canada - Nigeria* … If your flight connects via London, you will still be entitled to two bags."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Light",
+        "Light"
+      ],
+      "from": [
+        "EYW"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Flights to and from Key West (EYW) have lower baggage allowances: Economy Light: No checked in bags included."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Classic",
+        "Classic",
+        "Economy Delight",
+        "Delight"
+      ],
+      "from": [
+        "EYW"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        90,
+        75,
+        43
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Flights to and from Key West (EYW) have lower baggage allowances: Economy Classic, Economy Delight 1 x 23kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "EYW"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        90,
+        75,
+        43
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Flights to and from Key West (EYW) have lower baggage allowances: Premium 1 x 23kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "EYW"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        90,
+        75,
+        43
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Flights to and from Key West (EYW) have lower baggage allowances: Upper Class 1 x 23kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-hand-baggage-allowance----a5a24d4c-a652-4fbd-925d-57d0ead2ed5e",
+      "quote": "Economy Light / Classic / Delight | 1 bag | 10kg (22lbs) | 23 × 36 × 56cm"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-hand-baggage-allowance----a5a24d4c-a652-4fbd-925d-57d0ead2ed5e",
+      "quote": "Premium | 1 bag | 10kg (22lbs) | 23 × 36 × 56cm"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 16,
+      "notes": "只帶一件時上限為 12 公斤。",
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-hand-baggage-allowance----a5a24d4c-a652-4fbd-925d-57d0ead2ed5e",
+      "quote": "Upper Class | Up to 2 bags | Maximum 12kg if travelling with one bag, or 16kg combined if travelling with two"
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "from": [
+        "US",
+        "CA"
+      ],
+      "to": [
+        "NG"
+      ],
+      "title": "美加往返奈及利亞的件數",
+      "text": "美國或加拿大往返奈及利亞，2026 年 4 月 15 日起訂位的直飛行程，Classic 與 Delight 只含 1 件託運。經倫敦轉機者，或在該日之前訂位者，仍可託運 2 件。",
+      "cabins": [
+        "economy"
+      ],
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Bookings made from 15th April 2026 will have one bag when travelling directly from USA/Canada to Nigeria… If your flight connects via London, you will still be entitled to two bags."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購與超件費",
+      "text": "線上報到或到機場都能加購，價格相同，每航班最多託運 10 件（含免費額度）。該次行程的第 1、2 件較便宜，第 3 件起漲價。金額為一般參考，實際以官網行李計算器為準。",
+      "fee": "第 1、2 件每件 80 英鎊／100 美元／110 加幣／85 歐元；第 3 件起每件 140 英鎊／200 美元／220 加幣／240 歐元",
+      "source": "https://www.virginatlantic.com/en-US/help/articles/how-much-is-an-extra-bag----f1102355-6499-427d-94c4-6b36630f4785",
+      "quote": "You can check in a total of 10 bags on each flight (including your free checked in allowance)."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李超重",
+      "text": "Economy 與 Premium 每件超過 23 公斤要付超重費，只能在機場支付。Upper Class 每件上限為 32 公斤。",
+      "kg": 32,
+      "fee": "每件 65 英鎊／100 美元／110 加幣／85 歐元",
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-if-my-checked-in-bag-is-overweight----fe8b1491-509a-48e1-8544-4e4a6d18f706",
+      "quote": "Overweight checked in bags will be 65 GBP / 100 USD / 85 EUR / CAD110 per item."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李超大",
+      "text": "超過 90 × 75 × 43 公分的行李須付超大費，只能在機場支付。超過 190 × 75 × 65 公分就不能託運，須改走貨運。",
+      "fee": "每件 200 英鎊／300 美元／330 加幣／250 歐元",
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-if-my-checked-in-bag-is-oversized----04f626dd-5b03-4c55-95c1-e764e04d3cbe",
+      "quote": "If any of your bags are over 190 x 75 x 65cm you won’t be able to check them in as baggage"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李超規",
+      "text": "手提行李超過尺寸或重量上限時，可能要付費改放貨艙。這項規定從 2026 年 3 月 23 日起實施。",
+      "fee": "65 英鎊",
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-hand-baggage-allowance----a5a24d4c-a652-4fbd-925d-57d0ead2ed5e",
+      "quote": "From 23rd March 2026, bags that are over the allowance may incur a £65 charge and placed in the hold"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "自行車、高爾夫、滑雪板等可抵用 1 件託運額度，上限為 190 × 75 × 65 公分、23 公斤，不必事先通知。23 至 32 公斤要付超重費，超過 32 公斤不能託運。額度外或持 Economy Light 票者須加購行李。",
+      "kg": 23,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/can-i-take-sports-equipment-as-part-of-my-checked-in-baggage-allowance----6856eaa6-a272-471d-97f7-795911348828",
+      "quote": "not larger than our standard dimensions of 190cm x 75cm x 65cm and doesn't exceed 23kg in weight"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "大型樂器可抵用 1 件託運額度，或付額外行李費託運。建議裝硬殼箱。為避免輸送帶碰撞，旅客須自行帶過安檢，在登機門交給工作人員放入貨艙。",
+      "source": "https://www.virginatlantic.com/en-US/help/articles/can-i-take-a-musical-instrument-as-part-of-my-checked-in-baggage-allowance----1268e330-e95d-4b47-bcb9-c29015242f0d",
+      "quote": "You can take it as part of your checked in baggage allowance or pay an additional fee to carry it as an extra piece of luggage"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不占位嬰兒託運",
+      "text": "不占位嬰兒不論艙等都可託運 1 件，但 Economy Light 不含，可另外付費購買 1 件。占位嬰兒與成人額度相同。",
+      "pieces": 1,
+      "fee": "Economy Light 加購 1 件 50 英鎊／75 美元",
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-the-checked-in-baggage-allowance-for-my-infant----5b88b63d-f4d1-4ddd-9948-f8eae9e95828",
+      "quote": "Infants on a lap (without their own seat) will get one checked bag, regardless of the cabin they are travelling in, except in Economy Light where no baggage is included."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與安全座椅",
+      "text": "每名嬰兒除了行李額度，還可免費託運 1 台折疊嬰兒車與 1 張汽車安全座椅，可在登機門交運。部分機場須到行李提領區取回。",
+      "fee": "免費",
+      "source": "https://www.virginatlantic.com/en-US/help/articles/can-i-check-in-a-pushchair-and-car-seat-for-my-infant----9de0c09e-131b-4328-90eb-0e1dfd1a17f1",
+      "quote": "you can bring one collapsible pushchair and one car seat, free of charge"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒手提行李",
+      "text": "不占位嬰兒可帶 1 件 6 公斤以內的手提行李。折疊後不超過 56 × 36 × 23 公分的嬰兒車可帶進客艙，但會算入手提額度。",
+      "pieces": 1,
+      "kg": 6,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-the-hand-baggage-allowance-for-my-infant----cc23ac43-851e-4292-bcd2-db422504ca16",
+      "quote": "Babies and toddlers aged 0-23 months are entitled to one bag each weighing up to 6kg"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "每人最多帶 2 個行動電源，備用電池合計最多 5 顆，每顆不超過 100 Wh，只能手提。100 至 160 Wh 的備用電池或行動電源合計最多 2 顆，超過 160 Wh 禁止。機上不得用行動電源充電，也不可放在頭頂置物櫃。",
+      "pieces": 2,
+      "source": "https://www.virginatlantic.com/policies/dangerous-or-restricted-items",
+      "quote": "Each person is limited to a maximum of 2 power banks and up to 5 spare batteries in total."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "飛行俱樂部會員加額",
+      "text": "Flying Club 銀卡與金卡會員搭乘維珍航空執飛的航班，可多託運 1 件 23 公斤，Economy Light 也適用。往返基韋斯特的行程仍受該航線的較低額度限制。",
+      "pieces": 1,
+      "kg": 23,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/what-is-my-checked-in-baggage-allowance----70858c8e-6bdf-433c-b421-ef796757727d",
+      "quote": "Silver | 1 extra checked bag (up to 23kg); Gold | 1 extra checked bag (up to 23kg)"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "拐杖、助行器等小型輔具不計入行李額度，免費攜帶。輪椅與電動輔具須事先通知，上限為寬 124、高 130、深 155 公分，沒有固定重量上限。",
+      "source": "https://www.virginatlantic.com/en-US/help/articles/can-i-travel-with-my-manual-mobility-aid----ba4d10d3-02d3-4bea-8f5b-0562905fba38",
+      "quote": "You can bring these with you free of charge in addition to your baggage allowance… maximum size we can accept is 124cm wide x 130cm high x 155cm deep"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "攜帶槍枝或彈藥須在起飛前至少 72 小時聯絡航空公司，並只能託運。每人彈藥上限 5 公斤。並非所有機場都接受，往返加拿大的航班不載運槍枝。",
+      "kg": 5,
+      "source": "https://www.virginatlantic.com/en-US/help/articles/can-i-travel-with-firearms-and-ammunition----869e0eb8-7e79-407a-934d-9274fe76254b",
+      "quote": "You need to contact us at least 72 hours before your flight's scheduled departure if you're travelling with firearms or ammunition"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "聯名航班行李",
+      "text": "持維珍航空航班編號（VS）但由合作航空執飛的航班，適用維珍航空的託運額度。運動器材等大型行李能否收運，須先向執飛航空確認。",
+      "source": "https://www.virginatlantic.com/en-US/help/articles/how-much-is-an-extra-bag----f1102355-6499-427d-94c4-6b36630f4785",
+      "quote": "as the marketing carrier, Virgin Atlantic's baggage allowance applies"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輔具的鋰電池",
+      "text": "可拆的鋰電池須拆下、做好防護並帶進客艙，每顆不得超過 300 Wh。備用電池只能帶 1 顆 300 Wh 以內，或 2 顆各 160 Wh 以內。出發前須聯絡無障礙服務團隊。",
+      "source": "https://www.virginatlantic.com/en-US/help/articles/can-i-travel-with-my-electric-mobility-aid----a089e9a2-0536-46e0-9e8e-63d737a4f9d1",
+      "quote": "A removable lithium battery must not exceed 300Wh. You can carry a maximum of either: One spare battery up to 300Wh, or Two spare batteries up to 160Wh each."
+    }
+  ],
+  "gaps": [
+    "美加往返奈及利亞，直飛為 1 件、經倫敦轉機為 2 件。單看起訖國無法區分，因此兩種額度都列出，查詢結果會是一個範圍。",
+    "另一篇 2025 年 8 月的說明仍寫美加往返奈及利亞可託運 2 件，採 2026 年 8 月更新的頁面。",
+    "舊資料只列英國往返美國的經濟艙，現依官網補齊所有航線、Premium、Upper Class 與基韋斯特例外。",
+    "不占位嬰兒的 1 件託運行李，官網沒有寫明重量上限。",
+    "官網沒有說明樂器加購座位帶進客艙的規定。運送條款只說寵物須事先取得同意，指向的說明分類只有輔助犬文章，沒有一般寵物規定。",
+    "官網的行李計算器需要輸入訂位資料，未使用。",
+    "運動器材頁說合作航空執飛的航段適用對方額度，加購頁則說維珍航班編號的聯名航班適用維珍額度，兩處說法不完全一致。"
+  ]
+}

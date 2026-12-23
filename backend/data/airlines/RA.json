@@ -1,0 +1,964 @@
+{
+  "iata": "RA",
+  "name": "尼泊爾航空",
+  "nameEn": "Nepal Airlines",
+  "country": "NP",
+  "website": "https://www.nepalairlines.com.np",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+    "https://www.nepalairlines.com.np/carry-on-baggage",
+    "https://www.nepalairlines.com.np/narita-terminal-2-to-kathmandu-and-kathmandu-to-narita-terminal-2-baggage-policy",
+    "https://www.nepalairlines.com.np/dubai-to-kathmandu-economy-class-baggage-policy",
+    "https://www.nepalairlines.com.np/pre-paid-excess-baggage-rate-for-ra-sectors",
+    "https://www.nepalairlines.com.np/services/provision-for-dangerous-goods",
+    "https://www.nepalairlines.com.np/notices/restriction-to-carry-mobikins-mk-pb-04-power-bank-in-india-sector",
+    "https://www.nepalairlines.com.np/volumetric-charge-of-tv-for-doh-ktm-sector",
+    "https://www.nepalairlines.com.np/volumetric-charge-of-tv-for-dmm-ktm-sector",
+    "https://www.nepalairlines.com.np/cabin-upgradation",
+    "https://www.nepalairlines.com.np/faq",
+    "https://www.nepalairlines.com.np/services/nac-gsp-passenger-assistance-persons-with-disabilities-guidelines",
+    "https://www.nepalairlines.com.np/schedule/international",
+    "https://www.nepalairlines.com.np/schedule/domestic",
+    "https://www.nepalairlines.com.np/userfiles/files/NAC-GSP%20Passenger%20Assistance%20%26%20Passenger%20with%20Disabilities(PWDs)%20V1_0.pdf"
+  ],
+  "notes": "國際線託運採計重制，額度依航線、方向與訂位艙等（RBD）而定，去程與回程常不同。官網沒有對應的票種名稱，經濟艙額度不一致的班加羅爾、孟買、德里航線以 RBD 群組列出。國內線（DHC-6 小型機）官網沒有公布行李額度。",
+  "familySets": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O/T/S/L/V/B/R",
+        "RBD X"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O",
+        "RBD T/S/L/V/B/R/X"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O",
+        "RBD E/H/U/Q/T/S/L/V/B/R/X/G"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O/T/S/L/V/B/R",
+        "RBD X/G"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O/T/S/L/V",
+        "RBD B/R/X",
+        "RBD G"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O",
+        "RBD E/H/U/Q/T/S/L/V/B/R/X",
+        "RBD G"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "BKK",
+        "BLR",
+        "KUL"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-BKK / KTM-BLR / KTM-KUL | J 40 | I 40"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "BOM",
+        "DEL"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-BOM / KTM-DEL | J 30 | I 30"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "DOH",
+        "DXB",
+        "HKG",
+        "DMM",
+        "CAN"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-DOH / DXB / HKG / DMM / CAN | J 35 | I 35"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "NRT"
+      ],
+      "oneWay": true,
+      "totalKg": 45,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-NRT | J 45 | I 45"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BKK",
+        "BLR",
+        "BOM",
+        "KUL"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "BKK-KTM / BLR-KTM / BOM-KTM / KUL-KTM | J 40 | I 40"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DEL",
+        "CAN"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "DEL-KTM / CAN-KTM | J 35 | I 35"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DOH"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 50,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "DOH-KTM | J 50 | I 50"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DXB",
+        "DMM",
+        "NRT"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 45,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "DXB-KTM / DMM-KTM / NRT-KTM | J 45 | I 45"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "HKG"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 60,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "HKG-KTM | J 60 | I 60"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "BKK",
+        "KUL"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-BKK / KTM-KUL | Y 30 ... X 30"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "DOH",
+        "DXB",
+        "HKG",
+        "DMM",
+        "CAN"
+      ],
+      "oneWay": true,
+      "totalKg": 25,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-DOH / DXB / HKG / DMM / CAN | Y 25 ... X 25"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "NRT"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-NRT | Y 35 ... G 35"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O/T/S/L/V/B/R"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "BLR"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-BLR | Y 30 | M 30 ... R 30"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD X"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "BLR"
+      ],
+      "oneWay": true,
+      "totalKg": 20,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-BLR | X 20"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "BOM"
+      ],
+      "oneWay": true,
+      "totalKg": 25,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-BOM | Y 25 | M 25 | N 25 | O 25"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD T/S/L/V/B/R/X"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "BOM"
+      ],
+      "oneWay": true,
+      "totalKg": 20,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-BOM | T 20 | S 20 | L 20 | V 20 | B 20 | R 20 | X 20"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "DEL"
+      ],
+      "oneWay": true,
+      "totalKg": 25,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-DEL | Y 25 | M 25 | N 25 | O 25"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD E/H/U/Q/T/S/L/V/B/R/X/G"
+      ],
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "DEL"
+      ],
+      "oneWay": true,
+      "totalKg": 20,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-DEL | E 20 | H 20 | U 20 | Q 20 | T 20 ... G 20"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BKK",
+        "HKG"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "BKK-KTM / HKG-KTM | Y 30 ... X 30"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KUL",
+        "DMM",
+        "NRT"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KUL-KTM / DMM-KTM / NRT-KTM | Y 35 ... G 35"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DOH"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "DOH-KTM | Y 40 ... G 40"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DXB"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "DXB-KTM | Y 40 | W 40 ... G 40",
+      "pieces": 3,
+      "notes": "件數上限出自官網杜拜行李頁：40 公斤額度最多 3 件。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CAN"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 25,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "CAN-KTM | Y 25 ... G 25"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O/T/S/L/V/B/R"
+      ],
+      "from": [
+        "BLR"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "BLR-KTM | Y 30 | M 30 ... R 30"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD X/G"
+      ],
+      "from": [
+        "BLR"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 20,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "BLR-KTM | X 20 | G 20"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O/T/S/L/V"
+      ],
+      "from": [
+        "BOM"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "BOM-KTM | Y 30 | M 30 ... V 30"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD B/R/X"
+      ],
+      "from": [
+        "BOM"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 25,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "BOM-KTM | B 25 | R 25 | X 25"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD G"
+      ],
+      "from": [
+        "BOM"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 20,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "BOM-KTM | G 20"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/M/N/O"
+      ],
+      "from": [
+        "DEL"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "DEL-KTM | Y 30 | M 30 | N 30 | O 30"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD E/H/U/Q/T/S/L/V/B/R/X"
+      ],
+      "from": [
+        "DEL"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 25,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "DEL-KTM | E 25 | H 25 | U 25 | Q 25 | T 25 ... X 25"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD G"
+      ],
+      "from": [
+        "DEL"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "totalKg": 20,
+      "rbd": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "DEL-KTM | G 20"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KUL"
+      ],
+      "to": [
+        "BWA"
+      ],
+      "oneWay": true,
+      "totalKg": 40,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KUL-BWA | J 40 | I 40"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KUL"
+      ],
+      "to": [
+        "BWA"
+      ],
+      "oneWay": true,
+      "totalKg": 30,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KUL-BWA | Y 30 ... X 30"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        46,
+        25
+      ],
+      "personalPieces": 1,
+      "notes": "官網尺寸為 22×18×10 英吋，已換算為公分。",
+      "source": "https://www.nepalairlines.com.np/carry-on-baggage",
+      "quote": "one hand baggage with the maximum dimension not exceeding 22\"x 18\" x10\" and total weight not exceeding 7 kg on Economy Class and 10 kg on Business Class"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        56,
+        46,
+        25
+      ],
+      "personalPieces": 1,
+      "notes": "官網尺寸為 22×18×10 英吋，已換算為公分。",
+      "source": "https://www.nepalairlines.com.np/carry-on-baggage",
+      "quote": "one hand baggage with the maximum dimension not exceeding 22\"x 18\" x10\" and total weight not exceeding 7 kg on Economy Class and 10 kg on Business Class"
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運重量上限",
+      "text": "單件託運行李不得超過 32 公斤。",
+      "scope": "international",
+      "kg": 32,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "The maximum permitted baggage weight per piece is 32 Kg."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加德滿都出發的超重行李費",
+      "text": "從加德滿都出發時，超重部分每公斤收 5 美元；飛香港、廣州為 10 美元，飛東京成田為 15 美元，稅金另計。",
+      "scope": "international",
+      "oneWay": true,
+      "fee": "USD 5–15／公斤",
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "KTM-BKK 5 USD; KTM-HKG 10 USD; KTM-CAN 10 USD; KTM-NRT 15 USD"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "title": "飛往加德滿都的超重行李費",
+      "text": "每公斤收費：曼谷 180 泰銖、香港 80 港幣、成田 2000 日圓、吉隆坡 30 令吉、廣州 70 人民幣、杜拜 40 阿聯迪拉姆、杜哈 40 卡達里亞爾、達曼 40 沙烏地里亞爾，稅金另計。",
+      "scope": "international",
+      "oneWay": true,
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "BKK-KTM 180 THB; HKG-KTM 80 HKD; NRT-KTM 2000 JPY; KUL-KTM 30 MYR; CAN-KTM 70 CNY; DXB-KTM 40 AED; DOH-KTM 40 QAR; DMM-KTM 40 SAR",
+      "fee": "THB 180；HKD 80；JPY 2000；MYR 30；CNY 70；AED／QAR／SAR 40／公斤"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "title": "印度飛加德滿都的超重行李費",
+      "text": "從印度飛加德滿都時，超重部分每公斤收費：班加羅爾 500、孟買 950、德里 635 印度盧比，稅金另計。",
+      "scope": "international",
+      "oneWay": true,
+      "fee": "INR 500–950／公斤",
+      "source": "https://www.nepalairlines.com.np/checked-in-baggage-policy",
+      "quote": "BLR-KTM 500 INR; BOM-KTM 950 INR; DEL-KTM 635 INR"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購超額行李",
+      "text": "可在航空公司市區辦事處預購超額行李，以 5 公斤為單位，每張最多 30 公斤。每人連同免費額度最多帶 100 公斤，嬰兒與聯運航班不適用。",
+      "scope": "international",
+      "fee": "加德滿都出發 5 公斤 NPR 2925 起",
+      "source": "https://www.nepalairlines.com.np/pre-paid-excess-baggage-rate-for-ra-sectors",
+      "quote": "One passenger can carry to the maximum of 100 Kg including Free Baggage Allowance (FBA) and excess baggage purchased."
+    },
+    {
+      "category": "route",
+      "from": [
+        "DXB"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "title": "杜拜飛加德滿都的件數限制",
+      "text": "免費額度 30 公斤最多託運 2 件，35 公斤限 2 件，40 公斤最多 3 件。每件不得超過 32 公斤，另可免費帶 5 公升以內的滲滲泉水。",
+      "scope": "international",
+      "oneWay": true,
+      "source": "https://www.nepalairlines.com.np/dubai-to-kathmandu-economy-class-baggage-policy",
+      "quote": "On 30 kgs FBA only one piece or maximum two pieces are allowed. On 35 kgs FBA only two pieces are allowed."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "DXB"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "title": "杜拜出發的超大行李費",
+      "text": "從杜拜出發時，長寬高合計超過 160 公分的行李，以及超過 43 吋的電視，每件加收 200 阿聯迪拉姆。",
+      "scope": "international",
+      "oneWay": true,
+      "maxLinearCm": 160,
+      "fee": "AED 200／件",
+      "source": "https://www.nepalairlines.com.np/dubai-to-kathmandu-economy-class-baggage-policy",
+      "quote": "having more than 160 cm (sum of length, height and width) of size also chargeable AED 200 as oversize"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "DOH"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "title": "杜哈出發託運電視加價",
+      "text": "從杜哈飛加德滿都時，50 至 65 吋電視每台加收 300 卡達里亞爾的體積費，超重部分另計。",
+      "scope": "international",
+      "oneWay": true,
+      "fee": "QAR 300／台",
+      "source": "https://www.nepalairlines.com.np/volumetric-charge-of-tv-for-doh-ktm-sector",
+      "quote": "A charge QAR 300 (as volumetric charge) per television for 50-65 inches on DOH-KTM"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "DMM"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "title": "達曼出發託運電視加價",
+      "text": "從達曼飛加德滿都時，超過 42 吋的電視每台加收 350 沙烏地里亞爾的體積費。",
+      "scope": "international",
+      "oneWay": true,
+      "fee": "SAR 350／台",
+      "source": "https://www.nepalairlines.com.np/volumetric-charge-of-tv-for-dmm-ktm-sector",
+      "quote": "A charge SAR 350 (as volumetric charge) per television above 42 inches on DMM-KTM sector with effective 24 July, 2026"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "KTM"
+      ],
+      "to": [
+        "NRT"
+      ],
+      "title": "成田航線的嬰兒額度",
+      "text": "加德滿都與東京成田之間的航班，嬰兒額度為 10 公斤。",
+      "scope": "international",
+      "kg": 10,
+      "source": "https://www.nepalairlines.com.np/narita-terminal-2-to-kathmandu-and-kathmandu-to-narita-terminal-2-baggage-policy",
+      "quote": "Infant Passenger: 10 KG"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提以外可另帶的物品",
+      "text": "除一件手提行李外，還可免費攜帶手提包、錢包、筆記型電腦、相機或望遠鏡、嬰兒食品，以及年長、生病或行動不便旅客使用的手杖。",
+      "source": "https://www.nepalairlines.com.np/carry-on-baggage",
+      "quote": "In addition, passengers can carry the following items for free. a) Handbag, Wallet, Purse, Notebook, Laptop"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能手提，機上全程禁止使用或充電。100 Wh 以下最多 20 顆，100 至 160 Wh 須經同意且最多 2 顆，超過 160 Wh 或沒有清楚標示容量者禁止攜帶。",
+      "source": "https://www.nepalairlines.com.np/services/provision-for-dangerous-goods",
+      "quote": "the use of power bank and/or spare batteries on board all RA aircrafts is prohibited"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "NP"
+      ],
+      "to": [
+        "IN"
+      ],
+      "title": "印度航線禁帶特定行動電源",
+      "text": "往返印度的航班禁止攜帶 MOBIKINS MK-PB-04 行動電源，手提、託運與貨運都不行。",
+      "scope": "international",
+      "source": "https://www.nepalairlines.com.np/notices/restriction-to-carry-mobikins-mk-pb-04-power-bank-in-india-sector",
+      "quote": "Restriction to carry MOBIKINS MK-PB-04 Power Bank in India Sector"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "升等商務艙的託運額度",
+      "text": "在機場付費升等商務艙後，多數航線改用商務艙託運額度；香港與成田航線仍依原經濟艙機票計算。",
+      "scope": "international",
+      "source": "https://www.nepalairlines.com.np/cabin-upgradation",
+      "quote": "Free Baggage Allowance shall be applicable as per \"Business Class\" except KTM-HKG, HKG-KTM, KTM-NRT, and NRT-KTM sector."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物運送",
+      "text": "攜帶寵物須在訂位時告知，並依超重行李費率收費。Airbus A320 執飛的航班不提供這項服務。",
+      "source": "https://www.nepalairlines.com.np/faq",
+      "quote": "Pets are subject to excess luggage rates. ... this service is not available in flight operating by Airbus A320."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "DXB"
+      ],
+      "to": [
+        "KTM"
+      ],
+      "oneWay": true,
+      "scope": "international",
+      "title": "杜拜出發的吉他與隨身物品",
+      "text": "經濟艙從杜拜飛加德滿都時，可另帶筆記型電腦、相機、手提包或吉他等物品，但連同 7 公斤以內的手提行李，合計不得超過 10 公斤。",
+      "kg": 10,
+      "source": "https://www.nepalairlines.com.np/dubai-to-kathmandu-economy-class-baggage-policy",
+      "quote": "Laptop/Camera/Lady side bag/Guitar etc are accepted not exceeding 10 kgs all together including standard hand baggage of up to 7 kgs."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輪椅與輔具",
+      "text": "託運電動輪椅或輔具須經航空公司同意，並在起飛前 72 小時提供電池種類、重量、尺寸及電池能否拆卸等資料。",
+      "source": "https://www.nepalairlines.com.np/userfiles/files/NAC-GSP%20Passenger%20Assistance%20%26%20Passenger%20with%20Disabilities(PWDs)%20V1_0.pdf",
+      "quote": "Passengers should provide battery type, weight, dimensions, removable battery status ... 72 hours prior to departure. The acceptance is subject to approval by the airline."
+    }
+  ],
+  "gaps": [
+    "國內線（DHC-6）的免費託運與手提額度，官網查不到。",
+    "商務艙介紹頁寫所有航線 40 公斤、德里／班加羅爾／孟買 30 公斤，與託運政策的航線表不同，採較詳細的航線表。",
+    "預購頁先寫最晚起飛前一天，條款又寫 12 小時前，兩者不一致，因此未寫期限。",
+    "吉隆坡飛尼泊爾 BWA 機場（KUL-BWA）列在額度表，但目前國際線時刻表沒有這條航線。",
+    "官網未提供運動器材規定；樂器只有杜拜頁提到吉他；除成田航線外未寫嬰兒託運額度。",
+    "商務艙從香港飛加德滿都為 60 公斤，反方向只有 35 公斤，照官網原表收錄。",
+    "杜拜行李頁提到 30、35 公斤的票，但額度表中杜拜飛加德滿都的經濟艙全部是 40 公斤，採額度表。"
+  ]
+}

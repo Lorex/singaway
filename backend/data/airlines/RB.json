@@ -1,0 +1,131 @@
+{
+ "iata": "RB",
+ "name": "敘利亞航空",
+ "nameEn": "Syrian Airlines",
+ "country": "SY",
+ "website": "https://syrian-airlines.net",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://syrian-airlines.net/faq",
+  "https://dashboard.syrlines.com/api/page/faq/content?page=1",
+  "https://syrian-airlines.net/terms",
+  "https://dashboard.syrlines.com/api/page/terms",
+  "https://dashboard.syrlines.com/api/page/ads-home/content?page=1",
+  "https://syrian-airlines.net/",
+  "https://www.alternativeairlines.com/syrian-airlines"
+ ],
+ "notes": "敘利亞國營航空，有經濟艙與商務艙，官網持續販售大馬士革、阿勒坡出發的定期航班。官網只公布手提行李重量與嬰兒額度，沒有列出成人免費託運公斤數，請以機票上的行李欄位為準。舊網域 syriaair.com 已轉址到 syrian-airlines.net；syrianair.com 的內容與航空公司無關。",
+ "checked": [],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "source": "https://syrian-airlines.net/faq",
+   "quote": "One cabin bag is allowed: 8 kg for economy class and 10 kg for business class, subject to the permitted dimensions"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "source": "https://syrian-airlines.net/faq",
+   "quote": "One cabin bag is allowed: 8 kg for economy class and 10 kg for business class, subject to the permitted dimensions"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒免費行李",
+   "text": "未滿 2 歲的嬰兒可免費攜帶 10 公斤行李。",
+   "kg": 10,
+   "source": "https://syrian-airlines.net/faq",
+   "quote": "An infant is granted 10 kilograms free of charge, noting that an infant is from one day old to two years exclusively."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李須付費",
+   "text": "行李超過免費額度時，可依航空公司核定的費率付費後收運。官網未公布每公斤費率。",
+   "source": "https://syrian-airlines.net/faq",
+   "quote": "Additional fees can be paid for excess baggage in accordance with the approved tariff to ensure its acceptance on board"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物不得進客艙",
+   "text": "寵物不能帶進客艙，只能以貨物方式運送，須另洽貨運部門。",
+   "source": "https://syrian-airlines.net/faq",
+   "quote": "Pets are not allowed inside the passenger cabin, but they can be accepted for transport as cargo."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "藥品須附處方",
+   "text": "攜帶特殊藥品時應隨身保留醫師處方，各國對處方藥的規定不同。",
+   "source": "https://syrian-airlines.net/faq",
+   "quote": "If you need to use special medications, you must always keep the medical prescription."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "筆記型電腦與電子裝置",
+   "text": "筆記型電腦可以帶上飛機並在飛行中使用，但起飛與降落時不得使用。CD 播放器、收音機與電視在飛行中不得使用。",
+   "source": "https://syrian-airlines.net/faq",
+   "quote": "Laptops, electronic games, recorders, and electric shavers may be used during flights, but they may not be used during takeoff and landing operations."
+  }
+ ],
+ "gaps": [
+  "官網沒有公布經濟艙與商務艙的免費託運重量或件數，條款頁只寫「須遵守重量與尺寸限制」，因此 checked 與 familySets 留空。",
+  "手提行李尺寸：官網只說須符合允許尺寸，未列數字；第三方 Alternative Airlines 列為 50×40×25 公分，未經官方證實，未寫入規則。",
+  "查不到單件重量上限、超大行李、超件費率、運動器材、樂器、行動電源與會員加額的官方規定。",
+  "2026 年 8 月官網曾有杜拜到大馬士革加送 10 公斤的限時優惠，已於 8 月 31 日截止，未列入。",
+  "搜尋工具額度用盡，且官網常見問題（共 28 題）、服務、公告與新聞頁都沒有成人託運額度，無法補足。"
+ ]
+}

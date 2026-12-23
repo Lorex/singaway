@@ -1,0 +1,406 @@
+{
+ "iata": "QI",
+ "name": "伊博姆航空",
+ "nameEn": "Ibom Air",
+ "country": "NG",
+ "website": "https://www.ibomair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.ibomair.com/travel-information/baggage/",
+  "https://www.ibomair.com/terms-and-conditions/",
+  "https://www.ibomair.com/conditions-of-carriage/",
+  "https://www.ibomair.com/fare-classes/",
+  "https://www.ibomair.com/faqs/",
+  "https://www.ibomair.com/travel-information/restricted-items/",
+  "https://www.ibomair.com/ibomflyer/"
+ ],
+ "notes": "設經濟艙與豪華經濟艙，額度依艙等以及國內線或區域線（國際線）區分，不分票種，以總重計算。官網各頁有出入，採專門的行李頁。區域線手提尺寸 40×30×15 公分比國內線小很多，是官網原文，出發前請向航空公司確認。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "totalKg": 20,
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "Checked baggage, weight not exceeding 20kgs.",
+   "maxLinearCm": 158,
+   "notes": "重量依行李頁；單件三邊合計上限依條款頁"
+  },
+  {
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "totalKg": 30,
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "Checked baggage, weight not exceeding 30kgs.",
+   "maxLinearCm": 158,
+   "notes": "重量依行李頁；單件三邊合計上限依條款頁"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "totalKg": 23,
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "Checked baggage weight not exceeding 23kgs.",
+   "maxLinearCm": 158,
+   "notes": "重量依行李頁；單件三邊合計上限依條款頁"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "totalKg": 32,
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "Checked baggage, weight not exceeding 32kgs.",
+   "maxLinearCm": 158,
+   "notes": "重量依行李頁；單件三邊合計上限依條款頁"
+  }
+ ],
+ "carry": [
+  {
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "not exceeding: 56cm by 45 cm by 25cm OR 22in by 18in by 10inches",
+   "notes": "另可帶 1 個手提包或筆電包"
+  },
+  {
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "not exceeding: 56cm by 45 cm by 25cm OR 22in by 18in by 10inches",
+   "notes": "另可帶 1 個手提包或筆電包"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    15
+   ],
+   "personalPieces": 1,
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "not exceeding: 40cm by 30cm by 15cm OR 16in by 12in by 6inches",
+   "notes": "另可帶 1 個手提包或筆電包"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    15
+   ],
+   "personalPieces": 1,
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "not exceeding: 40cm by 30cm by 15cm OR 16in by 12in by 6inches",
+   "notes": "另可帶 1 個手提包或筆電包"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲嬰兒可託運 1 件、最重 10 公斤，另可帶 1 個符合手提限制的嬰兒用品袋，重量不超過 7 公斤。",
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "1 piece of checked baggage, weight not exceeding 10kgs.",
+   "pieces": 1,
+   "kg": 10
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒車與安全座椅免費",
+   "text": "與未滿 2 歲嬰兒同行時，可免費託運 1 台嬰兒車和 1 張汽車安全座椅。",
+   "source": "https://www.ibomair.com/faqs/",
+   "quote": "Yes, 1 Buggy / Stroller and a Car seat will be checked in free of charge."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件超過 32 公斤",
+   "text": "單件超過 32 公斤須有空間才收，國內線至少在起飛前 24 小時、區域線 48 小時預約，並在出發當天完成秤重、評估與付款。運送條款則寫單件不得超過 32 公斤，建議分裝。",
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "All items exceeding 32kg weight per piece are subject to space availability",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件尺寸上限 158 公分",
+   "text": "每件託運行李的長、寬、高合計不得超過 158 公分。形狀特殊、需要另外安排裝載的物品，須在起飛前至少 48 小時預約，並支付特殊處理費。",
+   "source": "https://www.ibomair.com/terms-and-conditions/",
+   "quote": "The maximum dimensions of any single baggage are (length + width + height) = 158cm (62″).",
+   "maxLinearCm": 158
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重費與件數",
+   "text": "超過免費額度的重量以公斤計費，費率由機場櫃檯告知。每人託運超過 10 件須事先預約，行李頁寫國內線至少 24 小時前、區域線 48 小時前，條款頁則一律寫 48 小時前，聖誕節等旺季可能不提供。",
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "Per extra kilogram – Prevailing rates will be advised at the counters for both domestic and regional flights."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "高爾夫球袋另加 15 公斤",
+   "text": "高爾夫球袋可另享 15 公斤免費額度，超過的重量以公斤計費。其他運動器材算一般託運行李，超出額度時要付費。",
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "Ibom Air provides an additional 15kg free baggage allowance for golf bags only.",
+   "kg": 15
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "樂器算一般託運行李，超出額度時要付費。客艙空間不足時可能須改放貨艙，吉他等樂器請用硬殼箱保護。",
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "These shall be treated as checked baggage and shall attract a charge where applicable."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "鋰電池與智慧行李箱",
+   "text": "散裝電池須放手提行李、個別防止短路，並經航空公司檢查。內建鋰電池的智慧行李箱不可託運，帶上機時電池不得超過 100Wh。官網把行動電源列為限制物品，攜帶前請先詢問。",
+   "source": "https://www.ibomair.com/travel-information/restricted-items/",
+   "quote": "Smart baggage and any such container are not accepted as checked baggage on all Ibom Air flights."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "平衡車與電動滑板車",
+   "text": "平衡車（Segway、hoverboard）不可託運，也不可帶上機。電動滑板車只在作為行動輔具並附醫師證明時承運；電動自行車須先拆下電池才能託運。",
+   "source": "https://www.ibomair.com/travel-information/restricted-items/",
+   "quote": "Segways are strictly prohibited both as checked or cabin baggage on board all Ibom Air aircraft."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與助行器免費",
+   "text": "行動不便旅客可免費攜帶 1 台輪椅和 1 件助行器，須在起飛前至少 24 小時預約。電動輪椅須在 48 小時前提供尺寸、重量與電池種類，且不收溢漏式電池；運送條款另寫不載運電動輪椅，請先向航空公司確認。",
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "Accompanying the customer with reduced mobility, shall be carried free of charge."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "Ibom Flyer 會員加額",
+   "text": "Ibom Flyer 最高等級 Top Flyer 會員可多帶 10 公斤行李，其他等級沒有加額。",
+   "source": "https://www.ibomair.com/ibomflyer/",
+   "quote": "Extra Baggage Allowance | × | × | ✓ 10kg",
+   "kg": 10
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "冷凍與含水食品",
+   "text": "冷凍或含水食品須用有鋁箔內襯的保冷袋封好，安檢後再於機場請專人包裝才能託運；不收保冰桶之類的容器。",
+   "source": "https://www.ibomair.com/travel-information/baggage/",
+   "quote": "Wet/Frozen goods must be contained and zipped within an insulated freezer bag with aluminium lining."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行李重量共用",
+   "text": "同行旅客原則上不能共用或合併託運重量。只有同一訂位代號、最多 5 人的家庭，經證明關係後可能獲准合併計算。",
+   "source": "https://www.ibomair.com/terms-and-conditions/",
+   "quote": "proven families of a maximum of 5 persons traveling on the same booking reference may be allowed to pool their baggage."
+  }
+ ],
+ "gaps": [
+  "條款頁寫各航線經濟艙 23 公斤、豪經 30 公斤，運送條款寫國內線 20／30 公斤；採行李頁的國內線 20／30、區域線 23／32。",
+  "2020 年票種頁寫託運最多 1 件，現行行李頁沒有件數上限，故未填件數。",
+  "手提尺寸有三種寫法：行李頁國內線 56×45×25、區域線 40×30×15，條款頁一律 45×33×20 公分。區域線數字可能是手提包尺寸誤植。",
+  "運送條款寫嬰兒託運 20 公斤，行李頁與條款頁都寫 10 公斤，採後者。",
+  "尺寸上限在條款頁是三邊和 158 公分，運送條款則是 81×119×119 公分，採較嚴格者。",
+  "行李頁可預約載運電動輪椅，運送條款卻寫機型不允許載運帶電池的電動輪椅，須向航空公司確認。",
+  "官網沒有列出超重費率，也沒有行動電源的容量與數量上限。",
+  "運送條款 9.2.1 寫可帶 2 件手提行李、尺寸 45×33×20 公分，行李頁與條款頁都是 1 件手提加 1 個手提包，採後者。",
+  "電池驅動輔具的預先通知時間不一致：行李頁寫 48 小時，限制物品頁寫 72 小時。"
+ ]
+}

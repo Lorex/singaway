@@ -1,0 +1,3224 @@
+{
+ "iata": "GF",
+ "name": "海灣航空",
+ "nameEn": "Gulf Air",
+ "country": "BH",
+ "website": "https://www.gulfair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.gulfair.com/en/help/baggage/baggage-information",
+  "https://www.gulfair.com/transparency/fees-and-services",
+  "https://www.gulfair.com/en/help/baggage/special-baggage",
+  "https://www.gulfair.com/en/help/baggage/personal-items",
+  "https://www.gulfair.com/en/help/baggage/prohibited-Items",
+  "https://www.gulfair.com/about-gulf-air/media-center/gulf-air-eases-january-travel-with-enhanced-baggage-options"
+ ],
+ "notes": "適用海灣航空自營航班，額度取自官網行李試算器。商務艙官方名稱為 Falcon Gold。除美國線按件計算外，其餘航線以總重計算，最多分裝 5 件，每件上限 32 公斤。部分航線經濟艙各票種多 5 公斤，去程與回程可能不同。Basic 票種只在巴林往返阿布達比、利雅德，以及吉達飛巴林販售；商務艙 Light 只在巴林往返阿布達比販售。哩程兌換票另計，經濟艙 35 公斤、商務艙 50 公斤，美國線與一般票相同。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light",
+    "Smart",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Smart",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Smart",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Smart",
+    "Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 5,
+   "totalKg": 25,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "notes": "總重上限；最多分裝 5 件，單件不得超過 32 公斤",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 25 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "notes": "總重上限；最多分裝 5 件，單件不得超過 32 公斤",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "notes": "總重上限；最多分裝 5 件，單件不得超過 32 公斤",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "notes": "總重上限；最多分裝 5 件，單件不得超過 32 公斤",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 5,
+   "totalKg": 50,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "notes": "總重上限；最多分裝 5 件，單件不得超過 32 公斤",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 50 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Smart",
+    "Flex"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "兩件的三邊總和相加不得超過 273 公分",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total of 2 bags, each with a maximum weight of 23 kg (50 lbs)."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Smart",
+    "Flex"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total of 2 bags, each with a maximum weight of 32 kg (70 lbs)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "pieces": 0,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "Check-in luggage must be purchased."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "pieces": 5,
+   "totalKg": 25,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 25 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "pieces": 5,
+   "totalKg": 50,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 50 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "BAH"
+   ],
+   "to": [
+    "RUH"
+   ],
+   "pieces": 0,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "Check-in luggage must be purchased."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "BAH"
+   ],
+   "to": [
+    "RUH"
+   ],
+   "pieces": 5,
+   "totalKg": 25,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 25 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "BAH"
+   ],
+   "to": [
+    "RUH"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "BAH"
+   ],
+   "to": [
+    "RUH"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "JED"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "oneWay": true,
+   "pieces": 0,
+   "notes": "官網列出此航線販售 Basic；不含託運的說明出自 Basic 在其他航線的規則",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "Check-in luggage must be purchased."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "JED"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 25,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 25 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "JED"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "JED"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "AUH",
+    "BAH",
+    "BKK",
+    "BLR",
+    "BOM",
+    "CAN",
+    "CMB",
+    "COK",
+    "DMM",
+    "DOH",
+    "DXB",
+    "GOI",
+    "HYD",
+    "JED",
+    "KWI",
+    "LHE",
+    "MAA",
+    "MCT",
+    "MED",
+    "MNL",
+    "PVG",
+    "RUH",
+    "SIN",
+    "TRV"
+   ],
+   "to": [
+    "CAI",
+    "NBO"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "AUH",
+    "BAH",
+    "BKK",
+    "BLR",
+    "BOM",
+    "CAN",
+    "CMB",
+    "COK",
+    "DMM",
+    "DOH",
+    "DXB",
+    "GOI",
+    "HYD",
+    "JED",
+    "KWI",
+    "LHE",
+    "MAA",
+    "MCT",
+    "MED",
+    "MNL",
+    "PVG",
+    "RUH",
+    "SIN",
+    "TRV"
+   ],
+   "to": [
+    "CAI",
+    "NBO"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "AUH",
+    "BAH",
+    "BKK",
+    "BLR",
+    "BOM",
+    "CAN",
+    "CMB",
+    "COK",
+    "DMM",
+    "DOH",
+    "DXB",
+    "GOI",
+    "HYD",
+    "JED",
+    "KWI",
+    "LHE",
+    "MAA",
+    "MCT",
+    "MED",
+    "MNL",
+    "PVG",
+    "RUH",
+    "SIN",
+    "TRV"
+   ],
+   "to": [
+    "CAI",
+    "NBO"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "BLR",
+    "BOM",
+    "COK",
+    "DEL",
+    "HYD",
+    "MAA",
+    "TRV"
+   ],
+   "to": [
+    "BAH",
+    "GYD",
+    "LHR",
+    "MAN"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "BLR",
+    "BOM",
+    "COK",
+    "DEL",
+    "HYD",
+    "MAA",
+    "TRV"
+   ],
+   "to": [
+    "BAH",
+    "GYD",
+    "LHR",
+    "MAN"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "BLR",
+    "BOM",
+    "COK",
+    "DEL",
+    "HYD",
+    "MAA",
+    "TRV"
+   ],
+   "to": [
+    "BAH",
+    "GYD",
+    "LHR",
+    "MAN"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "CMN",
+    "DEL",
+    "GOI",
+    "MNL"
+   ],
+   "to": [
+    "DMM",
+    "ELQ",
+    "JED",
+    "MED",
+    "RUH"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "CMN",
+    "DEL",
+    "GOI",
+    "MNL"
+   ],
+   "to": [
+    "DMM",
+    "ELQ",
+    "JED",
+    "MED",
+    "RUH"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "CMN",
+    "DEL",
+    "GOI",
+    "MNL"
+   ],
+   "to": [
+    "DMM",
+    "ELQ",
+    "JED",
+    "MED",
+    "RUH"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "ATH",
+    "CAI",
+    "CDG",
+    "CMN",
+    "DEL",
+    "FCO",
+    "FRA",
+    "ISB",
+    "IST",
+    "KHI",
+    "LGW",
+    "LHR",
+    "MAN",
+    "MUC",
+    "NCE"
+   ],
+   "to": [
+    "NBO"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "ATH",
+    "CAI",
+    "CDG",
+    "CMN",
+    "DEL",
+    "FCO",
+    "FRA",
+    "ISB",
+    "IST",
+    "KHI",
+    "LGW",
+    "LHR",
+    "MAN",
+    "MUC",
+    "NCE"
+   ],
+   "to": [
+    "NBO"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "ATH",
+    "CAI",
+    "CDG",
+    "CMN",
+    "DEL",
+    "FCO",
+    "FRA",
+    "ISB",
+    "IST",
+    "KHI",
+    "LGW",
+    "LHR",
+    "MAN",
+    "MUC",
+    "NCE"
+   ],
+   "to": [
+    "NBO"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "AMM",
+    "AUH",
+    "DXB"
+   ],
+   "to": [
+    "CAN",
+    "CMN",
+    "DAC",
+    "PVG"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "AMM",
+    "AUH",
+    "DXB"
+   ],
+   "to": [
+    "CAN",
+    "CMN",
+    "DAC",
+    "PVG"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "AMM",
+    "AUH",
+    "DXB"
+   ],
+   "to": [
+    "CAN",
+    "CMN",
+    "DAC",
+    "PVG"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "BAH",
+    "DOH",
+    "KWI"
+   ],
+   "to": [
+    "CMN",
+    "DAC",
+    "MNL"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "BAH",
+    "DOH",
+    "KWI"
+   ],
+   "to": [
+    "CMN",
+    "DAC",
+    "MNL"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "BAH",
+    "DOH",
+    "KWI"
+   ],
+   "to": [
+    "CMN",
+    "DAC",
+    "MNL"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "CAI",
+    "JED",
+    "LGW",
+    "MAN",
+    "MED"
+   ],
+   "to": [
+    "DAC"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "CAI",
+    "JED",
+    "LGW",
+    "MAN",
+    "MED"
+   ],
+   "to": [
+    "DAC"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "CAI",
+    "JED",
+    "LGW",
+    "MAN",
+    "MED"
+   ],
+   "to": [
+    "DAC"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "AMM",
+    "BAH",
+    "GYD",
+    "LHR"
+   ],
+   "to": [
+    "GOI"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "AMM",
+    "BAH",
+    "GYD",
+    "LHR"
+   ],
+   "to": [
+    "GOI"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "AMM",
+    "BAH",
+    "GYD",
+    "LHR"
+   ],
+   "to": [
+    "GOI"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "BAH"
+   ],
+   "to": [
+    "ISB",
+    "KHI",
+    "LHE"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "BAH"
+   ],
+   "to": [
+    "ISB",
+    "KHI",
+    "LHE"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "BAH"
+   ],
+   "to": [
+    "ISB",
+    "KHI",
+    "LHE"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "CMB"
+   ],
+   "to": [
+    "DOH",
+    "KWI",
+    "LHR"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "CMB"
+   ],
+   "to": [
+    "DOH",
+    "KWI",
+    "LHR"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "CMB"
+   ],
+   "to": [
+    "DOH",
+    "KWI",
+    "LHR"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "AUH",
+    "CMN"
+   ],
+   "to": [
+    "MNL"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "AUH",
+    "CMN"
+   ],
+   "to": [
+    "MNL"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "AUH",
+    "CMN"
+   ],
+   "to": [
+    "MNL"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "JED",
+    "MED"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "JED",
+    "MED"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "BKK"
+   ],
+   "to": [
+    "JED",
+    "MED"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "CAI"
+   ],
+   "to": [
+    "ELQ"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "CAI"
+   ],
+   "to": [
+    "ELQ"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "CAI"
+   ],
+   "to": [
+    "ELQ"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "CMN"
+   ],
+   "to": [
+    "MCT"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "CMN"
+   ],
+   "to": [
+    "MCT"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "CMN"
+   ],
+   "to": [
+    "MCT"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "DEL"
+   ],
+   "to": [
+    "LGW"
+   ],
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "DEL"
+   ],
+   "to": [
+    "LGW"
+   ],
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "DEL"
+   ],
+   "to": [
+    "LGW"
+   ],
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "DMM",
+    "ELQ",
+    "JED",
+    "KWI",
+    "LGW",
+    "MED",
+    "RUH"
+   ],
+   "to": [
+    "BLR",
+    "BOM",
+    "COK",
+    "HYD",
+    "ISB",
+    "KHI",
+    "LHE",
+    "MAA",
+    "TRV"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "DMM",
+    "ELQ",
+    "JED",
+    "KWI",
+    "LGW",
+    "MED",
+    "RUH"
+   ],
+   "to": [
+    "BLR",
+    "BOM",
+    "COK",
+    "HYD",
+    "ISB",
+    "KHI",
+    "LHE",
+    "MAA",
+    "TRV"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "DMM",
+    "ELQ",
+    "JED",
+    "KWI",
+    "LGW",
+    "MED",
+    "RUH"
+   ],
+   "to": [
+    "BLR",
+    "BOM",
+    "COK",
+    "HYD",
+    "ISB",
+    "KHI",
+    "LHE",
+    "MAA",
+    "TRV"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "BLR",
+    "BOM",
+    "COK",
+    "DEL",
+    "GOI",
+    "HYD",
+    "MAA",
+    "TRV"
+   ],
+   "to": [
+    "AGP",
+    "CMN",
+    "TBS"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "BLR",
+    "BOM",
+    "COK",
+    "DEL",
+    "GOI",
+    "HYD",
+    "MAA",
+    "TRV"
+   ],
+   "to": [
+    "AGP",
+    "CMN",
+    "TBS"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "BLR",
+    "BOM",
+    "COK",
+    "DEL",
+    "GOI",
+    "HYD",
+    "MAA",
+    "TRV"
+   ],
+   "to": [
+    "AGP",
+    "CMN",
+    "TBS"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "LHR",
+    "MAN"
+   ],
+   "to": [
+    "ISB",
+    "KHI",
+    "LHE"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "LHR",
+    "MAN"
+   ],
+   "to": [
+    "ISB",
+    "KHI",
+    "LHE"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "LHR",
+    "MAN"
+   ],
+   "to": [
+    "ISB",
+    "KHI",
+    "LHE"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "DMM",
+    "ELQ",
+    "LHR",
+    "NBO",
+    "RUH"
+   ],
+   "to": [
+    "DAC"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "DMM",
+    "ELQ",
+    "LHR",
+    "NBO",
+    "RUH"
+   ],
+   "to": [
+    "DAC"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "DMM",
+    "ELQ",
+    "LHR",
+    "NBO",
+    "RUH"
+   ],
+   "to": [
+    "DAC"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "CMN",
+    "DEL",
+    "ISB",
+    "KHI"
+   ],
+   "to": [
+    "CAI"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "CMN",
+    "DEL",
+    "ISB",
+    "KHI"
+   ],
+   "to": [
+    "CAI"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "CMN",
+    "DEL",
+    "ISB",
+    "KHI"
+   ],
+   "to": [
+    "CAI"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "BGW"
+   ],
+   "to": [
+    "DEL"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "BGW"
+   ],
+   "to": [
+    "DEL"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "BGW"
+   ],
+   "to": [
+    "DEL"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "CMB"
+   ],
+   "to": [
+    "AGP"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "CMB"
+   ],
+   "to": [
+    "AGP"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "CMB"
+   ],
+   "to": [
+    "AGP"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "GOI"
+   ],
+   "to": [
+    "LGW"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "GOI"
+   ],
+   "to": [
+    "LGW"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "GOI"
+   ],
+   "to": [
+    "LGW"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "GYD"
+   ],
+   "to": [
+    "TBS"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "GYD"
+   ],
+   "to": [
+    "TBS"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "GYD"
+   ],
+   "to": [
+    "TBS"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "MAN"
+   ],
+   "to": [
+    "GOI"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "MAN"
+   ],
+   "to": [
+    "GOI"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "MAN"
+   ],
+   "to": [
+    "GOI"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "MNL"
+   ],
+   "to": [
+    "DXB"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "MNL"
+   ],
+   "to": [
+    "DXB"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "MNL"
+   ],
+   "to": [
+    "DXB"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "ELQ"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "ELQ"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "ELQ"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "MAN"
+   ],
+   "to": [
+    "CMB"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 30,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 30 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "MAN"
+   ],
+   "to": [
+    "CMB"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "MAN"
+   ],
+   "to": [
+    "CMB"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "DAC",
+    "ELQ"
+   ],
+   "to": [
+    "NBO"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 25,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 25 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "DAC",
+    "ELQ"
+   ],
+   "to": [
+    "NBO"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 35,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 35 kg. Maximum of 5 bags within the specified weight allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "DAC",
+    "ELQ"
+   ],
+   "to": [
+    "NBO"
+   ],
+   "oneWay": true,
+   "pieces": 5,
+   "totalKg": 40,
+   "maxCm": [
+    76,
+    51,
+    31
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "A total weight of 40 kg. Maximum of 5 bags within the specified weight allowance."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    45,
+    40,
+    30
+   ],
+   "notes": "筆電、手提包、雨傘、書籍等小件可另外攜帶",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "1 bag or one briefcase up to 6 kg; maximum dimension 45 x 40 x 30 cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 9,
+   "maxCm": [
+    45,
+    40,
+    30
+   ],
+   "notes": "筆電、手提包、雨傘、書籍等小件可另外攜帶",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "1 bag or one briefcase up to 9 kg; maximum dimension 45 x 40 x 30 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    45,
+    40,
+    30
+   ],
+   "personalPieces": 1,
+   "notes": "1 件行李加 1 個公事包，上限 6 公斤；筆電、手提包、雨傘、書籍等小件可另外攜帶",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "1 bag and one briefcase up to 6 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 9,
+   "maxCm": [
+    45,
+    40,
+    30
+   ],
+   "personalPieces": 1,
+   "notes": "1 件行李加 1 個公事包，上限 9 公斤；筆電、手提包、雨傘、書籍等小件可另外攜帶",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "1 bag and one briefcase up to 9 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    45,
+    40,
+    30
+   ],
+   "notes": "筆電、手提包、雨傘、書籍等小件可另外攜帶",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "1 bag or one briefcase up to 7 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "BAH"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 12,
+   "maxCm": [
+    45,
+    40,
+    30
+   ],
+   "notes": "筆電、手提包、雨傘、書籍等小件可另外攜帶",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "1 bag or one briefcase up to 12 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "BAH"
+   ],
+   "to": [
+    "RUH"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    45,
+    40,
+    30
+   ],
+   "notes": "筆電、手提包、雨傘、書籍等小件可另外攜帶",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "1 bag or one briefcase up to 7 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Smart",
+    "Flex"
+   ],
+   "from": [
+    "BAH"
+   ],
+   "to": [
+    "RUH"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    45,
+    40,
+    30
+   ],
+   "notes": "筆電、手提包、雨傘、書籍等小件可另外攜帶",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "1 bag or one briefcase up to 6 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運與手提",
+   "text": "未滿 2 歲嬰兒可託運 1 件，最重 10 公斤，並可免費託運可折疊嬰兒車與嬰兒汽車座椅。另可帶 1 件手提，最重 3 公斤，尺寸 44 x 35 x 20 公分。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "Infants under 2 years are allowed one checked baggage piece with a maxiumum weight of 10 kg, plus a collapsible stroller/pushchair and an infant car seat, free of charge.",
+   "except": [
+    "US"
+   ]
+  },
+  {
+   "category": "infant",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國線嬰兒行李",
+   "text": "往返美國的航班，嬰兒可託運 1 件，最重 15 公斤，另可帶 3 公斤手提行李。",
+   "pieces": 1,
+   "kg": 15,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "For U.S.-operated flights, infants are entitled to one checked-in baggage with a maximum weight of 15kg and a carry-on of a total weight of 3kg."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童行李",
+   "text": "2 歲以上兒童的行李額度與成人相同，另可免費託運可折疊嬰兒車與兒童汽車座椅。",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "Children aged 2 years and above are entitled to the same baggage allowance as adults, along with a collapsible stroller/pushchair and a child's car seat, free of charge."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "任何一件託運行李都不得超過 32 公斤，超過就要重新分裝，輔具除外。計重航線的額度是總重，最多可分成 5 件。",
+   "kg": 32,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "No single baggage may exceed 32 kg or the maximum dimensions of 158 cm (62 inches). Baggage over 32 kg must be repacked (except for mobility aids)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國線超重費",
+   "text": "往返紐約的航班，託運行李每件超過 23 公斤、未達 32 公斤，須付超重費。",
+   "fee": "每件 USD 60",
+   "cabins": [
+    "economy"
+   ],
+   "source": "https://www.gulfair.com/transparency/fees-and-services",
+   "quote": "Baggage weighing between 23kg and 32kg will incur an overweight fee of USD 60 per piece."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尺寸上限與超大件",
+   "text": "託運行李每件不得超過 76 x 51 x 31 公分，三邊總和上限 158 公分，超過要另外付費。形狀不規則、用布或毯子包裹、沒有平整底面的行李不收。",
+   "maxLinearCm": 158,
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "oversized baggage will incur additional charges"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購超重行李",
+   "text": "計重航線可在起飛 24 小時前於官網、App 或客服加購，以 5 公斤為單位，線上最多 50 公斤。官網稱最多可比機場價省 40%。機場只收一般費率。",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "Excess baggage beyond the free allowance can only be purchased in multiples of 5 kg.",
+   "except": [
+    "US"
+   ]
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國線加購整件",
+   "text": "往返紐約的航班按件加購，價格依另一端所屬區域而定，起飛前 24 小時內購買較貴。",
+   "fee": "23 公斤每件 USD 160–240；32 公斤每件 USD 208–300",
+   "source": "https://www.gulfair.com/transparency/fees-and-services",
+   "quote": "Zone 1 - Zone 4 | USD 160 | USD 200"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "腳踏車、高爾夫球具、潛水裝備、滑雪板等可當託運行李，會計入免費額度，超出件數、重量或尺寸就按一般超額行李收費。腳踏車須裝箱或裝袋、拆下踏板並放掉輪胎氣；潛水氣瓶必須清空。",
+   "source": "https://www.gulfair.com/en/help/baggage/special-baggage",
+   "quote": "Normal excess baggage charges will apply if the applicable size, weight or baggage allowance is exceeded."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板與大型板類",
+   "text": "衝浪板、風帆板、獨木舟與滑翔翼每件上限 32 公斤，尺寸上限 190 x 75 x 65 公分，超過須改走貨運。",
+   "kg": 32,
+   "source": "https://www.gulfair.com/en/help/baggage/special-baggage",
+   "quote": "each piece does not exceed 32 kg and is within the dimensions set for extraordinary baggage 190 cm (75\") x 75 cm (20.5\") x 65 cm (25.5\")"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器須裝入專用旅行袋並做好保護，可當託運行李，尺寸過大時可能要加收費用。",
+   "source": "https://www.gulfair.com/en/help/baggage/special-baggage",
+   "quote": "Instruments must be packed in a purpose-designed travel bag and adequately protected."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶 2 個，每個不得超過 100Wh，且須標示容量。只能隨身攜帶，不可託運，也不可放進頭頂置物櫃。飛行中不可用來替其他裝置充電。小米 33W 20000mAh 附線款（型號 PB2030MI）禁止攜帶。",
+   "source": "https://www.gulfair.com/en/help/baggage/prohibited-Items",
+   "quote": "Passengers may bring up to two (2) power banks per person. Each power bank must have a capacity of 100 Watt-hours (Wh) or less"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "內建鋰電池的行李箱，電池必須可以拆卸。託運時要取出電池並隨身攜帶；電池無法拆卸的行李箱不可帶上機，也不可託運。",
+   "source": "https://www.gulfair.com/en/help/baggage/personal-items",
+   "quote": "If the battery is not removable, the Smart bag cannot be carried on Gulf Air."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Falconflyer 會員加額",
+   "text": "會員可在票面額度外多帶託運行李：銀卡 10 公斤、金卡 15 公斤、黑卡 25 公斤。",
+   "source": "https://www.gulfair.com/en/help/baggage/baggage-information",
+   "quote": "1 additional bag up to 10KG"
+  },
+  {
+   "category": "other",
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滲滲泉水",
+   "text": "從沙烏地阿拉伯出發、符合資格的朝覲旅客，每人可免費多託運 1 份 5 公升密封滲滲泉水。須向授權門市購買並單獨託運，不可手提或裝進其他行李。",
+   "oneWay": true,
+   "source": "https://www.gulfair.com/en/help/baggage/special-baggage",
+   "quote": "Each eligible passenger may carry one sealed 5-litre package of Zamzam water free of charge, in addition to their normal baggage allowance."
+  }
+ ],
+ "gaps": [
+  "奈洛比往返波斯灣國家等航線，試算器數值欄位為 30／35／40 公斤，頁面說明文字卻寫 40／45／45 公斤，本檔採較低的數值欄位。",
+  "試算器資料有重疊規則，本檔以特定航線規則優先於通用規則。互動版試算器被安全機制擋下，未能實際操作驗證。",
+  "吉達飛巴林的 Basic 只列為販售票種，未單獨寫託運額度，依同票種在其他航線的規則視為不含託運。",
+  "莫斯科與達巴不在商務艙通用規則的機場清單內，未能確認是否有商務艙。",
+  "計重航線的超重行李單價在試算器資料中沒有標示幣別，未收錄。",
+  "官網的學生加額頁面打不開，未收錄。",
+  "曼徹斯特飛可倫坡：官網有一條名稱代號為 Flex、但票種欄標成 Light 的 40 公斤規則，與另一條 Light 30 公斤衝突。本檔 Light 採 30 公斤，Flex 採通用的 35 公斤，實際可能是 40 公斤。",
+  "2026 年 1 月 11 日的新聞稿寫商務艙 45 或 55 公斤、官網訂票多送 5 公斤，現行試算器則是 40、50 公斤（可能是加上贈送前的數字）。無法確認贈送是否仍有效，未收錄。",
+  "試算器的通用規則有兩組，商務艙手提一組寫 6 公斤、一組寫 9 公斤；採列有適用機場的 9 公斤。"
+ ]
+}

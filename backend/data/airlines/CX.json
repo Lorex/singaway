@@ -1,0 +1,603 @@
+{
+ "iata": "CX",
+ "name": "國泰航空",
+ "nameEn": "Cathay Pacific",
+ "country": "HK",
+ "website": "https://www.cathaypacific.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+  "https://www.cathaypacific.com/cx/zh_TW/book-a-trip/book-flights/new-economy-fares.html",
+  "https://flights.cathaypacific.com/en_US/fare-classes.html",
+  "https://www.cathaypacific.com/cx/en_HK/baggage/extra-baggage-charges/pay-cash-or-by-credit-card.html",
+  "https://www.cathaypacific.com/cx/en_HK/manage-booking/travel-extras/prepaid-extra-baggage.html",
+  "https://www.cathaypacific.com/cx/en_HK/baggage/sports-equipment.html",
+  "https://www.cathaypacific.com/cx/en_HK/baggage/musical-instruments.html",
+  "https://www.cathaypacific.com/cx/en_HK/baggage/controlled-and-banned-items/lithium-batteries.html",
+  "https://www.cathaypacific.com/cx/en_HK/baggage/oversized-cabin-baggage.html",
+  "https://www.cathaypacific.com/cx/en_HK/prepare-trip/help-for-passengers/disability-and-mobility-assistance/mobility-assistance.html",
+  "https://www.cathaypacific.com/cx/en_HK/baggage/check-in-baggage/carrier-rules.html",
+  "https://flights.cathaypacific.com/en_HK/offers/student-fare.html",
+  "https://flights.cathaypacific.com/en_HK/offers/domestic-helper-flight-offer.html",
+  "https://www.cathaypacific.com/cx/en_HK/prepare-trip/help-for-passengers/travelling-with-animals/overview-cargo.html"
+ ],
+ "notes": "適用國泰航空行李規定的國際航班，以運送契約條款（英文版為準）核對。香港與紐西蘭之間另有一套規定，只限整趟行程都在兩地之間、含直飛航段，且全程搭國泰或紐西蘭航空；由台灣等地經香港轉往紐西蘭時用一般規定。含他航航段依主承運人規定，美加起訖行程另有規則。競標升艙仍用原票額度，實際額度以電子機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "輕便",
+    "標準",
+    "彈性"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "輕便",
+    "Award Ticket",
+    "Redemption Ticket"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "(i) a ‘Light’ fare product; (ii) a frequent flyer redemption ticket; or (iii) a group inclusive tour ticket: one piece of free check-in baggage weighing not more than 23 kg (50 lb)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Essential",
+    "標準",
+    "Flex",
+    "彈性"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "an ‘Essential’ or a ‘Flex’ fare product: two free pieces of check-in baggage with each piece weighing not more than 23 kg (50 lb)."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "Premium Economy Class passengers: two pieces of free check-in baggage with each piece weighing not more than 23 kg (50 lb)."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "Business Class passengers: two free pieces of check-in baggage with each piece weighing not more than 32 kg (70 lb)."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HK"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 3,
+   "notes": "限整趟行程只在香港與紐西蘭之間，且全程搭國泰或紐西蘭航空。",
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "Business Class passengers: three free pieces of check-in baggage with each piece weighing not more than 23 kg (50 lb)."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "First Class passengers: three free pieces of check-in baggage with each piece weighing not more than 32 kg (70 lb)."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "手提行李與個人物品合併計重。",
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "All other passengers: one piece of cabin baggage and a small item as set out below weighing not more than 7 kg (15 lb)."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "手提行李與個人物品合併計重。",
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "All other passengers: one piece of cabin baggage and a small item as set out below weighing not more than 7 kg (15 lb)."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "手提行李與個人物品合併計重。",
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "Business Class: the combined weight of one piece of cabin baggage and a small item as set out below weighing not more than 10 kg (22 lb)."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 15,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "手提行李與個人物品合併計重。",
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "First Class passengers and Cathay Diamond members…: the combined weight of one piece of cabin baggage and a small item as set out below not weighing more than 15 kg (33 lb)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HK"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "notes": "限整趟行程只在香港與紐西蘭之間，且全程搭國泰或紐西蘭航空。",
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "All other passengers: one piece of cabin baggage, weighing not more than 7 kg (15 lb)."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HK"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "notes": "限整趟行程只在香港與紐西蘭之間，且全程搭國泰或紐西蘭航空。",
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "Business and Premium Economy Class passengers: two pieces of cabin baggage, weighing not more than 7 kg (15 lb) per piece."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HK"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "notes": "限整趟行程只在香港與紐西蘭之間，且全程搭國泰或紐西蘭航空。",
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "Business and Premium Economy Class passengers: two pieces of cabin baggage, weighing not more than 7 kg (15 lb) per piece."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒可免費託運 1 件：經濟與豪經 23 公斤，商務與頭等 32 公斤，三邊合計上限 115 公分（香港與紐西蘭之間為 23 公斤、158 公分）。每名嬰兒另可免費託運折疊嬰兒車和汽車安全座椅各 1 件。占位嬰兒額度與成人相同。",
+   "pieces": 1,
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "one free check-in collapsible pram or stroller and one infant’s car safety seat per infant."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "帶嬰幼兒登機可帶的物品",
+   "text": "每名同行兒童或嬰兒可另帶一小袋食物與尿布、一張核准的兒童安全座椅。客艙有空間時，還可帶一台 7 公斤以內、56×36×25 公分以內的折疊嬰兒車。",
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "one collapsible pram or stroller weighing not more than 7 kg (15 lb) and no larger than 56 x 36 x 25 cm … if cabin stowage is available."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超件費（機場與出發前 24 小時內）",
+   "text": "香港往返台灣、中國、日韓與東南亞每件 100 美元，南亞、中東 130 美元，歐洲、澳洲 150 美元，北美 200 美元。不以香港為起訖點時另計，例如台灣往返歐洲 170 美元、往返北美 210 美元，台灣往返日韓 120 美元。",
+   "fee": "香港起訖每件 USD 100 / 130 / 150 / 200",
+   "source": "https://www.cathaypacific.com/cx/en_HK/baggage/extra-baggage-charges/pay-cash-or-by-credit-card.html",
+   "quote": "From/to Hong Kong | - | USD 100 | USD 130 | USD 150 | USD 200"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "HK"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "title": "香港—紐西蘭超件費",
+   "text": "全程只在香港與紐西蘭之間的行程，超件每件 300 紐幣或 1,720 港幣，預購為 270 紐幣或 1,550 港幣。單件超重（23 至 32 公斤）或超大（158 至 203 公分）各另收 250 紐幣或 1,430 港幣。",
+   "fee": "每件 NZD 300 / HKD 1720；預購 NZD 270 / HKD 1550",
+   "source": "https://www.cathaypacific.com/cx/en_HK/baggage/extra-baggage-charges/pay-cash-or-by-credit-card.html",
+   "quote": "Price per piece | NZD 300 / HKD 1720"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購額外行李",
+   "text": "起飛前至少 24 小時預購最多省 10%，每人最多 3 件。每件：香港往返台灣、中國、日韓、東南亞 90 美元；台灣往返日韓 108、歐洲或澳紐 153、北美 189 美元。須全程由國泰開票、銷售和營運，往返印度及 12 月往返馬尼拉不適用。",
+   "source": "https://www.cathaypacific.com/cx/en_HK/manage-booking/travel-extras/prepaid-extra-baggage.html",
+   "quote": "book extra checked baggage allowance up to 24 hours before departure and enjoy up to 10% off.",
+   "fee": "香港起訖每件 USD 90 / 117 / 135 / 180；台灣往返歐洲 USD 153、北美 USD 189"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超重費",
+   "text": "經濟與豪經單件超過 23 公斤、32 公斤以內要付超重費：香港往返台灣、日韓與東南亞 60 美元，台灣往返日韓 80 美元；港台往返南亞、中東 100，歐洲、澳紐 130，北美 150 美元。超過 32 公斤須分裝，或至少 3 個工作天前洽客服核准，費用為超件費的 4 倍。",
+   "kg": 32,
+   "fee": "每件 USD 60 / 80 / 100 / 130 / 150",
+   "source": "https://www.cathaypacific.com/cx/en_HK/baggage/extra-baggage-charges/pay-cash-or-by-credit-card.html",
+   "quote": "Any extra baggage over 23kg / 50lbs (up to max of 32kg / 70lbs) will be subject to an overweight charge"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超大費",
+   "text": "託運行李三邊合計上限為 158 公分。158 至 203 公分每件收 200 美元。超過 203 公分原則上不收，須至少 3 個工作天前洽客服核准，費用為超件費的 4 倍。香港與紐西蘭之間另有費率。",
+   "maxLinearCm": 203,
+   "fee": "每件 USD 200",
+   "source": "https://www.cathaypacific.com/cx/en_HK/baggage/extra-baggage-charges/pay-cash-or-by-credit-card.html",
+   "quote": "For each oversized piece, there will be a charge of USD200"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、滑雪、衝浪、釣具等器材可算 1 件免費託運行李，重量依一般上限，單件最長 203 公分，超過額度依超額行李收費。單車須至少在起飛前 72 小時聯絡客服，並裝在硬箱或單車箱，輪胎要洩氣。",
+   "source": "https://www.cathaypacific.com/cx/en_HK/baggage/sports-equipment.html",
+   "quote": "Please note that the maximum accepted length for any item of sports equipment is 203cm"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "長笛、小提琴等小型樂器連硬箱在 93×39×24 公分、7 公斤以內，可算手提行李。較大的樂器須託運，或至少 3 個工作天前洽客服加購座位，上限 136×48×44 公分、32 公斤。",
+   "source": "https://www.cathaypacific.com/cx/en_HK/baggage/musical-instruments.html",
+   "quote": "dimensions of carry-on musical instruments must not exceed 93 x 39 x 24cm"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人最多 2 個，只能手提。機上不得使用或充電，也不可放在座位上方行李櫃，要放在前方座位下。100 瓦時以下備用電池最多 20 個，100 至 160 瓦時最多 2 個，超過 160 瓦時禁止。備用電池不得託運。",
+   "source": "https://www.cathaypacific.com/cx/en_HK/baggage/controlled-and-banned-items/lithium-batteries.html",
+   "quote": "Each passenger may carry a maximum of two lithium battery power banks."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "內建鋰電池的智慧行李箱必須能拆下電池，電池帶上客艙後，箱子才能手提或託運。電池不可拆的不收，除非鋰離子電池不超過 2.7 瓦時或鋰金屬不超過 0.3 克。",
+   "source": "https://www.cathaypacific.com/cx/en_HK/baggage/controlled-and-banned-items/lithium-batteries.html",
+   "quote": "If the battery cannot be removed, the bag will not be permitted for carriage as checked or cabin baggage."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "國泰鑽石卡、金卡與寰宇一家綠寶石會員可多託運 1 件。藍寶石會員買輕便票或用兌換機票時可多 1 件 23 公斤。鑽石卡手提合計 15 公斤，金卡、銀卡在經濟與豪經艙為 10 公斤。限國泰銷售並營運的航班，香港與紐西蘭之間略有不同。",
+   "pieces": 1,
+   "source": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf",
+   "quote": "Cathay Diamond and Gold members: one additional free piece of check-in baggage with the same weight entitlement of your class of travel and fare product type."
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "學生票加額",
+   "text": "以 CXSTUDENT 優惠碼買學生票，可多託運 1 件：經濟標準票限往返美加加 23 公斤，經濟彈性票與豪經所有航點加 23 公斤，商務加 32 公斤（香港與紐西蘭之間為 23 公斤）。輕便票沒有加額。報到時須出示學生證明，限國泰營運航班。",
+   "pieces": 1,
+   "source": "https://flights.cathaypacific.com/en_HK/offers/student-fare.html",
+   "quote": "+ 1 extra piece, 23kg (to/from US/Canada only)"
+  },
+  {
+   "category": "worker",
+   "from": [
+    "HK",
+    "MO"
+   ],
+   "to": [
+    "PH",
+    "ID",
+    "KH"
+   ],
+   "title": "外傭優惠票",
+   "text": "受僱於香港或澳門的外籍家務工，用優惠碼 CXHPOFFER 買往返馬尼拉、雅加達、泗水、金邊的經濟艙票，含 2 件各 23 公斤託運行李。優惠到 2027 年 3 月 31 日止。",
+   "cabins": [
+    "economy"
+   ],
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://flights.cathaypacific.com/en_HK/offers/domestic-helper-flight-offer.html",
+   "quote": "Fares include two pieces of checked baggage weighing up to 23kg each."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與助行器",
+   "text": "身心障礙旅客的輪椅可免費運送。手杖、柺杖和可折疊助行器能安全收納時可帶進客艙，不可折疊的助行器須託運。鋰電池輪椅要準備電池的 UN 38.3 測試文件並事先洽客服。",
+   "source": "https://www.cathaypacific.com/cx/en_HK/prepare-trip/help-for-passengers/disability-and-mobility-assistance/mobility-assistance.html",
+   "quote": "For passengers with disabilities there is no charge for transporting wheelchairs."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動平衡車等代步工具",
+   "text": "以鋰電池驅動的小型代步工具，例如電動平衡車和電動獨輪車，一律不能手提或託運。身心障礙或行動不便旅客使用的電動輪椅不在此限。",
+   "source": "https://www.cathaypacific.com/cx/en_HK/baggage/controlled-and-banned-items/lithium-batteries.html",
+   "quote": "Small vehicles powered by lithium ion batteries are forbidden in passenger checked and cabin baggage."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物走貨運",
+   "text": "寵物由國泰貨運承運，自 2025 年 9 月 1 日起只接受認可的寵物運輸業者、貨運代理或持有 IATA 活體動物運輸證書者訂位，一般旅客要透過代理辦理。服務犬可隨旅客進客艙。",
+   "source": "https://www.cathaypacific.com/cx/en_HK/prepare-trip/help-for-passengers/travelling-with-animals/overview-cargo.html",
+   "quote": "direct booking of pet shipments with Cathay Cargo will only be accepted from any one of the following parties with effect from 01 September 2025"
+  }
+ ],
+ "gaps": [
+  "舊資料只列香港往返部分國家並排除紐西蘭；運送契約明定其餘所有航班同一套規定，已改為全航線，並補上香港與紐西蘭之間的例外。",
+  "香港與紐西蘭之間的行程，條款沒有清楚寫明個人物品的件數與重量，相關欄位留空。",
+  "官方頁面不一致：超額行李頁先寫超過 32 公斤或 203 公分一律不收，後段又寫經核准可付 4 倍超件費，已合併說明。",
+  "團體票在一般規定下為 1 件 23 公斤，非公開販售，只在引文中保留。",
+  "行李計算器的城市清單無法載入，沒有逐航線試算；查無 2027 年免費額度變更的公告。",
+  "香港與紐西蘭之間商務艙：運送契約寫 3 件各 23 公斤，學生票頁的比較表寫 2 件（香港與紐西蘭之間每件 23 公斤），採用較正式的運送契約。",
+  "國泰貨運運送寵物的費率官網沒有公開。"
+ ]
+}

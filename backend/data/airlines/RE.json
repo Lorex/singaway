@@ -1,0 +1,320 @@
+{
+ "iata": "RE",
+ "name": "Airhub Airlines",
+ "nameEn": "Airhub Airlines",
+ "country": "MT",
+ "website": "https://airhubairlines.com/",
+ "status": "charter",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://airhubairlines.com/for-passengers/baggage-information/general-baggage-information/",
+  "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+  "https://airhubairlines.com/for-passengers/general-information-2/special-assistance/",
+  "https://airhubairlines.com/",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=RE",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=Arann",
+  "https://en.wikipedia.org/wiki/Aer_Arann_Islands"
+ ],
+ "notes": "IATA 目前把 RE 登記給馬爾他的 Airhub Airlines，官網自稱非定期航空公司，做代飛、包機與貨運。代其他航空公司飛的航班請看售票公司的規則，包機請以旅行社或包機合約為準。原本要查的愛爾蘭 Aer Arann Islands 在 IATA 查無代碼（維基百科也沒有列），官網又有機器人驗證而無法讀取，所以這裡沒有收錄它的規則。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxLinearCm": 158,
+   "source": "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kgEach": 20,
+   "quote": "Checked-in baggage 20 kg*; maximum dimensions 158 cm (height + length + width). 1 item"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxLinearCm": 158,
+   "source": "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+   "from": [
+    "TFS",
+    "TFN",
+    "DXB",
+    "DWC",
+    "FUE",
+    "FNC"
+   ],
+   "to": [
+    "*"
+   ],
+   "kgEach": 15,
+   "quote": "15 kg for flights to Tenerife (TFS), Dubai (DWC), Fuerteventura (FUE) Madeira (FNC)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BGY",
+    "SZG",
+    "LYS",
+    "KLU",
+    "VRN"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "TFS",
+    "TFN",
+    "DXB",
+    "DWC",
+    "FUE",
+    "FNC"
+   ],
+   "pieces": 1,
+   "kgEach": 18,
+   "maxLinearCm": 158,
+   "notes": "18 公斤包含可以分開打包的滑雪鞋。",
+   "source": "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+   "quote": "18 kg for flights to Bergamo (BGY), Salzburg (SZG), Lion (LYS), Klagenfurt (KLU), Verona (VRN)."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "source": "https://airhubairlines.com/for-passengers/baggage-information/general-baggage-information/",
+   "quote": "one hand baggage item that does not exceed 5 kg … Cabin baggage dimensions cannot exceed 55 x 40 x 20 cm.",
+   "notes": "嬰兒沒有手提行李額度。個人物品是小背包、手提包或筆電包。"
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "title": "滑雪目的地託運上限 18 公斤",
+   "text": "往返貝加莫、薩爾斯堡、里昂、克拉根福和維洛納的航班，免費託運為 1 件 18 公斤，包含可分開打包的滑雪鞋。滑雪板組數量有限，須先向旅行社取得同意。",
+   "from": [
+    "BGY",
+    "SZG",
+    "LYS",
+    "KLU",
+    "VRN"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+   "quote": "18 kg for flights to Bergamo (BGY), Salzburg (SZG), Lion (LYS), Klagenfurt (KLU), Verona (VRN).",
+   "pieces": 1,
+   "kg": 18,
+   "except": [
+    "TFS",
+    "TFN",
+    "DXB",
+    "DWC",
+    "FUE",
+    "FNC"
+   ]
+  },
+  {
+   "category": "infant",
+   "title": "嬰兒額外額度與嬰兒車",
+   "text": "帶未滿 2 歲嬰兒的旅客可多託運 10 公斤，另可免費託運一台折疊嬰兒車或一張安全座椅，兩者擇一。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/baggage-information/general-baggage-information/",
+   "quote": "Passengers traveling with infants (up to 2 years old) may bring one additional check-in baggage up to 10 kg",
+   "kg": 10
+  },
+  {
+   "category": "child",
+   "title": "2 歲以上兒童的嬰兒車要收費",
+   "text": "2 歲以上兒童的嬰兒車或安全座椅要付費託運，每件 25 歐元，往返特內里費、杜拜、富埃特文圖拉和馬德拉為 35 歐元。嬰兒車不得超過 20 公斤。費用按單程計算。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+   "quote": "Buggy/pram or car safety seat for a child over two years old. * Wheeled sporting item* 25 EUR per item",
+   "fee": "€25；特內里費、杜拜、富埃特文圖拉、馬德拉 €35"
+  },
+  {
+   "category": "extra_piece",
+   "title": "超額行李按公斤收費",
+   "text": "超過免費託運重量時每公斤收 6 歐元，往返特內里費、杜拜、富埃特文圖拉和馬德拉每公斤收 22 歐元。多帶一件也是按公斤計費。同一訂位的旅客可以合併計算行李。費用按單程計算。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+   "quote": "6 EUR for every additional kilogram (additional baggage items are charged for every kilogram)",
+   "fee": "€6／公斤；特內里費、杜拜、富埃特文圖拉、馬德拉 €22／公斤"
+  },
+  {
+   "category": "overweight",
+   "title": "單件上限 32 公斤",
+   "text": "任何一件託運行李都不能超過 32 公斤。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/baggage-information/general-baggage-information/",
+   "quote": "Maximum weight of a single baggage item cannot exceed 32 kg.",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "title": "超大行李視為特殊行李",
+   "text": "長寬高合計超過 158 公分的行李算特殊行李，須事先告知尺寸並取得同意。每件線上購買 50 歐元、機場購買 60 歐元。往返特內里費、杜拜、富埃特文圖拉和馬德拉每件 87 歐元，只能在機場購買，到報到時才決定收不收。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/baggage-information/general-baggage-information/",
+   "quote": "Special baggage / sports equipment is charged for 50 EUR for every special baggage item buying at our online check-in platform and 60 EUR buying it at the airport.",
+   "maxLinearCm": 158,
+   "fee": "線上 €50、機場 €60；特內里費、杜拜、富埃特文圖拉、馬德拉 €87"
+  },
+  {
+   "category": "sports",
+   "title": "運動器材",
+   "text": "運動器材不含在免費託運內，多數須事先取得同意，費用與特殊行李相同。滑雪裝備上限 10 公斤，腳踏車、高爾夫球具、釣具和弓箭 20 公斤，衝浪、風浪板和潛水裝備 32 公斤，長度須未滿 270 公分。獨木舟、滑翔翼、標槍和撐竿不收。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/baggage-information/general-baggage-information/",
+   "quote": "Airhub Airlines does not accept this sports equipment on board: Kayak, canoe and oars/paddles Hang-gliders Spears Pole vault poles"
+  },
+  {
+   "category": "mobility",
+   "title": "輪椅",
+   "text": "輪椅免費運送，手動輪椅可以用到登機門。電動輪椅只收乾式或膠體電池款，以託運運送；乾式電池須拆線並絕緣，有總開關或可拆式控制器的款式例外。需要協助請在 48 小時前告知。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/baggage-information/general-baggage-information/",
+   "quote": "The wheelchair is carried in the aircraft cargo compartment at no extra charge."
+  },
+  {
+   "category": "pet",
+   "title": "客艙寵物",
+   "text": "狗或貓可帶進客艙，每隻 40 歐元，須先取得同意，每班最多 3 籠。運輸籠上限 50 × 40 × 20 公分，含寵物不超過 8 公斤。往返特內里費、杜拜、富埃特文圖拉和馬德拉的航班不收客艙寵物。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+   "quote": "PETC (pet in cabin) shall be a pet (only a dog or a cat) in the cabin in an approved transport container (maximum size 50x40x20 cm and maximum total weight of 8 kg).",
+   "fee": "€40"
+  },
+  {
+   "category": "battery",
+   "title": "電子產品電池不可託運",
+   "text": "電子設備用的電池、手機、電腦和其他個人電子裝置都不能放進託運行李，請隨身攜帶。官網沒有寫行動電源的瓦時與數量上限。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+   "quote": "You must not include in Your Checked baggage … computers, personal electronic devices, telephones, mobile telephones, batteries of electronic equipment"
+  },
+  {
+   "category": "instrument",
+   "title": "樂器不可放託運行李",
+   "text": "樂器不能放進託運行李。不適合放貨艙的精緻樂器，航空公司可以拒收，請先洽旅行社或航空公司。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+   "quote": "The object is not suitable for Carriage in the cargo compartment (for example, delicate musical instruments)"
+  },
+  {
+   "category": "restricted",
+   "title": "槍械與彈藥",
+   "text": "槍械和彈藥只能託運，購票前就要經旅行社取得 Airhub 同意。槍械須退膛、上保險並裝入專用箱，彈藥要分開放。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://airhubairlines.com/for-passengers/general-information-2/general-conditions-of-carriage/",
+   "quote": "Firearms and ammunition can be carried only as Checked baggage."
+  }
+ ],
+ "gaps": [
+  "Aer Arann Islands 沒有 IATA 代碼，官網遇到機器人驗證即停止，行李規則未取得。",
+  "富埃特文圖拉只有運送條款列為 15 公斤並適用較高費率，一般行李頁沒有列。採較正式且更新較晚（2025 年 4 月）的運送條款。",
+  "運送條款只列 TFS 與 DWC，行李頁寫特內里費與杜拜，因此 TFN 與 DXB 也比照 15 公斤。",
+  "同一航班兩端分別是 15 公斤與 18 公斤目的地時，官網沒有說明，本檔取較低的 15 公斤。",
+  "滑雪裝備上限矛盾：行李頁寫 10 公斤，運送條款寫未滿 15 公斤，採較低的 10 公斤。",
+  "官網沒有行動電源的瓦時與數量限制，也沒有樂器的收費規則。",
+  "維基百科把 Airhub 的 IATA 代碼寫成 AH，與 IATA 官方查詢的 RE 不同，採 IATA。"
+ ],
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ]
+}

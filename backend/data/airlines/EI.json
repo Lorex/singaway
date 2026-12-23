@@ -1,0 +1,567 @@
+{
+ "iata": "EI",
+ "name": "愛爾蘭航空",
+ "nameEn": "Aer Lingus",
+ "country": "IE",
+ "website": "https://www.aerlingus.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+  "https://www.aerlingus.com/prepare/bags/checked-baggage/",
+  "https://www.aerlingus.com/prepare/bags/carry-on-baggage/",
+  "https://www.aerlingus.com/localized/en/modals/dangerous-goods.html",
+  "https://www.aerlingus.com/media/pdfs/guide-to-dangerous-goods.pdf"
+ ],
+ "notes": "適用愛爾蘭航空自營與 Aer Lingus Regional 航班。官網分歐洲境內與往返北美兩套規則，愛爾蘭國內線併入歐洲規則。歐洲線只以經濟艙票種列示，AerSpace 也列在此。豪經與商務只有北美線規則，商務 3 件合計 69 公斤、豪經 2 件合計 46 公斤，單件都不得超過 32 公斤。內容取自官網行李資訊頁現行顯示的文字，已排除原始碼中停用的段落。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Plus",
+    "Advantage",
+    "AerSpace"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Smart",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Baggage fees apply for all economy SAVER fares."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Advantage"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "PLUS/ADVANTAGE fare customers enjoy the benefit of having one 20kg bag included in their fare."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "AerSpace",
+    "Aer Space"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.aerlingus.com/prepare/bags/checked-baggage/",
+   "quote": "Saver fares do not include a 20kg checked bag; Plus, Advantage and AerSpace do."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "pieces": 0,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Economy Saver Fares: All checked bags incur a fee."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart",
+    "Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Economy Smart / Flex Fares: Includes 1 free bag, weighing up to 23kg (50lb)."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "pieces": 2,
+   "totalKg": 46,
+   "maxLinearCm": 158,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Premium / Premium Economy Semi Flex / Premium Economy Flex Fares: Includes 2 free bags, weighing a combined total of 46kg (100lb)."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "pieces": 3,
+   "totalKg": 69,
+   "maxLinearCm": 158,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Business / Business Flex Fares: Includes 3 free bags, weighing a combined total of 69kg (150lb)."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "A 10kg bag can be brought on board the aircraft only if you have purchased a \"10kg Carry-on bag\" or have this included as part of your booking."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Advantage",
+    "AerSpace",
+    "Aer Space"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    24
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "This is included for: … Bookings made with Plus, Advantage or Aer Space fare types"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    24
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "All customers are allowed to travel with a 10kg carry-on bag and a small personal item (handbag or laptop bag)."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    24
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "All customers are allowed to travel with a 10kg carry-on bag and a small personal item (handbag or laptop bag)."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    24
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "All customers are allowed to travel with a 10kg carry-on bag and a small personal item (handbag or laptop bag)."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "歐洲線嬰兒用品",
+   "text": "每位嬰兒或孩童可免費託運 1 台折疊式嬰兒車，另可在安全座椅、增高座墊或旅行床中任選 1 件。",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "one collapsible buggy/stroller per infant or child free of charge, plus one of the following items: car seat, booster seat or travel cot"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "title": "北美線嬰兒託運額度",
+   "text": "未滿 2 歲的嬰兒含 10 公斤託運額度，另可免費託運 1 台折疊式嬰兒車，以及安全座椅、增高座墊或旅行床其中 1 件。",
+   "kg": 10,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "For infant bookings (children under 2 years), a 10kg/22lb checked baggage allowance is included in your booking."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "歐洲線 Saver 加購託運",
+   "text": "Saver 票不含託運行李，最晚可在起飛前 2 小時線上加購，也能到機場購買。價格依目的地遠近分近、中、遠三級，訂票時購買最便宜。另有 25 公斤與兩件合計 40 公斤的選項。",
+   "fee": "20 公斤：訂票時 28／45／60 EUR，機場 38／55／70 EUR（近／中／遠）",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "SAVER FARE 20kg: Near EUR 28, Mid EUR 45, Far EUR 60"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "title": "北美線加購託運",
+   "text": "北美線每人最多可線上預訂 3 件託運行李，最晚在起飛前 2 小時辦理。Saver 票的加購價低於其他票種的額外件數價。",
+   "fee": "20 公斤：Saver 44.99 EUR／54.99 USD，其他票種 59.99 EUR／74.99 USD；機場 23 公斤 75 EUR／100 USD",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "up to three bags can be booked online up to two hours before departure"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "歐洲線超重",
+   "text": "單件不得超過 32 公斤。超過額度的重量在機場按公斤、按單程收費。同一訂位一起報到的旅客可合併計算額度。",
+   "kg": 32,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "No one piece of baggage can exceed 32 kg in weight."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "title": "北美線超重",
+   "text": "24 至 32 公斤的行李按件、按單程收超重費，單件不得超過 32 公斤。",
+   "kg": 32,
+   "fee": "每件 75 EUR／65 GBP／100 USD／100 CAD",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Excess for all bags over 23kg-32kgs (50lbs-70lbs) 75 65 100 100"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "title": "北美線尺寸上限",
+   "text": "往返北美的託運行李，每件三邊合計不得超過 158 公分。",
+   "maxLinearCm": 158,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Bag dimensions (length + width + height) must not exceed 158cm (62\")."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "歐洲線運動器材",
+   "text": "高爾夫球具、釣具、衝浪板、滑雪用具按件收費，每人限 1 件、23 公斤以內，超重另加超額費。自行車須先向客服預訂，並裝箱或裝袋。",
+   "fee": "線上 40 EUR，機場 50 EUR；自行車 50 EUR（每件單程）",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Customers can travel with a maximum of 1 item per passenger excluding infants. The maximum weight allowable … is 23kgs."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "title": "北美線運動器材",
+   "text": "往返北美的運動器材算在一般託運額度內。受機型限制，往返多倫多的航班不能載運自行車。",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "It is not possible to carry bicycles to/from Toronto due to aircraft constraints."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器帶進客艙",
+   "text": "符合手提尺寸與重量的樂器可直接帶上機。較大的樂器要加購一個靠窗座位，含琴盒不得超過 75 公斤。Aer Lingus Regional 座位可放的上限為 41×58×94 公分。",
+   "kg": 75,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "The weight of the instrument including its carry case, must not exceed 75kgs/165lbs."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "大型樂器託運",
+   "text": "低音提琴、豎琴、鼓等大型樂器在歐洲線須付費託運。北美線可算在一般託運額度內，超出件數時按加購件收費。",
+   "fee": "歐洲線：線上 40 EUR，機場 50 EUR",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "these items may be carried in the hold of the aircraft for a special fee of EUR 40.00 online and EUR 50.00 at the airport"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用電池只能手提。每人最多 2 個行動電源，每個不得超過 100 Wh，機上不得使用或充電，須隨身或放在座位旁，不能放上方置物櫃。",
+   "source": "https://www.aerlingus.com/localized/en/modals/dangerous-goods.html",
+   "quote": "Power banks: are limited to a maximum of two per person. must not be used or charged during the flight. must not exceed 100 Wh. must not be stowed in overhead compartments"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱與電動車",
+   "text": "智慧行李箱的電池須能拆下且不超過 100 Wh，拆下後隨身帶進客艙。電動自行車要拆除電池才收。平衡車一律禁止攜帶。",
+   "source": "https://www.aerlingus.com/localized/en/modals/dangerous-goods.html",
+   "quote": "Smart Luggage will not be accepted on flights if: If the lithium battery/power bank cannot be readily removed by the passenger"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "醫療器材與代步車",
+   "text": "歐洲線必要的醫療器材不受 32 公斤上限限制，也不收超額費。電動滑板車原則上不收，只有身心障礙旅客使用的行動輔具例外，須事先申請。",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Necessary medical equipment will be excluded from the excess baggage rules"
+  },
+  {
+   "category": "member",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "AerClub 會員含登機箱",
+   "text": "歐洲線的 AerClub Silver、Platinum 與 Concierge 會員，可免費把 10 公斤登機箱帶上機。只限會員本人，不含同行旅客。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Silver, Platinum and Concierge AerClub members. This applies to the member only and not travelling companions."
+  },
+  {
+   "category": "other",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "歐洲線 Saver 的 10 公斤行李",
+   "text": "Saver 票未含登機箱，10 公斤行李帶到登機門才處理要付費放貨艙。行李資訊頁寫可在報到櫃檯免費託運，但官網另一頁寫沒有這個選項，出發前請先確認。帶嬰兒的大人、轉乘該公司跨大西洋航班，或向英國航空購買經濟艙票的旅客，已含登機箱。",
+   "kg": 10,
+   "fee": "登機門處理 35 EUR",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "will be charged a €35 fee to have their bag placed in the aircraft hold"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@US_CANADA"
+   ],
+   "title": "北美與歐洲聯程",
+   "text": "同一訂位往返北美與英國或歐洲大陸時，全程適用跨大西洋託運額度。若在愛爾蘭停留超過 12 小時，各航段分別適用短程或長程規則。",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "unless there is a stopover of more than 12 hours in Ireland"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物載運",
+   "text": "寵物只能放貨艙，且須透過寵物代理業者預訂，現場報到不受理。Aer Lingus Regional 航班與 A321neo LR 機型不載運寵物。",
+   "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+   "quote": "Pets must be booked to travel with a pet agent, and they will be carried in the aircraft hold."
+  }
+ ],
+ "gaps": [
+  "aerlingus.com 主站的行李頁回傳機器人驗證頁，未繞過。本檔主要依可正常開啟的官網行李資訊頁（伺服器標示 2026-12-22 更新），AerSpace 託運額度取自搜尋引擎對官網託運頁的摘要。",
+  "歐洲線 Saver 的 10 公斤行李：行李資訊頁寫可在櫃檯免費託運，搜尋摘要中的官網另一頁寫沒有這個選項，後者無法開頁核對。本檔保守列為沒有免費託運，並在特殊規則說明。",
+  "歐洲線超重的每公斤金額在現行頁面沒有顯示，只在停用的段落出現 10 EUR，故未填。",
+  "Aer Lingus Regional 的 7 公斤手提規則在原始碼中已停用，未採用。",
+  "歐洲線的三邊合計尺寸上限在官網只出現在北美段落，歐洲線未填。",
+  "官網只寫往返北美，未說明墨西哥坎昆、加勒比海或北非航線適用哪一套，未列入。",
+  "歐洲線查不到商務艙規則。AerSpace 在訂票平台可能顯示為其他艙等，本檔依票種列在經濟艙。",
+  "超過 100 至 160 Wh 的備用電池，危險品頁寫須提前 48 小時通知且每人最多 2 個，但行動電源一律限 100 Wh 以內。",
+  "北美線超重費的英鎊金額，行李資訊頁為 65 GBP，搜尋摘要中的另一頁為 68 GBP，採前者。",
+  "舊資料只有歐洲線經濟艙，本檔補上北美線、豪經、商務、國內線與手提規則。"
+ ]
+}

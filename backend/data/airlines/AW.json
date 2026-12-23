@@ -1,0 +1,319 @@
+{
+ "iata": "AW",
+ "name": "非洲世界航空",
+ "nameEn": "Africa World Airlines",
+ "country": "GH",
+ "website": "https://www.flyafricaworld.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flyafricaworld.com/",
+  "https://www.flyafricaworld.com/policies/carriage",
+  "https://www.flyafricaworld.com/product-classes",
+  "https://www.flyafricaworld.com/policies/fare-policy",
+  "https://www.flyafricaworld.com/policies/customer-commitment"
+ ],
+ "notes": "單一經濟艙（ERJ-145）。票種有 Promo、Regular、Flexi、Super Flexi、Premium，差別在改票與退票，運送條款說明行李額度不因票種而異，只依航線區分。首頁 FAQ 列出迦納國內線、瓦加杜古 23 公斤，拉哥斯、阿布賈、阿比讓 30 公斤；其他國際航線以運送條款的 23 公斤為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GH"
+   ],
+   "to": [
+    "GH"
+   ],
+   "scope": "domestic",
+   "totalKg": 23,
+   "source": "https://www.flyafricaworld.com/",
+   "quote": "up to 23kg of checked baggage for domestic flights and on the regional flights; 23Kg for Ouagadougou (OUA), and 30kg for Lagos (LOS), Abidjan (ABJ) and Abuja (ABV) routes respectively"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GH"
+   ],
+   "to": [
+    "OUA"
+   ],
+   "scope": "international",
+   "totalKg": 23,
+   "source": "https://www.flyafricaworld.com/",
+   "quote": "up to 23kg of checked baggage for domestic flights and on the regional flights; 23Kg for Ouagadougou (OUA), and 30kg for Lagos (LOS), Abidjan (ABJ) and Abuja (ABV) routes respectively"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GH",
+    "LOS",
+    "ABV",
+    "ABJ"
+   ],
+   "to": [
+    "LOS",
+    "ABV",
+    "ABJ"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://www.flyafricaworld.com/",
+   "quote": "up to 23kg of checked baggage for domestic flights and on the regional flights; 23Kg for Ouagadougou (OUA), and 30kg for Lagos (LOS), Abidjan (ABJ) and Abuja (ABV) routes respectively"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 23,
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "All baggage weight exceeding the free allocation of 23 kg for both domestic and regional flights shall be charged at a rate determined by Africa World Airlines."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.flyafricaworld.com/",
+   "quote": "1 piece of hand luggage weighing not more than 5kg plus a handbag or laptop bag"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "GH"
+   ],
+   "to": [
+    "GH"
+   ],
+   "title": "國內線超重費",
+   "text": "迦納國內線超過免費額度的行李，每公斤 12 迦納塞地。",
+   "source": "https://www.flyafricaworld.com/",
+   "quote": "Extra luggage is available for GHC12 per kg on all domestic flights",
+   "scope": "domestic",
+   "fee": "每公斤 GHS 12"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "ACC"
+   ],
+   "to": [
+    "LOS"
+   ],
+   "title": "拉哥斯線超重費",
+   "text": "阿克拉往返拉哥斯，超過免費額度的行李每公斤 4 美元。",
+   "source": "https://www.flyafricaworld.com/",
+   "quote": "US$4 per kilo on Accra-Lagos routes",
+   "fee": "每公斤 USD 4"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "ACC"
+   ],
+   "to": [
+    "ABV"
+   ],
+   "title": "阿布賈線超重費",
+   "text": "阿克拉往返阿布賈，超過免費額度的行李每公斤 5 美元。",
+   "source": "https://www.flyafricaworld.com/",
+   "quote": "US$5 on Accra-Abuja routes",
+   "fee": "每公斤 USD 5"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "ACC"
+   ],
+   "to": [
+    "OUA",
+    "ABJ"
+   ],
+   "title": "瓦加杜古與阿比讓線超重費",
+   "text": "阿克拉往返瓦加杜古或阿比讓，超過免費額度的行李每公斤 3 美元。",
+   "source": "https://www.flyafricaworld.com/",
+   "quote": "US$3 per kg on Accra-Ouagadougou and Accra-Abidjan routes",
+   "fee": "每公斤 USD 3"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "任何單件行李超過 32 公斤都不收。",
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "Africa World Airlines cannot accept any individual item exceeding 32 kilos",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "單件行李高 81 公分、寬 119 公分、深 119 公分以內才可以託運，超過不收。",
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "or with combined dimensions of more than 81 cm (height), 119 cm (width), and 119 cm (depth)"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李",
+   "text": "嬰兒最多可以帶 10 公斤行李上機。",
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "Infants are allowed a maximum of 10 kg onboard the aircraft.",
+   "kg": 10
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童行李",
+   "text": "兒童的行李額度與成人相同。",
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "Children have the same Baggage allowance as adults."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "多帶的手提行李",
+   "text": "報到時只會為 1 件符合規定的手提行李掛牌，其餘都要託運。在登機門才被發現多帶手提行李，會被收費。",
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "Additional hand baggage found at the departure gate will be charged."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "運動或軍事用槍枝彈藥須在起飛前 2 至 24 小時內向保安部門申請，獲准後只能託運。旅客須滿 18 歲並備有持有證明，步槍要放在可上鎖的硬殼箱，彈藥最多 5 公斤且須分開包裝。",
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "Applications for the carriage of firearms and ammunition must be submitted at most 24 hours and at least 2 hours prior to the scheduled flight time."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貴重物品不可託運",
+   "text": "現金、珠寶、電腦、個人電子用品、有價證券、商務文件、護照與證件不能放在託運行李，遺失或損壞航空公司不負責。",
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "You must NOT include in Hold Baggage money, jewelry, precious metals, computers, personal electronic devices"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "輪椅協助須在訂位時提出，個人使用的輪椅與其他輔具免費運送。電動輪椅（乾式或濕式電池）因機型限制不收。",
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "Transport of wheelchairs and other assistance devices for personal use at no charge. … we are not permitted to carry MOTORIZED WHEELCHAIRS with dry or wet-cell batteries."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "醫療氧氣、擔架與維生設備",
+   "text": "機艙、貨運與託運行李都不接受醫療用氧氣瓶及其他壓縮氣體，也無法承運需要擔架、保溫箱、呼吸器或其他須使用機上電源設備的旅客。",
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "AWA is not equipped to transport customers who require stretchers, incubators, respirators, or other devices that may rely on aircraft power supply."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "球棒、球桿等運動用品",
+   "text": "球棒、球桿等部分運動用品不能帶上機，可以改放託運行李。官網沒有公布運動器材的額外額度或費用。",
+   "source": "https://www.flyafricaworld.com/policies/carriage",
+   "quote": "some sporting goods such as bats and clubs are prohibited onboard the aircraft. You may be able to bring some of these items as Checked Baggage."
+  }
+ ],
+ "gaps": [
+  "區域線額度矛盾：運送條款（2026-01-01 更新）與票價條款都寫 23 公斤，首頁 FAQ 則寫拉哥斯、阿布賈、阿比讓 30 公斤，採用較具體的 FAQ。",
+  "手提尺寸在同一份運送條款內有兩種：8.2.1 寫 56×45×25 公分，8.2.2 寫 18×50×33 公分。採用前者，但較大的箱子可能被要求託運。",
+  "託運件數上限未公布。拉哥斯、阿布賈、阿比讓之間經阿克拉轉機，因兩段都是 30 公斤航線而寫 30 公斤，官網沒有明文；瓦加杜古與這三地之間則以 23 公斤計。",
+  "行動電源、樂器、寵物、嬰兒車、會員行李加額，以及運動器材的額度與費用，官網都沒有說明。"
+ ]
+}

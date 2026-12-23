@@ -1,0 +1,123 @@
+{
+ "iata": "EP",
+ "name": "伊朗阿塞曼航空",
+ "nameEn": "Iran Aseman Airlines",
+ "country": "IR",
+ "website": "https://www.iaa.ir",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.eghamat24.com/blog/79051/airline-baggage-allowance-and-excess-baggage-fees",
+  "https://www.alibaba.ir/mag/travel-facts/transportation/luggage-restrictions/",
+  "https://www.snapptrip.com/blog/%d9%87%d8%b2%db%8c%d9%86%d9%87-%d8%a7%d8%b6%d8%a7%d9%81%d9%87-%d8%a8%d8%a7%d8%b1/",
+  "https://www.kojaro.com/transport/193898-amount-baggage-allowed-airlines/",
+  "https://en.wikipedia.org/wiki/Iran_Aseman_Airlines"
+ ],
+ "notes": "官網 www.iaa.ir 多次連線都逾時，全部額度都是第三方資料，來自伊朗訂票平台 Eghamat24、Alibaba 與旅遊媒體 Kojaro，沒有官方頁面可核對。維基百科指出該公司 2026 年一度停飛，5 月 12 日以三架飛機復飛，航班可能很少。出發前請以機票所列額度為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "IR"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://www.eghamat24.com/blog/79051/airline-baggage-allowance-and-excess-baggage-fees",
+   "quote": "آسمان | ۲۰ | ۳۰ | ۳۰ | – | –"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "IR"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://www.eghamat24.com/blog/79051/airline-baggage-allowance-and-excess-baggage-fees",
+   "quote": "آسمان | ۲۰ | ۳۰ | ۳۰ | – | –"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://www.eghamat24.com/blog/79051/airline-baggage-allowance-and-excess-baggage-fees",
+   "quote": "آسمان | ۲۰ | ۳۰ | ۳۰ | – | –"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 5,
+   "source": "https://www.eghamat24.com/blog/79051/airline-baggage-allowance-and-excess-baggage-fees",
+   "quote": "آسمان: اکونومی: ۵ کیلوگرم"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "嬰兒不論艙等，託運額度都是 10 公斤。這是第三方訂票平台對伊朗航空公司的整理，並非阿塞曼航空的官方說明。",
+   "kg": 10,
+   "source": "https://www.alibaba.ir/mag/travel-facts/transportation/luggage-restrictions/",
+   "quote": "میزان بار مجاز برای نوزادان (صرف‌نظر از کلاس سفر)، ۱۰ کیلوگرم است."
+  }
+ ],
+ "gaps": [
+  "官網無法連線，沒有任何官方行李頁面可核對。",
+  "國內線經濟艙：Eghamat24、Alibaba 與 Snapptrip 都寫 20 公斤，Kojaro 寫依票價代碼為 20 至 25 公斤。這裡採較低的 20 公斤。",
+  "國際線經濟艙有矛盾：Eghamat24、Alibaba 與 Kojaro 寫 30 公斤，Snapptrip 寫 25 公斤。這裡採多數來源的 30 公斤。",
+  "國際線商務艙：Kojaro 寫所有艙等都是 30 公斤，Snapptrip 寫 40 公斤，其他平台標示未公布，因此未收錄。",
+  "商務艙手提額度只有伊朗各航空公司的通則（7 公斤），沒有阿塞曼航空專屬資料，未收錄。",
+  "手提尺寸、超重與超大規定、超件費、運動器材、樂器、行動電源與寵物規定都查不到。"
+ ]
+}

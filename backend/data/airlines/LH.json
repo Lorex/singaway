@@ -1,0 +1,1169 @@
+{
+ "iata": "LH",
+ "name": "漢莎航空",
+ "nameEn": "Lufthansa",
+ "country": "DE",
+ "website": "https://www.lufthansa.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+  "https://newsroom.lufthansagroup.com/en/lufthansa-group-expands-fare-portfolio-more-options-on-short--and-medium-haul-routes/",
+  "https://www.lufthansa.com/us/en/carry-on-baggage",
+  "https://www.lufthansa.com/ba/en/prepare-for-your-trip/travel-classes/economy-basic",
+  "https://www.lufthansa.com/us/en/europa-tarife-economy-class",
+  "https://business.lufthansagroup.com/xx/en/program/experts/news/power-banks-on-board--updated-regulations-from-january-2026",
+  "https://business.lufthansagroup.com/th/en/news/new-light-fare-in-business-class-and-premium-economy-class",
+  "https://www.lufthansa.com/us/en/freigepaeck-regeln"
+ ],
+ "notes": "以漢莎官方國際運價規則第 113 版（2026/9/24 生效）第 99 條為準。歐洲區內含德國國內線，以及喬治亞、摩洛哥、突尼西亞、土耳其，限單獨購票；歐洲段若是洲際聯程的一部分，適用洲際額度。Economy Basic 自 2026/5/19 起在部分歐洲航線販售。長程經濟、豪經、商務艙都有 Light、Comfort、Comfort Plus、Green、Flex，實際販售依航線而異，額度以機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light",
+    "Comfort",
+    "Comfort Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Comfort",
+    "Comfort Plus",
+    "Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Comfort",
+    "Comfort Plus",
+    "Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Comfort",
+    "Comfort Plus",
+    "Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Comfort",
+    "Comfort Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Flex",
+    "Economy Flex",
+    "Green",
+    "Economy Green"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Intercontinental: Max number of free pieces 3 / 2 / 2 / 1; Max weight 32 kg / 32 kg / 23 kg / 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Within Europe: Business Flex 2, Business Comfort 1, Economy Flex/Comfort 1, Economy Light/Basic 0"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Within Europe: Business Flex 2, Business Comfort 1, Economy Flex/Comfort 1, Economy Light/Basic 0"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "notes": "運價規則載明 Economy Light 不含託運；此航線不一定販售 Light。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "to/from Japan (pt 3,4) 2 23 kg 158 CM; In Economy Comfort fare, only 1x23kg is included."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Flex",
+    "Economy Flex",
+    "Green",
+    "Economy Green"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "to/from Japan (pt 3,4) 2 23 kg 158 CM; In Economy Comfort fare, only 1x23kg is included."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "AO",
+    "BJ",
+    "BF",
+    "BI",
+    "CM",
+    "CV",
+    "CF",
+    "TD",
+    "CG",
+    "CD",
+    "CI",
+    "DJ",
+    "ER",
+    "ET",
+    "GQ",
+    "GA",
+    "GM",
+    "GH",
+    "GN",
+    "GW",
+    "KE",
+    "LR",
+    "ML",
+    "MR",
+    "NE",
+    "NG",
+    "RW",
+    "ST",
+    "SN",
+    "SL",
+    "SO",
+    "SS",
+    "SD",
+    "TG",
+    "TZ",
+    "UG"
+   ],
+   "pieces": 0,
+   "notes": "運價規則載明 Economy Light 不含託運；此航線不一定販售 Light。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Flex",
+    "Economy Flex",
+    "Green",
+    "Economy Green"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "AO",
+    "BJ",
+    "BF",
+    "BI",
+    "CM",
+    "CV",
+    "CF",
+    "TD",
+    "CG",
+    "CD",
+    "CI",
+    "DJ",
+    "ER",
+    "ET",
+    "GQ",
+    "GA",
+    "GM",
+    "GH",
+    "GN",
+    "GW",
+    "KE",
+    "LR",
+    "ML",
+    "MR",
+    "NE",
+    "NG",
+    "RW",
+    "ST",
+    "SN",
+    "SL",
+    "SO",
+    "SS",
+    "SD",
+    "TG",
+    "TZ",
+    "UG"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "to/from East-, West-/Central Africa (except Mauritius) from to U.S.A, Canada and Mexico 2 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "AF",
+    "BH",
+    "IR",
+    "KW",
+    "OM",
+    "PK",
+    "QA",
+    "SA",
+    "SY",
+    "TR",
+    "AE",
+    "YE"
+   ],
+   "pieces": 0,
+   "notes": "運價規則載明 Economy Light 不含託運；此航線不一定販售 Light。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Flex",
+    "Economy Flex",
+    "Green",
+    "Economy Green"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "AF",
+    "BH",
+    "IR",
+    "KW",
+    "OM",
+    "PK",
+    "QA",
+    "SA",
+    "SY",
+    "TR",
+    "AE",
+    "YE"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Between the U.S.A., Canada, Mexico and Afghanistan, Bahrain, Iran, Kuwait, Oman, Pakistan, Qatar ... 2 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "CA"
+   ],
+   "pieces": 0,
+   "notes": "運價規則載明 Economy Light 不含託運；此航線不一定販售 Light。",
+   "oneWay": true,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "CA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "oneWay": true,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "From India to Canada in Economy Comfort Plus, Green and Flex tariff 2 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Flex",
+    "Economy Flex",
+    "Green",
+    "Economy Green"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "CA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "oneWay": true,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "From India to Canada in Economy Comfort Plus, Green and Flex tariff 2 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 0,
+   "notes": "運價規則載明 Economy Light 不含託運；此航線不一定販售 Light。",
+   "oneWay": true,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Green",
+    "Economy Green"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "oneWay": true,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "From Canada to India in Economy Comfort Plus and Flex fare 2 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "oneWay": true,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "From Canada to India in Economy Comfort Plus and Flex fare 2 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Comfort",
+    "Premium Economy Comfort",
+    "Comfort Plus",
+    "Premium Economy Comfort Plus",
+    "Flex",
+    "Premium Economy Flex",
+    "Green",
+    "Premium Economy Green"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Intercontinental: Max number of free pieces 3 / 2 / 2 / 1; Max weight 32 kg / 32 kg / 23 kg / 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Business Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Comfort",
+    "Business Comfort",
+    "Comfort Plus",
+    "Business Comfort Plus",
+    "Flex",
+    "Business Flex",
+    "Green",
+    "Business Green"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Intercontinental: Max number of free pieces 3 / 2 / 2 / 1; Max weight 32 kg / 32 kg / 23 kg / 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Comfort",
+    "Business Comfort",
+    "Comfort Green",
+    "Business Comfort Green"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Within Europe: Business Flex 2, Business Comfort 1, Economy Flex/Comfort 1, Economy Light/Basic 0"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex",
+    "Business Flex",
+    "Flex Green",
+    "Business Flex Green"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Within Europe: Business Flex 2, Business Comfort 1, Economy Flex/Comfort 1, Economy Light/Basic 0"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Intercontinental: Max number of free pieces 3 / 2 / 2 / 1; Max weight 32 kg / 32 kg / 23 kg / 23 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Max number of carry-on pieces 2/2/1/1; Max weight of each carry-on piece 8 kg; 55 X 40 X 23 CM"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "When travelling on an Economy Basic fare within Europe, the fare includes one personal item (40x30x15CM) only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light",
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Max number of carry-on pieces 2/2/1/1; Max weight of each carry-on piece 8 kg; 55 X 40 X 23 CM"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Max number of carry-on pieces 2/2/1/1; Max weight of each carry-on piece 8 kg; 55 X 40 X 23 CM"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Max number of carry-on pieces 2/2/1/1; Max weight of each carry-on piece 8 kg; 55 X 40 X 23 CM"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第二件手提須在安檢前託運。",
+   "source": "https://www.lufthansa.com/us/en/carry-on-baggage",
+   "quote": "passengers departing from the USA may take only one carry-on baggage and one personal item through security – regardless of travel class"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Max number of carry-on pieces 2/2/1/1; Max weight of each carry-on piece 8 kg; 55 X 40 X 23 CM"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第二件手提須在安檢前託運。",
+   "source": "https://www.lufthansa.com/us/en/carry-on-baggage",
+   "quote": "passengers departing from the USA may take only one carry-on baggage and one personal item through security – regardless of travel class"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒可託運 1 件 23 公斤，另可免費帶 1 台折疊嬰兒車、提籃或安全座椅。歐洲區內 Economy Light 與 Basic 沒有這件 23 公斤額度。有座位的嬰兒與兒童額度和成人相同。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "pieces": 1,
+   "kg": 23,
+   "quote": "The free checked baggage allowance for an INF is one piece with a max weight of 23 kg"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限",
+   "text": "經濟艙與豪華經濟艙每件 23 公斤，商務艙與頭等艙 32 公斤。超過規定重量要付超重費，單件超過 32 公斤須改走貨運。每人每航班的行李總重上限為 100 公斤。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "kg": 32,
+   "fee": "歐洲至長程洲際機場付費 150 歐元，歐洲區內 50 歐元（每件）",
+   "quote": "Baggage weight exceeding 32 kg per piece ... must be checked as air cargo"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分算超大，要付費。單件超過 110×120×75 公分須事先申請。同時超重又超大，費用較高。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "maxLinearCm": 158,
+   "fee": "歐洲至長程洲際 150 歐元，又重又大 300 歐元；歐洲區內 50／100 歐元",
+   "quote": "when size per piece exceeds 110 X 120 X 75 CM possible upon request only"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購與超件費",
+   "text": "經濟艙可加購額外行李，線上先買比機場便宜。日本航線另有費率。歐洲與北美之間，第二件較優惠，線上 110 歐元、機場 120 歐元。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "fee": "歐洲至長程洲際線上 200–220 歐元、機場 260 歐元；歐洲區內 65–80／90 歐元",
+   "quote": "For long intercontinental flights ... Extra piece: EUR 200-220 (online), 260 (airport)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Economy Light 第一件",
+   "text": "Economy Light 不含託運，第一件 23 公斤可另購，越早買越便宜。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "fee": "歐洲區內線上 35–50 歐元、機場 65 歐元；歐洲至美加 80 歐元",
+   "quote": "Between Europe and CA/US: First piece eco light EUR 80"
+  },
+  {
+   "category": "route",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "日本航線超件費",
+   "text": "往返日本的超件、超重與超大費另訂。超重每件 100 歐元，超大 200 歐元。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "scope": "international",
+   "fee": "多一件 150 歐元或 200 美元",
+   "quote": "For travel to/from Japan ... Extra piece: CHF 180, EUR 150, USD 200"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材在件數與重量內可算進免費額度。超出時按件收運動器材費，多數須先預訂。單件上限 32 公斤，電動自行車不收。長板（2 至 3.15 公尺）與協力車費用較高。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "fee": "一般類：歐洲區內 80 歐元、歐洲至長程洲際 250 歐元",
+   "quote": "sporting equipment is included in the free baggage allowance (FBA) if the respective limitations ... are not exceeded"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪裝備另加 1 件",
+   "text": "除往返或經由美國、墨西哥、中美洲的行程外，各艙可在免費額度外再免費託運 1 套滑雪或雪板裝備，重量依艙等。Economy Light 與 Basic 不適用。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Any other origin & destination: Plus 1 ski or snow board equipment ... Not applicable to economy light and basic tariff"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器可當手提。不適合託運的樂器須事先取得同意才能帶進客艙，也可加買座位，每個座位上限 75 公斤。超過 32 公斤的大型樂器須先確認，上限長 200 公分、寬 75 公分、52 公斤，另外收費。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Dimensions (CM) Length max 200, Width max 75; Max weight (kg) 52"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，只能放手提，不可託運。須放在身上、椅背袋或前方座位下的包內，不可放頭頂置物櫃，機上禁止使用與充電。100 至 160 Wh 須事先取得同意。",
+   "source": "https://business.lufthansagroup.com/xx/en/program/experts/news/power-banks-on-board--updated-regulations-from-january-2026",
+   "quote": "Starting 15 January 2026, power banks may neither be used nor charged on board Lufthansa Group airlines flights."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "HON Circle、Senator 與星空聯盟金卡會員各艙多 1 件，Frequent Traveller 只在經濟艙多 1 件。Economy Light 與 Basic 不適用，但上述高階會員搭洲際 Light 可在機場免費託運 1 件。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "pieces": 1,
+   "quote": "HON/SEN/Star GOLD travelling on a light tariff ticket on intercontinental routes can check in one bag free of charge only at the airport"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具與行動不便旅客",
+   "text": "需要輔具的旅客可免費攜帶 2 台輪椅或其他行動輔具，拐杖、支架與小型洗腎設備也免費，輪椅與洗腎設備須事先申請。額度只有 1 件的行動不便旅客，可在原總重內分成 2 件。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Incapacitated passengers may carry two wheelchairs or other mobility devices they are dependent on free of charge"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙限小型貓狗，連籠 8 公斤以內，籠子上限 55×40×23 公分，每人 1 籠。大型貓狗可託運。寵物都不算在免費額度內，另外收費。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "fee": "客艙預付：歐洲區內 80 歐元、歐洲至長程洲際 125 歐元",
+   "quote": "PETC ... 55 X 40 X 23, 8 (18 lbs)"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "地區航班手提",
+   "text": "由漢莎地區夥伴航空執飛的航班，商務艙手提可能只限 1 件。往返美國、義大利、印度也可能因當地規定減少件數。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "cabins": [
+    "business",
+    "first"
+   ],
+   "quote": "May consist of one carry-on piece ... (applies to this carriers regional partners flights)"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "美加行程的行李規則",
+   "text": "起點或終點在美國的行程，全程（含回程）由第一段的行銷承運人決定適用哪家的行李規定與費用。加拿大行程也由第一段航空公司決定採用哪家規則。漢莎不是第一段時，額度可能不同。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "it is only the first marketing carrier on the first flight segment of an itinerary that has the right to establish the baggage rules"
+  }
+ ],
+ "gaps": [
+  "漢莎官網網頁與商務夥伴網站對自動讀取回應 403，未繞過。託運、手提與費用已逐條核對官方運價規則 PDF；美國出發手提限制與行動電源規定來自先前搜尋引擎對官網頁面的摘要，複核時無法重開原頁。",
+  "運價規則第 113 版於 2026/9/24 生效，未找到更新版本，12 月是否再調整未能確認。",
+  "Economy Light 是否在日本、非洲與中東等例外航線販售未確認，已依「Light 不含託運」列為 0 件。集團公告指 Business Light 與 Premium Economy Light 不適用日本、中國、新加坡、馬來西亞、澳洲，複核時無法重開該公告，未另寫例外。",
+  "日本航線：運價規則第 5 節表格寫往返日本 2 件（Comfort 1 件），附註 6 只提美加與日本之間。採第 5 節表格，套用所有日本航線。",
+  "運價規則的歐洲國家名單沒有科索沃，這裡暫時併入歐洲區。",
+  "額外滑雪裝備的例外地區，表格寫「北美，加拿大除外」，因此加拿大可用。"
+ ]
+}

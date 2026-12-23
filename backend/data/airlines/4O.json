@@ -1,0 +1,350 @@
+{
+  "iata": "4O",
+  "name": "蒙特內哥羅航空",
+  "nameEn": "Air Montenegro",
+  "country": "ME",
+  "website": "https://airmontenegro.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://airmontenegro.com/en/baggage/",
+    "https://airmontenegro.com/en/general-conditions-of-carriage/",
+    "https://airmontenegro.com/en/youth-discounts/",
+    "https://airmontenegro.com/en/footer/information/agreement-on-carriage",
+    "https://airmontenegro.com/en/special-requirements/",
+    "https://cdn.airmontenegro.com/public/dangerous_goods_and_restricted_items.pdf",
+    "https://www.thetraveler.org/air-montenegro-baggage-rules-explained-2026-guide/"
+  ],
+  "notes": "免費託運只依艙等與票種而定，不分航線；航線分組只影響加購與超重費。官網頁面有驗證機制，無法直接開啟，額度依搜尋引擎擷取的官網內容整理，並以第三方資料（thetraveler.org，2026 年 12 月）交叉核對。危險物品規定直接讀自官方 PDF（2026 年 6 月版）。共掛班號由他社執飛時，適用執飛航空的規定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Standard",
+        "Comfort"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Economy Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "Economy Class: Basic X, Standard 1, Comfort 1"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "Max weight 23 kg per piece"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort",
+        "Economy Comfort"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "Max weight 23 kg per piece"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "Business Class: Basic 2, Premium 2; Max weight 32 kg per piece"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "maximum weight of 8kg and total dimensions not exceeding 115cm (e.g., 55x40x20 cm)",
+      "notes": "每人限 1 件手提行李，官網未提供另外 1 件個人物品的額度。外套、雨傘、相機和閱讀物可另外攜帶。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "maximum weight of 8kg and total dimensions not exceeding 115cm (e.g., 55x40x20 cm)",
+      "notes": "每人限 1 件手提行李，官網未提供另外 1 件個人物品的額度。外套、雨傘、相機和閱讀物可另外攜帶。"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運與嬰兒車",
+      "text": "嬰兒可託運 1 件，上限 10 公斤、三邊合計 158 公分，另可帶 1 台可折疊嬰兒車或 1 個提籃。5 歲以下兒童也可帶 1 台可完全折疊的嬰兒車。票價不含託運時，行李須另外付費。",
+      "pieces": 1,
+      "kg": 10,
+      "maxLinearCm": 158,
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "INFANTS - INF 1 piece Max weight 10 kg per piece + 1 collapsible stroller or 1 carrycot"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "件數未超過但單件超過票種限重時，要在出發機場付超重費，依航線分為三組。單件超過 32 公斤不接受託運。",
+      "kg": 32,
+      "fee": "單程每件 30／40／50 歐元（第一／二／三組）；同時超重又超大為 45／60／75 歐元",
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "Baggage weighing more than 32 kg will not be accepted as travel baggage."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大費與尺寸上限",
+      "text": "託運行李三邊合計超過 158 公分要付超大費，最大可接受 208 公分。",
+      "maxLinearCm": 208,
+      "fee": "單程每件 30／40／50 歐元（第一／二／三組）",
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "Maximum permited oversize is 208 cm (total of 3 dimension)."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "可在購票時或購票後於線上加購標準行李，也可在機場付費。費用依航線分組，例如貝爾格勒屬第一組、伊斯坦堡屬第二組、巴黎與法蘭克福屬第三組。起飛前 24 小時內購買較貴。",
+      "fee": "單程每件 45／60／70 歐元；起飛前 24 小時內 60／75／85 歐元（第一／二／三組）",
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "an additional piece of baggage of standard dimensions and/or weight to be checked in online"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "除免費託運額度外，每人只能再託運 1 組運動器材，按小、中、大型收費，上限分別為 15、23、32 公斤。小型與中型須在 48 小時前、大型須在 7 天前通知。中型與大型只限蒙特內哥羅航空自己執飛的航班。（末句為第三方資料）",
+      "fee": "單程小型 35／50／60 歐元，中型 65／75／85 歐元（第一／二／三組）；大型請洽航空公司",
+      "source": "https://airmontenegro.com/en/baggage/",
+      "quote": "Sporting equipment is divided into three categories: small, medium and large."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "易碎樂器",
+      "text": "不適合放貨艙的精緻樂器，須事先通知並取得航空公司同意才能帶進客艙，可能另外收費。",
+      "source": "https://airmontenegro.com/en/general-conditions-of-carriage/",
+      "quote": "you may have to pay a separate charge for this service"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "每人最多 2 個，單個不超過 100 Wh，只能隨身攜帶，不可託運。機上不可充電，也不可用來替其他裝置充電，且不應放在座位上方行李櫃。超過 100 Wh 的行動電源禁止攜帶。",
+      "source": "https://cdn.airmontenegro.com/public/dangerous_goods_and_restricted_items.pdf",
+      "quote": "Power banks are limited to a maximum of two per person, up to 100 Wh each."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用鋰電池",
+      "text": "100 Wh 以下的備用電池只能隨身攜帶，並須逐顆做好防短路保護，每人最多 20 顆。超過 100 Wh 至 160 Wh 的備用電池最多 2 顆，須事先取得航空公司同意。",
+      "source": "https://cdn.airmontenegro.com/public/dangerous_goods_and_restricted_items.pdf",
+      "quote": "Spare lithium-ion batteries over 100 Wh up to 160 Wh: Maximum 2; cabin/on person only"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不接受彈藥",
+      "text": "蒙特內哥羅航空不接受任何彈藥，託運、手提或隨身攜帶都不行。",
+      "source": "https://cdn.airmontenegro.com/public/dangerous_goods_and_restricted_items.pdf",
+      "quote": "Ammunition is not accepted by Air Montenegro."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "個人輪椅免費運送",
+      "text": "行動不便旅客自用的輪椅與輔具可免費運送，不占行李額度。（第三方資料，出發前請向航空公司確認）",
+      "fee": "免費",
+      "source": "https://www.thetraveler.org/air-montenegro-baggage-rules-explained-2026-guide/",
+      "quote": "Personal wheelchairs and mobility aids used by passengers with reduced mobility are transported free of charge in addition to the standard baggage allowance"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輪椅與輔具",
+      "text": "電動輪椅或類似輔具須事先取得同意。請在起飛前至少 48 小時告知輔具種類、電池種類、電池能否拆卸，鋰電池還要提供瓦時數。",
+      "source": "https://cdn.airmontenegro.com/public/dangerous_goods_and_restricted_items.pdf",
+      "quote": "At least 48 hours before departure, provide the mobility aid type, battery type"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "只有貓狗可進客艙，且限由蒙特內哥羅航空執飛的航班。寵物連同提籠不可超過 8 公斤、55×40×20 公分，並放在前方座位下。提籠算手提行李，不可再帶其他手提行李。",
+      "kg": 8,
+      "source": "https://airmontenegro.com/en/special-requirements/",
+      "quote": "Transport of pets in the cabin is possible only on flights where Air Montenegro is the operating carrier"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "莫斯科多莫傑多沃機場液體限制",
+      "text": "搭乘往返莫斯科多莫傑多沃機場的航班時，液體、凝膠與噴霧都應放進託運行李。當地安檢可能連少量或免稅品包裝的液體也不准帶進客艙。（第三方資料，出發前請向航空公司確認）",
+      "source": "https://www.thetraveler.org/air-montenegro-baggage-rules-explained-2026-guide/",
+      "quote": "on flights involving Moscow Domodedovo, all liquids, gels and aerosols should effectively be placed into checked baggage"
+    }
+  ],
+  "gaps": [
+    "官網對自動化讀取回應驗證頁，核對時也無法開啟，搜尋額度又已用完，因此未能再次比對官網原文。艙等件數、23／32 公斤、158／208 公分、手提 8 公斤與嬰兒 10 公斤已由第三方資料（thetraveler.org，2026-12-19 更新）佐證。",
+    "加購、超重、超大與運動器材的歐元金額、通知期限，以及票種名稱 Basic／Standard／Comfort 的逐項對應，只有前次搜尋引擎擷取的官網內容為依據，本次未能複核。",
+    "手提行李尺寸在官網有不同寫法：行李頁與運送契約為 55×40×20 公分，運送條款為 51×41×23 公分，採用行李頁。",
+    "大型運動器材的費用欄位擷取不清，未列金額。",
+    "航線分組的完整機場名單在各頁略有出入，只舉各來源一致的例子。",
+    "運送條款未查到小型樂器的件數與尺寸規定。第三方資料稱，尺寸與重量符合手提規定的樂器可當手提行李。"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+ "iata": "2M",
+ "name": "馬雅島航空",
+ "nameEn": "Maya Island Air",
+ "country": "BZ",
+ "website": "https://www.mayaislandair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.mayaislandair.com/belize-flights-baggage/",
+  "https://www.mayaislandair.com/belize-flights-faq/",
+  "https://www.mayaislandair.com/belize-flights-pets-kennels/",
+  "https://www.mayaislandair.com/belize-flight-schedule/",
+  "https://www.mayaislandair.com/terms-and-conditions/"
+ ],
+ "notes": "貝里斯國內線航空公司，使用小型螺旋槳飛機，只有經濟艙。官網說明各票價的行李限制相同。超額行李一律視航班空間運送。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BZ"
+   ],
+   "to": [
+    "BZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.mayaislandair.com/belize-flights-baggage/",
+   "quote": "Each passenger is allowed one checked bag with a maximum weight limit of 50 lbs. each and 62 linear inches (27″ x 21″ x 14″)."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BZ"
+   ],
+   "to": [
+    "BZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 6.8,
+   "personalPieces": 1,
+   "source": "https://www.mayaislandair.com/belize-flights-baggage/",
+   "quote": "Small personal item; Carry-on weighing 15 lbs or under … all carry-ons must fit snug under the seat."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "BZE"
+   ],
+   "to": [
+    "BZ"
+   ],
+   "scope": "domestic",
+   "title": "超額行李費",
+   "text": "從貝里斯國際機場（BZE）出發的超額行李按磅計費，視航班空間運送。",
+   "oneWay": true,
+   "fee": "每磅貝里斯幣：SPR、CUK 0.41 元，DGA 0.46 元，PLJ 0.88 元，PND 1.13 元",
+   "source": "https://www.mayaislandair.com/belize-flights-baggage/",
+   "quote": "BZE – SPR: BZ $0.41 per pound; BZE – CUK: BZ $0.41; BZE – DGA: BZ $0.46; BZE – PLJ: BZ $0.88; BZE – PND: BZ $1.13"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大、超重或不規則行李",
+   "text": "託運行李超過 50 磅（23 公斤）、三邊總和超過 62 吋（158 公分）或形狀特殊時，可能要加收費用，並視航班空間運送。",
+   "maxLinearCm": 158,
+   "source": "https://www.mayaislandair.com/belize-flights-baggage/",
+   "quote": "Anything larger, heavier or oddly-shaped may incur additional fees."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "隨身行李須放在座位下",
+   "text": "飛機客艙空間有限，隨身行李限 15 磅（約 6.8 公斤），而且要能放進座位下方。",
+   "source": "https://www.mayaislandair.com/belize-flights-baggage/",
+   "quote": "Due to limited cabin space, all carry-ons must fit snug under the seat."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用電池",
+   "text": "官網把備用電池列為限制物品，沒有說明例外條件或行動電源規則。攜帶備用電池或行動電源前請先詢問航空公司。",
+   "source": "https://www.mayaislandair.com/belize-flights-faq/",
+   "quote": "Restricted items On Maya Island Air Flights include but are not limited to: … Flammable Liquids, Spare Batteries"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "限制物品",
+   "text": "槍枝、彈藥、酒類、煙火、氧氣瓶、易燃品與乾冰等列為限制物品，未申報可能無法登機。",
+   "source": "https://www.mayaislandair.com/belize-flights-faq/",
+   "quote": "Restricted items … include but are not limited to: Firearms, Ammunition, Liquor, Fireworks … Oxygen Tanks"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場輪椅",
+   "text": "生病或行動不便的旅客可在訂位或報到時申請免費輪椅，只能在航空公司的航廈範圍內使用。",
+   "source": "https://www.mayaislandair.com/belize-flights-faq/",
+   "quote": "may request for the use of a wheelchair during reservation of their ticket, or at check-in … at no cost"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "15 磅（約 6.8 公斤）以內、已接種疫苗的小型寵物可放在自備提籠內進客艙，每位旅客限 1 個提籠。提籠太大而需占用座位時要另外付費。導盲犬與服務犬不必裝籠，但須購買座位。請於起飛 48 小時前聯絡航空公司。",
+   "kg": 6.8,
+   "source": "https://www.mayaislandair.com/belize-flights-pets-kennels/",
+   "quote": "allows small, vaccinated, domestic pets with a maximum weight of 15 lbs, to travel in-cabin as carry-ons but they must be in a kennel"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "在 BZE 轉乘",
+   "text": "搭國際線抵達貝里斯國際機場（BZE）後，須先領取行李並通關，再到馬雅島航空櫃檯重新報到與託運。國際線轉乘建議至少預留 3 小時，國內線轉乘至少 1 小時。",
+   "source": "https://www.mayaislandair.com/belize-flights-faq/",
+   "quote": "claim bags and finally, proceed to Customs … The passenger will then check-in and leave their checked bags … allow a minimum of 3 hours between flights"
+  }
+ ],
+ "gaps": [
+  "行李頁寫額度依票價等級而定，常見問題頁則寫各票價的行李限制相同。頁面只列一種額度，因此視為全部票價一致。",
+  "官網沒有公布隨身行李尺寸、嬰兒與嬰兒車、運動器材、樂器及行動電源規則。",
+  "超額行李費只列出從 BZE 出發的五個目的地。"
+ ]
+}

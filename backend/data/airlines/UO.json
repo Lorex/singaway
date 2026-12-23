@@ -1,0 +1,352 @@
+{
+ "iata": "UO",
+ "name": "香港快運航空",
+ "nameEn": "HK Express",
+ "country": "HK",
+ "website": "https://www.hkexpress.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.hkexpress.com/en-hk/plan-your-trip/fare-categories",
+  "https://www.hkexpress.com/zh-tw/plan-your-trip/fare-categories",
+  "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/carry-on-baggage",
+  "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/checked-baggage",
+  "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/excess-and-gate-baggage",
+  "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/special-baggage-and-sports-equipment",
+  "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/baggage-and-prohibited-items",
+  "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/baggage-fees-for-agent-bookings",
+  "https://www.hkexpress.com/en-hk/plan-your-trip/special-assistance",
+  "https://www.hkexpress.com/en/help-and-support/baggage",
+  "https://www.hkexpress.com/-/media/Plan/Extras/Baggage/Baggage%20Fee/202603%20Price%20Table%20-%20Baggage%20-%20en.pdf",
+  "https://www.hkexpress.com/en-hk/legal-and-privacy/conditions-of-carriage-for-passengers-and-baggage",
+  "https://www.cathaypacific.com/cx/en_US/rewards-and-partnerships/cx-uo-codeshare.html"
+ ],
+ "notes": "香港快運只有經濟艙，官網四種票價適用所有航線。輕便飛與經濟飛不含託運行李。所有票價的隨身物品與手提行李合計都不能超過 7 公斤。透過旅行社 GDS 開立的機票與國泰航空共掛航班另有額度，見特殊規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Ultra Lite",
+    "Lite",
+    "Essential",
+    "Max"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Ultra Lite",
+    "輕便飛",
+    "Lite",
+    "經濟飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/fare-categories",
+   "quote": "Ultra Lite: Carry on Baggage* 1pc Small Personal Item … Lite: 1pc Small Personal Item + 1pc Cabin Baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Essential",
+    "隨心飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/fare-categories",
+   "quote": "Essential … Checked Baggage^ 1pc Checked Baggage Max 20 kg limit."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Max",
+    "無憂飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/fare-categories",
+   "quote": "Max … Checked Baggage^ 1pc Checked Baggage Max 32 kg limit."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Ultra Lite",
+    "輕便飛",
+    "Essential",
+    "隨心飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalKg": 7,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    25,
+    20
+   ],
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/carry-on-baggage",
+   "quote": "Ultra Lite / Essential: 1pc Small Personal Item, Up to 7kg (combined total); 40 x 25 x 20 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "經濟飛",
+    "Max",
+    "無憂飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    25,
+    20
+   ],
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/carry-on-baggage",
+   "quote": "Lite / Max: 1pc Small Personal Item, 1pc Cabin Baggage, Up to 7kg (combined total); 56 x 36 x 23 cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "託運行李分 20 公斤與 32 公斤兩種，按件計價，每航段每人網路最多買 2 件，訂票時買最便宜，機場最貴。第三件起須到機場櫃檯購買。",
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/checked-baggage",
+   "quote": "Initial Booking 20kg / piece HKD 310, 32kg / piece HKD 430 … Airport Check In Counter 20kg / piece HKD 600, 32kg / piece HKD 740",
+   "fee": "每件每航段：訂票時 20 公斤 HKD 310／TWD 1,400、32 公斤 HKD 430／TWD 1,900；機場 20 公斤 HKD 600／TWD 2,600、32 公斤 HKD 740／TWD 3,200"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購登機行李",
+   "text": "輕便飛與隨心飛只含隨身物品，可加購 1 件 56×36×23 公分的登機行李。加購後兩件合計仍不能超過 7 公斤。",
+   "source": "https://www.hkexpress.com/-/media/Plan/Extras/Baggage/Baggage%20Fee/202603%20Price%20Table%20-%20Baggage%20-%20en.pdf",
+   "quote": "Only applicable to passengers who purchased Ultra Lite and Essential Fares. … must not exceed 7kg in total.",
+   "fee": "每件每航段：管理預訂 HKD 130／TWD 600、網路報到 HKD 180／TWD 800、機場櫃檯 HKD 350／TWD 1,500"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機門行李費",
+   "text": "在登機門被查出手提行李或隨身物品超量，須改為託運並按件收費。剩餘的託運額度不能拿來抵扣，單件不得超過 32 公斤。",
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/carry-on-baggage",
+   "quote": "Gate Baggage Fees will apply to excess Cabin Baggage and Small Personal Item, with a fee of HKD800/pc*.",
+   "fee": "每件 HKD 800／TWD 3,500"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "已購託運額度但行李超重時，超出部分在機場按公斤收費。單件最重 32 公斤，超過不收運。",
+   "source": "https://www.hkexpress.com/-/media/Plan/Extras/Baggage/Baggage%20Fee/202603%20Price%20Table%20-%20Baggage%20-%20en.pdf",
+   "quote": "Airport Check-In Counter Per KG 120 … No single bag may weigh more than 32kg.",
+   "kg": 32,
+   "fee": "每公斤 HKD 120／TWD 600"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊總和超過 158 公分的託運行李算特別行李，最大 277 公分，任一邊不超過 205 公分。每件含 20 公斤，超重另計，單件最重 32 公斤。網路每人限購 1 件，額度不能用在一般尺寸的行李上。",
+   "source": "https://www.hkexpress.com/-/media/Plan/Extras/Baggage/Baggage%20Fee/202603%20Price%20Table%20-%20Baggage%20-%20en.pdf",
+   "quote": "exceeding 158 cm / 62” and up to a maximum of 277 cm / 109”, provided that no single side exceeds 205 cm / 80”, will be classified as special baggage",
+   "kg": 20,
+   "fee": "每件每航段：訂票時 HKD 320／TWD 1,400、網路報到 HKD 460／TWD 2,000、機場 HKD 680／TWD 3,000；超重每公斤 HKD 120"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "自行車、潛水、高爾夫、滑雪、衝浪板與釣竿算特別行李，須另購額度，每件含 20 公斤，三邊總和不超過 277 公分。自行車不可有馬達且輪胎須放氣，潛水氣瓶須清空，只能在機場櫃檯託運。",
+   "source": "https://www.hkexpress.com/en/help-and-support/baggage",
+   "quote": "Sports equipment including non-motorised bicycles, diving equipment, golf equipment, skis or snowboards, surfboards, and fishing rods will be treated as special baggage.",
+   "kg": 20
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器比照一般行李，符合尺寸與重量限制就可手提或託運，計入額度。須裝在堅固的硬殼箱，不收軟袋。加購的額外座位不能用來放行李。",
+   "source": "https://www.hkexpress.com/en/help-and-support/baggage",
+   "quote": "Musical instruments will be treated as standard baggage. … Soft cases are not accepted."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "不占位嬰兒沒有託運行李額度。與 0 至 11 歲兒童同行時，嬰兒車和兒童汽車座椅可免費託運，不計入額度。可摺疊嬰兒車若符合手提行李尺寸且不超過 7 公斤，可帶上機。",
+   "source": "https://www.hkexpress.com/en-hk/legal-and-privacy/conditions-of-carriage-for-passengers-and-baggage",
+   "quote": "Infants not occupying a seat have no checked baggage allowance."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源和備用電池只能手提，每人最多 20 顆備用電池，其中行動電源最多 2 個，每個不超過 100Wh。須放在前方座位下方或椅背袋，不可放上方置物櫃，飛行全程不可充電，也不可為其他裝置供電。",
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/baggage-and-prohibited-items",
+   "quote": "Max. 20 spare batteries per person. Max. 2 power banks per person."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動代步工具與智慧行李箱",
+   "text": "平衡車、電動滑板車等鋰電池代步工具禁止載運。內建鋰電池的行李箱若電池無法拆卸就不能載運，可拆卸者須把電池拆下隨身攜帶。",
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/baggage-and-prohibited-items",
+   "quote": "Baggage with installed lithium batteries – non-removable batteries | Not allowed"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "行動不便旅客自用的輪椅與輔具可免費託運，尺寸不超過 140×140×110 公分、重量低於 150 公斤。電動輪椅須符合危險物品規定，拆下的鋰電池須帶進客艙，每顆不超過 300Wh，並在起飛 48 小時前聯絡航空公司。",
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/special-assistance",
+   "quote": "We accept wheelchairs or mobility aids that fit within the following dimensions: Length (L): 140 cm, Width (W): 140 cm, Height (H): 110 cm, and weigh less than 150kg."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不載運寵物",
+   "text": "除導盲犬與符合定義的輔助犬外，香港快運不載運寵物。",
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/special-assistance",
+   "quote": "Dogs not meeting the definition of Guide and Assistance Dogs, are pets, which HK Express does not accept carriage of such animals."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "旅行社 GDS 機票含 20 公斤",
+   "text": "透過全球分銷系統（GDS）由旅行社開立的機票含 20 公斤託運行李，可再網路加購 1 件。",
+   "source": "https://www.hkexpress.com/en-hk/plan-your-trip/baggage/baggage-fees-for-agent-bookings",
+   "quote": "Tickets booked via the Global Distribution System (GDS) include a 20kg checked baggage allowance.",
+   "kg": 20
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國泰航空共掛航班",
+   "text": "與國泰航班開在同一張機票、以國泰班號銷售而由香港快運營運的航段，行李依國泰機票額度計算。經濟艙 Flex 與 Essential 可託運 2 件、Light 可託運 1 件，每件 23 公斤。手提為 1 件加 1 個小件，合計 7 公斤。",
+   "source": "https://www.cathaypacific.com/cx/en_US/rewards-and-partnerships/cx-uo-codeshare.html",
+   "quote": "Follows your Cathay Pacific ticket allowance. For Economy Flex and Economy Essential, 2 pieces up to 23kg per piece. For Economy Light, 1 piece up to 23kg per piece."
+  }
+ ],
+ "gaps": [
+  "官網票價種類頁沒有列出任何航線差異，因此四種票價以所有國際航線適用。",
+  "旅行社訂位頁的促銷文字寫 Max 含 30 公斤，票價種類頁、託運行李頁與價目表都寫 32 公斤，採用 32 公斤。",
+  "客服管道加購 32 公斤行李的價格，託運行李頁寫 HKD 760，價目表與旅行社頁寫 HKD 670，因此沒有列入費用。",
+  "官網沒有說明 GDS 機票對應的票種名稱，所以只寫在特殊規則，沒有另立託運規則。",
+  "沒有找到會員在香港快運自有機票上的行李加額規定。"
+ ]
+}

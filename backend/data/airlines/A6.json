@@ -1,0 +1,435 @@
+{
+ "iata": "A6",
+ "name": "湖南航空",
+ "nameEn": "Air Travel",
+ "country": "CN",
+ "website": "https://www.redair.cn",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.redair.cn/doc/detail/593",
+  "https://www.redair.cn/doc/detail/577",
+  "https://www.redair.cn/doc/detail/431",
+  "https://www.redair.cn/doc/detail/552",
+  "https://www.redair.cn/doc/detail/598",
+  "https://www.redair.cn/doc/single/transport_protocol",
+  "https://www.redair.cn/doc/detail/584",
+  "https://www.redair.cn/doc/detail/591"
+ ],
+ "notes": "原名紅土航空，現名湖南航空，官方英文名仍為 Air Travel。國內線額度適用 2026-10-25 起出票的客票，額度表在官網以圖片公布。星享經濟艙屬經濟艙座位產品，歸在經濟艙。包機航線與特殊產品以購票頁面顯示為準，共享與聯程航班依實際承運方標準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "星享经济舱",
+    "RBD Y/B/H/N/T/U/A/I/R/D/X/V/P/S/Z",
+    "RBD J/K/M/O/W/L/Q",
+    "RBD E"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "星享经济舱"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.redair.cn/doc/detail/593",
+   "quote": "星享经济舱 G 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/B/H/N/T/U/A/I/R/D/X/V/P/S/Z"
+   ],
+   "rbd": true,
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.redair.cn/doc/detail/593",
+   "quote": "经济舱 Y/B/H/N/T/U/A/I/R/D/X/V/P/S/Z 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD J/K/M/O/W/L/Q"
+   ],
+   "rbd": true,
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.redair.cn/doc/detail/593",
+   "quote": "经济舱 J/K/M/O/W/L/Q 10KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD E"
+   ],
+   "rbd": true,
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.redair.cn/doc/detail/593",
+   "quote": "经济舱 E 0KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.redair.cn/doc/detail/593",
+   "quote": "免费托运行李额仅限1件、重量不超过23千克且长、宽、高三边之和≤158厘米。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.redair.cn/doc/detail/577",
+   "quote": "国内航线 1件 10千克 长、宽、高三边分别不得超过55cm、40cm、20cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.redair.cn/doc/detail/577",
+   "quote": "国际或地区航线 1件 7千克 长、宽、高三边分别不得超过55cm、40cm、20cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車",
+   "text": "嬰兒票沒有免費託運額度，但可額外免費託運 1 台全折疊嬰兒車。折疊後不超過 55×40×20 公分者可帶進客艙，嬰兒車也可在飛機旁交運。",
+   "source": "https://www.redair.cn/doc/detail/593",
+   "quote": "持婴儿客票的旅客，无免费托运行李额，但可额外免费托运1辆全折叠的轻便婴儿车或婴儿手推车。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線單件重量上限",
+   "text": "國內線託運行李每件最重 50 公斤，超過者須拆開分裝，無法拆分者改以特殊行李或貨運處理。",
+   "source": "https://www.redair.cn/doc/detail/593",
+   "quote": "国内航班每件最大重量不得超过50千克，长、宽、高三边分别不得超过100cm、60cm、40cm"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線超重費",
+   "text": "國際線每件超過 23 公斤要付超重費，最重 32 公斤，超過不收。超件、超重、超大同時發生時費用疊加。",
+   "fee": "23–28 公斤 CNY 300；28–32 公斤 CNY 700",
+   "source": "https://www.redair.cn/doc/detail/598",
+   "quote": "每件托运行李中符合超件、超重、超尺寸两项或多项超限标准的，逾重行李费将叠加收取。"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線單件尺寸上限",
+   "text": "國內線託運行李每件不得超過 100×60×40 公分，超過者須分裝，或改以特殊行李、貨運處理。",
+   "source": "https://www.redair.cn/doc/detail/593",
+   "quote": "国内航班每件最大重量不得超过50千克，长、宽、高三边分别不得超过100cm、60cm、40cm"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線超大費",
+   "text": "國際線每件三邊和超過 158 公分要付超大費，最大 200 公分，超過不收。",
+   "fee": "CNY 1,000",
+   "source": "https://www.redair.cn/doc/detail/598",
+   "quote": "超尺寸 159厘米＜三边之和≤200厘米 1000元"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線超件費",
+   "text": "國際線免費額度只有 1 件，超出的行李按件收費，每件以 23 公斤、三邊和 158 公分以內為準。",
+   "fee": "第 1 件 CNY 800；第 2 件起每件 CNY 1,200",
+   "source": "https://www.redair.cn/doc/detail/598",
+   "quote": "超件 第一件 ≤23千克 ≤158厘米 800元/件；超件 第二件及以上 1200元/件"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線加購與超重費",
+   "text": "起飛前 60 分鐘且未報到時，可線上預購 5 至 50 公斤，每 5 公斤為一級，較機場櫃檯便宜。",
+   "fee": "預購每公斤 CNY 10（未滿 800 公里）／12（800 至未滿 1,600 公里）／14（1,600 公里以上）；櫃檯每公斤 CNY 16／19／22",
+   "source": "https://www.redair.cn/doc/detail/431",
+   "quote": "0-800（不含） 预付费行李单价10元/KG；机场柜台逾重行李单价16元/KG"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "登機口超規手提行李",
+   "text": "超規行李帶到登機口時，只在時間與安全條件允許時按件收費辦理託運，行李可能改由下一班運送。",
+   "fee": "每件 CNY 300",
+   "source": "https://www.redair.cn/doc/detail/431",
+   "quote": "登机口按照300元/件进行收费后，方可办理行李运输。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "只收單座運動自行車，且只能放在貨艙，託運前要將車把轉 90 度固定、卸下車輪並將輪胎放氣。高爾夫球桿、滑雪杖、登山杖與球棒等不能隨身攜帶，須放入託運行李。",
+   "source": "https://www.redair.cn/doc/single/transport_protocol",
+   "quote": "运动用自行车只能按照货物放置在货舱内运输。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線樂器",
+   "text": "不超過 10 公斤、55×40×20 公分的樂器可作手提行李。較大但在 50 公斤、100×60×40 公分以內者可託運並計入免費額度。50 至 75 公斤須占座，再大則走貨運。",
+   "source": "https://www.redair.cn/doc/single/transport_protocol",
+   "quote": "重量不超过10千克的乐器，旅客可以作为非托运行李带入客舱，并计入免费行李额。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線樂器",
+   "text": "不超過 7 公斤、55×40×20 公分的樂器可作手提行李。32 公斤、三邊和 200 公分以內者可託運並計入免費額度。32 至 75 公斤須占座，再大則走貨運。",
+   "source": "https://www.redair.cn/doc/detail/598",
+   "quote": "对于单件长、宽、高三边之和≤200厘米，重量不超过32千克的乐器可以作为托运行李运输。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源禁止託運，每人最多 2 個，機上全程不得使用或充電，也不能放在頭頂行李櫃。100 至 160 Wh 須經批准，超過 160 Wh 禁止攜帶。中國境內航班禁帶沒有 3C 標示、標示不清或已召回的產品。",
+   "source": "https://www.redair.cn/doc/detail/552",
+   "quote": "每人最多可携带两块充电宝。严禁携带额定能量超过160Wh的充电宝"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "全折疊輪椅可在飛機旁交運。電動輪椅只收電池可拆卸者，卸下的鋰電池每塊不得超過 300 Wh，且須帶進客艙。不收電池不可拆卸或非密封型電池的電動輪椅。",
+   "source": "https://www.redair.cn/doc/single/transport_protocol",
+   "quote": "目前湖南航空暂不承运非密封型电动轮椅、不可拆卸的密封型湿电池或镍氢电池或干电池驱动轮椅、不可拆卸的锂电池驱动轮椅。"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "與國際線聯運的國內段",
+   "text": "與國際航班聯運的國內段，手提行李改為 7 公斤，託運行李每件上限改為 32 公斤、三邊和 200 公分。",
+   "source": "https://www.redair.cn/doc/detail/593",
+   "quote": "国际航班及与国际航班联运的国内航班每件非托运行李重量不超过7千克"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線不收寵物",
+   "text": "國際航班除服務犬外不運送其他小動物。",
+   "source": "https://www.redair.cn/doc/detail/598",
+   "quote": "湖南航空国际航班不提供除服务犬以外的其他小动物运输。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線寵物進客艙",
+   "text": "長沙、昆明、無錫、濟寧出發的國內直達航班，經濟艙旅客可帶 1 隻狗或貓進客艙，須在起飛前 24 小時申請。放座位下的軟箱壓縮後不超過 38×30×20 公分。占座另付本航段票價。星享經濟艙不適用。",
+   "fee": "每隻每航段 CNY 999",
+   "source": "https://www.redair.cn/doc/detail/584",
+   "quote": "宠物运输基础服务费用（不占座）：999元/航段/每只宠物。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線寵物託運",
+   "text": "國內線每人最多託運 2 隻狗或貓，每隻含籠不超過 32 公斤，須在起飛前 24 小時申請。費用依寵物、籠子與食物總重另計，不占免費行李額。",
+   "fee": "按直達經濟艙普通票價的 1.5% 計算",
+   "source": "https://www.redair.cn/doc/detail/591",
+   "quote": "国内航班每名旅客在同一航班上最多可托运2只小动物。"
+  }
+ ],
+ "gaps": [
+  "國內線額度以訂位艙位區分，官網除「星享經濟艙」外沒有公布其他經濟艙票種名稱，也沒有英文票種名稱。",
+  "國際線超大費表寫「159 公分＜三邊和」，免費標準寫 158 公分以內，158 至 159 公分之間官網沒有說明。",
+  "查不到高爾夫、滑雪、衝浪等運動器材的尺寸與費用，也查不到會員加額。",
+  "2026-10-25 前出票的國內客票依購票時的舊版額度，未收錄。",
+  "國際運輸總條件的艙位定義列有公務艙，但官網額度表沒有公務艙，因此只列經濟艙。"
+ ]
+}

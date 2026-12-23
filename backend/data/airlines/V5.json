@@ -1,0 +1,382 @@
+{
+ "iata": "V5",
+ "name": "DAP 航空",
+ "nameEn": "Aerovías DAP",
+ "country": "CL",
+ "website": "https://dapairline.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://dapairline.com/",
+  "https://dapairline.com/vuelos-regulares/",
+  "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+  "https://dapairline.com/vuelos-punta-arenas-porvenir/",
+  "https://dapairline.com/vuelos-punta-arenas-balmaceda/",
+  "https://dapairline.com/vuelos-santiago-el-salvador/",
+  "https://dapairline.com/vuelos-punta-arenas-pampa-guanaco/",
+  "https://dapairline.com/derechos-del-pasajero",
+  "https://dapairline.com/flota/",
+  "https://en.wikipedia.org/wiki/Pampa_Guanaco_Airport"
+ ],
+ "notes": "智利蓬塔阿雷納斯的區域航空，定期航線都在智利境內，只有經濟艙。各航線頁分別列出額度，同一航線各票價等級相同。蓬塔阿雷納斯往威廉斯港、波韋尼爾、Pampa Guanaco（10 月到 4 月季節航線）託運 10 公斤，往巴爾馬塞達以及聖地牙哥往薩爾瓦多（智利礦區）託運 20 公斤。尺寸上限隨機型不同，表列為 BAe 噴射機的上限，小型機較小。南極、包機與觀光行程不適用。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PUQ"
+   ],
+   "to": [
+    "WPU"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    100,
+    70
+   ],
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "Equipaje permitido: 10 kg. En bodega + 5 kg de equipaje de mano."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PUQ"
+   ],
+   "to": [
+    "WPR"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "source": "https://dapairline.com/vuelos-punta-arenas-porvenir/",
+   "quote": "Equipaje permitido: 10 kg. En bodega + 5 kg de equipaje de mano."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PUQ"
+   ],
+   "to": [
+    "BBA"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    100,
+    70
+   ],
+   "source": "https://dapairline.com/vuelos-punta-arenas-balmaceda/",
+   "quote": "Equipaje permitido: 20 kg. en bodega + 5 kg. en cabina."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SCL"
+   ],
+   "to": [
+    "ESR"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    100,
+    70
+   ],
+   "source": "https://dapairline.com/vuelos-santiago-el-salvador/",
+   "quote": "Equipaje permitido: 20 kg. En bodega + 5 kg de equipaje de mano."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PUQ"
+   ],
+   "to": [
+    "DPB"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "source": "https://dapairline.com/vuelos-punta-arenas-pampa-guanaco/",
+   "quote": "Equipaje permitido: 10 kg. En bodega + 5 kg de equipaje de mano."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PUQ"
+   ],
+   "to": [
+    "WPU"
+   ],
+   "scope": "domestic",
+   "totalKg": 5,
+   "maxCm": [
+    43,
+    41,
+    21
+   ],
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "Equipaje permitido: 10 kg. En bodega + 5 kg de equipaje de mano."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PUQ"
+   ],
+   "to": [
+    "WPR"
+   ],
+   "scope": "domestic",
+   "totalKg": 5,
+   "source": "https://dapairline.com/vuelos-punta-arenas-porvenir/",
+   "quote": "Equipaje permitido: 10 kg. En bodega + 5 kg de equipaje de mano."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PUQ"
+   ],
+   "to": [
+    "BBA"
+   ],
+   "scope": "domestic",
+   "totalKg": 5,
+   "maxCm": [
+    43,
+    41,
+    21
+   ],
+   "source": "https://dapairline.com/vuelos-punta-arenas-balmaceda/",
+   "quote": "Equipaje permitido: 20 kg. en bodega + 5 kg. en cabina."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SCL"
+   ],
+   "to": [
+    "ESR"
+   ],
+   "scope": "domestic",
+   "totalKg": 5,
+   "maxCm": [
+    43,
+    41,
+    21
+   ],
+   "source": "https://dapairline.com/vuelos-santiago-el-salvador/",
+   "quote": "Equipaje permitido: 20 kg. En bodega + 5 kg de equipaje de mano."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PUQ"
+   ],
+   "to": [
+    "DPB"
+   ],
+   "scope": "domestic",
+   "totalKg": 5,
+   "source": "https://dapairline.com/vuelos-punta-arenas-pampa-guanaco/",
+   "quote": "Equipaje permitido: 10 kg. En bodega + 5 kg de equipaje de mano."
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "PUQ"
+   ],
+   "to": [
+    "WPU",
+    "WPR",
+    "DPB"
+   ],
+   "title": "超重行李費",
+   "text": "蓬塔阿雷納斯往返威廉斯港、波韋尼爾與 Pampa Guanaco，超出額度每公斤收 CLP 2,000。能否載運視當天機型與剩餘空間而定，須在機場櫃檯確認並付款。",
+   "fee": "每公斤 CLP 2,000",
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "Aplica $2.000.- por cada kilo de exceso."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "PUQ"
+   ],
+   "to": [
+    "BBA"
+   ],
+   "title": "巴爾馬塞達航線超重費",
+   "text": "蓬塔阿雷納斯往返巴爾馬塞達，超出額度每公斤收 CLP 3,000，每人最多 30 公斤。",
+   "kg": 30,
+   "fee": "每公斤 CLP 3,000",
+   "source": "https://dapairline.com/vuelos-punta-arenas-balmaceda/",
+   "quote": "Aplica $3.000.- por cada kilo de exceso. Tope permitido por persona 30 kg. máximo."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "SCL"
+   ],
+   "to": [
+    "ESR"
+   ],
+   "title": "薩爾瓦多航線超重費",
+   "text": "聖地牙哥往返薩爾瓦多（智利礦區），超出額度每公斤收 CLP 2,000，須在機場櫃檯確認有空間並付款。",
+   "fee": "每公斤 CLP 2,000",
+   "source": "https://dapairline.com/vuelos-santiago-el-salvador/",
+   "quote": "Exceso de equipaje: Aplica $2.000.- por cada kilo de exceso."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "title": "託運尺寸依機型而定",
+   "text": "單件託運尺寸上限：BAe 與 DASH-8 Q400 為 100×100×70 公分，Twin Otter 為 60×80×90 公分，King Air 為 50×60×80 公分，Cessna 為 30×100×75 公分。波韋尼爾航線平日由 Cessna 402 執飛，適用較小的上限。",
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "BAe y DASH-8 Q400: 100x100x70 cm"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "title": "手提尺寸依機型而定",
+   "text": "手提行李上限：BAe 為 43×41×21 公分，DASH-8 Q400 為 55×35×25 公分。更小的飛機只能帶小背包、筆電包、手提包或媽媽包。超過尺寸或重量須改託運，可能另收超重費。",
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "un tamaño máximo de 43x41x21 cm para BAe,, y 55x35x25 cm para DASH-8 Q400"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "未滿 2 歲的嬰兒沒有行李額度，但可免費帶 1 件嬰兒用品，例如嬰兒車、座椅、學步車或嬰兒床。",
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "se les aceptará como cortesía uno de los siguientes artículos: coche, silla, andador, cuna, etc."
+  },
+  {
+   "category": "child",
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "title": "兒童行李額度",
+   "text": "2 到 11 歲兒童購買兒童票，有座位，也有行李額度。",
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "Entre 2-11 años paga tarifa de niño con derecho a asiento y franquicia de equipaje."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "title": "輪椅",
+   "text": "旅客自己的輪椅免費運送。",
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "Si es silla de ruedas propia, el traslado es sin costo adicional."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "title": "危險物品",
+   "text": "氣體、腐蝕品、爆裂物和武器等危險物品一律不收。貴重物品、藥品和證件應隨身攜帶。",
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "se negará a transportar como equipaje, aquellos objetos considerados como objetos peligrosos (gases, corrosivos, explosivos, armas, etc.)"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "title": "寵物進客艙",
+   "text": "只收滿 8 週的犬、貓，須在起飛 48 小時前預約，每位成人 1 隻。BAe 與 DASH-8 Q400 連同軟式提籠上限 5 公斤，提籠上限 36×40×25 公分。Twin Otter 客艙限 1 隻，連同硬籠上限 10 公斤、30×33×17 公分。",
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "Peso máximo con canil incluido 5 kilos, debe caber bajo el asiento delantero."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CL"
+   ],
+   "to": [
+    "CL"
+   ],
+   "title": "寵物託運",
+   "text": "須在起飛 48 小時前預約。BAe 與 DASH-8 Q400 連同硬籠上限 25 公斤、100×100×70 公分；Twin Otter 限 1 隻，上限 15 公斤、60×80×90 公分。比特犬、羅威那等危險犬種不收。費用與行李額度分開計算，在機場付款。",
+   "source": "https://dapairline.com/vuelos-punta-arenas-puerto-williams/",
+   "quote": "Este servicio tendrá un costo independiente de la franquicia de equipaje."
+  }
+ ],
+ "gaps": [
+  "各航線頁沒有標明實際機型，表列尺寸只能依 BAe 機型說明。機隊頁只寫 Cessna 402 每天飛波韋尼爾；波韋尼爾與 Pampa Guanaco 航線因機型不確定，沒有填尺寸。",
+  "官網沒有寫 Pampa Guanaco 的機場代碼，DPB 依維基百科（第三方資料）。",
+  "官網沒有運動器材、樂器、鋰電池與行動電源的規定，也沒有託運與手提的件數上限。",
+  "官網沒有寫單件重量上限，只有巴爾馬塞達航線列出每人 30 公斤上限。",
+  "dapairline.com 直接下載只得到驗證頁，未繞過；內容由 WebFetch 讀取，quote 取自其回傳的原文短句。"
+ ]
+}

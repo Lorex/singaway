@@ -1,0 +1,525 @@
+{
+ "iata": "UX",
+ "name": "歐羅巴航空",
+ "nameEn": "Air Europa",
+ "country": "ES",
+ "website": "https://www.aireuropa.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+  "https://www.aireuropa.com/es/en/aea/travel-information/baggage/checked-baggage.html",
+  "https://www.aireuropa.com/es/en/aea/travel-information/baggage/carry-on-luggage.html",
+  "https://www.aireuropa.com/es/en/aea/travel-information/baggage/special-baggage/special-baggage-in-hold.html",
+  "https://www.aireuropa.com/es/en/aea/travel-information/baggage/special-baggage/sports-equipment.html",
+  "https://www.aireuropa.com/es/en/aea/travel-information/baggage/special-baggage/musical-instruments.html",
+  "https://www.aireuropa.com/es/en/aea/travel-information/baggage/special-baggage/special-cabin-baggage.html",
+  "https://www.aireuropa.com/es/en/aea/travel-information/security/conditions-for-transporting-batteries.html",
+  "https://www.aireuropa.com/es/en/aea/travel-information/passengers/pets.html",
+  "https://www.aireuropa.com/es/en/aea/travel-information/passengers/minors.html",
+  "https://www.aireuropa.com/es/en/aea/travel-information/passengers/special-needs/mobility-assistance.html"
+ ],
+ "notes": "適用歐羅巴航空自營航班，額度取自官網現行票種表，國內、歐洲與長程線的 Economy、Business 額度相同。Premium 艙目前只在馬德里往返卡拉卡斯、坎昆、聖佩德羅蘇拉、聖克魯斯、蓬塔卡納、哈瓦那與薩爾瓦多（巴西）的長程線販售。航班號 UX2000 與 UX3000 系列為共掛班號，額度以機票所載為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Economy Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "Economy cabin, In Hold - Included: LITE -- | STANDARD 1 Piece 23 kg | FLEX 1 Piece 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "Economy cabin, In Hold - Included: LITE -- | STANDARD 1 Piece 23 kg | FLEX 1 Piece 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Economy Lite"
+   ],
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "MAD",
+    "BCN"
+   ],
+   "oneWay": true,
+   "pieces": 0,
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "Economy cabin, In Hold - Included: LITE -- | STANDARD 1 Piece 23 kg | FLEX 1 Piece 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "MAD",
+    "BCN"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "Flights originating in Bolivia and destined for Madrid or Barcelona include 2 pieces of baggage of 23 kg each on both the outbound and return journeys."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Premium Standard"
+   ],
+   "from": [
+    "@EUROPE",
+    "@MIDDLE_EAST",
+    "@NORTH_AFRICA"
+   ],
+   "to": [
+    "CCS",
+    "CUN",
+    "SAP",
+    "VVI",
+    "PUJ",
+    "HAV",
+    "SSA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "Premium Cabin, In Hold - Included: STANDARD 1 Piece 23 kg | FLEX 2 Pieces 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Flex",
+    "Premium Flex"
+   ],
+   "from": [
+    "@EUROPE",
+    "@MIDDLE_EAST",
+    "@NORTH_AFRICA"
+   ],
+   "to": [
+    "CCS",
+    "CUN",
+    "SAP",
+    "VVI",
+    "PUJ",
+    "HAV",
+    "SSA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "Premium Cabin, In Hold - Included: STANDARD 1 Piece 23 kg | FLEX 2 Pieces 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Premium Standard",
+    "Flex",
+    "Premium Flex"
+   ],
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "MAD",
+    "BCN"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "Flights originating in Bolivia and destined for Madrid or Barcelona include 2 pieces of baggage of 23 kg each on both the outbound and return journeys."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "Business Cabin, In Hold - Included: STANDARD 2 Pieces 32 kg | FLEX 2 Pieces 32 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "In the cabin: 2 Pieces: 1 Suitcase 10 kg 55x35x25, 1 Under-seat bag 40x30x15"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE",
+    "@MIDDLE_EAST",
+    "@NORTH_AFRICA"
+   ],
+   "to": [
+    "CCS",
+    "CUN",
+    "SAP",
+    "VVI",
+    "PUJ",
+    "HAV",
+    "SSA"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "In the cabin: 2 Pieces: 1 Suitcase 10 kg 55x35x25, 1 Under-seat bag 40x30x15"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 14,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "In the cabin: 3 pieces: 2 suitcases 55x35x25 (14kg between the two), 1 under seat bag 40x30x15"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與兒童行李",
+   "text": "2 歲以下嬰兒可帶 1 件 10 公斤手提行李；同行大人的票價含託運時，嬰兒也有託運額度。嬰兒車（折疊式）、提籃或汽車座椅可擇一免費攜帶。2 至 11 歲兒童的額度與成人相同。",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/passengers/minors.html",
+   "quote": "Babies (under the age of 2) may carry one 10kg piece in the cabin ... Furthermore, they can carry ONLY one of the following items: A foldable pushchair"
+  },
+  {
+   "category": "route",
+   "from": [
+    "BO"
+   ],
+   "to": [
+    "MAD",
+    "BCN"
+   ],
+   "title": "玻利維亞出發的來回票",
+   "text": "從玻利維亞出發、前往馬德里或巴塞隆納的行程，Economy 與 Premium 的 Standard、Flex 票去程和回程都含 2 件 23 公斤。從西班牙出發的行程不適用。",
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://www.aireuropa.com/es/en/aea/aexperience/our-fares.html",
+   "quote": "Flights originating in Bolivia and destined for Madrid or Barcelona include 2 pieces of baggage of 23 kg each on both the outbound and return journeys."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "每人含票價額度最多託運 10 件，網站最多加購 4 件，其餘須聯絡客服，線上購買有折扣。費用依航線而定，官網在訂位流程中顯示。",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/baggage/checked-baggage.html",
+   "quote": "The maximum baggage limit per passenger is 10 pieces (including those included with your ticket). ... through our website (up to 4 pieces)"
+  },
+  {
+   "category": "route",
+   "from": [
+    "HAV"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "哈瓦那航線只能加購 1 件",
+   "text": "往返哈瓦那的航班，包括轉機行程，每人除了票價所含的額度外最多加購 1 件託運行李。",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/baggage/checked-baggage.html",
+   "quote": "*Route: Madrid – Havana (including connecting flights), the maximum allowance is 1 additional bag beyond your included baggage allowance."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超重",
+   "text": "Economy 與 Premium 每件上限 23 公斤，付費可提高到 32 公斤，只能透過客服中心或機場櫃檯購買。任何一件都不得超過 32 公斤，商務艙額度本身就是每件 32 公斤。",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/baggage/checked-baggage.html",
+   "quote": "you can increase it from 23 kg to 32 kg by paying a surcharge. This option is only available at the Call Centre and in our offices located at the airport."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超過 158 公分的大型行李",
+   "text": "長寬高合計超過 158 公分的行李要付超大費，最大 250 公分，須先聯絡客服確認能否收運。西班牙本土與巴利亞利群島 150 歐元；加那利群島、歐洲、非洲 175 歐元；長程線 200 或 250 歐元。",
+   "maxLinearCm": 250,
+   "fee": "EUR 150–250",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/baggage/special-baggage/special-baggage-in-hold.html",
+   "quote": "Any baggage exceeding 158cm in height x width x length will be considered special baggage in the hold."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫、滑雪與釣具",
+   "text": "運動器材不計入免費額度，一律另外收費，每套上限 23 公斤（付費可到 32 公斤）、長寬高合計 250 公分。西班牙本土與巴利亞利群島 40 歐元；加那利群島、歐洲、北非 50 歐元；長程線 100 或 120 歐元。",
+   "fee": "EUR 40–120",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/baggage/special-baggage/sports-equipment.html",
+   "quote": "This type of baggage is not included in the allowance. A surcharge has to be paid."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "須拆下踏板、轉正把手、放氣並裝箱，每箱只能一台，不收電動車，尺寸上限 160 × 100 × 25 或 175 × 100 × 20 公分。西班牙本土與巴利亞利群島 150 歐元；加那利群島、歐洲、北非與美洲區域內 175 歐元；長程線與南非 200 歐元。",
+   "fee": "EUR 150–200",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/baggage/special-baggage/sports-equipment.html",
+   "quote": "Bicycles with more than one seat or a motor are not accepted."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪與潛水裝備",
+   "text": "須透過客服或票務櫃檯預訂，不能在網站購買。西班牙本土與巴利亞利群島 75 歐元；加那利群島、歐洲、非洲 100 歐元；長程線 150 或 180 歐元。潛水氣瓶必須清空並於報到時受檢。",
+   "fee": "EUR 75–180",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/baggage/special-baggage/sports-equipment.html",
+   "quote": "You can book your sports gear through our website, except for scuba diving, hunting, surfing, paragliding, pole vaulting"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "不超過 55 × 35 × 25 公分且 10 公斤以內的樂器，可代替手提行李。158 公分、23 公斤以內的樂器可代替一件免費託運行李。超過者要另購座位或以大型行李付費託運。",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/baggage/special-baggage/musical-instruments.html",
+   "quote": "Musical instruments may be transported free of charge as a substitute for a piece of hand luggage, provided that their dimensions do not exceed 55 cm x 35 cm x 25 cm"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "只能放手提行李。100 Wh 以下最多 20 顆，100 至 160 Wh 最多 2 顆且須航空公司同意，超過 160 Wh 禁止攜帶。電動滑板車與平衡車不論是否裝電池都不收。",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/security/conditions-for-transporting-batteries.html",
+   "quote": "*Only a maximum of 2 spare batteries (between 100 Wh and 160 Wh) per person is permitted in hand luggage."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "家電不能託運",
+   "text": "桌上型電腦、螢幕、電視、遊戲主機、微波爐等家電不能託運，只能在符合手提尺寸時帶上機，或另購座位、改走貨運。",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/baggage/checked-baggage.html",
+   "quote": "Appliances cannot be checked. They will only be permitted in your hand luggage if allowed by their size and weight."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "Air Europa Suma 銀卡、金卡、白金卡，以及天合聯盟菁英、超級菁英會員，第一件加購行李免費，總重不得超過各件額度的合計。",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/baggage/checked-baggage.html",
+   "quote": "Holders of Air Europa Suma Silver, Gold or Platinum Cards and Elite or Elite Plus cards from the SkyTeam Alliance are exempt from paying for their first extra suitcase"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "貓狗連提籠 10 公斤以內可進客艙，提籠上限 40 × 30 × 30 公分，依航線收 35 至 175 歐元；長程商務艙不收。更重的貓狗可付費放貨艙，連籠上限 50 公斤。往返英國須透過貨運部門。",
+   "fee": "EUR 35–175（客艙）",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/passengers/pets.html",
+   "quote": "The weight of the pet cannot exceed 8 kg. The overall weight of the carrier and pet cannot exceed 10 kg."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "除了行李額度外，每人可再免費攜帶 2 件輔具，例如輪椅、助行器、手杖或拐杖。電動輪椅請先聯絡客服，告知電池種類。",
+   "source": "https://www.aireuropa.com/es/en/aea/travel-information/passengers/special-needs/mobility-assistance.html",
+   "quote": "In addition to your baggage allowance, you can carry two mobility devices (wheelchairs, walkers, walking sticks, crutches or other orthopaedic devices) completely free of charge."
+  }
+ ],
+ "gaps": [
+  "玻利維亞出發的來回票，回程也含 2 件，但本格式無法辨識行程起點，回程馬德里或巴塞隆納往玻利維亞只顯示一般額度，另以特殊規則說明。",
+  "官網依航線查詢額度的選單未能核對：瀏覽器開啟時網站顯示暫停服務頁。額度改以官網票種表為準。",
+  "加購行李與 23 至 32 公斤超重費的金額依航線而定，官網靜態頁面沒有列出。",
+  "嬰兒託運額度矛盾：託運行李頁寫與大人相同，兒童頁問答寫只有 1 件 10 公斤。",
+  "電池頁範例提到 27,000 mAh 行動電源，未分別說明行動電源的件數上限，以備用電池規定呈現。",
+  "Premium 艙只填官網點名的馬德里往返 7 個城市，其他長程線若日後開賣，官網尚未列出。"
+ ]
+}

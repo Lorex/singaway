@@ -1,0 +1,305 @@
+{
+  "iata": "G4",
+  "name": "忠實航空",
+  "nameEn": "Allegiant Air",
+  "country": "US",
+  "website": "https://www.allegiantair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.allegiantair.com/baggage-1",
+    "https://www.allegiantair.com/popup/optional-services-fees",
+    "https://www.allegiantair.com/contract-carriage",
+    "https://www.allegiantair.com/military-discount",
+    "https://www.allegiantair.com/restricted-articles",
+    "https://www.allegiantair.com/traveling-with-children",
+    "https://www.allegiantair.com/traveling-with-pets",
+    "https://www.allegiantair.com/how-allegiant",
+    "https://www.allegiantair.com/faqs",
+    "https://www.allegiantair.com/reservations-ticketing",
+    "https://www.allegiantair.com/seating-checking-boarding",
+    "https://www.allegiantair.com/search/bundled-ancillaries-benefits"
+  ],
+  "notes": "全機為經濟艙。票價只含 1 件個人物品，手提與託運都要加購。Allegiant Bonus 與 Allegiant Total 是訂票時加購的服務組合，官網未公布所含行李，因此託運規則只列 Allegiant Basic（不含行李的基本選項）。票種完整清單也以此為準，加購組合不視為票價內含額度。運送條款為 2026 年 11 月 17 日生效版。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Allegiant Basic"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Allegiant Basic",
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "notes": "基本票價不含託運，須另外加購。Bonus 與 Total 組合的內容官網未公布。",
+      "source": "https://www.allegiantair.com/faqs",
+      "quote": "Passengers wishing to check luggage will be charged a baggage fee."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Allegiant Basic",
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "notes": "只含個人物品，須完全放進前方座位下。手提行李須加購，尺寸上限 55×40×25 公分。",
+      "source": "https://www.allegiantair.com/baggage-1",
+      "quote": "The personal item must not exceed exterior dimensions of 8 in. x 14 in. x 18 in. (20 cm x 35 cm x 45 cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與安全座椅",
+      "text": "每位付費旅客可免費託運或在登機門託運 1 輛嬰兒車和 1 張安全座椅。帶嬰幼兒的旅客另可免費帶 1 個媽媽包上機，不計入手提件數。",
+      "source": "https://www.allegiantair.com/traveling-with-children",
+      "quote": "There is no charge for checking or gate checking one stroller per fare-paying passenger."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李須加購",
+      "text": "票價不含託運行李，費用依航線與購買時間而定，機場購買較貴。每人最多可預購 4 件，總共不得超過 5 件；第 6 件起，每件每航段另收 50 美元。",
+      "fee": "第 6 件起每件每航段 USD 50",
+      "source": "https://www.allegiantair.com/contract-carriage",
+      "quote": "Baggage in excess of the five (5) bag maximum specified in Article 60 above will incur a charge of fifty dollars"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李須加購",
+      "text": "除個人物品外，放頭頂置物櫃的手提行李每件收 10–75 美元，每人限 1 件。個人物品或手提行李超過尺寸，機場會收 50–75 美元。",
+      "fee": "USD 10–75",
+      "source": "https://www.allegiantair.com/popup/optional-services-fees",
+      "quote": "Carry-on Bag: $10.00 to $75.00"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運超重費",
+      "text": "每件標準上限為 50 磅（約 23 公斤）。51–70 磅加收 50 美元，71–99 磅加收 75 美元。超過 99 磅（約 45 公斤）不收。",
+      "kg": 23,
+      "fee": "51–70 磅 USD 50；71–99 磅 USD 75",
+      "source": "https://www.allegiantair.com/contract-carriage",
+      "quote": "baggage weighing more than ninety-nine (99) pounds will not be accepted."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運超大費",
+      "text": "每件長、寬、高合計上限為 80 英吋（203 公分）。超過 80 英吋、未超過 115 英吋（約 292 公分）者，每件加收 75 美元，另計原本的行李費。更大的行李沒有收費級距，可能無法託運。",
+      "maxLinearCm": 203,
+      "fee": "每件 USD 75",
+      "source": "https://www.allegiantair.com/contract-carriage",
+      "quote": "will incur an oversize charge of seventy-five dollars ($75.00) per item in addition to the assessed Baggage Fee."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "每件運動器材算 1 件託運行李，須付行李費。長、寬、高合計上限 126 英吋（319 公分），重量上限 70 磅（約 32 公斤）。在此範圍內，運送條款規定不另收超大與超重費。",
+      "kg": 32,
+      "maxLinearCm": 319,
+      "source": "https://www.allegiantair.com/contract-carriage",
+      "quote": "Carrier will not accept sports equipment measuring greater than one hundred twenty-six (126) linear inches"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運樂器",
+      "text": "樂器可託運，每件上限 165 磅（約 75 公斤），在此重量內不收超重費，但仍須付行李費。",
+      "kg": 75,
+      "source": "https://www.allegiantair.com/contract-carriage",
+      "quote": "Musical Instruments weighing one hundred sixty-five (165) pounds or less will not incur an excess weight fee."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器帶進客艙",
+      "text": "吉他、大提琴等樂器要放客艙座位時，須另購一張該航班票價的機票，裝在箱盒內，並固定在隔板後方第一個靠窗座位。可放置的座位有限。",
+      "source": "https://www.allegiantair.com/contract-carriage",
+      "quote": "acceptance for carriage in the aircraft passenger cabin of bass violas, cellos, guitars, and other musical instruments"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用鋰電池",
+      "text": "備用鋰電池只能放手提行李，不可託運。電子菸也不可託運。官網沒有列出行動電源的數量與容量上限。",
+      "source": "https://www.allegiantair.com/restricted-articles",
+      "quote": "Spare (uninstalled) lithium ion and lithium metal batteries must be carried in carry-on baggage only."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "智慧行李箱",
+      "text": "智慧行李箱手提時，電池不得超過 100Wh，訊號傳輸功能也要能關閉。託運時必須拆下電池並帶進客艙。不符規定者，報到時會被拒收。",
+      "source": "https://www.allegiantair.com/restricted-articles",
+      "quote": "Lithium battery must be removed and carried in the aircraft cabin."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動滑板類禁止攜帶",
+      "text": "電動滑板、平衡車與懸浮滑板等使用鋰電池的自平衡載具，手提或託運都不收。",
+      "source": "https://www.allegiantair.com/restricted-articles",
+      "quote": "Allegiant will not accept for transport electric skateboards, balance gliders, hoverboards"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具免費",
+      "text": "輪椅、電動代步車與其他輔具免費運送，也可在登機門託運。客艙內使用的輔具不計入手提件數。電動輪椅與電動代步車不能放在客艙。",
+      "source": "https://www.allegiantair.com/baggage-1",
+      "quote": "Mobility devices such as wheelchairs and scooters will be transported free of charge and can be checked in at the gate"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "美國軍人與退伍軍人優惠",
+      "text": "搭乘美國國內航班時，美國現役軍人與退伍軍人可享 2 件免費託運（每件須低於 99 磅）、1 件免費手提及 1 件個人物品。託運合計尺寸 115 英吋內免超大費，須出示軍人證件。同訂位的眷屬也可能適用。",
+      "pieces": 2,
+      "source": "https://www.allegiantair.com/military-discount",
+      "quote": "Up to 2 free checked bags"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "限美國本土 48 州航線，只收家貓與家犬，且只能進客艙。每人限 1 個寵物籠，每籠最多 2 隻，每航段 50 美元，並占用個人物品或手提行李其中 1 件的額度。軟籠上限 18×12×11 英吋，硬籠 17×11×10.5 英吋。",
+      "fee": "每航段 USD 50",
+      "source": "https://www.allegiantair.com/traveling-with-pets",
+      "quote": "may be no larger than 18”L x 12”W x 11”H when fully closed."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Bonus 與 Total 組合",
+      "text": "訂票時可加購 Allegiant Bonus 或 Allegiant Total 服務組合。官網沒有公布各組合含幾件行李，只說內容可能因航線或航班不同，請以訂位頁顯示為準。組合只能在首次訂票時購買。",
+      "families": [
+        "Allegiant Bonus",
+        "Allegiant Total"
+      ],
+      "source": "https://www.allegiantair.com/search/bundled-ancillaries-benefits",
+      "quote": "Bundle inclusions may vary by city-pair or by flight."
+    }
+  ],
+  "gaps": [
+    "Allegiant Bonus 與 Allegiant Total 各含幾件手提或託運，官網只用商標圖呈現名稱，沒有文字說明，也查不到可靠的第三方資料。",
+    "超重上限不一致：費用頁寫 71–100 磅收 75 美元，行李頁與運送條款都寫超過 99 磅不收，採 99 磅。",
+    "運動器材費用不一致：行李頁寫超過 50 磅或 80 英吋要收費，2026 年 11 月 17 日版運送條款寫 70 磅、126 英吋內免收超重與超大費，採運送條款。",
+    "官網把 50 磅寫成 22 公斤，此處依換算規則以 23 公斤記錄。",
+    "官網沒有行動電源的數量與容量上限。限制品 PDF 未能讀取。",
+    "各航線的行李價目表須用訂位查詢工具，沒有逐線價格。",
+    "直接下載官網頁面會被封鎖，內容改以 WebFetch 讀取，引文是工具轉述的原文短句。第三方網站寫的 40 磅上限與官網現行 50 磅不同，未採用。",
+    "超過 115 英吋的一般行李，運送條款沒有明文拒收，只是沒有列出收費級距。"
+  ]
+}

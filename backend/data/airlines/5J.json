@@ -1,0 +1,360 @@
+{
+ "iata": "5J",
+ "name": "宿霧太平洋航空",
+ "nameEn": "Cebu Pacific",
+ "country": "PH",
+ "website": "https://www.cebupacificair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://help.cebupacificair.com/article/cebu-pacific-fare-bundles-120434",
+  "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+  "https://help.cebupacificair.com/article/hand-carry-baggage-guidelines-272309",
+  "https://help.cebupacificair.com/article/ceb-special-baggage-143767",
+  "https://help.cebupacificair.com/article/can-i-bring-gadgets-and-electronic-devices-264627",
+  "https://help.cebupacificair.com/article/can-i-bring-household-sports-and-outdoor-items-265569",
+  "https://help.cebupacificair.com/article/connecting-flight-guidelines-122682",
+  "https://help.cebupacificair.com/article/traveling-with-infants-or-minors-124189",
+  "https://help.cebupacificair.com/article/ceb-flexi-and-travel-fund-123947"
+ ],
+ "notes": "只有經濟艙。額度適用 5J 班號，國內線與國際線相同。GO Basic 不含託運，訂票後可在起飛前 2 小時內於官網或 App 加購。由子公司 Cebgo 營運的 DG 班號航班，手提限重較低。費用以菲律賓披索計，官網說明可能隨時調整。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "GO Basic",
+    "GO Easy"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "GO Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "GO Basic | ❌ None (Baggage is available as an add-on)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "GO Easy",
+    "GO Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    99,
+    99,
+    99
+   ],
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "Checked baggage allowance is only included in our GO Easy and GO Flexi fare bundles",
+   "notes": "GO Flexi 已不在現行票種表，僅供舊票比對"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "GO Basic"
+   ],
+   "from": [
+    "PH"
+   ],
+   "to": [
+    "PH"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "GO Basic | ❌ None (Baggage is available as an add-on)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "GO Easy",
+    "GO Flexi"
+   ],
+   "from": [
+    "PH"
+   ],
+   "to": [
+    "PH"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    99,
+    99,
+    99
+   ],
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "Checked baggage allowance is only included in our GO Easy and GO Flexi fare bundles",
+   "notes": "GO Flexi 已不在現行票種表，僅供舊票比對"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    35,
+    20,
+    20
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://help.cebupacificair.com/article/hand-carry-baggage-guidelines-272309",
+   "quote": "The 10kg allowance only applies to Cebu Pacific (5J) flights departing on September 15, 2026 onwards.",
+   "notes": "DG 班號航班合計限 7 公斤"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李",
+   "text": "不占位嬰兒沒有行李額度，用品要算在同行成人的手提裡。嬰兒車、嬰兒座椅與睡籃可免費託運。占位嬰兒有自己的手提額度，也可加購最多 3 件託運行李。",
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "No baggage allowance will be given for infants on lap."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "線上加購託運行李",
+   "text": "起飛前 2 小時可在官網或 App 加購，每人最多 3 件，每件 20 公斤。每件還能以 4 公斤為單位加到 32 公斤，但件數不變。",
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "You can purchase up to a maximum of three (3) pieces via our mobile app or website.",
+   "fee": "20 公斤：國內 PHP 1,000、短程國際 2,000、長程國際 3,000"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場與登機門行李費",
+   "text": "在機場櫃檯或登機門才買 20 公斤行李，價格明顯較高。需要超過 3 件時也只能在機場加購。",
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "20kg airport baggage / gate baggage fee | PHP 2,500 | PHP 3,500 | PHP 6,000",
+   "fee": "國內 PHP 2,500、短程國際 3,500、長程國際 6,000"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "每件託運行李最重 32 公斤。超過已購重量時，機場按公斤收費；事先在線上加購重量較便宜，每 4 公斤為 700、1,100 或 1,700 披索。",
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "Maximum Weight: Each checked baggage can weigh up to a maximum of 32kg.",
+   "kg": 32,
+   "fee": "每公斤：國內 PHP 700、短程國際 1,100、長程國際 1,700"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李與搬家紙箱",
+   "text": "長、寬、高任一邊超過 99 公分的行李，要另買特殊行李加購項目，每人限 1 件，含 20 公斤，超過另付超重費。須由航空公司評估後才收，每班數量有限，太大或太重時須改走貨運。",
+   "source": "https://help.cebupacificair.com/article/ceb-special-baggage-143767",
+   "quote": "We accept check-in baggage larger than 99x99x99 cm, subject to evaluation.",
+   "kg": 20,
+   "fee": "國內 PHP 2,000、短程國際 3,500、長程國際 5,000"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材須另外加購",
+   "text": "自行車、高爾夫球具、釣具、保齡球與潛水裝備不能使用一般託運額度，必須加購運動器材項目。每人每航段限 1 件、含 20 公斤，超過另付超重費，並須妥善包裝。潛水氣瓶不收。",
+   "source": "https://help.cebupacificair.com/article/ceb-special-baggage-143767",
+   "quote": "Only one (1) sports equipment is allowed per guest, per sector.",
+   "pieces": 1,
+   "kg": 20,
+   "fee": "國內 PHP 2,000、短程國際 3,500、長程國際 5,000"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板與雪板",
+   "text": "衝浪板、立槳、滑水板和雪板須加購衝浪板項目，每人每班限 1 塊，連同袋子不超過 20 公斤。長度上限為噴射客機 9 英尺、ATR 螺旋槳客機 6 英尺。",
+   "source": "https://help.cebupacificair.com/article/ceb-special-baggage-143767",
+   "quote": "Each surfboard, including surfing equipment and case, must not exceed 9ft. for Airbus (5J) or jet flights and 6ft. for ATR (DG) or turbo-prop flights.",
+   "pieces": 1,
+   "kg": 20
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "尺寸在 56×36×23 公分以內可當手提，並計入手提額度。超過時可在機場加購座位，或加購特殊行李託運。託運必須用硬殼箱，軟袋不收。",
+   "source": "https://help.cebupacificair.com/article/ceb-special-baggage-143767",
+   "quote": "Instruments placed in soft cases or gig bags will not be accepted for check-in."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池只能放手提行李，每顆不超過 100 Wh，端子要做絕緣保護。每人最多帶 15 件電子裝置，筆電與平板也只能手提。",
+   "source": "https://help.cebupacificair.com/article/can-i-bring-gadgets-and-electronic-devices-264627",
+   "quote": "Power banks and spare lithium batteries: Hand carry only. Protect battery terminals from short circuit."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Cebgo（DG）航班手提 7 公斤",
+   "text": "班號 DG 的航班由 Cebgo 營運，機型較小，手提行李加個人物品合計限 7 公斤。轉機時每段各依該班號的限重。",
+   "source": "https://help.cebupacificair.com/article/hand-carry-baggage-guidelines-272309",
+   "quote": "The hand carry allowance applies per flight: 10 kg for Cebu Pacific (5J) flight and 7 kg for Cebgo (DG).",
+   "kg": 7
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "轉機行李",
+   "text": "同一訂位的行李會直掛到終點，但從國外飛抵菲律賓再轉國內線時，須先在轉機機場領行李、過海關，再交給轉機櫃檯。分開訂位則要自行領取並重新報到。",
+   "source": "https://help.cebupacificair.com/article/connecting-flight-guidelines-122682",
+   "quote": "Your checked baggage will automatically be transferred to your final destination, except when arriving in the Philippines from another country and connecting to a domestic flight."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "同行合併託運額度",
+   "text": "同一訂位且同時報到的旅客，可合併計算已購託運重量與件數，但每件仍不得超過 32 公斤。手提行李與特殊行李不能和一般託運額度合併。",
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "Passengers traveling together can pool their baggage as long as they check in their bags at the same time."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝彈藥限國內線",
+   "text": "槍枝只能在菲律賓國內線付費託運，須先經機場警方檢查並出示許可文件。彈藥每人總重不超過 5 公斤，且要分開包裝。",
+   "source": "https://help.cebupacificair.com/article/ceb-special-baggage-143767",
+   "quote": "We allow carriage of firearms as checked baggage to all domestic flights only, for a fee."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客的輪椅、枴杖等輔具可免費託運，每人限 1 台輪椅免費，第二台起按一般託運行李計算。電動輔具只收乾電池。",
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "only one wheelchair per person will be considered free-of-charge"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物須走貨運",
+   "text": "一般寵物不能帶進客艙，也不能當行李託運，只能交由 CEB Cargo 貨運運送，短吻品種不收。只有服務犬與情緒支持動物可隨旅客進客艙。",
+   "source": "https://help.cebupacificair.com/article/ceb-baggage-guidelines-and-upgrade-options-118500",
+   "quote": "Household pets, except for snub-nosed breeds, are accepted on flights via our CEB Cargo service only."
+  }
+ ],
+ "gaps": [
+  "官網票種頁仍寫手提 7 公斤，但手提行李頁（2026-12-09 更新）說明 5J 航班自 2026 年 9 月 15 日起為 10 公斤，採後者。",
+  "行李頁仍列 GO Flexi 含 1 件 20 公斤，但票種頁只剩 GO Basic 與 GO Easy，且 CEB Flexi 已停售，因此未列入現行票種組合。",
+  "官網沒有列出短程與長程國際線各包含哪些目的地，費用請以訂票頁為準。",
+  "舊資料只列部分目的地；官網額度不分航線，已改為所有國際線並補上菲律賓國內線。",
+  "會員加額沒有找到官方說明。"
+ ]
+}

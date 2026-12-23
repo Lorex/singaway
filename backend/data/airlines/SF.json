@@ -1,0 +1,111 @@
+{
+  "iata": "SF",
+  "name": "Domestic Airlines（原塔西利航空）",
+  "nameEn": "Domestic Airlines (formerly Tassili Airlines)",
+  "country": "DZ",
+  "website": "https://domesticairlines.dz",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://seatmaps.com/fr/airlines/sf-domestic-airlines/",
+    "https://www.algerie360.com/franchises-bagages-chez-tassili-airlines-tout-ce-quil-faut-savoir/",
+    "https://www.air-journal.fr/en/2026-02-12-algeria-domestic-airlines-launches-new-domestic-routes-5284312.html",
+    "https://observalgerie.com/2026/12/03/voyage/domestic-airlines-une-nouveaute-pour-reserver-ses-billets-chez-air-algerie/",
+    "https://en.wikipedia.org/wiki/Tassili_Airlines"
+  ],
+  "notes": "塔西利航空 2025 年 6 月轉由阿爾及利亞航空（AH）全資持有，改名 Domestic Airlines，8 月 22 日以新品牌首航，沿用代碼 SF，目前只飛阿爾及利亞國內線。官網無法開啟，行李額度為第三方資料，主要沿用塔西利航空 2023 年公布的國內線規則，改名後是否調整未獲官方確認，請以機票所示為準。2026 年 12 月 2 日起，阿爾及利亞航空也以 AH 票號販售含 SF 航段的機票。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DZ"
+      ],
+      "to": [
+        "DZ"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://www.algerie360.com/franchises-bagages-chez-tassili-airlines-tout-ce-quil-faut-savoir/",
+      "quote": "Réseau national en classe économique : 20 kg en soute et 10 kg en cabine"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DZ"
+      ],
+      "to": [
+        "DZ"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "source": "https://www.algerie360.com/franchises-bagages-chez-tassili-airlines-tout-ce-quil-faut-savoir/",
+      "quote": "Réseau national en classe Affaire : 30 kg en soute et 12 kg en cabine."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DZ"
+      ],
+      "to": [
+        "DZ"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "source": "https://www.algerie360.com/franchises-bagages-chez-tassili-airlines-tout-ce-quil-faut-savoir/",
+      "quote": "Réseau national en classe économique : 20 kg en soute et 10 kg en cabine"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "DZ"
+      ],
+      "to": [
+        "DZ"
+      ],
+      "scope": "domestic",
+      "totalKg": 12,
+      "source": "https://www.algerie360.com/franchises-bagages-chez-tassili-airlines-tout-ce-quil-faut-savoir/",
+      "quote": "Réseau national en classe Affaire : 30 kg en soute et 12 kg en cabine."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "DZ"
+      ],
+      "to": [
+        "DZ"
+      ],
+      "scope": "domestic",
+      "title": "嬰兒託運額度與嬰兒車",
+      "text": "嬰兒可託運 10 公斤，另可免費託運一件可完全收合的嬰兒推車、嬰兒提籃或汽車安全座椅。此為塔西利航空時期的第三方資料，出發前請向航空公司確認。",
+      "kg": 10,
+      "source": "https://www.algerie360.com/franchises-bagages-chez-tassili-airlines-tout-ce-quil-faut-savoir/",
+      "quote": "la compagnie aérienne autorise 10 kg en soute, plus un chargement gratuit, en soute, d’une poussette totalement pliable, d’un couffin ou d’un siège auto."
+    }
+  ],
+  "gaps": [
+    "官網行李頁 https://domesticairlines.dz/bagagerestriction 存在，但直接讀取只得到空白外殼，瀏覽器開啟網站則被擋下並顯示 404；舊官網 tassiliairlines.dz 也連不上，因此沒有任何額度經官方頁面核實。",
+    "額度來自 2023 年 4 月引述塔西利航空官網的報導；座位圖網站以 Domestic Airlines 名義列出相同數字，但未標日期，也可能沿用舊資料。",
+    "母公司阿爾及利亞航空已改採計件制，無法確認 Domestic Airlines 是否跟進。",
+    "無法確認國內線販售的票種是否列全，故未填 familySets；也無法確認目前是否仍販售商務艙。",
+    "塔西利航空原有的法國航線（經濟艙 30 公斤、商務艙 40 公斤，另有無託運票種）已不在現行航網，未收錄。",
+    "查不到手提行李件數與尺寸、單件上限、超大、現行超重費、運動器材、樂器、鋰電池與行動電源規定。",
+    "以阿爾及利亞航空（AH）票號開立、含 SF 航段的聯程機票，適用哪一家的行李規則無法確認。"
+  ]
+}

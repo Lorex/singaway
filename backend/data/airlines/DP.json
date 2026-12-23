@@ -1,0 +1,291 @@
+{
+  "iata": "DP",
+  "name": "勝利航空",
+  "nameEn": "Pobeda",
+  "country": "RU",
+  "website": "https://www.flypobeda.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.flypobeda.ru/information/tariff-bundle",
+    "https://www.flypobeda.ru/en/information/tariff-bundle",
+    "https://www.flypobeda.ru/information/luggage_baggage",
+    "https://www.flypobeda.ru/information/luggage_baggage/luggage_alternative",
+    "https://www.flypobeda.ru/information/rates-and-conditions",
+    "https://www.flypobeda.ru/information/transport-regulations",
+    "https://www.flypobeda.ru/information/transport-regulations/trapp2",
+    "https://www.flypobeda.ru/information/transport-regulations/trapp3",
+    "https://www.flypobeda.ru/information/traveling-with-children",
+    "https://www.flypobeda.ru/information/disabilities"
+  ],
+  "notes": "俄羅斯航空集團旗下的廉價航空，只有經濟艙。票種額度國內與國際線相同，現行票種組合自 2025 年 9 月 1 日起適用。免費手提只有一個 36×30×27 公分的空間，不限重；登機箱大小的手提須加購 Hand baggage XL。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Advantageous",
+        "Maximum"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Базовый"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.flypobeda.ru/information/transport-regulations",
+      "quote": "по тарифу «Базовый», норма бесплатного провоза Багажа не предусматривается"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Advantageous",
+        "Выгодный"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxLinearCm": 203,
+      "source": "https://www.flypobeda.ru/information/tariff-bundle",
+      "quote": "«Выгодный»: Провоз в багажном отсеке одного места багажа весом до 10 кг, габариты которого не превышают 203 см по сумме трёх измерений"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Maximum",
+        "Максимум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://www.flypobeda.ru/information/tariff-bundle",
+      "quote": "«Максимум»: Провоз в багажном отсеке одного места багажа весом до 20 кг, габариты которого не превышают 203 см по сумме трёх измерений"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        36,
+        30,
+        27
+      ],
+      "notes": "不限重量。可拆成數件，但全部要能放進 36×30×27 公分的量測框並蓋上蓋子。另可免費帶筆電或平板（貼身保護套）、外套、免稅品（24×32×10 公分內）、長柄傘（海灘傘除外）。",
+      "source": "https://www.flypobeda.ru/information/luggage_baggage",
+      "quote": "Габариты ручной клади не должны превышать 36x30x27 см ... При этом ручная кладь не ограничена по весу"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購登機箱（Hand baggage XL）",
+      "text": "要帶 55×40×25 公分的登機箱須加購 Hand baggage XL，不限重，每人每航班限 1 件。網站價俄羅斯歐洲區內 3,499 盧布起，歐亞之間 4,499 盧布起，國際線 40 歐元起，機場購買較貴。",
+      "source": "https://www.flypobeda.ru/information/luggage_baggage",
+      "quote": "Стоимость на сайте: от 3499 рублей - рейсы внутри европейской части РФ ... от 40 евро - международные рейсы",
+      "pieces": 1,
+      "fee": "RUB 3,499 起／EUR 40 起；機場 RUB 5,000 起／EUR 65"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "可加購 10、20 或 32 公斤的託運行李。網站價俄羅斯歐洲區內 1,799、3,099、5,099 盧布起，歐亞之間稍貴，國際線 19、23、45 歐元起。機場購買較貴，國際線 45、75、105 歐元。",
+      "source": "https://www.flypobeda.ru/information/rates-and-conditions",
+      "quote": "1 место до 10 кг от 1799 руб от 1899 руб от 19 евро; 1 место до 20 кг от 3099 руб; 1 место до 32 кг от 5099 руб",
+      "fee": "網站 RUB 1,799 起／EUR 19 起；機場 RUB 2,899 起／EUR 45 起"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費",
+      "text": "在機場超重 3 公斤內每公斤收 800 盧布或 8 歐元，3 至 9 公斤收 2,599 盧布或 40 歐元，9 至 10 公斤 2,899 盧布起或 45 歐元，10 至 20 公斤 4,999 盧布起或 75 歐元。",
+      "source": "https://www.flypobeda.ru/information/rates-and-conditions",
+      "quote": "Доплата за перевес багажа до 3 кг (за каждый кг) 800 руб 8 евро; от 3 до 9 кг 2599 руб 40 евро",
+      "fee": "每公斤 RUB 800／EUR 8（3 公斤內）"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "託運行李三邊和上限 203 公分。超過者須在機場付超大費，俄羅斯歐洲區內 6,500 盧布，歐亞之間 7,000 盧布，國際線 89 歐元，單件重量不得超過 32 公斤。",
+      "source": "https://www.flypobeda.ru/information/rates-and-conditions",
+      "quote": "Перевозка негабаритного багажа (свыше 203 см по сумме трех измерений, вес 1 места до 32 кг) 6500 руб по европейской части ... 89 евро",
+      "kg": 32,
+      "maxLinearCm": 203,
+      "fee": "RUB 6,500 起／EUR 89"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李與嬰兒車",
+      "text": "不占位的嬰兒沒有手提與託運額度。每名小孩可免費託運 1 台嬰兒車或 1 個提籃，須在報到櫃檯掛牌。汽車座椅託運要付費。",
+      "source": "https://www.flypobeda.ru/information/traveling-with-children",
+      "quote": "Категория клиента «Младенец без места» не включает в себя перевозку ручной клади и багажа",
+      "pieces": 1
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "雪具與冰球裝備",
+      "text": "Advantageous 與 Maximum 票可把 1 件託運行李換成 1 套雪具或冰球裝備，重量上限分別為 10 與 20 公斤，三邊和 203 公分內。單獨加購每套限 20 公斤，網站價國內 2,499 盧布、國際 28 歐元。",
+      "source": "https://www.flypobeda.ru/information/transport-regulations/trapp2",
+      "quote": "возможна замена одного места багажа на один комплект зимнего спортивного снаряжения",
+      "fee": "RUB 2,499／EUR 28（網站）"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車與釣具",
+      "text": "自行車須裝袋或包裝、20 公斤內且三邊和 203 公分內，並事先預訂。釣具每人 1 組，20 公斤內。網站價國內線 2,499 盧布，國際線 28 歐元。",
+      "source": "https://www.flypobeda.ru/information/rates-and-conditions",
+      "quote": "Велосипед (за 1 шт, не более 20 кг и 203 см по сумме трёх измерений) 2499 руб 28 евро",
+      "kg": 20,
+      "maxLinearCm": 203,
+      "fee": "RUB 2,499／EUR 28（網站）"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器要帶進客艙須加購座位，限 32 公斤、38×40×110 公分內，只能透過客服中心預訂。超過限制者以託運行李計費。",
+      "source": "https://www.flypobeda.ru/information/transport-regulations/trapp2",
+      "quote": "Вес такого Багажа не должен превышать 32 кг. Допустимые габариты ... не должны превышать 38х40х110 см",
+      "kg": 32
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源每人最多 2 個，每個不超過 160 Wh，只能手提且須放在隨手可取處，不可放行李架，機上不能充電或使用。100 Wh 內的鋰電池最多 20 顆，100 至 160 Wh 最多 2 顆。",
+      "source": "https://www.flypobeda.ru/information/transport-regulations/trapp3",
+      "quote": "Зарядные банки (powerbanks): ... Размещение запасных батарей на багажных полках запрещено"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "行動不便的旅客可在額度外免費託運 1 台輪椅。電動輪椅只能在報到櫃檯以託運行李交運。拐杖、手杖與可折疊助行器可免費帶進客艙。",
+      "source": "https://www.flypobeda.ru/information/transport-regulations",
+      "quote": "вправе перевезти её бесплатно сверх установленной нормы бесплатного провоза Багажа",
+      "pieces": 1
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物限制",
+      "text": "寵物須付費並放在提籠內，網站價國內線 2,499 盧布起，國際線 40 歐元。飛往阿聯與從烏茲別克出發的航班不收寵物，工作犬與導盲犬除外。",
+      "source": "https://www.flypobeda.ru/information/transport-regulations/trapp2",
+      "quote": "На рейсах, вылетающих в ОАЭ, а также на рейсах, вылетающих из Республики Узбекистан, услуга перевозки животных не предоставляется",
+      "fee": "RUB 2,499 起／EUR 40（網站）"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機行李",
+      "text": "與俄羅斯航空以外的航空公司銜接時，不論行李掛到哪裡，都要在轉機機場領出後重新託運。俄羅斯國內轉國際線可直掛，但經聖彼得堡轉機除外。",
+      "source": "https://www.flypobeda.ru/information/transport-regulations/trapp2",
+      "quote": "Клиенту необходимо получить багаж в транзитном аэропорту и затем заново зарегистрировать багаж"
+    }
+  ],
+  "gaps": [
+    "備用電池條款要求不可放行李架，但手提說明頁未提，採較正式的運送規則附件 3。",
+    "三邊和超過 203 公分的收費表只列機場價，查無網路預購價。"
+  ]
+}

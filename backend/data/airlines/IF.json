@@ -1,0 +1,301 @@
+{
+ "iata": "IF",
+ "name": "Fly Baghdad",
+ "nameEn": "Fly Baghdad",
+ "country": "IQ",
+ "website": "https://www.flybaghdad.iq/en/",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flybaghdad.iq/en/baggage/",
+  "https://www.flybaghdad.iq/en/faq/",
+  "https://www.flybaghdad.iq/en/special-services/",
+  "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+  "https://www.iraqinews.com/iraq/fly-baghdad-resumes-twice-weekly-flights-between-iraq-and-pakistan/",
+  "https://home.treasury.gov/news/press-releases/jy2037"
+ ],
+ "notes": "官網只列一種免費額度，依國內線與國際線區分，不分票種，也沒有提到商務艙。重量出自現行行李頁，件數出自常見問題頁（每張機票託運與手提各 1 件），尺寸、單件上限與運動器材規定出自官網仍連結的 2017 年版條款 PDF。該公司 2024 年 1 月遭美國財政部制裁；新聞報導 2026 年 10 月 21 日起恢復巴格達往返喀拉蚩航線。出發前請確認航班是否營運。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 25,
+   "maxLinearCm": 160,
+   "source": "https://www.flybaghdad.iq/en/baggage/",
+   "quote": "The only baggage allowance is 15 Kg for domestic and 25 for international flights",
+   "notes": "件數出自官網常見問題頁：每張機票可託運 1 件。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IQ"
+   ],
+   "to": [
+    "IQ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 15,
+   "maxLinearCm": 160,
+   "source": "https://www.flybaghdad.iq/en/baggage/",
+   "quote": "The only baggage allowance is 15 Kg for domestic and 25 for international flights",
+   "notes": "件數出自官網常見問題頁：每張機票可託運 1 件。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "Hand baggage allowance per passenger must not exceed 5 kg for Domestic Flights and 7 kg for international Flights with dimensions within 55 x 40 x 20 cms."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IQ"
+   ],
+   "to": [
+    "IQ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "Hand baggage allowance per passenger must not exceed 5 kg for Domestic Flights and 7 kg for international Flights with dimensions within 55 x 40 x 20 cms."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "超重行李費（國際線）",
+   "text": "國際線託運超過 25 公斤的部分按公斤收費。超額行李由航空公司決定是否收運，不保證能上機。",
+   "fee": "每公斤 8 美元",
+   "source": "https://www.flybaghdad.iq/en/baggage/",
+   "quote": "International | 25Kg | 8$"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "IQ"
+   ],
+   "to": [
+    "IQ"
+   ],
+   "scope": "domestic",
+   "title": "超重行李費（國內線）",
+   "text": "伊拉克國內線託運超過 15 公斤的部分按公斤收費。超額行李由航空公司決定是否收運，不保證能上機。",
+   "fee": "每公斤 5 美元",
+   "source": "https://www.flybaghdad.iq/en/baggage/",
+   "quote": "Domestic | 15Kg | 5$"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "單件行李不得超過 31 公斤。達 32 公斤以上的物品不能當行李託運，只能改走貨運。",
+   "kg": 31,
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "The maximum weight permitted per individual piece of baggage is 31kgs with total dimensions of 160cms (W+D+L)."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "單件行李的長、寬、高合計不得超過 160 公分。航空公司不提供超大行李的貨運服務。",
+   "maxLinearCm": 160,
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "No single piece of baggage may exceed this allowance."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李",
+   "text": "未滿 2 歲、不占位的嬰兒可攜帶 7 公斤手提行李。條款的託運額度註明不含嬰兒。",
+   "kg": 7,
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "Infant baggage allowance is(7 kg)Hand baggage ."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "折疊式輪椅可免費託運，不計入行李額度。需要機場輪椅協助者，最晚須在出發前 24 小時提出。官網服務頁註明不收非折疊式與電動輪椅，若有需要請先向航空公司確認。",
+   "source": "https://www.flybaghdad.iq/en/special-services/",
+   "quote": "Folding wheelchairs will be carried free of charge and in addition to the normal free. Please note that non-folding and/or electrical wheelchairs will not be accepted for carriage."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "占位行李（樂器等大件物品）",
+   "text": "需要放在客艙、無法收進置物櫃的物品，須事先聯絡客服中心確認，並按適用票價為該物品多買一個座位。條款沒有另列樂器專屬規定。",
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "Any item which would require it to be loaded into the cabin of the aircraft will attract a charge of the applicable fare for the purchase of an additional seat"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪與高爾夫裝備",
+   "text": "滑雪裝備與高爾夫球具可計入免費託運額度。超出額度時，滑雪裝備按 3 公斤、高爾夫球具按 5 公斤的超重費率收費。",
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "Snowboards/Ski equipment - 3 kgs of applicable excess baggage charge; Golf Clubs/Equipment - 5 kgs"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池代步工具",
+   "text": "以鋰電池為動力的電動平衡車、滑板車與個人代步工具一律不收，報到時也不受理。",
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "Self-balancing electric scooter or personal motorized vehicles, powered by lithium batteries are not accepted on-board Fly Baghdad flights"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提液體限制",
+   "text": "手提行李中的液體、凝膠與膏狀物，每瓶不得超過 100 毫升，並須全部裝入一個 1 公升可重複密封的透明塑膠袋。",
+   "source": "https://www.flybaghdad.iq/en/baggage/",
+   "quote": "Liquids, gels or pastes must be held in individual containers of a maximum 100ml each."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "可另外帶上機的物品",
+   "text": "除手提行李外，還可攜帶外套、手提包、雨傘、少量免稅品與筆記型電腦。",
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "you may carry the following items as cabin baggage; a coat, a handbag/clutch bag, umbrella, small items of tax free goods and a laptop computer."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "大型電視託運",
+   "text": "40 吋以上的液晶或 LED 電視須另外付費，最大可收 60 吋，並視貨艙空間決定是否收運。",
+   "fee": "每台 20 美元，另加處理費",
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "Fly Baghdad will charge USD 20 plus a handling fee per LCD or LED for any TV measuring 40\" (inches) and above."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "不收運動物或寵物。",
+   "source": "https://www.flybaghdad.iq/index.php/wp-content/uploads/2017/12/terms-conditions.pdf",
+   "quote": "The airline is unable to accept animals/pets for carriage on our aircraft."
+  }
+ ],
+ "gaps": [
+  "尺寸、單件上限、運動器材、電視與寵物規定只見於 2017 年版條款 PDF，現行網頁未重述，也未公布更新版。",
+  "輪椅規定互相矛盾：服務頁不收非折疊與電動輪椅，條款 PDF 則說密封式電池輪椅可託運。已採服務頁。",
+  "官網未說明是否有商務艙。第三方平台多稱只有經濟艙，另有平台列出商務艙 32 公斤，查無官方依據，未採用。",
+  "查不到行動電源的規定，也沒有樂器專屬規定（只有占位行李的通則）。",
+  "初稿寫「2026 年 8 月解除美國制裁」，本次找不到可核對的來源，已刪除；目前是否仍受制裁未能確認。",
+  "恢復營運只有新聞報導佐證，官網未公布現行航線表。"
+ ]
+}

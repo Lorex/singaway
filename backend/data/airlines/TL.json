@@ -1,0 +1,198 @@
+{
+ "iata": "TL",
+ "name": "Airnorth",
+ "nameEn": "Airnorth",
+ "country": "AU",
+ "website": "https://www.airnorth.com.au",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airnorth.com.au/plan/baggage-services/checked-baggage/",
+  "https://www.airnorth.com.au/plan/baggage-services/carry-on-baggage/",
+  "https://www.airnorth.com.au/plan/fare-information/fees/",
+  "https://www.airnorth.com.au/plan/fare-information/fare-types/air-sale/",
+  "https://www.airnorth.com.au/plan/baggage-services/excess-baggage/",
+  "https://www.airnorth.com.au/plan/baggage-services/sporting-equipment/",
+  "https://www.airnorth.com.au/plan/baggage-services/dangerous-goods/",
+  "https://www.darwinairport.com.au/help-and-contact/airline-contacts",
+  "https://northernterritory.com/plan/getting-here-and-around/air",
+  "https://en.wikipedia.org/wiki/Airnorth",
+  "https://www.alternativeairlines.com/airnorth"
+ ],
+ "notes": "澳洲達爾文的區域航空，只有經濟艙（艙等依訂票平台，第三方資料）。額度依執飛機型而定，不分票種：E170／E190 噴射機託運 20 公斤、手提 9 公斤；E120 螺旋槳機託運 15 公斤、手提 4 公斤。官網封鎖自動存取，數字與引文取自搜尋引擎對官網行李頁的摘要，不是逐字原文，訂票前請再到官網行李頁確認。國際線（帝利）的託運額度未查到。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "E170/E190",
+    "E120"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "E170/E190"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "rbd": true,
+   "notes": "依執飛機型區分，不是票種。引文為搜尋摘要。",
+   "source": "https://www.airnorth.com.au/plan/baggage-services/checked-baggage/",
+   "quote": "Domestic flights on the E170/E190 get 20kg, and one piece can't go over 32kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "E120"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "rbd": true,
+   "notes": "依執飛機型區分，不是票種。票價頁另寫 13 公斤保證加 7 公斤候補。引文為搜尋摘要。",
+   "source": "https://www.airnorth.com.au/plan/baggage-services/checked-baggage/",
+   "quote": "E120 aircraft allow 15kg of checked baggage per adult and child."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "E170/E190"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 9,
+   "personalPieces": 1,
+   "notes": "依執飛機型區分，不是票種。官網頁面明列 E170；E190 依託運頁同組處理。引文為搜尋摘要。",
+   "source": "https://www.airnorth.com.au/plan/baggage-services/carry-on-baggage/",
+   "quote": "The carry-on page lists a 9kg carry-on allowance per adult and child on the E170."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "E120"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 4,
+   "personalPieces": 1,
+   "notes": "依執飛機型區分，不是票種。引文為搜尋摘要。",
+   "source": "https://www.airnorth.com.au/plan/baggage-services/carry-on-baggage/",
+   "quote": "For the E120, the complimentary carry-on allowance is 4kg per adult and child."
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "額度依機型而定",
+   "text": "行李額度由執飛機型決定。E170／E190 可託運 20 公斤、手提 9 公斤，E120 可託運 15 公斤、手提 4 公斤。手提包、筆記型電腦等小型個人物品可另外攜帶一件。",
+   "source": "https://www.airnorth.com.au/plan/baggage-services/carry-on-baggage/",
+   "quote": "Handbags, laptops and similar small items count as a separate personal item."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李候補載運",
+   "text": "E120 託運超過 13 公斤、E170 超過 20 公斤的部分採候補載運，不保證與旅客同班抵達。必需品請放在保證載運的重量內。超額行李以 5 公斤為單位計費，出發 24 小時前預先加購比在機場付費便宜。",
+   "source": "https://www.airnorth.com.au/plan/baggage-services/excess-baggage/",
+   "quote": "Pre-paying extra baggage up to 24 hours before departure is cheaper than paying at the airport."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "E170／E190 國內線的任何單件託運行李不得超過 32 公斤。",
+   "kg": 32,
+   "scope": "domestic",
+   "source": "https://www.airnorth.com.au/plan/baggage-services/checked-baggage/",
+   "quote": "Domestic flights on the E170/E190 get 20kg, and one piece can't go over 32kg."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童額度與成人相同",
+   "text": "兒童的託運與手提額度和成人相同，依執飛機型而定。",
+   "source": "https://www.airnorth.com.au/plan/baggage-services/checked-baggage/",
+   "quote": "E120 aircraft allow 15kg of checked baggage per adult and child."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材可計入託運額度，超過額度時按超額行李處理。單件未滿 32 公斤且長度不超過 115 公分可當行李託運，過大或過重者可能須改走貨運。高爾夫球袋與折疊式球車只能託運。",
+   "kg": 32,
+   "source": "https://www.airnorth.com.au/plan/baggage-services/sporting-equipment/",
+   "quote": "An item under 32 kg and no longer than 115 cm can be checked as baggage."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源只能手提",
+   "text": "行動電源只能放手提行李。100 Wh 以下可攜帶，100 Wh 至 160 Wh 須先取得航空公司核准。",
+   "source": "https://www.airnorth.com.au/plan/baggage-services/dangerous-goods/",
+   "quote": "Loose lithium-ion power banks up to 100Wh are permitted as carry-on only, and those between 100Wh and 160Wh need airline approval"
+  }
+ ],
+ "gaps": [
+  "airnorth.com.au 以 Cloudflare 封鎖存取（HTTP 403），未繞過。內容取自兩次官網搜尋摘要，引文不是逐字原文，待人工核對。",
+  "E120 託運額度官網前後不一：行李頁與促銷頁寫 15 公斤，費用頁與 Air Sale、Air Saver、Air Flex 票價頁寫 13 公斤保證加 7 公斤候補。採較新的行李頁，最低保證可能只有 13 公斤。",
+  "達爾文至帝利國際線（依維基百科仍列為航點）的託運額度未查到，行李頁的 20 公斤只寫國內線。",
+  "手提尺寸未取得官網數字。訂票平台寫 E170 為 56 x 36 x 23 公分、E120 為 48 x 34 x 21 公分，但該頁部分內容過時，未採用。",
+  "超額行李頁的費率顯示為 0 元且標示 2019 年 11 月生效，未採用。嬰兒額度與推車、一般行李尺寸上限、樂器的規定未取得，官網另有嬰兒頁面，待人工補上。"
+ ]
+}

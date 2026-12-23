@@ -1,0 +1,287 @@
+{
+ "iata": "YP",
+ "name": "普雷米亞航空",
+ "nameEn": "Air Premia",
+ "country": "KR",
+ "website": "https://www.airpremia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airpremia.com/kr/en/support/baggage/free-baggage",
+  "https://www.airpremia.com/a/en/support/baggage/free-baggage",
+  "https://www.airpremia.com/kr/ko/support/baggage/over-balance",
+  "https://www.airpremia.com/a/en/terms/transit",
+  "https://www.airpremia.com/ticket/fare?tab=fare&type=premia42",
+  "https://www.airpremia.com/a/en/inflight/class-service/ey",
+  "https://www.airpremia.com/a/en/inflight/class-service/pe",
+  "https://www.kayak.com/AIR-PREMIA.YP.airline.html"
+ ],
+ "notes": "以仁川為基地，目前只飛國際線。Wide Premium 對應豪華經濟艙，有 Standard 與 Flex 兩種票種，託運額度依航線計算。官網有機器人驗證，未能開啟；內容取自搜尋引擎對官網頁面的摘要，quote 不是逐字原文。各票種託運件數與重量、手提件數與重量，另以 Kayak 航空公司介紹頁逐項核對相符（第三方資料）。官網的「美洲航線」目前都是美國航點，因此以 US 表示。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Lite",
+    "Economy Light",
+    "라이트"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "source": "https://www.airpremia.com/kr/en/support/baggage/free-baggage",
+   "quote": "搜尋摘要：미주 외 노선 이코노미 라이트 15kg 1개"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Flex",
+    "Economy Standard",
+    "Economy Flex",
+    "스탠다드",
+    "플렉스"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.airpremia.com/kr/en/support/baggage/free-baggage",
+   "quote": "搜尋摘要：미주 외 노선 이코노미 플렉스·스탠다드 23kg 1개"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Lite",
+    "Economy Light",
+    "라이트"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.airpremia.com/kr/en/support/baggage/free-baggage",
+   "quote": "搜尋摘要：미주 노선 이코노미 라이트 23kg 1개"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Flex",
+    "Economy Standard",
+    "Economy Flex",
+    "스탠다드",
+    "플렉스"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.airpremia.com/kr/en/support/baggage/free-baggage",
+   "quote": "搜尋摘要：미주 노선 이코노미 플렉스·스탠다드 23kg 2개"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 32,
+   "source": "https://www.airpremia.com/kr/en/support/baggage/free-baggage",
+   "quote": "搜尋摘要：미주 외 노선 프리미엄 이코노미 32kg 1개"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.airpremia.com/kr/en/support/baggage/free-baggage",
+   "quote": "搜尋摘要：미주 노선 프리미엄 이코노미 32kg 2개"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.airpremia.com/a/en/support/baggage/free-baggage",
+   "quote": "搜尋摘要：economy seats allow only one piece of baggage, also being 10 kg or less, including personal items",
+   "personalPieces": 0
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.airpremia.com/a/en/support/baggage/free-baggage",
+   "quote": "搜尋摘要：Wide Premium seats allow two pieces of baggage, each being 10 kg or less"
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "經濟艙只能帶 1 件上機",
+   "text": "經濟艙的 1 件手提已包含個人物品，筆電包、手提包、小背包與免稅品袋都算在內，不能另外多帶一件。",
+   "source": "https://www.airpremia.com/a/en/support/baggage/free-baggage",
+   "quote": "搜尋摘要：including personal items such as document bags, laptop bags, handbags, small backpacks, or small duty-free items"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "Light 票種超重",
+   "text": "經濟艙 Light 票種在美洲以外航線只含 15 公斤，超過的部分按公斤加收費用。在機場才加購時，適用機場價。",
+   "source": "https://www.airpremia.com/kr/ko/support/baggage/over-balance",
+   "quote": "搜尋摘要：이코노미 라이트 운임은 15kg를 넘으면 1kg당 추가 요금이 부과됩니다"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "轉機往返美洲的額度",
+   "text": "行程以轉機方式往返美洲時，全程適用美洲航線的免費託運額度。",
+   "source": "https://www.airpremia.com/a/en/terms/transit",
+   "quote": "搜尋摘要：a passenger on a connecting journey to or from the Americas gets the free baggage allowance for the American route"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "出發地機場的手提限制",
+   "text": "手提件數可能因機型限制或出發地機場的規定而減少，出發前請看官網公告。",
+   "source": "https://www.airpremia.com/a/en/support/baggage/free-baggage",
+   "quote": "搜尋摘要：carry-on allowances may be changed or restricted depending on aircraft limitations and airport regulations"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "與大韓航空聯程的行李直掛",
+   "text": "從美國出發、經首爾轉乘大韓航空到東京、大阪、曼谷或新加坡等地，若開在同一張機票，行李會自動轉運到目的地。此為第三方資料，出發前請向航空公司確認。",
+   "source": "https://www.kayak.com/AIR-PREMIA.YP.airline.html",
+   "quote": "you can book a single ticket from the US to destinations like Tokyo, Osaka, Bangkok, and Singapore via Seoul, with baggage transferred automatically"
+  }
+ ],
+ "gaps": [
+  "官網回應 Cloudflare 驗證頁，未繞過，核對時也無法重開原頁。整理與核對兩輪的搜尋額度都已用盡，無法再查超件、超重、超大費用表。",
+  "託運行李的三邊和上限沒有查到官方數字。第三方訂票平台 Alternative Airlines 寫國際線 158 公分，但該頁資料較舊，未採用。",
+  "官網經濟艙介紹頁寫「美洲 2 件、其他 1 件，每件 23 公斤」，沒有區分 Light。票價頁出現的 32 公斤判斷是 Wide Premium 的額度。已採用免費行李頁按票種列出的數字。",
+  "嬰兒、單件重量上限、運動器材、樂器、行動電源、寵物與會員加額都沒有查到官方內容，未列入。",
+  "Light 在官方頁面也寫作 Lite，兩種寫法都已列入 families。",
+  "檀香山是否算官網的「美洲航線」沒有查到明文，目前隨美國一併採用美洲額度。",
+  "Kayak 沒有另外列出 Wide Premium 的 Flex 託運額度，只說 Flex 的差別在改票與退票費；官網摘要也不分票種，因此視為同額度。",
+  "手提尺寸 55×40×20 公分來自官網摘要，核對時只有第三方訂票平台 Alternative Airlines 的相同數字可佐證。"
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "iata": "IU",
+ "name": "超級噴射航空",
+ "nameEn": "Super Air Jet",
+ "country": "ID",
+ "website": "https://www.superairjet.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://help.superairjet.com/article/super-kuota-bagasi-gratis/593",
+  "https://help.superairjet.com/article/super-bagasi-kabin/591",
+  "https://help.superairjet.com/article/super-perhatian-untuk-bagasi-tercatat/592",
+  "https://help.superairjet.com/article/surfboard-/597",
+  "https://help.superairjet.com/article/bagasi-prabayar--prepaid-baggage/594",
+  "https://help.superairjet.com/article/apa-itu-special-baggage/596",
+  "https://help.superairjet.com/article/-syarat-terbang-bersama-bayi-infant/644",
+  "https://help.superairjet.com/article/ingin-terbang-bawa-hewan-peliharaan-/598",
+  "https://help.superairjet.com/article/-ketentuan-membawa-bateraipower-bank-di-pesawat/648",
+  "https://www.lionair.co.id/en/terms-conditions",
+  "https://www.lionair.co.id/docs/default-source/default-document-library/price-list-iu.pdf?sfvrsn=34b97f0a_26",
+  "https://www.lionair.co.id/en/about-us/newsroom/2025/04/08/must-know!-rules-for-carrying-power-banks-in-aircraft-cabins-for-flight-safety"
+ ],
+ "notes": "獅航集團的廉價航空，只有經濟艙，國內線與國際線託運都是 10 公斤，適用 2025-07-17 起開立的機票。更早開立的機票為 15 或 20 公斤，依航線而定。官網以總重計算，沒有件數限制，每件最重 32 公斤。資料取自超級噴射航空說明中心與獅航集團條款。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 10,
+   "source": "https://help.superairjet.com/article/super-kuota-bagasi-gratis/593",
+   "quote": "Mulai berlaku Tanggal 17 Juli 2025 Date OF issued (DOI) … SuperAirJet(IU) | Ekonomi | 10 kg | 10 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ID"
+   ],
+   "to": [
+    "ID"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "source": "https://help.superairjet.com/article/super-kuota-bagasi-gratis/593",
+   "quote": "Mulai berlaku Tanggal 17 Juli 2025 Date OF issued (DOI) … SuperAirJet(IU) | Ekonomi | 10 kg | 10 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://help.superairjet.com/article/super-bagasi-kabin/591",
+   "quote": "SUPER AIR JET | BOEING AIRBUS | 7 KG | 40 x 30 x 20 | 1 buah + 1 Barang pribadi"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒沒有託運額度",
+   "text": "不占位嬰兒沒有免費託運行李額度。機上食用的嬰兒食品與嬰兒提籃，可在隨身額度之外免費帶上機。",
+   "source": "https://help.superairjet.com/article/super-bagasi-kabin/591",
+   "quote": "Harap perhatikan Bayi tanpa kursi tidak berhak mendapatkan Bagasi Check-in Gratis"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車免費",
+   "text": "有買嬰兒票的旅客可把嬰兒車用到機門口再免費交運，不占託運額度，報到時請先索取行李標籤。沒有嬰兒票時，嬰兒車算一般託運行李。",
+   "source": "https://help.superairjet.com/article/apa-itu-special-baggage/596",
+   "quote": "Penumpang dengan pembelian tiket bayi (infant) dapat menggunaan baby stoller sampai dengan ruang tunggu dan membagasikannya di depan pintu pesawat"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅免費託運",
+   "text": "行動不便旅客的輪椅可用到機門口再免費交運，不占託運額度，但不適用電動輪椅。自己不使用的輪椅算一般託運行李。",
+   "source": "https://help.superairjet.com/article/apa-itu-special-baggage/596",
+   "quote": "Jika kursi roda dibawa dengan tanpa dipergunakan , maka akan dianggap sebagai bagasi biasa"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購託運行李",
+   "text": "起飛 6 小時前可在官網等管道預購 5 至 30 公斤，每人最多 30 公斤，比機場付超重費便宜。用不完的重量不退，單獨退預購行李也不予退款。",
+   "source": "https://help.superairjet.com/article/bagasi-prabayar--prepaid-baggage/594",
+   "quote": "Prepaid Baggage dibeli maksimal 6 jam sebelum jam keberangkatan. Maksimal Prepaid Baggage yang bisa di beli sejumlah 30 KG.",
+   "fee": "依航線定價，例如雅加達往峇里島列 44,200 印尼盾（2026-11-01 起，價目表未標計價單位）"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限與超重費",
+   "text": "每件託運行李最重 32 公斤。超過免費額度與預購額度的部分，在機場依航線收超重費，零頭 0.1 至 0.5 公斤捨去，0.6 至 0.9 公斤進位。",
+   "source": "https://help.superairjet.com/article/super-perhatian-untuk-bagasi-tercatat/592",
+   "quote": "Maksimum berat bagasi per-piece sebagai bagasi tercatat adalah 32 (tiga puluh dua) KG.",
+   "kg": 32,
+   "fee": "依航線定價，例如雅加達往峇里島列 49,000 印尼盾（2026-11-01 起，價目表未標計價單位）"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "紙箱、保麗龍箱等不算免費額度",
+   "text": "紙箱、保麗龍箱、木棧板、貨櫃箱或布袋包裝的行李，超過 35×35×30 公分就不算免費額度，須按超重行李付費，最低以 5 公斤計，或改走貨運。",
+   "source": "https://www.lionair.co.id/en/terms-conditions",
+   "quote": "Above type of baggage will be applied as Excess Baggage, with minimum payment of 5 Kg EBT (if the weight less than 5 Kg)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "一般運動器材計入託運額度",
+   "text": "行李箱、運動器材與醫療器材可計入免費託運額度，超過 10 公斤的部分另付費。衝浪板與自行車另收處理費，預購行李也不包含這筆費用。",
+   "source": "https://www.lionair.co.id/en/terms-conditions",
+   "quote": "The following types of baggage are included as Free Baggage Allowance: Travelling Bag & Luggage; Sport equipment; Medical equipment; Musical instrument"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板",
+   "text": "衝浪板不適用免費額度與預購行李，每件每航段另收處理費，並須填寫特殊行李表。單件最重 23 公斤，長度上限 230 公分。",
+   "source": "https://help.superairjet.com/article/surfboard-/597",
+   "quote": "Untuk pesawat jenis Jet Super Air Jet (IU), panjang maksimal surfboard adalah 230 cm.",
+   "kg": 23,
+   "fee": "依購票地：台灣 820 新台幣、印尼 400,000 印尼盾、新加坡 40 新幣、馬來西亞 120 馬幣、其他 40 美元"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器計入託運額度",
+   "text": "樂器可計入免費託運額度，超過 10 公斤的部分須付超重費或事先預購。",
+   "source": "https://www.lionair.co.id/en/terms-conditions",
+   "quote": "The following types of baggage are included as Free Baggage Allowance: … Musical instrument"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "只能隨身，不可託運，也不能放座位上方置物櫃，機上不得使用。官網列的容量上限為 100 瓦時，超過 160 瓦時禁帶；介於兩者之間時，集團公告允許最多 2 個、合計不超過 160 瓦時，請先向航空公司確認。",
+   "source": "https://help.superairjet.com/article/-ketentuan-membawa-bateraipower-bank-di-pesawat/648",
+   "quote": "Kapasitas maksimal power bank yang diperbolehkan: 100 Wh atau 20.000 mAh"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "集團內轉機的託運額度",
+   "text": "從印尼出發、只轉搭獅航集團航班時，採各航空中最高的託運額度。從印尼以外出發，或搭配集團外航空時，以各段機票所載為準。",
+   "source": "https://help.superairjet.com/article/super-kuota-bagasi-gratis/593",
+   "quote": "mengacu pada kuota terbesar setelah dibandingkan antara dua atau lebih maskapai/segmen penerbangan yang digunakan."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際轉印尼國內線須重新託運",
+   "text": "從國外飛抵印尼再轉國內線時，須在轉機機場領行李、過海關後重新交運。從印尼國內線轉國際線則直掛到終點。",
+   "source": "https://help.superairjet.com/article/super-perhatian-untuk-bagasi-tercatat/592",
+   "quote": "Rute Penerbangan lanjutan dari Internasioanal ke Domestik (Indonesia), Bagasi tercatat wajib diambil dan di laporkan kembali saat Transit"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物限國內線且限部分飛機",
+   "text": "只有印尼國內線、且由指定的 8 架飛機執飛時可載寵物。須裝在防漏可上鎖的籠子，並附有效期 3 天的檢疫文件。寵物連籠一律按超重行李付費，最低以 5 公斤計，不能用預購行李抵。",
+   "source": "https://help.superairjet.com/article/ingin-terbang-bawa-hewan-peliharaan-/598",
+   "quote": "Berat hewan dan kandang tidak termasuk dalam kategori bagasi prabayar (prepaid baggage)"
+  }
+ ],
+ "gaps": [
+  "說明中心 2024 年 4 月版的隨身與特殊行李頁仍寫免費託運 20 公斤，2025-06-25 更新的託運頁與集團條款都是 10 公斤，採後者。",
+  "自行車處理費與重量上限查不到 IU 專屬說明，峇迪航空（ID）的金額沒有套用。",
+  "價目表只列各航線金額，沒有標示計價單位，未在費用中斷言。",
+  "官網沒有寫託運行李的三邊總和上限。",
+  "會員加額沒有找到官方說明。",
+  "100 至 160 瓦時的行動電源，IU 說明頁（2025-07-22 更新）沒有明說能否攜帶，集團 2025 年 4 月公告則允許。",
+  "輪椅、嬰兒車與寵物說明頁為 2024 年版，沒有更新的版本可對照。"
+ ]
+}

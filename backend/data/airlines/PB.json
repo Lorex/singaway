@@ -1,0 +1,438 @@
+{
+  "iata": "PB",
+  "name": "PAL Airlines",
+  "nameEn": "PAL Airlines",
+  "country": "CA",
+  "website": "https://palairlines.ca",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://palairlines.ca/travel-hub/baggage/",
+    "https://palairlines.ca/travel-hub/fares/",
+    "https://palairlines.ca/travel-hub/travelling-with-pets/",
+    "https://palairlines.ca/wp-content/uploads/2026/07/PAL_Local_Domestic_Tariff-CTA_No._3_Rev-8.pdf",
+    "https://airborealis.ca/travel-hub/baggage/",
+    "https://airborealis.ca/wp-content/uploads/2025/10/Air-Borealis-Local-Domestic-Tariff-Amendment-1-October-01-2025.pdf"
+  ],
+  "notes": "加拿大紐芬蘭與拉布拉多省的區域航空，自售定期航班都在加拿大國內，只有經濟艙。額度依現行國內線運價規章第 8 次修訂（2025-12-10）與官網。50 磅是所有託運行李的合計重量。規章金額未含稅，官網以區間標示，上限為含稅價。拉布拉多北岸 6 個機場與古斯灣之間由子公司 Air Borealis 飛行，依該公司規章另列。代 Air Canada Express 營運的航班以 AC 開票，不在本檔範圍。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Standard",
+        "Flexible",
+        "Freedom"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://palairlines.ca/wp-content/uploads/2026/07/PAL_Local_Domestic_Tariff-CTA_No._3_Rev-8.pdf",
+      "quote": "BASIC $40 $80"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://palairlines.ca/wp-content/uploads/2026/07/PAL_Local_Domestic_Tariff-CTA_No._3_Rev-8.pdf",
+      "quote": "STANDARD $20 $40"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexible"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://palairlines.ca/wp-content/uploads/2026/07/PAL_Local_Domestic_Tariff-CTA_No._3_Rev-8.pdf",
+      "quote": "FLEXIBLE Free $40"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Freedom"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 23,
+      "maxLinearCm": 158,
+      "source": "https://palairlines.ca/wp-content/uploads/2026/07/PAL_Local_Domestic_Tariff-CTA_No._3_Rev-8.pdf",
+      "quote": "two (2) pieces of checked baggage up to a maximum combined weight of 50 lbs … FREEDOM Free Free"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "YDP",
+        "YHO",
+        "YMN",
+        "YNP",
+        "YSO",
+        "YRG"
+      ],
+      "to": [
+        "YDP",
+        "YHO",
+        "YMN",
+        "YNP",
+        "YSO",
+        "YRG",
+        "YYR"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 23,
+      "maxLinearCm": 158,
+      "source": "https://airborealis.ca/wp-content/uploads/2025/10/Air-Borealis-Local-Domestic-Tariff-Amendment-1-October-01-2025.pdf",
+      "quote": "Air Borealis will transport two (2) pieces of checked baggage up to a maximum of 50 lbs, presented by such passenger, between such points, at no cost."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 6,
+      "maxCm": [
+        41,
+        30,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        30,
+        25,
+        20
+      ],
+      "source": "https://palairlines.ca/wp-content/uploads/2026/07/PAL_Local_Domestic_Tariff-CTA_No._3_Rev-8.pdf",
+      "quote": "1 (Free of Charge) 13 lbs 12x16x10 inches"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "YDP",
+        "YHO",
+        "YMN",
+        "YNP",
+        "YSO",
+        "YRG"
+      ],
+      "to": [
+        "YDP",
+        "YHO",
+        "YMN",
+        "YNP",
+        "YSO",
+        "YRG",
+        "YYR"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        30,
+        25,
+        20
+      ],
+      "source": "https://airborealis.ca/wp-content/uploads/2025/10/Air-Borealis-Local-Domestic-Tariff-Amendment-1-October-01-2025.pdf",
+      "quote": "Carry-on baggage is not permitted on Twin Otter aircraft. Air Borealis permits 1 personal item and 1 item for Sky Check service."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "付費託運與超件",
+      "text": "Basic 票第 1 件 40 至 46 加元、第 2 件 80 至 92 加元；Standard 票第 1 件 20 至 23 加元、第 2 件 40 至 46 加元；Flexible 票第 1 件免費、第 2 件 40 至 46 加元。所有票種的第 3 件都是 100 至 115 加元。付費行李仍受合計 50 磅（23 公斤）限制。",
+      "fee": "CAD 20–115／件",
+      "source": "https://palairlines.ca/travel-hub/baggage/",
+      "quote": "3rd Bag $100 – $115"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "超重費與單件 32 公斤上限",
+      "text": "託運行李合計超過 50 磅（23 公斤）就算超額，每件 50 至 70 磅（23 至 32 公斤）的行李收 100 至 115 加元，並視空位承運。單件超過 70 磅（32 公斤）不收託運，要改走 PAL 貨運。",
+      "kg": 32,
+      "fee": "CAD 100–115／件",
+      "source": "https://palairlines.ca/travel-hub/baggage/",
+      "quote": "Bags weighing between 50Ibs and 70 lbs are subject to excess baggage fees of $100.00 – $115.00."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "託運尺寸上限",
+      "text": "每件託運行李長寬高合計不得超過 158 公分（62 英吋）。超過就算超大行李，依超額行李收費，規章定價為每件 100 加元另加稅。",
+      "fee": "CAD 100＋稅／件",
+      "source": "https://palairlines.ca/wp-content/uploads/2026/07/PAL_Local_Domestic_Tariff-CTA_No._3_Rev-8.pdf",
+      "quote": "A piece of baggage whose dimensions exceed this maximum is considered oversized"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "帶嬰兒搭機",
+      "text": "尿布包可以當成個人物品，與手提行李一起帶上機。未滿 2 歲的嬰兒由大人抱著可免票。官網沒有給嬰兒另外的託運額度，也沒寫嬰兒車和安全座椅是否免費，請先向航空公司確認。",
+      "source": "https://palairlines.ca/travel-hub/baggage/",
+      "quote": "are welcome to bring on a small purse, personal bag, or diaper bag in addition to your one piece of larger carry-on luggage"
+    },
+    {
+      "category": "other",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "免費登機口託運（Sky Check）",
+      "text": "每位旅客可在登機時免費交運 1 件行李，由地勤放進貨艙。限重 13 磅（約 6 公斤），尺寸上限 53 × 23 × 38 公分，不占用一般託運額度。拉布拉多北岸航線的尺寸上限較小。",
+      "pieces": 1,
+      "kg": 6,
+      "source": "https://palairlines.ca/wp-content/uploads/2026/07/PAL_Local_Domestic_Tariff-CTA_No._3_Rev-8.pdf",
+      "quote": "1 (Free of Charge) 13 lbs 21x9x15 inches (53 x 23 x 38 cm)"
+    },
+    {
+      "category": "route",
+      "from": [
+        "YDP",
+        "YHO",
+        "YMN",
+        "YNP",
+        "YSO",
+        "YRG"
+      ],
+      "to": [
+        "YDP",
+        "YHO",
+        "YMN",
+        "YNP",
+        "YSO",
+        "YRG",
+        "YYR"
+      ],
+      "title": "拉布拉多北岸航線不能帶手提行李",
+      "text": "Air Borealis 以 Twin Otter 小飛機飛行，不能帶手提行李進客艙，只能帶 1 件個人物品。另可免費用 Sky Check 交運 1 件，限重 13 磅（約 6 公斤）、30 × 41 × 25 公分。託運 2 件合計 50 磅以內免費。",
+      "source": "https://airborealis.ca/travel-hub/baggage/",
+      "quote": "Air Borealis does not allow for carry-on baggage due to aircraft limitations and restrictions."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "運動器材",
+      "text": "冰球袋（含球桿）、滑雪用具、高爾夫球袋、釣具各算 1 件託運行李，依票種收費，超過 50 磅則按超額行李計費。高爾夫球具要裝硬殼箱。運動器材都要簽有限責任標籤。",
+      "source": "https://palairlines.ca/travel-hub/baggage/",
+      "quote": "Hockey bag and hockey stick are considered one (1) piece of baggage"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "腳踏車與大型器材",
+      "text": "腳踏車每人限 1 輛，不占託運額度，另收 100 至 115 加元。龍頭要轉成側向固定、拆下踏板、輪胎放掉部分氣。獨木舟、衝浪板等大型器材只能走 PAL 貨運。",
+      "fee": "CAD 100–115／輛",
+      "source": "https://palairlines.ca/travel-hub/baggage/",
+      "quote": "One bike per passenger in addition to the baggage allowance"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "樂器",
+      "text": "樂器可當手提、Sky Check 或託運行李，須符合各自的尺寸與重量限制，託運時依票種收費。交運時應裝硬殼箱，否則要簽免責標籤。價值超過 2,100 加元的樂器要改走 PAL 貨運。",
+      "source": "https://palairlines.ca/travel-hub/baggage/",
+      "quote": "PAL Airlines accepts musical instruments as carry-on, sky check or checked baggage"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "含鋰電池裝置勿託運",
+      "text": "官網把筆電、手機、平板、行動充電器、相機、空拍機、電子菸等含鋰電池的裝置列為不可放進託運行李的物品。遭加拿大政府召回的 Anker 行動電源 A1647、A1681、A1689 一律不能帶上飛機。",
+      "source": "https://palairlines.ca/travel-hub/baggage/",
+      "quote": "The following Anker have been recalled by the Government of Canada and are not permitted on board PAL Airlines flights."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "輔具免費",
+      "text": "行動輔具與其他輔助器材在一般額度外免費優先載運。座位少於 60 席的飛機可能因艙門或重量限制，無法承運電動輪椅、代步車或硬骨架輪椅。",
+      "source": "https://palairlines.ca/wp-content/uploads/2026/07/PAL_Local_Domestic_Tariff-CTA_No._3_Rev-8.pdf",
+      "quote": "free of charge, in addition to the regular baggage allowance, and as priority baggage, mobility aids"
+    },
+    {
+      "category": "member",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "軍人免費託運 2 件",
+      "text": "現役軍人、退伍軍人、後備軍人與加拿大遊騎兵出示有效軍方證件，可免費託運 2 件，合計不超過 50 磅（23 公斤），超出部分也不收超額費。公務和私人旅行都適用。",
+      "pieces": 2,
+      "kg": 23,
+      "source": "https://palairlines.ca/travel-hub/fares/",
+      "quote": "Eligible members are entitled to check up to 2 pieces of checked baggage, up to a combined weight of 50 lbs free of charge."
+    },
+    {
+      "category": "member",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "Air Miles 兌換機票",
+      "text": "以 Air Miles 點數兌換的機票不含免費託運，第 1、2 件各收 40 加元另加稅，合計不得超過 50 磅（23 公斤）。",
+      "fee": "CAD 40＋稅／件",
+      "source": "https://palairlines.ca/wp-content/uploads/2026/07/PAL_Local_Domestic_Tariff-CTA_No._3_Rev-8.pdf",
+      "quote": "62 linear inches $40.00 CDN plus applicable taxes"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "寵物",
+      "text": "小型貓狗可進客艙，費用 50 至 57.5 加元，籠子算 1 件手提，最大 14.5 × 15 × 11 英吋。貓狗託運費用 100 至 115 加元，連籠最重 45 公斤。須滿 10 週大。Air Borealis 航班不收客艙寵物，10 月 15 日至 4 月 15 日也不收託運寵物。",
+      "fee": "CAD 50–115／單程",
+      "source": "https://palairlines.ca/travel-hub/travelling-with-pets/",
+      "quote": "Passengers travelling with pets in the cabin will be subject to a fee of $50-$57.50"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "年節期間停收寵物託運",
+      "text": "2026 年 12 月 18 日至 2027 年 1 月 1 日暫停收受託運寵物，這段期間裝籠寵物不能當託運行李。",
+      "source": "https://palairlines.ca/travel-hub/travelling-with-pets/",
+      "quote": "temporary suspension on pets travelling as checked baggage from December 18, 2026, to January 1, 2027"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "獵槍與彈藥",
+      "text": "步槍與獵槍只能託運，要退彈、上鎖並填寫槍枝申報單，依票種收託運費。彈藥每人最多 5 公斤，須與槍枝分開包裝。",
+      "source": "https://palairlines.ca/travel-hub/baggage/",
+      "quote": "A maximum of 5 kgs or 10 lbs of ammunition per passenger will be accepted."
+    }
+  ],
+  "gaps": [
+    "手提尺寸矛盾：官網寫 21 × 9 × 15 英吋，運價規章寫 12 × 16 × 10 英吋，前者在規章中是 Sky Check 的尺寸。本檔採用規章。",
+    "個人物品尺寸矛盾：官網寫 16 × 6 × 13 英吋，規章寫 10 × 12 × 8 英吋。本檔採用規章。",
+    "彈藥上限官網同時寫 5 公斤和 10 磅，兩者不相等，本檔照錄公斤數。",
+    "查不到嬰兒託運額度，也查不到人用嬰兒車、安全座椅是否免費。",
+    "查不到行動電源的容量與數量上限。",
+    "Air Borealis 票價頁的票種說明仍寫 Standard 票要付託運費，與該頁開頭、行李頁和規章寫的免費 2 件矛盾。本檔採用規章。",
+    "Air Borealis 沒有查到自己的 IATA 代碼，推定以 PB 航班販售；6 個北岸機場名單依維基百科。"
+  ]
+}

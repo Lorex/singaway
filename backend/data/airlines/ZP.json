@@ -1,0 +1,261 @@
+{
+ "iata": "ZP",
+ "name": "Paranair",
+ "nameEn": "Paranair",
+ "country": "PY",
+ "website": "https://www.paranair.com",
+ "status": "suspended",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.paranair.com/equipaje/",
+  "https://www.paranair.com/equipajes-especiales/",
+  "https://www.paranair.com/tarifas-de-equipaje/",
+  "https://www.paranair.com/tarifas/",
+  "https://www.paranair.com/articulos-no-permitidos/",
+  "https://www.paranair.com/servicio-de-transporte-de-mascotas/",
+  "https://www.paranair.com/contrato-de-transporte/",
+  "https://www.paranair.com/preguntas-frecuentes/",
+  "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/paraguay-orders-paranair-to-stop-selling-tickets_a6b0e55bca63a795cad1d2dc0",
+  "https://www.aviacionline.com/tag/paranair",
+  "https://en.wikipedia.org/wiki/Paranair"
+ ],
+ "notes": "停飛中（第三方資料）：Aviacionline 報導 Paranair 自 2026-10-19 起沒有營運航班，巴拉圭民航局 11 月 27 日下令停止售票；公司 12 月初表示預計聖誕節前復飛，至 12 月 23 日查無復飛消息。以下是官網仍公布的規則，復飛後須重新查核。單一經濟艙，Super Paranair、Paranair Óptima、Paranair Plus 三種票價的行李額度相同，契約寫明適用公司自營的所有航班。官網費用均為未稅價。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.paranair.com/equipaje/",
+   "quote": "La maleta no debe superar los 23 Kg. y la suma de las dimensiones exteriores (alto x largo x ancho) no puede ser superior a 158 cm."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.paranair.com/equipaje/",
+   "quote": "El peso máximo del equipaje de mano es 5 Kilos. Las dimensiones máximas deben ser: 45 cm x 35 cm x 20 cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李額度",
+   "text": "持嬰兒票的 0–23 個月嬰兒沒有託運額度，只能帶相當於 1 件手提行李的物品，也就是 1 件、上限 5 公斤。",
+   "source": "https://www.paranair.com/equipaje/",
+   "quote": "Niños entre 0 y 23 meses viajando con tarifa de infante pueden transportar solo el equivalente a un equipaje de mano."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加帶託運行李",
+   "text": "額外託運 1 件 23 公斤以內的行李，直飛航班收 USD 60，有經停或轉機的航班收 USD 70，稅金另計。",
+   "kg": 23,
+   "fee": "直飛 USD 60；有經停或轉機 USD 70（未稅）",
+   "source": "https://www.paranair.com/tarifas-de-equipaje/",
+   "quote": "maleta adicional extra de hasta 23 kg. deberá abonar una penalidad de USD 60 en vuelos directos y USD 70 para vuelos con escalas"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李",
+   "text": "單件超過 23 公斤、不超過 32 公斤時須付超重費，直飛航班 USD 70，有經停或轉機的航班 USD 80，稅金另計。",
+   "kg": 32,
+   "fee": "直飛 USD 70；有經停或轉機 USD 80（未稅）",
+   "source": "https://www.paranair.com/tarifas-de-equipaje/",
+   "quote": "penalidad de USD 70 por un exceso hasta 32 kg de una misma maleta en vuelos directos, y USD 80 para vuelos con escalas"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李超過限制",
+   "text": "手提行李超過 5 公斤或 45×35×20 公分時不能帶上飛機，須改為託運；已有託運行李的旅客要另外付費。符合規定但客艙放不下時，改託運免費。",
+   "source": "https://www.paranair.com/equipaje/",
+   "quote": "tendrá la opción de enviarlo a la bodega del avión con un costo extra en el caso de que usted ya haya facturado equipaje"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尺寸上限與笨重行李",
+   "text": "託運行李三邊合計上限 158 公分，超過時須付加帶行李的費用。體積過大或過重的行李屬於特殊行李，須先向客服中心確認能否載運與費用，機場人員也會檢查物品與包裝。",
+   "source": "https://www.paranair.com/equipaje/",
+   "quote": "En caso de que su maleta supere los límites, usted deberá pagar el costo de equipaje adicional."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "滑雪、高爾夫、自行車、滑板車、衝浪、風箏衝浪、釣具和潛水等器材屬於特殊行李，須先向客服中心確認能否載運與費用。",
+   "source": "https://www.paranair.com/equipajes-especiales/",
+   "quote": "Equipajes de esquí; Equipos de golf; Bicicletas, patines, monopatines y patinetes"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器屬於特殊行李，須先向客服中心確認能否載運與費用，並接受機場人員檢查包裝。",
+   "source": "https://www.paranair.com/equipajes-especiales/",
+   "quote": "Instrumentos musicales"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "自備輪椅應在訂位時告知。常見問題寫最晚為起飛前 25 小時，運送契約則要求特殊服務在 72 小時前申請，宜提早辦理。電動輪椅和行動輔具屬於特殊行李，須先向客服中心確認。",
+   "source": "https://www.paranair.com/preguntas-frecuentes/",
+   "quote": "Por favor notificarnos al momento de hacer su reservación o por lo menos 25 horas antes de la salida de su vuelo."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池與電子產品",
+   "text": "託運行李不得放鋰電池和電子產品。電子菸可隨身攜帶，但電池須先取出。官網沒有列出行動電源的容量與數量上限。",
+   "source": "https://www.paranair.com/articulos-no-permitidos/",
+   "quote": "En equipajes facturados no se permite transportar: Baterías de litio. … Dispositivos electrónicos."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "酒類與其他禁運物品",
+   "text": "託運行李不得放酒精濃度超過 70% 或總量超過 5 公升的酒類，也不得放氣瓶、會發熱的物品、現金和珠寶。",
+   "source": "https://www.paranair.com/articulos-no-permitidos/",
+   "quote": "Bebidas alcohólicas con grados mayores al 70% de alcohol y/o que excedan los 5 litros."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "只收滿 3 個月的犬、貓，須付費並事先訂位。每人 1 隻、每班最多 2 隻，連同提籠上限 8 公斤，提籠上限 40×30×30 公分。行程含其他航空公司的聯程航段時不受理。",
+   "kg": 8,
+   "source": "https://www.paranair.com/servicio-de-transporte-de-mascotas/",
+   "quote": "El peso del contenedor (contenedor pequeño) más el animal no deberá exceder los 8 kilos"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運",
+   "text": "寵物連同籠子上限 40 公斤，籠子上限 80×54×54 公分，旅客須自備。服務須事先訂位，費用依航線公布價。短吻犬貓不收託運，部分危險犬種一律不收。行程含其他航空公司的聯程航段時不受理。",
+   "kg": 40,
+   "source": "https://www.paranair.com/servicio-de-transporte-de-mascotas/",
+   "quote": "El peso máximo permitido (contenedor + animal) para el transporte de animales vivos (AVIH) es de 40 kg"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝",
+   "text": "槍枝與彈藥一律不得帶進客艙。持有許可的旅客可託運 1 把私人或狩獵用槍，須退出子彈並放在適當的箱子內。",
+   "source": "https://www.paranair.com/contrato-de-transporte/",
+   "quote": "El pasajero autorizado podrá transportar un arma de fuego en bodega como parte del equipaje facturado, asegurándose que la misma se encuentre descargada"
+  }
+ ],
+ "gaps": [
+  "官網沒有停飛或復飛公告，停飛狀態只有第三方資料佐證。",
+  "託運行李三邊合計上限有矛盾：行李頁與常見問題寫 158 公分，運送契約第 7 條寫 128 公分。採用前兩頁一致的 158 公分。",
+  "官網沒有嬰兒車、行動電源容量、笨重行李、運動器材與樂器費用的規定。",
+  "個人物品只寫須能放進前方座位下，沒有尺寸與重量上限。",
+  "超過 32 公斤的行李能否載運，官網沒有寫明。",
+  "自備輪椅的通知期限有出入：常見問題寫起飛前 25 小時，運送契約第 8 條寫特殊服務須在起飛前 72 小時申請。"
+ ]
+}

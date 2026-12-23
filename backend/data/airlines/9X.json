@@ -1,0 +1,270 @@
+{
+ "iata": "9X",
+ "name": "南方航空快線（美國）",
+ "nameEn": "Southern Airways Express",
+ "country": "US",
+ "website": "https://www.iflysouthern.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.iflysouthern.com/contract-of-carriage/",
+  "https://www.iflysouthern.com/faq/",
+  "https://www.iflysouthern.com/elevate-loyalty-program/",
+  "https://www.iflysouthern.com/"
+ ],
+ "notes": "美國區域航空，屬 Surf Air Mobility 集團，以 9 人座小飛機飛行美國國內線，只有單一艙等。夏威夷航線以 Mokulele Airlines 名義營運，適用同一份運送契約。託運額度採 2026 年 8 月 10 日生效的契約條文，一般旅客沒有免費託運。常見問題頁仍寫第 1 件免費，與契約不符。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Continental U.S. Checked Baggage is now assessed at the standard fees in Section 19.5, subject only to the Elevate tier allowances"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 2,
+   "personalKg": 7,
+   "personalCm": [
+    37,
+    30,
+    25
+   ],
+   "source": "https://www.iflysouthern.com/faq/",
+   "quote": "Guests are permitted to bring up to two personal items (such as a purse or backpack). Each item cannot weigh more than 15 lbs."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "託運行李費",
+   "text": "每人每單程第 1 件 30 美元、第 2 件 40 美元、第 3 至 6 件每件 50 美元，最多 6 件。夏威夷與美國本土航線費率相同。",
+   "fee": "USD 30／40／50",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Third and each subsequent checked bag $50 Applies to the third through sixth bag"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件 51 至 70 磅（約 23 至 32 公斤）加收 35 美元，並與件數費累計。超過 70 磅不收。",
+   "fee": "USD 35",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Baggage exceeding seventy (70) lbs. will not be accepted."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "尺寸與每人總重上限",
+   "text": "美國本土航線每件三邊合計以 52 吋（約 132 公分）為限，每人託運與個人物品合計以 50 磅（23 公斤）為限。夏威夷航線每件以 75×37×122 公分為限。超大行李加收 35 美元。",
+   "fee": "USD 35",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Each piece of Checked Baggage must not exceed maximum outside linear dimensions of fifty-two (52) inches."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "不接受手提行李箱",
+   "text": "客艙不收一般手提行李，只能帶個人物品，每件以 37×30×25 公分、15 磅（約 7 公斤）為限。物品須能放在腿上、座位下或核准的置物處。超過限制須託運或在登機門交運。",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Carrier does not allow Carry-On Baggage in the cabins of its aircraft. Personal items are allowed"
+  },
+  {
+   "category": "route",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "3000 至 3999 班號適用較低限額",
+   "text": "班號 3000 至 3999 的航班適用 Surf Air 規則，可帶多件行李，但總重以 30 磅（約 14 公斤）、外部尺寸合計以 44 吋（約 112 公分）為限。",
+   "kg": 14,
+   "source": "https://www.iflysouthern.com/faq/",
+   "quote": "so long as the total weight does not exceed 30 pounds and the total outside measurements do not exceed 44 linear inches."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "嬰兒額度與嬰兒車",
+   "text": "抱在腿上的嬰兒沒有免費行李額度。與 8 歲以下兒童同行時，可免費運送 1 台嬰兒車或 1 張汽車安全座椅。",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "one stroller or car seat will be carried at no cost when traveling with a Child under the age of eight (8)."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "輪椅與製氧機",
+   "text": "每人可免費託運 1 台符合尺寸的輪椅，第 2 台照一般行李收費。經 FAA 核准的可攜式製氧機不計入行李額度。",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "One (1) wheelchair per Passenger will be carried at no charge as Checked Baggage if it meets sizing requirements"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "運動器材",
+   "text": "美國本土航線把運動器材當一般行李計費。夏威夷的 Mokulele 航班除件數費外，每件另收 35 美元。衝浪板長度以 6 呎（約 183 公分）為限。自行車寬度以 30 吋（約 76 公分）為限，並須拆下前輪與把手。船槳 1 對、長度 6 呎以內免費託運。",
+   "fee": "Mokulele 航班 USD 35",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Southern Airways Express considers Sports Equipment to be standard Baggage and does not assess the Sports Equipment fee on Continental U.S. routes."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "樂器",
+   "text": "烏克麗麗、小提琴等小型樂器若符合個人物品的尺寸與重量，且有提把，可帶上機。較大的樂器須託運並照收行李費，旅客須簽署免責聲明。",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Small musical instruments such as a ukulele, violin, etc., will be allowed provided that they fall within the size and weight limitations and have a handle."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "鋰電池",
+   "text": "任何鋰電池超過 100 Wh 都不收。電動工具託運前須拆下電池，端子並須絕緣。不收鉛酸電池與裝有鋰電池的電動平衡車。機上不得使用電子菸，也不得為電子菸充電。",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Anything over 100 Wh cannot be transported."
+  },
+  {
+   "category": "member",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "Elevate 會員免費託運",
+   "text": "Elevate 金卡會員可免費託運 2 件，白金卡會員 3 件。夏威夷居民加入 Elevate 後，搭夏威夷島際航線可免費託運 1 件。各項優惠不能合併。",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Elevate Gold and Platinum allowances apply system-wide."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "寵物",
+   "text": "同一籠最多 2 隻小型動物，合計 25 磅（約 11 公斤）以內，每隻單程收 35 美元。16 磅（約 7 公斤）以上且需要座位的動物，照一般旅客票價收費。每班機最多 2 隻。須在 48 小時前通知，未事先安排者收 100 美元。",
+   "fee": "USD 35；未事先安排 USD 100",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Up to two small animals with a combined weight of 25 lbs. or less and in the same carrier will be charged a $35 service fee per animal, per direction."
+  },
+  {
+   "category": "member",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "軍人奉命出差免費 2 件",
+   "text": "軍人奉命令旅行時，在 Mokulele 營運的航班可免費託運 2 件。軍用行李袋每件以 70 磅（32 公斤）、76×38×114 公分為限。",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Military Passengers traveling on orders may check, at no cost, two (2) items on Mokulele-operated flights.",
+   "pieces": 2
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "槍枝與其他限制物品",
+   "text": "槍枝限 18 歲以上旅客託運，須未裝彈、放在上鎖硬殼箱並申報，彈藥以 11 磅（5 公斤）為限，是否接受由現場人員決定。不收濕冰與保麗龍箱裝物品。乾冰以 5.5 磅（2.5 公斤）為限。",
+   "source": "https://www.iflysouthern.com/contract-of-carriage/",
+   "quote": "Firearms will be accepted only from a customer who is 18 years of age or older."
+  }
+ ],
+ "gaps": [
+  "常見問題頁寫第 1 件免費、第 2 件 30 美元、第 3 件 50 美元，與 2026-08-10 生效的運送契約矛盾，採用契約",
+  "常見問題頁寫額度依票種而定，但官網找不到各票種的對照表，契約也沒有區分票種",
+  "契約中「每人合計 50 磅」與按件計費如何併用，原文仍標示待確認",
+  "個人物品件數（2 件）只見於常見問題頁，契約沒有寫件數",
+  "常見問題頁的託運尺寸為 14.5×30×45 吋，契約為美國本土三邊合計 52 吋，採用契約",
+  "Elevate 會員頁寫金卡免費 1 件，契約寫 2 件，採用契約",
+  "官網沒有專門的行動電源規定",
+  "夏威夷航班也可能以 Mokulele Airlines 名義或 MW 代碼顯示",
+  "Mokulele Airlines 常見問題頁寫第 1 件 30、第 2 件 40、第 3 件 50 美元，與契約相符",
+  "官網沒有寫 3000 至 3999 班號 30 磅額度內是否全部免費託運"
+ ]
+}

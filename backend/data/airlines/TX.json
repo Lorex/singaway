@@ -1,0 +1,589 @@
+{
+ "iata": "TX",
+ "name": "Air Caraïbes",
+ "nameEn": "Air Caraïbes",
+ "country": "FR",
+ "website": "https://www.aircaraibes.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+  "https://www.aircaraibes.com/mentions-legales/conditions-tarifaires-regional",
+  "https://www.aircaraibes.com/avant-voyage/bagages/appareils-batteries-au-lithium",
+  "https://www.aircaraibes.com/avant-voyage/demandes-particulieres/animaux",
+  "https://www.aircaraibes.com/avant-voyage/demandes-particulieres/enfants-bebes",
+  "https://www.aircaraibes.com/mentions-legales/conditions-tarifaires-transatlantique",
+  "https://www.aircaraibes.com/pendant-voyage/services-vip/xtra-bag",
+  "https://www.aircaraibes.com/faq/combien-de-bagages-ai-je-droit",
+  "https://www.aircaraibes.com/compagnie/flotte",
+  "https://www.aircaraibes.com/programmes-fidelite/flexil",
+  "https://www.aircaraibes.com/programmes-fidelite/flexil-pro",
+  "https://www.aircaraibes.com/programmes-fidelite/etudiants",
+  "https://www.aircaraibes.com/pendant-voyage/aeroports/saint-martin",
+  "https://www.aircaraibes.com/fr/offres-de-vols-vers-saint-martin-juliana",
+  "https://www.aircaraibes.com/avant-voyage/bagages/armes-munitions"
+ ],
+ "notes": "官網分兩套規則。越洋航線（法國本土往返加勒比海、法屬圭亞那等）為預設，艙等名稱 Soleil 是經濟艙、Caraïbes 是豪經、Madras 是商務艙。區域航線指瓜地洛普、馬丁尼克、聖馬丁、聖巴瑟米之間，以 ATR 執飛，只有經濟艙；多明尼加也依區域票價條款納入。Flexil 訂戶票與 Flexil PRO 企業票不公開販售，額度另列在特殊規則。French bee 執飛的共掛班號航班另有寵物等限制。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Soleil Basic",
+    "Soleil Smart",
+    "Soleil Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Smart",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Caraïbes Smart",
+    "Caraïbes Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Madras Smart",
+    "Madras Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Soleil Basic",
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Soleil Basic: Franchise bagages en soute: Non inclus"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Soleil Smart",
+    "Soleil Flex",
+    "Smart",
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Soleil Smart / Soleil Flex: Inclus 1 x 23kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Caraïbes Smart",
+    "Caraïbes Flex",
+    "Caraibes Smart",
+    "Caraibes Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Caraïbes Smart / Caraïbes Flex: Inclus 2 x 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Madras Smart",
+    "Madras Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Madras Smart / Madras Flex: Inclus 2 x 32 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "GP",
+    "MQ",
+    "MF",
+    "BL",
+    "SX"
+   ],
+   "to": [
+    "GP",
+    "MQ",
+    "MF",
+    "BL",
+    "SX",
+    "DO"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.aircaraibes.com/mentions-legales/conditions-tarifaires-regional",
+   "quote": "Basic: 1er bagage en soute: Disponible, court courrier : 30€/bagage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart",
+    "Flex"
+   ],
+   "from": [
+    "GP",
+    "MQ",
+    "MF",
+    "BL",
+    "SX"
+   ],
+   "to": [
+    "GP",
+    "MQ",
+    "MF",
+    "BL",
+    "SX",
+    "DO"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "(Fort-de-France, Saint-Martin, Pointe-à-Pitre, Saint-Barthélémy) Smart / Flex: 1 bagage de 23 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Sur le réseau transatlantique (Valable dans les 3 classes : Soleil, Caraïbes & Madras) 1 bagage et un accessoire. L'ensemble ne doit pas dépasser 12 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Sur le réseau transatlantique (Valable dans les 3 classes : Soleil, Caraïbes & Madras) 1 bagage et un accessoire. L'ensemble ne doit pas dépasser 12 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Sur le réseau transatlantique (Valable dans les 3 classes : Soleil, Caraïbes & Madras) 1 bagage et un accessoire. L'ensemble ne doit pas dépasser 12 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GP",
+    "MQ",
+    "MF",
+    "BL",
+    "SX"
+   ],
+   "to": [
+    "GP",
+    "MQ",
+    "MF",
+    "BL",
+    "SX",
+    "DO"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 5,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Sur le réseau régional (Inter-îles) 1 bagage et un accessoire. L'ensemble ne doit pas dépasser 5 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "兩歲以下嬰兒的行李",
+   "text": "嬰兒可託運 1 件 10 公斤，越洋航線另可免費託運一台折疊嬰兒車或安全座椅。Basic 票種沒有嬰兒行李與嬰兒車額度，每名嬰兒可用 30 歐元加購一件嬰兒用品。",
+   "pieces": 1,
+   "kg": 10,
+   "fee": "Basic 票種嬰兒用品 30 EUR",
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "1 bagage de 10 kg accompagné gratuitement d’une poussette pliable (poussette canne) ou d’un siège auto… Dans le cadre du tarif Basic, le bébé ne bénéficie pas de franchise bagage"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "會員多 1 件行李",
+   "text": "越洋直飛航班上，Préférence Silver Plus、Gold、Diamant 會員與 Flexil 訂戶可多託運 1 件 23 公斤行李；搭 Madras 商務艙則為 32 公斤。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "les adhérents PRÉFÉRENCE Silver Plus, Gold, Diamant, Etudiant 18/29 et les abonnés FLEXIL bénéficient d'un bagage supplémentaire de 23kg"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "18 至 29 歲學生卡",
+   "text": "持 Étudiants 18/29 學生卡的旅客，可在機票額度之外免費多託運 1 件行李，也適用 French bee 執飛的 TX 共掛班號航班。往返聖馬丁 Grand Case、聖巴瑟米與瑪麗加朗特的航班不適用。",
+   "pieces": 1,
+   "source": "https://www.aircaraibes.com/programmes-fidelite/etudiants",
+   "quote": "Bénéficiez d'un bagage supplémentaire offert à l'enregistrement en plus de la franchise… Avantage non applicable sur le vols depuis ou vers St Martin Grand-Case, St Barthélémy et Marie-Galante."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "Flexil 訂戶票與企業票額度",
+   "text": "以 Flexil 訂戶票價搭乘時，區域航線可託運 2 件、Caraïbes 豪經 3 件，每件 23 公斤；Madras 商務艙 3 件，每件 32 公斤。企業用的 Flexil PRO 票在越洋經濟艙含 2 件 23 公斤，區域航線含 1 件。",
+   "source": "https://www.aircaraibes.com/programmes-fidelite/flexil",
+   "quote": "En classe Madras : 3 bagages (32 kg maximum par pièce)… En classe Caraïbes : 3 bagages (23 kg…) Sur le réseau régional : 2 bagages (23 kg maximum par pièce)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "越洋航線加購行李",
+   "text": "越洋航線每人最多託運 6 件，含免費額度。事先加購 Xtra Bag 單程 80 歐元起，一般超件費每件 110 歐元。起飛前 48 小時內才加購，要看貨艙是否還有空間。",
+   "fee": "單程每件 80 EUR 起（Xtra Bag）；一般 110 EUR",
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Jusqu’à 6 bagages au total par passager (franchise incluse). Tarif : 110 € par bagage supplémentaire et par trajet."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "GP",
+    "MQ",
+    "MF",
+    "BL",
+    "SX"
+   ],
+   "to": [
+    "GP",
+    "MQ",
+    "MF",
+    "BL",
+    "SX",
+    "DO"
+   ],
+   "scope": "all",
+   "title": "區域航線加購行李",
+   "text": "區域航線每人最多託運 3 件，飛聖巴瑟米最多 2 件。Basic 票種第 1 件 30 歐元，其後每件 40 歐元。從聖馬丁 Grand Case 出發不能加購超件行李。",
+   "fee": "第 1 件 30 EUR（Basic）；其後每件 40 EUR",
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "3 bagages maximum par passager, franchise comprise… Sur la destination Saint-Barthélemy, 2 bagages par passager maximum."
+  },
+  {
+   "category": "route",
+   "from": [
+    "GP",
+    "MQ",
+    "MF",
+    "BL",
+    "SX"
+   ],
+   "to": [
+    "DO"
+   ],
+   "scope": "all",
+   "title": "多明尼加區域航線",
+   "text": "區域航線飛多明尼加時，每人只能託運 1 件，額外行李只能在報到櫃檯視當日狀況加收。",
+   "pieces": 1,
+   "source": "https://www.aircaraibes.com/mentions-legales/conditions-tarifaires-regional",
+   "quote": "Sur la destination République Dominicaine, 1 seul bagage par passager. (bagage supplémentaire uniquement au comptoir d'enregistrement"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "越洋航線超重費",
+   "text": "越洋航線託運行李超過 23 公斤（Madras 商務艙為 32 公斤），每件每段收 110 歐元，並視貨艙容量決定是否收運。",
+   "fee": "單程每件 110 EUR",
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "montant forfaitaire de 110 € par bagage et par trajet au-delà des 23 kg autorisés et (ou de 32 kg en classe Madras)"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "越洋航線超大行李",
+   "text": "長寬高合計超過 158 公分的行李須在起飛前 48 小時提出申請，每件收 110 歐元。長度超過 2.5 公尺的特殊行李只能走貨運。",
+   "maxLinearCm": 158,
+   "fee": "每件 110 EUR",
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Les bagages spéciaux dépassant 2.5 m ne pourront être pris en charge dans les conditions normales de transport"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材",
+   "text": "滑雪、高爾夫、潛水與衝浪裝備若在 23 公斤內、長度 180 公分內、三邊合計 300 公分內，可抵用託運額度。超出額度時，越洋 75 歐元起，區域 26 歐元起。ATR 不收風帆板；飛聖巴瑟米也不收衝浪板、風箏衝浪板與自行車。",
+   "kg": 23,
+   "maxLinearCm": 300,
+   "fee": "越洋 75 EUR 起；區域 26 EUR 起",
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "Si supérieur à la franchise, tarif forfaitaire à partir de 75 € par trajet pour le transatlantique et 26 € pour le régional."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "越洋航線自行車",
+   "text": "自行車須拆解並裝入保護套。購票時加購 75 歐元，起飛前 48 小時以上 90 歐元，48 小時內 120 歐元。",
+   "fee": "75 / 90 / 120 EUR",
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "75 € lors de l'achat du billet, 90 € à plus de 48h du départ, 120 € à moins de 48h du départ"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "大型樂器",
+   "text": "大型或易碎樂器須在訂位時申請，並裝入圓角硬盒。託運不計入免費額度，單程 75 歐元起。想帶進客艙要加購座位，每席最重 75 公斤，只限越洋航線。",
+   "fee": "單程 75 EUR 起；客艙須加購座位",
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/franchise-format",
+   "quote": "En soute, non inclus dans la franchise Air Caraïbes. Tarif forfaitaire pour les bagages hors format, à partir de 75 € par trajet."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用電池",
+   "text": "行動電源限 100 Wh 以下且只能隨身帶，機上禁止使用或充電，要放身上或前方座位下。每人最多 5 顆備用電池。100 至 160 Wh 的備用電池須先取得同意，最多 2 顆。",
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/appareils-batteries-au-lithium",
+   "quote": "Attention : les \"powerbank\" d'une puissance supérieure à 100 Wh sont strictement interdits"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "貓狗連提籠進客艙，越洋上限 8 公斤，區域 5 公斤，提袋上限 43 × 35 × 20 公分。貨艙連籠上限為越洋 75 公斤、區域 50 公斤；短鼻犬貓不能走越洋貨艙。寵物不計入行李額度。",
+   "fee": "客艙：越洋 75、區域 10 EUR；貨艙：越洋 150、區域 20 EUR",
+   "source": "https://www.aircaraibes.com/avant-voyage/demandes-particulieres/animaux",
+   "quote": "Les chiens et les chats d'un poids maximum de 5kg sur le réseau régional et 8kg sur le réseau transatlantique, contenant compris."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單獨旅行的兒童",
+   "text": "4 至 11 歲單獨旅行的兒童可託運 1 件 23 公斤。兒童必須能自己提手提行李，否則會改為託運並依規定收費。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.aircaraibes.com/avant-voyage/demandes-particulieres/enfants-bebes",
+   "quote": "Franchise bagages : Les UM ont droit à un bagage en soute de 23 kg."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "狩獵與運動槍枝",
+   "text": "狩獵與運動槍枝只能託運，須在起飛前至少 48 小時取得航空公司同意，單程收 50 歐元。彈藥每人限 1 包、毛重 5 公斤，只帶彈藥也要付費。電擊武器一律禁止。",
+   "fee": "單程 50 EUR",
+   "source": "https://www.aircaraibes.com/avant-voyage/bagages/armes-munitions",
+   "quote": "Ce service est facturé 50€ par sens… Une autorisation au transport doit être demandée au préalable au minimum 48 heures avant le départ"
+  }
+ ],
+ "gaps": [
+  "區域航線的託運尺寸、超重與超大行李費用未列明。",
+  "海地與法屬圭亞那對加勒比海各島的航線，官網沒有明說屬於哪一套規則，目前套用越洋規則。",
+  "超大行李一段寫可付 110 歐元，又寫上限 158 公分；FAQ（2024 年）則寫不收超大行李。",
+  "聖巴瑟米航段由 St Barth Commuter 執飛，官網只寫明件數上限與寵物限制。",
+  "Xtra Bag 頁寫可另購 6 件，行李頁寫含免費額度最多 6 件，採後者。",
+  "官網把聖馬丁區域航班寫在 Grand Case（SFG），但也販售瓜地洛普、馬丁尼克往返荷屬 Juliana（SXM）的機票，未說明適用哪套行李規則；依島際航線套用區域規則。",
+  "多明尼加區域航線的超件：票價條款一處寫可在櫃檯視狀況加收，另一處寫往返聖多明哥不接受超件。",
+  "學生加額：行李頁寫限越洋直飛，學生卡頁寫除三個小機場外所有航班都適用，採學生卡頁。",
+  "槍枝費用：槍械頁寫單程 50 歐元，行李頁把狩獵裝備列為 75 歐元起，採槍械頁。"
+ ]
+}

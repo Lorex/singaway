@@ -1,0 +1,620 @@
+{
+ "iata": "JD",
+ "name": "首都航空",
+ "nameEn": "Beijing Capital Airlines",
+ "country": "CN",
+ "website": "https://www.jdair.net",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://h5.jdair.net/modules/content/pages/content/index?id=6435440253c6fc32c6d5bab0",
+  "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+  "https://h5.jdair.net/modules/content/pages/content/index?id=64354513fe88a532b32f6bed",
+  "https://h5.jdair.net/modules/content/pages/content/index?id=6435465953c6fc32c6d5bb84",
+  "https://h5.jdair.net/modules/content/pages/content/index?id=64376c3c32d30b32bac1c73c",
+  "https://h5.jdair.net/modules/content/pages/content/index?id=64379de3fe88a532b33022d8",
+  "https://h5.jdair.net/modules/content/pages/content/index?id=64a52cfda3baa619bce0aae1",
+  "https://h5.jdair.net/modules/content/pages/content/index?id=64377bf437c5ce32acf8bed5"
+ ],
+ "notes": "國內線採計重制，經濟艙依訂位代碼為 0 或 20 公斤，艙位表依 2026-11-30 起適用的版本。國際及地區線採計件制，依航線不同，免費額度表適用 2026-11-16 起開票，超限費率適用 2026-12-14 起的航班。國內線的產品艙（W、R、Q、E、P、S、F、B、I、J 等）依各產品規定，請以機票標示為準。共掛航班若無另外規定，比照同區域自營航線。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X",
+    "RBD V/N/A/U/T"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435440253c6fc32c6d5bab0",
+   "quote": "公务舱 C/D/Z 30公斤 40*60*100cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435440253c6fc32c6d5bab0",
+   "quote": "经济舱 Y/H/K/L/M/X 20公斤"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD V/N/A/U/T"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435440253c6fc32c6d5bab0",
+   "quote": "经济舱 V/N/A/U/T 0公斤"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "国际及地区航线 公务舱 两件（每件行李重量不超过32公斤/70磅,三边之和不超过158厘米/62英寸）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "国际及地区航线（美洲、大洋洲、日本、韩国航线除外）经济舱 一件（每件行李重量不超过23公斤/50磅,三边之和不超过158厘米/62英寸）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "中国=美洲 经济舱 两件（每件行李重量不超过23公斤/50磅,三边之和不超过158厘米/62英寸）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS"
+   ],
+   "except": [
+    "MP"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "中国=大洋洲 经济舱 两件（每件行李重量不超过23公斤/50磅,三边之和不超过158厘米/62英寸）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "中国=非洲 经济舱 两件（每件行李重量不超过23公斤/50磅,三边之和不超过158厘米/62英寸）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "中国=日本（北京=札幌、杭州=冲绳航线除外）经济舱 两件（每件行李重量不超过23公斤/50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PEK",
+    "PKX"
+   ],
+   "to": [
+    "CTS"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "北京=札幌、杭州=冲绳 经济舱 一件（每件行李重量不超过23公斤/50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HGH"
+   ],
+   "to": [
+    "OKA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "北京=札幌、杭州=冲绳 经济舱 一件（每件行李重量不超过23公斤/50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "LJG"
+   ],
+   "to": [
+    "CJJ",
+    "ICN",
+    "GMP",
+    "TAE"
+   ],
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "丽江=清州/首尔/大邱 经济舱 一件（每件行李重量不超过15公斤/33磅,三边之和不超过158厘米/62英寸）"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435440253c6fc32c6d5bab0",
+   "quote": "公务舱 2件，每件7KG及以内 20*40*55cm（不含轮测量）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435440253c6fc32c6d5bab0",
+   "quote": "经济舱 1件7KG及以内 20*30*40cm（不含轮测量）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "公务舱 2 单件不得超过7公斤 三边之和不超过115厘米；除了免费手提行李以外…可以携带…手提袋、手袋或者手提包或小背包；一个小型公文包或一个手提电脑公文包"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "经济舱 1 单件不得超过7公斤 三边之和不超过115厘米；除了免费手提行李以外…可以携带…手提袋、手袋或者手提包或小背包；一个小型公文包或一个手提电脑公文包"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線嬰兒行李",
+   "text": "不占位嬰兒票沒有免費託運額度，但可免費託運 1 輛嬰兒推車，不限重量。推車收折後在 20×40×55 公分內可帶進客艙，超過則在登機口交運。占位嬰兒依兒童票額度。",
+   "scope": "domestic",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=64376c3c32d30b32bac1c73c",
+   "quote": "不占座婴儿客票，无免费行李额（可免费办理一件婴儿推车作为行李托运，无重量限制）"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒行李",
+   "text": "嬰兒票可免費託運 1 件 10 公斤、三邊合計不超過 115 公分的行李，另可免費託運 1 輛折疊式嬰兒車或搖籃。占位嬰兒與兒童比照成人額度。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "scope": "international",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "婴儿客票免费托运行李额为一件。每件重量10公斤（22磅），单件托运行李三边之和不得超过115厘米，另可免费托运一辆折叠式婴儿车或摇篮"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線逾重費",
+   "text": "超過免費額度的行李按航程計費，機場櫃檯每公斤：未滿 800 公里 15 元、800 至未滿 1600 公里 20 元、1600 公里以上 25 元。起飛 1 小時前且尚未報到時，可上官網預購，價格較低，每人最多 40 公斤。",
+   "fee": "CNY 15／20／25 每公斤（櫃檯）",
+   "scope": "domestic",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=64379de3fe88a532b33022d8",
+   "quote": "值机柜台 800KM（不含）以下 15；800KM（含）-1600KM（不含） 20；1600KM（含）以上 25"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線登機口託運費",
+   "text": "手提行李超出規定而在登機口改託運，每件收 240 元，而且只在時間與安全條件允許時受理。建議先在報到櫃檯託運。",
+   "fee": "CNY 240 每件",
+   "scope": "domestic",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=64379de3fe88a532b33022d8",
+   "quote": "登机口（仅在时间、安全等条件允许的情况下托运） 240元/件"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際及地區線超件費",
+   "text": "超件費依航線計算（第 1 件／第 2 件起，每件）：日本與歐洲 1200／2000 元、其他亞洲 880／1400 元、美洲與俄羅斯 1400／2000 元、大洋洲 1100／2000 元、非洲 1400／2200 元。可事先購買預付費行李。",
+   "fee": "CNY 880 至 2200 每件",
+   "scope": "international",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "中国=日本 超出的第一件 1200元/30000日元 超出的第二件及以上 2000元/50000日元；本规定自2026年12月14日起（航班日期）生效"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際及地區線超重費",
+   "text": "只有經濟艙可付費超重。23 至 28 公斤／28 至 32 公斤每件：日本、非洲 1000／1200 元，其他亞洲 390／1000 元，美洲 1000／1400 元，歐洲 1200 元，俄羅斯 1400 元，大洋洲 1000 元。同時超件或超大會累加收費。",
+   "fee": "CNY 390 至 1400 每件",
+   "scope": "international",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "超重（仅经济，公务不允许） 23KG＜W≤28KG 28KG＜W≤32KG；中国=日本 1000元 1200元"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際及地區線超大費與單件上限",
+   "text": "三邊合計超過 158 公分、不超過 203 公分的行李，每件加收：亞洲、大洋洲、非洲 1000 元，歐洲 1200 元，美洲 1300 元，俄羅斯 1400 元。單件不得超過 32 公斤或 203 公分。",
+   "fee": "CNY 1000 至 1400 每件",
+   "scope": "international",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "单件托运行李重量上限不得超过32公斤（70磅），三边尺寸之和不得超过203厘米（80英寸）"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線單件上限",
+   "text": "託運行李每件不得超過 50 公斤、40×60×100 公分。超過時須先徵得航空公司同意才能託運。",
+   "scope": "domestic",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435440253c6fc32c6d5bab0",
+   "quote": "托运行李每件重量不能超过50公斤，体积不能超过40cmx60cmx100cm"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線運動器材",
+   "text": "高爾夫、滑雪、潛水、衝浪、釣具、自行車等可計入免費額度，超出部分有優惠算法：高爾夫球具超重 6 至 15 公斤只按 6 公斤計，滑雪用具 3 至 15 公斤按 3 公斤計，釣具 4 至 15 公斤按 4 公斤計。自行車須先徵得同意，且不超過 32 公斤。",
+   "scope": "domestic",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=64354513fe88a532b32f6bed",
+   "quote": "0-6千克按照实际重量计算…6-15千克按照6千克计算；滑雪 3-15千克按照3千克计算"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線運動器材",
+   "text": "高爾夫球具與滑雪用具不占免費件數，第 1 件在 23 公斤、158 公分內免費，第 2 件分別按超件費的 50% 與 33% 收費。自行車與釣具可抵 1 件免費行李。自行車須先徵得同意，且不超過 32 公斤。",
+   "scope": "international",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=64354513fe88a532b32f6bed",
+   "quote": "高尔夫装备…不超过23公斤，三边之和不超过158厘米（62英寸），免费托运；第2件依照现行计件制收费标准50%收取"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "20×40×55 公分內的樂器可當手提行李。國內線較大者不超過 40×60×100 公分、50 公斤可託運並計入免費額度。國際計件制航線的託運樂器另收每件 80 美元。另購座位放樂器，每座限 75 公斤、145×50×30 公分。",
+   "fee": "USD 80 每件（國際線）",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=64354513fe88a532b32f6bed",
+   "quote": "对于实行计件制收费的航线…乐器不计入免费行李额，须单独收费80 美元/件"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源與備用鋰電池不可託運。每人最多帶 2 個行動電源，100 至 160Wh 須先經核准，超過 160Wh 或看不出容量的禁止攜帶。機上不得使用或充電，也不可放頭頂行李架。中國境內航班的行動電源須有清楚的 3C 標示。",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435465953c6fc32c6d5bb84",
+   "quote": "每名旅客不应携带超过2个充电宝；禁止将充电宝放置在机舱的头顶行李架中"
+  },
+  {
+   "category": "route",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "日本出發的登機口家電費",
+   "text": "從日本飛中國的航班，在登機口攜帶電子鍋、電熱水壺或掃地機器人，每個另收 2000 日圓。",
+   "oneWay": true,
+   "fee": "JPY 2000 每個",
+   "scope": "international",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "日本始发至中国方向的航线, 登机口处，一个电饭锅另收费2000日元；一个电热水壶另收费2000日元；一个扫地机器人另收费2000日元"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "必須依賴輪椅行動的旅客，除免費額度外可再免費託運 1 張輪椅。柺杖、手杖、義肢等可在手提額度外免費帶上機。電動輪椅的電池須經核准並做好防短路保護。",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=64354513fe88a532b32f6bed",
+   "quote": "对于必须依赖轮椅活动的乘客，首都航空允许乘客在免费托运行李限额之外，再给予免费托运一张轮椅"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "金鵬會員加額",
+   "text": "計重制航線：白金卡與金卡多 30 公斤，銀卡多 20 公斤。計件制航線：白金卡、金卡與銀卡都多 1 件，重量與尺寸依所搭艙等的額度。",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435449732d30b32bac120c0",
+   "quote": "计件制航线：金鹏白金卡会员、金卡会员、银卡会员均可享受额外一件免费行李"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "留學生加 1 件",
+   "text": "部分國際及地區航線有留學生客票，經濟艙免費託運多 1 件。適用 12 至 35 歲留學生，須經客服 95375 或授權代理商購買，並出示學生證、學生簽證或入學通知等證件。",
+   "scope": "international",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=64a52cfda3baa619bce0aae1",
+   "quote": "首都航空部分国际及地区航线推出留学生享经济舱免费行李额度多一件服务"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內接國際的行李額度",
+   "text": "國內與國際航段都由首都航空承運、國內轉機在 24 小時以內時，國內航段適用國際線的行李規定。國際段由其他航空公司承運且分開開票時，國內段依票面額度。",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=6435440253c6fc32c6d5bab0",
+   "quote": "国内、国际航班同为首都航空运输…国内转机点转机时间在24小时以内的，国内航段按照国际航段标准运输规定执行"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運",
+   "text": "貓狗可付費託運，須在起飛至少 4 小時前申請並備妥檢疫證明。每隻連籠子不超過 32 公斤，不計入免費額度，國內線每人最多 2 隻。扁鼻犬貓與危險犬種不收。國際線須先經航空公司評估同意。",
+   "source": "https://h5.jdair.net/modules/content/pages/content/index?id=64377bf437c5ce32acf8bed5",
+   "quote": "国内航班每名旅客在同一航班上最多只可托运两只宠物…合计重量…不得超过32kg(含)"
+  }
+ ],
+ "gaps": [
+  "國內經濟艙 W、R、Q、E、P、S、F、B 艙與公務艙 I、J 艙只寫「按產品規定執行」，沒有公布數字。經濟艙已列出最低 0 與最高 20 公斤兩種公開額度，產品艙的實際額度以機票為準。",
+  "團隊 G 艙在退改簽頁寫 10 公斤、免票 O 艙寫 20 公斤，行李頁則都寫依產品規定。兩者都不是一般散客票，未列入。",
+  "塞班在超限費率表與亞洲併列，免費額度表沒有單獨說明，本資料依一般國際線採 1 件，未套用大洋洲的 2 件。",
+  "官網只寫「北京、首爾」，沒有指明機場，本資料同時列入北京兩座機場與首爾兩座機場。",
+  "占位行李上限在特殊行李頁寫 75 公斤，國際運輸總條件寫 80 公斤，本資料採較低的 75 公斤。",
+  "國內預購行李的線上價格在官網以圖片呈現，未能讀出。留學生加件的適用航線表也沒有讀到。",
+  "韓國包機航線另有一套超限費率（超重 450 元、超件 450 或 700 元、超大 1000 元），未併入一般費率。",
+  "國內線是否可另帶個人物品，官網沒有寫明。"
+ ]
+}

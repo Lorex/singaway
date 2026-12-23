@@ -1,0 +1,248 @@
+{
+  "iata": "YI",
+  "name": "Fly Oya",
+  "nameEn": "Fly Oya",
+  "country": "LY",
+  "website": "https://oya.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://oya.aero/en/",
+    "https://oya.aero/",
+    "https://oya.aero/baggage-calculator/",
+    "https://oya.aero/en/baggage-calculator/",
+    "https://oya.aero/en/check-in-information/",
+    "https://oya.aero/en/faqs/",
+    "https://oya.aero/%d8%a7%d9%84%d8%b4%d8%b1%d9%88%d8%b7%d8%8c-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%b1%d8%af%d8%a7%d8%af/",
+    "https://oya.aero/en/baggage-connection-service/"
+  ],
+  "notes": "杜拜與開羅航線的額度取自官網航班搜尋連到的官方訂位系統（2027 年 1 月航班），各票種直接標示 Baggage Allowance。其他航線的商務艙採官網阿拉伯文行李頁的 40 公斤。經濟艙最便宜的 OYA LIGHT 沒有標示額度，可能較低或不含託運，購票前請先確認。",
+  "familySets": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "FLY ELITE",
+        "FLY BUSINESS"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "source": "https://oya.aero/baggage-calculator/",
+      "quote": "الوزن المسموح به لدرجة الأعمال 40 كيلو, على ان لا يتعدى وزن الحقيبة الواحد 32 كيلو جرام"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "FLY ELITE"
+      ],
+      "from": [
+        "MJI"
+      ],
+      "to": [
+        "DXB"
+      ],
+      "scope": "international",
+      "totalKg": 60,
+      "source": "https://oya.aero/en/",
+      "quote": "訂位系統 MJI-DXB YI0570：FLY ELITE, Baggage Allowance 60 kg",
+      "oneWay": true
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "FLY BUSINESS"
+      ],
+      "from": [
+        "MJI"
+      ],
+      "to": [
+        "DXB"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "source": "https://oya.aero/en/",
+      "quote": "訂位系統 MJI-DXB YI0570：Fly business, Baggage Allowance 40 kg",
+      "oneWay": true
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "FLY ELITE",
+        "FLY BUSINESS"
+      ],
+      "from": [
+        "DXB"
+      ],
+      "to": [
+        "MJI"
+      ],
+      "scope": "international",
+      "totalKg": 60,
+      "source": "https://oya.aero/en/",
+      "quote": "訂位系統 DXB-MJI YI0571：FLY BUSINESS, Baggage Allowance 60 kg",
+      "oneWay": true
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "OYA PRIME"
+      ],
+      "from": [
+        "MJI"
+      ],
+      "to": [
+        "DXB"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "source": "https://oya.aero/en/",
+      "quote": "訂位系統 MJI-DXB YI0570：OYA PRIME, Baggage Allowance 40 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "OYA ULTIMATE",
+        "OYA PRIME",
+        "Economy Plus",
+        "OYA FLEX"
+      ],
+      "from": [
+        "MJI"
+      ],
+      "to": [
+        "CAI"
+      ],
+      "scope": "international",
+      "totalKg": 25,
+      "source": "https://oya.aero/en/",
+      "quote": "訂位系統 MJI-CAI YI0592：OYA FLEX, Baggage Allowance 25 kg"
+    }
+  ],
+  "carry": [],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "商務艙單件上限 32 公斤",
+      "text": "商務艙託運合計 40 公斤，每件不可超過 32 公斤。經濟艙的單件上限官網沒有說明。",
+      "kg": 32,
+      "source": "https://oya.aero/baggage-calculator/",
+      "quote": "على ان لا يتعدى وزن الحقيبة الواحد 32 كيلو جرام",
+      "cabins": [
+        "business"
+      ]
+    },
+    {
+      "category": "route",
+      "from": [
+        "MJI"
+      ],
+      "to": [
+        "CAI"
+      ],
+      "title": "開羅優惠票 30 公斤",
+      "text": "的黎波里飛開羅的 FLYOYA CAIRO DEAL 票種含 30 公斤託運與開羅簽證，只在航空公司的主要營業處販售。",
+      "kg": 30,
+      "source": "https://oya.aero/en/",
+      "quote": "FLYOYA CAIRO DEAL：Visa to Cairo is included with the ticket ... Baggage Allowance 30 kg",
+      "oneWay": true
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池不可託運",
+      "text": "鋰電池不可放在託運行李。官網沒有說明行動電源的容量與數量限制。",
+      "source": "https://oya.aero/en/check-in-information/",
+      "quote": "Airlines are prohibiting lithium batteries in checked baggage."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "醫療器材與電動輪椅",
+      "text": "醫療器材與藥品需要事先核准，使用電池的輪椅屬於限制物品。請在出發前聯絡航空公司。",
+      "source": "https://oya.aero/%d8%a7%d9%84%d8%b4%d8%b1%d9%88%d8%b7%d8%8c-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%b1%d8%af%d8%a7%d8%af/",
+      "quote": "الأجهزة الطبية والأدوية (تتطلب موافقة)"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "尖銳或沉重的運動器材受限",
+      "text": "尖銳或沉重的運動器材屬於限制物品，出發前請先向航空公司確認。",
+      "source": "https://oya.aero/%d8%a7%d9%84%d8%b4%d8%b1%d9%88%d8%b7%d8%8c-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%b1%d8%af%d8%a7%d8%af/",
+      "quote": "المعدات الرياضية الحادة أو الثقيلة"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "危險物品、液體與槍枝",
+      "text": "噴霧、煙火與易燃液體不可攜帶。液體與食品有數量限制，但官網沒有寫明上限。槍枝彈藥原則上禁止，或須取得嚴格許可。",
+      "source": "https://oya.aero/%d8%a7%d9%84%d8%b4%d8%b1%d9%88%d8%b7%d8%8c-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%b1%d8%af%d8%a7%d8%af/",
+      "quote": "نقل الأسلحة النارية والذخائر (ممنوع أو بتصريح صارم)"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機行李可申請直掛",
+      "text": "轉乘其他航班的旅客，可在官網的轉機行李服務頁填寫航班與行李資料，由航空公司把行李轉到下一段航班，不必重新託運。",
+      "source": "https://oya.aero/en/baggage-connection-service/",
+      "quote": "This ensures that your luggage is automatically transferred to your next flight ... without the need to recheck your bags."
+    }
+  ],
+  "gaps": [
+    "經濟艙 OYA LIGHT（杜拜、開羅線）與 Special Discounted（開羅線）在訂位系統沒有標示額度，因此經濟艙沒有填 familySets。",
+    "官網行李頁寫商務艙 40 公斤，但訂位系統在杜拜線的 FLY ELITE 兩個方向都是 60 公斤，FLY BUSINESS 去程 40、回程 60 公斤，以訂位系統為準。",
+    "伊斯坦堡、吉達與塞卜哈航線在查詢日期查不到票價，經濟艙額度不明；商務艙採行李頁的通則。",
+    "官網沒有公布手提行李的重量與尺寸。第三方 seatmaps 寫手提 10 公斤、託運 23 公斤，但託運與官方訂位系統不符，所以未採用。",
+    "查不到嬰兒、樂器、超大行李與超重費規則。",
+    "杜拜飛的黎波里 FLY BUSINESS 60 公斤，只在 2027 年 1 月 13 日的航班看到，複查的另外兩天沒有航班。"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "iata": "IV",
+  "name": "裏海航空",
+  "nameEn": "Caspian Airlines",
+  "country": "IR",
+  "website": "https://www.caspianairlines.com",
+  "status": "active",
+  "sources": [
+    "https://www.flytoday.ir/airline/%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D9%84%DB%8C%D8%B7-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7-%DA%A9%D8%A7%D8%B3%D9%BE%DB%8C%D9%86",
+    "https://www.eligasht.com/airline/caspian-airlines/",
+    "https://respina24.ir/caspianair",
+    "https://www.trip.ir/blog/219/%DA%A9%D8%A7%D8%B3%D9%BE%DB%8C%D9%86",
+    "https://ghasedak24.com/mag/travel-guide/flight-extra-baggage-fees/",
+    "https://www.alibaba.ir/airlines/caspianair",
+    "https://www.booking.ir/articles/caspian-airline-turkey-flights-suspended-ticket-refund-9azar-155313/",
+    "https://www.booking.ir/articles/available-international-flights-from-iran-155095/",
+    "https://en.wikipedia.org/wiki/Caspian_Airlines"
+  ],
+  "notes": "全部為第三方資料：官網 caspianairlines.com 以地區限制封鎖本次連線（403），改用伊朗訂票平台整理的規則。代碼 IV 由 flytoday、trip.ir 與維基百科確認，舊代碼為 RV。舊官網 caspian.aero 仍可開啟，但頁面混入不相關的廣告連結且沒有額度數字，未採用。土耳其航線自 2026-11-30 起停飛，恢復時間未定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IR"
+      ],
+      "to": [
+        "IR"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "source": "https://www.flytoday.ir/airline/%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D9%84%DB%8C%D8%B7-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7-%DA%A9%D8%A7%D8%B3%D9%BE%DB%8C%D9%86",
+      "quote": "در پروازهای داخلی حداکثر 20 کیلوگرم است. … ابعاد آن نباید از 158 سانتی‌متر تجاوز کند."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://www.flytoday.ir/airline/%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D9%84%DB%8C%D8%B7-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7-%DA%A9%D8%A7%D8%B3%D9%BE%DB%8C%D9%86",
+      "quote": "این میزان بار در پروازهای خارجی به 30 کیلوگرم افزایش می‌یابد. همچنین ابعاد آن نباید از 158 سانتی‌متر تجاوز کند."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "source": "https://www.flytoday.ir/airline/%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D9%84%DB%8C%D8%B7-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7-%DA%A9%D8%A7%D8%B3%D9%BE%DB%8C%D9%86",
+      "quote": "حداکثر 5 کیلوگرم است. همچنین مجموع ابعاد آن نباید از 115 سانتی‌متر (ابعاد 20*55*40) تجاوز کند."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李費",
+      "text": "超出免費額度的行李按公斤收費，每公斤約為該航線票價的 1%，實際金額依票價、航程與目的地計算（第三方資料）。",
+      "fee": "每公斤約為票價的 1%",
+      "source": "https://www.eligasht.com/airline/caspian-airlines/",
+      "quote": "نرخ اضافه بار برای هر کیلوگرم بار در هواپیمایی کاسپین برابر با یک درصد کل قیمت بلیط"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李單件上限 25 公斤",
+      "text": "有超重行李時，每件最多包裝成 25 公斤，超過 25 公斤的單件不收（第三方資料）。",
+      "kg": 25,
+      "source": "https://www.eligasht.com/airline/caspian-airlines/",
+      "quote": "در صورت بسته های بیشتر از 25 کیلو امکان پذیرش وجود ندارد."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運件數",
+      "text": "訂票平台列出的件數上限為國際線 2 件、國內線 1 件，總重仍不得超過免費額度（第三方資料）。",
+      "source": "https://www.eligasht.com/airline/caspian-airlines/",
+      "quote": "تعداد چمدان ها هم به ترتیب حداکثر دو و یک چمدان است."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物只能放貨艙",
+      "text": "寵物不能進客艙，要裝在籠子裡交給行李櫃檯託運，並另外付費。部分國家只接受以貨運方式運入動物，出發前請先確認（第三方資料）。",
+      "source": "https://www.trip.ir/blog/219/%DA%A9%D8%A7%D8%B3%D9%BE%DB%8C%D9%86",
+      "quote": "حمل حیوان ها به داخل کابین مجاز نیست و باید حیوان خانگی خود را در قفس به مسئولین خدمات بار تحویل دهید."
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "TR"
+      ],
+      "title": "土耳其航線停飛",
+      "text": "往返土耳其的航班自 2026 年 11 月 30 日起全部停飛，恢復時間未定，已購票旅客可向航空公司申請退票（第三方報導）。",
+      "source": "https://www.booking.ir/articles/caspian-airline-turkey-flights-suspended-ticket-refund-9azar-155313/",
+      "quote": "تمامی پروازهای رفت‌وبرگشت این شرکت در مسیرهای ترکیه از دوشنبه ۹ آذر ۱۴۰۵ متوقف می‌شود."
+    }
+  ],
+  "gaps": [
+    "官網封鎖本次連線，所有規則都沒有官方原文可核對。",
+    "國際線經濟艙：flytoday、respina24、eligasht 都寫 30 公斤，trip.ir 寫 25 公斤，採 30 公斤。",
+    "是否有商務艙各平台說法不一：flytoday、respina24、eligasht 寫只有經濟艙；trip.ir 與 ghasedak24 寫商務艙託運 30 公斤，trip.ir 另寫手提 7 公斤。因此沒有列商務艙規則。",
+    "手提重量 respina24 寫 4 至 7 公斤，其他平台寫 5 公斤，採 5 公斤。",
+    "查不到嬰兒託運額度、輔具、運動器材、樂器與行動電源規定。"
+  ],
+  "checkedOn": "2026-12-23"
+}

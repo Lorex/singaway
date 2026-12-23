@@ -1,0 +1,166 @@
+{
+ "iata": "EZ",
+ "name": "Sun-Air of Scandinavia",
+ "nameEn": "SUN-AIR of Scandinavia",
+ "country": "DK",
+ "website": "https://www.sun-air.dk/en/",
+ "status": "charter",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.sun-air.dk/en/information/baggage-allowances/",
+  "https://www.sun-air.dk/media/36667/sunair-conditions-of-carriageprintready.pdf",
+  "https://www.sun-air.dk/en/about-sun-air/",
+  "https://www.sun-air.dk/en/sun-air/",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=EZ",
+  "https://en.wikipedia.org/wiki/Sun-Air_of_Scandinavia"
+ ],
+ "notes": "官網公告定期航班自 2025 年 3 月 30 日起停飛，現在只做包機。過去以英國航空加盟形式營運定期航線。以下是官網目前刊登的行李規則，沒有區分艙等或航線；包機的實際額度請以包機合約為準。IATA 把 EZ 列為受控重複代碼，另有業務不重疊的業者可能使用同一代碼。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    75,
+    43
+   ],
+   "source": "https://www.sun-air.dk/en/information/baggage-allowances/",
+   "quote": "You are allowed to bring one piece of checked baggage with maximum dimensions up to 90 cm x 75 cm x 43 cm and weight up to 23 kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 6,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.sun-air.dk/en/information/baggage-allowances/",
+   "quote": "One may be a cabin bag with maximum dimensions up to 56 cm x 45 cm x 25 cm and weight up to 6 kg. Second shall be a laptop or a small hand bag"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "title": "超額行李另收費",
+   "text": "超過免費額度的行李要付超額行李費。運送條款沒有列出費率，請向航空公司或代理商詢問。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.sun-air.dk/media/36667/sunair-conditions-of-carriageprintready.pdf",
+   "quote": "You will have to pay a charge for the carriage of baggage over your free baggage allowance."
+  },
+  {
+   "category": "instrument",
+   "title": "樂器帶進客艙須事先同意",
+   "text": "樂器等物品超過手提限制、又不適合託運時，可以帶進客艙，但要在報到前告知並取得同意，並支付適用的額外費用。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.sun-air.dk/media/36667/sunair-conditions-of-carriageprintready.pdf",
+   "quote": "If you have an item of baggage (such as a musical instrument) larger or heavier than the maximum dimensions and weight for unchecked baggage"
+  },
+  {
+   "category": "mobility",
+   "title": "輪椅與輔具免費",
+   "text": "輪椅、手杖等輔具免費運送，不計入免費行李額度。需要特別協助請在訂位時告知。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.sun-air.dk/media/36667/sunair-conditions-of-carriageprintready.pdf",
+   "quote": "There is no charge for transporting any assistive device, such as a wheelchair or a cane"
+  },
+  {
+   "category": "pet",
+   "title": "寵物與輔助犬",
+   "text": "寵物要和機票同時預訂，部分航班不收動物。國際線寵物放客艙，國內線寵物以託運或貨運處理。協助身心障礙旅客的輔助犬可進客艙，免費運送；若須空出鄰座，可能另外收費。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.sun-air.dk/media/36667/sunair-conditions-of-carriageprintready.pdf",
+   "quote": "Pets can be allowed on our flights and must be booked as the same time as the passenger ticket."
+  },
+  {
+   "category": "restricted",
+   "title": "槍械與彈藥",
+   "text": "部分航班不收槍械和彈藥。可收的航班也只能託運，槍械須退膛、上保險並妥善包裝，可能加收處理費或超額行李費。運動用槍械要在報到前告知，其他槍械須事先取得同意。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.sun-air.dk/media/36667/sunair-conditions-of-carriageprintready.pdf",
+   "quote": "All firearms and ammunition must be carried as checked baggage and we will not allow you to take them into the aircraft cabin."
+  },
+  {
+   "category": "restricted",
+   "title": "貴重與易碎物品不可託運",
+   "text": "現金、珠寶、電腦、個人電子裝置、證件，以及易碎或易腐壞的物品，都不能放進託運行李。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.sun-air.dk/media/36667/sunair-conditions-of-carriageprintready.pdf",
+   "quote": "You must not include in your checked baggage fragile or perishable items or items of special value"
+  }
+ ],
+ "gaps": [
+  "官網行李頁與運送條款都沒有嬰兒車或嬰兒額度、超重與超大上限、運動器材、行動電源的具體規則，超額行李費率也未公布。",
+  "運送條款是定期航班時期的版本（PDF 於 2020 年製作、2025 年 7 月更新），是否適用現在的包機沒有說明。",
+  "IATA 查詢結果沒有列出與 EZ 共用代碼的另一家業者，未能確認是誰。"
+ ]
+}

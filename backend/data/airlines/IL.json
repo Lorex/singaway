@@ -1,0 +1,105 @@
+{
+  "iata": "IL",
+  "name": "Trigana Air",
+  "nameEn": "Trigana Air Service",
+  "country": "ID",
+  "website": "https://www.trigana-air.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.trigana-air.com/",
+    "https://www.alternativeairlines.com/trigana-air",
+    "https://en.wikipedia.org/wiki/Trigana_Air"
+  ],
+  "notes": "只飛印尼國內線，官網列出爪哇、加里曼丹與巴布亞的定期航線。官網沒有任何行李規則，這裡的額度全部是第三方資料（訂票平台 Alternative Airlines），頁面沒有標示更新日期。託運額度依機型而不是票種區分，查不到航班機型時以較低的 10 公斤估算。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Boeing 737",
+        "ATR"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Boeing 737"
+      ],
+      "rbd": true,
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://www.alternativeairlines.com/trigana-air",
+      "quote": "On Boeing-operated flights, passengers are given a free checked baggage allowance of up to 20 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "ATR"
+      ],
+      "rbd": true,
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "source": "https://www.alternativeairlines.com/trigana-air",
+      "quote": "On ATR-operated flights, passengers are given a free checked baggage allowance of up to 10 kg."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 7,
+      "maxCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.alternativeairlines.com/trigana-air",
+      "quote": "Passengers are given a free carry-on baggage allowance of 7 kg on all flights … 40 cm x 30 cm x 15 cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "title": "託運額度依機型不同",
+      "text": "波音 737 執飛的航班可免費託運 20 公斤，ATR 螺旋槳機只有 10 公斤。這是訂票平台的資料，航空公司官網沒有公布，出發前請向航空公司確認。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://www.alternativeairlines.com/trigana-air",
+      "quote": "Baggage allowances will differ depending on the plane that's used to operate the flight."
+    }
+  ],
+  "gaps": [
+    "官網沒有行李頁、運送條款或費率表，所有額度都來自第三方，而且沒有更新日期。",
+    "「Boeing 737」與「ATR」是機型，不是票種名稱。",
+    "第三方頁面沒寫隨身行李的件數，也沒說可否另帶個人物品。",
+    "查不到單件重量與尺寸上限、超重費、嬰兒、運動器材、樂器與行動電源的規定。",
+    "官網航線表把安汶出發的航線和查亞普拉－塞魯伊－比亞克標為 Offline，實際營運狀態未能確認。"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+ "iata": "FY",
+ "name": "飛螢航空",
+ "nameEn": "Firefly",
+ "country": "MY",
+ "website": "https://www.fireflyz.com.my",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.fireflyz.com.my/my/en/home.html",
+  "https://malaysiaaviationgroup.com.my/en/MAG-media-centre/news-releases/2025/firefly-jet-operations.html",
+  "https://www.alternativeairlines.com/firefly",
+  "https://www.kayak.com.my/Firefly.FY.airline.html",
+  "https://apps.apple.com/my/app/firefly-airlines/id506588979"
+ ],
+ "notes": "Firefly 屬馬來西亞航空集團，只有經濟艙。ATR 螺旋槳機以梳邦（SZB）為基地，波音 737 自 2025 年 8 月 19 日起移到吉隆坡機場（KUL）。官網首頁寫免費託運 10 公斤，集團新聞稿也寫 737 航班含 10 公斤託運與 7 公斤手提。需要更多額度可加購組合服務或託運公斤數。官網行李專頁有機器人驗證，未能讀取；手提尺寸為第三方資料（Alternative Airlines，與 KAYAK 相符）。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 10,
+   "source": "https://www.fireflyz.com.my/my/en/home.html",
+   "quote": "Why fly with Firefly? ... Free 10kg checked baggage allowance"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "source": "https://www.alternativeairlines.com/firefly",
+   "quote": "permitted one piece of free carry-on baggage, weighing a maximum of 7kg. This item must not exceed 56 x 36 x 23cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "需要超過 10 公斤時，可在官網的訂位管理加購或增加託運額度，最晚在起飛前 2 小時。訂票時也可加購含託運行李、餐點的組合服務。價格未查到。",
+   "source": "https://www.fireflyz.com.my/my/en/home.html",
+   "quote": "Purchase or increase Checked Baggage Allowance (up to 2 hours before departure)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材費",
+   "text": "攜帶運動器材須另付運動器材費，可在官網的訂位管理付款，最晚在起飛前 2 小時。適用項目與金額未查到。",
+   "source": "https://www.fireflyz.com.my/my/en/home.html",
+   "quote": "Pay Sports Equipment fee (up to 2 hours before departure)"
+  }
+ ],
+ "gaps": [
+  "免費託運額度來源不一：官網首頁與集團新聞稿寫 10 公斤；訂票平台 Alternative Airlines 寫 FlyBasic 20 公斤、FlyPremier 30 公斤，更新日期不明，未採用。",
+  "官網首頁提到 FlySmarter Bundle，但查不到內容與公斤數。這裡當作加購，若訂單含組合服務，額度會高於 10 公斤。",
+  "集團新聞稿只講 737 航班；ATR 航班的 10 公斤依官網首頁的一般性說明。",
+  "手提尺寸 56×36×23 公分只有第三方資料，官方只證實 7 公斤。",
+  "官網行李專頁有機器人驗證，依規定停止。嬰兒、超重、超大、超額費率、樂器與行動電源規則沒查到。",
+  "網路搜尋額度在作業期間用盡，未能以搜尋摘要補足官網內容。"
+ ],
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ]
+}

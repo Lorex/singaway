@@ -1,0 +1,327 @@
+{
+ "iata": "KC",
+ "name": "阿斯塔納航空",
+ "nameEn": "Air Astana",
+ "country": "KZ",
+ "website": "https://airastana.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://ir.airastana.com/en/about-us/company-news/air-astana-introduces-new-baggage-policy/",
+  "https://t.me/airastana/560",
+  "https://t.me/airastana/1393",
+  "https://t.me/airastana/2743",
+  "https://t.me/airastana/2308",
+  "https://t.me/airastana/1802",
+  "https://t.me/airastana/1304",
+  "https://t.me/airastana/2812",
+  "https://t.me/airastana/3721",
+  "https://t.me/airastana/3638",
+  "https://t.me/airastana/980",
+  "https://ir.airastana.com/media/8dc2b7e948139b4/air-astana-joint-stock-company-prospectus-9-february-2024.pdf",
+  "https://ir.airastana.com/media/8deacf8f13c3255/air-astana-ar-2025-eng-int.pdf",
+  "https://ir.airastana.com/en/about-us/company-news/air-astana-introduces-premium-economy-class-on-embraer-190-e2-aircraft/",
+  "https://www.alternativeairlines.com/air-astana"
+ ],
+ "notes": "官網行李頁有安全檢查而無法讀取，改用投資人網站與官方 Telegram 頻道的公告。託運額度取自 2019 年改計件制的公告，可能已有調整，請以機票標示為準。公告只說依票價可帶 1 件、2 件或不含託運，未寫票種名稱，所以用件數描述。現行票種為 Basic、Classic、Plus 類，官方只說 Economy Plus 行李較多。不含子公司 FlyArystan。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Hand luggage only fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://t.me/airastana/560",
+   "quote": "В зависимости от тарифа вы можете взять с собой один или два чемодана или путешествовать без багажа. Норма … увеличилась до 23 кг. в эконом-классе и до 32 кг. в бизнес-классе."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "One checked bag fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "rbd": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://ir.airastana.com/en/about-us/company-news/air-astana-introduces-new-baggage-policy/",
+   "quote": "passengers will be able to take either one or two checked bags depending on chosen fare. The maximum allowable weight of one bag is 23 kg in economy class"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Two checked bags fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "rbd": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://ir.airastana.com/en/about-us/company-news/air-astana-introduces-new-baggage-policy/",
+   "quote": "passengers will be able to take either one or two checked bags depending on chosen fare. The maximum allowable weight of one bag is 23 kg in economy class"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "One checked bag fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "rbd": true,
+   "pieces": 1,
+   "kgEach": 32,
+   "source": "https://ir.airastana.com/en/about-us/company-news/air-astana-introduces-new-baggage-policy/",
+   "quote": "passengers will be able to take either one or two checked bags depending on chosen fare. The maximum allowable weight of one bag is 23 kg in economy class and 32 kg in business class"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Two checked bags fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "rbd": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://ir.airastana.com/en/about-us/company-news/air-astana-introduces-new-baggage-policy/",
+   "quote": "passengers will be able to take either one or two checked bags depending on chosen fare. The maximum allowable weight of one bag is 23 kg in economy class and 32 kg in business class"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "手提的件數、重量與尺寸為官方公告（2023-11）。個人物品 1 件為第三方資料（alternativeairlines.com），官方只寫可另帶雨傘、花束等個人物品",
+   "source": "https://t.me/airastana/1393",
+   "quote": "Economy and Premium Economy passengers can carry 1 bag in their hand luggage, and Business Class passengers can carry 2 bags … no more than 56 x 45 x 25cm; weight must be no more than 8kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "手提的件數、重量與尺寸為官方公告（2023-11）。個人物品 1 件為第三方資料（alternativeairlines.com），官方只寫可另帶雨傘、花束等個人物品",
+   "source": "https://t.me/airastana/1393",
+   "quote": "Economy and Premium Economy passengers can carry 1 bag in their hand luggage, and Business Class passengers can carry 2 bags … no more than 56 x 45 x 25cm; weight must be no more than 8kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "經濟艙超重",
+   "text": "經濟艙每件上限 23 公斤。超出 9 公斤以內（單件不超過 32 公斤）依單一超重費率收費。",
+   "cabins": [
+    "economy"
+   ],
+   "kg": 32,
+   "source": "https://ir.airastana.com/en/about-us/company-news/air-astana-introduces-new-baggage-policy/",
+   "quote": "Excess baggage which is up to 9 kg (the total weight of one bag should not be more than 32 kilograms) will be charged according to a unified excess baggage rate."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "商務艙單件上限",
+   "text": "商務艙託運行李每件上限 32 公斤，免費件數依票價為 1 件或 2 件。",
+   "cabins": [
+    "business"
+   ],
+   "kg": 32,
+   "source": "https://ir.airastana.com/en/about-us/company-news/air-astana-introduces-new-baggage-policy/",
+   "quote": "The maximum allowable weight of one bag is 23 kg in economy class and 32 kg in business class."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "可另外帶上機的物品",
+   "text": "除手提行李外，可免費攜帶雨傘、花束等個人物品上機。",
+   "source": "https://ir.airastana.com/en/about-us/company-news/air-astana-introduces-new-baggage-policy/",
+   "quote": "Besides hand luggage, passengers are allowed personal items including an umbrella, flowers, etc. in the cabin at no extra charge."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購行李",
+   "text": "可用 MyBAGGAGE 加購額外託運行李，以件計費，不按公斤計。起飛前至少 36 小時購買可享 7 折。",
+   "fee": "金額未查得；提前 36 小時購買 7 折",
+   "source": "https://t.me/airastana/1802",
+   "quote": "Приобретите дополнительное место багажа не позднее чем за 36 часов до вылета и получите скидку в размере 30%."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提超額收費",
+   "text": "登機時手提行李超過重量或件數上限須付費。不得把手提物品轉交其他旅客代帶。",
+   "source": "https://t.me/airastana/1393",
+   "quote": "If hand luggage is found to exceed the permissible weight and quantity, a fee will be charged upon boarding the plane."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源、備用電池和電子菸只能隨身攜帶並全程看管。100 Wh 以下可帶，100–160 Wh 須經航空公司核准且最多 2 個，超過 160 Wh 禁止。未標示容量者不收，機上不得用行動電源充電。",
+   "source": "https://t.me/airastana/2743",
+   "quote": "up to 100 Wh – allowed in hand luggage; 100–160 Wh – only with airline approval, in hand luggage, up to 2 pieces; over 160 Wh – transportation is prohibited"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "東京航線免費託運滑雪裝備",
+   "text": "2027 年 3 月 31 日前往返東京，經濟艙和商務艙旅客可在一般託運額度外，免費託運 1 組滑雪或單板滑雪裝備，上限 23 公斤。適用阿拉木圖直飛，以及哈薩克境內 8 個城市經阿拉木圖轉機的航班。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://t.me/airastana/3721",
+   "quote": "Until 31 March, passengers travelling to and from Tokyo can carry one set of ski or snowboard equipment weighing up to 23 kg free of charge"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "犬、貓連同提籠 8 公斤以內可進客艙，8–50 公斤放貨艙，須在起飛 24 小時前申請。提籠上限為經濟艙 30×47×27 公分、商務艙 26×40×20 公分、貨艙 120×80×115 公分。",
+   "source": "https://t.me/airastana/1304",
+   "quote": "cats and dogs up to 8 kg together with a carrier. In the cargo compartment, pets weighing from 8 to 50 kg can be transported together with a carrier"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員點數兌換行李",
+   "text": "Nomad Club 會員可用點數兌換 MyBAGGAGE 額外託運行李。各會員等級的加額未查得。",
+   "source": "https://t.me/airastana/3638",
+   "quote": "What can you redeem your points for? … MyBAGGAGE - additional baggage allowance."
+  }
+ ],
+ "gaps": [
+  "airastana.com 的行李頁顯示安全檢查，依規定未繞過；搜尋額度也已用完，未能核對現行行李頁。",
+  "票種名稱與件數的對照未查得。familySets 依 2019 年公告列出的所有額度（不含、1 件、2 件）填寫，之後是否新增其他額度未能確認。",
+  "投資人網站只說國際線有不含託運的票價，Telegram 公告則說所有航線改制並可選擇不帶行李，因此不含託運的票價列為全部航線。國內線是否實際販售未能確認。",
+  "商務艙的 1 件或 2 件取自同一則公告，未分艙等說明。2020 年莫斯科返國專機的商務艙為 2 件各 32 公斤，屬特殊航班，未採用。",
+  "第三方網站 alternativeairlines.com 與 BudgetAir 仍列計重制（經濟 20 公斤、商務 30 公斤），與官方改計件制公告矛盾，未採用。",
+  "豪經艙只用於 E190-E2，該機型已於 2025 年 9 月全數退租，未列入。",
+  "特定航線曾有經濟艙 2 件各 23 公斤的優惠：伊斯坦堡（2022 年公告、2024 年促銷）和阿拉木圖往北京、烏魯木齊（至 2026-02-28）。目前是否延續未能確認，未列入。",
+  "官網有中國航線專屬行李頁，內容無法讀取，中國航線可能另有額度。",
+  "加購折扣的期限，2019 年公告為起飛前 24 小時，2024 年公告為 36 小時，取較新者。",
+  "嬰兒、託運尺寸上限與超大、一般運動器材、樂器規則和加購金額未查得。"
+ ],
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Hand luggage only fare",
+    "One checked bag fare",
+    "Two checked bags fare"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "One checked bag fare",
+    "Two checked bags fare"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,555 @@
+{
+ "iata": "SQ",
+ "name": "新加坡航空",
+ "nameEn": "Singapore Airlines",
+ "country": "SG",
+ "website": "https://www.singaporeair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+  "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/",
+  "https://www.singaporeair.com/en_UK/be/flying-withus/fare-types/",
+  "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/additional-baggage-charges/",
+  "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/non-standard-baggage/",
+  "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/baggage-restrictions/",
+  "https://www.singaporeair.com/en_UK/sg/travel-info/special-assistance/travelling-with-children/",
+  "https://www.singaporeair.com/en_UK/sg/travel-info/special-assistance/mobility-aids/"
+ ],
+ "notes": "新航營運航班適用。美國、加拿大航線採計件制，其他航線採計重制，計重制不限件數但單件不得超過 32 公斤。酷航（TR）與其他航空營運的航段依該公司規定。經濟艙分 Lite、Value、Standard、Flexi；優選經濟艙、商務艙、頭等艙與套房同艙額度一致。混合艙等行程以電子機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Lite",
+    "Economy Value",
+    "Economy Standard",
+    "Economy Flexi"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Economy Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 25,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from all destinations, except Canada and the USA. Economy Class Lite V,K 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Economy Value"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 25,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from all destinations, except Canada and the USA. Economy Class Value Q,N 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from all destinations, except Canada and the USA. Economy Class Standard M,H,W 30 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi",
+    "Economy Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from all destinations, except Canada and the USA. Economy Class Flexi Y,B,E 30 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 35,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from all destinations, except Canada and the USA. Premium Economy Class 35 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 40,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from all destinations, except Canada and the USA. Business Class 40 kg"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 50,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from all destinations, except Canada and the USA. Suites and First Class 50 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from Canada and the USA only. Economy Class 2 pieces, up to 23 kg each"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from Canada and the USA only. Premium Economy Class 2 pieces, up to 23 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from Canada and the USA only. Business Class 2 pieces, up to 32 kg each"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "For flights to and from Canada and the USA only. Suites and First Class 2 pieces, up to 32 kg each"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品三邊合計超過 80 公分會改計為手提行李。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/",
+   "quote": "Economy Class | 1 piece | Up to 7kg each. Sum of length, width and height of each piece should not exceed 115cm."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品三邊合計超過 80 公分會改計為手提行李。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/",
+   "quote": "Premium Economy Class | 1 piece | Up to 7kg each. Sum of length, width and height of each piece should not exceed 115cm."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品三邊合計超過 80 公分會改計為手提行李。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/",
+   "quote": "Business Class | 2 pieces | Up to 7kg each. Sum of length, width and height of each piece should not exceed 115cm."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品三邊合計超過 80 公分會改計為手提行李。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/",
+   "quote": "Suites / First Class | 2 pieces | Up to 7kg each. Sum of length, width and height of each piece should not exceed 115cm."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度（計重航線）",
+   "text": "不占位嬰兒可託運 10 公斤行李，另可各託運一件可完全折疊的嬰兒車，以及一件攜帶式嬰兒床或汽車安全座椅。會員加額不適用於嬰兒。美加航線另有規定。",
+   "kg": 10,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "An infant is entitled to up to 10kg of checked baggage allowance.",
+   "except": [
+    "US",
+    "CA"
+   ]
+  },
+  {
+   "category": "infant",
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度（美加航線）",
+   "text": "往返美國、加拿大，嬰兒可託運 1 件行李，經濟艙與優選經濟艙以 23 公斤、商務艙以上以 32 公斤為限，另可託運折疊嬰兒車及嬰兒床或汽座各一件。",
+   "pieces": 1,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "An infant is entitled to one piece of checked baggage of up to 23kg or 32kg, depending on the class of travel."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與嬰兒用品帶上機",
+   "text": "可折疊嬰兒車未滿 7 公斤且三邊合計不超過 115 公分時可帶上機，但會占用手提行李額度；不符規格或客艙無空間會在登機門託運。機上所需的嬰兒食品與用品可另帶，以 6 公斤為限，並可能受各國規定限制。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/special-assistance/travelling-with-children/",
+   "quote": "Less than 7kg, and sum of length, width and height should not exceed 115cm."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "每件託運行李不得超過 32 公斤，超過須重新分裝。美加航線的行李若超過該艙等單件限重，另收超重費。",
+   "kg": 32,
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "each of your checked baggage cannot exceed 32kg"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李尺寸上限",
+   "text": "非標準行李不得超過 200×75×80 公分；運動器材放寬到 315×75×80 公分，長度超過 240 公分須在起飛至少 5 個工作天前聯絡新航。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/non-standard-baggage/",
+   "quote": "All non-standard baggage (except sporting equipment) must not exceed 200 cm (Length) × 75 cm (Width) × 80 cm (Height)."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購與超重費（計重航線）",
+   "text": "美加以外航線按公斤計費，依兩端分區為每公斤 10 至 50 美元，台灣往返新加坡為 15 美元。這是起飛前 6 小時內與機場的標準價；非會員在 48 小時前網購享 75 折，48 至 6 小時前享 9 折，以 5 公斤為單位。適用 2026 年 11 月 16 日起開立的機票。",
+   "fee": "每公斤 USD 10–50（台灣－新加坡 USD 15；巴塞隆納－米蘭 USD 6）",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/additional-baggage-charges/",
+   "quote": "Additional Baggage Charges (effective for tickets issued on/after 16 Nov 2026)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超件費（美加航線）",
+   "text": "往返美國、加拿大按件計費，多一件依分區收 150 至 350 美元，超重或超大每件各收 100 至 225 美元，費用逐項相加。非會員在 48 小時前網購享 8 折，48 至 6 小時前享 9 折。",
+   "fee": "超件 USD 150–350；超重、超大各 USD 100–225",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/additional-baggage-charges/",
+   "quote": "The final additional baggage charge is derived by adding up all the individual charges."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材計入託運額度，超出才收費，單件限 32 公斤，須裝在保護袋或硬殼箱。美加航線多數器材算一件，獨木舟算兩件。腳踏車不收超大費，但須用硬殼箱、紙箱或有襯墊的保護箱，把手轉平、拆踏板、輪胎放氣；電動腳踏車不收。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/non-standard-baggage/",
+   "quote": "Your sporting equipment counts towards your checked baggage allowance."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器連盒三邊合計 115 公分、7 公斤以內可當手提行李。較大的樂器計入託運額度，或另購座位放置，以 40 公斤為限，且不超過 127×43×30 公分（波音 737 為 44×30×30 公分）。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/non-standard-baggage/",
+   "quote": "the sum of length, width and height of your musical instrument (including the case) should not exceed 115cm, and should not weigh more than 7kg"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池（現行）",
+   "text": "行動電源每人最多 2 個，只能手提，機上全程禁止使用與充電，不可放頭頂置物櫃。100Wh 以內免申請，100 至 160Wh 須事先取得新航同意，超過 160Wh 不收。備用電池最多 20 顆，也只能手提。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/baggage-restrictions/",
+   "quote": "Maximum of 2 power banks per passenger. Any additional power banks will not be allowed."
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "2027 年起行動電源限制收緊",
+   "text": "2027 年 1 月 1 日起，超過 100Wh 的行動電源一律不得帶上機，每人最多 2 個行動電源，備用電池上限改為 18 顆。",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/baggage-restrictions/",
+   "quote": "Power banks above 100Wh will not be allowed on board."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "榴槤與氣味重的食物",
+   "text": "手提與託運都不得攜帶榴槤，其他氣味重、可能影響旅客的食物也可能被限制。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/",
+   "quote": "The carriage of durians in your cabin and/or checked baggage on our flight is also not allowed."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "限新航營運航班。計重航線：PPS 俱樂部加倍，菁英金卡與星盟金卡加 20 公斤，菁英銀卡加 10 公斤。美加航線：PPS 俱樂部加 2 件，菁英金卡、星盟金卡與菁英銀卡加 1 件。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "additional baggage allowance ... applies only to flights operated by Singapore Airlines"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "自用輪椅、電動代步車等輔具不計入託運額度，免費託運，但可能因客艙空間不足須放入貨艙。電池驅動的輔具都須事先取得新航同意，請在起飛至少 48 小時前聯絡。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/special-assistance/mobility-aids/",
+   "quote": "These mobility aids and other assistive devices do not count towards your free baggage allowance and will be checked in at no additional charge."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "多家航空聯程",
+   "text": "同一張機票含多家航空時，一般以最主要的行銷航空公司規定為準；往返美加則由第一家行銷航空決定全程規則。分開開票時各依票面額度。混合艙等行程請以電子機票所載為準。",
+   "source": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/checked-baggage/",
+   "quote": "The first marketing carrier will decide the baggage policies for the entire journey."
+  }
+ ],
+ "gaps": [
+  "票種頁寫計件制只限美國航線，託運行李頁寫美國與加拿大，此處採內容較完整的託運行李頁。",
+  "票種頁的美國航線經濟艙，Lite 與 Value 欄位空白；託運行李頁則載明經濟艙一律 2 件 23 公斤，此處採後者。",
+  "官網沒有手提行李的單邊長寬高，只有三邊合計 115 公分。",
+  "計重航線沒有寫明每件託運行李的三邊合計上限，158 公分只列在計件制段落。"
+ ]
+}

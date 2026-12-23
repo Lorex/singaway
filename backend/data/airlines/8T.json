@@ -1,0 +1,214 @@
+{
+ "iata": "8T",
+ "name": "廷迪航空",
+ "nameEn": "Air Tindi",
+ "country": "CA",
+ "website": "https://airtindi.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://airtindi.com/travel-information/baggage/",
+  "https://airtindi.com/travel-information/carry-on/",
+  "https://airtindi.com/faq/",
+  "https://airtindi.com/travel-information/dangerous-goods/",
+  "https://airtindi.com/travel-information/ticket-information/",
+  "https://airtindi.com/wp-content/uploads/2023/11/AIR-TINDI-DOMESTIC-TARIFF-NO-6-6-29-PAX.pdf",
+  "https://airtindi.com/wp-content/uploads/2023/11/AIR-TINDI-DOMESTIC-TARIFF-NO-8-OVER-30-PAX.pdf",
+  "https://airtindi.com/wp-content/uploads/2026/10/Nov-2026-One-Pager.pdf",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=8T"
+ ],
+ "notes": "以黃刀鎮為基地，只飛加拿大國內線。所有旅客託運額度都是合計 50 磅（23 公斤），不限件數，也沒有票種差異。手提依機型而定：Dash 7 與 Dash 8 可帶 2 件；飛 Gamètì、Łutsël K’é、Wekweètì 的 Twin Otter 不能帶手提，只能帶小包、藥品與手機平板。這三地依 2026-11-09 至 2027-02-14 班表都由 Twin Otter 執飛。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "totalKg": 23,
+   "source": "https://airtindi.com/travel-information/baggage/",
+   "quote": "All ticketed passengers are entitled to 50 lbs of checked baggage."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 11.3,
+   "source": "https://airtindi.com/travel-information/carry-on/",
+   "quote": "two carry-on items will be accepted at a combined size of 9”x16”x22” no greater than 25 lbs."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "YRA",
+    "YSG",
+    "YFJ"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "source": "https://airtindi.com/travel-information/carry-on/",
+   "quote": "carry-ons are not permitted on flights operated on this aircraft (primarily operated to Gamètì, Łutsël K’é, and Wekweètì)"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "YRA",
+    "YSG",
+    "YFJ"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Twin Otter 不能帶手提",
+   "text": "Twin Otter 沒有行李櫃，座位下也不能放行李，所以不能帶手提。只能隨身帶小包、藥品、手機、平板或筆電，起降時收進椅背袋。",
+   "source": "https://airtindi.com/travel-information/carry-on/",
+   "quote": "Our Twin Otter aircraft are not equipped with overhead bins or certified under seat storage"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Dash 7 與 Dash 8 手提尺寸",
+   "text": "Dash 7 與 Dash 8 可帶 2 件手提，兩件合計尺寸不超過 23×41×56 公分（9×16×22 吋），合計不超過 11.3 公斤（25 磅）。",
+   "source": "https://airtindi.com/travel-information/carry-on/",
+   "quote": "two carry-on items will be accepted at a combined size of 9”x16”x22” no greater than 25 lbs."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超過 50 磅的行李",
+   "text": "超過 50 磅的行李按優先貨運費率計費，視空間收運。黃刀鎮出發每磅費率：Whatì 1.67、Łutsël K’é 與 Hay River 1.84、Wekweètì 1.90、Gamètì 2.24、Fort Simpson 2.97 加元。",
+   "fee": "每磅 1.67–2.97 加元",
+   "source": "https://airtindi.com/wp-content/uploads/2023/11/AIR-TINDI-DOMESTIC-TARIFF-NO-6-6-29-PAX.pdf",
+   "quote": "Excess baggage will be accepted on a priority space available basis. Excess Baggage charges will apply."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "過重或過大的行李",
+   "text": "官網沒有公布單件重量與尺寸上限。行李的重量、大小或性質不適合當班飛機時，航空公司會在起飛前拒收，帶大件行李請先聯絡確認。",
+   "source": "https://airtindi.com/wp-content/uploads/2023/11/AIR-TINDI-DOMESTIC-TARIFF-NO-6-6-29-PAX.pdf",
+   "quote": "If the weight, size or character of baggage or goods renders such baggage or goods unsuitable for carriage on the aircraft, the carrier, prior to departure of the flight, will refuse to carry"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器與易碎品",
+   "text": "搭 Twin Otter 時樂器與易碎品必須託運。搭 Dash 7 或 Dash 8 時，符合手提尺寸與重量才能帶上機，否則改託運，可在登機時交給機組員、下機時領回。",
+   "source": "https://airtindi.com/travel-information/carry-on/",
+   "quote": "Musical instruments and fragile items will need to be checked on flights operated by the Twin Otter."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "輪椅、代步車、助行器、拐杖、義肢與醫療器材列為優先行李；30 座以上機型明定在行李額度外免費託運。機型裝不下時，航空公司會說明其他運送方式。",
+   "source": "https://airtindi.com/wp-content/uploads/2023/11/AIR-TINDI-DOMESTIC-TARIFF-NO-8-OVER-30-PAX.pdf",
+   "quote": "In addition to the regular free baggage allowance, the carrier will accept the following mobility aids as priority checked baggage without charge"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物走貨運",
+   "text": "攜帶寵物須在 24 小時前聯絡貨運部門，並另收貨運費。須使用防漏籠，並備妥有效的健康證明。",
+   "source": "https://airtindi.com/faq/",
+   "quote": "A minimum of 24 hours notification is required prior to planned transport. Shipment of live animals will be subject to additional freight charges."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "獵槍與彈藥",
+   "text": "槍枝須先取得航空公司同意。運動用槍枝可當行李，但要有許可證，並拆解或裝進合適的箱子。彈藥與爆裂物也須事先同意。",
+   "source": "https://airtindi.com/wp-content/uploads/2023/11/AIR-TINDI-DOMESTIC-TARIFF-NO-8-OVER-30-PAX.pdf",
+   "quote": "Firearms for sport purposes will be carried as baggage provided the passenger possesses the required permit/licence"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "危險物品",
+   "text": "防熊噴霧、噴霧罐、瓦斯、油漆與工具用鋰電池等都列為危險物品，要符合包裝與文件規定才能載運。交運危險物品每批另收 80 加元，攜帶前請先詢問貨運人員。",
+   "fee": "每批 80 加元，運送條款另加燃油附加費與稅",
+   "source": "https://airtindi.com/travel-information/dangerous-goods/",
+   "quote": "Shipments of dangerous goods will be subject to an additional fee of $80.00"
+  }
+ ],
+ "gaps": [
+  "手提重量與機型互相矛盾：網頁為 25 磅、Dash 7 與 Dash 8；2023 年運送條款為 20 磅、只限 Dash 7。採較新的網頁。",
+  "行李頁寫每位旅客 50 磅，常見問題頁寫每筆訂位 50 磅。採行李頁與運送條款的每位旅客。",
+  "運送條款的超額費率沒有列出 Fort Smith、Fort Chipewyan 與 Edmonton 航線。",
+  "官網沒有單件重量或尺寸上限、嬰兒行李與嬰兒車、運動器材、行動電源的規則。"
+ ]
+}

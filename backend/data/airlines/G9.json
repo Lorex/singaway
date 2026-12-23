@@ -1,0 +1,791 @@
+{
+  "iata": "G9",
+  "name": "阿拉伯航空",
+  "nameEn": "Air Arabia",
+  "country": "AE",
+  "website": "https://www.airarabia.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airarabia.com/en/plan/reservation/fare-types",
+    "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+    "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/hand-baggage",
+    "https://www.airarabia.com/en/manage/add-extras/add-baggage",
+    "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/excess-baggage",
+    "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/prohibited-items",
+    "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/animals-and-pets",
+    "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/special-assistance/baby-stroller",
+    "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/special-assistance/poc-requirement",
+    "https://www.airarabia.com/en/plan/flying-with-us/flying-with-families",
+    "https://www.airarabia.com/en/about-us/conditions-of-carriage"
+  ],
+  "notes": "適用 G9 航班（基地為沙迦），全機為經濟艙，票種為 Basic、Value、Ultimate。官網依營運基地列出額度，Value 與 Ultimate 常寫成 20/30 或 30/40 公斤，未說明哪條航線適用哪一種，因此各額度分開列出，實際以訂位頁與機票為準。埃及與摩洛哥航線同時符合阿聯與當地兩張表，已把兩表的額度都列入。摩洛哥國內線由 3O、埃及基地由 E5、阿布達比基地由 3L、達曼基地由 4P 營運，不在此列。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Value 20 公斤方案",
+        "Value 30 公斤方案",
+        "Ultimate 30 公斤方案",
+        "Ultimate 40 公斤方案"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Value 20 公斤方案",
+        "Value 30 公斤方案",
+        "Value 40 公斤方案",
+        "Ultimate 30 公斤方案",
+        "Ultimate 40 公斤方案"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic 20 公斤方案",
+        "Basic 30 公斤方案",
+        "Value 20 公斤方案",
+        "Value 30 公斤方案",
+        "Value 40 公斤方案",
+        "Ultimate 30 公斤方案",
+        "Ultimate 40 公斤方案"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Value 15 公斤方案",
+        "Value 20 公斤方案",
+        "Value 30 公斤方案",
+        "Ultimate 30 公斤方案",
+        "Ultimate 40 公斤方案"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "الأساسي"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 20 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "pieces": 1,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 30 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultimate 30 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultimate 40 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "الأساسي"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "EG"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via Egypt | Checked Baggage | 20/30 Kg (CAI flights only) | 30/40 Kg | 40 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 20 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "EG"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "pieces": 1,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 30 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "EG"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via Egypt | Checked Baggage | 20/30 Kg (CAI flights only) | 30/40 Kg | 40 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 40 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "EG"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via Egypt | Checked Baggage | 20/30 Kg (CAI flights only) | 30/40 Kg | 40 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultimate 30 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "EG"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultimate 40 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "EG"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via Egypt | Checked Baggage | 20/30 Kg (CAI flights only) | 30/40 Kg | 40 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic 20 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CAI"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "pieces": 1,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via Egypt | Checked Baggage | 20/30 Kg (CAI flights only) | 30/40 Kg | 40 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic 30 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CAI"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via Egypt | Checked Baggage | 20/30 Kg (CAI flights only) | 30/40 Kg | 40 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 20 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CAI"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "pieces": 1,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 30 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CAI"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via Egypt | Checked Baggage | 20/30 Kg (CAI flights only) | 30/40 Kg | 40 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 40 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CAI"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via Egypt | Checked Baggage | 20/30 Kg (CAI flights only) | 30/40 Kg | 40 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultimate 30 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CAI"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultimate 40 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "CAI"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via Egypt | Checked Baggage | 20/30 Kg (CAI flights only) | 30/40 Kg | 40 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "الأساسي"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "MA"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "International Flights from/to Morocco | Checked Baggage | Chargeable | 15/20 Kg | 30 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 15 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "MA"
+      ],
+      "scope": "international",
+      "totalKg": 15,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網只標 15/20 公斤兩種額度，未公開各航線對照。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "International Flights from/to Morocco | Checked Baggage | Chargeable | 15/20 Kg | 30 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 20 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "MA"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "pieces": 1,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "International Flights from/to Morocco | Checked Baggage | Chargeable | 15/20 Kg | 30 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 30 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "MA"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultimate 30 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "MA"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "International Flights from/to Morocco | Checked Baggage | Chargeable | 15/20 Kg | 30 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultimate 40 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "MA"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "官網同一票種列出多種額度，未公開各航線對照，以訂位頁顯示為準。",
+      "source": "https://www.airarabia.com/en/plan/reservation/fare-types",
+      "quote": "Flights from/to/via the UAE | Checked Baggage | Chargeable (20/30 kg for CAI flights) | 20/30Kg | 30/40Kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        33,
+        25,
+        20
+      ],
+      "notes": "免稅品也算在內，全部合計不得超過 10 公斤。",
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/hand-baggage",
+      "quote": "1 cabin bag: max 55 × 40 × 20 cm (up to 7kg). 1 personal item (e.g., laptop bag/handbag): max 25 × 33 × 20 cm (up to 3kg)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "同行嬰兒的手提加額",
+      "text": "帶 2 歲以下嬰兒同行時，可多帶 1 件 3 公斤以內的小包，裝嬰兒途中所需用品。這件要能放進前方座位下，並須在報到櫃檯申報、掛上標籤。",
+      "pieces": 1,
+      "kg": 3,
+      "source": "https://www.airarabia.com/en/manage/add-extras/add-baggage",
+      "quote": "you are entitled to one additional standard-sized hand baggage weighing up to 3 Kgs for items the infant may require during the flight"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒推車",
+      "text": "推車可在機場內使用到登機前，再交給工作人員，抵達後領回，不計入行李額度。若在報到時與其他行李一起託運，就會計入額度。",
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/special-assistance/baby-stroller",
+      "quote": "It is not included in baggage allowance unless submitted at the time of check-in along with other baggage."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運上限 32 公斤",
+      "text": "每件託運行李不得超過 32 公斤。20 公斤額度限 1 件；30 與 40 公斤額度最多可分成 2 件，也有限定 1 件的選項，以訂位時顯示的件數為準。",
+      "kg": 32,
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+      "quote": "Each checked bag must not exceed 32 kg and 158 cm (62 inches) in total dimensions (length + width + height)."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運尺寸上限",
+      "text": "每件託運行李長、寬、高合計不得超過 158 公分（62 英吋）。形狀不規則、無法安全運送的行李可能被拒收。",
+      "maxLinearCm": 158,
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+      "quote": "Each checked bag must not exceed 32 kg and 158 cm (62 inches) in total dimensions (length + width + height)."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購託運行李",
+      "text": "票價不含託運或額度不足時，可加購總重 20、30 或 40 公斤的額度。須在起飛 12 小時前購買，往返摩洛哥的航班為 4 小時前。機場可選的重量較少，價格也較高。",
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+      "quote": "You can pre-book checked baggage in one of three total weight options up to 12 hours prior to departure (4 hours for flights departing to/from Morocco)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "沒有預購或超過額度時，機場按公斤收費，費率依航線而定。例如海灣國家與沙烏地阿拉伯每公斤 45–55 迪拉姆，印度與埃及 60–70 迪拉姆，馬來西亞與泰國 90–100 迪拉姆。",
+      "fee": "每公斤 AED 20–110，依航線",
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/excess-baggage",
+      "quote": "Flights starting with G9 or 3L (UAE Hub Operations) … GCC / KSA … AED 45–55"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "登機門手提超限費",
+      "text": "手提行李超重或超尺寸時，須到櫃檯改為託運，或重新整理到符合限制。到登機門仍超過限制，每件可能收 100 迪拉姆。",
+      "fee": "每件 AED 100",
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/hand-baggage",
+      "quote": "If your bag still exceeds the limit at the boarding gate, a fee of AED 100 per piece may apply."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "每人最多帶 2 個，每個不得超過 100Wh，只能手提。須放在前方座椅口袋或座位下的包包，不可放頭頂置物櫃。全程保持關機，不可用來充電，也不可用機上電源充電。",
+      "pieces": 2,
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/prohibited-items",
+      "quote": "Passengers are allowed to carry maximum 2 power bank with a maximum capacity of 100Wh"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用電池與智慧行李箱",
+      "text": "備用鋰電池只能手提，每顆不得超過 100Wh 或鋰含量 2 公克，並須個別防短路。電池不可拆的智慧行李箱，手提或託運都不收；電池可拆的可帶進客艙，但須全程關機。",
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/prohibited-items",
+      "quote": "The smart bags with non-removable lithium batteries are not acceptable."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動滑板車等禁止攜帶",
+      "text": "懸浮滑板、電動滑板、電動單輪車、平衡車與電動滑板車含大型鋰電池，手提或託運都不接受。",
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/prohibited-items",
+      "quote": "Hover Board/Self-balancing Wheel/board; Electric Skateboards; … either as Carry on or Checked baggage"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "紙箱限制",
+      "text": "往返孟加拉的航班，以及從土耳其出發的航班，不接受以紙箱作為託運行李。",
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+      "quote": "Carton boxes are not allowed as checked baggage on Bangladesh flights and flights departing from Türkiye."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器帶進客艙",
+      "text": "樂器超過手提尺寸或重量、但想帶進客艙時，須在同艙等加購一個或多個座位放置，且視座位供應而定。",
+      "source": "https://www.airarabia.com/en/about-us/conditions-of-carriage",
+      "quote": "it exceeds Our size or weight limitations for Unchecked Baggage, You must purchase one or more additional seats (subject to availability)"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "身心障礙或行動不便旅客最多可運送 2 件輔具，包括電動輪椅。須在 48 小時前告知，並受機上空間與危險品規定限制。",
+      "pieces": 2,
+      "source": "https://www.airarabia.com/en/about-us/conditions-of-carriage",
+      "quote": "Transport of up to two pieces of mobility equipment per disabled person or person with reduced mobility, including electric wheelchairs (subject to advance warning of 48 hours"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電視機與滲滲泉水",
+      "text": "40 吋以上電視每台收 150 迪拉姆，另加處理費，最大 60 吋。從沙烏地阿拉伯出發，可免費託運 1 瓶在當地機場授權店購買的 5 公升滲滲泉水。",
+      "fee": "電視每台 AED 150 另加處理費",
+      "source": "https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/baggage/checked-baggage",
+      "quote": "TVs 40 inches and above incur a charge of AED 150 plus a handling fee (per item). The maximum allowed TV size is 60 inches"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙只接受獵鷹",
+      "text": "一般寵物不可進客艙，也不可託運。獵鷹須在 48 小時前預訂，按一般超重費率的 3 倍收費。每位照料者帶超過 1 隻就要加購座位，每個加購座位最多放 2 隻。",
+      "source": "https://www.airarabia.com/en/about-us/conditions-of-carriage",
+      "quote": "Except as provided below, We will not accept animals for carriage in both the cabin or Hold Luggage."
+    }
+  ],
+  "gaps": [
+    "Value 20/30、Ultimate 30/40 公斤（摩洛哥 Value 為 15/20）在官網沒有航線對照，已逐一列出，無法判定單一航線的確切額度。",
+    "阿聯與埃及往返航線，官網阿聯表為 Value 20/30、Ultimate 30/40，埃及表為 Value 30/40、Ultimate 40，兩表不一致，已合併列出。",
+    "阿聯與摩洛哥往返航線，官網阿聯表與摩洛哥表的額度也不同，已合併列出。",
+    "官網票種頁另有沙烏地阿拉伯國內線（Value 20、Ultimate 30 公斤）與摩洛哥國內線（Value 15、Ultimate 30 公斤）。依運送條款，這兩地分別由 4P 與 3O 營運，因此未列入 G9。",
+    "官網寫「CAI flights」的 Basic 票含 20/30 公斤，已只套用在開羅機場，不含埃及其他機場。",
+    "15 公斤額度可分成幾件，官網沒有說明。",
+    "官網查不到運動器材的個別規定與費用，也查不到嬰兒的託運額度與會員加額。",
+    "舊資料沒有託運與手提規則，本次依官網補齊。",
+    "沙烏地阿拉伯國際線另有一張表（Basic 不含、Value 20、Ultimate 30 公斤），與阿聯表的 20/30、30/40 不同。阿聯往返沙國兩表都適用，採阿聯表的完整範圍，沙表的額度都已包含在內。",
+    "行李加購頁以「30 公斤 1 件」為例，常見問題頁則說 30 與 40 公斤最多分 2 件。資料採最多 2 件，實際件數以訂位頁為準。"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "iata": "GV",
+  "name": "Grant Aviation",
+  "nameEn": "Grant Aviation",
+  "country": "US",
+  "website": "https://www.flygrant.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.flygrant.com/faq/",
+    "https://www.flygrant.com/flying-with-us/faqs/",
+    "https://www.flygrant.com/",
+    "https://www.flygrant.com/quyana-rewards/",
+    "https://en.wikipedia.org/wiki/Grant_Aviation"
+  ],
+  "notes": "阿拉斯加區域航空，經營定期客運、包機與貨運。官網設有存取驗證，無法直接開啟；規則取自搜尋引擎對官網兩個常見問題頁的摘要，核對時重新搜尋，100 磅與 50 磅額度結果一致。引文為搜尋結果呈現的內容，並非逐字核對的頁面原文。代碼 GV 依第三方資料（維基百科）確認。摘要未提到艙等或票種差異。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "totalKg": 45,
+      "notes": "100 磅。取自搜尋引擎對官網常見問題頁的摘要。",
+      "source": "https://www.flygrant.com/faq/",
+      "quote": "You are allowed up to 100 lbs of baggage per person free of charge."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CDB"
+      ],
+      "to": [
+        "DUT"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "notes": "50 磅。取自搜尋引擎對官網常見問題頁的摘要。",
+      "source": "https://www.flygrant.com/flying-with-us/faqs/",
+      "quote": "with the exception of our Cold Bay/Dutch Harbor link which is limited to 50 lbs free."
+    }
+  ],
+  "carry": [],
+  "special": [
+    {
+      "category": "route",
+      "from": [
+        "CDB"
+      ],
+      "to": [
+        "DUT"
+      ],
+      "scope": "domestic",
+      "title": "科爾德灣—荷蘭港航線",
+      "text": "科爾德灣與荷蘭港之間的航線，免費行李上限為 50 磅（23 公斤），低於其他航線的 100 磅。",
+      "kg": 23,
+      "source": "https://www.flygrant.com/flying-with-us/faqs/",
+      "quote": "with the exception of our Cold Bay/Dutch Harbor link which is limited to 50 lbs free."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "超額行李費",
+      "text": "超過免費額度的部分依當時的超額行李費率計費。查不到公開金額，請向航空公司確認。",
+      "source": "https://www.flygrant.com/faq/",
+      "quote": "Additional baggage will be charged at our current excess baggage rate."
+    },
+    {
+      "category": "other",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "行李可能改搭後續航班",
+      "text": "受重量與空間限制時，行李可能無法與旅客同機，會由較晚的航班送達。",
+      "source": "https://www.flygrant.com/faq/",
+      "quote": "It is possible your baggage may not travel on the same flight with you due to weight and space operational limitations."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "槍械",
+      "text": "槍械與彈藥須申報，槍枝須卸除子彈並妥善包裝才能託運，建議使用上鎖的硬殼箱。",
+      "source": "https://www.flygrant.com/faq/",
+      "quote": "may be included in checked baggage if they are declared, unloaded and properly packaged"
+    },
+    {
+      "category": "member",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "Quyana Rewards 會員",
+      "text": "Quyana Rewards 會員搭機及支付超額行李費都可以累積點數。",
+      "source": "https://www.flygrant.com/quyana-rewards/",
+      "quote": "earn points for each flight and for your excess baggage fees"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "超大或不規則行李",
+      "text": "形狀特殊的行李只要能通過飛機的裝載門，也放得進貨艙，大多可以收運。查不到明確的尺寸上限。",
+      "source": "https://www.flygrant.com/flying-with-us/faqs/",
+      "quote": "if it fits through the plane's loading doors and within the cargo space"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "寵物",
+      "text": "寵物須裝在籠內運送，並收取寵物運送費，金額請向航空公司確認。服務性動物即使須裝籠也不收這筆費用。",
+      "source": "https://www.flygrant.com/faq/",
+      "quote": "Pets must travel in kennels, and a standard pet transport fee applies."
+    }
+  ],
+  "gaps": [
+    "官網有存取驗證，未能開啟頁面核對原文；100 磅與 50 磅額度只由搜尋結果佐證，需要人工到官網確認。",
+    "科爾德灣—荷蘭港的 50 磅例外只出現在 /flying-with-us/faqs/，/faq/ 未提到，無法判斷哪一頁較新，採較嚴格的額度。",
+    "查不到手提行李、單件重量與尺寸上限、超額費率、寵物運送費、嬰兒車、運動器材、樂器及鋰電池規定。"
+  ]
+}

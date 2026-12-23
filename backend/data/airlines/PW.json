@@ -1,0 +1,328 @@
+{
+ "iata": "PW",
+ "name": "精密航空",
+ "nameEn": "Precision Air",
+ "country": "TZ",
+ "website": "https://www.precisionairtz.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+  "https://www.precisionairtz.com/About_PaaRoyal",
+  "https://www.precisionairtz.com/helpdesk/dangerous",
+  "https://www.precisionairtz.com/helpdesk/SpecialAssistance",
+  "https://www.precisionairtz.com/helpdesk/rules"
+ ],
+ "notes": "坦尚尼亞的區域航空，飛航國內線與奈洛比、葛摩等非洲區域航線。國內與區域航線的經濟艙託運額度都是 23 公斤，官網沒有明說是計件還是計重，本資料以總重記錄。官網的手提規則列有商務艙，但託運額度只列經濟艙。聯程行李適用主要承運人的規則，並以機票所載額度為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "All Passengers (Adult/Children) | Routing Economy Class | 23Kg | Domestic Travel Within Tanzania 23Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "1. Regional/International Travel Within Africa Free Baggage Allowance | All Passengers (Adult/Children) | 23Kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    38,
+    20
+   ],
+   "notes": "另可攜帶大衣、手杖、女用手提包、適量書報、小型相機與小型筆電等個人物品，官網未訂重量與尺寸。",
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "1 Piece Of Hand Baggage 7kg Size: 55x38x20cm Personal Items: ... 1 Ladies Hand Bag ... 1 Small Camera 1 Small Laptop"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    38,
+    20
+   ],
+   "notes": "另可攜帶大衣、手杖、女用手提包、適量書報、小型相機與小型筆電等個人物品，官網未訂重量與尺寸。",
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "1 Piece Of Hand Baggage 7kg Size: 55x38x20cm Personal Items: ... 1 Ladies Hand Bag ... 1 Small Camera 1 Small Laptop"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不占位嬰兒",
+   "text": "不占位嬰兒可託運 10 公斤行李，另可帶 1 件手提行李與 1 台可完全折疊的嬰兒車。",
+   "kg": 10,
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "Infants Not Occupying A Seat ... 10 Kg Checked Baggage 1 Piece Of Hand Baggage 1 Fully Collapsible Stroller"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童與占位嬰兒",
+   "text": "兒童，以及購買兒童票並占位的嬰兒，託運額度為 23 公斤，與成人相同。",
+   "kg": 23,
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "Infants Who Have Paid Child Fare Occupying A Seat | Domestic Travel Within Tanzania | 23Kg"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "國內線超重費",
+   "text": "國內線行李超過 23 公斤、未達 32 公斤，超出部分每公斤收 10,000 坦尚尼亞先令。",
+   "fee": "每公斤 TZS 10,000",
+   "scope": "domestic",
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "Baggage More Than 23KGS But Less Than 32KGS (Extra Charge Per Kilo) TZS 10,000 Per Kilo"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "區域航線超重費",
+   "text": "區域與國際航線行李超過 23 公斤、未達 32 公斤，超出部分每公斤收 6 美元，來回方向費率相同。",
+   "fee": "每公斤 USD 6",
+   "scope": "international",
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "Baggage More Than 23KGS But Less Than 32KGS (Extra Charge Per Kilo) ... USD 06.00 Per Kilo"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超過 32 公斤或 158 公分",
+   "text": "單件超過 32 公斤或三邊合計超過 158 公分，須事先取得航空公司核准，且最重不得超過 50 公斤。",
+   "fee": "國內 TZS 300,000；區域 USD 200",
+   "kg": 50,
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "Prior Approval By RM Is Needed For Bag/S Exceeding 32kgs And/Or More Than 158 Cm, But Not Exceeding 50KGS"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "自行車一律按超額行李收費，不計入免費額度，須用自行車紙箱包裝。以其他材料包裝者，航空公司只負有限責任。",
+   "fee": "國內 USD 50；肯亞、烏干達、盧安達、蒲隆地 USD 75；剛果民主共和國、葛摩、馬拉威、莫三比克、南非 USD 150；其他地區 USD 200",
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "A Bike Will Always Be Excess Baggage On All PW Flights"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "潛水、高爾夫與滑雪裝備",
+   "text": "免費額度用完後，每套 20 公斤以內收單程固定費用，超過 20 公斤的部分按一般超重費計算。潛水氣瓶必須清空，電池與燈須拆開。",
+   "fee": "國內 USD 50；肯亞、烏干達、盧安達、蒲隆地 USD 75；剛果民主共和國、葛摩、馬拉威、莫三比克、南非 USD 150；其他地區 USD 200（單程，來回加倍）",
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "Where Allowance Is Exceeded Apply The Special Excess Baggage Charge For One (1) Dive Equipment Up To 20kgs For One Way Travel"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板與風浪板",
+   "text": "不計入免費額度，但 107 公分以內的趴板除外。每件 20 公斤以內收單程固定費用，超過的部分按一般超重費計算。最長 290 公分、最重 32 公斤，F50 機型的尺寸上限為 150×50×40 公分。",
+   "fee": "國內 USD 50；肯亞、烏干達、盧安達、蒲隆地 USD 75；剛果民主共和國、葛摩、馬拉威、莫三比克、南非 USD 150；其他地區 USD 200（單程，來回加倍）",
+   "kg": 32,
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "Maximum Allowed As Checked Baggage: Length 290 Cm (114 Inches), Weight 32 Kg (70 Lbs)."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不接受的運動器材",
+   "text": "撐竿跳竿、鉛球、獨木舟與輕艇不能當行李託運。獨木舟與輕艇請洽貨運部門。",
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "On PW, Kayaks And Canoes Are Not Accepted As Baggage. Contact The Cargo Department For Shipping Information."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "可以攜帶自己的輪椅，報到時辦理託運。需要輪椅協助者請在訂位時提出，身體狀況須在起飛至少 36 小時前告知。",
+   "source": "https://www.precisionairtz.com/helpdesk/SpecialAssistance",
+   "quote": "Travelling With Your Wheelchair Is Acceptable But It Will Be Checked In As Luggage."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Paa Royal 會員加額",
+   "text": "搭乘精密航空航班時，Tanzanite 會員多 15 公斤、Gold 多 10 公斤、Silver 多 5 公斤。須付費的特殊行李不能用免費額度抵用。",
+   "source": "https://www.precisionairtz.com/About_PaaRoyal",
+   "quote": "Free 15 Kg Baggage Every Time Member Travels On A PW Operated Flight"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯程航班",
+   "text": "行程含其他航空公司航段時，行李額度與超額費適用主要承運人的規則，機票上印的額度優先。",
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "For Sectors That Policy Does Not Cover PW, MSC (Most Significant Carrier) Baggage Rules Applies."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提禁帶與全面禁運物品",
+   "text": "刀具、球棒、高爾夫球桿與超過 7 吋的工具只能託運。乾冰、噴霧罐（個人用品除外）、汽車電池與濕式電池禁止攜帶。",
+   "source": "https://www.precisionairtz.com/helpdesk/dangerous",
+   "quote": "Dry Ice (Frozen Carbon Dioxide): NOT Allowed In Both Carry-On Baggage And Checked Baggage."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "釣具",
+   "text": "釣具計入一般免費託運額度，超出的重量按一般超重費計算。一套最多包含 2 支釣竿、1 個捲線器、1 支撈網、1 雙釣魚靴與 1 個釣具箱。",
+   "source": "https://www.precisionairtz.com/helpdesk/ExcessBaggagePolicy",
+   "quote": "Fishing Equipment Normal Weight Allowance Applies. For Every Kilo In Excess Apply The Normal Applicable Excess"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預付超額行李不退費",
+   "text": "事先付費購買的超額行李，不論原因都不能退費，包括生病或旅客死亡。官網沒有列出預購價格。",
+   "source": "https://www.precisionairtz.com/helpdesk/rules",
+   "quote": "Prepaid Extra Baggage Is NON-REFUNDABLE REGARDLESS OF ANY CIRCUMSTANCES"
+  }
+ ],
+ "gaps": [
+  "官網託運額度只列經濟艙，商務艙的託運額度查不到；手提規則與退票規則仍提到商務艙，無法確認目前是否販售。",
+  "官網國際線額度表排版錯亂：標題與數值錯位，「不占位嬰兒」同時對應 23 公斤與 10 公斤加嬰兒車。採手提規則段落重申的 10 公斤。",
+  "官網沒有說明 23 公斤是否限 1 件，超額費說明以「每一允許件」描述。",
+  "官網沒有加購整件行李的價格，只有每公斤超重費。",
+  "官網沒有行動電源與鋰電池規定，也沒有樂器規定。",
+  "官網把運動器材的區域費分為四區，部分目的地（例如尚比亞）未列名，歸入其餘地區。",
+  "官網政策頁未標示生效日期，費率可能較舊。",
+  "自備輪椅的規定不一致：手提規則把可完全折疊的輪椅列為個人物品，特殊協助頁則說輪椅須當行李託運，採特殊協助頁。"
+ ]
+}

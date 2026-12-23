@@ -1,0 +1,378 @@
+{
+ "iata": "W5",
+ "name": "馬漢航空",
+ "nameEn": "Mahan Air",
+ "country": "IR",
+ "website": "https://www.mahanair.co.ir/en",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.mahanair.co.ir/en/baggage",
+  "https://www.mahanair.co.ir/fa/baggage",
+  "https://www.mahanair.co.ir/en/terms-and-conditions",
+  "https://www.mahanair.co.ir/en/dangerous-goods",
+  "https://www.mahanair.co.ir/en/live-animals",
+  "https://www.mahanair.co.ir/en/incapacitated-passenger-Wheelchair",
+  "https://www.mahanair.co.ir/en/flight-classes"
+ ],
+ "notes": "官網目前使用 mahanair.co.ir，舊網域 mahan.aero 無法建立安全連線。只有商務艙與經濟艙。託運以總重計算，國際線與伊朗國內線額度不同，單件上限 30 公斤。條款說明免費額度可能因票價基礎而異，請以機票所列為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "Business class passenger allowance is 40 kg and economy class 30 kg in International flight."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "Business class passenger allowance is 40 kg and economy class 30 kg in International flight."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "IR"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "Business class passenger allowance is 25 kg and economy class 20 kg in Domestic flight."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "IR"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "maxLinearCm": 158,
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "Business class passenger allowance is 25 kg and economy class 20 kg in Domestic flight."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "Economy Class: 55cm x 40cm x 23cm with total weight 05 Kilogram.",
+   "pieces": 1,
+   "kgEach": 5
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "Business Class: 55cm x 40cm x 23cm with total weight 07 Kilogram",
+   "pieces": 1,
+   "kgEach": 7
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "嬰兒的託運額度為 10 公斤。英文頁寫明重量包含嬰兒車，波斯文頁則說一台折疊式嬰兒車不計入同行成人的額度，請在報到前向航空公司確認。",
+   "kg": 10,
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "Infant baggage allowance is 10 kg including baby stroller."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車",
+   "text": "一台可完全折疊的嬰兒車在所有航線都能免費託運，但不能帶進客艙。推到登機門才交運時，會掛上限制責任標籤，損壞時航空公司不負責。",
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "The baby carrier could be accepted as checked baggage in all Mahan Air routes without any fee by Mahan Air."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "任何一件託運行李都不得超過 30 公斤。",
+   "kg": 30,
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "The maximum weight of any single item of baggage should not be greater than 30 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "託運行李長、寬、高合計上限為 158 公分。",
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "Total dimension 158 cm, in Length+ Height+ Width."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李",
+   "text": "超過機票所列額度時，須在報到櫃檯取得同意並支付超重費。費率依航線而定，官網未公布金額。",
+   "source": "https://www.mahanair.co.ir/en/terms-and-conditions",
+   "quote": "More baggage could be check in after receiving the approval at the check-in counter and paying the excess luggage charges."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "自行車包裝後不超過 30 公斤、三邊合計不超過 210 公分時，可計入免費託運額度，與其他行李合計不超額就不另收費。尺寸或重量超過時，依超重費規則收費。",
+   "pieces": 1,
+   "kg": 30,
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "One Bicycle is included as a part of a passenger's free baggage allowance if the packed weight is up to 30 kg and Total dimension of bicycle pack up to 210 cm"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫、滑雪、衝浪與潛水裝備",
+   "text": "高爾夫球袋、滑雪裝備或衝浪板每人一組，15 公斤以內各按 3 公斤超重費計收。潛水裝備一組 15 公斤以內按 6 公斤超重費計收，氣瓶必須是空的。附風帆的板不收。",
+   "fee": "該航線 3 公斤（潛水裝備 6 公斤）的超重費",
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "One Golf Bag up to 15 kg for one passenger is charged at the rate of 03 kg of rout excess baggage."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "託運樂器須放在合適的硬殼箱內。沒有妥善裝箱的樂器即使受損，航空公司也不負責，而且只能掛限制責任標籤收運。",
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "Sport equipment and instruments that are not placed in proper hard casing such as golf clubs and musical instruments"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與含鋰電池裝置",
+   "text": "行動電源視為備用電池，只能隨身帶上機。手機、筆電等裝置的鋰離子電池不得超過 100 Wh，可以隨身攜帶；若放託運，須完全關機並做好保護。",
+   "source": "https://www.mahanair.co.ir/en/dangerous-goods",
+   "quote": "considered as a spare battery, that must be carried with passenger only in the cabin"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅免費託運",
+   "text": "需要特別協助的旅客可免費託運個人輪椅，重量上限 75 公斤。可拆式鋰離子電池上限為 300 Wh，若有兩顆則每顆 160 Wh，須事先取得同意。",
+   "kg": 75,
+   "source": "https://www.mahanair.co.ir/en/incapacitated-passenger-Wheelchair",
+   "quote": "Carriage of personal wheelchairs up to 75 kg is free of charge for passengers requiring special assistance."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Embraer 客機的手提限制",
+   "text": "Embraer 客機沒有頭頂置物櫃，客艙內只能帶一個小背包、筆電或小包，其他手提行李不收。",
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "cabin baggage acceptance is not provided in EMBRAER aircraft due to lack of overhead compartment, ONLY a small backpack OR laptop OR small bag"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內線與國際線轉機",
+   "text": "馬漢航空國內線與國際線互轉，且轉機時間在 48 小時內，全程適用國際線的託運額度。兩段都須由馬漢航空承運。",
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "is provided as International baggage allowance during 48 hrs. Connection time."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "寵物託運",
+   "text": "國際線可託運貓、狗與鳥類，寵物須滿 8 週、連籠不超過 30 公斤，並於訂位時申報。貓狗按連籠重量的 2 倍、鳥類按 4 倍乘以超重費率計價。從伊斯坦堡飛德黑蘭另收機場費。BAE/RJ 機型不收。",
+   "kg": 30,
+   "source": "https://www.mahanair.co.ir/en/live-animals",
+   "quote": "Pet = (pet weight +pet container weight) × 2",
+   "fee": "伊斯坦堡飛德黑蘭（IKA）另收 15 歐元機場費"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "IR"
+   ],
+   "scope": "domestic",
+   "title": "伊朗國內線寵物",
+   "text": "伊朗國內線的客運航廈不收活體動物，須改由貨運站辦理。請在起飛前 24 小時聯絡，並至少提前 3 小時交運。",
+   "source": "https://www.mahanair.co.ir/en/live-animals",
+   "quote": "carriage of live animals is not provided from domestic passenger terminals since now."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "化妝品與噴霧用量",
+   "text": "乳液、化妝品、噴霧與洗髮精等用品，每件不得超過 0.5 公斤或 0.5 公升，總量不得超過 2 公斤或 2 公升。噴頭須加蓋防止外洩。",
+   "source": "https://www.mahanair.co.ir/en/baggage",
+   "quote": "must not exceed 2 kg or 2 L and the net quantity of each single article must not exceed 0.5 kg or 0.5 L."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動滑板車與平衡車",
+   "text": "電動滑板車、平衡車、電動獨輪車等個人電動載具，以及裝有電池的自行車，一律不可託運或手提。即使拆下電池也不收。",
+   "source": "https://www.mahanair.co.ir/en/dangerous-goods",
+   "quote": "any other self-balancing wheels is prohibited in all Mahan air flights as checked–in or carry–on baggage regardless WH rating batteries even the batteries are removed"
+  }
+ ],
+ "gaps": [
+  "官網未公布每公斤超重費金額，只說明依航線費率計收。",
+  "條款提到免費額度可能因票價基礎而異，但行李頁對各艙只列單一額度，查不到例外票價的清單。",
+  "樂器超出額度時的收費方式查不到。",
+  "手提件數依波斯文頁為 1 件。尺寸在英文頁為 55×40×23 公分，波斯文頁為 50×40×23 公分，這裡採英文頁。",
+  "嬰兒車是否計入嬰兒的 10 公斤額度，英文頁與波斯文頁說法不同。"
+ ]
+}

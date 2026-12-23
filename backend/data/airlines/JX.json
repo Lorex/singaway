@@ -1,0 +1,692 @@
+{
+ "iata": "JX",
+ "name": "星宇航空",
+ "nameEn": "STARLUX Airlines",
+ "country": "TW",
+ "website": "https://www.starlux-airlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.starlux-airlines.com/zh-TW/booking/product/fare-product",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/regional-routes",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/long-haul-routes",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/weight-and-dimension-restrictions-for-each-checked-baggage",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/carry-on-baggage",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/carry-on-baggage/personal-items",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/carry-on-baggage/special-items-in-the-cabin",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/excess-baggage-charge/excess-baggage-charge2",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/excess-baggage-charge/excess-baggage-charge2/overpiece",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/excess-baggage-charge/excess-baggage-charge2/overweight",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/excess-baggage-charge/excess-baggage-charge2/oversize",
+  "https://www.starlux-airlines.com/zh-TW/booking/other-optional-service/prepaid-additional-baggage/prepaid-additional-baggage2",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/special-baggage",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/special-baggage/musical-instruments",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/restrictions-and-prohibited-items/lithium-batteries",
+  "https://www.starlux-airlines.com/zh-TW/booking/passenger/infants-and-children",
+  "https://www.starlux-airlines.com/zh-TW/booking/passenger/infants-and-children/flying-with-infants/carry-on-baggage",
+  "https://www.starlux-airlines.com/zh-TW/booking/medical-assistance/wheelchairs-and-mobility-aids/personal-wheelchairs-as-checked-baggage",
+  "https://www.starlux-airlines.com/zh-TW/booking/animal/carriage-of-live-animals/charges",
+  "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/interline-baggage-policy",
+  "https://www.starlux-airlines.com/zh-TW/cosmile/cosmile-plan/tier-privileges"
+ ],
+ "notes": "適用星宇自營國際航班。官網把含美洲（關島除外）、歐洲、中東或大洋洲航點的行程算長程線，亞洲、關島與紐澳之間算短程線，只有經濟艙超值票的件數因此不同。混合艙等、中途停留或含他航的行程額度可能不同，以電子機票為準。超件費以 2026 年 9 月 1 日起開票的費率為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "限量",
+    "超值",
+    "基本",
+    "全額"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "超值",
+    "基本",
+    "全額"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "超值",
+    "基本",
+    "全額"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "全額"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Limited",
+    "限量",
+    "Saving",
+    "超值"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/regional-routes",
+   "quote": "1件／23公斤（50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "基本",
+    "Full",
+    "全額"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/regional-routes",
+   "quote": "2件／每件23公斤（50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Limited",
+    "限量",
+    "Saving",
+    "超值"
+   ],
+   "from": [
+    "GU"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/regional-routes",
+   "quote": "1件／23公斤（50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "基本",
+    "Full",
+    "全額"
+   ],
+   "from": [
+    "GU"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/regional-routes",
+   "quote": "2件／每件23公斤（50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Limited",
+    "限量",
+    "Saving",
+    "超值"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/regional-routes",
+   "quote": "1件／23公斤（50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "基本",
+    "Full",
+    "全額"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/regional-routes",
+   "quote": "2件／每件23公斤（50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Limited",
+    "限量"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@EUROPE",
+    "@MIDDLE_EAST",
+    "EG",
+    "@AUSTRALIA_NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/long-haul-routes",
+   "quote": "1件／23公斤（50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saving",
+    "超值",
+    "Basic",
+    "基本",
+    "Full",
+    "全額"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "@EUROPE",
+    "@MIDDLE_EAST",
+    "EG",
+    "@AUSTRALIA_NZ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/long-haul-routes",
+   "quote": "2件／每件23公斤（50磅）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Saving",
+    "超值",
+    "Basic",
+    "基本",
+    "Full",
+    "全額"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/booking/product/fare-product",
+   "quote": "2件／每件23公斤（50磅）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Saving",
+    "超值",
+    "Basic",
+    "基本",
+    "Full",
+    "全額"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/booking/product/fare-product",
+   "quote": "2件／每件32公斤（70磅）"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "Full",
+    "全額"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.starlux-airlines.com/zh-TW/booking/product/fare-product",
+   "quote": "3件／每件32公斤（70磅）"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品三邊合計上限 80 公分，超過則計入手提行李。",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/carry-on-baggage",
+   "quote": "1件 總重量7公斤（15磅）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品三邊合計上限 80 公分，超過則計入手提行李。",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/carry-on-baggage",
+   "quote": "1件 總重量7公斤（15磅）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 14,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "單件手提不得超過 10 公斤。個人物品三邊合計上限 80 公分，超過則計入手提行李。",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/carry-on-baggage",
+   "quote": "2件 總重量14公斤（31磅）單件限重10公斤（22磅）"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 14,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "單件手提不得超過 10 公斤。個人物品三邊合計上限 80 公分，超過則計入手提行李。",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/carry-on-baggage",
+   "quote": "2件 總重量14公斤（31磅）單件限重10公斤（22磅）"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒不分艙等都可託運 1 件行李，限重與同艙等成人相同。占位嬰兒與兒童依所購票種的額度。",
+   "pieces": 1,
+   "source": "https://www.starlux-airlines.com/zh-TW/booking/passenger/infants-and-children",
+   "quote": "不論搭乘艙等，每位行李額度皆為一件，而行李限重則與同艙等之成人額度相同。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車、睡籃或安全座椅",
+   "text": "每位嬰兒或兒童可從嬰兒睡籃、可摺疊式嬰兒車或兒童安全座椅中擇一免費攜帶，託運或隨身都可以，不計入行李額度。第二件起要計入額度。",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/carry-on-baggage/special-items-in-the-cabin",
+   "quote": "可從嬰兒睡籃、可摺疊式嬰兒車或兒童安全座椅中擇一，作為免費託運或隨身行李攜帶。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不占位嬰兒的隨身用品",
+   "text": "不占位嬰兒沒有手提行李額度，但可額外攜帶 5 公斤以內的機上必需品，例如尿片、奶瓶與嬰兒食物。",
+   "kg": 5,
+   "source": "https://www.starlux-airlines.com/zh-TW/booking/passenger/infants-and-children/flying-with-infants/carry-on-baggage",
+   "quote": "無手提行李額度，但可額外攜帶5公斤以內之嬰兒機上必需品，如尿片、奶瓶、嬰兒食物。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超重費",
+   "text": "單件超過 23 公斤但在 32 公斤以內，加收 0.5 件超件費。32 至 45 公斤加收 3 件超件費，且須先向客服中心申請。超過 45 公斤只能走貨運。頭等艙與商務艙每件本來就可到 32 公斤。",
+   "fee": "23 至 32 公斤：0.5 件費；32 至 45 公斤：3 件費",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/excess-baggage-charge/excess-baggage-charge2/overweight",
+   "quote": "23公斤（50磅）< 重量 ≤ 32公斤（70磅） 每件收取0.5件超件數行李費率"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超大費",
+   "text": "託運行李三邊合計上限為 158 公分。158 至 203 公分加收 1 件超件費，203 至 292 公分加收 2 件，且須在起飛 24 小時前（不含例假日）申請。超過 292 公分不收，經事先申請的運動器材除外。",
+   "maxLinearCm": 158,
+   "fee": "158 至 203 公分：1 件費；203 至 292 公分：2 件費",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/excess-baggage-charge/excess-baggage-charge2/oversize",
+   "quote": "158公分（62英吋）< 總尺寸≤ 203公分（80英吋） 每件收取1件超件數行李費率"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超件費（機場收費）",
+   "text": "台灣出發每件：亞洲（南亞除外）、關島與帛琉 150 美元，美西五個航點、加拿大、南亞、紐澳與中東 200 美元，美國其他地區、歐洲、非洲與中南美洲 220 美元。適用 2026 年 9 月 1 日起開立或改開的機票，其他起訖點另有費率。",
+   "oneWay": true,
+   "fee": "每件 USD 150 / 200 / 220",
+   "effectiveFrom": "2026-09-01",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/excess-baggage-charge/excess-baggage-charge2/overpiece",
+   "quote": "自台灣出發 區域一 USD 150 區域二 USD 200 區域三 USD 220"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購額外行李",
+   "text": "起飛 3 小時前可在官網或 App 預購，享 8 折，每人每航段限購一次、最多 5 件。台灣出發每件 120、160 或 176 美元，依區域而定。限持星宇機票且全程搭乘星宇自營航班，不占位嬰兒不適用。",
+   "oneWay": true,
+   "fee": "每件 USD 120 / 160 / 176",
+   "effectiveFrom": "2026-09-01",
+   "source": "https://www.starlux-airlines.com/zh-TW/booking/other-optional-service/prepaid-additional-baggage/prepaid-additional-baggage2",
+   "quote": "旅客可於星宇航空官方網站或App購票時，或完成購票後於航班起飛3小時前透過「行程管理」預購額外行李並享有8折優惠。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "SYD"
+   ],
+   "to": [
+    "AKL"
+   ],
+   "title": "雪梨與奧克蘭之間超件費",
+   "text": "雪梨與奧克蘭之間的航段，超件費每件 50 美元，預購每件 40 美元。",
+   "fee": "機場 USD 50／件；預購 USD 40／件",
+   "effectiveFrom": "2026-09-01",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/excess-baggage-charge/excess-baggage-charge2/overpiece",
+   "quote": "澳洲雪梨機場(SYD)往返紐西蘭奧克蘭機場(AKL)之超額行李費率為每件USD 50。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材計入免費託運件數與重量，須在起飛 24 小時前（不含例假日）申請。三邊合計 292 公分以內不收超大費，超過則收 2 件超件費。同一套器材分開包裝時，依實際件數計算。",
+   "maxLinearCm": 292,
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/special-baggage",
+   "quote": "總尺寸（長＋寬＋高） ≤ 292公分（115英吋）：不收取額外超尺寸費用。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "每人可手提 1 件小型樂器，上限 100×36×23 公分、7 公斤。託運樂器要用堅固硬箱，軟袋不收。大提琴與低音提琴要帶進客艙須另購座位。",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/special-baggage/musical-instruments",
+   "quote": "尺寸限制為100x36x23公分且重量不超過7公斤（15磅）"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能手提，每人最多 2 個，每個不得超過 100 瓦時，超過即禁止上機。機上全程禁止使用與充電，建議放在前方座位下，不要放進上方行李櫃。備用鋰電池 100 瓦時以下最多 20 個；100 至 160 瓦時須經星宇同意，每人最多 2 個。",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/restrictions-and-prohibited-items/lithium-batteries",
+   "quote": "行動電源及備用鋰電池於航程中全程禁止使用及充電。"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "無法倒放的大件行李",
+   "text": "行李無法倒放且單邊過長時，須在起飛 24 小時前聯絡客服中心確認。上限是 A321neo 100 公分，A330neo 與 A350 為 150 公分。",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/weight-and-dimension-restrictions-for-each-checked-baggage",
+   "quote": "行李無法倒放，且單邊長超過以下限制：A321neo：100 公分（40 英吋） A330neo／A350-900／A350-1000：150 公分（59 英吋）"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "行動不便旅客的輪椅或行動輔具可額外免費託運，不計入行李額度。須在起飛 48 小時前（不含例假日）申請，電動輔具要提供電池資料。",
+   "source": "https://www.starlux-airlines.com/zh-TW/booking/medical-assistance/wheelchairs-and-mobility-aids/personal-wheelchairs-as-checked-baggage",
+   "quote": "行動不便旅客之個人輪椅／行動輔具可額外託運，不列入行李額度"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "COSMILE 會員加額",
+   "text": "ADVENTURER、EXPLORER、INSIGHTER 卡級會員本人可多託運 1 件，每件限重依搭乘艙等。只適用星宇自營國際航班。",
+   "pieces": 1,
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/free-checked-baggage-allowance/regional-routes",
+   "quote": "額外免費託運行李額度 ADVENTURER 本人一件 EXPLORER 本人一件 INSIGHTER 本人一件"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運",
+   "text": "只收犬、貓與兔子，不能算進免費託運額度，須在起飛 24 小時前申請。寵物加籠子 32 公斤以下收 2 件超件費，32 至 50 公斤收 4 件。台灣飛日本等區域一航點，每件以 150 美元計。",
+   "fee": "32 公斤以下：2 件費；32 至 50 公斤：4 件費",
+   "effectiveFrom": "2026-09-01",
+   "source": "https://www.starlux-airlines.com/zh-TW/booking/animal/carriage-of-live-animals/charges",
+   "quote": "實際總重量 ≤ 32公斤（70磅） 收取2件超件數行李費率"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯航行程與行李直掛",
+   "text": "行程含多家航空時，行李規定依最主要承運航空公司；往返美國的行程由第一段售票航空公司決定。同一張機票且轉機在 12 小時內，行李可直掛到目的地，分開購票則須領出再託運。",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/checked-baggage/interline-baggage-policy",
+   "quote": "轉機時間於12小時內，行李將可託運至行程最終目的地"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "電池可拆卸的智慧行李箱，不論手提或託運都要先取出電池並隨身手提，電池須小於 160 瓦時。電池不可拆卸且超過 2.7 瓦時（或鋰含量超過 0.3 克）時，禁止手提與託運。",
+   "source": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/restrictions-and-prohibited-items/lithium-batteries",
+   "quote": "若鋰金屬含量大於0.3克或電容量大於2.7瓦時（Wh），則禁止手提或託運。"
+  }
+ ],
+ "gaps": [
+  "官網把大洋洲列為長程、關島列為短程，但沒有說明帛琉的免費託運額度屬於哪一類；超件費則把帛琉與關島同列區域一。帛琉的經濟艙額度留空。",
+  "長程線定義沒有提到非洲；超件費的中東區包含埃及，因此埃及以長程線列入，其他非洲航點的經濟艙額度留空。",
+  "舊的英文短程票價頁與現行繁中頁內容一致，港澳頁也是短程額度，因此港澳併入亞洲短程線。舊資料未納入港澳，已補上。",
+  "官網查不到留學生、移工或海員的託運加額。"
+ ]
+}

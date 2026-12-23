@@ -1,0 +1,326 @@
+{
+  "iata": "P0",
+  "name": "尚比亞普羅飛航空",
+  "nameEn": "Proflight Zambia",
+  "country": "ZM",
+  "website": "https://proflight-zambia.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://proflight-zambia.com/planning/baggage/",
+    "https://proflight-zambia.com/quick_links/quick-links/",
+    "https://proflight-zambia.com/booking/fare-information/",
+    "https://proflight-zambia.com/planning/get-ready-to-fly/"
+  ],
+  "notes": "官網只有單一艙等，託運採計重制，不限件數，所有票種（Firecracker、Classic、Flexible）額度相同。同一張機票只要含有普羅飛的國際航段，全程適用國際額度，否則全程適用國內額度。由阿聯酋、衣索比亞、肯亞、卡達、南非、盧安達、土耳其、坦尚尼亞等航空開立的機票，託運額度依開票航空。中文名稱為音譯，官網沒有中文名。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "ZM"
+      ],
+      "to": [
+        "ZM"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "maxLinearCm": 157,
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "Fare Type | Domestic | International | Any | 23 kgs | 30 kgs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "maxLinearCm": 157,
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "Fare Type | Domestic | International | Any | 23 kgs | 30 kgs"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "ZM"
+      ],
+      "to": [
+        "ZM"
+      ],
+      "scope": "domestic",
+      "totalKg": 5,
+      "totalIncludesPersonal": true,
+      "maxCm": [
+        30,
+        25,
+        15
+      ],
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "strictly limited to 5 kgs. This allowance includes ladies’ handbags, laptop bags, etc. The maximum dimensions of hand baggage for domestic flights is 30 cm x 25 cm x 15 cm"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 5,
+      "totalIncludesPersonal": true,
+      "maxCm": [
+        65,
+        35,
+        20
+      ],
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "strictly limited to 5 kgs … for international flights is 65 cm x 20 cm x 35 cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "未滿 2 歲的嬰兒可託運 10 公斤，另可免費託運折疊式嬰兒車或汽車安全座椅，不限重量。嬰兒沒有手提行李額度。",
+      "kg": 10,
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "infants under 2 years have a checked allowance of 10 kgs plus a collapsible pram/buggy/stroller or car-seat (no weight limit), but no cabin baggage allowance"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童與青少年額度",
+      "text": "兒童與青少年的免費託運額度與成人相同。",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "Children/Youth have the same free checked baggage allowance as adults"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件最重 32 公斤",
+      "text": "每件託運行李不得超過 32 公斤。更重的行李須改以貨運寄送。",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "No single piece of checked baggage may weigh more than 32 kgs."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李須先核准",
+      "text": "託運行李三邊合計不得超過 157 公分。運動器材任一邊超過 1.5 公尺，或任兩邊超過 1 公尺時，須在起飛前至少 48 小時向訂位部門申請。",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "any equipment measuring more than 1.5 metre in any direction, or more than 1.0 metre in any two directions, should be pre-cleared … at least 48 hours before flight"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "線上預購超額行李",
+      "text": "可在起飛 4 小時前線上加購，每份 15 公斤，每人最多 4 份共 60 公斤。首段不是由普羅飛營運的行程不能預購。超額行李視艙位候補裝載，費用不退。",
+      "fee": "每 15 公斤：尚比亞國內 ZMW 1,000；尚比亞、波札那出發國際線 USD 60；納米比亞、南非出發 ZAR 1,000",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "Each bundle allows up to 15 kgs extra, is valid on all routes and you can buy up to four bundles giving up to 60 kgs extra per seated passenger"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "起飛前 4 小時內或到機場才加購時按公斤計費，每人最多 60 公斤，視艙位候補裝載。",
+      "fee": "每公斤：尚比亞國內 ZMW 100；尚比亞、波札那出發國際線 USD 6；納米比亞、南非出發 ZAR 100",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "There is a maximum limit of 60 kg of excess baggage allowed per seated passenger."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "高爾夫球袋、自行車、衝浪板、釣具等計入免費託運額度，超過的重量按超重行李收費。球棒、球拍、球桿等必須託運，不能帶上機。",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "Golf bags, bicycles, surfboards, fishing gear, etc. form part of your free checked allowance"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "槍枝與彈藥只能託運，須在出發前至少 48 小時聯絡訂位部門，並在起飛前至少 2 小時到機場售票處申報、出示證件。槍枝須退膛並裝在上鎖硬殼箱內，彈藥每人最多 5 公斤且須分開包裝。空氣槍與弓箭比照辦理。",
+      "fee": "每航段 USD 25（1 支槍與最多 5 公斤彈藥）",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "A handling fee of US$25 per sector is charged for the carriage of handguns, sporting rifles and their ammunition"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器計入免費託運額度，超過時按超重行李收費。不適合託運的精緻樂器須事先申請並獲准才能帶進客艙，可能另外收費。",
+      "source": "https://proflight-zambia.com/quick_links/quick-links/",
+      "quote": "Musical instruments are accepted as a part of a passenger’s free baggage allowance."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "個人輪椅不計入免費託運額度，也不收超重費。可另外免費攜帶折疊輪椅、拐杖、支架或其他輔具。",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "Personal wheelchairs will not be counted as part of your free checked baggage allowance."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池",
+      "text": "託運與手提都不可放散裝電池，設備內已正確安裝的電池可以託運。備用鋰離子電池每人最多 2 顆，須在出發前至少 48 小時向訂位部門申請；超過 100Wh、未超過 160Wh 的鋰離子電池也須事先申請。",
+      "source": "https://proflight-zambia.com/planning/get-ready-to-fly/",
+      "quote": "Spare lithium ion batteries – Maximum of two spare batteries per person."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "聯程機票的行李額度",
+      "text": "由坦尚尼亞、阿聯酋、衣索比亞、肯亞、卡達、南非、盧安達或土耳其航空開立的機票，託運額度依開票航空，但會員加額不適用。手提一律為 5 公斤，不分艙等。",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "the checked baggage allowance of the ticketing airline will also apply on the Proflight Zambia flights"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國內段適用國際額度",
+      "text": "同一張機票只要含有普羅飛的國際航段，尚比亞國內段也適用 30 公斤的國際額度；沒有國際航段時，全程適用 23 公斤的國內額度。",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "If your ticketed-journey-same-ticket includes a Proflight Zambia international flight, you will receive international allowance on the entire ticket journey."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提過大改放貨艙",
+      "text": "手提行李須放在前方座椅下方。超過規定尺寸、放不進客艙的行李，會在登機前改放貨艙，請先取出貴重物品並上鎖。",
+      "source": "https://proflight-zambia.com/planning/baggage/",
+      "quote": "Any items larger than this will not fit onboard and will be skycheck into the baggage hold before boarding aircraft."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "只能以貨運寄送的物品",
+      "text": "電視、微波爐、電腦與電腦零件、汽車零件及各式爐具，不能託運也不能手提，須改以貨運寄送。貴重物品請放手提，不要託運。",
+      "source": "https://proflight-zambia.com/planning/get-ready-to-fly/",
+      "quote": "The following items are not permittted in checked or hand baggage but may be sent as cargo. Television set, Microwave, Computer and computer parts, Car parts, Stoves of any kind"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "經同意載運的寵物須裝籠並備妥健康、疫苗與入境文件。寵物、籠子與飼料都不計入免費額度，按超重行李收費。導盲犬免費。",
+      "source": "https://proflight-zambia.com/quick_links/quick-links/",
+      "quote": "the animal, together with its container and food, shall not be included in your free baggage allowance, but shall constitute excess baggage"
+    }
+  ],
+  "gaps": [
+    "官網沒有提到行動電源（power bank）的規定。",
+    "官網對電池的說明分散且簡略：一處禁止散裝電池，另一處允許備用鋰電池每人 2 顆但須申請，沒有寫清楚兩者如何銜接。",
+    "運送條款提到可在額度外另帶筆電，行李頁則寫 5 公斤已含筆電包，本檔採較新且較明確的行李頁。",
+    "官網把「電腦與電腦零件」列為不得託運也不得手提，但行李頁又建議把筆電放手提，未說明筆電是否例外。"
+  ]
+}

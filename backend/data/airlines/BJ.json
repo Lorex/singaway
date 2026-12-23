@@ -1,0 +1,425 @@
+{
+ "iata": "BJ",
+ "name": "Nouvelair 航空",
+ "nameEn": "Nouvelair",
+ "country": "TN",
+ "website": "https://www.nouvelair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.nouvelair.com/en/bagage",
+  "https://www.nouvelair.com/en/contenu/vente",
+  "https://www.nouvelair.com/en/contenu/conditions-generales-de-vente-servicesplus",
+  "https://www.nouvelair.com/en/contenu/articles-interdits-et-reglements",
+  "https://www.nouvelair.com/en/notre-programme-les-statuts",
+  "https://www.nouvelair.com/en/contenu/conditions-transport"
+ ],
+ "notes": "全經濟艙販售，票種因市場而異：土耳其線採計件制；埃及線與其他航線採計重制。埃及線的最高票種為 Premium（含鄰座留空），仍作為經濟艙票種處理。計重航線每件不得超過 32 公斤，免費額度加上加購合計每人不得超過 50 公斤。航空公司註明額度可能因航班而異，以機票所示為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Easy",
+    "Easy Max"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Easy",
+    "Premium"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.nouvelair.com/en/contenu/vente",
+   "quote": "LIGHT: No checked baggage, with restrictive fare conditions."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Easy"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 25,
+   "maxLinearCm": 158,
+   "source": "https://www.nouvelair.com/en/contenu/vente",
+   "quote": "EASY - 8 KG hand baggage - 25kg of checked baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Easy Max"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.nouvelair.com/en/contenu/vente",
+   "quote": "EASY MAX - 8 KG of hand baggage - 32 KG of checked baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "TN"
+   ],
+   "to": [
+    "TR"
+   ],
+   "pieces": 0,
+   "source": "https://www.nouvelair.com/en/contenu/vente",
+   "quote": "LIGHT: No checked baggage allowance, with restrictive fare conditions"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Easy"
+   ],
+   "from": [
+    "TN"
+   ],
+   "to": [
+    "TR"
+   ],
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.nouvelair.com/en/contenu/vente",
+   "quote": "EASY - 8 KG of hand baggage - One (01) checked bag of 20 KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Easy Max"
+   ],
+   "from": [
+    "TN"
+   ],
+   "to": [
+    "TR"
+   ],
+   "pieces": 2,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.nouvelair.com/en/contenu/vente",
+   "quote": "EASY MAX - 8 KG of cabin baggage - Two (02) checked bags of 20 kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "TN"
+   ],
+   "to": [
+    "EG"
+   ],
+   "pieces": 0,
+   "source": "https://www.nouvelair.com/en/contenu/vente",
+   "quote": "LIGHT: No checked baggage allowance, with restrictive fare conditions"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Easy"
+   ],
+   "from": [
+    "TN"
+   ],
+   "to": [
+    "EG"
+   ],
+   "totalKg": 25,
+   "maxLinearCm": 158,
+   "source": "https://www.nouvelair.com/en/contenu/vente",
+   "quote": "EASY - 8 KG of hand baggage - 25 KG of checked baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium"
+   ],
+   "from": [
+    "TN"
+   ],
+   "to": [
+    "EG"
+   ],
+   "totalKg": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.nouvelair.com/en/contenu/vente",
+   "quote": "PREMIUM - 8 KG of hand baggage - 32 KG of checked baggage"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 2,
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "One (1) piece of luggage is allowed on cabin. Weight: 8KG maximum. Dimensions: 55 x 35 x 25cm (wheels and handles included)… The weight of the accessory must not exceed 2KG.",
+   "notes": "個人物品不得與手提行李合併計重。手提超過 8 公斤者須付超重費並改為託運。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "各票種的嬰兒（含 Light）都可託運 10 公斤；土耳其線為 1 件 10 公斤。嬰兒沒有另外的手提行李額度，用品須放在家長的手提行李內。",
+   "kg": 10,
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "Infant: 10KG … No separate baby hand luggage allowed."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒推車",
+   "text": "4 歲以下可免費攜帶 1 台嬰兒推車。只有 YOYO 推車或收合後不超過 55×35×25 公分的傘車可帶上機，並取代一件手提行李，另一件免費改託運。超過 4 歲時，推車計入託運額度。",
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "Only one stroller is permitted free of charge until the age of 4"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限 32 公斤",
+   "text": "所有航班每件行李最重 32 公斤。超過 32 公斤視為超大行李，須事先通知航空公司並另外付費。土耳其線每件標準為 20 公斤。",
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "The maximum weight allowed per bag on all of our flights is 32KG.",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分視為超大行李，須走專用運送流程，請在出發前通知航空公司，未通知造成的延誤航空公司不負責。",
+   "maxLinearCm": 158,
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "Baggage weighing more than 32 kg and/or with total dimensions (L + W + H) exceeding 158 cm is considered oversized."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TN"
+   ],
+   "to": [
+    "TR"
+   ],
+   "title": "土耳其線超重與超大費",
+   "text": "土耳其線每件標準為 20 公斤、三邊合計 158 公分。機場報到時，21 至 32 公斤收超重費，159 至 203 公分收超大費，兩者都超過則合併收費。",
+   "fee": "突尼西亞出發：超重 170 DT、超大 210 DT、兩者 380 DT；土耳其出發：80／95／175 美元",
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "Overweight (Weight between 21KG and 32kg) 170DT 80$; Oversize: (Size between 159 to 203cm Maximum) 210DT 95$"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TN"
+   ],
+   "to": [
+    "TR"
+   ],
+   "title": "土耳其線加購行李",
+   "text": "加購以件計，每件上限 20 公斤、158 公分，每人連同免費額度最多 5 件。線上價依全部行李中的第幾件計算，例如 Easy 已含 1 件，加購時從第 2 件價格起算。加購件不得用來裝動物或運動器材。",
+   "fee": "線上第 1／2／3 件：突尼西亞出發 170／210／240 DT，土耳其出發 80／95／120 美元；機場每件 260 DT 或 180 美元",
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "The total number of allowed pieces is Five (05) per passenger, including the allowance."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "計重航線加購行李",
+   "text": "土耳其線以外可線上加購 10 至 50 公斤，截止時間為起飛前 4 小時；機場報到時按公斤計費。免費額度加上加購，每人託運合計不得超過 50 公斤。埃及、阿爾及利亞、摩洛哥、英國與瑞士出發另有當地幣別定價。",
+   "fee": "突尼西亞出發：線上 10 至 50 公斤 125 至 560 DT，機場每公斤 30 DT；歐元計價地：線上 36 至 160 歐元，機場每公斤 9 歐元",
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "the total weight of checked baggage (allowance + additional) must not exceed 50KG per passenger.",
+   "except": [
+    "TR"
+   ]
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材須付費，15 公斤以內為固定價，超過的重量按超重行李計費。超過 158 公分或 32 公斤時，再加收超大或超重費。器材袋內不得放個人物品。",
+   "fee": "高爾夫球袋 80 歐元；其他運動器材 60 歐元",
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "Golf bag Up to 15KG 80€; Other sports equipments Up to 158cm (H + L + W) 60€"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊合計不超過 115 公分（55×40×20 公分）的小型樂器可免費帶上機。較大的樂器可加購座位（上限 50×50×67 公分、75 公斤），或裝硬殼箱託運，並適用託運行李的尺寸與重量限制。",
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "Small instruments like guitars, violins and saz whose length, depth and width that don’t exceed 115cm (55cm x 40cm x 20cm) can be carried in the cabin free of charge."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能放手提行李，不可託運。每人最多 2 個，每個不得超過 100 Wh；機上禁止使用行動電源，也禁止為它充電。",
+   "source": "https://www.nouvelair.com/en/contenu/articles-interdits-et-reglements",
+   "quote": "Power banks with a capacity of 100 Wh or less are permitted only in the cabin, up to a limit of two (02) units per passenger."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用電池與智慧行李箱",
+   "text": "備用鋰電池只能放手提行李：100 Wh 以下每人最多 20 個，100 至 160 Wh 最多 2 個且須事先同意。行李箱若有電池，電池必須可拆卸，託運時取出帶上機。電動自行車、滑板車與電動行李箱不接受載運。",
+   "source": "https://www.nouvelair.com/en/contenu/articles-interdits-et-reglements",
+   "quote": "Only baggage items with removable batteries are permitted on board."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "生鮮食品與橄欖油",
+   "text": "魚、肉、蔬菜、水果等易腐食品，以及橄欖油，手提與託運都禁止攜帶。",
+   "source": "https://www.nouvelair.com/en/bagage",
+   "quote": "Olive oil is also prohibited in the hold and cabin"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動輔具免費載運。電動輪椅須事先取得航空公司同意，建議最晚在起飛前 48 小時告知輪椅類型與電池種類。",
+   "source": "https://www.nouvelair.com/en/contenu/conditions-generales-de-vente-servicesplus",
+   "quote": "Mobility aids are transported free of charge."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "僅犬貓可進客艙，連籠上限 7 公斤，籠子不超過 46×28×24 公分；7 公斤以上須託運。寵物不計入行李額度，須另外付費並預訂。往返英國的航班不接受，短鼻犬等部分犬種也不接受。",
+   "source": "https://www.nouvelair.com/en/contenu/conditions-generales-de-vente-servicesplus",
+   "quote": "In the cabin: Maximum allowed weight: 7kg; Maximum carrier dimensions: 46x28x24 cm."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Jasmin 會員加額",
+   "text": "Jasmin 會員銀卡可多帶 10 公斤，金卡可多帶 20 公斤行李。",
+   "source": "https://www.nouvelair.com/en/notre-programme-les-statuts",
+   "quote": "Silver: 10 kg extra baggage allowance; Gold: 20 kg extra baggage allowance"
+  }
+ ],
+ "gaps": [
+  "禁運物品頁對 100–160 Wh 行動電源前後矛盾：「POWER BANKS」段落寫禁止，「EXTERNAL BATTERIES」段落寫經同意可帶 2 個。採較嚴格且較具體的前者。",
+  "樂器尺寸寫 55×40×20 公分，一般手提行李寫 55×35×25 公分，兩者都來自官網同一頁。",
+  "寵物載運重量在官網同時寫 7–25 公斤與最高 70 公斤（超過 25 公斤按公斤加價），未採用託運上限數字。",
+  "線上加購截止時間不一致：土耳其線在行李頁寫 3 小時，加值服務條款統一寫 4 小時。",
+  "官網未說明會員加額如何套用於土耳其計件航線。",
+  "土耳其線加購件數不一致：行李頁寫含免費額度最多 5 件，加值服務條款寫線上只能預訂 1 件，採行李頁。",
+  "官網寫每件最重 32 公斤，又寫超過 32 公斤另外收費，未公布計重航線的超大與超重金額。"
+ ]
+}

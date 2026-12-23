@@ -1,0 +1,349 @@
+{
+ "iata": "X3",
+ "name": "TUI fly Deutschland",
+ "nameEn": "TUI fly Deutschland",
+ "country": "DE",
+ "website": "https://www.tuifly.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.tuifly.com/de/faqs",
+  "https://www.tuifly.com/en/home/search",
+  "https://www.tuifly.com/de/conditions-of-carriage",
+  "https://www.tuifly.com/de/terms-and-conditions",
+  "https://www.tuifly.com/en/faqs"
+ ],
+ "notes": "X3 為德國 TUIfly GmbH 的航班代碼。tuifly.com 為 TUI 集團旗下五家航空共用，票種分 Base、Better、Best，規則一體適用。本檔為在 tuifly.com 單買機票的額度；旅行社套裝行程以訂位確認書所載為準。官網另列長程航線 Premium 艙含 25 公斤託運，未註明由哪一家執飛，故不列入。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Better",
+    "Best"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Base Tarif",
+    "Base Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Base Tarif – kein Aufgabegepäck"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Better",
+    "Better Tarif",
+    "Better Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Better Tarif – 20 kg Aufgabegepäck"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Best",
+    "Best Tarif",
+    "Best Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 25,
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Best Tarif – 25 kg Aufgabegepäck"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Base",
+    "Base Tarif",
+    "Base Fare",
+    "Better",
+    "Better Tarif",
+    "Better Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "notes": "大型手提（55×40×20 公分、10 公斤）須加購，含優先登機。",
+   "source": "https://www.tuifly.com/en/home/search",
+   "quote": "Small personal item; No large cabin bag"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Best",
+    "Best Tarif",
+    "Best Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "notes": "大型手提含優先登機，須放頭頂置物櫃；個人物品放前方座椅下。",
+   "source": "https://www.tuifly.com/en/home/search",
+   "quote": "Small personal item; Large cabin bag; 25kg checked bag"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運與嬰兒用品",
+   "text": "未滿 2 歲、不占位的嬰兒可託運 1 件 10 公斤行李，另可免費託運最多 2 件嬰兒用品，限嬰兒車、汽車座椅與旅行床。嬰兒沒有手提行李額度。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "ist ein Abgabegepäck mit maximal 10 kg erlaubt. Es dürfen bis zu 2 Babyartikel kostenlos mitgenommen werden"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "訂票時或訂票後都可加購託運行李，每人最多託運 2 件。官網未公布固定價格，以訂位系統顯示為準。",
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Bitte beachte, dass pro Person maximal 2 Gepäckstücke aufgegeben werden können."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限 32 公斤",
+   "text": "每件託運行李最重 32 公斤，超過者不予受理。超出票種額度的重量須另付費。",
+   "kg": 32,
+   "source": "https://www.tuifly.com/de/conditions-of-carriage",
+   "quote": "Das maximale Gewicht pro Gepäckstück beträgt 32 kg; schwerere Gepäckstücke werden nicht akzeptiert."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "每人最多攜帶 2 個行動電源，每個不超過 100 Wh，只能隨身，不可託運，也不可放進頭頂置物櫃。機上不得為行動電源充電，也不得用它為其他裝置充電。",
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Pro Person sind maximal 2 Powerbanks mit jeweils höchstens 100 Wh erlaubt."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "自行車須付費並於起飛前預訂，每人 1 輛，須妥善包裝，最重 32 公斤。電動自行車不予載運。",
+   "kg": 32,
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Fahrräder müssen sicher verpackt sein und dürfen höchstens 32 kg wiegen. Elektrofahrräder sind nicht erlaubt.",
+   "fee": "須付費，金額於訂位時顯示"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫與潛水裝備",
+   "text": "高爾夫球具每人 1 組，須付費，裝入球袋後最重 20 公斤。潛水裝備同樣須付費，須妥善包裝，最重 20 公斤。",
+   "kg": 20,
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Die Golfschläger müssen in einer Golftasche verpackt sein und dürfen höchstens 20 kg wiegen."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪與雪板裝備",
+   "text": "滑雪與雪板裝備須付費。滑雪袋最長 2.5 公尺；雪板組最重 15 公斤、最長 2.5 公尺。已購買滑雪袋者，雪靴可放入同一袋，不另收費。",
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Die maximal zulässige Länge der Skitasche beträgt 2,5 m."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板",
+   "text": "衝浪板須付費，每人一袋最多裝 2 塊，包裝後最長 3 公尺，合計最重 32 公斤。",
+   "kg": 32,
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Die verpackten Surfbretter dürfen höchstens 3 Meter lang sein und insgesamt maximal 32 kg wiegen."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "能放進手提額度的樂器可帶上機，較大的樂器不得帶進客艙，也不能另購座位放置。託運樂器須事先預訂，裝在堅固硬盒內，最重 32 公斤。",
+   "kg": 32,
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Wenn du dein Musikinstrument im Frachtraum transportieren möchtest, darf es maximal 32 kg wiegen."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "部分航線可帶貓狗進客艙，須事先取得同意，每人 1 隻，連提袋最重 8 公斤，提袋不超過 50×35×30 公分，須為軟袋；長程航班不開放。超過 8 公斤者走貨艙，運輸籠不超過 121×81×88 公分。",
+   "kg": 8,
+   "source": "https://www.tuifly.com/de/conditions-of-carriage",
+   "quote": "das Gesamtgewicht von Tier und Transportbehälter darf 8 kg nicht überschreiten",
+   "except": [
+    "GB"
+   ]
+  },
+  {
+   "category": "pet",
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "英國航線不收客艙寵物",
+   "text": "往返英國的航班依當地規定不接受客艙寵物。",
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Aufgrund lokaler Bestimmungen können wir auf Flügen von und nach Großbritannien keine Haustiere in der Kabine befördern."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動代步工具",
+   "text": "懸浮滑板、電動滑板車等電池驅動的代步工具不予載運。",
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Batteriebetriebene Fahrzeuge (z. B. Hoverboards und E-Scooter) sind nicht erlaubt."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動輪椅與輔具電池",
+   "text": "行動不便旅客的電動輪椅須事先登記。可拆式鋰電池須拆下帶進客艙並做好絕緣，單顆不超過 300 Wh，雙電池機型每顆不超過 160 Wh。備用電池限 1 顆 300 Wh 或 2 顆 160 Wh。",
+   "source": "https://www.tuifly.com/de/conditions-of-carriage",
+   "quote": "Die Nennenergie einer einzelnen Batterie darf 300 Wh nicht überschreiten bzw. 160 Wh pro Batterie bei Mobilitätshilfen mit zwei Batterien."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "釣具",
+   "text": "釣具須付費，裝在堅固硬盒內，最重 15 公斤、最長 190 公分，建議事先預訂。",
+   "kg": 15,
+   "source": "https://www.tuifly.com/de/faqs",
+   "quote": "Das Höchstgewicht beträgt 15 kg und die maximale Länge 190 cm."
+  }
+ ],
+ "gaps": [
+  "官網未寫出一般託運行李的尺寸上限，也沒有超大行李的收費標準。",
+  "加購行李、超重與運動器材的價格只在訂位流程中顯示，官網未公開固定價目。",
+  "官網未說明旅行社套裝行程旅客的託運額度是否與單買機票相同。",
+  "長程 Premium 艙 25 公斤額度是否適用 X3 航班無法確認，未收錄。"
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "iata": "B0",
+ "name": "La Compagnie",
+ "nameEn": "La Compagnie",
+ "country": "FR",
+ "website": "https://www.lacompagnie.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.lacompagnie.com/en/legal/fare-conditions",
+  "https://www.lacompagnie.com/en/legal/conditions-of-carriage",
+  "https://www.lacompagnie.com/en/about/my-compagnie",
+  "https://www.lacompagnie.com/en/plan/special-services",
+  "https://cdn.prod.website-files.com/6696895e73e088b394c2d699/67a9f20bce18768b585bb127_affiche%20DGR%201%20(1).pdf",
+  "https://www.lacompagnie.com/en/faq"
+ ],
+ "notes": "公司名 DreamJet，全機只有商務艙，票種 Promo、Smart、Flex 的行李額度相同。目前往返紐約（紐華克）與巴黎奧利、尼斯、米蘭，杜塞道夫航線 2027 年才開航。票價條款為 2026 年 9 月 1 日起適用的版本，更早的訂位請洽客服。",
+ "familySets": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.lacompagnie.com/en/legal/fare-conditions",
+   "quote": "Two 32 kg checked bags, total size per bag of 158 cm (Height + Length + Width)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.lacompagnie.com/en/legal/fare-conditions",
+   "quote": "One piece of cabin baggage, maximum dimensions of 55 cm in length, 35 cm in width, and 25 cm in height, and one small bag, for a maximum total weight of 18 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "不占位嬰兒的行李額度",
+   "text": "未滿 2 歲、不占位的嬰兒持有機票時，行李額度與成人票相同。",
+   "pieces": 2,
+   "kg": 32,
+   "source": "https://www.lacompagnie.com/en/legal/fare-conditions",
+   "quote": "Any ticket issued to a 0-to-2-year-old passenger is entitled to the same baggage as the adult fare categories."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超件行李",
+   "text": "超過免費額度的託運行李須經航空公司同意，並在報到前付清費用。官網沒有公布金額，請向客服或在訂位管理頁查詢。",
+   "source": "https://www.lacompagnie.com/en/legal/conditions-of-carriage",
+   "quote": "The Passenger may travel with Checked Baggage exceeding the Baggage Allowance, subject to the Carrier's acceptance and payment of a fare supplement payable at the latest before check-in."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "會員可用點數換行李",
+   "text": "My Compagnie 會員可用 5 點兌換單程 1 件額外或超大行李。",
+   "source": "https://www.lacompagnie.com/en/about/my-compagnie",
+   "quote": "Additional or oversized bag (one-way) 05 pts"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "每人 1 件運動器材免費",
+   "text": "高爾夫球袋、自行車、衝浪板或滑雪裝備，每人可免費帶 1 件。高爾夫球袋上限 15 公斤，滑雪裝備上限 32 公斤。航空公司可拒收超過限制的器材，超出額度時可能另外收費。",
+   "pieces": 1,
+   "source": "https://www.lacompagnie.com/en/plan/special-services",
+   "quote": "No extra charge for 1 piece of sports equipment per passenger… Golf bag: Maximum weight of 15 kg. Ski equipment: Maximum weight of 32 kg."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "衝浪板尺寸",
+   "text": "衝浪板長度上限 2.5 公尺、寬度上限 1 公尺，最重 20 公斤。",
+   "kg": 20,
+   "source": "https://www.lacompagnie.com/en/plan/special-services",
+   "quote": "Surfboard: Dimensions not exceeding 2.50m /1m, with a maximum weight of 20 kg."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "自行車包裝",
+   "text": "自行車須放掉輪胎的氣、拆下前輪並裝入套袋，尺寸上限 75 × 37.5 × 25.5 英吋，約 190 × 95 × 65 公分。",
+   "source": "https://www.lacompagnie.com/en/plan/special-services",
+   "quote": "The tires must be deflated, the front wheel removed, and the bicycle should be placed in a cover. The maximum dimensions are: 75 x 37.5 x 25.5 in."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "符合尺寸與包裝要求的樂器可以攜帶。超出手提限制但不想託運的易碎樂器，要在報到前先告知並取得同意，也要付額外費用。",
+   "source": "https://www.lacompagnie.com/en/legal/conditions-of-carriage",
+   "quote": "fragile musical instruments… may only be carried in the cabin if the Carrier has been informed prior to check-in and subject to the Carrier's agreement and payment"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "備用鋰電池與電子菸",
+   "text": "備用鋰電池與電子菸只能放手提行李，不可託運。手提行李若在登機時改為託運，要先把這些物品取出。電子菸在機上不能使用或充電。",
+   "source": "https://www.lacompagnie.com/en/legal/conditions-of-carriage",
+   "quote": "Electronic cigarettes, e-cigars, vapes containing batteries, and spare lithium batteries must only be carried in Hand Baggage and cannot be placed in Checked Baggage."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "禁止攜帶的物品",
+   "text": "鋰電池代步工具、電擊武器、壓縮氣體、爆裂物、易燃與腐蝕性物質都不能放進行李。槍械彈藥、尖銳工具與大型工具只能託運。",
+   "source": "https://cdn.prod.website-files.com/6696895e73e088b394c2d699/67a9f20bce18768b585bb127_affiche%20DGR%201%20(1).pdf",
+   "quote": "FORBIDDEN ITEMS… VEHICLES POWERED BY LITHIUM BATTERIES, ELECTRO SHOCK WEAPONS"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與輔具免費",
+   "text": "輪椅、拐杖等行動輔具免費運送，不計入行李額度。放進貨艙的輪椅上限為高 110、長 110、寬 120 公分，請在訂位時或出發前先告知。",
+   "source": "https://www.lacompagnie.com/en/legal/conditions-of-carriage",
+   "quote": "Carriage of assistive devices, such as a wheelchair, cane, or other mobility equipment, is free of charge, so they will not be included in the Baggage Allowance."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "貓狗只能進客艙",
+   "text": "貓狗連同提籠須在 8 公斤以下且滿 6 個月大，只能帶進客艙，貨艙不收。提籠上限 55 × 35 × 25 公分。每班最多 4 隻，至少在起飛前 48 小時預約，寵物不計入行李額度。",
+   "kg": 8,
+   "fee": "每段 200 EUR / 250 USD",
+   "source": "https://www.lacompagnie.com/en/plan/special-services",
+   "quote": "the owner must pay €200 / $250 per flight"
+  }
+ ],
+ "gaps": [
+  "官網未公布超件、超重與超大行李的金額。",
+  "未說明 32 公斤以上單件是否收運。",
+  "官網沒有列出行動電源的瓦時與數量上限。",
+  "官網未說明嬰兒車規則，個人物品也沒有獨立尺寸。",
+  "FAQ 寫手提行李 1 件 18 公斤另加個人物品；票價條款與運送條款寫兩件合計 18 公斤，採後者。"
+ ]
+}

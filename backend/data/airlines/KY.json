@@ -1,0 +1,708 @@
+{
+ "iata": "KY",
+ "name": "昆明航空",
+ "nameEn": "Kunming Airlines",
+ "country": "CN",
+ "website": "https://www.airkunming.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airkunming.com/#/doc/detail/1/13287",
+  "https://www.airkunming.com/#/doc/detail/1/2437",
+  "https://www.airkunming.com/#/doc/detail/1/10806",
+  "https://www.airkunming.com/#/doc/detail/1/177",
+  "https://www.airkunming.com/#/doc/detail/1/7360",
+  "https://www.airkunming.com/#/doc/detail/1/2804"
+ ],
+ "notes": "國內線依《行李服務細則》，適用 2026-10-09 起銷售、票號 833 開頭且由昆明航空實際承運的航班。國內線分為「精品航線」與「差異化航線」：精品航線（昆明往返北京、上海、廣州、深圳等，成都往返哈爾濱、揚州，以及成都天府出發的部分單程）經濟艙一律 20 公斤，其他航線依訂位代碼為 0、10 或 20 公斤。國際線採計件制。舒適經濟艙歸在豪華經濟艙。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/B/M/U/H/Q/V/W/T/Z/X/N/D/K",
+    "RBD P/S/L",
+    "RBD O"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "凡购买昆明航空公务舱旅客(J/C/R/I)可免费托运行李30公斤"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "凡购买昆明航空舒适经济舱旅客(G/E)可免费托运行李20公斤"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/B/M/U/H/Q/V/W/T/Z/X/N/D/K"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "凡购买Y/B/M/U/H/Q/V/W/T/Z/X/N/D/K舱客票的旅客可免费托运行李额为20公斤"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD P/S/L"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "购买差异化航线P/S/L舱客票的旅客免费托运行李额为0公斤"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD O"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "购买差异化航线O舱客票的旅客免费托运行李额为10公斤"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KMG"
+   ],
+   "to": [
+    "PEK",
+    "PKX",
+    "PVG",
+    "SHA",
+    "CAN",
+    "SZX",
+    "HGH",
+    "TNA",
+    "XMN",
+    "CZX",
+    "NKG"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "购买精品航线P/S/L舱客票的经济舱旅客均可享受20公斤免费行李额"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CTU",
+    "TFU"
+   ],
+   "to": [
+    "HRB",
+    "YTY"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "购买精品航线P/S/L舱客票的经济舱旅客均可享受20公斤免费行李额"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TFU"
+   ],
+   "to": [
+    "KMG",
+    "LUM",
+    "LJG",
+    "JHG",
+    "TCZ",
+    "TYN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "oneWay": true,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "购买精品航线P/S/L舱客票的经济舱旅客均可享受20公斤免费行李额"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "公务舱旅客可免费托运的行李额为两件，每件行李的重量限额为32公斤（70磅），三边之和不得超过158厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "经济舱旅客可免费托运的行李额为一件，每件行李的重量限额为23公斤（50磅），三边之和不得超过158厘米"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "公务舱 2件 8公斤 ≤20厘米×40厘米×55厘米，免费上机运输"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "舒适经济舱 1件 5公斤 ≤20厘米×40厘米×55厘米，免费上机运输"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD B",
+    "行李无忧"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "差异化航线B舱 1件 5公斤 ≤20厘米×40厘米×55厘米，免费上机运输"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/M/U/H/Q/V/W/T/Z/X/N/D/K/P/S/L/O"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "差异化航线经济舱（不含B舱）可免费上机运输尺寸：手提行李尺寸≤20厘米×30厘米×40厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KMG"
+   ],
+   "to": [
+    "PEK",
+    "PKX",
+    "PVG",
+    "SHA",
+    "CAN",
+    "SZX",
+    "HGH",
+    "TNA",
+    "XMN",
+    "CZX",
+    "NKG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "精品航线经济舱 1件 5公斤 ≤20厘米×40厘米×55厘米，免费上机运输"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CTU",
+    "TFU"
+   ],
+   "to": [
+    "HRB",
+    "YTY"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "精品航线经济舱 1件 5公斤 ≤20厘米×40厘米×55厘米，免费上机运输"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TFU"
+   ],
+   "to": [
+    "KMG",
+    "LUM",
+    "LJG",
+    "JHG",
+    "TCZ",
+    "TYN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "oneWay": true,
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "精品航线经济舱 1件 5公斤 ≤20厘米×40厘米×55厘米，免费上机运输"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.airkunming.com/#/doc/detail/1/2804",
+   "quote": "持头等舱、公务舱客票的旅客，每人可随身携带两件行李登机，每件行李以8千克为限…体积不得超过20×40×55厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.airkunming.com/#/doc/detail/1/2804",
+   "quote": "持其他舱位等级客票的旅客每人只能随身携带一件行李登机，每件的重量不能超过5千克。体积不得超过20×40×55厘米"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線嬰兒行李",
+   "text": "嬰兒票可免費託運 10 公斤，另可免費託運 1 輛折疊式嬰兒車或搖籃。折疊後在 55×40×20 公分內的嬰兒車可帶進客艙。",
+   "kg": 10,
+   "scope": "domestic",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "持婴儿票的旅客免费托运行李额为10公斤，另可免费托运一辆折叠式婴儿车或摇篮"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒行李",
+   "text": "嬰兒票可免費託運 1 件 23 公斤、三邊合計不超過 115 公分的行李，另可免費託運 1 輛折疊式嬰兒車或搖籃。",
+   "pieces": 1,
+   "kg": 23,
+   "scope": "international",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "持婴儿客票的旅客可免费托运的行李额为一件，每件行李的重量限额为23公斤，但三边之和不得超过115厘米"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線加購手提行李",
+   "text": "差異化航線經濟艙（B 艙除外）的手提行李若超過 20×30×40 公分、但在 20×40×55 公分內，須付費才能帶上機。事先在官網或小程式買 220 元，機場現場買 240 元。購票時加購 B 艙「行李無憂」則為 100 至 140 元。",
+   "fee": "CNY 220 線上／240 機場，每件",
+   "scope": "domestic",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "经济舱全舱 单独预定（购买权益券）220元；机场现场购买 240元"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線加購託運與逾重費",
+   "text": "機場櫃檯每公斤：800 公里以內 12 元、800 至 1500 公里 16 元、1500 公里以上 20 元。起飛 2 小時前上網買較便宜，每 5 公斤分別為 48、64、80 元。",
+   "fee": "CNY 12／16／20 每公斤（櫃檯）",
+   "scope": "domestic",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "机场值机柜台 0-800公里（含）12元/公斤；800-1500公里（含）16元/公斤；1500公里以上 20元/公斤"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際及地區線超件費",
+   "text": "超出件數的行李依序收費：第 1 件 700 元、第 2 件 1000 元、第 3 件 1500 元、第 4 件 2200 元、第 5 件 3100 元、第 6 件 4500 元。第 7 件起須走貨運。",
+   "fee": "CNY 700 至 4500（USD 110 至 690）每件",
+   "scope": "international",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "超出的第一件行李 700 / 110；第二件 1000 / 155；第三件 1500 / 230；第四件 2200 / 340；第五件 3100 / 480；第六件 4500 / 690"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際及地區線超重、超大費",
+   "text": "行李超重或超過尺寸其中一項，每件收 490 元，兩項都超過收 700 元。",
+   "fee": "CNY 490／700（USD 75／110）每件",
+   "scope": "international",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "不超件 超重量或超尺寸 490 / 75；超重量且超尺寸 700 / 110"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件行李上限",
+   "text": "國內線每件不得超過 45 公斤、40×60×100 公分。國際線每件不得超過 32 公斤，三邊合計（含輪子與把手）須在 60 至 203 公分之間。",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "计重制普通托运行李的最大重量不能超过45公斤…；计件制…不得超过32公斤，三边之和不得超过203厘米"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "國際線的高爾夫球具、滑雪用具、自行車、釣具、潛水用具等可計入免費額度，超出部分按逾重收費。超過一般託運重量或尺寸的運動器材（高爾夫球包除外）須事先申請並經同意。充氣器材須先放氣。",
+   "source": "https://www.airkunming.com/#/doc/detail/1/2804",
+   "quote": "高尔夫球具、滑雪/滑水用具…自行车…渔具、乐器…可计入免费行李额，超出部分按实际收取逾重行李费"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器須事先申請才能託運。鋼琴、豎琴、定音鼓等超過一般託運尺寸或重量的樂器不能當行李運送。符合手提規定的可帶進客艙。國際線可另購座位放樂器，每座不超過 75 公斤、100×60×40 公分。",
+   "source": "https://www.airkunming.com/#/doc/detail/1/7360",
+   "quote": "乐器可以作为托运行李运输。旅客必须事先向昆明航提出申请，经昆明航同意后方可运输"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源與備用鋰電池只能手提，每人最多 2 個行動電源且不超過 160Wh。100 至 160Wh 須事先申請。不可放在頭頂行李架，全程不得充電或供電。境內航班禁止攜帶沒有 3C 標示或已被召回的行動電源。",
+   "source": "https://www.airkunming.com/#/doc/detail/1/177",
+   "quote": "每位旅客最多随身携带2块额定能量不超过160Wh的移动电源（充电宝）"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "酒類只能託運",
+   "text": "酒類不可手提，只能託運。酒精濃度 24% 以下不限量，超過 24% 至 70% 每人最多 5 公升，超過 70% 不予運送。",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "酒精体积百分比含量为24%-70%（含70%）…每人交运总净数量不超过5L"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "內裝鋰電池超過 100Wh 的行李箱不收。電池拆不下來且超過 2.7Wh（鋰金屬 0.3 公克）的行李箱也不收。",
+   "source": "https://www.airkunming.com/#/doc/detail/1/177",
+   "quote": "昆明航空不承运不可拆卸且锂金属电池锂含量超过0.3g或锂离子电池额定能量超过2.7Wh的行李箱/包"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客可免費託運 1 部電動輪椅，另加 1 部手動輪椅。鋰電池單顆不得超過 300Wh，若用兩顆則各不得超過 160Wh，可拆式電池須拆下手提。柺杖、助聽器等隨身輔具可帶進客艙。",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "免费托运的电动轮椅或电动代步工具仅限一部，在此基础上还可免费托运一部手动轮椅"
+  },
+  {
+   "category": "member",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "鳳凰知音會員與依法優先旅客",
+   "text": "國內線經濟艙，鳳凰知音銀卡以上會員不論訂位代碼都有 20 公斤，會員加額另依會員手冊。軍人、警察、消防員、身心障礙者與救援人員出示證件，購買 P、S、L、O 艙也可託運 20 公斤。",
+   "scope": "domestic",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "凤凰知音贵宾会员银卡及以上会员…持舒适经济舱/经济舱客票旅客可免费托运行李20公斤"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物運送",
+   "text": "國內線可託運家養貓狗，也有付費的客艙寵物服務，須事先申請並備妥動物檢疫證明。具攻擊性與短鼻品種不收。國際航班不收寵物，服務犬除外。",
+   "source": "https://www.airkunming.com/#/doc/detail/1/13287",
+   "quote": "昆航国际航班不承运小动物"
+  }
+ ],
+ "gaps": [
+  "官網沒有寫國際線舒適經濟艙的託運額度，因此豪華經濟艙只列國內線。",
+  "國際線是否可另帶個人物品，國際運輸總條件沒有說明。國內線可另帶 1 件能放在前方座椅下的物品，但沒有公布尺寸。",
+  "國內經濟艙以訂位代碼區分額度，除 B 艙的「行李無憂」外，官網沒有公布對應的票種名稱與英文名稱。",
+  "鳳凰知音各等級的額外公斤數寫在會員手冊，本資料未收錄。國內線運動器材與樂器的收費標準，官網只說洽詢航空公司。",
+  "官網的往返精品航線寫「成都/天府」，沒有逐一列出機場，本資料同時列入成都雙流與天府。北京、上海也同樣列入兩座機場。"
+ ]
+}

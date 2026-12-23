@@ -1,0 +1,409 @@
+{
+ "iata": "WB",
+ "name": "盧安達航空",
+ "nameEn": "RwandAir",
+ "country": "RW",
+ "website": "https://www.rwandair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+  "https://www.rwandair.com/information/fare-types/",
+  "https://www.rwandair.com/blog/category/baggage/",
+  "https://www.rwandair.com/us-en/information/prepare-to-fly/sporting-equipment",
+  "https://www.rwandair.com/us-en/baggage/getPrices/1/en",
+  "https://www.rwandair.com/us-en/baggage/getPrices/6/en",
+  "https://www.rwandair.com/us-en/baggage/getPrices/7/en",
+  "https://www.rwandair.com/us-en/baggage/getPrices/8/en",
+  "https://www.rwandair.com/us-en/loyalty-program/dream-miles",
+  "https://www.rwandair.com/us-en/faqs",
+  "https://www.rwandair.com/us-en/information/prepare-to-fly/restricted-items",
+  "https://www.rwandair.com/wp-content/uploads/2021/12/WB-WB1.pdf",
+  "https://www.rwandair.com/us-en/baggage/getPrices/2/en",
+  "https://www.rwandair.com/us-en/baggage/getPrices/3/en",
+  "https://www.rwandair.com/us-en/baggage/getPrices/4/en",
+  "https://www.rwandair.com/us-en/baggage/getPrices/5/en"
+ ],
+ "notes": "國際線採計件制，經濟艙與商務艙的額度依票種決定，不分航線。官網多個頁面對經濟艙 Flex（Flexi）與英國線商務艙的額度說法不同，此處採行李額度專頁，實際以電子機票所印為準。國內線（吉佳利－卡門貝）官網聲明規則可能不同，未列免費額度。隨身行李尺寸出自官網較舊的隨身行李政策文章。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Saver",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Lite",
+    "Saver",
+    "Flexi"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Economy Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "Economy Lite: 1 bag weighing up to 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Economy Saver",
+    "Classic",
+    "Economy Classic",
+    "Flex",
+    "Economy Flex",
+    "Flexi",
+    "Economy Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "Economy Saver, Classic, and Flex: 2 bags, each weighing up to 23 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Lite",
+    "Business Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "Business Lite: 1 bag weighing up to 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Saver",
+    "Business Saver",
+    "Flexi",
+    "Business Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "Business Saver and Flexi: 3 bags, each weighing up to 23 kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 10,
+   "pieces": 1,
+   "maxCm": [
+    55,
+    38,
+    20
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "your carry-on bag and personal item should not exceed a combined weight of 10kg/22 lbs except for Johannesburg, where the authority restricts this to 15 lbs [7kgs]"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JNB"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 7,
+   "pieces": 1,
+   "maxCm": [
+    55,
+    38,
+    20
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "your carry-on bag and personal item should not exceed a combined weight of 10kg/22 lbs except for Johannesburg, where the authority restricts this to 15 lbs [7kgs]"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 10,
+   "pieces": 1,
+   "maxCm": [
+    55,
+    38,
+    20
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "your carry-on bag and personal item should not exceed a combined weight of 10kg/22 lbs except for Johannesburg, where the authority restricts this to 15 lbs [7kgs]"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JNB"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 7,
+   "pieces": 1,
+   "maxCm": [
+    55,
+    38,
+    20
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "your carry-on bag and personal item should not exceed a combined weight of 10kg/22 lbs except for Johannesburg, where the authority restricts this to 15 lbs [7kgs]"
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "from": [
+    "JNB"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "約翰尼斯堡隨身限重",
+   "text": "往返約翰尼斯堡的航班，手提行李與個人物品合計只能 7 公斤，其他目的地為 10 公斤。",
+   "kg": 7,
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "except for Johannesburg, where the authority restricts this to 15 lbs [7kgs]"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒提籃用品",
+   "text": "攜帶嬰兒提籃時，寢具、尿布、奶瓶與旅途所需食物可免費帶上機，總重不得超過 12 公斤。",
+   "kg": 12,
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "lightweight articles such as bedding, diapers, feeding bottles, and sufficient food for the journey may be carried free provided the total weight does not exceed 12 kilograms"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國線嬰兒託運額度",
+   "text": "適用美國運價規章的行程，未滿 2 歲不占位嬰兒可託運 1 件 10 公斤（三邊合計 45 英吋）行李，另可免費託運 1 台折疊推車與 1 張汽車座椅。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.rwandair.com/wp-content/uploads/2021/12/WB-WB1.pdf",
+   "quote": "An infant is entitled to 1 collapsible stroller plus 1 car seat free of charge ... one piece of checked baggage weighing no more than 10 kg"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超過 23 公斤",
+   "text": "單件託運超過 23 公斤要加收超重費，24–32 公斤只能在報到櫃檯付費。",
+   "fee": "依目的地：東非、西非、中非、南非地區出發 USD 36–99；中東出發 USD 90–99；倫敦出發 GBP 86–99；布魯塞爾、巴黎出發 EUR 100",
+   "source": "https://www.rwandair.com/us-en/baggage/getPrices/1/en",
+   "quote": "Heavy weight (single bag between 24-32kg) sold at check-in only"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大或超過 32 公斤",
+   "text": "標準尺寸為三邊合計 158 公分。超過 32 公斤或超過 203 公分的行李須事先取得同意，且不得超過 50 公斤，並依航線收費。",
+   "fee": "東非區內 USD 140；非洲區內其他航線 USD 200；非洲往返中東、亞洲 USD 250；非洲往返歐洲 USD 300",
+   "source": "https://www.rwandair.com/us-en/baggage/getPrices/8/en",
+   "quote": "Approved bag exceeding 32kgs and/or more than 203 CM but not exceeding 50 kgs (prior consent from WB operations"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購 23 公斤行李",
+   "text": "每多 1 件 23 公斤行李依出發地與目的地收費，例如東非飛東非 100 美元、非洲其他區 130 美元、歐洲 200 美元、中東 230 美元、亞洲 253 美元。",
+   "fee": "東非出發 USD 100–253；西非、中非、南非地區出發 USD 92–253；中東出發 USD 230–253；倫敦出發 GBP 220–253；布魯塞爾、巴黎出發 EUR 200–253",
+   "source": "https://www.rwandair.com/us-en/baggage/getPrices/1/en",
+   "quote": "EAST AFRICA $100.00 ... EUROPE $200.00 ... MIDDLE EAST $230.00 ... ASIA $253.00"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "RW"
+   ],
+   "to": [
+    "RW"
+   ],
+   "title": "國內線加購與超重費",
+   "text": "吉佳利與卡門貝之間，加購 1 件 23 公斤行李收 46 美元；單件超過 23 公斤、32 公斤以內，在櫃檯加收 18 美元。",
+   "scope": "domestic",
+   "fee": "USD 46／件；超重 USD 18",
+   "source": "https://www.rwandair.com/us-en/baggage/getPrices/7/en",
+   "quote": "KIGALI to Kamembe & vice versa ... Piece Based (23Kg) $46 ... Additional weight above 23kg up to 32kg at checkin $18"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "腳踏車與高爾夫球具",
+   "text": "腳踏車與高爾夫球具可計入免費託運額度，腳踏車須裝硬殼箱或專用袋。超出額度時另外收費。",
+   "fee": "高爾夫 USD 100；腳踏車 15 公斤 USD 80、23 公斤 USD 110、32 公斤 USD 140、45 公斤 USD 170、50 公斤 USD 200；三邊合計 203 公分以內 USD 230、超過 USD 260",
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/sporting-equipment",
+   "quote": "you will not incur additional charges if your sport equipment falls within your regular baggage limits"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器可以攜帶或託運，但可能有額外費用、尺寸與重量限制。超出免費額度且超過 32 公斤或 203 公分的樂器，須事先取得同意並支付超大件費。",
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "RwandAir allows the carriage of special items like sports equipment and musical instruments, but there may be additional charges or size/weight restrictions."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "依賴輔具的旅客，可另外免費攜帶全折疊輪椅或一副枴杖。",
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/baggage",
+   "quote": "Wheelchairs or other assistive devices (a fully collapsible invalid wheelchair and/or a pair of crutches) provided that the passenger is dependent on them"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "DreamMiles 會員加額",
+   "text": "DreamMiles 銀卡可免費多帶 10 公斤，金卡 23 公斤，鑽石卡 32 公斤。",
+   "source": "https://www.rwandair.com/us-en/loyalty-program/dream-miles",
+   "quote": "10kg additional baggage free ... 23kg additional baggage free ... 32kg additional baggage free"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "禁止攜帶物品",
+   "text": "爆裂物、易燃液體與固體、槍械不得隨身攜帶或託運。刀刃超過 6 公分的刀剪、球棒、高爾夫球桿與電動工具不可帶上機。",
+   "source": "https://www.rwandair.com/us-en/information/prepare-to-fly/restricted-items",
+   "quote": "certain items are not allowed on board the plane or in your checked baggage. These include but are not limited to, explosives, flammable liquids and solids, and firearms"
+  }
+ ],
+ "gaps": [
+  "經濟艙 Flex（Flexi）額度矛盾：行李額度頁寫 2 件 23 公斤，票種比較頁寫 3 件 23 公斤。行李額度頁的法文版與英國線常見問題也都寫經濟艙 2 件，因此採較保守的 2 件。",
+  "英國線商務艙：常見問題頁寫「一般為 3 件各 32 公斤」，行李額度頁與票種比較頁都寫 3 件各 23 公斤，採後者。",
+  "國內線（KGL–KME）免費託運額度查無明文，票種頁只說國內線規則可能不同，未收錄。",
+  "隨身行李重量：票種頁寫 1 件 10 公斤，行李額度頁寫手提加個人物品合計 10 公斤，採後者。55×38×20 公分尺寸出自 2021 年的官網文章，現行頁面沒有列尺寸。",
+  "嬰兒託運額度只在 2021 年的美國運價規章找到，未見全航網適用的說明。同一份規章的隨身與商務艙限重（12／18 公斤、32 公斤）與現行網站不同，未採用。",
+  "行動電源與鋰電池規定：現行官網的禁限物品頁沒有提到，查無資料。",
+  "官網舊文章提到豪華經濟艙 2 件 23 公斤，但現行票種頁沒有豪華經濟艙，未收錄。",
+  "舊資料把範圍限在部分國家；官網額度不分航線，已改為全部國際線，並補上 Flex／Flexi。"
+ ]
+}

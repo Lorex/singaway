@@ -1,0 +1,439 @@
+{
+ "iata": "PC",
+ "name": "飛馬航空",
+ "nameEn": "Pegasus Airlines",
+ "country": "TR",
+ "website": "https://www.flypgs.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+  "https://www.flypgs.com/en/pegasus-baggage-allowance",
+  "https://www.flypgs.com/en/travel-services/flight-services/flight-packages",
+  "https://www.flypgs.com/en/useful-info/other-info/extra-services-price-table",
+  "https://cdnp.flypgs.com/files/genel_kurallar/Genel-Kurallar-Ucret-Tablosu_19-11-2026_EN.pdf",
+  "https://cdnp.flypgs.com/files/pdf/tehlikeli-madde-tasima-sartlari-pdf/PEGASUS-2025-0234-emniyet-tedbirleri-EN-1050x1000-AW-(2).pdf"
+ ],
+ "notes": "只有經濟艙，票種為 Light、Saver、Saver Plus、Comfort Flex。Light 只在國際線與北賽普勒斯航線販售，國內線沒有。託運採計重制，表列額度可分裝，但單件不得超過 32 公斤。北賽普勒斯航線適用國際線規則。由他航實際營運的共掛班號，適用營運航空公司的規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Saver",
+    "Saver Plus",
+    "Comfort Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Saver Plus",
+    "Comfort Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Light Package"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "Tickets issued under the Light Package do not provide any Check- in Baggage allowance and Cabin Baggage allowance"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Saver Plus",
+    "Comfort Flex",
+    "Saver Package",
+    "Saver Plus Package",
+    "Comfort Flex Package",
+    "Süper Eko",
+    "Avantaj"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "9.4.2 table: International Flights (North Cyprus included) | Light 0 kg | Saver 20 kg | Saver Plus 20 kg | Comfort Flex 20 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Saver Package",
+    "Süper Eko"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "9.4.2 table: Domestic Flights | Saver Package 15 kg | Saver Plus Package 20 kg | Comfort Flex Package 20 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver Plus",
+    "Comfort Flex",
+    "Saver Plus Package",
+    "Comfort Flex Package",
+    "Avantaj"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "9.4.2 table: Domestic Flights | Saver Package 15 kg | Saver Plus Package 20 kg | Comfort Flex Package 20 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Light Package"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "under the Light Package only one (1) Underseat Bag with a maximum size and weight of 40x30x15 cm and 3 kg is allowed"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Saver Plus",
+    "Comfort Flex",
+    "Saver Package",
+    "Saver Plus Package",
+    "Comfort Flex Package",
+    "Süper Eko",
+    "Avantaj"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "in addition to one (1) Underseat Bag ... 40x30x15 cm and 3 kg, one (1) Cabin Baggage with a maximum size and weight of 55x40x23 cm and 8 kg is allowed"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 0,
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "On our domestic flights, it is not allowed to carry an Underseat Bag in addition to the Cabin Baggage allowance"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲嬰兒在所有票種與航線都有 10 公斤託運額度，沒有手提行李額度，也不能加購託運或手提。",
+   "kg": 10,
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "For infant passengers under the age of 2, the Check - in Baggage allowance is 10 kg for all packages and flights."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與汽車座椅",
+   "text": "每位同行嬰兒或兒童可免費帶 1 件嬰兒車或汽車座椅，兩者都帶時只有 1 件免費，其餘計入託運額度。嬰兒車放貨艙，可掛牌推到機門再交運；帶嬰兒的旅客若沒有其他手提，登機尺寸的嬰兒車可能獲准帶進客艙。",
+   "pieces": 1,
+   "source": "https://www.flypgs.com/en/useful-info/other-info/extra-services-price-table",
+   "quote": "Strollers and infant pushchairs are carried free of charge if accompanied by an infant or child guest traveling with the guest."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件託運上限 32 公斤",
+   "text": "所有航班單件託運行李不得超過 32 公斤，超過就不收。",
+   "kg": 32,
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "The maximum weight allowable for a single piece Check-in Baggage is 32 kilograms for all Pegasus Flights."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線加購託運行李",
+   "text": "Light 票可加購 12 或 20 公斤託運，起飛前 12 小時內在機場買分別為 15–25 與 25–50 歐元或美元，依國家而定。超過 20 公斤的部分每公斤 6–14 歐元或美元。國際轉國際航班為 40／60 歐元，每公斤 15 歐元。北賽普勒斯航線另有價目。",
+   "fee": "EUR/USD 15–50；每公斤 6–14",
+   "source": "https://cdnp.flypgs.com/files/genel_kurallar/Genel-Kurallar-Ucret-Tablosu_19-11-2026_EN.pdf",
+   "quote": "INTERNATIONAL FLIGHTS EXTRA BAGGAGE ALLOWANCE PRICE TABLE: 12 KG / 20 KG (If the initial bag allowance is 0 kg) / Per KG Price Over 20 Kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "ECN"
+   ],
+   "scope": "international",
+   "title": "北賽普勒斯航線加購託運",
+   "text": "Light 票加購 12 公斤 6 歐元、20 公斤 8 歐元，超過 20 公斤每公斤 3 歐元。起飛前 3 小時內改為 300、400 里拉，每公斤 200 里拉。客服中心價格較高。",
+   "fee": "EUR 6–8；每公斤 EUR 3",
+   "source": "https://cdnp.flypgs.com/files/genel_kurallar/Genel-Kurallar-Ucret-Tablosu_19-11-2026_EN.pdf",
+   "quote": "CYPRUS | WEB, APP, AGENT | CYP PTP | 3 Hours>> | EUR | 20 KG 8 | 12 KG 6 | over 20 KG 3; 3 Hours - 1,5 Hours | TRY 400 | 300 | 200"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線加購手提行李",
+   "text": "Light 票可加購 1 件 55 × 40 × 23 公分、8 公斤的手提，每人最多 1 件，各航班數量有限，售完只能改買託運。起飛前 12 小時內在機場買，多數國家 25 歐元，少數 20 歐元，國際轉國際 40 歐元。",
+   "fee": "EUR 20–40",
+   "families": [
+    "Light"
+   ],
+   "source": "https://cdnp.flypgs.com/files/genel_kurallar/Genel-Kurallar-Ucret-Tablosu_19-11-2026_EN.pdf",
+   "quote": "INTERNATIONAL FLIGHTS CABIN BAG, AIRPORT 0 - 12 Hours: 20 / 25 EUR; International to International Connected Flights 40"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "title": "國內線超重費",
+   "text": "國內直飛超出額度時，官網、App 與旅行社每公斤 260–280 里拉，機場 280 里拉，客服中心 300–330 里拉。",
+   "fee": "每公斤 TRY 260–330",
+   "source": "https://cdnp.flypgs.com/files/genel_kurallar/Genel-Kurallar-Ucret-Tablosu_19-11-2026_EN.pdf",
+   "quote": "DOMESTIC WEB, APP, AGENT DOM PTP 3 HOURS>> TRY 260; AIRPORT DOM PTP 0 - 12 HOURS TRY 280"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機口手提超件、超大費",
+   "text": "手提或座下包超過件數或尺寸，登機時每件收 50 歐元並改放貨艙。國內線每件 1600 里拉，北賽普勒斯航線每件 1800 里拉。",
+   "fee": "EUR 50／TRY 1600／TRY 1800",
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "TRY 1600 for Domestic Flights, TRY 1800 for North Cyprus Flights and EUR 50 for all other International Flights per piece"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材按件另計",
+   "text": "運動器材不算在託運額度內，每件每航段另收費：國際線高爾夫 50 歐元，滑雪與潛水 55 歐元，自行車與衝浪板 65 歐元；國內線 750–850 里拉，北賽普勒斯航線 900–1,000 里拉。高爾夫球具上限 20 公斤，衝浪板最長 280 公分，不收電動自行車與獨木舟。",
+   "fee": "EUR 50–65；TRY 750–1,000",
+   "source": "https://www.flypgs.com/en/useful-info/other-info/extra-services-price-table",
+   "quote": "International: GOLF 50 EUR, BIKE 65 EUR, DIVE 55 EUR, SKI 55 EUR, SURF 65 EUR"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器須付特殊器材費：國際線 65 歐元，國內線 750 里拉，北賽普勒斯航線 900 里拉。55 × 40 × 23 公分以內可帶上機；更大的須加購座位，上限 75 公斤，120 × 40 × 20 公分或 75 × 50 × 45 公分；再大就裝硬盒託運。",
+   "fee": "EUR 65／TRY 750–900",
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "Musical instruments not exceeding Cabin Baggage dimension limits of 55 cm x 40 cm x 23 cm can be carried inside the passenger cabin provided that the applicable Special Service fee is paid"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源每人最多 2 個，每個不超過 100 Wh，只能隨身，不可託運。須放在前方座位下或椅背袋，不可放頭頂置物櫃。全程不得用機上電源充電，滑行與起降時也不得用來替其他裝置充電。",
+   "pieces": 2,
+   "source": "https://cdnp.flypgs.com/files/pdf/tehlikeli-madde-tasima-sartlari-pdf/PEGASUS-2025-0234-emniyet-tedbirleri-EN-1050x1000-AW-(2).pdf",
+   "quote": "≤ 100 Wh: Powerbank — Carry-on Yes (max 2 pcs per person), Checked No; 100 < to ≤ 160 Wh Powerbank FORBIDDEN"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池與電動載具",
+   "text": "備用電池只能隨身：100 Wh 以下最多 20 顆，100–160 Wh 最多 2 顆，超過 160 Wh 禁運。平衡車、電動獨輪車等鋰電池個人載具不收。",
+   "source": "https://cdnp.flypgs.com/files/pdf/tehlikeli-madde-tasima-sartlari-pdf/PEGASUS-2025-0234-emniyet-tedbirleri-EN-1050x1000-AW-(2).pdf",
+   "quote": "Spare battery(ies) ≤ 100 Wh max 20 pcs per person; 100 < to ≤ 160 Wh max 2 pcs per person; > 160 Wh FORBIDDEN"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "輪椅免費託運，不計入行李額度，非電動的折疊輪椅可在登機時交運。電動輪椅不收液態電池，拆下的電池須隨身帶上機，備用電池最多 1 顆 300 Wh 或 2 顆 160 Wh。",
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "Passengers can only bring one spare battery not exceeding 300 Wh or two spare batteries not exceeding 160 Wh."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物連籠 8 公斤以內、籠子 32 × 32 × 50 公分以內可進客艙，國內線收貓狗鳥，國際線只收貓狗，國際線 65 歐元、國內線 750 里拉、北賽普勒斯 900 里拉。超過 8 公斤只在國內與北賽普勒斯航線放貨艙，850–1,100 里拉。往返英國、沙烏地、巴林、卡達與阿聯的航線不收貓狗。",
+   "fee": "EUR 65／TRY 750–1,100",
+   "kg": 8,
+   "source": "https://www.flypgs.com/en/useful-info/other-info/extra-services-price-table",
+   "quote": "Pet carriers must be no larger than 32*32*50 cm ... The total weight of the carrier, including the animals, must not exceed 8 kilograms."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內線接國際線",
+   "text": "同一行程含國內段與國際段時，託運與手提都適用國際段的額度；加購行李費則各段分開計算。",
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "The Checked Baggage allowance valid for the international leg will apply for connecting flights with one domestic and one international leg."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "BolBol Extra 會員",
+   "text": "BolBol Extra 會員在官網或 App 加購託運行李享 5 折，只限本人，不含同訂位的其他旅客，也不能與其他行李優惠併用。",
+   "source": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+   "quote": "A 50% discount is automatically applied to all additional checked baggage purchases made by a BolBol Extra Member"
+  }
+ ],
+ "gaps": [
+  "舊資料只涵蓋土耳其往返 23 個歐洲國家；官網寫明所有國際線（含北賽普勒斯）同一額度，已擴大到全部國際線。",
+  "手提尺寸在運送總則與票種頁為 55×40×23 公分，加購行李頁與特殊服務價目頁另寫 55×40×20，採較正式的總則。",
+  "官網沒有公布一般託運行李的長寬高上限。",
+  "特殊服務頁一段寫單件樂器未託運可免費，同段又寫手提尺寸內收 SPEQ 費；採運送總則的收費規定。",
+  "各國加購行李價格不同，只列範圍；線上預購價為動態價格，未列。"
+ ]
+}

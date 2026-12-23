@@ -1,0 +1,95 @@
+{
+  "iata": "2S",
+  "name": "Southwind Airlines",
+  "nameEn": "Southwind Airlines",
+  "country": "TR",
+  "website": "https://www.southwindairlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=2S",
+    "https://en.wikipedia.org/wiki/Southwind_Airlines",
+    "https://ru.wikipedia.org/wiki/Southwind_Airlines",
+    "https://www.aviasales.ru/airlines/southwind"
+  ],
+  "notes": "IATA 代碼查詢確認 2S 為土耳其 Southwind Airlines（公司名 Cortex Havacilik ve Turizm Ticaret AS），基地在安塔利亞。訂票平台顯示伊斯坦堡往返莫斯科、聖彼得堡每天有航班，另有莫斯科與安塔利亞等航線，也飛旅行社包機。官網連線逾時，查不到官方行李規則。託運只有第三方資料，限伊斯坦堡、安塔利亞往返俄羅斯的部分航線，其他航線留空，不可當作「不含行李」。套裝行程額度以旅行社合約為準。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "最低價票"
+      ],
+      "from": [
+        "IST",
+        "AYT"
+      ],
+      "to": [
+        "SVO"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "rbd": true,
+      "notes": "第三方資料（Aviasales 售票頁）。最低價票不含託運，票種名稱不明。",
+      "source": "https://www.aviasales.ru/airlines/southwind",
+      "quote": "5 650 ₽ 7 486 ₽ с багажом — 1 шт Стамбул — Москва"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "最低價票"
+      ],
+      "from": [
+        "IST"
+      ],
+      "to": [
+        "LED"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "rbd": true,
+      "notes": "第三方資料（Aviasales 售票頁）。最低價票不含託運，票種名稱不明。",
+      "source": "https://www.aviasales.ru/airlines/southwind",
+      "quote": "8 900 ₽ 12 045 ₽ с багажом — 1 шт Стамбул — Санкт-Петербург"
+    }
+  ],
+  "carry": [],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "IST",
+        "AYT"
+      ],
+      "to": [
+        "SVO"
+      ],
+      "title": "含 1 件託運的票價",
+      "text": "訂票平台把這條航線的票價分成兩種：最低價不含託運，另一種含 1 件託運，價格較高。平台沒有標示這件行李的重量，買票前請看清楚。（第三方資料）",
+      "pieces": 1,
+      "source": "https://www.aviasales.ru/airlines/southwind",
+      "quote": "5 650 ₽ 7 486 ₽ с багажом — 1 шт Стамбул — Москва"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "IST"
+      ],
+      "to": [
+        "LED"
+      ],
+      "title": "含 1 件託運的票價",
+      "text": "訂票平台把這條航線的票價分成兩種：最低價不含託運，另一種含 1 件託運，價格較高。平台沒有標示這件行李的重量，買票前請看清楚。（第三方資料）",
+      "pieces": 1,
+      "source": "https://www.aviasales.ru/airlines/southwind",
+      "quote": "8 900 ₽ 12 045 ₽ с багажом — 1 шт Стамбул — Санкт-Петербург"
+    }
+  ],
+  "gaps": [
+    "官網 southwindairlines.com 從本環境多次連線逾時或回應 504，無法讀取行李頁。",
+    "關聯旅行社 Pegas Touristik 與土耳其訂票平台 Turna、Obilet 回應 403，沒有繞過。蒐集與核對時搜尋額度都已用盡。",
+    "只有第三方售票頁能看出最低價票不含託運、另有含 1 件的票價。票種名稱、重量，以及是票種還是加購都不明，因此未填 familySets。",
+    "手提行李的件數、重量與尺寸查不到。",
+    "嬰兒、超重、超大、超件費、運動器材、樂器與行動電源規則全部缺漏。",
+    "安塔利亞往返喀山、葉卡捷琳堡也有售票，但該頁沒有行李資訊，未套用。"
+  ]
+}

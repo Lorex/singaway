@@ -1,0 +1,179 @@
+{
+  "iata": "VP",
+  "name": "Villa Air",
+  "nameEn": "Villa Air",
+  "country": "MV",
+  "website": "https://villaair.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://villaair.aero/before-you-fly/baggage",
+    "https://villaair.aero/before-you-fly/special-services",
+    "https://villaair.aero/terms",
+    "https://villaair.aero/",
+    "https://villaair.aero/before-you-fly/check-in",
+    "https://en.wikipedia.org/wiki/Villa_Air"
+  ],
+  "notes": "原品牌名 Flyme，現以 Villa Air 營運；舊網域 flyme.mv 已停用，官網改為 villaair.aero。運輸條件確認航空代碼為 VP。官網只列經濟艙，目的地為馬列、馬米吉利與達拉萬杜，都是馬爾地夫國內線；第三方資料（維基百科）標示達拉萬杜尚待復飛。官網首頁仍掛著「11 月 10 日停止營運、預計 11 月 11 日復飛」的公告，未寫年份，也未更新後續，訂位前應再確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "MV"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://villaair.aero/before-you-fly/baggage",
+      "quote": "Check-in baggage allowance for travel (per guest except infants) Economy class: Standard: 20 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV"
+      ],
+      "to": [
+        "MV"
+      ],
+      "scope": "domestic",
+      "totalKg": 5,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "source": "https://villaair.aero/before-you-fly/baggage",
+      "quote": "Maximum baggage allowances are 5 kilogram including 1 personal item* that can be stored in the overhead compartment."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒沒有託運額度",
+      "text": "經濟艙 20 公斤託運額度適用於每位旅客，但不包括嬰兒。",
+      "source": "https://villaair.aero/before-you-fly/baggage",
+      "quote": "Check-in baggage allowance for travel (per guest except infants)"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運上限 25 公斤",
+      "text": "經濟艙每件託運行李最重 25 公斤，超過須分裝。",
+      "source": "https://villaair.aero/before-you-fly/baggage",
+      "quote": "The maximum weight permissible for a single piece of baggage is 25 kilograms across economy class.",
+      "kg": 25
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "需要超過 20 公斤時，可在機場櫃檯或向銷售代理加購，按公斤計費，能否載運視班機空間而定。",
+      "source": "https://villaair.aero/before-you-fly/baggage",
+      "quote": "Maldivian Guest: 25 MVR per kg Foreign Guest: 5 USD per kg All Rates are Subject to Government Taxes",
+      "fee": "馬爾地夫籍每公斤 MVR 25，外籍每公斤 USD 5，稅另計"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材只能託運",
+      "text": "運動器材只能託運，並計入託運額度，超出部分另外收費。重量超過 15 公斤時須分成兩件，每件分開計費；訂位時請先告知尺寸。",
+      "source": "https://villaair.aero/before-you-fly/baggage",
+      "quote": "Sports equipment which exceeds 15 kg must be split across two pieces of baggage, and each piece will be charged separately."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與醫療輔具",
+      "text": "身心障礙旅客的輪椅免費載運；拐杖、助行器、呼吸器等輔具不計入隨身額度，但空間不足時可能改為託運。請在起飛至少 24 小時前聯絡訂位部門。",
+      "source": "https://villaair.aero/before-you-fly/special-services",
+      "quote": "For guests with disabilities there is no charge for transporting wheelchairs."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物可託運或走貨運",
+      "text": "每位旅客限帶 1 隻寵物，可以託運行李或貨運方式載運，懷孕的寵物不收。寵物連同籠子合計超過 25 公斤的部分按超額行李收費；請至少在出發 2 天前聯絡航空公司。",
+      "source": "https://villaair.aero/before-you-fly/special-services",
+      "quote": "Maximum one pet per guest is permitted on flight. Pregnant pets will not be accepted."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "馬爾地夫禁止攜入的物品",
+      "text": "酒類、毒品、槍械、豬肉製品、色情物品與狗禁止帶入馬爾地夫；其他寵物須有特別許可與獸醫證明。",
+      "source": "https://villaair.aero/before-you-fly/baggage",
+      "quote": "the import of firearms, liquor, drugs, dogs, pigs, pork products and pornography in to the Maldives is strictly prohibited"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "貴重物品不可託運",
+      "text": "現金、珠寶、電腦、個人電子產品、證券與護照等不可放進託運行李，遺失或損壞時航空公司不負責。",
+      "source": "https://villaair.aero/terms",
+      "quote": "You must not include in Checked Baggage money, jewelry, precious metals, computers, personal electronic devices"
+    }
+  ],
+  "gaps": [
+    "單件重量上限不一致：行李頁為 25 公斤，運輸條件為 32 公斤；採較嚴且較具體的行李頁。",
+    "寵物規定不一致：特殊服務頁接受寵物，運輸條件 8.3.1.4 卻禁止行李中有動物；寵物頁所稱的 25 公斤額度，也與行李頁的 20 公斤不符。",
+    "官網沒有列出隨身與託運行李的尺寸上限，也沒有嬰兒車、樂器與行動電源規則。",
+    "官網停飛公告未寫年份，無法從官網確認目前班表。",
+    "第三方資料（維基百科）另列 2 架 DHC-6 水上飛機，官網沒有公布其行李規則；20 公斤與 5 公斤額度未註明是否適用水上飛機。"
+  ]
+}

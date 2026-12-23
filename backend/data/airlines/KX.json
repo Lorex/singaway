@@ -1,0 +1,554 @@
+{
+ "iata": "KX",
+ "name": "開曼航空",
+ "nameEn": "Cayman Airways",
+ "country": "KY",
+ "website": "https://www.caymanairways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.caymanairways.com/baggage-policy",
+  "https://www.caymanairways.com/branded-fare-types",
+  "https://www.caymanairways.com/bag-fees-updated",
+  "https://www.caymanairways.com/optional-fees-and-services",
+  "https://www.caymanairways.com/traveling-with-pets",
+  "https://www.caymanairways.com/ban-samsung-galaxy-note-7",
+  "https://www.caymanairways.com/havana-flights-suspended-due-to-declining-demand"
+ ],
+ "notes": "開曼群島國籍航空，每件上限 55 磅（約 25 公斤）。國際線經濟艙各票種都不含託運，商務艙含 3 件。國內線依機型而定：噴射機經濟艙含 2 件、商務艙含 3 件；螺旋槳機（Twin Otter、Saab）合計 55 磅、最多 2 件。小開曼只有螺旋槳機。費率為 2025 年 11 月 1 日起購票適用。大開曼－哈瓦那航線自 2026 年 6 月 26 日航班後暫停。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Jet Service",
+    "Propeller Service"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.caymanairways.com/branded-fare-types",
+   "quote": "Economy Low / Economy Flexible: Bags Included – No"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 25,
+   "maxLinearCm": 157,
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Business Class: 1st Bag Free, 2nd Bag Free, 3rd Bag Free; 62 linear inches (157 cm); Not exceeding 55 lbs."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Jet Service"
+   ],
+   "rbd": true,
+   "from": [
+    "GCM"
+   ],
+   "to": [
+    "CYB"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 25,
+   "maxLinearCm": 157,
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Domestic Travel - Jet Service Only: Economy Class 1st Bag Free, 2nd Bag Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Propeller Service"
+   ],
+   "rbd": true,
+   "from": [
+    "GCM"
+   ],
+   "to": [
+    "CYB"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "pieces": 2,
+   "maxLinearCm": 157,
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "baggage allowance is 55 lbs. per person (combined weight of up to 2 pieces) and only one 15 lb. carry-on"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GCM",
+    "CYB"
+   ],
+   "to": [
+    "LYB"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "pieces": 2,
+   "maxLinearCm": 157,
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "baggage allowance is 55 lbs. per person (combined weight of up to 2 pieces) and only one 15 lb. carry-on"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GCM"
+   ],
+   "to": [
+    "CYB"
+   ],
+   "scope": "domestic",
+   "pieces": 3,
+   "kgEach": 25,
+   "maxLinearCm": 157,
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Domestic Travel - Jet Service Only: Business Class 1st Bag Free, 2nd Bag Free, 3rd Bag Free"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxCm": [
+    61,
+    41,
+    28
+   ],
+   "maxLinearCm": 130,
+   "personalPieces": 1,
+   "personalKg": 6.8,
+   "personalCm": [
+    36,
+    36,
+    25
+   ],
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "International Jet Service: Baggage 51 inches (24”L x 16”W x 11”H); Personal Item 38 inches (14”L x 14”W x 10”H) and 15lbs"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxCm": [
+    61,
+    41,
+    28
+   ],
+   "maxLinearCm": 130,
+   "personalPieces": 1,
+   "personalKg": 6.8,
+   "personalCm": [
+    36,
+    36,
+    25
+   ],
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "International Jet Service: Baggage 51 inches (24”L x 16”W x 11”H); Personal Item 38 inches (14”L x 14”W x 10”H) and 15lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Jet Service"
+   ],
+   "from": [
+    "GCM"
+   ],
+   "to": [
+    "CYB"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "maxCm": [
+    61,
+    41,
+    28
+   ],
+   "maxLinearCm": 114,
+   "personalPieces": 1,
+   "personalKg": 6.8,
+   "personalCm": [
+    36,
+    36,
+    25
+   ],
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Domestic Jet Service: Baggage 45 inches (24”L x 16”W x 11”H); Personal Item 38 inches (14”L x 14”W x 10”H) and 15lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Propeller Service"
+   ],
+   "from": [
+    "GCM"
+   ],
+   "to": [
+    "CYB"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 6.8,
+   "maxCm": [
+    36,
+    36,
+    25
+   ],
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Domestic Propeller Service: Baggage 38 inches (14”L x 14”W x 10”H) and 15lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GCM",
+    "CYB"
+   ],
+   "to": [
+    "LYB"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 6.8,
+   "maxCm": [
+    36,
+    36,
+    25
+   ],
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Domestic Propeller Service: Baggage 38 inches (14”L x 14”W x 10”H) and 15lbs"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GCM"
+   ],
+   "to": [
+    "CYB"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "maxCm": [
+    61,
+    41,
+    28
+   ],
+   "maxLinearCm": 114,
+   "personalPieces": 1,
+   "personalKg": 6.8,
+   "personalCm": [
+    36,
+    36,
+    25
+   ],
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Domestic Jet Service: Baggage 45 inches (24”L x 16”W x 11”H); Personal Item 38 inches (14”L x 14”W x 10”H) and 15lbs"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線經濟艙託運費",
+   "text": "國際線經濟艙第 1、2 件用官網或 App 預付每件 30 美元，機場、電話或票務櫃檯付款為 35 美元。第 3 件 75 美元，第 4、5 件各 100 美元，第 6、7 件各 150 美元，第 8 件 200 美元，皆為單程。",
+   "scope": "international",
+   "cabins": [
+    "economy"
+   ],
+   "fee": "USD 30–35（第 1、2 件）；第 3 件起 USD 75–200",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "USD 30 (...paid on website or mobile app via \"Manage My Booking\"); USD$35 (...via the call center, ticket office, or at check-in)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線商務艙超件費",
+   "text": "國際線商務艙前 3 件免費，第 4、5 件各 100 美元，第 6、7 件各 150 美元，第 8 件 200 美元，皆為單程。",
+   "scope": "international",
+   "cabins": [
+    "business"
+   ],
+   "fee": "USD 100–200",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Business Class: Free Free Free; USD 100; USD 150; USD 200 (for tickets issued on/after Nov. 1, 2025)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "GCM"
+   ],
+   "to": [
+    "CYB"
+   ],
+   "title": "國內噴射機加購費",
+   "text": "大開曼與開曼布拉克之間的噴射機航班，超出免費件數的行李依重量計費：55 磅以內 30 美元，56–70 磅 60 美元，71–99 磅 90 美元。",
+   "scope": "domestic",
+   "fee": "USD 30／60／90",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Additional Bag up to 55 lbs. USD 30; 56 – 70 lbs. USD 60; 71 – 99 lbs. USD 90"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "KY"
+   ],
+   "to": [
+    "KY"
+   ],
+   "title": "螺旋槳機的額度與超重費",
+   "text": "Twin Otter 與 Saab 螺旋槳機上，託運最多 2 件、合計 55 磅（約 25 公斤），手提只限 1 件 15 磅。超出部分，往返大開曼每磅 0.5 美元，開曼布拉克與小開曼之間每磅 0.25 美元。",
+   "scope": "domestic",
+   "fee": "USD 0.25–0.50／磅",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "baggage allowance is 55 lbs. per person (combined weight of up to 2 pieces) and only one 15 lb. carry-on"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "託運行李超過 55 磅（25 公斤）、70 磅（32 公斤）以內，每件加收 50 美元；71–99 磅請先向航空公司確認費用。超過 99 磅（45 公斤）的行李不收，輔具除外。螺旋槳機的超重費另計。",
+   "fee": "USD 50",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "OVERWEIGHT BAGS: US$50 per bag weighing between 56lbs-70lbs (and not exceeding 99lbs)"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費與尺寸上限",
+   "text": "三邊總和超過 62 吋（157 公分）、120 吋（305 公分）以內，每件加收 75 美元，每人最多 4 件，視艙位收運；超過 120 吋不收。",
+   "fee": "USD 75",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "OVERSIZED BAGS*: US$75 per bag up to 55lbs each; for bags up to 4 pieces per person"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不占位嬰兒",
+   "text": "不占位嬰兒沒有託運額度，可免費攜帶 1 件嬰兒用品，例如小型摺疊推車、尿布包或汽車安全座椅。較大的推車可在空橋交運。",
+   "source": "https://www.caymanairways.com/optional-fees-and-services",
+   "quote": "Infant without seat (age 0-23 mths): No checked baggage allowed; Collapsible stroller, diaper bag, car seat"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板、風浪板與雪具",
+   "text": "衝浪板、風浪板每組、雪具每套各收 95 美元附加費，另計一般託運費。",
+   "fee": "USD 95 + 託運費",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "surcharge is in addition to standard baggage fees: Surfboards USD$95 per board; Windsurfing USD$95 per board; Ski Equipment USD$95"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "腳踏車",
+   "text": "腳踏車裝箱後在 55 磅、62 吋以內，只收一般託運費；超過 62 吋、118 吋以內且不超過 98 磅，另加單程 50 美元。超過 99 磅與 118 吋不收。",
+   "fee": "USD 50 + 託運費",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "a bicycle service surcharge of $50.00 USD each way will apply"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫、釣具與潛水裝備",
+   "text": "高爾夫球具、釣具與潛水裝備各以一套計為 1 件託運行李，超出件數依超件費計算。氣瓶須清空，調節閥須完全拆離。",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "One set of scuba diving equipment with the regulator valve completely disconnected from the cylinder."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "可攜式樂器",
+   "text": "連盒長度不超過 39 吋（99 公分）的可攜式樂器，不論實際尺寸都可算 1 件一般託運行李。",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Any portable musical instrument (including its container) not exceeding 39 inches in length."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具",
+   "text": "旅客必須使用的輪椅、拐杖、義肢等輔具可另外帶上機，不占手提額度；電動輪椅超過 99 磅也會收運。",
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "Assistive devices, including electric wheelchairs over 99 pounds, will be accepted."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物（噴射機）",
+   "text": "可收狗、貓、兔、倉鼠、天竺鼠與籠養鳥，須預訂。國際線單程客艙 100 美元、託運 125 美元；國內噴射機客艙 25 美元、國內託運 50 美元。客艙籠 23×13×9 吋以內；託運連籠上限 99 磅。",
+   "fee": "國際線 USD 100／125；國內線 USD 25／50",
+   "source": "https://www.caymanairways.com/traveling-with-pets",
+   "quote": "Pets travelling in the cabin to and from international destinations are charged US$100.00 per pet each way."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "KY"
+   ],
+   "to": [
+    "KY"
+   ],
+   "title": "寵物（螺旋槳機）",
+   "text": "螺旋槳機每班最多收 2 隻寵物，須預訂。客艙籠須能放入座位下方，上限 22 磅（10 公斤），建議用軟籠；貨艙須用硬殼籠，上限 50 磅（23 公斤）。",
+   "scope": "domestic",
+   "source": "https://www.caymanairways.com/traveling-with-pets",
+   "quote": "No more than two pets in total will be allowed on any flight operated by Cayman Airways Express"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "HAV"
+   ],
+   "title": "哈瓦那行李件數上限",
+   "text": "最終目的地為哈瓦那的行李，標準額度為 2 件，另可加付超件費託運 2 件，最多 4 件，每件 70 磅、120 吋以內。大開曼－哈瓦那直飛目前暫停。",
+   "oneWay": true,
+   "source": "https://www.caymanairways.com/baggage-policy",
+   "quote": "The maximum checked bag will be limited to a total of 4 pieces, with a maximum weight of 70 pounds and maximum linear inches of 120 per piece."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "禁止攜帶 Galaxy Note 7",
+   "text": "三星 Galaxy Note 7 不論隨身、手提或託運都禁止帶上飛機。",
+   "source": "https://www.caymanairways.com/ban-samsung-galaxy-note-7",
+   "quote": "Passengers in possession of the Samsung Galaxy Note 7 are not to attempt to travel on Cayman Airways with this device"
+  }
+ ],
+ "gaps": [
+  "55 磅換算約 24.9 公斤，官網沒有公斤數，以 25 公斤記錄。",
+  "國內噴射機手提欄位寫三邊總和 45 吋，但同列尺寸 24×16×11 吋合計為 51 吋，兩者不一致。選購服務頁另有舊版 9×14×22 吋。官網沒有手提行李的重量上限。",
+  "超重費正文只列 56–70 磅 50 美元，71–99 磅的國際線費用只在標示 2018 年版的選購服務頁出現（75 美元）。",
+  "超大行李上限：行李政策頁為 120 吋，2018 年版選購服務頁為 80 吋，採行李政策頁。",
+  "國際線費用表沒有列出奧斯汀與納許維爾，未另外標示不同規則。",
+  "官網沒有行動電源與備用鋰電池的規定。",
+  "哈瓦那線的件數上限（標準 2 件）與費用表的商務艙免費 3 件不一致，官網沒有說明商務艙第 3 件是否收費；該航線目前暫停。"
+ ]
+}

@@ -1,0 +1,279 @@
+{
+  "iata": "S5",
+  "name": "Star Air（印度）",
+  "nameEn": "Star Air (India)",
+  "country": "IN",
+  "website": "https://www.starair.in",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.starair.in/FaresAndRules",
+    "https://www.starair.in/FaresAndRules/LuggageInfo",
+    "https://www.starair.in/FaresAndRules/TermsAndCondition",
+    "https://www.starair.in/FaresAndRules/FlightSchedule"
+  ],
+  "notes": "印度國內線航空，官方班表為 ERJ 145 與 ERJ 175。額度依官網 2026-09-16 起適用的新票價表，與運送條款一致。經濟艙手提尺寸填較小的 ERJ 145 上限，ERJ 175 較寬，見機型限制；商務艙填 ERJ 175 尺寸。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Regular",
+        "Flexi",
+        "Comfort"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Regular",
+        "Star Regular",
+        "Flexi",
+        "Star Flexi"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "pieces": 1,
+      "totalKg": 15,
+      "notes": "行李說明頁寫明免費額度為 1 件 15 公斤。",
+      "scope": "domestic",
+      "source": "https://www.starair.in/FaresAndRules",
+      "quote": "Checked-in baggage: Economy Regular/Flexi 15 kg, Comfort 20 kg; Business Regular/Flexi 20 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort",
+        "Star Comfort"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "totalKg": 20,
+      "scope": "domestic",
+      "source": "https://www.starair.in/FaresAndRules",
+      "quote": "Checked-in baggage: Economy Regular/Flexi 15 kg, Comfort 20 kg; Business Regular/Flexi 20 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "totalKg": 20,
+      "scope": "domestic",
+      "source": "https://www.starair.in/FaresAndRules",
+      "quote": "Checked-in baggage: Economy Regular/Flexi 15 kg, Comfort 20 kg; Business Regular/Flexi 20 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        40,
+        38,
+        15
+      ],
+      "personalPieces": 1,
+      "notes": "尺寸為 ERJ 145 上限；7 公斤已含筆電。另可帶女用手提包等小物。",
+      "scope": "domestic",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "EMB-145-LR 38*15*40; EMB-175-LR 56*23*36. Only one piece of Hand Baggage is accepted in the cabin"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "notes": "尺寸為 ERJ 175 上限；7 公斤已含筆電。另可帶女用手提包等小物。",
+      "scope": "domestic",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "EMB-145-LR 38*15*40; EMB-175-LR 56*23*36. Only one piece of Hand Baggage is accepted in the cabin"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提尺寸依機型不同",
+      "text": "ERJ 145 的手提行李上限為 38×15×40 公分，ERJ 175 為 56×23×36 公分，兩種機型都限 1 件 7 公斤。超出尺寸或重量會改放貨艙，超重部分按公斤收費。",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "EMB-145-LR 38*15*40; EMB-175-LR 56*23*36. Only one piece of Hand Baggage is accepted in the cabin"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "不論艙等，嬰兒都沒有免費託運額度。可另外攜帶嬰兒途中食物、嬰兒提籃與奶瓶上機。",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "None of the travel class, infants are not entitled to a free baggage allowance."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "託運超過免費額度時，機場櫃檯按公斤收費，經濟艙與商務艙費率相同。",
+      "fee": "每公斤 INR 600",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "EBA AT AIRPORT Rs. 600/- kg"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "線上預購加重",
+      "text": "起飛前 2 小時可在線上預購額外重量，價格低於機場現場購買，購買後不退費。",
+      "fee": "5／10／15／20／30 公斤：INR 2,750／5,500／8,250／11,000／16,500",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "5 Kg Rs. 2750/-; 10 Kg Rs. 5500/-; 15 Kg Rs. 8250/-; 20 Kg Rs. 11000/-; 30 Kg Rs. 16500/-"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電視機託運",
+      "text": "LCD 或 LED 電視以特殊行李託運，報到時加收處理費；總重量超過免費額度時，再加收一般超重費。",
+      "fee": "INR 1,000（含稅）",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "An additional Baggage handling charge of INR 1000/- (inclusive of all taxes) will be collected"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與電動載具",
+      "text": "行動電源只能放手提行李。電動獨輪車、平衡車、懸浮滑板與迷你賽格威等小型鋰電池載具，一律不收運。",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "Power Banks are allowed only in hand baggage."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "依賴輔具的旅客可在手提額度外，另帶完全可折疊的輪椅、拐杖或支架上機，每班機限 1 組。需要輪椅服務者，請在起飛至少 48 小時前預約。",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "A fully collapsible wheelchair or pair of crutches or braces for Passenger's use, if dependent on these (only 1 per flight)."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "槍枝須申報並退出子彈，與彈藥分開包裝後託運，按超額行李收費。執勤軍警，以及持有效證件與協會證明的印度射擊選手可免收費用。",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "Carrying of firearm with required procedures followed as mentioned above, will be charged as excess"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運酒類",
+      "text": "每人最多可託運 5 公升零售包裝酒類，酒精濃度不得超過 70%，並須妥善密封。前往須持許可才能持有酒類的地區時，要出示許可。",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "Each passengers are allowed to check in up to 5 L (Five litres) of alcoholic beverages"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不收運動物",
+      "text": "官方運送條款把魚類、動物、鳥類與昆蟲列為不接受的行李，不論活體、冷凍或乾製品都不收。",
+      "source": "https://www.starair.in/FaresAndRules/TermsAndCondition",
+      "quote": "Fish (including sea food), animals, birds, insects in any form, whether live and/or dead"
+    }
+  ],
+  "gaps": [
+    "官網未說明運動器材、樂器與嬰兒車的收運規定。",
+    "官網未公布單件重量上限；託運尺寸 55×35×40 公分只出現在官網已隱藏的舊表，未採用。",
+    "運送條款對電子煙前後矛盾：一處准許少量放手提，另一處全面禁止。",
+    "運送條款手提尺寸表的重量欄誤列 15/20 公斤，票價表與行李頁均為 7 公斤，採 7 公斤。"
+  ]
+}

@@ -1,0 +1,259 @@
+{
+ "iata": "MZ",
+ "name": "天草航空",
+ "nameEn": "Amakusa Airlines",
+ "country": "JP",
+ "website": "https://www.amx.co.jp",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.amx.co.jp/web_rsv/bags.php",
+  "https://www.amx.co.jp/provision/",
+  "https://www.amx.co.jp/qa/",
+  "https://www.amx.co.jp/web_rsv/ask.php",
+  "https://www.amx.co.jp/fare/",
+  "https://www.amx.co.jp/fare/kumamoto.php",
+  "https://www.amx.co.jp/fare/osaka.php",
+  "https://www.amx.co.jp/news/n_20260414_880.html",
+  "https://www.amx.co.jp/news/n_20261218_929.html"
+ ],
+ "notes": "只飛日本國內線：天草往返福岡、天草往返熊本、熊本往返大阪伊丹。以螺旋槳小型機營運，運送條款只有一種額度，適用所有票種，因此歸為單一經濟艙。免費託運按總重計算，超過 20 公斤要付超重費，每人總重最多 45 公斤。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    120,
+    60,
+    50
+   ],
+   "source": "https://www.amx.co.jp/web_rsv/bags.php",
+   "quote": "お一人様合計45kg（20kgまで無料）でお預かりいたします。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "maxLinearCm": 100,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.amx.co.jp/qa/",
+   "quote": "大きさ：20cm×35cm×45cm 以内"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "超重費",
+   "text": "託運總重超過 20 公斤的部分，按公斤與航線收費，到總重 45 公斤為止。",
+   "source": "https://www.amx.co.jp/fare/osaka.php",
+   "quote": "超過手荷物 (1kgあたり) 500円",
+   "fee": "每公斤：天草－福岡 JPY 400、天草－熊本 JPY 300、熊本－大阪伊丹 JPY 500"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "單件與總重上限",
+   "text": "每件託運行李最重 32 公斤，每人總重最多 45 公斤，超過就不能託運。",
+   "source": "https://www.amx.co.jp/provision/",
+   "quote": "受託手荷物は、旅客１人につき45キログラムまでとします。",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "託運尺寸上限",
+   "text": "每件託運行李限 50×60×120 公分以內。貨艙很小，尺寸過大的行李不能託運。",
+   "source": "https://www.amx.co.jp/provision/",
+   "quote": "容積は、１個につき、50cm×60cm×120cm以内のものに限ります。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "不占位嬰兒",
+   "text": "不占位嬰兒沒有免費託運額度。飛行中需要的嬰幼兒用品包、攜帶式搖籃，以及航空公司指定可裝在座位上使用的安全座椅，可以在手提額度外帶上機。",
+   "source": "https://www.amx.co.jp/provision/",
+   "quote": "座席を使用しない幼児については、前項に規定する無料手荷物許容量の適用はありません。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客自用的輪椅免費託運，不計入 20 公斤。枴杖、義肢等輔具與導盲犬、介助犬、聽導犬可以帶進客艙。",
+   "source": "https://www.amx.co.jp/provision/",
+   "quote": "受託手荷物は、身体障がい旅客が自身で使用する車椅子等を除いて、20キログラムまで無料とします。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "滑雪板、衝浪板、高爾夫球具與釣竿",
+   "text": "貨艙空間有限，滑雪板、衝浪板、潛水器材與高爾夫球袋可能不收。釣竿須在 2 公尺以內並裝入硬殼專用盒，當天貨艙有空間才收。",
+   "source": "https://www.amx.co.jp/web_rsv/bags.php",
+   "quote": "釣り竿につきましては、2ｍ以内かつ釣り竿専用ケース（ハードタイプ）に入れていただき"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "自行車",
+   "text": "天草往返福岡、熊本航線可託運自行車，須妥善包裝且在 50×60×120 公分以內，計入 20 公斤額度。旺季不收，熊本往返大阪伊丹全年不收。請事先聯絡訂位中心。",
+   "source": "https://www.amx.co.jp/web_rsv/bags.php",
+   "quote": "熊本－大阪（伊丹）線は、貨物室容量の都合により自転車のお預かりを承っておりません。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "樂器",
+   "text": "樂器盒三邊和 100 公分以內可免費帶上機，放座位上方置物櫃。超過時須託運並簽切結書；想帶進客艙要另付特別旅客費用。",
+   "source": "https://www.amx.co.jp/web_rsv/ask.php",
+   "quote": "楽器ケースの3辺の合計が100cm以内の場合 機内にお持込みいただけます。(無料)"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "行動電源（2026 年底前出發）",
+   "text": "行動電源不得託運，每人最多帶 2 個，每個 160 Wh 以下，須放在手邊，不能放座位上方置物櫃。機上禁止替行動電源充電，也禁止用它為其他裝置充電。",
+   "source": "https://www.amx.co.jp/news/n_20260414_880.html",
+   "quote": "機内持ち込み可能なモバイルバッテリーは1名当たり2個まで（160Wh以下に限る）"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "行動電源上限降為 100 Wh",
+   "text": "2027 年 1 月 1 日起，可帶上機的行動電源上限由 160 Wh 降為 100 Wh。每人最多 2 個、不得託運與機上禁用等規定不變。",
+   "source": "https://www.amx.co.jp/news/n_20261218_929.html",
+   "quote": "（旧 ）：1 60Wh 以下 ↓ （新）：100Wh 以下",
+   "effectiveFrom": "2027-01-01"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "寵物",
+   "text": "寵物須託運並按籠另外付費，不計入免費額度。起飛前 30 分鐘完成手續並簽同意書。不收法國鬥牛犬與鬥牛犬；大型犬可能因貨艙空間被拒收。",
+   "source": "https://www.amx.co.jp/web_rsv/bags.php",
+   "quote": "フレンチ・ブルドッグおよびブルドッグは特に航空機における輸送環境の影響を受けやすいと判断し",
+   "fee": "天草－福岡 JPY 5,900、天草－熊本 JPY 4,700、熊本－大阪伊丹 JPY 7,100"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "轉乘其他航空的行李直掛",
+   "text": "當天在同一機場轉乘日航集團、全日空、天馬航空等合作航班，轉機時間 30 分鐘以上並能證明已付款，可由有人櫃檯辦理行李直掛。各航空自己的重量與件數限制仍適用。",
+   "source": "https://www.amx.co.jp/web_rsv/bags.php",
+   "quote": "乗継便が当日で、かつ同一空港であること。"
+  }
+ ],
+ "gaps": [
+  "官網沒有寫嬰兒車託運是否免費、是否計入 20 公斤。",
+  "樂器帶進客艙的特別旅客費用沒有列出金額。",
+  "運送條款自 2020 年 7 月 1 日起適用，沒有更新版本；數字與行李頁、Q&A 相符。",
+  "共掛的 JL 航班編號是否改用日航額度，官網沒有說明。"
+ ]
+}

@@ -1,0 +1,398 @@
+{
+  "iata": "IE",
+  "name": "索羅門航空",
+  "nameEn": "Solomon Airlines",
+  "country": "SB",
+  "website": "https://www.flysolomons.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.flysolomons.com/experience/baggage-information",
+    "https://www.flysolomons.com/experience/baggage-information/excess-baggage-rates",
+    "https://www.flysolomons.com/experience/prepaid-baggage",
+    "https://www.flysolomons.com/experience/fare-conditions",
+    "https://www.flysolomons.com/experience/conditions-of-carriage",
+    "https://www.flysolomons.com/experience/dangerous-goods",
+    "https://www.flysolomons.com/experience/travel-security",
+    "https://www.flysolomons.com/belama"
+  ],
+  "notes": "適用索羅門航空自營（IE）航班的一般成人，不含會員加額。託運採計重制，單件上限 32 公斤。國際線經濟艙一般票 30 公斤、彈性票 40 公斤，商務艙 40 公斤；國內線只有經濟艙，一律 16 公斤。行李頁把「Belama Plus 會員」與「Flexible Economy」寫在同一欄，票種表的名稱則是 Saver、Smart、Flexi，因此以 Flexi 對應 Flexible Economy。由其他航空公司營運或開票的航段，可能適用不同規定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Smart",
+        "Flexi"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 30,
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "International Economy: Allowance 30 kg; Belama Plus / Flexible Economy 40 kg",
+      "maxLinearCm": 158
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 30,
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "International Economy: Allowance 30 kg; Belama Plus / Flexible Economy 40 kg",
+      "maxLinearCm": 158
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Flexible Economy"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 40,
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "International Economy: Allowance 30 kg; Belama Plus / Flexible Economy 40 kg",
+      "maxLinearCm": 158
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 40,
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "International Business: Allowance 40 kg",
+      "maxLinearCm": 158
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SB"
+      ],
+      "to": [
+        "SB"
+      ],
+      "totalKg": 16,
+      "scope": "domestic",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "Domestic Economy: Allowance 16 kg; Belama Plus / Flexible Economy 16 kg",
+      "maxLinearCm": 158
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 7,
+      "maxCm": [
+        48,
+        34,
+        23
+      ],
+      "maxLinearCm": 105,
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "International Economy 7kg 105cm=48(w)+34(h)+23cm(d); Two briefcases or small bags",
+      "personalPieces": 1
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "International Business 10kg 115cm=56(w)+36(h)+23cm(d); Two briefcases or small bags",
+      "personalPieces": 1
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SB"
+      ],
+      "to": [
+        "SB"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 5,
+      "maxCm": [
+        48,
+        34,
+        23
+      ],
+      "maxLinearCm": 105,
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "Domestic Economy 5kg 105cm=48(w)+34(h)+23cm(d); Two briefcases or small bags",
+      "personalPieces": 1
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒用品",
+      "text": "帶嬰兒同行的成人可多帶 7 公斤手提行李，裝奶粉、食物、濕紙巾等必需品；折疊嬰兒床、嬰兒車、汽車安全座椅或提籃可免費託運，不占託運額度。",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "Adults travelling with infants are entitled to take an additional 7kg cabin baggage free of charge for essential baby products"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度",
+      "text": "兒童的行李額度與成人相同。兒童託運汽車安全座椅或增高座墊時，要計入自己的行李額度，不會另外免費運送。",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "Children are entitled to the same baggage allowances as adults. If a child checks in a car seat/booster seat, it will be included in their baggage allowance"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提額度外的隨身物品",
+      "text": "手提額度可以是 2 件公事包或小型袋，或 1 件小型袋加 1 件西裝袋（60×114×11 公分）。薄型保護套內的筆記型電腦、隨身手提包、外套、雨傘、小型相機與適量讀物可另外帶上機，不計入手提重量。",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "Following items may be carried in cabin in addition to the 7kg allowance: Laptops in a thin case. A handbag, pocket book or purse"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "任何一件託運行李都不可超過 32 公斤，超過者須改以空運貨物運送。",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "No single item of checked baggage can exceed 32kg"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊合計超過 158 公分、未超過 277 公分的行李（如衝浪板、吉他、大型行李箱）要付超大件費，超出重量額度的部分另計；超過 277 公分只能以貨運運送。超大件不保證能上機。",
+      "fee": "依出發地：荷尼阿拉 SBD 350、布里斯本 AUD 75、楠迪 FJD 100、奧克蘭與基督城 NZD 75、維拉港與桑托 VUV 5,800、莫士比港 PGK 200",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "Items exceeding 158cm (length + width + height) up to 277cm ... are classified as oversized and subject to a Bulky Item fee."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線超重費",
+      "text": "超出免費額度的託運行李按公斤計費。網路預付比機場便宜，費率依航線與出發地而定。預付後原則上不退款、不可轉讓。",
+      "scope": "international",
+      "fee": "布里斯本出發：機場每公斤 AUD 22、預付 AUD 18；荷尼阿拉出發：機場每公斤 SBD 100、預付 SBD 80",
+      "source": "https://www.flysolomons.com/experience/baggage-information/excess-baggage-rates",
+      "quote": "International - Excess Baggage Rates (effective 01 May 2026): Brisbane to Honiara AUD22.00; Honiara to Brisbane SBD100.00"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "SB"
+      ],
+      "to": [
+        "SB"
+      ],
+      "title": "國內線超重費",
+      "text": "索羅門群島國內線的超重行李依航線按公斤計費，例如荷尼阿拉到蒙達每公斤 SBD 34、到吉佐每公斤 SBD 37。",
+      "scope": "domestic",
+      "fee": "依航線每公斤 SBD 22–51",
+      "source": "https://www.flysolomons.com/experience/baggage-information/excess-baggage-rates",
+      "quote": "Domestic - Excess Baggage Rates: Honiara to Munda SBD34.00; Honiara to Gizo SBD37.00; Munda to Gizo SBD22.00; Honiara to Lomlom SBD51.00"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材加額",
+      "text": "攜帶衝浪板、潛水裝備、高爾夫球具、自行車等運動器材，在索羅門航空自營航班可多託運 7 公斤；三邊合計超過 158 公分仍要付超大件費。自行車要裝箱、輪胎放氣並拆下踏板；潛水氣瓶必須清空並打開閥門。",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "Customers carrying sporting equipment are entitled to an additional 7kg of checked baggage allowance on Solomon Airlines operated flights."
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "SB"
+      ],
+      "to": [
+        "SB"
+      ],
+      "title": "國內線衝浪板長度",
+      "text": "國內線飛機的衝浪板袋最長 213 公分（7 英尺）；更長的衝浪板須加購一整排座位（雙水獺機為 2 個座位）才能保證空間。國際線上限為 277 公分、32 公斤。",
+      "scope": "domestic",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "If travelling on domestic aircraft, maximum surfboard bag dimensions must not exceed 213.36cm (7 foot)."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "不超過 85×34×23 公分的樂器可帶進客艙，取代 1 件手提行李，並計入 7 公斤手提額度。更大的樂器計入託運額度，超過 32 公斤須以貨運運送；大提琴或吉他要帶進客艙必須加購座位。",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "Small musical instruments may be carried onboard as cabin baggage provided that each instrument does not exceed dimensions of 85cm x 34cm x 23cm"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子菸",
+      "text": "電子菸與相關裝置只能放手提行李，不可託運，機上全程禁止使用。",
+      "source": "https://www.flysolomons.com/experience/conditions-of-carriage",
+      "quote": "E-cigarettes and related devices must be carried as carry-on baggage in the cabin, they are not allowed to be carried as checked baggage."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "海鮮、肉類與冷凍品",
+      "text": "海鮮、肉類與冷凍品可託運，但要密封後裝進有蓋的硬式保冷箱或保麗龍箱，每箱含內容物不超過 20 公斤；不接受軟式保冷袋、紙箱與活海鮮。",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "The total weight of each container, including contents, must not exceed 20kg each."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Belama 會員加額",
+      "text": "Belama Plus 與 Max 會員搭國際線可多託運 10 公斤：經濟艙合計 40 公斤、商務艙合計 50 公斤。國內線不加額。企業會員 Belama Business 也有 10 公斤加額。",
+      "scope": "international",
+      "source": "https://www.flysolomons.com/belama",
+      "quote": "10kg extra international checked baggage allowance"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國內接國際與分開開票",
+      "text": "國內線與國際線都由索羅門航空營運並開在同一張機票時，全程適用國際線行李額度。分開開票時行李不直掛，須在第一張機票的終點領取後重新報到。",
+      "source": "https://www.flysolomons.com/experience/baggage-information",
+      "quote": "International baggage allowances apply if you have a connection between a domestic and an international flight both operated by Solomon Airlines and booked in a single ticket."
+    }
+  ],
+  "gaps": [
+    "行李頁把 Belama Plus 會員與 Flexible Economy 併成同一欄，沒有逐一列出票種；Flexi 等於 Flexible Economy 是依票種表名稱對應，Saver 與 Smart 因此歸入一般 30 公斤。",
+    "官網沒有行動電源的件數、容量或使用規定，危險物品頁只說須符合條件。",
+    "衝浪板段落寫 277 公分是長度上限，超大行李段落則寫 277 公分是三邊合計上限，兩處說法不一致。",
+    "手提額度外的隨身物品清單只寫「在 7 公斤額度之外」，沒有分別說明商務艙（10 公斤）與國內線（5 公斤）；因列在全體旅客的共通規定下，三種額度都標示可另帶 1 件個人物品。",
+    "官網以三邊合計 158 公分作為超大件門檻，沒有區分國際線與國內線，兩者都採用；超大件費率表只列國際線航點。"
+  ]
+}

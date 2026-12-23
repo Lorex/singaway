@@ -1,0 +1,224 @@
+{
+  "iata": "JS",
+  "name": "高麗航空",
+  "nameEn": "Air Koryo",
+  "country": "KP",
+  "website": "http://www.airkoryo.com.kp",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "http://www.airkoryo.com.kp/service/baggage",
+    "http://www.airkoryo.com.kp/service/baggage/special",
+    "http://www.airkoryo.com.kp/service/baggage/liability",
+    "http://www.airkoryo.com.kp/service/assistance/pets",
+    "http://www.airkoryo.com.kp/service/assistance/medical",
+    "https://koryogroup.com/blog/air-koryo-north-korea-travel-guide"
+  ],
+  "notes": "額度採計重制，手提行李的重量也算在免費額度內。官網沒有依票種或航線區分。官網頁尾標示 2016 年，內容可能多年未更新，出發前請向售票單位確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 30,
+      "notes": "手提行李的重量也計入這個額度。",
+      "source": "http://www.airkoryo.com.kp/service/baggage",
+      "quote": "Business Class 30kg(66lbs)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 20,
+      "notes": "手提行李的重量也計入這個額度。",
+      "source": "http://www.airkoryo.com.kp/service/baggage",
+      "quote": "Economy Class 20kg(44lbs)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 5,
+      "maxLinearCm": 115,
+      "notes": "重量計入免費託運額度。",
+      "source": "http://www.airkoryo.com.kp/service/baggage",
+      "quote": "the total sum of its three dimensions does not exceed 115 cm(45 inches) and the total weight does not exceed 5 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 5,
+      "maxLinearCm": 115,
+      "notes": "重量計入免費託運額度。",
+      "source": "http://www.airkoryo.com.kp/service/baggage",
+      "quote": "the total sum of its three dimensions does not exceed 115 cm(45 inches) and the total weight does not exceed 5 kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "超過免費額度的重量要付超額行李費，官網沒有公布每公斤費率。",
+      "source": "http://www.airkoryo.com.kp/service/baggage",
+      "quote": "In excess of such allowances the excess baggage charges shall be paid."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滑雪與滑水裝備",
+      "text": "一套滑雪或滑水裝備按 3 公斤超額行李計費，限一套。第二套起按一般超額行李費計算。",
+      "fee": "3 公斤超額行李費",
+      "source": "http://www.airkoryo.com.kp/service/baggage/special",
+      "quote": "The charge for one set of skiing equipment shall be equal to the applicable rate for 3 kg of excess baggage."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球具",
+      "text": "一個球袋含一雙球鞋，按 6 公斤超額行李計費。球具超過 15 公斤的部分按一般超額行李費計算。",
+      "kg": 15,
+      "fee": "6 公斤超額行李費",
+      "source": "http://www.airkoryo.com.kp/service/baggage/special",
+      "quote": "the charge shall be equal to the applicable charge for 6 kg of excess baggage"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器與貴重易碎品占位",
+      "text": "樂器、貴重或易碎物品可以加購座位帶進客艙，須事先申請並付一個成人票價。每個座位最重 75 公斤，託運額度不會因此增加。",
+      "kg": 75,
+      "fee": "一個成人票價",
+      "source": "http://www.airkoryo.com.kp/service/baggage/special",
+      "quote": "The maximum weight of any baggage under this arrangement shall not exceed 75 kg per seat."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "狗、貓、猴子或家養鳥須事先向航空公司申請。狗、貓或鳥連籠不超過 5 公斤，且籠子放得進前方座位下，才可帶進客艙，超過就要進貨艙。連籠全重按超額行李計費，不能用剩餘的免費額度抵扣。",
+      "kg": 5,
+      "fee": "連籠全重按超額行李費計算",
+      "source": "http://www.airkoryo.com.kp/service/assistance/pets",
+      "quote": "the total weight of the animal and the container does not exceed 5 kg. Excess baggage rates will be charged"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅、擔架與氧氣瓶",
+      "text": "需要輪椅、擔架或氧氣瓶的旅客，須在訂位時提出。擔架旅客要有照護者同行，並付 4 倍成人票價。使用氧氣瓶要附醫療機構證明並有照護者同行，自備氧氣瓶還要書面申請。",
+      "source": "http://www.airkoryo.com.kp/service/assistance/medical",
+      "quote": "In case of using of passenger-owned oxygen cylinder, passengers have to submit the certificate of medical organs and written application letter at the time of booking.",
+      "fee": "擔架旅客付 4 倍成人票價，照護者另購票"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "禁止攜帶的物品",
+      "text": "裝有警報器的公事包、壓縮氣體、腐蝕性物質（含濕式電池）、爆裂物與煙火、氧化物、毒性、放射性及刺激性物質，手提和託運都不行。",
+      "source": "http://www.airkoryo.com.kp/service/baggage",
+      "quote": "Briefcases and attache cases with installed alarm devices; Compressed gases such as camping gas; Corrosives such as acids, alkalis and wet cell batteries"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李賠償上限",
+      "text": "託運行李遺失、延誤或損壞，賠償上限為每公斤 20 美元，除非事先申報較高價值並另外付費。手提行李、易碎品與易腐品不賠。行李有損壞或遺失，抵達機場時就要立即申報。",
+      "source": "http://www.airkoryo.com.kp/service/baggage/liability",
+      "quote": "The liability of Air Koryo is limited to US$20 per kg of checked baggage."
+    }
+  ],
+  "gaps": [
+    "第三方資料（Koryo Group，2020 年）寫經濟艙 23 公斤，商務艙飛往平壤 40 公斤、離開平壤 30 公斤且手提 2 件，與官網不符，未採用。",
+    "官網頁尾標示 2016 年，無法確認額度是否仍是現行版本。",
+    "查不到超額行李每公斤費率、單件重量與尺寸上限、嬰兒託運額度、嬰兒車及行動電源規定。",
+    "官網沒有說明國內線是否適用同一額度，本檔只套用到國際線。"
+  ]
+}

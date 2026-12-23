@@ -1,0 +1,368 @@
+{
+ "iata": "WN",
+ "name": "西南航空",
+ "nameEn": "Southwest Airlines",
+ "country": "US",
+ "website": "https://www.southwest.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.southwest.com/html/customer-service/travel-fees.html",
+  "https://www.southwest.com/airfare-types-benefits/",
+  "https://support.southwest.com/helpcenter/article/checked-baggage-policy",
+  "https://support.southwest.com/helpcenter/article/carryon-baggage-policy",
+  "https://support.southwest.com/helpcenter/article/baggage-embargo-for-checked-bags",
+  "https://support.southwest.com/helpcenter/article/flying-with-infants",
+  "https://support.southwest.com/helpcenter/article/hazardous-materials",
+  "https://support.southwest.com/helpcenter/article/pet-policy",
+  "https://support.southwest.com/helpcenter/article/flying-with-a-bike-policy",
+  "https://support.southwest.com/helpcenter/article/flying-with-a-surfboard",
+  "https://www.southwest.com/military-travel/",
+  "https://www.southwest.com/swa-resources/pdfs/corporate-commitments/contract-of-carriage.pdf",
+  "https://support.southwest.com/helpcenter/article/can-i-bring-a-robot-onboard"
+ ],
+ "notes": "全機只有經濟艙，票種為 Basic、Choice、Choice Preferred、Choice Extra；加大腿部空間座位屬經濟艙座位，不是獨立艙等。只有 Choice Extra 含 2 件免費託運，其他票種第 1 件起收費（會員、聯名卡持卡人與現役軍人例外）。費用採 2026 年 4 月 9 日起開票的版本。夏威夷島際線的加購費另計。搭配合作航空的行程可能適用對方規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Choice",
+    "Choice Preferred",
+    "Choice Extra"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Basic Fare",
+    "Choice",
+    "Choice Fare",
+    "Choice Preferred",
+    "Choice Preferred Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "Bag fees apply to Basic, Choice, and Choice Preferred fares."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Choice Extra",
+    "Choice Extra Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "Choice Extra fares and Rapid Rewards A-List Preferred Members receive two free checked bags."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    61,
+    41,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://support.southwest.com/helpcenter/article/carryon-baggage-policy",
+   "quote": "You may bring one carryon bag and one personal item onboard. ... Size limit: 24” (length) × 16” (width) × 10” (height)."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "Basic、Choice、Choice Preferred 票種託運第 1 件 45 美元、第 2 件 55 美元，第 3 件起每件 150 美元（單程計）。每件上限 23 公斤（50 磅）、三邊合計 62 英吋，每人每航班最多 20 件。",
+   "fee": "USD 45／55／第 3 件起 USD 150",
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "For U.S. Mainland travel ... Basic Fare Free $45 $55 ... 3rd+ Checked Bag $150"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "HNL",
+    "OGG",
+    "KOA",
+    "LIH",
+    "ITO"
+   ],
+   "to": [
+    "HNL",
+    "OGG",
+    "KOA",
+    "LIH",
+    "ITO"
+   ],
+   "title": "夏威夷島際線加購費",
+   "text": "非夏威夷居民搭乘島際線，託運第 1 件 30 美元、第 2 件 40 美元、第 3 件 50 美元。Rapid Rewards 會員且通訊地址在夏威夷的居民，前 2 件免費。",
+   "scope": "domestic",
+   "fee": "USD 30／40／50",
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "Non-Hawaii residents traveling interisland ... $30 $40 $50"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "51–70 磅加收 100 美元，71–100 磅加收 200 美元，另計一般託運費；超過 100 磅（約 45 公斤）不收。夏威夷島際線為 35 與 70 美元。",
+   "fee": "USD 100（51–70 磅）／USD 200（71–100 磅）",
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "Overweight items from 51-70 pounds will cost $100. Overweight items 71-100 pounds will cost $200."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大費",
+   "text": "三邊合計超過 62 英吋、不超過 80 英吋（約 203 公分）加收 200 美元，另計一般託運費；同時超重只收一筆 200 美元。夏威夷島際線超大費 35 美元，超大又超重共 100 美元。",
+   "fee": "USD 200",
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "Oversized items in excess of 62 inches but not more than 80 inches will be accepted for a charge of $200 per item plus the standard baggage fee."
+  },
+  {
+   "category": "route",
+   "from": [
+    "NAS",
+    "BZE",
+    "MBJ",
+    "SJO"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "部分國際線旺季限制託運",
+   "text": "每年 11/15–1/15 往返拿索、貝里斯、蒙特哥灣、聖荷西（哥斯大黎加）最多託運 2 件，不收超過 62 英吋的行李與紙箱、保冷箱。蒙特哥灣 8/15–9/15 也適用。50–100 磅的行李仍收，但要付超重費。",
+   "source": "https://support.southwest.com/helpcenter/article/baggage-embargo-for-checked-bags",
+   "quote": "have a temporary baggage embargo each year between November 15 and January 15. Jamaica (MBJ) also has an embargo each year between August 15 and September 15."
+  },
+  {
+   "category": "route",
+   "from": [
+    "CU"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "古巴線全年託運限制",
+   "text": "往返哈瓦那全年最多託運 2 件，不收超過 62 英吋、超過 50 磅的行李或紙箱；原廠包裝的電視與冷氣機例外，但包裝同樣不得超過 62 英吋。由坦帕（TPA）出發或轉機者，託運行李不得包覆塑膠膜。",
+   "source": "https://support.southwest.com/helpcenter/article/baggage-embargo-for-checked-bags",
+   "quote": "Cuba (HAV) has a year-round baggage embargo. Customers may not check more than two bags"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒推車與汽車座椅",
+   "text": "每名同行孩童可免費託運 1 台嬰兒車與 1 張汽車座椅。不占位嬰兒沒有託運或手提額度；折疊嬰兒床視為一般行李。",
+   "source": "https://support.southwest.com/helpcenter/article/flying-with-infants",
+   "quote": "may check one (1) stroller and one (1) car seat/child restraint system per child free of charge ... A Lap Child may not check or carry on any baggage."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "官網列出的運動器材每件以一般行李計費並免超大費，超過 50 磅仍收超重費。腳踏車上限 100 磅、三邊合計 115 英吋，須拆踏板與把手並包裝；衝浪板須拆尾舵，上限 100 磅。",
+   "source": "https://support.southwest.com/helpcenter/article/flying-with-a-bike-policy",
+   "quote": "Bicycles over 100 pounds in weight and/or 115 inches in total dimensions cannot be checked as baggage. Standard checked bag fees and overweight bag fees apply to bicycles. Oversize fees are waived."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器託運",
+   "text": "樂器以一般託運行李計費，三邊合計 150 英吋（約 381 公分）以內免超大費，最重 165 磅（約 75 公斤）。51–70 磅收 100 美元，71–165 磅收 200 美元。",
+   "fee": "超重 USD 100／200",
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "Musical Instruments ... Oversized (Up to 150\") Waived Overweight (51-70 lbs.) $100 + Standard Fee Overweight (71-165 lbs.) $200 + Standard Fee"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源、外接充電器、備用鋰電池與電子菸不可託運，只能隨身攜帶；手提行李在登機口改託運時要先取出。",
+   "source": "https://support.southwest.com/helpcenter/article/hazardous-materials",
+   "quote": "E-cigarettes, vaporizers, power banks, external chargers, and spare lithium batteries are prohibited in checked baggage."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "合作航空聯程",
+   "text": "以合作航空名義訂位的航班，不適用西南航空的免費託運優惠；含合作航空航段的行程，隨身與個人物品規定也可能不同，請以該航空公司規定為準。",
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "Checked bag benefits do not apply on flights booked with a partner carrier."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "身心障礙旅客的輪椅等輔具若無法帶進客艙，可免費託運，也不收超大或超重費；單件上限 500 磅（約 226 公斤），高度不超過 34 英吋、寬與深各不超過 45 英吋。",
+   "source": "https://www.southwest.com/swa-resources/pdfs/corporate-commitments/contract-of-carriage.pdf",
+   "quote": "the assistive device will be checked and carried free of charge. No oversize or excess weight charges will be assessed for the assistive device."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機器人禁運",
+   "text": "外型或動作模仿人類、動物的機器人，不論大小與用途，都不能帶上機或託運。其他機器人與玩具須放得進手提行李，並符合電池規定。",
+   "source": "https://support.southwest.com/helpcenter/article/can-i-bring-a-robot-onboard",
+   "quote": "Southwest Airlines does not allow human-like or animal-like robots to be transported in the cabin or as checked baggage, regardless of size or purpose."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員與聯名卡免費託運",
+   "text": "A-List Preferred 會員 2 件免費；A-List 會員 1 件免費、第 2 件 35 美元；聯名信用卡主卡人 1 件免費。同訂位最多 8 名同行者也適用。不適用合作航空航班。",
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "Choice Extra fares and Rapid Rewards A-List Preferred Members receive two free checked bags. A-List Members and Rapid Rewards Credit Cardmembers only receive their first checked bag for free."
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "2027 年起會員等級改制",
+   "text": "2027 年 1 月 1 日起會員改為白金、金、銀三級，搭乘美國本土航線：白金與金卡前 2 件免費（頁尾註明白金卡共 3 件），銀卡第 1 件免費、第 2 件 55 美元；同訂位最多 8 名同行者也適用。",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "Platinum Members receive three free checked bags. Choice Extra fares and Rapid Rewards® Gold Members receive two free checked bags. Silver Members ... only receive their first checked bag for free."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國現役軍人免費託運",
+   "text": "出示有效現役軍人證件可免託運、超件、超重與超大費，但每件不得超過 100 磅、三邊合計 80 英吋，每航班最多 20 件。",
+   "source": "https://www.southwest.com/military-travel/",
+   "quote": "No fee is charged for additional pieces of baggage. Active-duty military Customers must have their current, valid Uniformed Services I.D. to receive the exemption."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "套裝行程含 2 件託運",
+   "text": "透過 Getaways by Southwest 購買的套裝行程，每人前 2 件標準託運行李免費。",
+   "pieces": 2,
+   "source": "https://www.southwest.com/html/customer-service/travel-fees.html",
+   "quote": "Getaways by Southwest Vacation Bookings ... First checked bag free for each person on the booking; Second checked bag free for each person on the booking"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "US"
+   ],
+   "title": "寵物",
+   "text": "美國國內線可付費帶小型貓狗進客艙，寵物籠會占用 1 件手提或個人物品額度，且須放在前方座位下。不提供寵物託運。",
+   "scope": "domestic",
+   "fee": "USD 125（單程）；夏威夷島際 USD 35",
+   "source": "https://support.southwest.com/helpcenter/article/pet-policy",
+   "quote": "We welcome small, vaccinated domestic cats and dogs in an appropriate pet carrier in the cabin on domestic flights. ... No pets are transported in the cargo compartment."
+  }
+ ],
+ "gaps": [
+  "費用頁把規則分成「U.S. Mainland travel」與「夏威夷島際線」兩組，沒有另列國際線。票種頁對免費件數沒有航線限制，故把票種額度套用到全航網。",
+  "夏威夷島際線的表格沒有列出 Choice Extra；依同頁註 2，Choice Extra 仍含 2 件免費託運，但島際線未逐字確認。",
+  "隨身行李與個人物品沒有公布重量上限；個人物品只寫須放在前方座位下，沒有公布尺寸。",
+  "行動電源的數量、瓦時數與機上使用限制，在官網說明中心未找到。",
+  "樂器帶上機的規定未找到說明頁，只收錄託運。",
+  "舊資料只收錄美國國內線的 Choice Extra 2 件，缺重量上限；已補上每件 23 公斤與 62 英吋、其他票種及全航網範圍。舊資料參考的第 1、2 件費用 45／55 美元與官網相符。",
+  "2027 年白金會員：費用表美國本土線只列前 2 件免費，頁尾註 15 寫共 3 件免費，兩者並列說明。"
+ ]
+}

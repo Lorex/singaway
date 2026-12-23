@@ -1,0 +1,104 @@
+{
+  "iata": "K7",
+  "name": "明格拉航空（原 Air KBZ）",
+  "nameEn": "Mingalar Aviation Services (formerly Air KBZ)",
+  "country": "MM",
+  "website": "https://www.mingalaraviation.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://yangonairport.aero/domestic-flight-schedules/",
+    "https://yangonairport.aero/airline-directory/",
+    "https://www.maiair.com/",
+    "https://en.wikipedia.org/wiki/Mingalar_Aviation_Services",
+    "https://www.alternativeairlines.com/air-kbz",
+    "https://www.traveloka.com/en-my/flight/airline/air-kbz.k7",
+    "https://www.kayak.com/Air-KBZ.K7.airline.html"
+  ],
+  "notes": "原 Air KBZ，2024 年起改名 Mingalar，代碼仍為 K7，以 ATR 72 飛緬甸國內線，仰光機場官網仍列為國內線航空。airkbz.com 與 mingalaraviation.com 都轉址到姊妹公司緬甸國際航空（8M），官方沒有單獨公布 K7 的行李規則，8M 的行李頁有機器人驗證，無法讀取。託運與手提額度都取自訂票平台，屬第三方資料，可能較舊，搭乘前請向航空公司確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MM"
+      ],
+      "to": [
+        "MM"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://www.traveloka.com/en-my/flight/airline/air-kbz.k7",
+      "quote": "Free allowance: 20 kg per passenger on domestic routes",
+      "notes": "第三方資料，Traveloka 與 Alternative Airlines 都寫 20 公斤。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MM"
+      ],
+      "to": [
+        "MM"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "第三方資料。",
+      "source": "https://www.traveloka.com/en-my/flight/airline/air-kbz.k7",
+      "quote": "Weight limit: 5 kg per passenger; Total linear dimensions not exceeding 45 inches (approximately 115 cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "託運超過免費額度時，在機場櫃檯按公斤付費，單件不得超過 32 公斤。這是訂票平台的第三方資料，費率未公布，請先向航空公司確認。",
+      "kg": 32,
+      "source": "https://www.traveloka.com/en-my/flight/airline/air-kbz.k7",
+      "quote": "Maximum weight per piece: 32 kg"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源只能手提",
+      "text": "鋰電池與行動電源只能放在手提行李，不可託運。這是訂票平台的第三方資料。",
+      "source": "https://www.traveloka.com/en-my/flight/airline/air-kbz.k7",
+      "quote": "Lithium batteries and power banks must be carried in cabin baggage only"
+    }
+  ],
+  "gaps": [
+    "maiair.com 的行李、票價條件與公告（Passenger Advisory: Checked Baggage Policy）頁面需通過機器人驗證，未能讀取；是否適用於 K7 航班也未確認。",
+    "託運 20 公斤與手提 5 公斤都只有第三方來源，未區分票種，也沒有官方佐證。",
+    "手提尺寸第三方說法不一：Traveloka 寫三邊合計 115 公分，Alternative Airlines 寫 55×35×25 公分（合計 115），KAYAK 寫 21×14×7 英寸；只收錄合計 115 公分。",
+    "Seatmaps 列出 K7 商務艙與 20–30 公斤的概略範圍，內容籠統且沒有依據，未採用。",
+    "嬰兒、超大、超重費率、運動器材、樂器規定都查不到。"
+  ]
+}

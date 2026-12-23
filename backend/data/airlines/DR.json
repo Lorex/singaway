@@ -1,0 +1,610 @@
+{
+ "iata": "DR",
+ "name": "瑞麗航空",
+ "nameEn": "Ruili Airlines",
+ "country": "CN",
+ "website": "https://www.rlair.net",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.rlair.net/",
+  "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+  "https://bbs.rlair.net/Single/5e6bf938-f9d1-4378-9488-b5060070f319",
+  "https://bbs.rlair.net/Single/512590db-3a92-44b5-b7e4-b11c006f7c39",
+  "https://bbs.rlair.net/Single/074ff362-1051-402c-9a8f-b0e70020933c",
+  "https://bbs.rlair.net/Single/385b6b22-89e4-4762-9d85-b5060064a144"
+ ],
+ "notes": "公司現名蘇南瑞麗航空，代碼仍為 DR。採 2026 年 11 月 19 日起生效的行李運輸規定，適用瑞麗航空實際承運航班。國內線依訂位艙等分 10 至 20 公斤；國際線往返日本、韓國、美國、加拿大採計件，其餘採計重。折扣票或特價產品另有規定時，以購票頁面的產品規則為準。國際聯程票的國內段適用國際額度。超級經濟艙（M 艙）只在國內自營航班販售。尺寸不含輪子與把手。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/N/R/E/P/L/B/D/Q/G/O",
+    "RBD S/V/T/Z",
+    "RBD W/U/I/X"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "RBD J/C",
+    "RBD A"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/N/R/E/P/L/B/D/Q/G/O"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "Y Basic economy class 20KG; H/K/N/R 20KG; E/P/L/B/D/Q/G/O 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD S/V/T/Z"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 15,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "S 15KG; V 15KG; T 15KG; Z 15KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD W/U/I/X"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "W 10KG; U 10KG; I 10KG; X Other classes of service 10KG"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "M Premium economy class 20KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "RBD J/C"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "J Business class 30KG; C Business class discounted class 30KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "RBD A"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 25,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "A (Business class discounted class) 25KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "JP",
+    "KR",
+    "US",
+    "CA"
+   ],
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "Adult: Economy class 20 kg (44 lbs)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "JP",
+    "KR",
+    "US",
+    "CA"
+   ],
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "Adult: Business class 30 kg (66 lbs)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "Two pieces; The weight of each piece of baggage shall not exceed 20 kg (44 lbs). The sum of the length, width and height shall not exceed 158 cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "Two pieces; The weight of each piece of baggage shall not exceed 32 kg (70 lbs). The sum of the length, width and height shall not exceed 158 cm"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "each economy class passenger to bring one piece of unchecked baggage weighing no more than 7 kg ... dimensions shall not exceed 20×40×55 cm"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://bbs.rlair.net/Single/074ff362-1051-402c-9a8f-b0e70020933c",
+   "quote": "其余地面服务与机上服务均按普通经济舱标准执行。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 20,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "each business class passenger to bring two pieces of unchecked baggage with a total weight of no more than 20 kg ... each piece shall not exceed 20×40×55 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "each economy class passenger to bring one piece of unchecked baggage weighing no more than 7 kg (15 lbs)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 20,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "each business class passenger to bring two pieces of unchecked baggage with a total weight of no more than 20 kg (44 lbs)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線嬰兒額度",
+   "text": "持嬰兒票的旅客在國內線有 5 公斤免費行李額，嬰兒車的重量也計算在內。",
+   "kg": 5,
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "For passengers holding infant tickets, the free baggage allowance is 5 kg, including the weight of the stroller."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線嬰兒額度與嬰兒車",
+   "text": "不占位嬰兒在國際及地區航線可託運 10 公斤，計件航線為 1 件且三邊合計不超過 115 公分；另可免費託運 1 輛可完全折疊的嬰兒車或 1 個搖籃。",
+   "kg": 10,
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "Passengers holding infant tickets can check in one fully foldable stroller or baby bassinet for free beyond the free checked baggage allowance"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運單件重量與尺寸上限",
+   "text": "每件託運行李不得超過 50 公斤，尺寸不得超過 40×60×100 公分，超過須事先取得瑞麗航空同意。",
+   "source": "https://bbs.rlair.net/Single/5e6bf938-f9d1-4378-9488-b5060070f319",
+   "quote": "托运行李（含免费行李额）每件重量不能超过50千克，体积不能超过40×60×100厘米。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線逾重費",
+   "text": "國內線超過免費額度的部分按公斤計費，依航程遠近分三級。",
+   "fee": "未滿 800 公里 CNY 22／公斤；800 至未滿 1,800 公里 CNY 28／公斤；1,800 公里以上 CNY 34／公斤",
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "0-800 km (exclusive) RMB 22/kg; 800-1,800 km (exclusive) RMB 28/kg; 1,800 km and above RMB 34/kg"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "JP",
+    "KR",
+    "US",
+    "CA"
+   ],
+   "title": "國際計重航線逾重費",
+   "text": "日本、韓國、美國、加拿大以外的國際及地區航線按公斤計費，中國出發收人民幣，其他地區出發收美元或等值當地貨幣。",
+   "fee": "未滿 800 公里 CNY 90 或 USD 13／公斤；800 至未滿 1,800 公里 CNY 115 或 USD 17／公斤；1,800 公里以上 CNY 140 或 USD 20／公斤",
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "RMB 90/kg USD 13/kg; RMB 115/kg USD 17/kg; RMB 140/kg USD 20/kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "title": "國際計件航線超限費",
+   "text": "往返日本、韓國、美國、加拿大的行李只要超件、超重或超大其中一項，就按件數遞增收費，第 7 件起須改走貨運。",
+   "fee": "第 1 件 CNY 700／USD 110；第 2 件 1,000／155；第 3 件 1,500／230；第 4 件 2,200／340；第 5 件 3,100／480；第 6 件 4,500／690",
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "The first piece of over-limit baggage 700 110; second 1000 155; third 1500 230; fourth 2200 340; fifth 3100 480; sixth 4500 690"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "title": "計件航線兩件合計尺寸",
+   "text": "往返日本、韓國、美國、加拿大時，每件三邊合計不得超過 158 公分，2 件相加也不得超過 273 公分。",
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "the sum of the three sides of two pieces of baggage shall not exceed 273 cm (107 inches)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預付費行李",
+   "text": "可在截止報到前線上加購託運額度，每 5 公斤一級，每人最多 40 公斤，只適用 DR 開頭且由瑞麗航空實際承運的航班。",
+   "source": "https://bbs.rlair.net/Single/512590db-3a92-44b5-b7e4-b11c006f7c39",
+   "quote": "每位旅客可多次购买，最多可购买40KG预付费行李额；5KG为一个销售等级"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多隨身攜帶 2 個行動電源，不得託運，也不可放進行李架。100Wh 以下免申請，超過 100Wh 至 160Wh 須經同意。無 3C 標識、標識不清或已召回者禁止攜帶，機上全程不得使用或充電。",
+   "source": "https://bbs.rlair.net/Single/5e6bf938-f9d1-4378-9488-b5060070f319",
+   "quote": "每人仅限随身携带2个充电宝；充电宝携带上机后妥善保管，切勿放入行李架内；充电宝不得办理托运"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器託運須事先申請並以硬箱等妥善包裝。符合手提標準者可帶上機，也可申請占座並付費，占座物品不得超過 75 公斤、40×60×100 公分。鋼琴、豎琴、定音鼓等超規樂器不收。",
+   "source": "https://bbs.rlair.net/Single/5e6bf938-f9d1-4378-9488-b5060070f319",
+   "quote": "乐器可以作为托运行李运输。旅客应事先向苏南瑞丽航空提出申请，经公司同意后方可运输。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具",
+   "text": "行動不便旅客必須攜帶的折疊輪椅、拐杖、義肢等可免費運送。電動輪椅須事先申請，只收可拆卸式鋰電池款，每塊拆下的電池不得超過 300Wh 且須隨身攜帶；另可帶 1 塊 300Wh 以下或 2 塊各 160Wh 以下的備用電池。",
+   "source": "https://bbs.rlair.net/Single/f0b47926-f7b6-4958-873f-b5060087a2a0",
+   "quote": "Ruili Airlines will provide free transportation for the assistive devices (folding wheelchairs, canes, prosthetic limbs, etc.)"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "小動物不能當作行李託運。符合條件時可購買寵物進客艙產品；導盲犬、助聽犬經事先同意可免費帶入客艙，不占行李額。",
+   "source": "https://bbs.rlair.net/Single/5e6bf938-f9d1-4378-9488-b5060070f319",
+   "quote": "苏南瑞丽航空不接受小动物作为行李运输。如符合特定条件，旅客可购买宠物进客舱产品"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不收的特殊行李",
+   "text": "有明顯異味的生鮮（如榴槤）、自熱食品，以及平衡車、獨輪車、電動滑板等電動平衡車，都不能當作行李運送。",
+   "source": "https://bbs.rlair.net/Single/5e6bf938-f9d1-4378-9488-b5060070f319",
+   "quote": "电动平衡车（以锂电池为动力，可载人的单轮或多轮移动辅助工具"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "釣具與特殊形狀行李",
+   "text": "釣具只能託運並須妥善包裝。特殊託運行李的單件重量與尺寸限制和一般託運行李相同，費用依航線、類別與重量收取，須向瑞麗航空查詢。",
+   "source": "https://bbs.rlair.net/Single/5e6bf938-f9d1-4378-9488-b5060070f319",
+   "quote": "渔具只能作为托运行李运输，旅客应对托运的渔具妥善包装。"
+  }
+ ],
+ "gaps": [
+  "超級經濟艙（M 艙）的產品規則載明只適用國內自營航班，國際線沒有這個艙等的額度。",
+  "超級經濟艙的手提額度依產品頁「比照普通經濟艙」認定，行李規定未單獨列出。",
+  "官網未公布高爾夫、滑雪、自行車等運動器材的專屬額度或費用，只說特殊行李依航線、類別與重量收費。",
+  "會員加額未在已查閱的官網頁面找到。",
+  "預付費行李的價格需進入購買流程才看得到。"
+ ]
+}

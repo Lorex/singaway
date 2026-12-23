@@ -1,0 +1,433 @@
+{
+ "iata": "YT",
+ "name": "雪人航空",
+ "nameEn": "Yeti Airlines",
+ "country": "NP",
+ "website": "https://yetiairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+  "https://yetiairlines.com/content/extra-baggage-charges",
+  "https://yetiairlines.com/content/condition-of-carriage",
+  "https://yetiairlines.com/content/prohibited-and-restricted-items",
+  "https://yetiairlines.com/content/cargo-live-animals",
+  "https://yetiairlines.com/content/sky-club-benefits",
+  "https://yetiairlines.com/faq"
+ ],
+ "notes": "只飛尼泊爾國內線，單一經濟艙。免費託運依票種計重，美元票價與盧比票價分開規定。外籍旅客須買美元票價，額度為 20 至 30 公斤；尼泊爾與印度籍旅客適用盧比票價，額度為 20 至 25 公斤，促銷票 10 公斤。佳納克布爾航線的盧比票價 Super Flexi 降為 20 公斤。官網未提件數上限。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Flexi (USD)",
+    "Flexi Y (USD)",
+    "Flexi G (USD)",
+    "Super Flexi (NPR)",
+    "Flexi Y (NPR)",
+    "Flexi G (NPR)",
+    "Saver",
+    "Promotional Fare"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Flexi (USD)"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "notes": "美元票價，適用尼泊爾與印度籍以外的旅客。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Super Flexi (N) … 30 kg + 5 kg hand carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi Y (USD)"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "notes": "美元票價。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Flexi (Y) … 25 kg + 5 kg hand carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi G (USD)"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "notes": "美元票價。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Flexi (G) … 20 kg + 5 kg hand carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Flexi (NPR)"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "notes": "盧比票價，適用尼泊爾與印度籍旅客。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "25 kg + 5 kg hand carry (Janakpur: 20 kg + 5 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi Y (NPR)",
+    "Flexi G (NPR)",
+    "Saver"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "notes": "盧比票價。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Saver (F, S, H, E) … 20 kg + 5 kg hand carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promotional Fare",
+    "Promotional"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Promotional Fare … Baggage: 10 kg + 5 kg hand carry (15 kg total)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Flexi (USD)"
+   ],
+   "from": [
+    "JKR"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "notes": "美元票價，適用尼泊爾與印度籍以外的旅客。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Super Flexi (N) … 30 kg + 5 kg hand carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi Y (USD)"
+   ],
+   "from": [
+    "JKR"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "notes": "美元票價。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Flexi (Y) … 25 kg + 5 kg hand carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi G (USD)"
+   ],
+   "from": [
+    "JKR"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "notes": "美元票價。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Flexi (G) … 20 kg + 5 kg hand carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Flexi (NPR)"
+   ],
+   "from": [
+    "JKR"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "notes": "盧比票價，適用尼泊爾與印度籍旅客。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "25 kg + 5 kg hand carry (Janakpur: 20 kg + 5 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi Y (NPR)",
+    "Flexi G (NPR)",
+    "Saver"
+   ],
+   "from": [
+    "JKR"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "notes": "盧比票價。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Saver (F, S, H, E) … 20 kg + 5 kg hand carry"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promotional Fare",
+    "Promotional"
+   ],
+   "from": [
+    "JKR"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Promotional Fare … Baggage: 10 kg + 5 kg hand carry (15 kg total)."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 5,
+   "notes": "官網只列重量，未列件數與尺寸。運送條款要求手提行李須能放進前方座位下或客艙置物櫃。",
+   "source": "https://yetiairlines.com/faq",
+   "quote": "Each passenger is allowed 20 kg of checked baggage + 5 kg of hand carry."
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "超重費",
+   "text": "超過免費額度的託運行李按公斤收費，加德滿都往返佳納克布爾 135、波卡拉 165、拜拉哈瓦 200、比拉特納加 245、巴德拉普 275、尼泊爾根傑 300 盧比。",
+   "fee": "每公斤 NPR 135–300，依航段",
+   "source": "https://yetiairlines.com/content/extra-baggage-charges",
+   "quote": "KTM - KEP or V.V. 300; KTM - BDP or V.V. 275; KTM - BIR or V.V. 245; KTM - JKR or V.V. 135; KTM - PKR or V.V. 165; KTM - BWA or V.V. 200"
+  },
+  {
+   "category": "other",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "外籍旅客的票價與額度",
+   "text": "尼泊爾與印度籍以外的旅客須買美元票價，託運額度為 Super Flexi 30 公斤、Flexi Y 25 公斤、Flexi G 20 公斤，另加 5 公斤手提。",
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "USD Fare | Foreign nationals other than Indian/Nepali."
+  },
+  {
+   "category": "child",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "兒童託運額度",
+   "text": "2 至 11 歲兒童不論買哪種票價，託運額度都是 20 公斤，另加 5 公斤手提。",
+   "kg": 20,
+   "source": "https://yetiairlines.com/content/fare-categories-reschedule-and-cancellation-policies",
+   "quote": "Baggage: 20 kg + 5 kg hand carry across all fare classes."
+  },
+  {
+   "category": "member",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "Sky Club 會員加額",
+   "text": "Sky Club 金卡會員每班機可多帶 5 公斤，鑽石會員可多帶 10 公斤。",
+   "source": "https://yetiairlines.com/content/sky-club-benefits",
+   "quote": "Gold members receive 5 kg extra, while Diamond members enjoy 10 kg additional baggage on every flight."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "運動器材",
+   "text": "球棒、棍棒、武術器材等不可手提，可視情況放入託運行李。官網沒有運動器材的額外免費額度。",
+   "source": "https://yetiairlines.com/content/prohibited-and-restricted-items",
+   "quote": "Sporting goods such as bats, sticks, weapons of martial arts"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "精密樂器",
+   "text": "不適合放貨艙、又超過手提限制的物品（例如精密樂器），須事先告知並獲同意才能帶進客艙，可能另外收費。",
+   "source": "https://yetiairlines.com/content/condition-of-carriage",
+   "quote": "Objects not suitable for carriage in the cargo compartment (such as delicate musical instruments) … will only be accepted for carriage in the cabin compartment if you have given us notice in advance"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "航空公司可拒收的行李",
+   "text": "官網未公布單件尺寸與重量上限，但保留權利，可因行李的大小、形狀或重量不適合載運而拒收。",
+   "source": "https://yetiairlines.com/content/condition-of-carriage",
+   "quote": "We may refuse to carry as Baggage any item reasonably considered by us to be unsuitable for carriage because of its size, shape, weight, content, character"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "寵物",
+   "text": "寵物不計入免費額度，須備妥獸醫開立、7 天內有效的健康證明，並使用防漏通風的堅固籠子。依航段每公斤收 345 至 815 盧比。",
+   "fee": "每公斤 NPR 345–815，依航段",
+   "source": "https://yetiairlines.com/content/cargo-live-animals",
+   "quote": "Health certificates issued by a licensed veterinarian (valid within 7 days of travel) are mandatory."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "導盲犬",
+   "text": "陪同身心障礙旅客的導盲犬可免費載運，不占用免費行李額度，相關條件請先向航空公司洽詢。",
+   "source": "https://yetiairlines.com/content/condition-of-carriage",
+   "quote": "Guide dogs accompanying Passengers with disabilities will be carried free of charge in addition to the normal free baggage allowance"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "貴重與電子物品不可託運",
+   "text": "現金、珠寶、電腦、個人電子裝置、證件與商業文件不可放入託運行李。",
+   "source": "https://yetiairlines.com/content/condition-of-carriage",
+   "quote": "You must not include in Checked Baggage, money, jewellery, precious metals, computers, personal electronic devices, negotiable papers"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "液體與尖銳物品",
+   "text": "手提液體、噴霧與凝膠每瓶不得超過 100 毫升，須裝入 1 個 1 公升以下的可重複密封透明袋。刀剪、編織針與工具不可手提。",
+   "source": "https://yetiairlines.com/content/prohibited-and-restricted-items",
+   "quote": "All LAGs is carried in a container with a capacity of no more than 100 ml each"
+  }
+ ],
+ "gaps": [
+  "票價頁依票種列 10 至 30 公斤，常見問答只寫每人 20 公斤，兩者不一致，採較詳細的票價頁。",
+  "同名票種在美元與盧比票價的額度不同，因此名稱後加上幣別區分，並非官網原名。",
+  "佳納克布爾的 20 公斤例外只列在盧比票價的 Super Flexi，美元票價是否適用不明。",
+  "寵物費率在 2024 年的公告寫每公斤 300 盧比，與現行貨運頁不同，採貨運頁。",
+  "查不到嬰兒託運額度與嬰兒車規定。",
+  "查不到行動電源與鋰電池規定。",
+  "查不到手提行李的件數與尺寸，以及託運行李的單件重量與尺寸上限。",
+  "官網超重費率頁在 2026 年 12 月 23 日當天更新並調漲，採更新後的數字。",
+  "官網訂票選單可選盧卡拉，但額度與超重費頁面沒有提到這條航線，是否適用相同規則不明。"
+ ]
+}

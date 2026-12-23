@@ -1,0 +1,225 @@
+{
+  "iata": "6H",
+  "name": "Israir 航空",
+  "nameEn": "Israir Airlines",
+  "country": "IL",
+  "website": "https://www.israir.co.il",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.ynetnews.com/travel/article/ryx1krnaze",
+    "https://baggagepolicies.com/israir-baggage-policy/",
+    "https://www.ynetnews.com/travel/article/skoff9syel",
+    "https://www.ynetnews.com/travel/article/bks6wcksyg",
+    "https://www.ynetnews.com/travel/article/hjha6ro00zl",
+    "https://www.ynetnews.com/travel/article/h1y311hr00zx",
+    "https://aerospaceglobalnews.com/news/israir-airbus-a330-new-york-flights/",
+    "https://www.alternativeairlines.com/it/israir-airlines",
+    "https://en.wikipedia.org/wiki/Israir"
+  ],
+  "notes": "第三方資料：官網 israir.co.il 封鎖自動讀取，本檔規則取自 ynet 對航空公司公告的報導與第三方行李整理網站，未能與官網原文比對，出票前請確認。規則適用美國以外的國際線標準票價，這些航線只有經濟艙，手提與託運都要加購。紐約航線（2026 年 9 月開航，有商務、豪經、經濟三種艙等）與以色列國內線的額度查不到可靠資料，未列。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "US"
+      ],
+      "pieces": 0,
+      "source": "https://baggagepolicies.com/israir-baggage-policy/",
+      "quote": "Israir’s standard international ticket includes no free checked baggage and, in most fares, no free carry-on trolley either."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "US"
+      ],
+      "pieces": 0,
+      "personalPieces": 1,
+      "source": "https://baggagepolicies.com/israir-baggage-policy/",
+      "quote": "Israir’s standard international ticket includes no free checked baggage and, in most fares, no free carry-on trolley either. You may also bring one personal item"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提行李",
+      "text": "標準票價不含手提行李，可另外加購 1 件，上限 8 公斤、50x40x20 公分。以下為每人每航段價格，2026 年 5 月 1 日起訂位適用。第三方資料。",
+      "pieces": 1,
+      "fee": "預購 USD 30；本古里安機場 USD 40",
+      "scope": "international",
+      "except": [
+        "US"
+      ],
+      "source": "https://www.ynetnews.com/travel/article/ryx1krnaze",
+      "quote": "carry-on luggage, or trolley bags, will remain $30 each way when purchased in advance and $40 at Ben Gurion Airport",
+      "kg": 8
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "標準票價不含託運行李，第 1 件上限 23 公斤。以下為每人每航段價格，2026 年 5 月 1 日起訂位適用。第三方資料。",
+      "fee": "第 1 件：預購 USD 65、本古里安機場 USD 100；第 2 件 USD 80；第 3 至 5 件每件 USD 120",
+      "scope": "international",
+      "except": [
+        "US"
+      ],
+      "source": "https://www.ynetnews.com/travel/article/ryx1krnaze",
+      "quote": "the first checked bag, weighing up to 23 kilograms, will cost $65 each way when purchased in advance, up from $60 today."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "單件 24 至 32 公斤須在託運費之外加付超重費，單件超過 32 公斤不收。費用可能已調整，請以航空公司報價為準。第三方資料。",
+      "kg": 32,
+      "fee": "以色列機場 USD 60；國外機場 EUR 57",
+      "scope": "international",
+      "except": [
+        "US"
+      ],
+      "source": "https://baggagepolicies.com/israir-baggage-policy/",
+      "quote": "$60 at Israeli airports or €57 at airports abroad, on top of the standard checked-bag cost. The absolute maximum weight for a single bag is 32 kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提與託運行李尺寸上限",
+      "text": "加購的手提行李不得超過 50x40x20 公分、8 公斤。每件託運行李的長、寬、高總和不得超過 158 公分，超過可能拒收或改以貨運處理。第三方資料。",
+      "scope": "international",
+      "except": [
+        "US"
+      ],
+      "source": "https://baggagepolicies.com/israir-baggage-policy/",
+      "quote": "Carry-on trolley: max 50 × 40 × 20 cm, up to 8 kg; A checked bag on Israir must not exceed 158 cm in total linear dimensions"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材費用",
+      "text": "國際線運動器材按重量收費，電動衝浪板一律不收。費用可能已調整。第三方資料。",
+      "fee": "20 公斤以內：以色列機場 USD 70、國外 EUR 60；超過 20 公斤：USD 80、國外 EUR 80",
+      "scope": "international",
+      "except": [
+        "US"
+      ],
+      "source": "https://baggagepolicies.com/israir-baggage-policy/",
+      "quote": "Sports gear up to 20 kg costs $70 (€60 abroad); over 20 kg costs $80 (€80 abroad). Motorized surfboards are banned."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "放在貨艙的樂器按超額行李收費；太脆弱不能放貨艙的樂器，須另購一個座位帶進客艙。第三方資料。",
+      "source": "https://baggagepolicies.com/israir-baggage-policy/",
+      "quote": "If carried in the hold, they’re charged at excess-luggage rates. If too fragile for the hold, you must buy an extra seat"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運行李與嬰兒車",
+      "text": "第三方列出嬰兒可有 1 件 10 公斤以內的託運行李，並可免費帶 1 台嬰兒車或汽車座椅；是否限占位嬰兒說法不清楚，請先向航空公司確認。",
+      "pieces": 1,
+      "kg": 10,
+      "scope": "international",
+      "except": [
+        "US"
+      ],
+      "source": "https://baggagepolicies.com/israir-baggage-policy/",
+      "quote": "Infant checked bag (up to 10 kg); One stroller or car seat is generally free when the infant occupies a seat"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "只接受狗和貓進客艙，連同提籠不得超過 8 公斤，提籠約 40x21x40 公分，須能放進座位下方。超過 8 公斤的動物，客艙和貨艙都不收。合格的服務犬免費。第三方資料。",
+      "source": "https://baggagepolicies.com/israir-baggage-policy/",
+      "quote": "Combined weight, including carrier, must not exceed 8 kg",
+      "kg": 8
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購期限",
+      "text": "加購行李最晚約在起飛前 9 小時，可透過官網、客服中心或旅行社辦理；之後只能在機場以較高價格購買。第三方資料。",
+      "source": "https://www.ynetnews.com/travel/article/skoff9syel",
+      "quote": "bookings made through its website, customer service center, or travel agents, up to nine hours before departure"
+    }
+  ],
+  "gaps": [
+    "官網 israir.co.il 與 israirairlines.com 回傳封鎖頁，未取得任何官方原文，全部規則為第三方資料",
+    "紐約航線的商務、豪經、經濟艙額度查不到，因此未列商務艙與豪經艙",
+    "以色列國內線（埃拉特）說法矛盾：同一第三方頁面既說可託運 15 公斤，又說行李要付費；另有舊資料寫手提 5 公斤，故未填",
+    "第三方說「多數票價」不含行李，另有第三方指部分票種含 23 公斤託運，查不到票種名稱，無法確認列全，因此未填 familySets；Standard 是依第三方描述取的名稱",
+    "超重、運動器材與嬰兒規定的來源頁價格多為 2025 年版本；加購託運的第三方說法有 USD 50 與 USD 65，取 ynet 2026 年 3 月報導的較新價格",
+    "原有 30 公斤單件加購方案在 2026 年 3 月改價後是否仍販售不明",
+    "個人物品的尺寸與重量上限、行動電源與鋰電池規定查不到"
+  ]
+}

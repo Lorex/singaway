@@ -1,0 +1,390 @@
+{
+  "iata": "ZE",
+  "name": "易斯達航空",
+  "nameEn": "Eastar Jet",
+  "country": "KR",
+  "website": "https://main.eastarjet.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://main.eastarjet.com/pdf/domestic_conditions_of_carriage_en.pdf",
+    "https://main.eastarjet.com/pdf/domestic_conditions_of_carriage_ko.pdf",
+    "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf",
+    "https://main.eastarjet.com/pdf/international_conditions_of_carriage_ko.pdf",
+    "https://www.alternativeairlines.com/eastar-jet",
+    "https://seatmaps.com/airlines/ze-eastar-jet/",
+    "https://www.tour.ne.jp/w_air/airline/ZE/",
+    "https://www.traicy.com/posts/20261019385200/",
+    "https://www.traicy.com/posts/20260723378915/",
+    "https://www.traicy.com/posts/20250210329383/",
+    "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+    "https://www.traicy.com/posts/20261210395726/"
+  ],
+  "notes": "全機經濟艙。韓國國內線額度取自官方國內線運送條款（2023-06-12 版）第 30 條。官方國際線條款（2025-01-20 版）沒有寫免費託運公斤數，15 公斤與活動票不含託運的規定是第三方資料，來自訂票平台與日本比價網站。官網行李頁擋下自動存取，沒有進入，訂票前請以官網顯示的額度為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Event Fare",
+        "Discount Fare",
+        "Regular Fare"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Regular Fare",
+        "Regular",
+        "일반운임",
+        "Discount Fare",
+        "Discount",
+        "할인운임"
+      ],
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "KR"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "source": "https://main.eastarjet.com/pdf/domestic_conditions_of_carriage_en.pdf#page=15",
+      "quote": "Passengers who have paid the Regular/Discount Fare shall be granted the Checked Baggage allowance of 15kg at no cost."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Event Fare",
+        "Event",
+        "特가운임",
+        "특가"
+      ],
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "KR"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://main.eastarjet.com/pdf/domestic_conditions_of_carriage_en.pdf#page=15",
+      "quote": "the Passengers who purchase Tickets with Event Fare shall not be subject to free checked in Baggage"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Regular Fare",
+        "Regular",
+        "일반운임",
+        "Discount Fare",
+        "Discount",
+        "할인운임"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 15,
+      "maxLinearCm": 203,
+      "notes": "第三方資料。官方條款另訂單件不得超過 32 公斤。",
+      "source": "https://www.alternativeairlines.com/eastar-jet",
+      "quote": "Passengers who have purchased a Discount Fare or Regular Fare are permitted 15kg of free checked luggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Event Fare",
+        "Event",
+        "特가운임",
+        "특가"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "notes": "第三方資料。",
+      "source": "https://www.tour.ne.jp/w_air/airline/ZE/",
+      "quote": "特価運賃の場合は無料受託手荷物なし"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "KR"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        50,
+        35,
+        30
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "另可帶筆電、公事包、手提包或化妝包等隨身物品。",
+      "source": "https://main.eastarjet.com/pdf/domestic_conditions_of_carriage_en.pdf#page=15",
+      "quote": "maximum three dimensions of not more than 115 cm (50*30*35cm) and weight of not more than 10 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "notes": "官方條款沒有寫重量，第三方資料有 7 公斤與 10 公斤兩種說法，請先向航空公司確認。另可帶外套或毛毯、機上閱讀的書籍、嬰兒食品與行動輔具。筆電包或手提包能否另外帶，只有第三方資料提到。",
+      "source": "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf#page=14",
+      "quote": "maximum three dimensions of not more than 115cm (Length 55cm, width 40cm, height 20cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線單件重量上限",
+      "text": "國際線單件託運行李超過 32 公斤時，若沒有事先和航空公司談妥，可能被拒收。",
+      "source": "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf#page=14",
+      "quote": "checked Baggage whose sum of three dimensions exceeds 203 centimeters or whose weight exceeds 32 kilograms may be refused carriage.",
+      "scope": "international",
+      "kg": 32
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線單件尺寸上限",
+      "text": "國際線單件託運行李的長寬高總和超過 203 公分時，若沒有事先和航空公司談妥，可能被拒收。官方條款沒有列出超大行李費。",
+      "source": "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf#page=14",
+      "quote": "checked Baggage whose sum of three dimensions exceeds 203 centimeters or whose weight exceeds 32 kilograms may be refused carriage.",
+      "scope": "international",
+      "maxLinearCm": 203
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "KR"
+      ],
+      "title": "日本出發的超重費",
+      "text": "託運總重超過免費額度時，按每公斤加收。活動票沒有免費額度，須付費託運。金額是日本比價網站的資料，不是官網報價。（第三方資料）",
+      "source": "https://www.tour.ne.jp/w_air/airline/ZE/",
+      "quote": "超過分は1kgあたり1,500円。（※特価運賃の場合は無料受託手荷物なし、超過分は15kgあたり6,000円）",
+      "scope": "international",
+      "fee": "日本出發：每公斤 JPY 1,500；活動票每 15 公斤 JPY 6,000",
+      "oneWay": true
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "KR"
+      ],
+      "title": "國內線超重計算",
+      "text": "超過 15 公斤的部分按公斤收超重費。不足 0.5 公斤不計，0.5 公斤以上以 1 公斤計算。起飛前 30 分鐘以前取消航班與託運，可全額退回超重費。",
+      "source": "https://main.eastarjet.com/pdf/domestic_conditions_of_carriage_en.pdf#page=16",
+      "quote": "a weight of 0.5 kilogram or more shall be round up 1 kilogram, and a weight less than 0.5 kilogram shall not be counted.",
+      "scope": "domestic"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "登機門才託運的手提行李",
+      "text": "國際線手提的尺寸或件數超過規定時，會在登機門改為託運，並按件收取超額行李費。",
+      "source": "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf#page=15",
+      "quote": "shall be carried as Checked Baggage(Gate Bag) and charged per bag by excess baggage charge policy of Eastar Jet.",
+      "scope": "international"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材等特殊行李須另外付費，金額依航空公司公告。官方條款沒有列出價格。",
+      "source": "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf#page=15",
+      "quote": "Special baggage such as sports equipment is subject to a separate charge specified by Eastar Jet."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "大件或易碎物品加購座位",
+      "text": "國際線可為大型樂器等大件或易碎物品加購座位帶上機，每個座位最重 75 公斤，不占用免費行李額度。票價為該航段的成人票價，須事先取得航空公司同意。",
+      "source": "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf#page=14",
+      "quote": "subject to a maximum weight of 75 kgs (165 pounds) per seat",
+      "scope": "international",
+      "kg": 75
+    },
+    {
+      "category": "infant",
+      "from": [
+        "KR"
+      ],
+      "to": [
+        "KR"
+      ],
+      "title": "國內線嬰兒行李",
+      "text": "不占位嬰兒沒有託運與手提額度，但可免費託運折疊式嬰兒車、提籃或汽車安全座椅其中 1 件。購買兒童票的嬰兒或兒童，額度與成人相同。",
+      "source": "https://main.eastarjet.com/pdf/domestic_conditions_of_carriage_en.pdf#page=15",
+      "quote": "one fully foldable stroller/push-chair or infant's carrying basket or infant's car seat may be carried as Checked Baggage.",
+      "scope": "domestic",
+      "pieces": 1
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "身心障礙旅客本人使用的輪椅以託運方式載運，電動輪椅能否載運依電池種類決定。國際線可另外帶可完全折疊的輪椅、拐杖與義肢進客艙。",
+      "source": "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf#page=14",
+      "quote": "Wheelchair used by the disabled personal shall be carried as Checked Baggage."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源不可放置物櫃",
+      "text": "行動電源與含鋰電池的電子產品不可放進頭頂置物櫃。每個行動電源要單獨裝進夾鏈袋，或用絕緣膠帶貼住端子。（第三方報導）",
+      "source": "https://www.traicy.com/posts/20250210329383/",
+      "quote": "対象となるのは、リチウム電池を含む全ての電子機器と予備のモバイルバッテリー。"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源數量與容量",
+      "text": "讀不到易斯達自己的公告。韓國其他航空公司自 2026 年 4 月 20 日起，每人限帶 2 個行動電源，每個 160 Wh 以下，不可託運，機上不可使用或充電，請比照準備。（依濟州航空公告，非易斯達官方）",
+      "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+      "quote": "보조배터리 반입 2개 제한 : 26년 4월 20일부 시행"
+    },
+    {
+      "category": "upcoming",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源可能降為 100 Wh 上限",
+      "text": "日本媒體報導，因應 IATA 新標準，各航空公司自 2027 年 1 月 1 日起把行動電源容量上限由 160 Wh 降為 100 Wh。報導沒有點名易斯達，明年出發前請先確認。（第三方報導）",
+      "source": "https://www.traicy.com/posts/20261210395726/",
+      "quote": "航空各社は、機内に持ち込み可能なモバイルバッテリーの容量上限を2027年1月1日から変更する。",
+      "effectiveFrom": "2027-01-01"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不可託運的貴重物品",
+      "text": "筆電、手機、相機、現金、珠寶、文件、易碎品與易腐品不可放進託運行李，損壞或遺失時航空公司不負責。",
+      "source": "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf#page=14",
+      "quote": "Restricted items for Checked Baggage (High-end personal electronic products such as laptop, computer, mobile phone, camcorder, camera, MP3"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "國際線只接受狗和貓，國內線另接受鳥類。訂位時須先申請，寵物須裝在籠內且不占座位。寵物連同籠子的重量另外收費，不能使用免費行李額度。",
+      "source": "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf#page=15",
+      "quote": "a separate fee will be charged for the total weight of the pet and its carrier"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔助犬免費同行",
+      "text": "視障旅客的導盲犬與聽障旅客的輔助犬可免費帶進客艙，不占用行李額度，但不可占座位。國際線的輔助犬須有服務犬標示並繫上胸背帶或牽繩，檢疫手續由旅客自理。",
+      "source": "https://main.eastarjet.com/pdf/international_conditions_of_carriage_en.pdf#page=15",
+      "quote": "Guide dogs for the visually impaired or assistance dogs for the hearing impaired will be transported free of charge"
+    }
+  ],
+  "gaps": [
+    "官網首頁與行李說明頁出現真人驗證，沒有繞過，只讀到公開的韓文與英文運送條款 PDF。",
+    "國際線條款只說額度依另外的規定，沒有公斤數；15 公斤與活動票 0 公斤取自第三方，各航線是否另有較高額度查不到。",
+    "日本線促銷票的託運內容會變：2026 年 7 月的促銷不含託運，9 月與 10 月的促銷含 15 公斤。",
+    "國際線手提重量，訂票平台寫 7 公斤，日本比價網站寫 10 公斤，官方條款沒有寫，因此留空。",
+    "運動器材、機場加購與寵物的現行價格都查不到。國際線嬰兒的行李額度，官方條款沒有寫。",
+    "舊資料只有國內線，且沒有手提規則，本次已補上國內線手提與國際線。",
+    "搜尋引擎摘要提到官方條款有國際線 15 公斤與手提 7 公斤的文字，但重新下載的現行國際線條款 PDF（2025-01-20）沒有這兩個數字，因此沒有當作官方依據。",
+    "易斯達自己的行動電源數量與容量上限查不到。2025 年 3 月「100 Wh 以下 5 個」的韓國舊規定已過時，已刪除，改引濟州航空 2026 年 4 月 20 日起的 2 個上限作參考。"
+  ]
+}

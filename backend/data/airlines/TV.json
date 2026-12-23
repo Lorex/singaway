@@ -1,0 +1,513 @@
+{
+ "iata": "TV",
+ "name": "西藏航空",
+ "nameEn": "Tibet Airlines (Xizang Airlines)",
+ "country": "CN",
+ "website": "https://www.airxizang.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+  "https://www.airxizang.com/stdair/tcms?directoryName=head&fileName=checkbaggage",
+  "https://www.airxizang.com/stdair/tcms?directoryName=head&fileName=carryonbaggage",
+  "https://www.airxizang.com/stdair/airline/tv/images/24080701.jpg",
+  "https://www.airxizang.com/stdair/airline/tv/images/24082101.jpg",
+  "https://www.airxizang.com/stdair/airline/tv/images/24080801.jpg",
+  "https://www.airxizang.com/stdair/airline/tv/images/24081601.jpg",
+  "https://www.airxizang.com/stdair/tcms?directoryName=head&fileName=HeadBaggageNotice",
+  "https://www.airxizang.com/stdair/tcms?directoryName=head&fileName=sportEquipment",
+  "https://www.airxizang.com/stdair/tcms?directoryName=head&fileName=help_Passengersnotice"
+ ],
+ "notes": "國內計重、國際及地區計件，同艙票價額度一致。國際額度依官網托運行李頁的分區圖，與 2026-06-20 生效的運輸總條件一致，總條件另說明部分航線標準不同。泰國航線單件只有 15 公斤。公務艙兩件行李三邊總和不得超過 273 公分。英文名官網現用 XIZANG Airlines。",
+ "familySets": [
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 40,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airxizang.com/stdair/tcms?directoryName=head&fileName=checkbaggage",
+   "quote": "持成人或儿童客票的头等舱旅客为40kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "持成人或儿童公务舱客票的旅客为30 千克"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "持成人或儿童经济舱客票的旅客为20 千克"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "持成人或儿童公务舱客票的旅客免费行李额为2 件，每件重量不超过32 千克，每件行李的三边之和不得超过158 厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "持成人或儿童经济舱客票的旅客免费行李额为1 件，重量不超过23千克，三边之和不得大于158 厘米。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "AU",
+    "NZ",
+    "RU",
+    "MX",
+    "@US_CANADA",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airxizang.com/stdair/airline/tv/images/24080701.jpg",
+   "quote": "区域一：美洲、澳大利亚、新西兰、日本、俄罗斯 公务舱 2 32KG/件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "AU",
+    "NZ",
+    "RU",
+    "MX",
+    "@US_CANADA",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airxizang.com/stdair/airline/tv/images/24080701.jpg",
+   "quote": "区域一：美洲、澳大利亚、新西兰、日本、俄罗斯 经济舱 2 23KG/件"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.airxizang.com/stdair/airline/tv/images/24080701.jpg",
+   "quote": "区域三：泰国 公务舱 2 15KG/件（33磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "TH"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.airxizang.com/stdair/airline/tv/images/24080701.jpg",
+   "quote": "区域三：泰国 经济舱 1 15KG/件（33磅）"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "每位公务舱旅客可携带两件非托运行李，每件重量不得超过7 千克；每位经济舱旅客可携带一件……体积不得超过20×40×55 厘米……还可以免费携带一件可以放置在前排座椅下方的随身物品"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "每位公务舱旅客可携带两件非托运行李，每件重量不得超过7 千克；每位经济舱旅客可携带一件……体积不得超过20×40×55 厘米……还可以免费携带一件可以放置在前排座椅下方的随身物品"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒託運額度",
+   "text": "不占位嬰兒搭乘國際及地區航線，可免費託運 1 件 10 公斤以內的行李，三邊和不得超過 115 公分。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.airxizang.com/stdair/airline/tv/images/24080701.jpg",
+   "quote": "不占座婴儿 所有舱位 1 10KG/件（22磅） 每件三边之和≤115cm"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線嬰兒額度",
+   "text": "國內線嬰兒票沒有免費託運行李額。",
+   "scope": "domestic",
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "持婴儿客票的旅客没有免费托运行李额。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與嬰兒床",
+   "text": "帶嬰兒的旅客可另外帶 1 輛折疊後 20×40×55 公分、7 公斤以內的輕便嬰兒車上機，超過時改為託運。嬰兒旅客的折疊嬰兒車或搖籃可免費託運 1 件，不占行李額。",
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "携带婴儿的旅客还可以免费携带一辆全折叠轻便婴儿车进入客舱，折叠后体积不得超过 20×40×55 厘米（包括滑轮和把手），重量不得超过7 千克"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "國內線託運行李每件 2 至 50 公斤，國際及地區航線每件 2 至 32 公斤。超過上限時須改走貨運或拆成兩件。",
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "托运行李每件重量最大不能超过32 千克，每件行李的长、宽、高三边之和最大不得超过 203 厘米。"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "國內線每件不得超過 100×60×40 公分。國際及地區航線超過 158 公分須付超大費，三邊和上限 203 公分，含輪子與把手。高爾夫以外的運動器材可放寬到三邊和 273 公分，寬與高各 100 公分以內。",
+   "source": "https://www.airxizang.com/stdair/tcms?directoryName=head&fileName=sportEquipment",
+   "quote": "三边之和≤273厘米（高≤100厘米、宽≤100厘米）的体育器材（高尔夫球具除外），按大件行李托运要求执行。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線逾重費",
+   "text": "超過免費額度的重量在機場按公斤收費。",
+   "scope": "domestic",
+   "fee": "每公斤為當日經濟艙普通票價的 1.5%",
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "每千克行李重量按超限额行李票填开当日所适用的经济舱普通票价的 1.5%"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線預付行李",
+   "text": "持 088 開頭機票且由西藏航空實際承運的航班，可在起飛前 2 小時且報到前於官網或小程序加購 5 至 30 公斤。目前只適用成都、拉薩出發，中轉與通程機票不適用。",
+   "scope": "domestic",
+   "source": "https://www.airxizang.com/stdair/tcms?directoryName=head&fileName=HeadBaggageNotice",
+   "quote": "目前仅适用于成都、拉萨出港的航点购买"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際及地區超件、超重與超大費",
+   "text": "不含泰國蘇梅島航線。超件行李若同時超重或超大，費用累加計收。每人最多加購 6 件。",
+   "scope": "international",
+   "except": [
+    "TH"
+   ],
+   "fee": "超件第 1／2／3 件起 CNY 830／1100／1590；23–28 kg CNY 210；28–32 kg CNY 520；159–203 cm CNY 520；超重且超大 CNY 830",
+   "source": "https://www.airxizang.com/stdair/airline/tv/images/24082101.jpg",
+   "quote": "超出的第一件行李 830 120；超出的第二件行李 1100 160；超出的第三件行李及以上行李 1590 230"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "XIY"
+   ],
+   "to": [
+    "USM"
+   ],
+   "title": "西安往返蘇梅島超限費",
+   "text": "這條航線以 15 公斤為單件標準，超件、超重與超大費另有價目。超件行李若同時超重或超大，費用累加計收。",
+   "scope": "international",
+   "fee": "超件第 1／2／3 件起 CNY 830／1100／1590；15–28 kg CNY 210；28–32 kg CNY 520；159–203 cm CNY 520；超重且超大 CNY 830",
+   "source": "https://www.airxizang.com/stdair/airline/tv/images/24081601.jpg",
+   "quote": "超重量但不超尺寸 15KG<W≤28KG 210；超出的第一件行李 830"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫、滑雪、自行車等運動用具",
+   "text": "可計入免費額度，超出按一般超限行李收費。每人限一套體育用具、一輛非電動自行車，自行車須放氣。整套或單支器具一律託運，不得帶上機，最晚在起飛前 120 分鐘辦理。",
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "托运的体育器具重量与旅客的其它托运行李重量合并计入所适用舱位的免费行李额"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線衝浪板、獨木舟、雪橇等",
+   "text": "不能計入免費額度，每件另外收費，但超大不加收。獨木舟、雪橇與衝浪板類用具按此計價，撐竿、標槍與馬術用具費用較低。",
+   "scope": "international",
+   "fee": "每件 23 kg 以內 CNY 2600；23–32 kg CNY 3900",
+   "source": "https://www.airxizang.com/stdair/airline/tv/images/24080801.jpg",
+   "quote": "冲浪板、风帆冲浪用具、橡皮艇或船 否 2KG≤W≤23KG 2600 400；23KG<W≤32KG 3900 600"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "符合手提限制的樂器可帶上機。託運樂器須事先申請。大型樂器可購買占座，限 75 公斤、含包裝 140×50×40 公分，按成人票價計收。",
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "占座乐器含包装在内的体积不得超过 140×50×40 厘米。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能隨身攜帶，不論功率每人最多 2 個，不得放在頭頂行李架，也不得在機上使用或充電。100 至 160 Wh 須經航空公司批准，超過 160 Wh 禁止攜帶。境內航班禁帶沒有清楚 3C 標誌或遭召回的產品。",
+   "source": "https://www.airxizang.com/stdair/tcms?directoryName=head&fileName=help_Passengersnotice",
+   "quote": "每名旅客携带充电宝的总数不得超过2个。"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鳳凰知音會員加件",
+   "text": "鳳凰知音終身白金卡、白金卡與金卡會員可多託運 1 件，公務艙限 32 公斤、經濟艙限 23 公斤。",
+   "pieces": 1,
+   "source": "https://www.airxizang.com/stdair/tcms?directoryName=head&fileName=checkbaggage",
+   "quote": "凤凰知音终身白金卡、白金卡、金卡旅客乘坐公务舱时，可在原普通行李免费托运标准基础上额外免费托运一件普通行李"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客的輪椅等輔具不計入免費額度，可額外免費運送。20×40×55 公分以內的折疊手動輪椅可帶上機。",
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "残疾旅客辅助设备（包括但不限于轮椅）不计入免费行李额，可以额外免费运输。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "西藏航空目前不收寵物作為託運或手提行李。符合條件的服務犬可免費帶入客艙，須在起飛前 48 小時申請。",
+   "source": "https://www.airxizang.com/webfile/images/GeneralConditionsV0617.pdf",
+   "quote": "西藏航空暂不接受以作为托运行李或非托运行李的小动物。"
+  }
+ ],
+ "gaps": [
+  "國內頭等艙 40 公斤只見於官網托運行李頁，2026-06-20 版總條件只列公務艙與經濟艙，可能已無頭等艙，手提額度也沒有公布。",
+  "國際分區圖檔名標示為 2024 年 8 月，仍掛在現行頁面。運動器材頁只寫國際經濟艙 1 件 23 公斤，沒有提到日本等 2 件與泰國 15 公斤的例外。",
+  "泰國航線超限費用表只註明西安—蘇梅，其他泰國航線費用未公布。",
+  "留學生、勞工與海員的額度依票價規則，官網未公布。"
+ ]
+}

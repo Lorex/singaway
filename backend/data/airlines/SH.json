@@ -1,0 +1,250 @@
+{
+ "iata": "SH",
+ "name": "Sharp Airlines",
+ "nameEn": "Sharp Airlines",
+ "country": "AU",
+ "website": "https://www.sharpairlines.com.au",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.sharpairlines.com.au/travel-information",
+  "https://www.sharpairlines.com.au/terms-and-conditions",
+  "https://www.sharpairlines.com.au/timetables",
+  "https://www.sharpairlines.com.au/adelaide-to-mildura"
+ ],
+ "notes": "澳洲區域航空，使用 Metro 小型機，只有經濟艙。目前定期航線為墨爾本（埃森登）、朗瑟士敦、伯尼與國王島、弗林德斯島之間；墨爾本至國王島只列到 2027 年 4 月 30 日，阿德雷得至米爾迪拉自 2027 年 3 月 1 日開航。官網對每位付費旅客列出同一額度，不分 Tas Flex、Tas Promo、JustGo 票種。金額以澳幣計。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxCm": [
+    75,
+    50,
+    45
+   ],
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "Up to 15 kgs of checked luggage and 6kgs of carry-on luggage for a total of 21kg per paying customer."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "totalKg": 6,
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "Up to 15 kgs of checked luggage and 6kgs of carry-on luggage for a total of 21kg per paying customer."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李費",
+   "text": "託運與手提合計超過 21 公斤的部分按公斤收費，無法預先加購，視當天空間載運；載不下時改由下一班有空位的航班運送。",
+   "fee": "每公斤 AUD 7.05；朗瑟士敦－弗林德斯島每公斤 AUD 6.22",
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "An excess baggage fee will be levied for each additional kg in excess of the 21kg limit on all routes."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 30 公斤",
+   "text": "任何單件行李不得超過 30 公斤。單件超過 23 公斤時，航空公司不負行李損壞的賠償責任。",
+   "kg": 30,
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "Maximum weight of any one item must not exceed 30 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尺寸上限",
+   "text": "方形或長方形行李上限為 75 x 45 x 50 公分，長形物品上限為 230 x 45 x 23 公分。",
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "Elongated objects = 2300mm (length) x 450mm (width) x 230mm (height)."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機上沒有頭頂置物櫃",
+   "text": "手提行李必須能放進前方座位下方，報到櫃檯設有量測架。天候或營運需要時，航空公司可能限制行李量，並將行李改由下一班有空位的航班運送。",
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "Carry-on bags must fit under the seat in front of you, as our aircraft do not have overhead lockers."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "銜接國際線最多放寬至 30 公斤",
+   "text": "銜接國際航班的旅客，報到時出示國際行程證明，可比照國際線行李額度，合計最多 30 公斤。這項放寬視空間而定，不保證提供。",
+   "kg": 30,
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "Sharp airlines will match your international baggage allowance up to a maximum of 30kg, this is not guaranteed and Subject to available space."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒額度",
+   "text": "24 個月以下、不占位的嬰兒可免費攜帶合計最多 10 公斤的推車、汽車座椅、提籃或摺疊床，視當天空間而定，不保證載運。建議使用較小的傘式推車。",
+   "kg": 10,
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "An infant 24 months and younger, who is not occupying a seat, has a complimentary maximum of 10 kg luggage to cover their stroller, car seat, bassinet or fold up cot."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自備輪椅免費",
+   "text": "自備輪椅可免費載運，不計入行李額度，但受機型與機場作業限制。需要輪椅或行動協助者，請至少在出發 5 天前聯絡訂位組。",
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "Passengers travelling with their own wheelchair may have it carried free of charge, in addition to their normal baggage allowance."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "自行車不能計入行李額度，須另外付費，每趟含包裝最多 23 公斤。每班最多 2 輛，視空間載運，可能與旅客不同天抵達。須裝入專用箱袋，拆下前輪、把手、踏板與座墊並將輪胎放氣。請先聯絡訂位組。",
+   "fee": "單程 AUD 83.34，另加信用卡手續費",
+   "kg": 23,
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "Cost will be $83.34 each way (up to a maximum of 23Kg including packaging)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球具與衝浪板",
+   "text": "高爾夫球具計入合計 21 公斤的額度。衝浪板不得超過 230 x 45 x 23 公分，並盡可能拆下尾鰭，超過 21 公斤的部分收超額行李費。",
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "The carriage of Golf Clubs is included in your normal combined baggage allowance of 21 kilos."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器須用硬盒",
+   "text": "樂器必須裝在硬盒中才會收運。",
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "Please note that musical instruments will only be accepted when in a hard case."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池與電動自行車",
+   "text": "電池超過 100 Wh 的裝置，報到時必須向地勤申報。電池超過 160 Wh 的電動自行車不得空運。",
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "All devices with batteries in excess of 100WH must be declared to staff at check-in."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍械與彈藥",
+   "text": "槍械計入行李額度，須拆下槍機、裝上扳機鎖並放入上鎖的箱子，報到與領取時出示有效執照。彈藥不得超過 5 公斤，須裝入上鎖的箱子，並事先取得航空公司同意。",
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "they must have bolts removed, trigger locks installed & carried in a locked case"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物運送",
+   "text": "寵物裝入合格運輸籠後可載運，須聯絡訂位組預訂，費用依航線與重量而定，籠子可另付 AUD 57.16 租用。從維多利亞州前往塔斯馬尼亞州的犬隻，須有包蟲病驅蟲的獸醫證明。",
+   "fee": "單程約 AUD 57.16 至 266.73，依航線與重量",
+   "source": "https://www.sharpairlines.com.au/travel-information",
+   "quote": "Bookings for these flights must be made through contacting Reservations"
+  }
+ ],
+ "gaps": [
+  "官網未列手提行李的件數與尺寸數字，只說須能放進前方座位下方並通過量測架。",
+  "官網未說明行動電源的攜帶規定，只引導旅客查閱澳洲民航安全局網站。",
+  "寵物費率表中，朗瑟士敦－弗林德斯島在塔斯馬尼亞與維多利亞兩個分頁的金額不同；運輸籠的尺寸上限也前後不一。",
+  "票價條款頁沒有寫各票種的行李額度，依行李頁「每位付費旅客」的說法視為全票種一致。",
+  "新開的阿德雷得－米爾迪拉航線未列入超額行李費率表。"
+ ]
+}

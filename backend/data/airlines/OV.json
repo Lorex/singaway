@@ -1,0 +1,400 @@
+{
+ "iata": "OV",
+ "name": "薩拉姆航空",
+ "nameEn": "SalamAir",
+ "country": "OM",
+ "website": "https://www.salamair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.salamair.com/en/plan/baggage-information",
+  "https://www.salamair.com/en/plan/fares-bundles",
+  "https://www.salamair.com/ar/plan/fares-bundles",
+  "https://www.salamair.com/en/book/cabin-bag",
+  "https://www.salamair.com/en/book/book-baggage",
+  "https://www.salamair.com/en/plan/dangerous-goods",
+  "https://www.salamair.com/en/contact-us/faq",
+  "https://www.salamair.com/en/plan/codeshare-flights",
+  "https://www.salamair.com/en/subscribe/gds-booking-policy-guidelines",
+  "https://www.salamair.com/en/plan/disability-special-assistance",
+  "https://www.salamair.com/en/about-us/conditions-of-carriage",
+  "https://www.salamair.com/en/book/book-extra-seat",
+  "https://www.salamair.com/en/book/priority"
+ ],
+ "notes": "阿曼廉價航空，全經濟艙。官網販售 Lite 票價加上 Saver、Value、Flexi 三種組合，國內與國際線的組合內容相同。Value 與 Flexi 的託運公斤數寫在官網阿拉伯文版，英文版只說含託運。透過旅行社 GDS 開立的票與阿曼航空共掛航班適用另一套額度，見特殊規則；實際額度以機票記載為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Saver",
+    "Value",
+    "Flexi"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Lite Fare",
+    "السعر الخفيف"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.salamair.com/en/plan/fares-bundles",
+   "quote": "The Lite Fare offers basic services, including a 5KG carry-ob (under the seat), free online check-in up to 4 hours before departure."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Saver Bundle",
+    "باقة التوفير"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.salamair.com/en/plan/fares-bundles",
+   "quote": "The Saver bundle offers seat selection, priority check-in and boarding, and a 10kg carry-on trolley bag."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Value Bundle",
+    "الباقة المميزة"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 160,
+   "source": "https://www.salamair.com/ar/plan/fares-bundles",
+   "quote": "الباقة المميزة تتضمن ... وعلاوة 20 كجم للأمتعة المسجلة"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi",
+    "Flexi Bundle",
+    "الباقة المرنة"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 160,
+   "source": "https://www.salamair.com/ar/plan/fares-bundles",
+   "quote": "الباقة المرنة تتضمن ... وعلاوة 30كجم للأمتعة المسجلة"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Lite Fare",
+    "السعر الخفيف"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    33,
+    25,
+    20
+   ],
+   "source": "https://www.salamair.com/en/plan/baggage-information",
+   "quote": "hand baggage allowance is one piece of 5KGs (under the aircraft seat), with dimensions not exceeding (25cm x 33cm x 20cm)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Value Bundle",
+    "الباقة المميزة"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    33,
+    25,
+    20
+   ],
+   "source": "https://www.salamair.com/en/plan/baggage-information",
+   "quote": "hand baggage allowance is one piece of 5KGs (under the aircraft seat), with dimensions not exceeding (25cm x 33cm x 20cm)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi",
+    "Flexi Bundle",
+    "الباقة المرنة"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    33,
+    25,
+    20
+   ],
+   "source": "https://www.salamair.com/en/plan/baggage-information",
+   "quote": "hand baggage allowance is one piece of 5KGs (under the aircraft seat), with dimensions not exceeding (25cm x 33cm x 20cm)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Saver",
+    "Saver Bundle",
+    "باقة التوفير"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "personalCm": [
+    33,
+    25,
+    20
+   ],
+   "source": "https://www.salamair.com/en/plan/fares-bundles",
+   "quote": "The Saver bundle offers seat selection, priority check-in and boarding, and a 10kg carry-on trolley bag."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車免費託運",
+   "text": "嬰兒車不能帶進客艙，但可免費託運，並可在登機門交給地勤人員。",
+   "source": "https://www.salamair.com/en/contact-us/faq",
+   "quote": "Strollers Need To Be Checked Into The Aircraft Hold. There's No Charge For This. You Will Be Able To Hand Your Stroller To Our Customer Service Staff At The Gate."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購 10 公斤登機箱（Trolley Bag）",
+   "text": "Lite、Value、Flexi 票價只含座位下 5 公斤小包，要帶登機箱須加購 10 公斤 Trolley Bag，尺寸上限 56×45×25 公分。愈接近出發愈貴，且不保證有上方置物空間。",
+   "fee": "依航線：訂票時 OMR 9.9–15.9；訂位管理 OMR 12.9–24.9；報到櫃檯 OMR 15–27；登機門 OMR 20–32",
+   "kg": 10,
+   "pieces": 1,
+   "source": "https://www.salamair.com/en/book/cabin-bag",
+   "quote": "One additional cabin trolley bag not exceeding 10 kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購與機場加購託運行李",
+   "text": "訂票時或在訂位管理可加購 10、20 或 30 公斤託運行李，各為 1 件。到機場才加重按公斤計費，並視艙位而定；超出件數另收每件費用。",
+   "fee": "機場每公斤 OMR 4–6（依航點），轉機航班每公斤 OMR 7；超件每件 OMR 15；皆另加機場費用",
+   "source": "https://www.salamair.com/en/book/book-baggage",
+   "quote": "extra charges of OMR 15 + Airport Charges per extra piece"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "件數與單件上限",
+   "text": "託運額度為 10、20 或 30 公斤時限 1 件，40 公斤時限 2 件。每件不得超過 32 公斤，三邊合計不得超過 160 公分。",
+   "kg": 32,
+   "source": "https://www.salamair.com/en/plan/baggage-information",
+   "quote": "limited to 1 piece if your baggage allowance is 10kg, 20kg, or 30kg, and 2 pieces if your baggage allowance is 40kg. Each piece should not exceed 32kgs within the dimensions of 160cm"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大與不規則行李、電視",
+   "text": "尺寸超限或形狀不規則的行李須視貨艙空間收運，並加收相關費用。形狀不規則或包裝不當者，未重新妥善包裝前不予收運。電視須妥善包裝，超過 55 吋不收。",
+   "source": "https://www.salamair.com/en/plan/baggage-information",
+   "quote": "Any extra weight, extra pieces, or oversized baggage, or odd shaped baggage will be subject to space availability in the aircraft, and related charges will apply."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、衝浪板與腳踏車（不含電動）可在訂票時預購運送，另收處理費，重量超出票價額度時再加收。須裝入專用保護箱袋；衝浪板長度上限 2 公尺、重量上限 32 公斤。球棒、球桿等不得帶上客艙。",
+   "source": "https://www.salamair.com/en/plan/baggage-information",
+   "quote": "These items incur separate handling fees, and if their weight exceeds the standard free baggage allowance in your bundle, additional charges will apply."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "放不進上方置物櫃的樂器須依規定收費處理。旅客也可加購一個座位，把樂器或攝影器材帶上飛機，每人限加購一個。",
+   "source": "https://www.salamair.com/en/book/book-extra-seat",
+   "quote": "Carry photography equipment or musical instrument on board. You can book one extra seat per passenger"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，每個不超過 100 Wh，未清楚標示瓦時數者可能被拒收。只能手提，不可託運，也不可放在上方置物櫃。飛行中不得用機上電源充電；滑行、起飛與降落時不得用來為其他裝置供電。",
+   "source": "https://www.salamair.com/en/plan/dangerous-goods",
+   "quote": "maximum of two (2) lithium-ion power bank(s), each not exceeding 100 Wh"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池與智慧行李箱",
+   "text": "備用鋰電池只能手提；超過 100 Wh 至 160 Wh 者須事先取得航空公司同意，每人最多 2 顆，超過 160 Wh 不收。智慧行李箱的鋰電池若無法拆卸，手提與託運都不收；可拆卸者須把電池取下帶進客艙。",
+   "source": "https://www.salamair.com/en/plan/dangerous-goods",
+   "quote": "Lithium-ion batteries exceeding 100 Wh but not exceeding 160 Wh require prior SalamAir approval*. A maximum of two such spare batteries per passenger"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與電動輔具",
+   "text": "攜帶個人輪椅或輔具請在出發前聯絡航空公司。電動輔具須在出發前至少 3 個工作天申請核准。鋰電池無法拆卸的輔具不收；可拆卸的單顆電池不得超過 300 Wh，拆下後裝入保護袋帶進客艙。",
+   "source": "https://www.salamair.com/en/plan/disability-special-assistance",
+   "quote": "Mobility aids with non-removable lithium-ion batteries are not accepted on SalamAir flights."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "與阿曼航空共掛航班的額度",
+   "text": "向薩拉姆航空購買的阿曼航空共掛行程（OV 加四位數航班號），含手提 1 件 7 公斤與託運 1 件 30 公斤；嬰兒含託運 1 件 10 公斤與手提 1 件 7 公斤。共掛航班的行李規則由售票的航空公司決定。",
+   "pieces": 1,
+   "kg": 30,
+   "source": "https://www.salamair.com/en/plan/codeshare-flights",
+   "quote": "Hand baggage | 1 bag up to 7 kg | Checked baggage | 1 piece up to 30 kg | Infant checked baggage | 1 bag up to 10 kg"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "旅行社 GDS 機票的額度",
+   "text": "旅行社透過 GDS 系統開立的薩拉姆航空機票屬於單一產品，含 1 件 30 公斤託運行李與座位下 5 公斤小包，沒有其他加購項目。",
+   "pieces": 1,
+   "kg": 30,
+   "source": "https://www.salamair.com/en/subscribe/gds-booking-policy-guidelines",
+   "quote": "GDS | Handbag | 5 KG – Under seat bag (25cm x 33cm x 20cm) | Checked Baggage | 30 KG – 1 Piece"
+  }
+ ],
+ "gaps": [
+  "英文版票價頁未列 Value 與 Flexi 的託運公斤數，20 與 30 公斤取自官網阿拉伯文版票價頁。",
+  "官網阿拉伯文行李頁與條款頁寫每人可託運 2 件，英文行李頁與運送條款寫 30 公斤以下限 1 件；採後者。",
+  "GDS 政策頁（2025-10-22 版）把 30 公斤託運行李尺寸寫成 56×25×45 公分，與登機箱尺寸相同，疑為誤植，未採用。",
+  "一般（非共掛）航班的不占位嬰兒是否有託運額度，官網未載明。",
+  "雙電池輔具上限官網寫法不一：危險品頁為兩顆合計 300 Wh，特殊協助頁為每顆 160 Wh。",
+  "訂票網站出現人機驗證，未進一步核對各票價組合。",
+  "Priority 優先服務是否含 10 公斤登機箱，官網寫法不一：常見問題頁寫有，優先服務頁只列優先報到與登機；採後者，未列為額度。",
+  "阿拉伯文票價頁簡介稱 Flexi 含優先服務，但同頁逐項說明只列 5 公斤小包、30 公斤託運、餐點與選位，故 Flexi 手提以 5 公斤小包計。",
+  "訂票頁另有阿曼國民特惠票價（Omani National Special Fare），行李內容未公布，未列入票種。"
+ ]
+}

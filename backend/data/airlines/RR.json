@@ -1,0 +1,403 @@
+{
+ "iata": "RR",
+ "name": "Buzz 航空",
+ "nameEn": "Buzz",
+ "country": "PL",
+ "website": "https://www.buzzair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+  "https://www.buzzair.com/en/tcs/article-8-baggage/",
+  "https://www.ryanair.com/gb/en/useful-info/help-centre/terms-and-conditions",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=RR"
+ ],
+ "notes": "Ryanair Sun S.A.（ICAO 代碼 RYS，波蘭），為瑞安集團執飛定期航班，也飛包機，全機經濟艙。依 Buzz 自己的運送條款整理，國內線與國際線相同；免費額度與瑞安一致，但票種、加購項目與費用略有不同。基本票價只含座位下小包，Family Plus 另有 1 件 10 公斤託運箱由同訂單旅客共用。透過旅行社購買的包機座位，額度以旅行社契約為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Regular",
+    "Plus",
+    "Family Plus",
+    "Flexi Plus",
+    "Time Saver"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Basic Fare"
+   ],
+   "pieces": 0,
+   "notes": "Buzz 條款沒有為基本票價命名，Basic 沿用瑞安訂票時的名稱",
+   "source": "https://www.buzzair.com/en/tcs/article-8-baggage/",
+   "quote": "you may check in up to three pieces of checked-in luggage for a fee"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "Regular",
+    "Regular Fare"
+   ],
+   "pieces": 0,
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "The following services are included in Regular fares: A reserved standard seat; Priority & 2 Cabin Bags"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "Flexi Plus"
+   ],
+   "pieces": 0,
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "included in Flexi Plus fares: Any reserved seat; Priority & 2 Cabin Bags; Flexibility on changes to tickets"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "Time Saver"
+   ],
+   "pieces": 0,
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "included in Time Saver fares: A reserved upfront seat; Priority & 2 Cabin Bags; Fast track security service"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "Plus"
+   ],
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    119,
+    119,
+    81
+   ],
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "included in Plus fares: One small bag; One 20kg item of checked-in luggage; A reserved standard seat"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "Family Plus"
+   ],
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    119,
+    119,
+    81
+   ],
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "included in Family Plus fares: One 20kg item of checked-in luggage"
+  }
+ ],
+ "carry": [
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Basic Fare",
+    "Plus",
+    "Family Plus"
+   ],
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "Each passenger can take one small item of carry-on baggage (up to 40cm x 30cm x 20cm) on the plane with them."
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "Regular",
+    "Regular Fare",
+    "Flexi Plus",
+    "Time Saver"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "a small carry-on bag (up to 40cm x 30cm x 20cm) and a large item of carry-on baggage (weighing up to 10kg with maximum dimensions of 55cm x 40cm x 20cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購登機箱（Priority & 2 Cabin Bags）",
+   "text": "加購 Priority & 2 Cabin Bags 後，除座位下小包外，可再帶 1 件 10 公斤、55×40×20 公分以內的登機箱。機上空間不足時，登機箱可能改放貨艙。最晚可在起飛前 40 分鐘用 App 加購。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "You can choose and pay for Priority & 2 Cabin Bags when you make your booking, or through the Ryanair app up to 40 minutes before the scheduled departure time."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購 10 公斤託運箱",
+   "text": "可加購 1 件 10 公斤、55×40×20 公分以內的託運箱，須在安檢前交到行李託運櫃檯。沒有加購的旅客可在機場櫃檯或登機門購買，條款寫 46 歐元或英鎊。",
+   "fee": "線上 €9.49–44.99；機場 €23.99–44.99",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "Bagaż rejestrowany 10 kg | Od €9.49 do €44.99 | Od €23.99 do €44.99"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購 20 公斤託運行李",
+   "text": "每人最多可加購 3 件 20 公斤託運行李，按航段計價，起飛前 2 小時內不能再線上加購。同一訂單且同時託運的旅客可共用已購買的重量。",
+   "fee": "第 2 件 20 公斤：線上 €18.99–59.99；機場 €39.99–59.99",
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "Each passenger can check in up to three items of luggage, each weighing up to 20kg"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重費與單件重量上限",
+   "text": "託運行李超過購買的重量時，在機場以每公斤計費，費用表列 13 歐元。單件超過 32 公斤一律不收，輔具不受此限。",
+   "fee": "每公斤 €13",
+   "kg": 32,
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "items weighing more than 32kg or with dimensions of more than 81cm x 119cm x 119cm cannot be taken on the plane or carried in the hold"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大行李與登機門費用",
+   "text": "單件託運行李不得超過 81×119×119 公分。手提行李過大時不能帶上機，會改放貨艙並收費。",
+   "fee": "登機門 €/£70，國內線另加增值稅",
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "it will be placed in the plane’s hold and you will have to pay a fee of €/£70.00 (plus VAT on domestic flights)"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒包與嬰兒車",
+   "text": "未占位的 2 歲以下嬰兒沒有手提額度，但同行大人可多帶 1 個 5 公斤以內的嬰兒包。每名孩童可免費託運 1 台可折疊嬰兒車，另加 1 件汽車座椅、增高墊或旅行床。",
+   "fee": "其他嬰幼兒用品每件：線上 €15、機場 €20",
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "You can check in one fully collapsible pushchair ... per child, plus one car seat, booster seat or travel cot, free of charge."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材",
+   "text": "運動器材不能帶進客艙，須付費託運，一般每件上限 20 公斤，自行車 30 公斤且須裝入保護箱或專用袋。電動自行車不收。",
+   "fee": "每件每航段：自行車線上 €60、機場 €75；滑雪具 €60／65；高爾夫球具 €60／70；大型 €65／75；其他 €60／65",
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "Rower | 285 PLN / €60 | 360 PLN / €75 | Za sztukę/za lot w jedną stronę. Dopuszczalna waga do 30kg."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "大型樂器須付費託運，每件上限 20 公斤。吉他、小提琴等較小樂器若大於 40×30×20 公分，可另購座位帶進客艙，該座位不另附行李額度。",
+   "fee": "託運每件每航段：線上 €60、機場 €75",
+   "kg": 20,
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "Smaller musical items (such as guitars, violins or violas) larger than 40cm x 30cm x 20cm can be carried in the cabin on a seat you have reserved"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人最多 2 個，每個不超過 100Wh，並計入 20 顆備用鋰電池的總上限。只能隨身攜帶或放在座位下小包，不可託運，也不可放頭頂置物櫃。機上不可為行動電源充電。",
+   "source": "https://www.buzzair.com/en/tcs/article-8-baggage/",
+   "quote": "Power banks are limited to a maximum of 2 per passenger and are included within the overall limit of 20 spare batteries"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "智慧行李箱",
+   "text": "內建鋰電池的行李箱，電池不可拆且超過 2.7Wh 時不能帶上機。託運時必須先拆下電池並隨身攜帶，電池不可拆的行李箱不能託運。",
+   "source": "https://www.buzzair.com/en/tcs/article-8-baggage/",
+   "quote": "Smart bags with non-removeable batteries above 2.7Wh are not permitted onboard."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輔具與醫療用品",
+   "text": "行動不便旅客可免費攜帶 2 件輔具，以及停留期間所需的醫療用品，醫療用品須先申請豁免信。電動輪椅須在 48 小時前告知，折疊後不得超過 81×119×119 公分。",
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "you can take two pieces of mobility equipment, plus medical equipment you need for the duration of your stay, on the plane free of charge"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "不載運動物，部分航線的導盲犬與輔助犬除外。往返摩洛哥與以色列的航班不收導盲犬與輔助犬。",
+   "source": "https://www.buzzair.com/en/tcs/article-8-baggage/",
+   "quote": "We do not carry animals on our flights, except for guide dogs and assistance dogs on certain routes."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "旅行社包機座位",
+   "text": "透過旅行社購買的座位，手提與託運額度由旅客與旅行社的契約決定。無論契約如何約定，手提最多 2 件、託運最多 3 件。",
+   "source": "https://www.buzzair.com/en/terms-conditions-of-carriage/",
+   "quote": "Regardless of the contract, the number of checked baggage may not exceed 3 pieces per Passenger."
+  }
+ ],
+ "gaps": [
+  "Buzz 條款沒有基本票價的名稱，Basic 取自瑞安資料；也無法確認 Time Saver 目前是否仍販售，其額度與 Regular 相同，不影響範圍。",
+  "Buzz 條款內文與費用表不一致：超重費內文寫每公斤 €/£11、費用表寫 €13，採費用表；10 公斤託運箱機場價內文寫 €/£46、費用表寫 €23.99–44.99。",
+  "Buzz 條款沒有瑞安的 23 公斤加購選項；經瑞安網站訂票能否加購查不到。Priority & 2 Cabin Bags 的費用在 Buzz 費用表中也沒有列出。",
+  "包機旅客的實際額度由旅行社訂定，官網未列數字；Erasmus 學生與會員加額也沒有列出。"
+ ]
+}

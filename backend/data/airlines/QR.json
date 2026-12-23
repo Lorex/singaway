@@ -1,0 +1,608 @@
+{
+ "iata": "QR",
+ "name": "卡達航空",
+ "nameEn": "Qatar Airways",
+ "country": "QA",
+ "website": "https://www.qatarairways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.qatarairways.com/en/baggage/allowance.html",
+  "https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html",
+  "https://www.qatarairways.com/en-us/optional-services-and-fees.html",
+  "https://www.qatarairways.com/en/baggage/excess.html",
+  "https://www.qatarairways.com/en/baggage/sports-baggage.html",
+  "https://www.qatarairways.com/en/legal/ancillary.html",
+  "https://www.qatarairways.com/en/travel-alerts.html",
+  "https://www.qatarairways.com/en-us/baggage/restricted.html",
+  "https://www.qatarairways.com/en/services-special/disability-and-medical.html",
+  "https://www.qatarairways.com/en/Privilege-Club/fare-conditions.html",
+  "https://www.qatarairways.com/en/student-club/terms.html",
+  "https://www.qatarairways.com/en/partners-codeshare.html",
+  "https://www.qatarairways.com/en-mt/baggage/allowance.onboardpopup.html",
+  "https://esim.holafly.com/trip-planning/qatar-airways-baggage-allowance/",
+  "https://upgradedpoints.com/travel/airlines/qatar-airways-baggage-fees/"
+ ],
+ "notes": "官網對程式讀取回 403，沒有繞過；內容取自先前搜尋引擎對官網的摘要，二次核對以 2026 年 11、12 月的第三方整理比對，各艙等額度一致。多數航線以總重計算，往返美洲與非洲以件數計算。商務艙有 Lite、Classic、Comfort、Elite，頭等艙有 Elite，同艙各票種額度相同。沒有國內線，也沒有豪華經濟艙。由其他航空公司執飛的航班可能適用不同規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Classic",
+    "Convenience",
+    "Comfort"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Economy Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 20,
+   "maxLinearCm": 300,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 25,
+   "maxLinearCm": 300,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Convenience",
+    "Economy Convenience"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "maxLinearCm": 300,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 35,
+   "maxLinearCm": 300,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 40,
+   "maxLinearCm": 300,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 50,
+   "maxLinearCm": 300,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Economy Lite"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Economy Classic",
+    "Convenience",
+    "Economy Convenience",
+    "Comfort",
+    "Economy Comfort"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    50,
+    37,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "個人物品限一個小手提包或小公事包；另外帶的筆電包算一件手提行李。",
+   "source": "https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html",
+   "quote": "For Economy class – 1 piece of baggage weighing no more than 7kgs and of a dimension not exceeding 50 x 37 x 25 cms."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    50,
+    37,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "限在巴西開立、往返巴西的機票；其他地方開立的機票為 7 公斤。",
+   "source": "https://www.qatarairways.com/en-us/optional-services-and-fees.html"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "totalKg": 15,
+   "maxCm": [
+    50,
+    37,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html",
+   "quote": "First Class and Business Class passengers can carry two pieces of baggage on board, not to exceed a total weight of 15kg (33lb)."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "totalKg": 15,
+   "maxCm": [
+    50,
+    37,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "美國出發限一件手提加一件個人物品；合計 15 公斤沿用一般規定。",
+   "source": "https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html",
+   "quote": "passengers can only carry 1 piece of hand baggage and 1 personal item, such as a handbag, briefcase or laptop bag"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "totalKg": 15,
+   "maxCm": [
+    50,
+    37,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html",
+   "quote": "First Class and Business Class passengers can carry two pieces of baggage on board, not to exceed a total weight of 15kg (33lb)."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "totalKg": 15,
+   "maxCm": [
+    50,
+    37,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "美國出發限一件手提加一件個人物品；合計 15 公斤沿用一般規定。",
+   "source": "https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html",
+   "quote": "passengers can only carry 1 piece of hand baggage and 1 personal item, such as a handbag, briefcase or laptop bag"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運與嬰兒車",
+   "text": "嬰兒票在計重航線可託運 10 公斤；往返美洲、非洲可託運 1 件 23 公斤，各艙等相同。每名嬰兒另可免費託運一台嬰兒車、折疊提籃或推車。",
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html",
+   "quote": "One stroller, collapsible carrycot, or pushchair per infant is accepted without charge."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "任何一件託運行李都不能超過 32 公斤。往返美洲、非洲時，經濟艙每件超過 23 公斤要付超重費。",
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html",
+   "quote": "a single piece of checked baggage can not exceed 32kg (70lb)"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "往返美洲、非洲每件三邊合計限 158 公分，158 到 300 公分之間要付超大行李費。其他航線每件上限 300 公分，件數不限，總重在額度內即可。",
+   "maxLinearCm": 300,
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html",
+   "quote": "maximum dimensions per bag should not exceed 300cm (length + width + height)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購行李",
+   "text": "多數航線按公斤計價，往返美洲、非洲按件計價，費率依區域而定。起飛前 6 小時以上在官網、客服中心或辦事處購買，最多可省 20%。",
+   "source": "https://www.qatarairways.com/en-us/optional-services-and-fees.html",
+   "quote": "save up to 20% when you buy extra baggage up to 6 hours before departure"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "QA"
+   ],
+   "title": "非洲往卡達超件費",
+   "text": "從非洲到卡達的經濟艙，加購一件 23 公斤為 130 美元，32 公斤為 220 美元。單件超重（23 到 32 公斤）或超大（158 到 300 公分）各 90 美元。",
+   "cabins": [
+    "economy"
+   ],
+   "oneWay": true,
+   "fee": "23 公斤 USD 130；32 公斤 USD 220；超重或超大各 USD 90",
+   "source": "https://www.qatarairways.com/en/baggage/excess.html"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國、加拿大線超件費",
+   "cabins": [
+    "economy"
+   ],
+   "text": "往返美國、加拿大的經濟艙，機場加購一件 23 公斤為 255 美元，32 公斤為 345 美元。單件超重（23 到 32 公斤）或超大（158 到 300 公分）各 90 美元。",
+   "fee": "23 公斤 USD 255；32 公斤 USD 345；超重或超大各 USD 90",
+   "source": "https://esim.holafly.com/trip-planning/qatar-airways-baggage-allowance/",
+   "quote": "the published airport price for an additional Economy bag weighing up to 23 kg is $255. A bag weighing up to 32 kg costs $345."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "各種運動器材都可算入免費託運額度，超過部分依運動器材的加購費率收費。三邊合計在計重航線限 300 公分，計件航線限 158 公分。",
+   "source": "https://www.qatarairways.com/en/baggage/sports-baggage.html"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器可算入託運額度。易碎樂器可帶進客艙，但要另外買一個座位，每個座位限重 75 公斤、長 120 公分，並須事先申請核准。",
+   "kg": 75,
+   "source": "https://www.qatarairways.com/en/legal/ancillary.html",
+   "quote": "the maximum weight allowed is 75kg per seat, and the maximum length is 120cm per seat"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶兩個行動電源，每個不超過 100 瓦時。只能隨身帶上機，不能託運。飛行中不能替行動電源充電，也不能放在頭頂置物櫃。",
+   "source": "https://www.qatarairways.com/en/travel-alerts.html",
+   "quote": "Maximum of two power banks permitted per passenger."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "電池可拆的智慧行李箱，託運前要取下電池並放進手提行李。電池固定、無法拆除的，託運與手提都不收。",
+   "source": "https://www.qatarairways.com/en-us/baggage/restricted.html"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "每位旅客可免費攜帶一台輪椅或一件輔具。電動輪椅與電動輔具以託運方式運送，部分輔具須事先取得核准。",
+   "source": "https://www.qatarairways.com/en/services-special/disability-and-medical.html",
+   "quote": "One wheelchair or mobility aid per passenger is permitted at no extra charge."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貴賓會員加額",
+   "text": "貴賓俱樂部銀卡加 15 公斤或 1 件，金卡加 20 公斤或 1 件，白金卡加 25 公斤或 2 件。限卡達航空營運的航班；搭其他寰宇一家航班依聯盟規定。",
+   "source": "https://www.qatarairways.com/en/Privilege-Club/fare-conditions.html",
+   "quote": "Platinum – 25 Kgs or 2 pieces; Gold – 20 Kgs or 1 piece; Silver – 15 Kgs or 1 piece"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Student Club 加額",
+   "text": "18 到 30 歲的 Student Club 會員可多帶 10 公斤或 1 件，限卡達航空營運的航班與會員本人。條款限酒紅卡等級，銀卡以上依會員等級加額。報到時須出示學生證明。",
+   "source": "https://www.qatarairways.com/en/student-club/terms.html"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "共掛與聯運航班",
+   "text": "行程含其他航空公司的航班時，由主要承運人的行李規定決定，額度可能較低。起訖於美國或加拿大的行程，全程適用起點那段的行李額度與收費。請以訂位確認信上的額度為準。",
+   "source": "https://www.qatarairways.com/en/partners-codeshare.html"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "混合艙等",
+   "text": "同一筆訂位混搭不同艙等時，全程適用最高艙等的託運額度。",
+   "source": "https://www.qatarairways.com/en/baggage/allowance.html"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物連同籠子最重 75 公斤可當託運行李，不論免費額度是否用完都要另外付費。客艙只收獵鷹。部分航站不收 32 公斤以上的寵物。",
+   "fee": "32 公斤以內：往返卡達 USD 200、其他 USD 350；32–75 公斤：USD 300、USD 450",
+   "source": "https://www.qatarairways.com/en-us/optional-services-and-fees.html"
+  }
+ ],
+ "gaps": [
+  "二次核對時官網與官方同業網站仍拒絕程式讀取，搜尋額度也已用完，網頁條文未能重開原頁；引文可能不是逐字原文。",
+  "沒有找到 2026 年新增經濟艙票種的公告；兩份第三方整理都只列 Lite、Classic、Convenience、Comfort。",
+  "網路預購折扣：官網摘要寫最多省 20%，Upgraded Points 另寫最多 70%，採 20%。",
+  "貴賓會員專屬優惠可在部分亞洲航線多帶 5 至 15 公斤，官網各站效期不一（2026/12/31 或 2027/3/31），且依訂位代碼而定，沒有列入額度。",
+  "美國出發的頭等、商務手提合計限重，官網沒有另外說明。",
+  "獵鷹進客艙的費用查不到。",
+  "舊資料只列卡達往返部分國家；官網寫「所有其他目的地」，已擴大為全部航線，並補上美洲、非洲其他國家與個人物品。",
+  "加購費各國網站金額不同，只列非洲–卡達與美國、加拿大線；計重航線的每公斤費率依區域對而定，沒有逐一列出。",
+  "特殊規則「美國、加拿大線超件費」：第三方資料（Holafly，2026 年 11 月）；23 公斤的價格與 Upgraded Points 相同。",
+  "特殊規則「共掛與聯運航班」：美國、加拿大部分為第三方資料（Holafly，2026 年 11 月）。"
+ ]
+}

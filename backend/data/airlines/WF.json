@@ -1,0 +1,250 @@
+{
+  "iata": "WF",
+  "name": "維德羅航空",
+  "nameEn": "Widerøe",
+  "country": "NO",
+  "website": "https://www.wideroe.no",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://help.wideroe.no/hc/en-gb/articles/29531904831378-Baggage-Rules",
+    "https://www.wideroe.no/en/booking/tickets/flex",
+    "https://www.wideroe.no/en/booking/tickets/full-flex",
+    "https://help.wideroe.no/hc/en-gb/articles/29532248723474-Special-Baggage",
+    "https://help.wideroe.no/hc/en-gb/articles/29532411699474-Prices-for-extra-baggage",
+    "https://wideroe.no/en/travel-information/baggage/cabin-baggage",
+    "https://www.alternativeairlines.com/wideroe",
+    "https://en.wikipedia.org/wiki/Wider%C3%B8e"
+  ],
+  "notes": "全機只有經濟艙，現行票種為 Mini、Smart、Flex、Full Flex；Economy Light、Economy 是舊票種名稱。Flex 與 Full Flex 在公共服務義務航線及指定航線含 1 件託運，其他航線含 2 件，但查不到航線清單，因此兩種額度都列出。官網與客服中心需通過瀏覽器驗證，未讀取原頁，規則取自搜尋引擎對官網頁面的摘要。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Mini",
+        "Smart",
+        "Flex／Full Flex 1 件方案",
+        "Flex／Full Flex 2 件方案"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Mini"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://help.wideroe.no/hc/en-gb/articles/29531904831378-Baggage-Rules",
+      "quote": "Mini includes no checked bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://help.wideroe.no/hc/en-gb/articles/29531904831378-Baggage-Rules",
+      "quote": "Smart, Flex and Full Flex all include at least one bag up to 23 kg on every route."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex／Full Flex 1 件方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "rbd": true,
+      "notes": "官網未列出適用航線，以訂位頁顯示為準。",
+      "source": "https://help.wideroe.no/hc/en-gb/articles/29531904831378-Baggage-Rules",
+      "quote": "public service obligation routes and selected routes gets 1 piece (max 23 kg), while other routes get 2 pieces (max 23 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex／Full Flex 2 件方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "rbd": true,
+      "notes": "官網未列出適用航線，以訂位頁顯示為準。",
+      "source": "https://help.wideroe.no/hc/en-gb/articles/29531904831378-Baggage-Rules",
+      "quote": "public service obligation routes and selected routes gets 1 piece (max 23 kg), while other routes get 2 pieces (max 23 kg)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart",
+        "Flex",
+        "Full Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 8,
+      "totalIncludesPersonal": true,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://wideroe.no/en/travel-information/baggage/cabin-baggage",
+      "quote": "hand-luggage piece (max 55x40x20 cm) and a small bag (max 40x30x15 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Mini"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://help.wideroe.no/hc/en-gb/articles/29531904831378-Baggage-Rules",
+      "quote": "one small personal item included"
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Flex 件數依航線不同",
+      "text": "Flex 與 Full Flex 在公共服務義務航線及部分指定航線只含 1 件 23 公斤託運行李，其他航線含 2 件。訂票前請看訂位頁顯示的件數。",
+      "source": "https://www.wideroe.no/en/booking/tickets/flex",
+      "quote": "On some flights, only 1 checked bag is included."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李費",
+      "text": "單件 23.1 至 32 公斤收超重費。若整件重行李是額外加購，國內線 900–1,350 挪威克朗，國際線 1,100 挪威克朗。",
+      "fee": "國內線 NOK 600–700；國際線 NOK 700",
+      "source": "https://help.wideroe.no/hc/en-gb/articles/29532411699474-Prices-for-extra-baggage",
+      "quote": "overweight from 23.1 to 32 kg"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過 32 公斤的行李",
+      "text": "單件超過 32 公斤、最重 45 公斤的行李，只有在無法拆分成較小件時才接受。",
+      "source": "https://help.wideroe.no/hc/en-gb/articles/29532248723474-Special-Baggage",
+      "quote": "bags above 32 kg (up to 45 kg) are accepted only if they can't be split into smaller items"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "可託運自行車，但不含在 Flex 的行李額度內，須另外付費。電動自行車與賽格威不接受。",
+      "fee": "國內線線上 NOK 500–600；機場 NOK 650–750",
+      "source": "https://help.wideroe.no/hc/en-gb/articles/29532248723474-Special-Baggage",
+      "quote": "Electric bicycles and Segways are not permitted."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滑雪器材",
+      "text": "最多可帶 2 件滑雪器材，合計不超過 23 公斤，不含在行李額度內。Flex 與 Full Flex 旅客可免費取得雪具保護袋，其他票種在機場購買 50 挪威克朗。",
+      "fee": "保護袋 NOK 50",
+      "source": "https://help.wideroe.no/hc/en-gb/articles/29532248723474-Special-Baggage",
+      "quote": "Skis are not included in the baggage allowance."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "行動電源最多 2 個，每個不超過 100Wh，須帶進客艙並隨身攜帶或放在座位區，不可放上方置物櫃。",
+      "source": "https://help.wideroe.no/hc/en-gb/articles/29531904831378-Baggage-Rules",
+      "quote": "up to 2 power banks into the cabin, each at most 100 Wh"
+    }
+  ],
+  "gaps": [
+    "Flex 與 Full Flex 只含 1 件的「指定航線」清單查不到，因此以兩個方案並列。",
+    "官網頁面需通過瀏覽器驗證，未讀取原頁，引文取自搜尋摘要，可能與原文略有出入。",
+    "託運行李長寬高合計 158 公分的上限，只見於官網舊版挪威文頁面與第三方 Alternative Airlines，無法確認是否現行，未寫入規則。",
+    "Mini 的個人物品尺寸依其他票種的小包尺寸填寫，官網摘要沒有單獨寫明。",
+    "嬰兒與嬰兒車、樂器、超大行李的規則，以及單純加購 23 公斤行李的價格，未能查到。",
+    "核對時官網與客服中心仍需瀏覽器驗證，搜尋額度也已用完，只能以蒐集階段留下的搜尋結果原文逐條比對，未取得新的來源。"
+  ]
+}

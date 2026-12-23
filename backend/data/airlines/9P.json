@@ -1,0 +1,411 @@
+{
+  "iata": "9P",
+  "name": "Fly Jinnah",
+  "nameEn": "Fly Jinnah",
+  "country": "PK",
+  "website": "https://www.flyjinnah.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.flyjinnah.com/en/plan/reservation/fare-types",
+    "https://www.flyjinnah.com/en/help/baggage-enquiries/checked-baggage_baggage-enquiries",
+    "https://www.flyjinnah.com/en/help/baggage-enquiries/hand-baggage_baggage-enquiries",
+    "https://www.flyjinnah.com/en/help/baggage-enquiries/excess-baggage",
+    "https://www.flyjinnah.com/en/help/baggage-enquiries/prohibited-items_baggage-enquiries",
+    "https://www.flyjinnah.com/en/help/faqs/frequently-asked-questions/baggage/infant-baggage-allowance",
+    "https://www.flyjinnah.com/en/help/faqs/frequently-asked-questions/special-assistance/baby-stroller",
+    "https://www.flyjinnah.com/en/about-us/conditions-of-carriage",
+    "https://www.flyjinnah.com/en/about-us/checked-baggage",
+    "https://www.flyjinnah.com/en/manage/add-extras/add-baggage"
+  ],
+  "notes": "全經濟艙的廉價航空，分 Basic、Value、Ultimate 三種票種，國內線與國際線額度不同。Basic 不含託運行李。國際線 Value 官網標示 20/30 公斤，實際額度依訂票時選的方案，票上會註明。單件不得超過 32 公斤。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "PK"
+      ],
+      "to": [
+        "PK"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.flyjinnah.com/en/plan/reservation/fare-types",
+      "quote": "Domestic flights: Checked Baggage | Basic: Chargeable"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value"
+      ],
+      "from": [
+        "PK"
+      ],
+      "to": [
+        "PK"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.flyjinnah.com/en/plan/reservation/fare-types",
+      "quote": "Domestic flights: Checked Baggage | Value: 23Kg (1pc)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultimate"
+      ],
+      "from": [
+        "PK"
+      ],
+      "to": [
+        "PK"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 46,
+      "maxLinearCm": 158,
+      "source": "https://www.flyjinnah.com/en/plan/reservation/fare-types",
+      "quote": "Domestic flights: Checked Baggage | Ultimate: 46Kg (2pcs)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.flyjinnah.com/en/plan/reservation/fare-types",
+      "quote": "International flights: Checked Baggage | Basic: Chargeable"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 20 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.flyjinnah.com/en/plan/reservation/fare-types",
+      "quote": "International flights: Checked Baggage | Value: 20/30 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value 30 公斤方案"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "rbd": true,
+      "maxLinearCm": 158,
+      "source": "https://www.flyjinnah.com/en/plan/reservation/fare-types",
+      "quote": "International flights: Checked Baggage | Value: 20/30 Kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultimate"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "source": "https://www.flyjinnah.com/en/plan/reservation/fare-types",
+      "quote": "International flights: Checked Baggage | Ultimate: 40Kg (2pcs)"
+    }
+  ],
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Value",
+        "Ultimate"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Value 20 公斤方案",
+        "Value 30 公斤方案",
+        "Ultimate"
+      ]
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        33,
+        25,
+        20
+      ],
+      "source": "https://www.flyjinnah.com/en/help/baggage-enquiries/hand-baggage_baggage-enquiries",
+      "quote": "up to 7 kg total cabin baggage plus an additional 3 kg for a personal item, including: 1 cabin bag: max 55 × 40 × 20 cm; 1 personal item: max 25 × 33 × 20 cm",
+      "notes": "免稅品也計入，手提與個人物品合計不得超過 10 公斤。"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購託運行李",
+      "text": "國際線可預購 20、30 或 40 公斤，國內線可預購 23、30 或 46 公斤，最多 2 件。機場只賣有限的重量方案，價格通常較高。",
+      "source": "https://www.flyjinnah.com/en/help/baggage-enquiries/checked-baggage_baggage-enquiries",
+      "quote": "International flights: 20 kg, 30 kg, or 40 kg (up to 2 pieces per passenger). [...] Domestic flights: 23 kg, 30 kg, or 46 kg (up to 2 pieces per passenger)."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "PK"
+      ],
+      "to": [
+        "PK"
+      ],
+      "title": "國內線超重費",
+      "text": "巴基斯坦國內線未預購或超出額度的行李，機場每公斤收 200 巴基斯坦盧比。",
+      "scope": "domestic",
+      "fee": "每公斤 PKR 200",
+      "source": "https://www.flyjinnah.com/en/help/baggage-enquiries/excess-baggage",
+      "quote": "Within Pakistan | Domestic | PKR 200"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "PK"
+      ],
+      "to": [
+        "@GCC"
+      ],
+      "title": "波灣航線超重費",
+      "text": "從巴基斯坦飛波灣國家，機場每公斤收 2,000 巴基斯坦盧比；從波灣國家飛巴基斯坦每公斤 60 至 70 阿聯迪拉姆。",
+      "fee": "每公斤 PKR 2,000／AED 60–70",
+      "source": "https://www.flyjinnah.com/en/help/baggage-enquiries/excess-baggage",
+      "quote": "Pakistan → GCC countries | PKR 2,000; GCC countries → Pakistan | AED 60–70"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "每件託運行李不得超過 32 公斤，總額度較高時也要分成兩件。",
+      "kg": 32,
+      "source": "https://www.flyjinnah.com/en/help/baggage-enquiries/checked-baggage_baggage-enquiries",
+      "quote": "If split into two bags, each bag must not exceed 32 kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸上限",
+      "text": "每件託運行李的長、寬、高合計不得超過 158 公分。形狀不規則、無法安全運送的行李可能不受理。",
+      "maxLinearCm": 158,
+      "source": "https://www.flyjinnah.com/en/help/baggage-enquiries/checked-baggage_baggage-enquiries",
+      "quote": "Each checked bag must not exceed 32 kg and 158 cm (62 inches) in total dimensions (length + width + height)."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒用品手提袋",
+      "text": "與未滿 2 歲嬰兒同行，可多帶 1 件 3 公斤以內的手提袋裝嬰兒用品，須能放在前方座位下，並在報到櫃檯申報。",
+      "pieces": 1,
+      "kg": 3,
+      "source": "https://www.flyjinnah.com/en/help/faqs/frequently-asked-questions/baggage/infant-baggage-allowance",
+      "quote": "you are entitled to one additional standard-sized hand baggage weighing up to 3 Kgs for items the infant may require during the flight."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車",
+      "text": "嬰兒車可推到登機門，登機前交給工作人員，抵達後領回，不占行李額度。若在報到時和其他行李一起託運，就會計入額度。",
+      "source": "https://www.flyjinnah.com/en/help/faqs/frequently-asked-questions/special-assistance/baby-stroller",
+      "quote": "It is not included in baggage allowance unless submitted at the time of check-in along with other baggage."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "行動電源只能隨身攜帶，不可託運，鋰離子電池不得超過 100 Wh。須放在前方椅袋或座位下的包包內，不可放頭頂置物櫃，全程關機，機上不可使用或充電。",
+      "source": "https://www.flyjinnah.com/en/help/baggage-enquiries/prohibited-items_baggage-enquiries",
+      "quote": "Power banks must be placed in carry-on baggage only. Storage onboard: Power banks must not be placed in overhead lockers"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "球棒、球桿與硬球",
+      "text": "棒球棒、壘球棒、板球棒、高爾夫球桿、撞球桿和硬式球類不可帶進客艙。網球、羽球和壁球拍不在此限。",
+      "source": "https://www.flyjinnah.com/en/about-us/conditions-of-carriage",
+      "quote": "sporting bats and clubs (including, for example, baseball and softball bats, golf clubs, cricket bats but excluding tennis, badminton and squash racquets)"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器超過手提行李的尺寸或重量，又想帶進客艙時，須加購同艙等的座位放置，視空位而定。",
+      "source": "https://www.flyjinnah.com/en/about-us/conditions-of-carriage",
+      "quote": "You must purchase one or more additional seats (subject to availability) in the same class of travel as You for the purpose of storing such permitted item next to You"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅重量限制",
+      "text": "輪椅等行動輔具超過 60 公斤時，須先經航空公司核准才能承運。",
+      "kg": 60,
+      "source": "https://www.flyjinnah.com/en/about-us/conditions-of-carriage",
+      "quote": "Wheelchair mobility aid more than 60Kg cannot be accepted unless approved by the airline"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "PK"
+      ],
+      "title": "滲滲泉水",
+      "text": "從沙烏地阿拉伯出發，每人可免費託運 1 瓶 5 公升的滲滲泉水。須在當地機場的授權門市購買，並使用空運專用密封包裝。",
+      "oneWay": true,
+      "pieces": 1,
+      "source": "https://www.flyjinnah.com/en/help/baggage-enquiries/checked-baggage_baggage-enquiries",
+      "quote": "passengers travelling from Saudi Arabia (KSA) are allowed to carry one 5-litre bottle of Zamzam water free of charge as checked baggage"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "客艙與貨艙都不收寵物。獵鷹例外，須事先取得同意並付費。",
+      "source": "https://www.flyjinnah.com/en/about-us/conditions-of-carriage",
+      "quote": "Except as provided below, We will not accept animals for carriage in both of cabin or hold."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "智慧行李箱",
+      "text": "智慧行李箱的鋰電池須可拆卸，帶進客艙時要完全關機；託運前須先拆下電池。電池無法拆卸的智慧行李箱，手提和託運都不收。",
+      "source": "https://www.flyjinnah.com/en/help/baggage-enquiries/prohibited-items_baggage-enquiries",
+      "quote": "Smart bags with non-removable lithium batteries are not acceptable."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動滑板車與平衡車",
+      "text": "電動滑板車、電動滑板、平衡車和電動獨輪車等裝有大型鋰電池的代步工具，手提和託運都不收。",
+      "source": "https://www.flyjinnah.com/en/help/baggage-enquiries/prohibited-items_baggage-enquiries",
+      "quote": "Self balancing devices with large lithium batteries [...] either as Carry on or Checked baggage due to the presence of large lithium batteries."
+    }
+  ],
+  "gaps": [
+    "國際線 Value 標示「20/30 Kg」，官網沒說明哪些航線或方案適用哪一種，因此拆成兩筆。",
+    "單件尺寸上限有兩種寫法：行李說明頁 158 公分、舊版託運頁 160 公分，採用較嚴格的 158 公分。",
+    "搜尋結果中另有舊版手提規則（合計 10 公斤），現行頁面為 7 公斤加 3 公斤個人物品。",
+    "備用電池頁的 20 顆上限寫的是「Air Arabia」，可能沿用母公司文字，未採用。",
+    "查無大型運動器材費用及超大件費用。"
+  ]
+}

@@ -1,0 +1,454 @@
+{
+ "iata": "NT",
+ "name": "賓特航空",
+ "nameEn": "Binter Canarias",
+ "country": "ES",
+ "website": "https://www.bintercanarias.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://contenido.bintercanarias.com/condiciones-tarifas",
+  "https://elblog.bintercanarias.com/blog/que-incluye-tu-billete-de-binter-guia-completa-de-servicios-de-la-aerolinea",
+  "https://www.bintercanarias.com/en/information/hand-luggage",
+  "https://agencias.bintercanarias.com/articulo/661",
+  "https://agencias.bintercanarias.com/articulo/367",
+  "https://www.bintercanarias.com/es/corporativo/noticias/12502/binter-lanza-su-clase-premium-en-las-rutas-con-dakar-y-nuakchot-tras-su-incorporacin-en-la-conexin-con-madrid",
+  "https://www.bintercanarias.com/assets/documents/info/articulos_prohibidos_en_aeronaves.pdf",
+  "https://www.bintercanarias.com/assets/documents/info/Info_baterias_litio.pdf",
+  "https://elblog.bintercanarias.com/blog/guia-completa-para-viajar-con-ninos-en-avion-requisitos-documentacion-y-consejos-practicos",
+  "https://elblog.bintercanarias.com/blog/todo-lo-que-debes-saber-sobre-el-nuevo-bintermas-en-2026-tu-fidelidad-recompensada-al-maximo",
+  "https://elblog.bintercanarias.com/blog/consejos-para-viajar-con-mascotas",
+  "https://www.bintercanarias.com/en/information/pets"
+ ],
+ "notes": "加那利群島島際線與馬德拉－聖港線所有票價都含 20 公斤託運；其他西班牙國內線與國際線依票種計算。Premium 只在馬德里、達卡、諾克少線販售，前排鄰座留空並含貴賓室，列為商務艙。主站與旅行社網站無法直接讀取，相關規則取自搜尋引擎顯示的官網內容；票價條件頁與官方部落格有直接讀取。旅行社網站的頁面沒有日期，費用可能已變動。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Plus",
+    "FlexiPlus"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "LPA",
+    "TFN",
+    "TFS",
+    "ACE",
+    "FUE",
+    "SPC",
+    "VDE",
+    "GMZ"
+   ],
+   "to": [
+    "LPA",
+    "TFN",
+    "TFS",
+    "ACE",
+    "FUE",
+    "SPC",
+    "VDE",
+    "GMZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://elblog.bintercanarias.com/blog/que-incluye-tu-billete-de-binter-guia-completa-de-servicios-de-la-aerolinea",
+   "quote": "En los vuelos interinsulares, todos los billetes, incluso los de las tarifas más económicas como Superpromo, incluyen equipaje facturado de hasta 20 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "FNC"
+   ],
+   "to": [
+    "PXO"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://elblog.bintercanarias.com/blog/que-incluye-tu-billete-de-binter-guia-completa-de-servicios-de-la-aerolinea",
+   "quote": "En los vuelos interinsulares, todos los billetes, incluso los de las tarifas más económicas como Superpromo, incluyen equipaje facturado de hasta 20 kg en vuelos entre las Islas Canarias o entre Madeira y Porto Santo"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://contenido.bintercanarias.com/condiciones-tarifas",
+   "quote": "Condiciones de la tarifa: Basic. Equipaje facturado (Franquicia): NO"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://contenido.bintercanarias.com/condiciones-tarifas",
+   "quote": "Condiciones de la tarifa: Plus. Equipaje facturado (Franquicia): 1 bulto de hasta 23 Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "FlexiPlus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://contenido.bintercanarias.com/condiciones-tarifas",
+   "quote": "Condiciones de la tarifa: Flexiplus. Equipaje facturado (Franquicia): 2 bultos de hasta 23 Kg cada uno"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium",
+    "Premium/Comfort"
+   ],
+   "from": [
+    "LPA",
+    "TFN",
+    "TFS",
+    "ACE",
+    "FUE",
+    "SPC",
+    "VDE",
+    "GMZ"
+   ],
+   "to": [
+    "MAD",
+    "DSS",
+    "NKC"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://contenido.bintercanarias.com/condiciones-tarifas",
+   "quote": "Condiciones de la tarifa: Premium. Equipaje facturado (Franquicia): 2 bultos de hasta 23 Kg cada uno"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "LPA",
+    "TFN",
+    "TFS",
+    "ACE",
+    "FUE",
+    "SPC",
+    "VDE",
+    "GMZ"
+   ],
+   "to": [
+    "LPA",
+    "TFN",
+    "TFS",
+    "ACE",
+    "FUE",
+    "SPC",
+    "VDE",
+    "GMZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    45,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://elblog.bintercanarias.com/blog/que-incluye-tu-billete-de-binter-guia-completa-de-servicios-de-la-aerolinea",
+   "quote": "equipaje de mano de hasta 8 kg con dimensiones máximas de 45 cm x 35 cm x 25 cm en la flota ATR, o 52 cm x 40 cm x 25 cm en la flota Embraer"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    52,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://elblog.bintercanarias.com/blog/que-incluye-tu-billete-de-binter-guia-completa-de-servicios-de-la-aerolinea",
+   "quote": "equipaje de mano de hasta 8 kg con dimensiones máximas de 45 cm x 35 cm x 25 cm en la flota ATR, o 52 cm x 40 cm x 25 cm en la flota Embraer"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium",
+    "Premium/Comfort"
+   ],
+   "from": [
+    "LPA",
+    "TFN",
+    "TFS",
+    "ACE",
+    "FUE",
+    "SPC",
+    "VDE",
+    "GMZ"
+   ],
+   "to": [
+    "MAD",
+    "DSS",
+    "NKC"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    52,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://elblog.bintercanarias.com/blog/que-incluye-tu-billete-de-binter-guia-completa-de-servicios-de-la-aerolinea",
+   "quote": "equipaje de mano de hasta 8 kg con dimensiones máximas de 45 cm x 35 cm x 25 cm en la flota ATR, o 52 cm x 40 cm x 25 cm en la flota Embraer"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "title": "ATR 與 Embraer 的隨身尺寸",
+   "text": "ATR 螺旋槳機的隨身行李上限為 45×35×25 公分，Embraer 噴射機為 52×40×25 公分，都是 8 公斤。行程混用兩種機型時以 Embraer 尺寸為準；放不進 ATR 置物櫃的行李在機門交運並在機邊領回，不另收費。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.bintercanarias.com/en/information/hand-luggage",
+   "quote": "45cm x 35cm x 25cm for the ATR fleet, and 52cm x 40cm x 25cm for the Embraer fleet"
+  },
+  {
+   "category": "infant",
+   "title": "嬰兒與嬰兒車",
+   "text": "嬰兒沒有隨身行李額度。嬰兒車可以攜帶，但一定要放貨艙，可在報到時託運或在登機門交給地勤。官方部落格說多數情況不另收費。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://elblog.bintercanarias.com/blog/guia-completa-para-viajar-con-ninos-en-avion-requisitos-documentacion-y-consejos-practicos",
+   "quote": "en la mayoría de los casos se permite facturar o llevar el carro del bebé sin coste adicional"
+  },
+  {
+   "category": "mobility",
+   "title": "輪椅",
+   "text": "需要輪椅的旅客若已在訂位註明行動協助，自用輪椅視為個人物品，不收超額行李費。附電池的輪椅須先斷電、絕緣並固定電池。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://agencias.bintercanarias.com/articulo/367",
+   "quote": "Las sillas de ruedas accionadas mecánicamente tendrán la consideración de artículos o accesorios personales del pasajero y por tanto no estarán sujetas a cargos de exceso de equipaje"
+  },
+  {
+   "category": "extra_piece",
+   "title": "加購託運行李（島際線以外）",
+   "text": "西班牙國內線與國際線可加購 1 件 23 公斤託運行李，須視貨艙空間而定。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "Basic 25 歐元；Plus、FlexiPlus、Premium 60 歐元",
+   "source": "https://contenido.bintercanarias.com/condiciones-tarifas",
+   "quote": "Equipaje Extra Facturado: Basic 25 €; Plus, Flexiplus, Premium 60 €"
+  },
+  {
+   "category": "extra_piece",
+   "title": "島際線超額行李",
+   "text": "加那利群島島際線超過 20 公斤的部分按公斤收費，單價依航線而異，在機場付款。",
+   "from": [
+    "LPA",
+    "TFN",
+    "TFS",
+    "ACE",
+    "FUE",
+    "SPC",
+    "VDE",
+    "GMZ"
+   ],
+   "to": [
+    "LPA",
+    "TFN",
+    "TFS",
+    "ACE",
+    "FUE",
+    "SPC",
+    "VDE",
+    "GMZ"
+   ],
+   "source": "https://agencias.bintercanarias.com/articulo/661",
+   "quote": "El precio por kg varía según el trayecto a realizar"
+  },
+  {
+   "category": "overweight",
+   "title": "超重費與單件上限",
+   "text": "西班牙國內線與國際線的託運行李每件以 23 公斤為限，超過 23 公斤至 32 公斤要付超重費。單件超過 32 公斤不收。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "每件 60 歐元",
+   "source": "https://agencias.bintercanarias.com/articulo/661",
+   "quote": "no se podrá facturar bultos con peso superior a 32 Kg"
+  },
+  {
+   "category": "sports",
+   "title": "運動器材",
+   "text": "島際線 23 公斤以下的運動器材可算進託運額度。其他航線的自行車與衝浪板不含在額度內：自行車須裝箱或裝袋，上限 137×94×40 公分，衝浪板 160×60×30 公分，都是 23 公斤，超過時按大型行李收費。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "23 公斤以內 50 歐元；大型或最重 32 公斤 75 歐元",
+   "source": "https://agencias.bintercanarias.com/articulo/367",
+   "quote": "Medidas estándar 40cm (ancho) x 137cm (largo) x 94cm (alto) y peso máximo de 23kg. Si supera medidas y/o peso se cobrará como equipaje BULK."
+  },
+  {
+   "category": "instrument",
+   "title": "樂器",
+   "text": "易碎或貴重的樂器可另購一個座位帶進客艙，每個座位上限 75 公斤，不計入行李額度。須先提出物品種類、重量與尺寸並獲得確認。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://agencias.bintercanarias.com/articulo/367",
+   "quote": "El límite de peso máximo es de 75 kg por asiento reservado."
+  },
+  {
+   "category": "battery",
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池只能放隨身行李，每人最多 2 個行動電源，每個 100 瓦時以下。100 至 160 瓦時須先獲航空公司同意，超過 160 瓦時不收。行動電源要放在前方座位下，不可放置物櫃，機上不可使用或充電。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.bintercanarias.com/assets/documents/info/articulos_prohibidos_en_aeronaves.pdf",
+   "quote": "Los powerbanks están limitados a 2 unidades de máximo 100 Wh / 2 g por persona"
+  },
+  {
+   "category": "restricted",
+   "title": "電動自行車與滑板車",
+   "text": "裝有電池的自行車、滑板車、平衡車等個人電動載具，不能託運也不能帶上機。空拍機的電池須拆下，拆不下來的不收。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.bintercanarias.com/assets/documents/info/Info_baterias_litio.pdf",
+   "quote": "Está prohibido llevar bicicletas, patinetes, hoverboards, scooters, segways y similares equipados con baterías"
+  },
+  {
+   "category": "member",
+   "title": "BinterMás 會員",
+   "text": "會員達到銀級以上可享額外託運行李。旅行社網站寫明銀級與金級搭乘島際線以外的西班牙國內線與國際線時，可多帶 1 件 9 公斤。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://agencias.bintercanarias.com/articulo/661",
+   "quote": "podrán disfrutar de una franquicia adicional de 9 kilos en un único bulto"
+  },
+  {
+   "category": "pet",
+   "title": "寵物",
+   "text": "小型寵物含提籠 8 公斤以下可進客艙，提籠上限 45×35×25 公分，超過 8 公斤須放貨艙。",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "客艙：島際線 14 歐元、馬德拉－聖港 9 歐元、其他航線 25 歐元",
+   "source": "https://elblog.bintercanarias.com/blog/consejos-para-viajar-con-mascotas",
+   "quote": "El peso del transportín más el del animal no puede superar los 8 kilos"
+  }
+ ],
+ "gaps": [
+  "主站 bintercanarias.com 封鎖自動讀取，agencias.bintercanarias.com 連線逾時，兩站的規則只依搜尋結果顯示的內容，部分 quote 為搜尋摘要文字，未能逐字核對。",
+  "島際線額度有兩種說法：官方部落格的票價說明與旅行社網站為 20 公斤，Airpass 文章寫 23 公斤。採用 20 公斤。",
+  "馬德拉－聖港線依官方部落格為 20 公斤，第三方網站多寫 23 公斤。",
+  "第 2 件託運的費用不一致：旅行社網站另寫國內線 75 歐元、國際線 150 歐元；採用票價條件頁的 25 與 60 歐元。",
+  "票價條件頁寫 Premium 只限馬德里，2026 年新聞稿說 4 月 6 日起擴大到達卡與諾克少，採用新聞稿。",
+  "部落格沒有寫明島際線 20 公斤是否為單件上限，也查不到託運行李尺寸上限、超大費與嬰兒託運額度。",
+  "不確定馬德拉、摩洛哥等國際線是否由 ATR 執飛；該類航班隨身尺寸應以 45×35×25 公分為準。",
+  "寵物進客艙的島際線費用不一致：官網寵物頁為 14 歐元，官方部落格寫約 9 歐元，採用寵物頁。",
+  "旅行社網站一處寫隨身物品上限 6 公斤，與票價條件頁及部落格的 8 公斤不符，採用 8 公斤。",
+  "本次重新開啟並核對了票價條件頁、票價比較圖與官方部落格；主站和旅行社網站仍無法開啟，超重費、運動器材、樂器、輪椅與會員規則未能開啟原頁核對。"
+ ]
+}

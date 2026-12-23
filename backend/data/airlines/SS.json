@@ -1,0 +1,663 @@
+{
+ "iata": "SS",
+ "name": "Corsair",
+ "nameEn": "Corsair",
+ "country": "FR",
+ "website": "https://www.flycorsair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+  "https://www.flycorsair.com/fr/information/bagages/bagage-soute",
+  "https://www.flycorsair.com/en/legal/fare-conditions",
+  "https://www.flycorsair.com/en/legal/general-sale-and-transport-conditions",
+  "https://www.flycorsair.com/en/information/luggage/cabin-luggage",
+  "https://www.flycorsair.com/en/information/luggage/additional-luggage",
+  "https://www.flycorsair.com/en/information/luggage/excess-luggage",
+  "https://www.flycorsair.com/en/information/luggage/special-luggage",
+  "https://www.flycorsair.com/en/information/before-flight/transport-animal"
+ ],
+ "notes": "法國航空公司，從巴黎飛法屬加勒比海、留尼旺、馬約特、模里西斯、馬達加斯加與西非。經濟艙分 Basic、Classic、Flex，額度依航線而異，模里西斯出發與飛往模里西斯也不同。豪經與商務艙同艙各票種額度相同。以上只適用 Corsair 自家執飛航班，合作航空的航段依該公司規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Economy Classic",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Eco Basic",
+    "Basic"
+   ],
+   "from": [
+    "FR",
+    "GP",
+    "MQ",
+    "RE",
+    "YT"
+   ],
+   "to": [
+    "FR",
+    "GP",
+    "MQ",
+    "RE",
+    "YT"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "Basic fare: no checked baggage included between mainland France and the French Caribbean, Réunion and Mayotte, or from mainland France to Mauritius."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Eco Classic",
+    "Classic",
+    "Economy Flex",
+    "Economy Flexible",
+    "Eco Flex",
+    "Eco Flexible",
+    "Flex"
+   ],
+   "from": [
+    "FR",
+    "GP",
+    "MQ",
+    "RE",
+    "YT"
+   ],
+   "to": [
+    "FR",
+    "GP",
+    "MQ",
+    "RE",
+    "YT"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "Classic and Flex fares between mainland France, the French Caribbean, Réunion, Mayotte and Mauritius: 1 piece of baggage weighing up to 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Eco Basic",
+    "Basic"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "MU"
+   ],
+   "oneWay": true,
+   "pieces": 0,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "Basic fare: no checked baggage included between mainland France and the French Caribbean, Réunion and Mayotte, or from mainland France to Mauritius."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Eco Classic",
+    "Classic",
+    "Economy Flex",
+    "Economy Flexible",
+    "Eco Flex",
+    "Eco Flexible",
+    "Flex"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "MU"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "Classic and Flex fares between mainland France, the French Caribbean, Réunion, Mayotte and Mauritius: 1 piece of baggage weighing up to 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Eco Basic",
+    "Basic"
+   ],
+   "from": [
+    "MU"
+   ],
+   "to": [
+    "FR"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "1 piece of baggage of 23 kg included between Paris and Africa (Mali, Côte d'Ivoire, Benin), between Paris and Madagascar, and from Mauritius."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Eco Classic",
+    "Classic"
+   ],
+   "from": [
+    "MU"
+   ],
+   "to": [
+    "FR"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "From Mauritius, the Classic fare includes 2 pieces of baggage of 23 kg each."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "Economy Flexible",
+    "Eco Flex",
+    "Eco Flexible",
+    "Flex"
+   ],
+   "from": [
+    "MU"
+   ],
+   "to": [
+    "FR"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "Classic and Flex fares between mainland France, the French Caribbean, Réunion, Mayotte and Mauritius: 1 piece of baggage weighing up to 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Eco Basic",
+    "Basic"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "CI",
+    "ML",
+    "BJ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "1 piece of baggage of 23 kg included between Paris and Africa (Mali, Côte d'Ivoire, Benin), between Paris and Madagascar, and from Mauritius."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Eco Classic",
+    "Classic",
+    "Economy Flex",
+    "Economy Flexible",
+    "Eco Flex",
+    "Eco Flexible",
+    "Flex"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "CI",
+    "ML",
+    "BJ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "Classic and Flex fares between Paris and Africa (Mali, Côte d'Ivoire, Benin): 2 pieces of checked baggage of 23 kg each included."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Eco Basic",
+    "Basic",
+    "Economy Classic",
+    "Eco Classic",
+    "Classic"
+   ],
+   "from": [
+    "FR",
+    "RE",
+    "YT"
+   ],
+   "to": [
+    "MG"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "Between Paris and Madagascar: 1 piece of baggage of 23 kg included with the Classic fare, 2 pieces of baggage of 23 kg each with the Flex fare."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "Economy Flexible",
+    "Eco Flex",
+    "Eco Flexible",
+    "Flex"
+   ],
+   "from": [
+    "FR",
+    "RE",
+    "YT"
+   ],
+   "to": [
+    "MG"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "Between Paris and Madagascar: 1 piece of baggage of 23 kg included with the Classic fare, 2 pieces of baggage of 23 kg each with the Flex fare."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "You are entitled to 2 pieces of baggage of up to 23 kg each on all destinations except Africa (Mali, Côte d'Ivoire, Benin)",
+   "notes": "單件高度上限 95 公分。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CI",
+    "ML",
+    "BJ"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "For destinations in Africa (Mali, Côte d'Ivoire, Benin), the allowance is 2 x 32 kg.",
+   "notes": "單件高度上限 95 公分。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "You are entitled to 2 pieces of baggage of up to 32 kg each (height + length + width = 158 cm maximum and 95 cm maximum height per piece).",
+   "notes": "單件高度上限 95 公分。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.flycorsair.com/en/information/luggage/cabin-luggage",
+   "quote": "1 piece of hand baggage and 1 accessory are included, for a maximum combined weight of 12 kg."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.flycorsair.com/en/information/luggage/cabin-luggage",
+   "quote": "1 piece of hand baggage and 1 accessory are included, for a maximum combined weight of 18 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://www.flycorsair.com/en/information/luggage/cabin-luggage",
+   "quote": "1 piece of hand baggage and 1 accessory are included, for a maximum combined weight of 18 kg."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲嬰兒可託運 1 件 10 公斤行李，另可免費託運嬰兒車、汽車座椅或旅行床 1 件。嬰兒沒有手提額度，用品須放進大人的手提行李。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "In the hold, 1 piece of baggage weighing up to 10 kg (height + length + width = 158 cm maximum)."
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "學生票價",
+   "text": "18 至 29 歲學生購買學生票價，經濟艙含 2 件 23 公斤託運，須出示當年度在學證明。促銷票價不適用。",
+   "cabins": [
+    "economy"
+   ],
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "an allowance of 2 pieces of baggage of 23 kg each per journey is granted for any ticket purchased at the student fare"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GP",
+    "MQ"
+   ],
+   "title": "瓜地洛普與馬丁尼克青年票價",
+   "text": "12 至 24 歲旅客往返瓜地洛普或馬丁尼克，購買青年票價時，經濟艙含 2 件 23 公斤託運。促銷票價不適用。",
+   "cabins": [
+    "economy"
+   ],
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "For young people (12-24 years old) travelling to or from Fort-de-France or Pointe-à-Pitre, an allowance of 2 pieces of baggage of 23 kg is granted"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購行李",
+   "text": "加購件每件限重，經濟艙與豪經艙 23 公斤（西非豪經 32 公斤），商務艙 32 公斤。每人含免費額度最多 9 件，售出不退。西非與馬達加斯加線第 1 件，Basic 票種 70 歐元，其他票種 180 歐元。起飛前 24 小時內購買較貴。",
+   "fee": "法國至加勒比海、印度洋 70 至 120 歐元；至西非、馬達加斯加 70 至 220 歐元；留尼旺至馬約特、馬達加斯加 30 至 50 歐元",
+   "source": "https://www.flycorsair.com/en/information/luggage/additional-luggage",
+   "quote": "Additional baggage is limited to 9 pieces per passenger, base allowance included."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "每件託運行李最重 32 公斤。經濟艙行李超出 1 至 9 公斤，每件每航程收費 200 歐元。豪經艙同樣最多可超出 9 公斤，官網未列金額。",
+   "kg": 32,
+   "fee": "經濟艙每件每航程 200 歐元",
+   "source": "https://www.flycorsair.com/en/information/luggage/excess-luggage",
+   "quote": "€200 per bag and per journey in Economy class, for any excess between 1 and 9 kg"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計 159 至 300 公分的行李須付超大費，300 公分以上不收。經濟艙與豪經艙單件限 23 公斤，商務艙限 32 公斤。",
+   "maxLinearCm": 300,
+   "fee": "法屬加勒比海、留尼旺、馬約特 100 歐元；非洲、模里西斯 300 歐元",
+   "source": "https://www.flycorsair.com/en/information/luggage/special-luggage",
+   "quote": "your baggage must measure between 159 cm and 300 cm (total H + W + L)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球袋免費",
+   "text": "高爾夫球袋在免費額度之外可另外免費託運，須單獨裝袋，最重 20 公斤。",
+   "kg": 20,
+   "source": "https://www.flycorsair.com/en/information/luggage/special-luggage",
+   "quote": "Golf bags will be carried free of charge in a container separate from your baggage allowance, for a maximum weight of 20 kg"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "其他運動器材",
+   "text": "尺寸與重量符合艙等額度的運動器材，可代替 1 件免費託運行李，超出則付定額費。單件上限：自行車與滑雪裝備 23 公斤，潛水裝備 20 公斤，衝浪板 32 公斤、300 公分。長板一律另收費。",
+   "source": "https://www.flycorsair.com/en/information/luggage/special-luggage",
+   "quote": "The sports equipment mentioned above can be carried free of charge and included in the baggage allowance of your fare class instead of the included checked baggage"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器三邊合計 115 公分內可代替手提行李上機。託運須裝硬盒並在 158 公分內，超過 300 公分或 32 公斤須先徵得客服同意。額度外的樂器另收費。",
+   "source": "https://www.flycorsair.com/en/information/luggage/special-luggage",
+   "quote": "In the cabin: their dimensions must not exceed 115 cm and they replace the cabin baggage allowed on your ticket."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池",
+   "text": "備用電池只能隨身，不可託運。100 至 160 Wh 的備用電池每人最多 2 顆。官網未另列行動電源規定。",
+   "source": "https://www.flycorsair.com/en/information/luggage/cabin-luggage",
+   "quote": "Spare batteries are limited to 2 in the cabin and prohibited in the hold."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動代步工具與舊款筆電",
+   "text": "電動自行車、電動滑板車、懸浮滑板與平衡車禁止託運。15 吋 MacBook Pro 不可託運，只能隨身，且全程不得使用或充電。",
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "the transport of MAC BOOK PRO 15'' laptops is strictly prohibited in checked baggage but remains permitted in cabin baggage"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動輔具",
+   "text": "行動不便旅客可在免費額度外，免費託運 2 件行動輔具（如輪椅、助行器）與 1 件醫療器材，最晚須在起飛 48 小時前通知。",
+   "source": "https://www.flycorsair.com/en/information/luggage/special-luggage",
+   "quote": "CORSAIR will carry free of charge in the hold, in addition to the baggage allowance, two pieces of mobility equipment"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Club Corsair 會員加額",
+   "text": "金卡與白金卡會員可多託運 1 件，經濟艙與豪經艙 23 公斤，商務艙 32 公斤。經濟艙票價原本不含託運者不適用。",
+   "pieces": 1,
+   "source": "https://www.flycorsair.com/en/information/luggage/checked-luggage",
+   "quote": "one extra piece of 23 kg baggage in Economy class, provided you have purchased a fare including at least 1 piece of checked baggage"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物須在 72 小時前預訂並付費。連袋 8 公斤內、三邊合計 115 公分內可進客艙，更重者走貨艙，上限 50 公斤。往返模里西斯不接受客艙寵物，巴黎飛模里西斯連貨艙也不收。",
+   "fee": "客艙：法屬加勒比海、留尼旺、馬約特 75，非洲、馬達加斯加 150 歐元；貨艙分別為 150、300 歐元，模里西斯出發 300 歐元",
+   "source": "https://www.flycorsair.com/en/information/before-flight/transport-animal",
+   "quote": "The total weight (animal + container) must not exceed 8 kg. If it does, the animal must travel in the hold."
+  }
+ ],
+ "gaps": [
+  "馬達加斯加線 Classic 額度互相矛盾：票價條件頁與運送條款為 2 件，託運行李頁為 1 件。本檔採網站地圖更新日較新的託運行李頁。",
+  "馬達加斯加線豪經額度，運送條款寫 2 件 32 公斤，其他官網頁面都是 2 件 23 公斤，本檔採後者。",
+  "留尼旺與馬約特往返馬達加斯加的額度，託運行李頁只寫巴黎出發，本檔依票價條件頁的「往返馬達加斯加」比照辦理。",
+  "官網未提到行動電源的個別規定，只有備用電池的說明。",
+  "樂器與運動器材的加收金額只在訂位時顯示。",
+  "運送條款寫巴黎飛模里西斯不收貨艙寵物，寵物頁的部分段落仍列出巴黎往返模里西斯的貨艙價格，本檔採運送條款。"
+ ]
+}

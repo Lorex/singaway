@@ -1,0 +1,1053 @@
+{
+ "iata": "FV",
+ "name": "俄羅斯國家航空",
+ "nameEn": "Rossiya Airlines",
+ "country": "RU",
+ "website": "https://www.rossiya-airlines.ru",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+  "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+  "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/",
+  "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/flights-with-pets/",
+  "https://www.rossiya-airlines.ru/en/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+  "https://ir.aeroflot.ru/ru/novosti/article/57531/",
+  "https://avia.tutu.ru/airline/aeroflot/"
+ ],
+ "notes": "俄航集團子公司，多數航班以 SU 6001–6999 編號銷售，適用俄航票種（計件）。SU/FV 5501–5999 的埃及航線另採計重，逐航線、逐方向不同，官網額度適用 2026-10-25 至 2027-03-27。舒適艙（Comfort）歸為豪經。同一航線若以 SU 6001–6999 編號銷售，應依計件規則，請以機票所載為準。經濟艙 Budget 票種名取自第三方資料。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Lite",
+    "Base",
+    "Classic",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Base",
+    "Classic"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Light",
+    "Лайт",
+    "Shuttle",
+    "Шаттл"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Класс Эконом — группа тарифов «Лайт»: Норма бесплатного багажа не предусмотрена; тарифам без включенной нормы (группы тарифов Лайт и Шаттл)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Оптимум",
+    "Budget",
+    "Бюджет"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Класс Эконом — все остальные группы тарифов, за исключением группы тарифов «Лайт»: 1 место не более 23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Максимум"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Класс Эконом — группа «Максимум»: 2 места не более 23 кг каждое"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Lite",
+    "Light",
+    "Лайт"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Класс Комфорт — группа тарифов «Лайт»: Норма бесплатного багажа не предусмотрена"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Classic",
+    "Оптимум",
+    "Base",
+    "Базовый"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Класс Комфорт — группа тарифов «Оптимум» и «Базовый»: 1 место не более 23 кг"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Flex",
+    "Максимум"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Класс Комфорт — группы тарифов «Максимум»: 2 места не более 23 кг каждое"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Base",
+    "Базовый"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Класс Бизнес — тариф «Базовый»: 1 место не более 32 кг"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Classic",
+    "Оптимум",
+    "Flex",
+    "Максимум"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Класс Бизнес — прочие тарифы: 2 места не более 32 кг каждое"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SVO",
+    "VKO",
+    "DME",
+    "ZIA"
+   ],
+   "to": [
+    "HRG"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 11,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Москва - Хургада: 11 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HRG"
+   ],
+   "to": [
+    "SVO",
+    "VKO",
+    "DME",
+    "ZIA"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 11,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Хургада - Москва: 11 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SVO",
+    "VKO",
+    "DME",
+    "ZIA"
+   ],
+   "to": [
+    "SSH"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 10,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Москва - Шарм-эль-Шейх: 10 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SSH"
+   ],
+   "to": [
+    "SVO",
+    "VKO",
+    "DME",
+    "ZIA"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 11,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Шарм-эль-Шейх - Москва: 11 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "UFA"
+   ],
+   "to": [
+    "HRG"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 15,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Уфа - Хургада: 15 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HRG"
+   ],
+   "to": [
+    "UFA"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 15,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Хургада - Уфа: 15 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "UFA"
+   ],
+   "to": [
+    "SSH"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 14,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Уфа - Шарм-эль-Шейх: 14 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SSH"
+   ],
+   "to": [
+    "UFA"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 18,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Шарм-эль-Шейх - Уфа: 18 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GOJ"
+   ],
+   "to": [
+    "HRG"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 13,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Нижний Новгород - Хургада: 13 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HRG"
+   ],
+   "to": [
+    "GOJ"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 10,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Хургада - Нижний Новгород: 10 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GOJ"
+   ],
+   "to": [
+    "SSH"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 13,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Нижний Новгород - Шарм-эль-Шейх: 13 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SSH"
+   ],
+   "to": [
+    "GOJ"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 13,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Шарм-эль-Шейх - Нижний Новгород: 13 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KUF"
+   ],
+   "to": [
+    "SSH"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 20,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Самара - Шарм-эль-Шейх: 20 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SSH"
+   ],
+   "to": [
+    "KUF"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 20,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Шарм-эль-Шейх - Самара: 20 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KUF"
+   ],
+   "to": [
+    "HRG"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 20,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Самара - Хургада: 20 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HRG"
+   ],
+   "to": [
+    "KUF"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 20,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Хургада - Самара: 20 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KZN"
+   ],
+   "to": [
+    "HRG"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 14,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Казань - Хургада: 14 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HRG"
+   ],
+   "to": [
+    "KZN"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 14,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Хургада - Казань: 14 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KZN"
+   ],
+   "to": [
+    "SSH"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 15,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Казань - Шарм-эль-Шейх: 15 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SSH"
+   ],
+   "to": [
+    "KZN"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 17,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Шарм-эль-Шейх - Казань: 17 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SVX"
+   ],
+   "to": [
+    "HRG"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 11,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Екатеринбург - Хургада: 11 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HRG"
+   ],
+   "to": [
+    "SVX"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 12,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Хургада - Екатеринбург: 12 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SVX"
+   ],
+   "to": [
+    "SSH"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 10,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Екатеринбург - Шарм-эль-Шейх: 10 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SSH"
+   ],
+   "to": [
+    "SVX"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 14,
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Шарм-эль-Шейх - Екатеринбург: 14 кг (Норма провоза багажа с 25.10.2026 по 27.03.2027)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 120,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "В классе Эконом и Комфорт: Вес не более 10 кг; Не превышает 120 см по сумме 3-х измерений (55 см х 40 см х 25 см)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 120,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "В классе Эконом и Комфорт: Вес не более 10 кг; Не превышает 120 см по сумме 3-х измерений (55 см х 40 см х 25 см)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 120,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "В классе Бизнес: Вес не более 15 кг; Не превышает 120 см по сумме 3-х измерений (55 см х 40 см х 25 см)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SVO",
+    "VKO",
+    "DME",
+    "ZIA",
+    "UFA",
+    "GOJ",
+    "KUF",
+    "KZN",
+    "SVX"
+   ],
+   "to": [
+    "HRG",
+    "SSH"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 120,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "В классе Эконом: Вес не более 5 кг; Не превышает 120 см по сумме 3-х измерений (55 см х 40 см х 25 см)"
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "手提以外可另帶的物品",
+   "text": "手提之外可免費再帶 1 個後背包、女用手提包或公事包；後背包限 5 公斤、三邊合計 80 公分。另可帶外套、花束、西裝袋、雨傘，以及 1 袋三邊合計 115 公分以內的密封免稅品。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Вес рюкзака не должен превышать 5 кг, габариты по сумме трех измерений не более 80 см."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒推車與嬰兒額度",
+   "text": "使用中的嬰兒推車或提籃可在免費額度外免費託運，並可推到登機前。未占位的 2 歲以下嬰兒沒有手提額度。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Дополнительно к норме бесплатного провоза зарегистрированного багажа ... бесплатно провезти детскую коляску или люльку"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "SVO",
+    "VKO",
+    "DME",
+    "ZIA",
+    "UFA",
+    "GOJ",
+    "KUF",
+    "KZN",
+    "SVX"
+   ],
+   "to": [
+    "HRG",
+    "SSH"
+   ],
+   "scope": "international",
+   "title": "埃及計重航線的嬰兒託運額度",
+   "text": "SU/FV 5501–5999 航班，未占位的 2 歲以下嬰兒可託運 10 公斤，三邊合計不得超過 115 公分。",
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Для детей в возрасте до 2 лет (без предоставления отдельного места) норма провоза регистрируемого багажа составляет 10 кг"
+  },
+  {
+   "category": "route",
+   "from": [
+    "SVO",
+    "VKO",
+    "DME",
+    "ZIA",
+    "UFA",
+    "GOJ",
+    "KUF",
+    "KZN",
+    "SVX"
+   ],
+   "to": [
+    "HRG",
+    "SSH"
+   ],
+   "scope": "international",
+   "title": "埃及計重航線的超額與合併託運",
+   "text": "SU/FV 5501–5999 航班超出免費額度的行李，要到報到結束後由航空公司人員決定是否收運。運動器材也計入免費重量。多人可合併額度成一件，但單件最重 32 公斤、三邊合計 203 公分。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/baggage-allowance/",
+   "quote": "Перевозка сверхнормативного багажа ... возможна только на усмотрение сотрудника авиакомпании по факту окончания регистрации."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "HRG",
+    "SSH"
+   ],
+   "title": "超件費與小件行李",
+   "text": "超出機票所載免費額度的行李須付費，費率刊於俄航（Aeroflot）網站。若手提與託運合計不超過 10 公斤，託運件數不受限制。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "если общий вес багажа пассажира, включая ручную кладь, не превышает 10 кг, то количество мест регистрируемого бесплатного багажа не ограничивается"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重與單件上限",
+   "text": "單件 32 至 50 公斤的行李，須在表定起飛前至少 36 小時取得航空公司同意。",
+   "kg": 50,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "вес одного места превышает 32 кг, но не более 50 кг ... необходимо предварительно согласовать перевозку с авиакомпанией не позднее 36 часов",
+   "except": [
+    "HRG",
+    "SSH"
+   ]
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大行李",
+   "text": "託運行李三邊合計上限 203 公分；超過者須在表定起飛前至少 36 小時取得航空公司同意。",
+   "maxLinearCm": 203,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Регистрируемый багаж не должен превышать 203 см по сумме 3-х измерений"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材計件方式",
+   "text": "滑雪板、雪板、水橇、曲棍球、高爾夫、釣具各一套或一輛打包好的自行車，都算 1 件託運行李，計入免費件數與重量，但不計尺寸，須事先申請。票價不含託運或超出件數時，按加購行李收費。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "расценивается как 1 место багажа, которое включается в установленную в норму бесплатного провоза багажа* ... без учета габаритов",
+   "except": [
+    "HRG",
+    "SSH"
+   ]
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "雪季與水上裝備額外一件免費",
+   "text": "2026-10-25 至 2027-05-15，可額外免費託運一套滑雪、雪板、潛水或衝浪類裝備，限 23 公斤、不計尺寸，視貨艙空間而定。Lite 與 Shuttle 等不含託運的票種不適用。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "С 25 октября 2026 года по 15 мая 2027 года предоставляется одно дополнительное место бесплатного багажа ... весом до 23 кг без учета габаритов",
+   "except": [
+    "HRG",
+    "SSH"
+   ]
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "樂器帶上機須在表定起飛前至少 36 小時取得同意，並取代原本的手提行李；也可付成人票價與稅金占用一個座位。託運則依一般託運與超額規定。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Необходимо предварительное согласование с авиакомпанией не позднее 36 часов до времени вылета рейса по расписанию."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，只能手提，須放在前方座椅下或椅背袋，不得放進頭頂置物櫃，機上不得充電或供電給其他裝置。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/",
+   "quote": "один пассажир может перевозить не более двух портативных зарядных устройств (power banks); запрещено размещать в ручной клади, размещаемой на багажных полках"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "鋰電池容量限制",
+   "text": "100 Wh 以下的電池可攜帶，100 至 160 Wh 須經航空公司同意，超過 160 Wh 不得放進手提或託運。備用電池不得託運。電動滑板車等須拆下電池，且電池只能手提。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/",
+   "quote": "Запрещается перевозить в ручной клади и багаже литий-ионные аккумуляторы с удельной мощностью более 160 Втч"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "俄航獎勵計畫會員加額",
+   "text": "俄航獎勵計畫白金卡可加 2 件託運，金卡與銀卡可加 1 件。天合聯盟 Elite 與 Elite Plus 的加額目前受限制。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "2 места для участников программы «Аэрофлот-Бонус» Платинового уровня; 1 место ... Золотого и Серебряного уровней",
+   "except": [
+    "HRG",
+    "SSH"
+   ]
+  },
+  {
+   "category": "worker",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "海員託運額度",
+   "text": "海船船員搭乘經濟艙可免費託運 2 件，但 Lite 與 Promo Light 票種不適用。",
+   "pieces": 2,
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Для экипажей морских судов предоставляется 2 места бесплатного провоза багажа в классе Эконом",
+   "except": [
+    "HRG",
+    "SSH"
+   ],
+   "cabins": [
+    "economy"
+   ]
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與輔具",
+   "text": "旅客使用的手動或電動輪椅加上另一件行動輔具可免費載運，須在表定起飛前至少 36 小時提出申請。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/your_baggage/su-baggage-allowance/",
+   "quote": "Запрос на перевозку кресла-коляски производится при бронировании перевозки не позднее чем за 36 часов до времени вылета"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "客艙寵物連同容器限 8 公斤，也可在起飛前至少 36 小時申請加買鄰座，容器連同寵物限 15 公斤。貨艙寵物連同容器限 50 公斤。寵物須先向航空公司申請。",
+   "source": "https://www.rossiya-airlines.ru/flight-with-us/category_passenger/flights-with-pets/",
+   "quote": "Животные/птицы могут путешествовать в пассажирском салоне только в специальном контейнере, если их масса вместе с контейнером не превышает 8 кг."
+  }
+ ],
+ "gaps": [
+  "超件與超重費率刊於俄航網站（aeroflot.ru），該站對本次查詢回應 503，未能取得金額。",
+  "官網表格稱經濟艙僅 Lite 無託運，同頁運動器材註解則把 Shuttle 也列為不含託運，本檔採後者。",
+  "埃及計重航線額度只公布到 2027-03-27，之後的額度未公布。",
+  "埃及航線是否另有 SU 6001–6999 編號的航班無法確認；若有，額度應依計件規則而非本檔的航線例外。",
+  "SU 6001–6999 航班未占位嬰兒的託運額度，此頁未載明。",
+  "經濟艙官網只寫「Lite 與 Flex 以外的其他票種 1 件 23 公斤」，未列票種名。Classic（Оптимум）取自同頁舒適艙列，Budget（Бюджет）取自第三方訂票平台的俄航票種表，英文名為暫譯。Base 依俄航公告只用於商務艙與舒適艙，已自經濟艙刪除。",
+  "官網提到 Promo Light（Промо Лайт）票種，但只說海員額度不適用，未寫明託運額度，因此未收錄。"
+ ]
+}

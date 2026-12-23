@@ -1,0 +1,595 @@
+{
+ "iata": "UR",
+ "name": "烏干達航空",
+ "nameEn": "Uganda Airlines",
+ "country": "UG",
+ "website": "https://www.ugandairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.ugandairlines.com/fare-types",
+  "https://www.ugandairlines.com/baggage/checked-baggage",
+  "https://www.ugandairlines.com/baggage/carryon-baggage",
+  "https://www.ugandairlines.com/special-baggage",
+  "https://www.ugandairlines.com/travelling-with-infants",
+  "https://www.ugandairlines.com/conditions-of-carriage",
+  "https://www.ugandairlines.com/special-assistance"
+ ],
+ "notes": "適用烏干達航空自營國際航班，沒有國內線。額度取自官網「Baggage Policy」的航線別清單，同艙各票種額度相同：經濟艙有 Promo、Econ Restricted、Econ Unrestricted，豪經有 Premium Econ Standard、Flexi，商務艙有 Business Standard、Flexi。豪經只列官網寫明額度的航線：西非（奈及利亞、迦納）、倫敦、杜拜與孟買。倫敦線只涵蓋與烏干達之間的行程，經恩德培轉往其他城市的額度官網未列。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Regional to Regional Excluding JNB and FIH: ECON CLASS 2 PIECE @23KG; BUSINESS CLASS 2 PIECE @32KG"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "NG",
+    "GH"
+   ],
+   "pieces": 2,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "West Africa to Regional and vice versa Excluding JNB & FIH: ECON CLASS 2 PIECE @23KG; PREMIUM ECON 2 PIECE @30KG; BUSINESS CLASS 2 PIECE @32KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Regional to Regional Excluding JNB and FIH: ECON CLASS 2 PIECE @23KG; BUSINESS CLASS 2 PIECE @32KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "UG"
+   ],
+   "to": [
+    "GB"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "United Kingdom and vice versa(EBB-LGW): ECON CLASS 3 PIECE @23KG; PREM ECON CLASS 3 PIECE @30KG; BUSINESS CLASS 3 PIECE@32KG"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "UG"
+   ],
+   "to": [
+    "GB"
+   ],
+   "pieces": 3,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "United Kingdom and vice versa(EBB-LGW): ECON CLASS 3 PIECE @23KG; PREM ECON CLASS 3 PIECE @30KG; BUSINESS CLASS 3 PIECE@32KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "UG"
+   ],
+   "to": [
+    "GB"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "United Kingdom and vice versa(EBB-LGW): ECON CLASS 3 PIECE @23KG; PREM ECON CLASS 3 PIECE @30KG; BUSINESS CLASS 3 PIECE@32KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "AE"
+   ],
+   "pieces": 2,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Middle East and vice versa (EBB-DXB): ECON CLASS 2 PIECE @30KG; PREMIUM ECON 2 PIECE @32KG; BUSINESS CLASS 2 PIECE@32KG"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "AE"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Middle East and vice versa (EBB-DXB): ECON CLASS 2 PIECE @30KG; PREMIUM ECON 2 PIECE @32KG; BUSINESS CLASS 2 PIECE@32KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "AE"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Middle East and vice versa (EBB-DXB): ECON CLASS 2 PIECE @30KG; PREMIUM ECON 2 PIECE @32KG; BUSINESS CLASS 2 PIECE@32KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Regional to Asia (EBB-BOM and vice versa): ECON CLASS 2 PIECE @30KG; PREMIUM ECON 2 PIECE @32KG; BUSINESS CLASS 2 PIECE @32KG"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Regional to Asia (EBB-BOM and vice versa): ECON CLASS 2 PIECE @30KG; PREMIUM ECON 2 PIECE @32KG; BUSINESS CLASS 2 PIECE @32KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Regional to Asia (EBB-BOM and vice versa): ECON CLASS 2 PIECE @30KG; PREMIUM ECON 2 PIECE @32KG; BUSINESS CLASS 2 PIECE @32KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AE"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Middle East to Asia: ECON CLASS 2 PIECE @30KG; PREMIUM ECON 2 PIECE @32KG; BUSINESS CLASS 2 PIECE @32KG"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AE"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Middle East to Asia: ECON CLASS 2 PIECE @30KG; PREMIUM ECON 2 PIECE @32KG; BUSINESS CLASS 2 PIECE @32KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AE"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Middle East to Asia: ECON CLASS 2 PIECE @30KG; PREMIUM ECON 2 PIECE @32KG; BUSINESS CLASS 2 PIECE @32KG"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    61,
+    41,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    47,
+    34,
+    22
+   ],
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Standard hand baggage allowance: 1 piece x 7kg + 1 accessory"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    61,
+    41,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    47,
+    34,
+    22
+   ],
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Standard hand baggage allowance: 1 piece x 7kg + 1 accessory"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    61,
+    41,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    47,
+    34,
+    22
+   ],
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "Standard hand baggage allowance: 2 piece x 7kg + 1 accessory"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "不占位嬰兒（未滿 2 歲）在長程航線可託運 23 公斤，其他區域航線 10 公斤，另可帶 1 件 5 公斤的手提行李。此外可託運 1 台完全折疊式嬰兒車，以及 1 個提籃或汽車座椅。",
+   "source": "https://www.ugandairlines.com/travelling-with-infants",
+   "quote": "Checked baggage on long haul flights: 23kg; to/from all other regional destinations: 10kg; Cabin baggage: One piece, 5kg"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童行李額度",
+   "text": "2 至 11 歲兒童須購買座位，行李額度與成人相同。",
+   "source": "https://www.ugandairlines.com/travelling-with-infants",
+   "quote": "2 – 11 years ... Normal baggage rules apply"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "title": "區域航線加購行李",
+   "text": "恩德培往返東非與中非航線，每加一件收 50 美元；金夏沙 70 美元；奈及利亞、約翰尼斯堡、路沙卡、哈拉雷 100 美元。每人最多加購 2 件。",
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "USD 50.00 per extra piece Maximum 2 pieces",
+   "fee": "USD 50–100／件"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "GB",
+    "AE",
+    "IN"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "倫敦、杜拜、孟買加購行李",
+   "text": "往返倫敦、杜拜或孟買的航線，每加一件收 200 美元，每人最多加購 2 件。",
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "USD 200.00 per extra piece Maximum 2 pieces",
+   "fee": "USD 200／件"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件 24 至 32 公斤的超重費",
+   "text": "單件重 24 至 32 公斤要付超重費，只能在機場報到時購買。多數航線每件 50 美元；恩德培往返杜拜、孟買往返非洲，以及杜拜往返南部非洲與金夏沙為 70 美元。",
+   "source": "https://www.ugandairlines.com/fare-types",
+   "quote": "HEAVY WEIGHT SINGLE BAG BETWEEN 24-32KG SOLD AT CHECK IN ONLY-USD 50.",
+   "fee": "USD 50–70／件"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李尺寸上限",
+   "text": "每件託運行李的長寬高合計不得超過 158 公分。",
+   "source": "https://www.ugandairlines.com/baggage/checked-baggage",
+   "quote": "The sum of length, width and height of each checked baggage must not exceed 158cm (62 inches)."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球具免費託運",
+   "text": "每位旅客可在行李額度外免費託運一套高爾夫球具，上限 15 公斤，內容包括球桿、球與一雙球鞋。另外攜帶的高爾夫雨傘算額外物品，可能收費。",
+   "source": "https://www.ugandairlines.com/baggage/checked-baggage",
+   "quote": "You can carry one set of clubs for free, weighing up to 15kg. This is in addition to your baggage allowance."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車、衝浪板、潛水與釣具",
+   "text": "自行車、衝浪板、潛水裝備和釣具計入託運額度，每件須低於 32 公斤、長度不超過 300 公分，超過額度要付超件費。自行車須裝入保護箱、踏板拆下或內摺並將輪胎放氣。潛水氣瓶必須清空並於報到時受檢。",
+   "source": "https://www.ugandairlines.com/baggage/checked-baggage",
+   "quote": "Bikes can be included as part of your baggage allowance as long as they do not exceed the maximum dimensions of 300cm."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "小型樂器可當手提行李",
+   "text": "含盒不超過 100 × 36 × 23 公分且 7 公斤以內的小型樂器，可計入手提行李額度帶上機。更大的樂器可以託運，或另購座位放置。",
+   "source": "https://www.ugandairlines.com/special-baggage",
+   "quote": "if the dimensions is not exceed 100 x 36 x 23cm (length x width x height) and not over 7 kgs including the case"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購座位放置大型手提物品",
+   "text": "大提琴、雕像等物品可另購座位帶上機，上限 75 公斤，一個座位只能放一件。必須在起飛前至少 48 小時向訂位辦公室申請並取得確認。",
+   "source": "https://www.ugandairlines.com/special-baggage",
+   "quote": "The maximum weight for CBBG is 75 kg."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源和備用鋰電池只能放手提行李。100 Wh 以下每人最多 20 顆；101 至 160 Wh 須經航空公司同意，最多 2 顆；超過 160 Wh 禁止攜帶。",
+   "source": "https://www.ugandairlines.com/special-baggage",
+   "quote": "Spare batteries: 101-160Wh/2-8g Yes Yes No 2; Over 160Wh/8g Not allowed on board"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱與平衡車",
+   "text": "智慧行李箱託運時須拆下鋰電池並帶上機；電池超過 2.7 Wh 且無法拆卸者，手提和託運都不收。平衡車與電動滑板車的鋰電池未拆下者同樣不收。",
+   "source": "https://www.ugandairlines.com/special-baggage",
+   "quote": "If the smart baggage is checked in, the battery must be removed and carried as carry-on baggage."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物運送",
+   "text": "寵物須經航空公司同意才能運送，並備妥籠具、健康與疫苗證明。寵物連同籠具和飼料不計入免費額度，一律按超額行李收費。服務犬與情緒支持犬免費。",
+   "source": "https://www.ugandairlines.com/conditions-of-carriage",
+   "quote": "the animal, together with its container and food, shall not be included in your free Baggage allowance, but shall constitute excess baggage"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯程票的行李規則",
+   "text": "同一張機票或連號機票的第一段若由其他航空公司承運，整段行程可能採用該公司的行李規定，加購行李也須向該公司辦理。",
+   "source": "https://www.ugandairlines.com/baggage/checked-baggage",
+   "quote": "If the first carrier on your booking is not Uganda Airlines, that carrier’s baggage policy may apply for the whole itinerary"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅免費託運",
+   "text": "旅客自備的手動或電動輪椅可免費託運，電動輪椅須在報到時交運。需要機場或機上輪椅服務時，請在起飛前至少 48 小時聯絡航空公司。",
+   "source": "https://www.ugandairlines.com/special-assistance",
+   "quote": "Uganda Airlines will provide free wheelchair consignment service to passengers who bring their own wheelchairs, regardless of whether they are manual or electronic wheelchairs."
+  }
+ ],
+ "gaps": [
+  "官網同一頁的票種表與航線別清單矛盾：票種表寫區域線與長程線商務艙每件 30 公斤，清單寫 32 公斤；票種表寫長程線一律 2 件，清單寫倫敦線 3 件。採用較詳細且寫明航線的清單。",
+  "託運行李頁寫經濟艙每件上限 23 公斤，但航線別清單寫杜拜與孟買 30 公斤，採用後者。",
+  "航線別清單沒有點名阿克拉、吉佳利；阿克拉依「West Africa to Regional」、吉佳利依「Regional to Regional」計算。",
+  "倫敦與恩德培以外城市之間的轉機額度，官網沒有列出。",
+  "手提行李尺寸官網寫 10 x 16 x 24 吋（約 25 × 41 × 61 公分），特殊行李頁則寫 56 × 36 × 23 公分，採用手提行李專頁。",
+  "嬰兒託運額度矛盾：嬰兒頁寫長程 23 公斤、區域 10 公斤，託運行李頁寫計件航線依艙等為 23 或 32 公斤，採用嬰兒頁。",
+  "超過 158 公分的一般行李費用，以及常客會員加額，官網頁面沒有列出。",
+  "單件 24 至 32 公斤的超重費未說明杜拜與孟買航線的 30 公斤經濟艙額度是否除外。"
+ ]
+}

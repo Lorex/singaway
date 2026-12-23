@@ -1,0 +1,407 @@
+{
+ "iata": "YB",
+ "name": "海港航空",
+ "nameEn": "Harbour Air",
+ "country": "CA",
+ "website": "https://harbourair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://harbourair.com/fares/",
+  "https://harbourair.com/booking-conditions/",
+  "https://harbourair.com/luggage/",
+  "https://harbourair.com/media/Harbour_Air_Scheduled_Domestic_Tariff_CTA_A_no_4_ver_2_40af8ace74.pdf",
+  "https://harbourair.com/media/Harbour_Air_Scheduled_International_Tariff_rev_CTAA_No_9_V2_695ab8e5a6.pdf",
+  "https://harbourairteam.freshdesk.com/support/solutions/articles/158000407535-our-fares",
+  "https://harbourairteam.freshdesk.com/support/solutions/articles/158000406231-baggage-allowance-for-children-infants",
+  "https://harbourairteam.freshdesk.com/support/solutions/articles/158000407810-sporting-equipment",
+  "https://harbourairteam.freshdesk.com/support/solutions/articles/158000406247-traveling-with-a-pet",
+  "https://harbourairteam.freshdesk.com/support/solutions/articles/158000409188-luggage-policy-for-cross-border-travel",
+  "https://harbourairteam.freshdesk.com/support/solutions/articles/158000407811-prohibited-items",
+  "https://loved-serenity-e0ed39558b.media.strapiapp.com/Dangerous_Goods_Reference_Sheet_e09f263675.pdf"
+ ],
+ "notes": "卑詩省水上飛機航空，季節性飛西雅圖，只有單一艙等。行李以總重計算，手提包、背包等全部計入票種額度。水上飛機國內與國際線額度相同；溫哥華機場南航廈往返維多利亞機場、吐芬奴機場的輪式飛機額度較高。所有行李在機邊放入貨艙，只有能放進椅背袋的小物可帶進客艙。官網以磅標示，公斤為換算值。觀光飛行不在此資料範圍。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Value",
+    "Comfort",
+    "Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Light Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 4.5,
+   "notes": "水上飛機，官網標示 10 磅，為手提與託運合計",
+   "source": "https://harbourair.com/fares/",
+   "quote": "Baggage Allowance: Light: 10 lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Value Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 6.8,
+   "notes": "水上飛機，官網標示 15 磅，為手提與託運合計",
+   "source": "https://harbourair.com/fares/",
+   "quote": "Baggage Allowance: Value: 15 lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Comfort Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 11.3,
+   "notes": "水上飛機，官網標示 25 磅，為手提與託運合計",
+   "source": "https://harbourair.com/fares/",
+   "quote": "Baggage Allowance: Comfort: 25 lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flex Fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 23,
+   "notes": "水上飛機，官網標示 50 磅，為手提與託運合計",
+   "source": "https://harbourair.com/fares/",
+   "quote": "Baggage Allowance: Flex: 50 lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Light Fare"
+   ],
+   "from": [
+    "YVR"
+   ],
+   "to": [
+    "YYJ",
+    "YAZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 6.8,
+   "notes": "輪式飛機，官網標示 15 磅，為手提與託運合計",
+   "source": "https://harbourair.com/luggage/",
+   "quote": "Luggage Allowance: Wheeled Flights (YVR South Terminal/YYJ & YVR South Terminal/YAZ) … Light: 15 lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "Value Fare"
+   ],
+   "from": [
+    "YVR"
+   ],
+   "to": [
+    "YYJ",
+    "YAZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 13.6,
+   "notes": "輪式飛機，官網標示 30 磅，為手提與託運合計",
+   "source": "https://harbourair.com/luggage/",
+   "quote": "Luggage Allowance: Wheeled Flights (YVR South Terminal/YYJ & YVR South Terminal/YAZ) … Value: 30 lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Comfort Fare"
+   ],
+   "from": [
+    "YVR"
+   ],
+   "to": [
+    "YYJ",
+    "YAZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 20.4,
+   "notes": "輪式飛機，官網標示 45 磅，為手提與託運合計",
+   "source": "https://harbourair.com/luggage/",
+   "quote": "Luggage Allowance: Wheeled Flights (YVR South Terminal/YYJ & YVR South Terminal/YAZ) … Comfort: 45 lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flex Fare"
+   ],
+   "from": [
+    "YVR"
+   ],
+   "to": [
+    "YYJ",
+    "YAZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 27.2,
+   "notes": "輪式飛機，官網標示 60 磅，為手提與託運合計",
+   "source": "https://harbourair.com/luggage/",
+   "quote": "Luggage Allowance: Wheeled Flights (YVR South Terminal/YYJ & YVR South Terminal/YAZ) … Flex: 60 lbs"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "notes": "只有能放進椅背袋的小物可帶進客艙，手提包也計入總重額度",
+   "source": "https://harbourair.com/luggage/",
+   "quote": "all bags including carry-on items will be stowed in the cargo area of the aircraft … only very small items that will fit in the seat-back pocket may be carried"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超過額度的行李",
+   "text": "超過票種額度的行李按磅收費，視當班空間收運，可能改由其他班次運送。",
+   "fee": "每磅 CAD 3",
+   "source": "https://harbourair.com/fares/",
+   "quote": "$3/lb, subject to availability"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "每件行李不得超過 50 磅（23 公斤）。票種額度高於 50 磅時，須分裝成兩件以上。",
+   "kg": 23,
+   "source": "https://harbourair.com/booking-conditions/",
+   "quote": "The maximum weight per single piece of luggage is 50 pounds."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "各機型行李尺寸上限",
+   "text": "單件最大尺寸依機型而定：Twin Otter 25×36×36 吋、Single Otter 18×42×54 吋、Beaver 23×34×14 吋、Caravan 19×12×30 吋。超過時請先洽客服，視空間收運。",
+   "source": "https://harbourair.com/luggage/",
+   "quote": "Below are the maximum size dimensions … on each aircraft type. Twin Otter 25\" 36\" 36\"; Single Otter 18\" 54\" 42\"; Caravan 19\" 30\" 12\"; Beaver 23\" 14\" 34\""
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與兒童",
+   "text": "未滿 2 歲不占位嬰兒沒有額外行李額度。每名嬰兒或兒童可免費帶 1 台折疊式嬰兒車與 1 個汽車座椅，尺寸須能放進貨艙。",
+   "source": "https://harbourairteam.freshdesk.com/support/solutions/articles/158000406231-baggage-allowance-for-children-infants",
+   "quote": "each child—regardless of age—is permitted one collapsible stroller and one car seat at no extra charge"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與自行車",
+   "text": "運動器材計入行李重量額度，並另收處理費，視空間收運。超過機型尺寸上限可能不收。自行車須拆下前輪，部分機型無法載運，請事先確認。",
+   "source": "https://harbourair.com/luggage/",
+   "quote": "Hockey Bag and Sticks $10.00; Skis / Snowboard $10.00; Golf Clubs $10.00; Bike $20.00",
+   "fee": "冰球袋、滑雪板、高爾夫球具各 CAD 10；自行車 CAD 20"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器計入行李額度。託運時連同箱子不得超過 23 公斤，尺寸須符合該機型上限；依機型不同，手提樂器也可能要放入貨艙。",
+   "kg": 23,
+   "source": "https://harbourair.com/media/Harbour_Air_Scheduled_Domestic_Tariff_CTA_A_no_4_ver_2_40af8ace74.pdf",
+   "quote": "the weight of the instrument (including the case) does not exceed 23 kilograms (50 pounds)"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物加籠子不得超過 35 磅（約 16 公斤），重量計入行李額度。須事先安排並使用硬殼籠，國內線寵物放在機尾貨艙。",
+   "kg": 16,
+   "source": "https://harbourairteam.freshdesk.com/support/solutions/articles/158000406247-traveling-with-a-pet",
+   "quote": "the pet and carrier does not exceed 35 lbs. Please note that this total will count toward your overall luggage allowance"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線行李須與旅客同機",
+   "text": "加拿大與美國間的航班，行李必須與旅客同機，超額行李不能改由較早或較晚的班次運送。",
+   "scope": "international",
+   "source": "https://harbourair.com/booking-conditions/",
+   "quote": "all baggage must travel with the passenger on their international scheduled flight"
+  },
+  {
+   "category": "route",
+   "from": [
+    "YVR"
+   ],
+   "to": [
+    "YYJ",
+    "YAZ"
+   ],
+   "title": "溫哥華機場輪式飛機額度",
+   "text": "溫哥華機場南航廈往返維多利亞機場、吐芬奴機場使用輪式飛機，額度高於水上飛機：Light 15 磅、Value 30 磅、Comfort 45 磅、Flex 60 磅。從溫哥華機場或維多利亞機場出發須過安檢，手提液體每瓶上限 100 毫升。",
+   "source": "https://harbourair.com/luggage/",
+   "quote": "Luggage Allowance: Wheeled Flights (YVR South Terminal/YYJ & YVR South Terminal/YAZ)",
+   "scope": "domestic"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "提早送行李",
+   "text": "國內線水上飛機旅客可在起飛前 48 小時內先把行李送到航站，由較早的航班運送，超額費照收。輪式飛機、國際線，以及吐芬奴、西雅圖、Powell River 等站不適用。",
+   "scope": "domestic",
+   "source": "https://harbourair.com/luggage/",
+   "quote": "Within 48 hours of the departure time, guests can drop their bag(s) off at the terminal in advance of the flight"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具免費託運",
+   "text": "身心障礙旅客的輔具免費託運，不占行李額度。輔具重量或尺寸超過機型能力時可能無法載運，請事先聯絡客服。",
+   "source": "https://harbourair.com/media/Harbour_Air_Scheduled_Domestic_Tariff_CTA_A_no_4_ver_2_40af8ace74.pdf",
+   "quote": "The carrier will accept for transportation assistive devices for persons with disabilities in addition to the baggage allowances … at no additional charge"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池",
+   "text": "鋰電池不可當貨物寄送，旅客可隨身攜帶，但有容量與數量限制。官網沒有列出上限數字，攜帶大容量電池前請先詢問客服。",
+   "source": "https://loved-serenity-e0ed39558b.media.strapiapp.com/Dangerous_Goods_Reference_Sheet_e09f263675.pdf",
+   "quote": "Lithium batteries are prohibited as freight, but are permitted as Passenger Carry-on with limits on sizes and quantities."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Commuter Pass 與 Explorer Pass",
+   "text": "使用 Commuter Pass 或 Explorer Pass 的旅客保證額度為 15 磅，另有 10 磅可免費視空間收運，合計 25 磅（約 11 公斤）。超過 25 磅按磅收費。",
+   "kg": 11.3,
+   "fee": "每磅 CAD 3",
+   "source": "https://harbourair.com/booking-conditions/",
+   "quote": "15lbs per passenger is included in Commuter Pass fare, plus an additional 10 lbs free of charge travels space-available."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "危險物品",
+   "text": "不收危險物品，包括丙烷罐、防熊噴霧、煙火、燃油動力工具與玩具。燃料罐須清空通風或裝水。打包前請先查看官網的危險物品清單。",
+   "source": "https://loved-serenity-e0ed39558b.media.strapiapp.com/Dangerous_Goods_Reference_Sheet_e09f263675.pdf",
+   "quote": "Propane tanks: Prohibited item; Bears Spray or Bear Bangers: Prohibited item; Fireworks: Prohibited item; Gas powered tools: Prohibited item; Fuel tanks: Must be drained & aerated, or filled with water"
+  }
+ ],
+ "gaps": [
+  "官網危險物品清單只寫鋰電池可隨身攜帶且有限制，沒有瓦時與數量上限，也沒有提到行動電源。",
+  "運價規章另列部分票種可付 CAD 20 加購 25 磅保證行李，未說明適用票種，票價頁也未列出，因此未收錄。",
+  "國際線超額費不一致：票價頁為每磅 CAD 3，運價規章為每磅最高 CAD 5，採較新的票價頁。",
+  "寵物籠尺寸不一致：客服中心為 53×41×38 公分，運價規章為 53×38×33 公分。",
+  "票價頁只列水上飛機額度，行李頁另列輪式飛機的較高額度，採較完整的行李頁。官網未說明 Commuter Pass 與 Explorer Pass 在輪式航線是否適用較高額度。",
+  "客服中心寫運動器材計入重量額度，未提處理費；行李頁列有 CAD 10–20 處理費（原文只寫 $），採行李頁。"
+ ]
+}

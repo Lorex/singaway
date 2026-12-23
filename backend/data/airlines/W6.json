@@ -1,0 +1,376 @@
+{
+ "iata": "W6",
+ "name": "威茲航空",
+ "nameEn": "Wizz Air",
+ "country": "HU",
+ "website": "https://www.wizzair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance",
+  "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/checked-in-baggage",
+  "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage",
+  "https://www.wizzair.com/en-gb/information-and-services/prices-discounts/fares-bundles",
+  "https://www.wizzair.com/en-gb/information-and-services/wizz-services/wizz-priority",
+  "https://www.wizzair.com/en-gb/information-and-services/wizz-services/wizz-class",
+  "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/special-baggage",
+  "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/with-children/childrens-baggage",
+  "https://www.wizzair.com/en-gb/help-centre/restricted-items",
+  "https://www.wizzair.com/en-gb/information-and-services/travel-information/special-assistance"
+ ],
+ "notes": "全航網（含國內線）只有經濟艙，行李額度由票種組合決定，不分航線。每位旅客都可免費帶 1 件座位下小包；登機箱須有 WIZZ Priority 或 WIZZ Smart、WIZZ Plus 組合。Family 版組合是攜兒童或嬰兒訂位時自動顯示的折扣版，內容與一般版相同。WIZZ Class 是訂位時加購的首排座位服務，不是獨立艙等。官網提醒組合內容以訂位時畫面為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "WIZZ Go",
+    "WIZZ Smart",
+    "WIZZ Plus"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "WIZZ Basic",
+    "BASIC FARE"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/checked-in-baggage",
+   "quote": "Our basic fare does not include any checked-in baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "WIZZ Go",
+    "WIZZ Family Go",
+    "WIZZ Go Family"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    171,
+    149,
+    119
+   ],
+   "source": "https://www.wizzair.com/en-gb/information-and-services/prices-discounts/fares-bundles",
+   "quote": "WIZZ Go includes: seat selection (excluding extra legroom seats), a 20 kg checked-in bag (149 x 119 x 171 cm)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "WIZZ Smart",
+    "WIZZ Smart Family"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.wizzair.com/en-gb/information-and-services/prices-discounts/fares-bundles",
+   "quote": "This bundle among others includes seat selection and the WIZZ Priority, which means you can travel with a trolley bag (55 x 40 x 23 cm)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "WIZZ Plus",
+    "WIZZ Family Plus",
+    "WIZZ Plus Family"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxCm": [
+    171,
+    149,
+    119
+   ],
+   "source": "https://www.wizzair.com/en-gb/information-and-services/prices-discounts/fares-bundles",
+   "quote": "In addition, you can bring a 32 kg checked-in bag (max. size 149 x 119 x 171 cm)."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "WIZZ Basic",
+    "BASIC FARE",
+    "WIZZ Go",
+    "WIZZ Family Go",
+    "WIZZ Go Family"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 10,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage",
+   "quote": "One carry-on bag, which should be placed under the seat. Maximum size: 40 x 30 x 20 cm, 10kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "WIZZ Smart",
+    "WIZZ Smart Family",
+    "WIZZ Plus",
+    "WIZZ Family Plus",
+    "WIZZ Plus Family"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 10,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage",
+   "quote": "Maximum dimensions of the trolley bag: 55 x 40 x 23 cm. Maximum weight of the trolley bag: 10 kg."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購登機箱（WIZZ Priority）",
+   "text": "Basic 與 WIZZ Go 旅客加購 WIZZ Priority，可多帶 1 件 55×40×23 公分、10 公斤的登機箱，並享優先報到與登機。",
+   "fee": "線上或客服 EUR 10–60；機場 EUR 65–75",
+   "source": "https://www.wizzair.com/en-gb/information-and-services/wizz-services/wizz-priority",
+   "quote": "€10.00 – €60.00 online or via Wizz Air Call Centre €65.00 - €75.00 when purchased at the airport"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "可加購 10、20、26 或 32 公斤託運行李，每人每航班最多 6 件，其中 10 公斤款限購 1 件。前 3 件可線上購買，其餘到機場付費，機場費率較高。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/checked-in-baggage",
+   "quote": "check in up to six items of luggage per flight ... pay for the first three items online, and if you have more, you can pay for the rest at the airport"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運超重費",
+   "text": "託運行李超過購買的重量時，機場按超出的公斤數收費；單件上限 32 公斤。",
+   "fee": "EUR 13／公斤",
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/checked-in-baggage",
+   "quote": "a 13 EUR/kg surcharge will be due at the airport if your bag weighs between 10 kg and 20 kg or between 20 kg and 32 kg"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尺寸上限",
+   "text": "託運行李每件不得超過 149×119×171 公分。隨身行李尺寸不含把手與輪子，但輪子最多只能多出 5 公分；超過尺寸會加收費用。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance",
+   "quote": "Size allowance does not include bag handles/ wheels; however, wheels must add no more than 5 cm to the size of the bag."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒隨身行李與推車",
+   "text": "同行嬰兒（0–2 歲）可免費多帶 1 件 40×30×20 公分、10 公斤小包、航程所需食物，以及折疊推車、旅行床或汽車座椅其中一項，可推到機門再放入貨艙。嬰兒名下不能購買登機箱或託運行李。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/with-children/childrens-baggage",
+   "quote": "One additional personal item (40 x 30 x 20 cm, maximum weight 10 kg), it will be considered infant’s luggage."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童推車與汽車座椅",
+   "text": "兒童（2–14 歲）行李額度與成人相同，折疊推車、旅行床或汽車座椅可免費託運。增高墊視為額外行李並須付費；電動推車禁止攜帶或託運。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/with-children/childrens-baggage",
+   "quote": "A foldable baby pushchair, pram, foldable travel cot, or car seat for a child over 2 years old can be checked in free of charge."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "每人可付費託運 1 組運動器材，上限 149×119×171 公分、32 公斤，須在起飛前至少 3 小時加購。腳踏車要拆下車輪與踏板並裝箱，輪胎須放氣；未列出的器材須於 72 小時前取得同意。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/special-baggage",
+   "quote": "Passengers are permitted to transport one set/piece of sports equipment for an additional fee ... cannot exceed the size of 149 x 119 x 171 cm and a weight of 32 kg"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "有 WIZZ Priority 的旅客可用樂器取代登機箱，連盒上限 80×40×23 公分、10 公斤。更大的樂器可託運或加購座位（靠窗）；比大提琴更大的樂器必須託運並簽免責標籤。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/special-baggage",
+   "quote": "Passengers are allowed to bring a musical instrument in a case not exceeding the size of 80 x 40 x 23 cm and a weight of 10 kg on board."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源每人限 1 個、不得超過 100 Wh，只能隨身攜帶並放在看得到的地方，不可託運、不可放頭頂置物櫃，全程禁止使用或充電。備用電池含行動電源最多 20 顆；100–160 Wh 備用電池須經同意，最多 2 顆。未標示瓦時數者不收。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/restricted-items",
+   "quote": "Each person is limited to a maximum of 20 spare batteries, including maximum 1 power bank. Power banks exceeding 100 Wh are forbidden."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動行李箱與頸枕",
+   "text": "電動行李箱不能帶上機，也不能託運。頸枕要能放進隨身包內，否則可能視為額外行李收費。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage",
+   "quote": "motorized suitcases are not allowed for transportation, either onboard or in the hold"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動代步工具禁運",
+   "text": "電動滑板車、電動自行車、電動滑板、平衡車與電動嬰兒車等小型電動載具，不論電池大小，都不能隨身攜帶或託運。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/restricted-items",
+   "quote": "Small electric vehicles powered by batteries are not permitted for transport, either in carry-on or checked baggage. This includes hoverboards, e-scooters, e-bikes, electric skateboards"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅、枴杖與助行器",
+   "text": "自用輪椅免費放貨艙，不能推到機邊；只接受手動輪椅與乾式防漏電池的電動輪椅，電池須固定並做好絕緣。另可免費攜帶最多 2 件輔具，枴杖可帶上機，助行器須託運。",
+   "source": "https://www.wizzair.com/en-gb/information-and-services/travel-information/special-assistance",
+   "quote": "Two mobility equipments can be carried free of charge, including crutches and walking frames. ... Your own wheelchair will be carried free of charge in the aircraft hold."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "不接受寵物或情緒支持動物，只接受有證明的導盲犬與協助犬，限歐盟境內及自歐盟國家出發的航班，每航班 1 隻，須於起飛前 48 小時送交文件。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/special-baggage",
+   "quote": "Guide and assistance dogs will be accommodated on board at no additional cost ... on flights within the European Union and from EU countries to destinations outside the EU."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高價值行李申報",
+   "text": "可在機場櫃檯填表付費，提高託運行李的賠償上限，每件最高 2,500 歐元；自助行李託運機無法辦理。",
+   "source": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/checked-in-baggage",
+   "quote": "will not exceed the maximum amount of 2500 EUR (equivalent of approx. 2010 SDR) per checked-in baggage"
+  }
+ ],
+ "gaps": [
+  "託運行李、運動器材與登機口超大行李的現行金額：費用表頁面的明細由系統動態載入，瀏覽器開啟時遇到人機驗證，未繼續嘗試，因此只收錄說明頁有寫的金額。",
+  "行李總覽頁只說可選購 WIZZ Go 或 WIZZ Plus 組合來取得行李，票價組合頁另列 WIZZ Smart，且未列託運行李，故記為不含託運。",
+  "WIZZ Go 說明寫「+1 carry-on bag 40x30x20」，依上下文視為每人都有的那 1 件免費小包，不另外加計。",
+  "舊資料的 Basic 規則只限匈牙利、波蘭往返部分西歐國家；官網規則不分航線，已改為全航網，並補上其他票種。",
+  "訂位畫面字串提到大型器材（衝浪板等）上限 20 公斤，與特殊行李頁的 32 公斤不同，採特殊行李頁。",
+  "匈牙利公司運送條款（2023 年 3 月 1 日生效）PDF 遇到人機驗證，未能核對。",
+  "訂位系統字串另有 WIZZ Saver、WIZZ Classic、WIZZ MAX 等組合名稱，但官網票價組合頁沒有介紹，額度不明，未收錄。"
+ ]
+}

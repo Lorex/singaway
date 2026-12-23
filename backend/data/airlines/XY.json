@@ -1,0 +1,726 @@
+{
+ "iata": "XY",
+ "name": "納斯航空",
+ "nameEn": "flynas",
+ "country": "SA",
+ "website": "https://www.flynas.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://bagfacts.com/airlines/flynas/",
+  "https://bagfacts.com/power-bank-rules-by-airline/",
+  "https://bagfacts.com/pets-in-cabin-by-airline/",
+  "https://seatmaps.com/airlines/xy-flynas/",
+  "https://www.alternativeairlines.com/flynas",
+  "https://www.flynas.com/en/booking-flynas/fare-types",
+  "https://www.flynas.com/en/plan-my-trip/sport-equipment",
+  "https://static.flynas.com/images/terms_and_conditions/EN-Terms-and-Conditions-of-Carriage.pdf",
+  "https://static.flynas.com/images/Fares_and_Regulations/flynas-EN-fare-regulations.pdf",
+  "https://www.flynas.com/en/plan-my-trip/baggage"
+ ],
+ "notes": "第三方資料。flynas 官網全站有人機驗證，這次無法開啟，額度主要取自 BagFacts（2026/11/7 依官網行李頁、票種頁與票價規定整理）。官網頁面只看到搜尋引擎摘要，Light、Value、Plus 額度與 BagFacts 一致。沙國國內線的 0／20／30 公斤也與專案先前取自官網的資料相同。Premium 對應商務艙，航班若沒有商務座位則不適用。共掛與聯程航班另有額度，見特殊規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Value",
+    "Plus"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "SA"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Within Saudi Arabia and on most international routes, Light includes no checked bag, Value 1 bag of 20 kg, Plus 1 of 30 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "SA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Within Saudi Arabia and on most international routes, Light includes no checked bag, Value 1 bag of 20 kg, Plus 1 of 30 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "SA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Within Saudi Arabia and on most international routes, Light includes no checked bag, Value 1 bag of 20 kg, Plus 1 of 30 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium",
+    "Business"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "SA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Within Saudi Arabia and on most international routes, Light includes no checked bag, Value 1 bag of 20 kg, Plus 1 of 30 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Within Saudi Arabia and on most international routes, Light includes no checked bag, Value 1 bag of 20 kg, Plus 1 of 30 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Within Saudi Arabia and on most international routes, Light includes no checked bag, Value 1 bag of 20 kg, Plus 1 of 30 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Within Saudi Arabia and on most international routes, Light includes no checked bag, Value 1 bag of 20 kg, Plus 1 of 30 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium",
+    "Business"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Within Saudi Arabia and on most international routes, Light includes no checked bag, Value 1 bag of 20 kg, Plus 1 of 30 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "CAI"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from Cairo, Light includes 1 bag of 15 kg (20 kg to and from Algiers and Constantine), Value 1 of 30 kg, Plus 2 of 20 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "CAI"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from Cairo, Light includes 1 bag of 15 kg (20 kg to and from Algiers and Constantine), Value 1 of 30 kg, Plus 2 of 20 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "CAI"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 20,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from Cairo, Light includes 1 bag of 15 kg (20 kg to and from Algiers and Constantine), Value 1 of 30 kg, Plus 2 of 20 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium",
+    "Business"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "CAI"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from Cairo, Light includes 1 bag of 15 kg (20 kg to and from Algiers and Constantine), Value 1 of 30 kg, Plus 2 of 20 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "ALG",
+    "CZL"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from Cairo, Light includes 1 bag of 15 kg (20 kg to and from Algiers and Constantine), Value 1 of 30 kg, Plus 2 of 20 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "ALG",
+    "CZL"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from Cairo, Light includes 1 bag of 15 kg (20 kg to and from Algiers and Constantine), Value 1 of 30 kg, Plus 2 of 20 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "ALG",
+    "CZL"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 20,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from Cairo, Light includes 1 bag of 15 kg (20 kg to and from Algiers and Constantine), Value 1 of 30 kg, Plus 2 of 20 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium",
+    "Business"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "ALG",
+    "CZL"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from Cairo, Light includes 1 bag of 15 kg (20 kg to and from Algiers and Constantine), Value 1 of 30 kg, Plus 2 of 20 kg and Premium 2 of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "@SOUTH_ASIA",
+    "ET",
+    "KE",
+    "UG",
+    "TZ",
+    "DJ",
+    "ER",
+    "SO"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from South Asia and East Africa (such as Mumbai, Karachi, Lahore and Nairobi), Light includes none, Value 1 bag of 30 kg and Plus 2 of 20 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "@SOUTH_ASIA",
+    "ET",
+    "KE",
+    "UG",
+    "TZ",
+    "DJ",
+    "ER",
+    "SO"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from South Asia and East Africa (such as Mumbai, Karachi, Lahore and Nairobi), Light includes none, Value 1 bag of 30 kg and Plus 2 of 20 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "@SOUTH_ASIA",
+    "ET",
+    "KE",
+    "UG",
+    "TZ",
+    "DJ",
+    "ER",
+    "SO"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 20,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "To and from South Asia and East Africa (such as Mumbai, Karachi, Lahore and Nairobi), Light includes none, Value 1 bag of 30 kg and Plus 2 of 20 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premium",
+    "Business"
+   ],
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "@SOUTH_ASIA",
+    "ET",
+    "KE",
+    "UG",
+    "TZ",
+    "DJ",
+    "ER",
+    "SO"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "maxCm": [
+    75,
+    50,
+    33
+   ],
+   "notes": "只看到搜尋引擎對官網託運頁的摘要，未能核對原文",
+   "source": "https://www.flynas.com/en/plan-my-trip/baggage",
+   "quote": "搜尋引擎對官網託運行李頁的摘要：Premium is consistently 2x23 kg on the main page",
+   "kgEach": 23
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 0,
+   "notes": "官網未提供手提包或筆電包的額外額度，多帶須付費",
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "One piece of up to 56 × 36 × 23 cm and 7 kg on every fare, Light included. Premium gets the same one piece."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 0,
+   "notes": "官網未提供手提包或筆電包的額外額度，多帶須付費",
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "One piece of up to 56 × 36 × 23 cm and 7 kg on every fare, Light included. Premium gets the same one piece."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "預購託運行李",
+   "text": "提前加購比機場便宜最多 50%，起飛前 12 小時內不能再加購或取消，取消的行李費退為點數。價格隨季節變動。",
+   "fee": "15／20／25 公斤：國內線 SAR 69／115／159；杜拜、杜哈等 SAR 105／180／250；開羅、歐洲、南亞等 SAR 185／300／420",
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Paying in advance saves up to 50%. Bags can be added or removed up to 12 hours before departure; a removed bag becomes credit."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "機場加購與超重費",
+   "text": "在機場加購 20 公斤以內的託運行李，或行李超過票種額度，費用依航線分三級，比線上預購貴。",
+   "fee": "20 公斤內每件 SAR 240／300／540；超重每公斤 SAR 40／60／80",
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "At the airport a bag of up to 20 kg costs SAR 240, 300 or 540 on the same routes, and each kilo over your allowance SAR 40, 60 or 80."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件上限 32 公斤",
+   "text": "託運行李單件不得超過 32 公斤。超過票種額度的重量按公斤收費。",
+   "kg": 32,
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "No single bag can weigh more than 32 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件尺寸上限",
+   "text": "託運行李每件上限 75×50×33 公分，超過就不收。",
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Each bag can measure up to 75 × 50 × 33 cm; bigger bags aren’t accepted."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒託運與嬰兒車",
+   "text": "嬰兒可託運 10 公斤，但沒有手提額度。折疊後在 55×40×25 公分、8 公斤以內的嬰兒車，上方置物櫃有空間時可帶上機。",
+   "kg": 10,
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "Infants get 10 kg of hold baggage. ... A folding stroller of up to 55 × 40 × 25 cm and under 8 kg can go in the overhead locker if there’s space."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人最多 2 顆，只能手提，機上不可充電，也不應用來替裝置充電。備用鋰電池最多 2 顆，100 Wh 以下免申請，100–160 Wh 須經航空公司同意，超過 160 Wh 不收。報到時須申報。",
+   "source": "https://bagfacts.com/power-bank-rules-by-airline/",
+   "quote": "No more than two power banks per person, and no more than two spare batteries. ... From 100 to 160 Wh they need the airline’s approval. Over 160 Wh isn’t permitted."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "共掛與聯程航班",
+   "text": "與合作航空公司共掛或聯程的航班，不論票種，經濟艙託運 20 公斤，Premium 為 2 件各 20 公斤。開羅航線的經濟艙為 30 公斤。",
+   "source": "https://bagfacts.com/airlines/flynas/",
+   "quote": "On codeshare and interline flights with partner airlines, Economy includes 20 kg and Premium 2 × 20 kg (30 kg in Economy on Cairo routes)."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "客艙寵物",
+   "text": "小型犬、貓與小型觀賞鳥可帶進客艙，連軟籠合計 5 公斤以內，籠子上限 47×40×25 公分。飛往阿聯的航班不收寵物。須先在沙國環境水利農業部網站登記，並備妥許可與獸醫證明。",
+   "kg": 5,
+   "fee": "每籠收 5 公斤的超重費",
+   "source": "https://bagfacts.com/pets-in-cabin-by-airline/",
+   "quote": "The pet and its container together can weigh up to 5 kg. The flexible container must fit within 47 × 40 × 25 cm ... Pets aren’t accepted on flights to the UAE."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材",
+   "text": "運動器材不含在免費額度內，須另外付費，每件上限 32 公斤且要包裝妥當。線上預購比機場便宜。風浪板因桅杆過長不收。",
+   "kg": 32,
+   "source": "https://www.flynas.com/en/plan-my-trip/sport-equipment",
+   "quote": "搜尋引擎對官網運動器材頁的摘要：up to 32 kg of packed sports gear, with no single piece over 32 kg ... Windsurfers cannot be carried as baggage due to the length of the sail mast."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅",
+   "text": "折疊式輪椅免費託運，不占票種行李額度。運送條款寫明不收不可折疊或電動輪椅，有需要請先向航空公司確認。沙國以外的部分機場可能另收輪椅服務費，由旅客負擔。",
+   "source": "https://static.flynas.com/images/terms_and_conditions/EN-Terms-and-Conditions-of-Carriage.pdf",
+   "quote": "Folding wheelchairs will be carried free of charge and in addition to the free Baggage allowance permitted under your Fare Type. Non-folding and/or electrical wheelchairs shall not be carried."
+  },
+  {
+   "category": "route",
+   "from": [
+    "JED",
+    "MED",
+    "TIF"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "滲滲泉水",
+   "text": "從吉達、麥地那與塔伊夫出發，能以 NUSUK 應用程式證明完成副朝的旅客，可在行李額度外免費多託運 1 桶滲滲泉水，上限 5 公升。滲滲泉水不可帶進客艙。",
+   "source": "https://static.flynas.com/images/Fares_and_Regulations/flynas-EN-fare-regulations.pdf",
+   "quote": "Passengers traveling from Jeddah, Madinah, and Taif are permitted to carry a container of Zamzam water (up to a maximum of 5 liters) in addition to their standard baggage allowance, at no extra charge.",
+   "oneWay": true
+  }
+ ],
+ "gaps": [
+  "flynas.com、static.flynas.com 與客服站都有人機驗證，所有額度都沒能直接對官網原文核對，網站開放後應重查。",
+  "南亞與東非線的 Premium，BagFacts 未列。官網託運頁摘要稱 Premium 一律 2×23 公斤，據此填入。另有票種頁摘要稱依航線群組為 2×20 或 2×23，其中 2×20 與共掛、聯程額度相符，但未能核對原文。",
+  "開羅線 Light 有矛盾：BagFacts 為 15 公斤，官網託運頁的搜尋摘要為 20 公斤。採較低的 15 公斤。",
+  "官網另一頁的搜尋摘要把索哈傑、艾比爾、巴格達、阿迪斯阿貝巴、拉合爾、伊斯蘭馬巴德、喀拉蚩與開羅列在同一群組，但表格不完整。索哈傑、艾比爾與巴格達目前套用一般國際線額度，可能偏低。",
+  "南亞與東非只查到孟買、喀拉蚩、拉合爾與奈洛比為例，完整航點名單不明，依區域套用。",
+  "官網稱 Premium 或舊稱 Business，是否一律在商務艙座位販售未確認。",
+  "Alternative Airlines 仍列舊票種（Light／Plus／Premium 為 0／20／30 公斤），並稱可另帶一個小包，與其他來源不符，未採用。",
+  "樂器與會員加額規定查不到。運動器材、輪椅與滲滲泉水只看到搜尋引擎對官網文件的摘要，未能核對原文與版本。"
+ ]
+}

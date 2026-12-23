@@ -1,0 +1,165 @@
+{
+ "iata": "GL",
+ "name": "格陵蘭航空",
+ "nameEn": "Air Greenland",
+ "country": "GL",
+ "website": "https://www.airgreenland.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airgreenland.com/premium/",
+  "https://flights.airgreenland.com/en/flights-from-copenhagen-to-nuuk",
+  "https://flights.airgreenland.com/en/flights-from-nuuk-to-copenhagen",
+  "https://flights.airgreenland.com/en/flights-from-copenhagen-to-ilulissat",
+  "https://flights.airgreenland.com/en/flights-from-nuuk-to-ilulissat",
+  "https://flights.airgreenland.com/en/flights-from-ilulissat-to-nuuk",
+  "https://flights.airgreenland.com/en/flights-from-sisimiut-to-copenhagen",
+  "https://www.airgreenland.com/cargo/living-animals-avi/"
+ ],
+ "notes": "託運行李採計重制。經濟艙國內線與跨大西洋線相同。Premium 只在哥本哈根等跨大西洋航線販售，官網稱為加大腿部空間的升等座艙，此處對應豪華經濟艙，Premium Flex 額度相同。客服中心的行李專頁顯示驗證頁，未讀取；資料取自官網航線頁與 Premium 頁，特殊行李規則因此不完整。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "source": "https://flights.airgreenland.com/en/flights-from-copenhagen-to-nuuk",
+   "quote": "Economy tickets include 20 kg of checked baggage plus 8 kg of hand baggage."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://www.airgreenland.com/premium/",
+   "quote": "30 kg of checked baggage + 2 pieces of carry-on luggage (max. 8 kg total)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 8,
+   "source": "https://flights.airgreenland.com/en/flights-from-nuuk-to-ilulissat",
+   "quote": "Plus 8 kg of hand baggage on all domestic tickets."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 8,
+   "source": "https://www.airgreenland.com/premium/",
+   "quote": "30 kg of checked baggage + 2 pieces of carry-on luggage (max. 8 kg total)"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購行李期限",
+   "text": "額外行李可在訂票時加購，或最晚在起飛前 6 小時加購。",
+   "source": "https://flights.airgreenland.com/en/flights-from-copenhagen-to-nuuk",
+   "quote": "Extra baggage can be purchased during booking or up to 6 hours before departure."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內線接國際線行李直掛",
+   "text": "整段行程向格陵蘭航空一起訂票時，經努克轉機的行李通常直掛到終點，例如哥本哈根到伊盧利薩特、西西繆特到哥本哈根。請以訂位確認單為準。",
+   "source": "https://flights.airgreenland.com/en/flights-from-copenhagen-to-ilulissat",
+   "quote": "your baggage is checked through to the final destination"
+  },
+  {
+   "category": "route",
+   "from": [
+    "GL"
+   ],
+   "to": [
+    "DK"
+   ],
+   "title": "Premium 額度只限跨大西洋航段",
+   "text": "西西繆特經努克到哥本哈根等聯程，Premium 旅客在跨大西洋航段適用 30 公斤託運與 2 件合計 8 公斤手提；國內航段的經濟票為 20 公斤。",
+   "kg": 30,
+   "source": "https://flights.airgreenland.com/en/flights-from-sisimiut-to-copenhagen",
+   "quote": "Premium passengers on the transatlantic leg get 30 kg checked luggage plus 2 pieces of hand luggage, max 8 kg total."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "活體動物須事先安排",
+   "text": "寵物可隨主人同行，或以航空貨運運送；走貨運須透過專門的貨運承攬業者辦理。航班可載運的動物數量有限，務必在出發前提早聯絡航空公司安排。",
+   "source": "https://www.airgreenland.com/cargo/living-animals-avi/",
+   "quote": "Space for animals on our flights is limited, and transportation must always be arranged in advance."
+  }
+ ],
+ "gaps": [
+  "客服中心（kundeservice.airgreenland.gl）的網頁為驗證頁，未讀取：手提尺寸與件數、嬰兒、超重、超大、運動器材、樂器、行動電源、會員加額都沒有查到官方規則。",
+  "努克到哥本哈根英文頁寫 Premium 可帶 2 件託運；Premium 專頁、哥本哈根到努克頁與西西繆特到哥本哈根頁都寫 30 公斤，採 30 公斤。",
+  "官網未說明直升機航段的額度是否與定翼機國內線相同。",
+  "官網以「經濟艙機票」統稱 20 公斤額度，沒有逐一列出 Takuss、Standard、Standard Flex。",
+  "訂票平台若把 Premium 標成商務艙，本檔沒有對應的商務艙規則；官網沒有名為商務艙的艙等。"
+ ]
+}

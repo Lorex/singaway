@@ -1,0 +1,342 @@
+{
+  "iata": "5R",
+  "name": "Rutaca 航空",
+  "nameEn": "Rutaca Airlines",
+  "country": "VE",
+  "website": "https://www.flyrutaca.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.flyrutaca.com/guia-del-viajero/articulos/politicas-de-equipaje",
+    "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-nacionales",
+    "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-internacionales/CU",
+    "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-internacionales/DO",
+    "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-internacionales/TT",
+    "https://www.flyrutaca.com/guia-del-viajero/articulos/mascotas",
+    "https://www.flyrutaca.com/guia-del-viajero/articulos/transporte-de-mascotas-en-cabina",
+    "https://www.flyrutaca.com/guia-del-viajero/articulos/transporte-de-mascotas-en-bodega-de-carga",
+    "https://www.flyrutaca.com/guia-del-viajero/articulos/personas-con-discapacidad",
+    "https://www.flyrutaca.com/guia-del-viajero/articulos/rutaca-cargo"
+  ],
+  "notes": "官方名稱 Rutas Aéreas, C.A.（RUTACA），官網已改為 flyrutaca.com。國內線票種以訂位代碼 T、U、Y、F 命名，另有 Rutaca Plus 與 Night Sales。官網沒有獨立商務艙，Rutaca Plus 是前排座位與優先服務的高階票種，歸在經濟艙。國際線飛古巴、多明尼加、千里達及托巴哥，公布票種 V、M、Q、K 額度相同。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD T/U/Y",
+        "Night Sales",
+        "RBD F",
+        "Rutaca Plus"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD T/U/Y"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "rbd": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-nacionales",
+      "quote": "Clase T / U / Y｜Equipaje facturado: 1 Pieza hasta 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Night Sales"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-nacionales",
+      "quote": "Clase Night Sales｜Equipaje facturado: 1 Pieza hasta 23 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD F"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "rbd": true,
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-nacionales",
+      "quote": "Clase F｜Equipaje facturado: 1 Pieza hasta 32 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Rutaca Plus"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-nacionales",
+      "quote": "Franquicia de equipaje 2 maletas de hasta 32 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "CU"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-internacionales/CU",
+      "quote": "Equipaje facturado: 1 pieza de hasta 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "DO"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-internacionales/DO",
+      "quote": "Equipaje facturado: 1 Pieza hasta 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "TT"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.flyrutaca.com/guia-del-viajero/tarifas/tarifas-internacionales/TT",
+      "quote": "Equipaje facturado: 1 Pieza hasta 23 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "notes": "報到時會秤重量尺寸並掛上標籤。",
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/politicas-de-equipaje",
+      "quote": "01 pieza. Máximo: 08 Kg. Dimensiones: 40 - 55 centímetros de alto, 20 centímetros profundidad y 40 centímetros ancho"
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "title": "國內線超重費",
+      "text": "國內線超重費按該航線票價的 1% 計算，另加增值稅。",
+      "scope": "domestic",
+      "fee": "票價 1% 加稅",
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/politicas-de-equipaje",
+      "quote": "Los cargos por exceso de equipaje en vuelos nacionales se calculan en base al 1% del costo de la tarifa en la ruta que viaja el pasajero más IVA."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線超重費",
+      "text": "國際線每超重 1 公斤收 8 美元，另加稅。",
+      "scope": "international",
+      "fee": "每公斤 8 USD 加稅",
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/politicas-de-equipaje",
+      "quote": "El exceso de equipaje internacional tiene un costo de 8,00 USD por cada kilo adicional, más impuestos."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸上限",
+      "text": "託運行李三邊合計上限 158 公分，即高 50、長 80、寬 28 公分。",
+      "maxLinearCm": 158,
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/politicas-de-equipaje",
+      "quote": "158 cm lineales (50 centímetros de alto, 80 centímetros de largo y 28 centímetros de ancho)"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "隨旅客同行的自行車、衝浪板、高爾夫球桿、球棒袋等個人運動器材，按加件行李處理，官網未公布金額。",
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/rutaca-cargo",
+      "quote": "Artículos Deportivos personales, se manejarán como equipaje adicional, siempre y cuando viajen con el pasajero, las bicicletas, tablas de Surf, Palos de Golf, bolsos con bates"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池",
+      "text": "電子產品可手提或託運，但託運行李內不得有鋰電池，須取出改為手提。",
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/rutaca-cargo",
+      "quote": "en el facturado no se puede permitir baterías de litio o ion litio"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提禁帶物品",
+      "text": "武器、尖銳刀具、液體、凝膠與噴霧不得放入手提行李。",
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/politicas-de-equipaje",
+      "quote": "Entre los elementos no permitidos en el equipaje de mano: Armas, Elementos corto - punzantes, Líquidos, Gel y aerosoles"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "醫療設備",
+      "text": "需攜帶醫療設備時，請在訂位時告知設備與規格，由航空公司技術人員審核同意。",
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/personas-con-discapacidad",
+      "quote": "deberá informar al momento de efectuar la reservación si lleva algún equipo médico y sus especificaciones"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "酒類",
+      "text": "酒類可手提或託運，每位旅客最多 5 公升。",
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/rutaca-cargo",
+      "quote": "Licores se pueden llevar como carga, equipaje de mano o facturado (5LT por pasajeros)."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "只收犬貓，連籠不超過 8 公斤；短鼻犬貓另限動物本身不超過 6 公斤。每班最多 6 隻，含情緒支持與服務動物。另一官網頁面寫連籠上限 6 公斤，請先確認。",
+      "kg": 8,
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/transporte-de-mascotas-en-cabina",
+      "quote": "transporta únicamente en cabina de pasajeros mascotas que no excedan de 8 kilogramos, incluido el kennel."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "貨艙寵物",
+      "text": "連籠最重 40 公斤，但另一官網頁面寫 35 公斤，請先確認。硬籠上限長 125、寬 75、高 70 公分，每班最多 3 隻，短鼻犬貓不收。請在起飛前至少 3 小時到機場辦理檢疫。",
+      "kg": 40,
+      "source": "https://www.flyrutaca.com/guia-del-viajero/articulos/transporte-de-mascotas-en-bodega-de-carga",
+      "quote": "Los kennels que transportan mascotas tendrán un peso máximo de 40 kg, incluido el animal."
+    }
+  ],
+  "gaps": [
+    "行李政策頁寫單件最重 23 公斤，國內票種頁的 F 與 Rutaca Plus 則為 32 公斤；額度採票種頁。",
+    "寵物重量兩頁不同：客艙連籠 6 或 8 公斤，貨艙連籠 35 或 40 公斤。",
+    "國際線票種頁沒有 Rutaca Plus，不確定國際線是否販售。",
+    "官網未說明手提以外能否另帶個人物品。",
+    "官網未說明國內超重 1% 票價是否按每公斤計。",
+    "官網查不到加件費金額、樂器、行動電源容量限制、嬰兒額度與嬰兒車規定。",
+    "手提行李頁寫液體禁帶，貨運頁卻寫酒類可手提，未說明瓶裝或免稅條件。"
+  ]
+}

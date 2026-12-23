@@ -1,0 +1,365 @@
+{
+  "iata": "FS",
+  "name": "FlyArystan",
+  "nameEn": "FlyArystan",
+  "country": "KZ",
+  "website": "https://www.flyarystan.com",
+  "status": "active",
+  "sources": [
+    "https://www.flyarystan.com/en/fare-bundles/",
+    "https://www.flyarystan.com/fare-bundles/",
+    "https://www.flyarystan.com/en/fare-types/",
+    "https://www.flyarystan.com/en/baggage/",
+    "https://www.flyarystan.com/en/hand-baggage/",
+    "https://www.flyarystan.com/en/booking-information/special-services/",
+    "https://www.flyarystan.com/en/musical-instuments/",
+    "https://www.flyarystan.com/en/traveling-with-children-and-infants/",
+    "https://www.flyarystan.com/en/support/fares",
+    "https://www.flyarystan.com/media/y1efuvwa/fa-rules-11dec26_eng.pdf",
+    "https://www.go.flyarystan.com/tpost/bnxfcyf7p1-rules-for-the-transportation-of-checked",
+    "https://flyarystan.com/en/additional-services"
+  ],
+  "notes": "全經濟艙廉航。國內線與國際線都用同一套組合：Standard、Standard Plus、Comfort、Comfort Plus，票價另分 Lowest 與 Flexi，兩者本身都不含託運。託運採計重，單件最多 32 公斤、三邊合計 158 公分。加購價依航線與日期浮動，官網只提供逐航線查詢。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Standard Plus",
+        "Comfort",
+        "Comfort Plus"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Стандарт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.flyarystan.com/en/fare-bundles/",
+      "quote": "A FlyArystan ticket in the Standard bundle includes only one piece of hand baggage up to 7 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard Plus",
+        "Стандарт Плюс"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.flyarystan.com/en/fare-bundles/",
+      "quote": "Standard Plus bundle: Hand baggage Plus 1 piece, max. 10 kg（表格圖片，Checked-in baggage 兩列皆未勾選）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort",
+        "Комфорт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "source": "https://www.flyarystan.com/en/fare-bundles/",
+      "quote": "Comfort bundle: Checked-in baggage up to 20 kg（表格圖片）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort Plus",
+        "Комфорт Плюс"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.flyarystan.com/en/fare-bundles/",
+      "quote": "Comfort Plus bundle: Checked-in baggage up to 32 kg（表格圖片）"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Стандарт",
+        "Comfort",
+        "Комфорт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 0,
+      "notes": "所有隨身物品必須裝成一件。",
+      "source": "https://www.flyarystan.com/en/hand-baggage/",
+      "quote": "max. 7 kg 56 x 23 x 36 cm; 1 (one) piece of hand baggage per passenger"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard Plus",
+        "Стандарт Плюс",
+        "Comfort Plus",
+        "Комфорт Плюс"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 0,
+      "notes": "所有隨身物品必須裝成一件。",
+      "source": "https://www.flyarystan.com/en/fare-bundles/",
+      "quote": "Hand baggage Plus 1 piece, max. 10 kg Dimensions 56 x 23 x 36 cm（表格圖片，勾選 Standard Plus 與 Comfort Plus）"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰幼兒推車與嬰兒包",
+      "text": "每名 5 歲以下幼兒可免費帶一台折疊推車。折疊後不超過 56×23×36 公分且 10 公斤以內可帶上機，超過就免費託運；非供同行幼兒使用則須付費。不占位嬰兒沒有自己的手提額度，但大人可另帶一個嬰兒包。",
+      "source": "https://www.flyarystan.com/en/traveling-with-children-and-infants/",
+      "quote": "A baby stroller for children under 5 years old is carried free of charge, both in checked baggage and hand baggage."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提加重到 10 公斤",
+      "text": "Standard 與 Comfort 可加購 Hand baggage 10kg，把手提上限提高到 10 公斤，件數與尺寸不變。國內線最晚起飛前 2 小時、國際線 3 小時前購買。",
+      "source": "https://www.flyarystan.com/en/hand-baggage/",
+      "quote": "Increased hand baggage (up to 10 kg) — Paid"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運與機場超重費",
+      "text": "可預先加購託運重量，連同組合內含的部分，每人最多 62 公斤。國內線最晚起飛前 2 小時、國際線 3 小時前購買。到機場才付則逐公斤計費，價格高於線上。",
+      "source": "https://www.flyarystan.com/en/baggage/",
+      "quote": "1 passenger can purchase no more than 62 kg of baggage allowance",
+      "kg": 62
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 32 公斤",
+      "text": "託運行李每件不得超過 32 公斤，不同旅客的行李不能合併計算。",
+      "source": "https://www.flyarystan.com/media/y1efuvwa/fa-rules-11dec26_eng.pdf",
+      "quote": "the weight of one piece of baggage shall not exceed 32 kg",
+      "kg": 32
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李須事先同意",
+      "text": "三邊合計超過 158 公分或單件超過 32 公斤屬超大行李，須在起飛前至少 5 天告知航空公司並取得同意，依行李費率收費。",
+      "source": "https://www.flyarystan.com/media/y1efuvwa/fa-rules-11dec26_eng.pdf",
+      "quote": "Oversized baggage is accepted for carriage by prior agreement with the Carrier.",
+      "maxLinearCm": 158
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材須加購",
+      "text": "滑雪板、雪板、冰球、高爾夫、衝浪板、獨木舟與潛水裝備可付費託運，有件數與內容限制，高爾夫球具合計最多 15 公斤。在機場才購買，每人另收服務費。",
+      "source": "https://www.flyarystan.com/en/booking-information/special-services/",
+      "quote": "You can carry your sporting equipment for an additional fee.",
+      "fee": "機場購買服務費：國內線 5,000 KZT，國際線 20 EUR；器材運費依航線查詢"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "每人限託運一台自行車，每班機最多 10 台，連包裝不超過 32 公斤。須裝入硬殼箱或紙箱，拆下踏板、轉正把手並將輪胎放氣。此服務須付費。",
+      "source": "https://www.flyarystan.com/en/baggage/",
+      "quote": "One bicycle per passenger. No more than 10 bicycles may be accepted for carriage on one flight",
+      "kg": 32,
+      "fee": "機場購買服務費：國內線 5,000 KZT，國際線 20 EUR；運費依航線查詢"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器帶上機",
+      "text": "小型樂器符合手提限制時占用唯一的手提額度。另可付費多帶一件樂器上機，尺寸上限 110×30×30 公分、10 公斤，每班機限 3 件。更大的樂器可加購座位，上限 120×50×30 公分、30 公斤。",
+      "source": "https://www.flyarystan.com/en/musical-instuments/",
+      "quote": "The instrument’s dimensions and weight must not exceed 110x30x30 cm and 10 kg."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源、備用鋰電池與電子菸只能放手提。每人最多 2 個行動電源，100Wh 以內不必申請，100 至 160Wh 須在起飛前 24 小時申請核准，沒標示容量的不收。機上不可用行動電源充電，也不可替它充電。",
+      "source": "https://www.flyarystan.com/en/hand-baggage/",
+      "quote": "Each passenger may carry no more than 2 power banks."
+    },
+    {
+      "category": "upcoming",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "2027 年起電池新規定",
+      "text": "行動電源與備用電池改為分開計算。行動電源最多 2 個，超過 100Wh 一律禁止。備用電池 100Wh 以內最多 18 顆，100 至 160Wh 須在起飛前 24 小時申請核准。",
+      "source": "https://www.flyarystan.com/en/baggage/",
+      "quote": "Effective January 1, 2027: … A maximum of 2 power banks per passenger is permitted. … More than 100 Wh Carriage of power banks is prohibited.",
+      "effectiveFrom": "2027-01-01"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅免費託運",
+      "text": "自用輪椅可免費託運，不占行李額度，請在起飛前 24 小時通知航空公司。電動輪椅的電池須依類型固定或拆下並防止短路。",
+      "source": "https://www.flyarystan.com/en/booking-information/special-services/",
+      "quote": "Carriage of wheelchairs is free of charge and does not affect the free baggage allowance."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機要重新託運",
+      "text": "航空公司只承運點對點航程。轉乘自家航班時，也要先提領行李再重新辦理託運。",
+      "source": "https://www.flyarystan.com/en/baggage/",
+      "quote": "you need to claim your baggage from your first sector flight and re-check it for the subsequent flight"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物須付費並在起飛前 24 小時申請。客艙寵物連籠最多 8 公斤，籠子不超過 30×47×27 公分；貨艙連籠最多 50 公斤。寵物不可帶入印度。",
+      "source": "https://www.flyarystan.com/en/booking-information/special-services/",
+      "quote": "For PETC the maximum weight is 8 kg (17 lb.) including the weight of the container."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線免稅品",
+      "text": "國際線旅客可另外免費攜帶密封免稅袋上機，每袋不超過 56×23×36 公分，袋數不限。國內線仍只能帶一件手提。",
+      "source": "https://www.flyarystan.com/en/hand-baggage/",
+      "quote": "Duty Free purchases in a sealed security bag or branded Duty Free bag not exceeding 56 × 23 × 36 cm are carried free of charge",
+      "scope": "international"
+    }
+  ],
+  "gaps": [
+    "四種組合的額度以官網票種表格圖片為準，頁面內文只寫到 Standard、Comfort 與 Comfort Plus。",
+    "官網訂位範例圖顯示阿拉木圖－阿克托別也賣 Standard Plus，因此視為全航線販售，但未逐航線確認。阿拉木圖－阿斯塔納直飛線 7 月 1 日起的更新只影響改期條件。",
+    "加購託運、超重、運動器材、寵物的實際金額依航線查詢，官網查詢介面沒有回傳資料，未能列出。",
+    "加購上限官網寫 62 公斤，2025 年 11 月官方文章寫 60 公斤，採行李頁的 62 公斤。",
+    "2025 年 11 月官方文章寫免費手提 5 公斤，已被現行 7 公斤規定取代。",
+    "舊資料只列國際線且缺 Standard Plus，已補上國內線、Standard Plus 與 10 公斤手提。",
+    "官網沒有寫不占位嬰兒有無託運額度。",
+    "自行車等超大物品，官網要求起飛前 5 天通知；行李頁另寫自行車可在線上或機場加購，兩者未說明如何銜接。"
+  ],
+  "checkedOn": "2026-12-23"
+}

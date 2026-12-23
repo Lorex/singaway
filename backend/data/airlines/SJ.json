@@ -1,0 +1,266 @@
+{
+  "iata": "SJ",
+  "name": "三佛齊航空",
+  "nameEn": "Sriwijaya Air",
+  "country": "ID",
+  "website": "https://www.sriwijayaair.co.id",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.sriwijayaair.co.id/new/travelinfo/travelfaq",
+    "https://webcheckin.sriwijayaair.co.id/new",
+    "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+    "https://travel.kompas.com/read/2026/10/17/084910427/sriwijaya-air-terbang-dari-makassar-ke-kolaka-pp-tarif-rp-800000-an",
+    "https://sultratop.com/sriwijaya-air-buka-rute-makassar-muna-barat-tiket-mulai-rp700-ribu/",
+    "https://www.alternativeairlines.com/sriwijaya-air"
+  ],
+  "notes": "公告額度依機型而定：波音 737 為 20 公斤，ATR 為 10 公斤；用表中兩個「票種」代表機型。官網有真人驗證，未能直接開啟，規則取自搜尋引擎顯示的官網常見問題與媒體引述的公司公告（第三方資料，2020 至 2021 年）。2026 年的報導顯示部分航線只含 10 公斤，也有報導把一般額度寫成 15 公斤，請以機票所載為準，不要直接以 20 公斤估算。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Boeing 737",
+        "ATR"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Boeing 737"
+      ],
+      "rbd": true,
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "penumpang Kelas Ekonomi pesawat jet dapat menikmati fasilitas gratis bagasi dengan berat maksimal 20 kilogram (kg), sementara penumpang pesawat ATR berat maksimal bagasinya adalah 10 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "ATR"
+      ],
+      "rbd": true,
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "penumpang Kelas Ekonomi pesawat jet dapat menikmati fasilitas gratis bagasi dengan berat maksimal 20 kilogram (kg), sementara penumpang pesawat ATR berat maksimal bagasinya adalah 10 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Boeing 737"
+      ],
+      "rbd": true,
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "Fasilitas ini berlaku untuk seluruh penumpang, baik itu dewasa maupun anak-anak, dan untuk penerbangan domestik atau internasional."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "ATR"
+      ],
+      "rbd": true,
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 10,
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "penumpang Kelas Ekonomi pesawat jet dapat menikmati fasilitas gratis bagasi dengan berat maksimal 20 kilogram (kg), sementara penumpang pesawat ATR berat maksimal bagasinya adalah 10 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "UPG"
+      ],
+      "to": [
+        "KXB"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "source": "https://travel.kompas.com/read/2026/10/17/084910427/sriwijaya-air-terbang-dari-makassar-ke-kolaka-pp-tarif-rp-800000-an",
+      "quote": "Tarif tersebut sudah termasuk 10 kilogram bagasi tercatat, tujuh kilogram bagasi kabin"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "UPG"
+      ],
+      "to": [
+        "RAQ"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "source": "https://sultratop.com/sriwijaya-air-buka-rute-makassar-muna-barat-tiket-mulai-rp700-ribu/",
+      "quote": "terdapat pembatasan bagasi penumpang dari 15 kilogram menjadi 10 kilogram"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        33,
+        23
+      ],
+      "source": "https://www.alternativeairlines.com/sriwijaya-air",
+      "quote": "Each passenger is allowed to carry one piece of hand baggage. The item must not exceed 56cm x 33cm x 23cm nor weigh more than 7kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度與成人相同",
+      "text": "免費託運額度適用成人與兒童，國內線與國際線相同。說明取自 2021 年媒體引述的公司公告。",
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "Fasilitas ini berlaku untuk seluruh penumpang, baik itu dewasa maupun anak-anak, dan untuk penerbangan domestik atau internasional."
+    },
+    {
+      "category": "route",
+      "from": [
+        "UPG"
+      ],
+      "to": [
+        "KXB"
+      ],
+      "title": "望加錫—科拉卡航線只含 10 公斤",
+      "text": "2026 年 10 月開航的望加錫（UPG）—科拉卡（KXB）航線，訂票平台上的票價含 10 公斤託運與 7 公斤隨身行李，低於公司過去公告的 20 公斤。",
+      "source": "https://travel.kompas.com/read/2026/10/17/084910427/sriwijaya-air-terbang-dari-makassar-ke-kolaka-pp-tarif-rp-800000-an",
+      "quote": "Tarif tersebut sudah termasuk 10 kilogram bagasi tercatat, tujuh kilogram bagasi kabin",
+      "kg": 10
+    },
+    {
+      "category": "route",
+      "from": [
+        "UPG"
+      ],
+      "to": [
+        "RAQ"
+      ],
+      "title": "望加錫—西穆納航線只含 10 公斤",
+      "text": "望加錫（UPG）—西穆納 Sugimanuru 機場（RAQ）航線雖使用波音 737-500，託運額度仍限為 10 公斤。說明取自 2026 年 1 月媒體引述機場主管的說法。",
+      "source": "https://sultratop.com/sriwijaya-air-buka-rute-makassar-muna-barat-tiket-mulai-rp700-ribu/",
+      "quote": "terdapat pembatasan bagasi penumpang dari 15 kilogram menjadi 10 kilogram",
+      "kg": 10
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球具與衝浪板加 5 公斤",
+      "text": "攜帶高爾夫球具或衝浪板的旅客，另有 5 公斤行李額度。說明取自 2021 年媒體報導，出發前請再確認。",
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "Untuk yang membawa tongkat golf, papan selancar, dan air zam-zam, masing-masing penumpang diberi fasilitas bagasi tambahan 5 kg.",
+      "kg": 5
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滲滲泉水加 5 公斤",
+      "text": "攜帶滲滲泉水的旅客，另有 5 公斤行李額度。說明取自 2021 年媒體報導，出發前請再確認。",
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "Untuk yang membawa tongkat golf, papan selancar, dan air zam-zam, masing-masing penumpang diberi fasilitas bagasi tambahan 5 kg.",
+      "kg": 5
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費",
+      "text": "超過免費額度的部分按航空公司當時費率收費。官網常見問題沒有列出金額。",
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "Penumpang yang membawa bagasi dengan berat berlebih akan dikenakan biaya sesuai dengan yang telah ditetapkan maskapai."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李辦理期限",
+      "text": "託運行李須在國內線起飛 1 小時前、國際線起飛 2 小時前完成辦理。已辦網路報到的旅客也要到櫃檯託運。說明取自 2021 年媒體引述官網內容。",
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "bagasi harus sudah di-check-in setidaknya 1 jam sebelum keberangkatan untuk penerbangan domestik"
+    }
+  ],
+  "gaps": [
+    "官網出現真人驗證頁，未能直接開啟；官網內容取自搜尋引擎摘要，部分引文可能與原文有細微出入。",
+    "官網常見問題沒有標示日期，20／10 公斤的額度最早公告於 2020 年 1 月；2026 年 10 月望加錫—科拉卡航線只含 10 公斤，不確定其他航線是否也已調降。",
+    "2026 年 1 月媒體引述機場主管，稱望加錫—西穆納航線由 15 公斤降為 10 公斤，暗示一般額度可能已是 15 公斤；沒有公司公告佐證，仍採公告的 20 公斤。",
+    "本航空機隊查得到的只有波音 737；ATR 的 10 公斤出自與 NAM Air 共用的集團公告，保留作為額度下限。",
+    "部分波音 737-500 有商務艙，額度查不到。",
+    "隨身行李尺寸取自未標示日期的第三方訂票網站；7 公斤限重另有 2026 年 10 月報導佐證。",
+    "同一訂票網站寫丹戎檳榔—雅加達航線為 15 公斤，沒有官方佐證，未收錄。",
+    "查不到嬰兒行李、單件重量與尺寸上限、超重費金額、樂器、行動電源與預購行李規定。"
+  ]
+}

@@ -1,0 +1,328 @@
+{
+ "iata": "5U",
+ "name": "TAG 航空",
+ "nameEn": "TAG Airlines",
+ "country": "GT",
+ "website": "https://tagairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-documentado/",
+  "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-de-mano/",
+  "https://tagairlines.com/es-gt/experiencia-tag/tag-airlines/nuestras-tarifas/",
+  "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-deportivo",
+  "https://tagairlines.com/es-gt/tu-vuelo/equipaje/arpel",
+  "https://tagairlines.com/es-gt/tu-vuelo/equipaje/mascota-abordo",
+  "https://tagairlines.com/es-gt/tu-vuelo/equipaje/articulos-restringidos/",
+  "https://tagairlines.com/es-gt/experiencia-tag/servicio-al-cliente/faqs/",
+  "https://tagairlines.com/en-us/your-flight/baggage/checked-baggage/"
+ ],
+ "notes": "瓜地馬拉航空公司（Transportes Aéreos Guatemaltecos），只有經濟艙，分 Light、Flexi、Plus 三種票價。官網以磅計重，託運行李不限件數，所有行李合計不得超過票價所含重量。公斤數採官網標示（20 磅為 9 公斤、35 磅為 15 公斤），官網沒有標示的依磅數換算（40 磅為 18 公斤、70 磅為 32 公斤）。官網尺寸同時寫 22×12×12 吋與 60×35×35 公分，兩者換算略有出入，這裡採公分數。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Flexi",
+    "Plus"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Tarifa Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-documentado/",
+   "quote": "Light, que incluye 0 lb para equipaje documentado."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi",
+    "Tarifa Flexi"
+   ],
+   "from": [
+    "GT"
+   ],
+   "to": [
+    "GT"
+   ],
+   "scope": "domestic",
+   "totalKg": 9,
+   "maxCm": [
+    60,
+    35,
+    35
+   ],
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-documentado/",
+   "quote": "Tarifa Flexi: 20 lb (Nacionales) y 35 lb (Internacionales) para equipaje documentado *sin restricción en piezas."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Tarifa Plus"
+   ],
+   "from": [
+    "GT"
+   ],
+   "to": [
+    "GT"
+   ],
+   "scope": "domestic",
+   "totalKg": 18,
+   "maxCm": [
+    60,
+    35,
+    35
+   ],
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-documentado/",
+   "quote": "Tarifa Plus: 40 lb (Nacionales) y 35 lb (Internacionales) para equipaje documentado *sin restricción en piezas."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Tarifa Light"
+   ],
+   "from": [
+    "GT"
+   ],
+   "to": [
+    "GT"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-documentado/",
+   "quote": "Light, que incluye 0 lb para equipaje documentado."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexi",
+    "Tarifa Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 15,
+   "maxCm": [
+    60,
+    35,
+    35
+   ],
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-documentado/",
+   "quote": "Tarifa Flexi: 20 lb (Nacionales) y 35 lb (Internacionales) para equipaje documentado *sin restricción en piezas."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus",
+    "Tarifa Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 32,
+   "maxCm": [
+    60,
+    35,
+    35
+   ],
+   "source": "https://tagairlines.com/es-gt/experiencia-tag/tag-airlines/nuestras-tarifas/",
+   "quote": "Tarifa Plus … Maletas facturadas: 2 piezas 35 lb (Internacional)",
+   "notes": "合計 70 磅，不限件數。託運行李頁部分文字仍寫 35 磅，請以機票標示為準。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 4.5,
+   "maxCm": [
+    42,
+    24,
+    24
+   ],
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-de-mano/",
+   "quote": "Todos nuestras tarifas incluyen una franquicia de equipaje de mano gratuita, permitiéndote llevar hasta 10 libras sin costo adicional."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "三種票價都能加購託運行李，國內線每件 20 磅（約 9 公斤），國際線每件 35 磅（約 15 公斤），視航班空間而定。",
+   "fee": "每件 35 美元",
+   "source": "https://tagairlines.com/es-gt/experiencia-tag/tag-airlines/nuestras-tarifas/",
+   "quote": "Equipaje documentado extra: Nacional USD $35 (1pza./20 lb); Internacional USD $35 (1pza./35 lb)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李超重",
+   "text": "行李超過票價所含重量時按磅計費，視飛機載重與空間而定。同班機載不下時，超額行李會改由下一班有空間的航班運送。",
+   "fee": "每磅 3 美元",
+   "source": "https://tagairlines.com/es-gt/experiencia-tag/servicio-al-cliente/faqs/",
+   "quote": "el exceso de equipaje tiene un costo de $ 3.00 USD por libra extra. Esto está sujeto a disponibilidad de peso y espacio de la Aeronave"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李尺寸上限",
+   "text": "國內線與國際線的託運行李，每件最大 60×35×35 公分。",
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-documentado/",
+   "quote": "Maximum dimensions: 22” x 12” x 12” (60 cm x 35 cm x 35 cm)."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "可付費託運非電動的單人自行車，三邊總和 230 公分、重 25 公斤以內。須裝入專用箱或紙箱，拆下踏板、固定龍頭並放掉輪胎氣。每班最多 4 輛。瓜地馬拉市（GUA）往返宏都拉斯汕埠（SAP）不提供這項服務。",
+   "fee": "每件每航段 115 美元",
+   "kg": 25,
+   "maxLinearCm": 230,
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-deportivo",
+   "quote": "La bicicleta puede medir hasta 90.5 pulgadas lineales (230 centímetros lineales) con un peso máximo de 55 libras (25 kilogramos)."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不能手提的運動用品",
+   "text": "球棒、曲棍球桿、撞球桿、滑板、釣具、滑雪杖與登山杖、保齡球及武術器材不能放在隨身行李。",
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/articulos-restringidos/",
+   "quote": "Artículos restringidos en equipaje de mano: Bates de baseball y softball … Equipo de pesca … Palos de hockey … Tacos de billar, Patinetas … Bolas de boliche"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "GT"
+   ],
+   "to": [
+    "GT"
+   ],
+   "scope": "domestic",
+   "title": "攜帶槍枝",
+   "text": "只有國內線可託運手槍或左輪手槍，須出示有效持槍執照與身分證件，槍枝拆解且不得裝彈。子彈最多 25 發並另外包裝，每班最多 5 把槍。",
+   "fee": "每航段 90 美元",
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/arpel",
+   "quote": "Servicio disponible en vuelos domésticos operados por TagAirlines. El servicio aplica únicamente para el transporte de armas cortas (pistolas y revólveres)."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池",
+   "text": "未裝在設備內的鋰電池與電子菸列為危險品，託運和隨身都不能帶。官網沒有另外說明行動電源。",
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/articulos-restringidos/",
+   "quote": "Artículos que no están permitidos documentar ni llevar en equipaje de mano … baterías de litio o metal litio sueltas, … cigarrillos electrónicos"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "液體限制",
+   "text": "隨身行李內的液體、乳液、凝膠與噴霧，每瓶不得超過 100 毫升。",
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/articulos-restringidos/",
+   "quote": "Los líquidos y geles pueden transportarse en el equipaje de mano en recipientes individuales cuya capacidad no supere los 100 ml"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "GT"
+   ],
+   "to": [
+    "GT"
+   ],
+   "scope": "domestic",
+   "title": "寵物進客艙",
+   "text": "只有瓜地馬拉國內線接受滿 4 個月的小型犬貓進客艙，每位旅客 1 隻。寵物連同軟式提籠不超過 8 公斤，提籠最大 43×30×22 公分，不能取代隨身行李額度。須備健康證明與疫苗紀錄。",
+   "fee": "單程 100 美元",
+   "kg": 8,
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/mascota-abordo",
+   "quote": "El peso máximo permitido para la mascota y su transportadora es de 17 lb (8 kg)."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "同行旅客不能合併額度",
+   "text": "同行旅客不能合併行李額度，每人的行李要分開裝。",
+   "source": "https://tagairlines.com/es-gt/tu-vuelo/equipaje/equipaje-de-mano/",
+   "quote": "Si viaja con otras personas, no puede combinar su franquicia de equipaje"
+  }
+ ],
+ "gaps": [
+  "Plus 國際線額度矛盾：票價頁（2026-12-02 更新，西文與英文）寫 2 件各 35 磅，西文託運行李頁目前顯示的圖卡（2026-11-30 更新）寫合計 70 磅，但同頁三處文字仍寫 35 磅。票價頁較新且與圖卡一致，採合計 70 磅。",
+  "英文託運行李頁的文字仍寫國內線最多 20 磅、國際線最多 35 磅，與西文頁 Plus 額度不同，採西文頁。運送條款也仍寫每人最多 20 磅，視為舊版。",
+  "官網沒有說明嬰兒託運額度、嬰兒車、輪椅、樂器與行動電源規則。運動器材只有自行車的託運規定。",
+  "隨身行李尺寸只標示在官網圖片上，圖中 10 磅寫成 4 公斤，這裡依 10 磅換算為 4.5 公斤。"
+ ]
+}

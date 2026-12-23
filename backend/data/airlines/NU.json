@@ -1,0 +1,456 @@
+{
+ "iata": "NU",
+ "name": "日本越洋航空",
+ "nameEn": "Japan Transocean Air",
+ "country": "JP",
+ "website": "https://jta-okinawa.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_jp_20260130.pdf",
+  "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_tw_20251203.pdf",
+  "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_en_20260130.pdf",
+  "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokunai_unsoyakkan_jp_20260401.pdf",
+  "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokunai_unsoyakkan_jp_20270401.pdf",
+  "https://zh-tw.jta-okinawa.com/pressrelease/2240/",
+  "https://jta-okinawa.com/agreement/",
+  "https://jta-okinawa.com/aircraft_information/",
+  "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003362dom",
+  "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003361dom",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000026313int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000026312dom",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003727int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000004152int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000015339int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000030354int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000015917int",
+  "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003363dom"
+ ],
+ "notes": "國際線目前只有那霸與台北桃園。國內線按總重 20 公斤計算，不限件數。國內線 Class J 對應豪華經濟艙，國際線把同一種座椅當豪華經濟艙販售。JL 航班編號但由日本越洋航空執飛的國內線，適用日航集團共通條款。運動器材、樂器、行動電源與寵物的說明來自日航集團 Q&A。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_jp_20260130.pdf",
+   "quote": "プレミアムエコノミークラス運賃又はエコノミークラス運賃を支払った旅客の無料受託手荷物許容量は手荷物２個とし、個々の手荷物は２３キログラム（５０ポンド）を超えないもの"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_jp_20260130.pdf",
+   "quote": "プレミアムエコノミークラス運賃又はエコノミークラス運賃を支払った旅客の無料受託手荷物許容量は手荷物２個とし、個々の手荷物は２３キログラム（５０ポンド）を超えないもの"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    120,
+    60,
+    50
+   ],
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokunai_unsoyakkan_jp_20260401.pdf",
+   "quote": "受託手荷物は、２０キログラムまで無料とします。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    120,
+    60,
+    50
+   ],
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003362dom",
+   "quote": "普通席/クラスJ 20kgまで ※個数制限はありません"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_jp_20260130.pdf",
+   "quote": "三辺の和が１１５センチメ－トル（４５インチ）以内のもの１個とし、また、両者の重量が１０キログラム（２２ポンド）を越えないこととします。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxLinearCm": 115,
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_jp_20260130.pdf",
+   "quote": "三辺の和が１１５センチメ－トル（４５インチ）以内のもの１個とし、また、両者の重量が１０キログラム（２２ポンド）を越えないこととします。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003361dom",
+   "quote": "1人につき身の回り品1個とお手荷物1個の合計2個まで 合計重量　10kg以内まで 115cm以内とは、55cm×40cm×25cmを指します。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003361dom",
+   "quote": "1人につき身の回り品1個とお手荷物1個の合計2個まで 合計重量　10kg以内まで 115cm以内とは、55cm×40cm×25cmを指します。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒額度",
+   "text": "支付嬰兒票價的嬰兒可託運 1 件，重量與尺寸上限和同行大人相同。折疊式嬰兒車、嬰兒提籃與兒童座椅免費，不計入額度。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_tw_20251203.pdf",
+   "quote": "嬰兒之免費行李限額為一件與隨行成年旅客大小及重量限制相同的行李"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線嬰兒",
+   "text": "不占位嬰兒沒有自己的免費行李額。同行嬰幼兒使用的折疊式嬰兒車、嬰兒提籃與兒童座椅可免費託運，不計入 20 公斤。",
+   "scope": "domestic",
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokunai_unsoyakkan_jp_20260401.pdf",
+   "quote": "座席を使用しない幼児については、前２項に規定する無料手荷物許容量の適用はありません。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線單件上限",
+   "text": "單件超過 32 公斤的行李，須事先取得日本越洋航空同意才能託運，並另付費用。",
+   "scope": "international",
+   "kg": 32,
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_tw_20251203.pdf",
+   "quote": "單件重量超過32 公斤（70 磅）的行李。如日本越洋航空接受運送此類行李，將依日本越洋航空規定收取費用。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線總重與單件上限",
+   "text": "國內線每人最多託運 100 公斤，每件最重 32 公斤，尺寸限 50×60×120 公分，超過就不能當行李託運。超出免費 20 公斤的部分，出發當天在機場付超重費。",
+   "scope": "domestic",
+   "kg": 32,
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokunai_unsoyakkan_jp_20260401.pdf",
+   "quote": "受託手荷物は、旅客１人につき１００キログラムまでとします。"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超大行李",
+   "text": "三邊和超過 203 公分或放不進貨艙的行李，須事先取得同意才能託運，並另付費用。請提前聯絡客服。",
+   "scope": "international",
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_tw_20251203.pdf",
+   "quote": "三邊總和超過203 公分（80 英吋）或無法收納於搭載該行李的飛機貨艙內"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超出免費額度",
+   "text": "超過免費額度的行李要付超件或超重費，出發當天在機場支付。超大行李與樂器須事先聯絡日航客服，其他行李通常不必預先通知。",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000030354int",
+   "quote": "Please note that payments for excess baggage fees will be made at the airport on the day of departure.",
+   "scope": "international"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "同行旅客合併計算件數",
+   "text": "國際線同一航班、同一目的地的 2 位以上旅客一起託運時，可以要求合併計算免費件數。",
+   "scope": "international",
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_tw_20251203.pdf",
+   "quote": "日本越洋航空得依照旅客要求，將每位旅客個別之免費行李限額合併計算"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線運動器材",
+   "text": "國際線衝浪板與風浪板不能計入免費額度，要另外付費。其他運動器材按一般行李計算。自行車須裝入保護袋或箱，過大時要事先聯絡。",
+   "scope": "international",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003727int",
+   "quote": "These items cannot be included in the free baggage allowance and will incur an additional fee."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "國內線運動器材",
+   "text": "滑雪板、衝浪板、潛水用品、釣竿等須裝入專用袋或妥善包裝後託運，重量限制與一般行李相同。長度超過一般行李時，能否託運依機型而定。由琉球空中通勤（RAC）小型機執飛時，過長的器材可能無法託運。",
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003363dom",
+   "quote": "重量および個数の制限は通常手荷物と同基準になります。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線樂器",
+   "text": "符合手提尺寸的樂器可帶上機。易碎樂器若要帶進客艙但超過手提尺寸，須事先聯絡並取得同意，且會收費。託運樂器也要事先聯絡客服。",
+   "scope": "international",
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokusai_unsoyakkan_tw_20251203.pdf",
+   "quote": "對於不適合置於貨艙運送之物品（如脆弱的樂器等），唯有旅客事先清楚告知日本越洋航空並取得日本越洋航空同意時，方可將該物品攜入客艙。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源（2026 年底前出發）",
+   "text": "行動電源不得託運。日本時間 2026 年 12 月 31 日前出發，每人最多帶 2 個，每個 160 Wh 以下，無法確認容量者拒收。機上禁止用行動電源充電，也禁止替它充電。",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000026313int",
+   "quote": "For departures up to and including December 31, 2026 (Japan time): Up to 2 per person, each rated at 160 Wh or less"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源上限降為 100 Wh",
+   "text": "日本時間 2027 年 1 月 1 日起出發的航班，每人仍可帶 2 個行動電源，但每個上限降為 100 Wh。",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000026313int",
+   "quote": "For departures on or after January 1, 2027 (Japan time): Up to 2 per person, each rated at 100 Wh or less"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線改為 2 件 23 公斤",
+   "text": "2028 年 3 月 26 日起搭乘的國內線，免費託運由總重 20 公斤改為 2 件，每件 23 公斤以內、三邊和 158 公分以內。單件上限仍是 32 公斤，尺寸上限改為三邊和 203 公分。",
+   "scope": "domestic",
+   "effectiveFrom": "2028-03-26",
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokunai_unsoyakkan_jp_20270401.pdf",
+   "quote": "令和１０年3 月２６日以降の搭乗便における受託手荷物は、１個につき２３キログラムを超えないものを2 個まで無料といたします。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線輪椅與輔具",
+   "text": "行動不便旅客自用的輪椅免費託運，不計入 20 公斤。枴杖、義肢等輔具與導盲犬、介助犬、聽導犬可以帶進客艙。",
+   "scope": "domestic",
+   "source": "https://jta-okinawa.com/cms/wp-content/themes/jta_theme-2020/assets/pdf/kokunai_unsoyakkan_jp_20260401.pdf",
+   "quote": "身体障がい旅客が自身で使用する車椅子"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物須放貨艙運送，不能帶進客艙，也不計入免費行李額，費用另計。國際線須事先向日航客服預約，寵物要滿 8 週。",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000015917int",
+   "quote": "Pets will be kept in the cargo hold (bulk cargo room). They cannot be accommodated in the same cabin as passengers."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "小型機手提尺寸較小",
+   "text": "國內線由座位不到 100 席的小型機執飛時，手提行李縮小為 45×35×20 公分、三邊和 100 公分以內。日本越洋航空自家的波音 737-800 有 165 席，不受此限。",
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003361dom",
+   "quote": "座席数100席未満の飛行機の場合は、3辺の合計が100cm以内*"
+  }
+ ],
+ "gaps": [
+  "jal.co.jp 主站（含那霸－台北航線頁）回應 403，未繞過。國際線改以日本越洋航空自己的運送條款核實；運送條款以英文版為正文，日文與繁中版供參考。",
+  "國際線超重、超大、超件費與國內線每公斤超重費，金額都沒有在可開啟的官方頁面查到。",
+  "運送條款列有頭等艙與商務艙 3 件 32 公斤，但那霸－台北只設豪華經濟艙與經濟艙，因此未列這兩個艙等。",
+  "國際線手提只有三邊和 115 公分，條款沒有寫長寬高。",
+  "Class J 沒有完全對應的標準艙等，歸在豪華經濟艙，國內線額度與普通席相同。",
+  "會員加額的規定在 jal.co.jp 主站，無法開啟核對，未列入。",
+  "舊資料只有台灣往返日本；數字與條款相符，本次補上國內線與特殊規則。",
+  "日航 Q&A 的小型機手提欄位，內文寫三邊和 100 公分，註腳卻寫 110 公分；45×35×20 公分合計為 100 公分，因此採 100 公分。",
+  "國內線樂器與寵物費用沒有查到可核對的金額。"
+ ]
+}

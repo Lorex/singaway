@@ -1,0 +1,307 @@
+{
+ "iata": "CS",
+ "name": "Chair 航空",
+ "nameEn": "Chair Airlines",
+ "country": "CH",
+ "website": "https://www.chair.ch",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.chair.ch/en/prepare/baggage",
+  "https://www.chair.ch/en/plan-and-book/fares",
+  "https://www.chair.ch/en/plan-and-book/additional-baggage",
+  "https://www.chair.ch/en/prepare/sports-equipment",
+  "https://www.chair.ch/en/legal/conditions-of-carriage-business",
+  "https://www.chair.ch/images/documents/p6nvqwtv7yjfvp73wzopojxv-formular-batterien-e%201.pdf",
+  "https://www.chair.ch/en/prepare/travelling-with-animals",
+  "https://www.chair.ch/en/prepare/accessible-travel",
+  "https://www.iata.org/en/about/members/airline-list/?search=chair"
+ ],
+ "notes": "IATA 官方會員名錄登記代碼為 CS（ICAO：CSW），不是 GM。適用向 Chair Airlines 直接購買的機票，全機經濟艙。旅行社或包機行程可能另有約定。往返赫雷斯（XRY）的航班有較嚴的加購與運動器材限制。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Flex",
+    "Comfort"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.chair.ch/en/prepare/baggage",
+   "quote": "Basic fare package: No checked baggage is permitted"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.chair.ch/en/prepare/baggage",
+   "quote": "Flex fare package: 1 piece of baggage up to max. 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "source": "https://www.chair.ch/en/prepare/baggage",
+   "quote": "Comfort fare package: 1 piece of baggage up to max. 32 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "source": "https://www.chair.ch/en/prepare/baggage",
+   "quote": "Maximum weight : 1 piece of max. 8 kg. Additional small personal bag: 1 piece of max. 3 kg. Maximum dimensions: 55 cm length x 40 cm width x 20 cm height"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲嬰兒可託運 1 件 10 公斤行李，另可免費託運嬰兒車或兒童安全座椅。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.chair.ch/en/prepare/baggage",
+   "quote": "Small children (under the age of 2): 1 piece of max. 10 kg. In addition ... a stroller or child seat can be checked-in free of charge."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "加購一件託運行李單程 90 瑞士法郎，須在起飛前至少 48 小時預訂。在報到櫃檯加購，23 公斤以內 140 瑞士法郎，24 至 32 公斤 190 瑞士法郎。",
+   "fee": "預購 90、櫃檯 140 或 190 瑞士法郎",
+   "source": "https://www.chair.ch/en/plan-and-book/additional-baggage",
+   "quote": "For CHF 90 per way‚ you can book your additional luggage. ... Additional baggage up to 23 kg can be added at the check-in counter for a fee of CHF 140 per leg.",
+   "except": [
+    "XRY"
+   ]
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "XRY"
+   ],
+   "title": "赫雷斯航線加購限制",
+   "text": "往返赫雷斯的航班，加購行李每件最多 15 公斤，預購單程 45 瑞士法郎，櫃檯 95 瑞士法郎。不接受 24 至 32 公斤的加購行李。",
+   "kg": 15,
+   "fee": "預購 45、櫃檯 95 瑞士法郎",
+   "source": "https://www.chair.ch/en/plan-and-book/additional-baggage",
+   "quote": "Additional baggage can only be booked up to a maximum of 15 kg. The fee is CHF 45 per one-way flight when booked in advance."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "行李超過額度時，每航段在機場以信用卡付 50 瑞士法郎。任何一件不得超過 32 公斤。往返赫雷斯的航班不接受超額行李。",
+   "kg": 32,
+   "fee": "每航段 50 瑞士法郎",
+   "source": "https://www.chair.ch/en/prepare/baggage",
+   "quote": "We will transport your additional baggage for a fee of CHF 50 per flight leg. ... Please note that a baggage item may not exceed 32 kg."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李不符規定",
+   "text": "手提行李過大或過重時改放貨艙，每航段收 50 瑞士法郎。免稅品也算在 8 公斤手提限重內。",
+   "fee": "每航段 50 瑞士法郎",
+   "source": "https://www.chair.ch/en/prepare/baggage",
+   "quote": "Hand baggage that is too large or too heavy will be transported in the hold against a fee of CHF 50 per leg."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材免費",
+   "text": "所有票種都可免費託運運動器材，例如自行車、高爾夫球具、滑雪或潛水裝備，每件最重 32 公斤。須在起飛前至少 48 小時登記，到櫃檯才登記收單程 50 瑞士法郎。電動自行車須拆除電池。",
+   "kg": 32,
+   "fee": "事先登記免費，櫃檯登記單程 50 瑞士法郎",
+   "source": "https://www.chair.ch/en/prepare/sports-equipment",
+   "quote": "Sporting equipment is included free of charge on all flights (except those to/from Jerez de la Frontera*) and in all fare classes.",
+   "except": [
+    "XRY"
+   ]
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "XRY"
+   ],
+   "title": "赫雷斯航線不收運動器材",
+   "text": "往返赫雷斯的航班不能託運運動器材。",
+   "source": "https://www.chair.ch/en/prepare/sports-equipment",
+   "quote": "the transport of sporting equipment is not possible on flights to and from Jerez de la Frontera"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小提琴等小型樂器可帶進客艙，但會占用手提行李額度，最重 8 公斤，長寬高合計不超過 125 公分。較大的樂器須託運，或視情況加購座位。",
+   "kg": 8,
+   "maxLinearCm": 125,
+   "source": "https://www.chair.ch/en/prepare/baggage",
+   "quote": "The instrument counts as your regular hand baggage item and must not exceed 8 kg. The total size, meaning length + width + height, must not exceed 125 cm."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多 2 個行動電源，只能放手提。100 Wh 以下免申請，100 至 160 Wh 須先取得航空公司同意，超過 160 Wh 禁止。機上不可替行動電源充電，也不可用它替其他裝置充電。",
+   "source": "https://www.chair.ch/images/documents/p6nvqwtv7yjfvp73wzopojxv-formular-batterien-e%201.pdf",
+   "quote": "A maximum of 2 power banks per person ... Power banks must not be used to charge other devices"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "其他鋰電池",
+   "text": "備用電池只能放手提，每顆都要做好防短路保護。100 Wh 以下每人最多 20 顆；100 至 160 Wh 最多 2 顆，並須取得航空公司同意。",
+   "source": "https://www.chair.ch/images/documents/p6nvqwtv7yjfvp73wzopojxv-formular-batterien-e%201.pdf",
+   "quote": "A maximum of 20 spare batteries per person"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "最多可免費託運 2 件輪椅或輔具，須在 48 小時前登記。鋰電池輪椅的電池不得超過 300 Wh；若使用兩顆電池，每顆不得超過 160 Wh。不接受濕電池。",
+   "pieces": 2,
+   "source": "https://www.chair.ch/en/legal/conditions-of-carriage-business",
+   "quote": "Up to two wheelchairs or mobility aids for disabled passengers will be transported in the cargo compartment at no additional cost."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動與狩獵槍枝",
+   "text": "運動或狩獵槍枝單程 140 瑞士法郎，須在起飛前至少 72 小時登記，槍枝與彈藥分開包裝託運。無法在櫃檯臨時登記。",
+   "fee": "單程 140 瑞士法郎",
+   "source": "https://www.chair.ch/en/prepare/sports-equipment",
+   "quote": "The fee for the transport of weapons is CHF 140 per way. The registration must be done at least 72 hours before departure."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "含提籠 8 公斤以內的小型犬貓可進客艙，90 瑞士法郎，容器上限 55x40x23 公分。較重者走貨艙，20 公斤以下 140、20 公斤以上 170 瑞士法郎，上限 32 公斤。須在 48 小時前登記。",
+   "fee": "客艙 90，貨艙 140 或 170 瑞士法郎",
+   "source": "https://www.chair.ch/en/prepare/travelling-with-animals",
+   "quote": "For the transportation of your pet in the aircraft cabin we charge a fee of CHF 90 per journey."
+  }
+ ],
+ "gaps": [
+  "官網沒有公布一般託運行李的尺寸上限。",
+  "超額行李（每航段 50 瑞士法郎）與加購整件行李（140／190 瑞士法郎）的界線，官網寫得不清楚。",
+  "運送條款寫手提只限 1 件，行李頁另准 1 個 3 公斤個人物品，採較新的行李頁。",
+  "鋰電池輪椅在網頁寫成 300 瓦與 160 瓦，依電池說明書應為瓦時（Wh）。"
+ ]
+}

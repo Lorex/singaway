@@ -1,0 +1,241 @@
+{
+ "iata": "UI",
+ "name": "Auric Air",
+ "nameEn": "Auric Air Services",
+ "country": "TZ",
+ "website": "https://www.auricair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://auricair.com/General/baggage_policy",
+  "https://auricair.com/About-Us/terms",
+  "https://auricair.com/general/faqs",
+  "https://storage.aerocrs.com/8/system/Updated%20Bag%20sizes%20-%20Auric%20Air-1.png"
+ ],
+ "notes": "以輕型飛機飛航坦尚尼亞國內、保護區簡易跑道，以及恩德培、吉佳利等航點，單一經濟艙。每人行李合計 20 公斤，已包含手提行李、相機、攝影器材與其他個人物品，手提沒有另外的額度。官網接受行李箱，但建議使用軟質行李袋。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "maxCm": [
+    90,
+    65,
+    35
+   ],
+   "notes": "20 公斤已包含手提行李。",
+   "source": "https://auricair.com/General/baggage_policy",
+   "quote": "The total baggage allowance is 20kgs (44lbs) per passenger. This includes hand baggage, cameras, filming equipment, and any other personal items."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "maxCm": [
+    90,
+    65,
+    35
+   ],
+   "notes": "手提與託運合併計重，沒有獨立額度。尺寸為所有行李的共同上限，官網未另訂手提尺寸。",
+   "source": "https://auricair.com/General/baggage_policy",
+   "quote": "The total baggage allowance is 20kgs (44lbs) per passenger. This includes hand baggage, cameras, filming equipment, and any other personal items."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購超額行李：海岸航線",
+   "text": "海岸航線可預購超額行李，每 10 公斤 30 美元，每人最多 4 份共 40 公斤。",
+   "fee": "每 10 公斤 USD 30",
+   "source": "https://auricair.com/General/baggage_policy",
+   "quote": "Available in slabs of 10kgs (Maximum 4 slabs / 40kgs per passenger). Cost: $30.00 (Coast Routes)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購超額行李：保護區航線",
+   "text": "保護區與簡易跑道航線可預購超額行李，每 10 公斤 60 美元，每人最多 4 份共 40 公斤。",
+   "fee": "每 10 公斤 USD 60",
+   "source": "https://auricair.com/General/baggage_policy",
+   "quote": "Cost: $30.00 (Coast Routes) or $60.00 (Safari/Bush Routes) per slab."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購貨運座位",
+   "text": "超額行李多於 40 公斤時，須以兒童票價加購一個貨運座位，可多載 75 公斤。",
+   "fee": "兒童票價",
+   "kg": 75,
+   "source": "https://auricair.com/About-Us/terms",
+   "quote": "For more than 40kgs, a \"freight\" seat at a child fare must be booked (permits 75kgs)."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "未預購的超額行李",
+   "text": "未預購的超額行李由機長決定是否載運，並視載重與空間而定，按當時貨運費率收費。",
+   "source": "https://auricair.com/General/baggage_policy",
+   "quote": "Excess baggage is carried at the sole discretion of the Captain and is subject to payload/space availability at prevailing freight rates."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "每件行李的尺寸須在 90×65×35 公分以內，各類行李都適用。",
+   "source": "https://auricair.com/General/baggage_policy",
+   "quote": "Maximum size per piece: 90cm x 65cm x 35cm (LxWxD)."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行李箱與軟質袋",
+   "text": "可以使用行李箱，但請避免有尖銳邊角，官網海報另標示特大型行李箱不接受。飛機行李艙空間小，建議改用軟質行李袋。",
+   "source": "https://auricair.com/General/baggage_policy",
+   "quote": "While all bag types are accepted, we recommend soft-sided bags for easier packing into aircraft pods."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒沒有行李額度",
+   "text": "未滿 2 歲且不占位的嬰兒免費搭乘，但沒有行李額度。未滿 2 週的嬰兒不接受搭乘。官網未說明嬰兒車如何處理，請先向航空公司確認。",
+   "source": "https://auricair.com/general/faqs",
+   "quote": "Infants under 2 years fly free if they do not occupy a seat (no baggage allowance included)."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "潛水與特殊器材",
+   "text": "攜帶潛水裝備或其他特殊器材，請在出發前聯絡航空公司。官網沒有列出收費與尺寸例外。",
+   "source": "https://auricair.com/General/baggage_policy",
+   "quote": "Are you carrying diving equipment or specialized gear? Our team is available to help."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "定期航班不載運寵物，使用航空核可的籠子也一樣。",
+   "source": "https://auricair.com/About-Us/terms",
+   "quote": "Carriage of Pets is not permitted on scheduled flights regardless of airline-approved containers."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "危險物品、武器與貴重物品",
+   "text": "危險物品與管制物品不得上機。槍械與武器須在報到時申報，從簡易跑道出發則向機長申報。現金、珠寶與電子產品請勿託運，航空公司不負責。",
+   "source": "https://auricair.com/About-Us/terms",
+   "quote": "All firearms or weapons MUST be declared upon check-in to relevant Government Authorities at major airports, or the pilot when departing from bush airstrips."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行李寄存",
+   "text": "三蘭港第一航廈辦公室提供免費行李寄存，請事先詢問是否有空位。",
+   "source": "https://auricair.com/general/faqs",
+   "quote": "Yes, we offer complimentary secure storage at our Dar es Salaam Terminal 1 office."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "量體重與分批搭乘",
+   "text": "使用輕型飛機，團體可能要分搭不同班機。從較短的簡易跑道起飛時，旅客可能需要量體重。",
+   "source": "https://auricair.com/About-Us/terms",
+   "quote": "Groups may be required to split across separate aircraft. Passengers may have to be weighed for safety on flights from short bush airstrips."
+  }
+ ],
+ "gaps": [
+  "官網沒有說明每人可帶幾件，也沒有單件重量上限。",
+  "官網沒有定義哪些航線屬於海岸航線或保護區航線，超額費無法對應到機場。",
+  "官網沒有行動電源、鋰電池與樂器規定，潛水裝備也沒有費率。",
+  "官網文字說接受各種行李箱，行李尺寸海報則以圖示表示特大型行李箱不接受，兩者的尺寸上限相同。",
+  "貨物賠償上限不一致：行李頁寫 20 美元，條款寫每公斤 20 美元。",
+  "航空公司代碼 UI 沿用指派名單，官網頁面未直接標示 IATA 代碼。"
+ ]
+}

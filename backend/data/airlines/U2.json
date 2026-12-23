@@ -1,0 +1,456 @@
+{
+ "iata": "U2",
+ "name": "易捷航空",
+ "nameEn": "easyJet",
+ "country": "GB",
+ "website": "https://www.easyjet.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.easyjet.com/en/business/business-fares",
+  "https://www.easyjet.com/ejcms/cache/medialibrary/Files/Business-partners-library/easyJet-product-comparison-september-2025",
+  "https://www.easyjet.com/ejcms/cache/medialibrary/Files/Business-partners-library/easyJet---Our-Fares-2025.pdf",
+  "https://www.easyjet.com/en/help/booking-and-check-in/our-routes-fares-and-products",
+  "https://www.easyjet.com/en/help/baggage/cabin-bags",
+  "https://www.easyjet.com/en/help/baggage/hold-luggage",
+  "https://www.easyjet.com/en/help-centre/policy-terms-and-conditions/fees-charges",
+  "https://www.easyjet.com/en/help-centre/policy-terms-and-conditions/terms-and-conditions",
+  "https://www.easyjet.com/en/help/baggage/sports-equipment",
+  "https://www.easyjet.com/en/help/baggage/musical-instruments",
+  "https://www.easyjet.com/en/help/boarding-and-flying/flying-with-children",
+  "https://www.easyjet.com/en/help/boarding-and-flying/special-assistance",
+  "https://www.easyjet.com/en/help-centre/baggage/dangerous-goods",
+  "https://www.easyjet.com/en/help/baggage/restricted-and-unusual-items"
+ ],
+ "notes": "單一經濟艙，國內線與國際線規則相同。官網與 App 只賣 Standard 票價，行李另購。Inclusive、Inclusive Plus 只在合作通路販售，Extra、Smart+ 是透過合作通路販售的套裝票。2025 年 9 月 30 日起票種改名：Standard（Y）改 Light、Essentials（K）改 Extra、Standard Plus（H）改 Smart+、FLEXI（W）改 Inclusive Plus，資料同時保留新舊名稱。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Smart+",
+    "Inclusive",
+    "Extra",
+    "Inclusive Plus"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.easyjet.com/en/business/business-fares",
+   "quote": "Hold luggage (23kg): Light (Y) – Extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart+",
+    "Standard Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.easyjet.com/en/business/business-fares",
+   "quote": "Hold luggage (23kg): Smart+ (H) – Extra"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Inclusive"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 275,
+   "source": "https://www.easyjet.com/en/business/business-fares",
+   "quote": "Hold luggage (23kg): Inclusive (B)* / Extra (K) – ✔"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Extra",
+    "Essentials"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 275,
+   "source": "https://www.easyjet.com/en/business/business-fares",
+   "quote": "Hold luggage (23kg): Inclusive (B)* / Extra (K) – ✔"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Inclusive Plus",
+    "FLEXI"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 275,
+   "source": "https://www.easyjet.com/en/business/business-fares",
+   "quote": "Hold luggage (23kg): Inclusive Plus (W)* – ✔"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 15,
+   "personalCm": [
+    45,
+    36,
+    20
+   ],
+   "source": "https://www.easyjet.com/en/help/baggage/cabin-bags",
+   "quote": "It can be a maximum size of 45 x 36 x 20 cm (including any handles and wheels) and must be kept under the seat in front of you. Your bag can weigh up to 15kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart+",
+    "Standard Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 15,
+   "personalCm": [
+    45,
+    36,
+    20
+   ],
+   "source": "https://www.easyjet.com/en/business/business-fares",
+   "quote": "Large Cabin Bag (56 x 45 x 25cm): Smart+ (H) ✔, Inclusive Plus (W) ✔"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Inclusive"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 15,
+   "personalCm": [
+    45,
+    36,
+    20
+   ],
+   "source": "https://www.easyjet.com/en/help/baggage/cabin-bags",
+   "quote": "It can be a maximum size of 45 x 36 x 20 cm (including any handles and wheels) and must be kept under the seat in front of you. Your bag can weigh up to 15kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Extra",
+    "Essentials"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 15,
+   "personalCm": [
+    45,
+    36,
+    20
+   ],
+   "source": "https://www.easyjet.com/en/help/baggage/cabin-bags",
+   "quote": "It can be a maximum size of 45 x 36 x 20 cm (including any handles and wheels) and must be kept under the seat in front of you. Your bag can weigh up to 15kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Inclusive Plus",
+    "FLEXI"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 15,
+   "personalCm": [
+    45,
+    36,
+    20
+   ],
+   "source": "https://www.easyjet.com/en/business/business-fares",
+   "quote": "Large Cabin Bag (56 x 45 x 25cm): Smart+ (H) ✔, Inclusive Plus (W) ✔"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "可預購 15 或 23 公斤託運行李，每人最多 3 件，並可每 3 公斤加重到單件 32 公斤。未預購、到機場託運櫃檯才買，每件每航段 60 英鎊，每件上限 23 公斤。",
+   "fee": "機場櫃檯每件每航段 £60；線上依航線與日期浮動",
+   "source": "https://www.easyjet.com/en/help-centre/policy-terms-and-conditions/fees-charges",
+   "quote": "£60 - at bag drop desk"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購大型登機箱",
+   "text": "票價不含大型登機箱時可線上加購 1 件，尺寸 56×45×25 公分、15 公斤以內，並附優先登機。登機門才處理要付 60 英鎊，行李會改送貨艙。",
+   "fee": "登機門 £60；線上價格浮動",
+   "source": "https://www.easyjet.com/en/help/baggage/cabin-bags",
+   "quote": "It’s always cheaper to add a large cabin bag online than at the boarding gate, where it costs £60."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李超重與單件上限",
+   "text": "單件託運行李最重 32 公斤，超過不收。超出已購重量時，機場每公斤收 12 英鎊。線上加重每 3 公斤最多 15 英鎊，15 公斤行李訂票後最多加到 27 公斤。",
+   "fee": "機場每公斤 £12；線上每 3 公斤最多 £15",
+   "source": "https://www.easyjet.com/en/help-centre/policy-terms-and-conditions/fees-charges",
+   "quote": "This fee is applied for hold items weighing more than the pre-booked weight. The maximum weight per hold item we can accept is 32kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李尺寸上限",
+   "text": "單件託運行李長、寬、高合計須小於 275 公分。超過視為超大行李，須先聯絡客服確認能否承運。",
+   "source": "https://www.easyjet.com/en/help/baggage/hold-luggage",
+   "quote": "Maximum total size (length + width + height) = under 275cm"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "同訂位可合併重量",
+   "text": "同一訂位的旅客可以合併計算託運行李總重，單件仍不得超過 32 公斤。運動器材的重量不能與一般託運行李合併。",
+   "source": "https://www.easyjet.com/en/help/baggage/hold-luggage",
+   "quote": "the total weight allowance can be split among the total number of bags booked, as long as no single item weighs more than 32kg"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒隨身行李",
+   "text": "坐在大人腿上的嬰兒沒有自己的登機行李，只能多帶 1 個 45×36×20 公分以內的媽媽包，放在前方座位下。嬰兒若有自己的座位，可帶 1 個小型登機包再加 1 個媽媽包。",
+   "source": "https://www.easyjet.com/en/help/boarding-and-flying/flying-with-children",
+   "quote": "If you’re travelling with an infant who will be seated on your lap, only an additional baby changing bag is allowed for the infant (max. 45 x 36 x 20 cm)"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與兒童用品免費託運",
+   "text": "每名嬰兒或兒童可免費託運 2 件用品，例如嬰兒車、旅行床、汽車座椅、增高墊或嬰兒背架。可在託運櫃檯交運，也可用到登機門再交給工作人員。",
+   "pieces": 2,
+   "source": "https://www.easyjet.com/en/help/boarding-and-flying/flying-with-children",
+   "quote": "For every infant or child you can bring up to two of the following items free of charge to go into the hold"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材需另購，每人可加購 1 件。小型器材上限 20 公斤，如高爾夫球具、滑雪板、潛水裝備。大型器材上限 32 公斤，如自行車、衝浪板。自行車須裝箱或裝袋，不收電動自行車。",
+   "fee": "小型每件每航段線上 £45、機場 £52；大型線上 £55、機場 £60",
+   "source": "https://www.easyjet.com/en/help-centre/policy-terms-and-conditions/fees-charges",
+   "quote": "Small sports equipment per item, per flight: Online £45, Airport £52 … Large sports equipment: Online £55, Airport £60"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "超過小型登機包、但在 30×117×38 公分以內的樂器，須加購大型登機箱才能帶上機。更大的樂器要另購座位，連盒不得超過 75 公斤，或改為託運。",
+   "source": "https://www.easyjet.com/en/help/baggage/musical-instruments",
+   "quote": "Any musical instruments that are larger than 30 x 117 x 38 cm can only travel in the cabin if a separate ticket is purchased for them."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "每人最多帶 2 個行動電源，每個不得超過 160Wh，只能隨身攜帶，並須個別包好防止短路。機上不得使用行動電源，也不得用來替其他裝置充電。",
+   "source": "https://www.easyjet.com/en/help-centre/baggage/dangerous-goods",
+   "quote": "Power banks are prohibited from use on easyJet aircraft and must not be used to charge other devices. … Maximum of two power banks permitted per customer."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "內建鋰電池或行動電源的行李箱，電池必須能拆下。託運前要在櫃檯拆下電池並帶進客艙，無法拆卸的行李箱不能承運。",
+   "source": "https://www.easyjet.com/en/help/baggage/hold-luggage",
+   "quote": "if you are unable to remove it from your luggage, we won’t be able to accept the bag on board"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具與醫療用品",
+   "text": "每位旅客可免費託運 2 件行動輔具，例如輪椅和助行器。超過 60 公斤的輔具須事先核准。攜帶式醫療設備可在登機行李外另帶上機，尺寸不得超過 56×45×25 公分。",
+   "source": "https://www.easyjet.com/en/help/boarding-and-flying/special-assistance",
+   "quote": "You can transport up to two mobility aids (e.g., wheelchair and walker) free of charge."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "easyJet Plus 會員",
+   "text": "easyJet Plus 會員可免費多帶 1 件 56×45×25 公分的大型登機箱，建議先加入訂位。沒有預先加入時，要看機上空間，放不下會免費改送貨艙。會員不含免費託運行李。",
+   "source": "https://www.easyjet.com/en/help/baggage/cabin-bags",
+   "quote": "If you do not book a large cabin bag in advance, your large cabin bag will be subject to available space and if there is no room left on board we will check it into the hold free of charge."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "不載運寵物，也不收情緒支持犬。只接受經認證的導盲犬與輔助犬，輔助犬連同飼料與容器免費載運，須事先核准。",
+   "source": "https://www.easyjet.com/en/help/boarding-and-flying/special-assistance",
+   "quote": "Emotional support dogs and pets of any kind are forbidden for carriage on our aircraft."
+  }
+ ],
+ "gaps": [
+  "樂器頁寫可帶上機的上限為 30×117×38 公分，限制物品頁另有一處寫 30×120×38 公分，採樂器專頁數字。",
+  "Extra 與 Smart+ 是合作通路販售的套裝票，官網註明部分通路可能尚未支援，實際名稱以訂票平台顯示為準。"
+ ]
+}

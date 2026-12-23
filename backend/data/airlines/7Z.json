@@ -1,0 +1,256 @@
+{
+  "iata": "7Z",
+  "name": "Z Air（原 EZAir）",
+  "nameEn": "Z Air",
+  "country": "CW",
+  "website": "https://www.flyzair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.flyzair.com/travel-info/baggage/checked-baggage/",
+    "https://www.flyzair.com/travel-info/baggage/cabin-baggage/",
+    "https://www.flyzair.com/travel-info/baggage/traveling-with-infants/",
+    "https://www.flyzair.com/travel-info/baggage/sports-equipment/",
+    "https://www.flyzair.com/travel-info/baggage/music-instruments/",
+    "https://www.flyzair.com/travel-info/baggage/traveling-with-pets/",
+    "https://www.flyzair.com/travel-info/baggage/baggage-restrictions/",
+    "https://www.flyzair.com/conditions-of-carriage/",
+    "https://www.flyzair.com/faq/check-in-baggages/",
+    "https://www.expedia.com/Z-Air-Flights.c7Z.Travel-Guide-Airlines",
+    "https://www.flyzair.com/travel-info/special-assistance/",
+    "https://www.flyzair.com/faq/reservations/"
+  ],
+  "notes": "EZAir 現以 Z Air 名稱營運，代碼 7Z（代碼依 Trip.com、Expedia 等第三方資料）。官網規則適用所有航線，沒有分艙等。第一件託運行李是否免費依票價而定，因此額度顯示為 0 至 1 件 23 公斤。官網未公布票種名稱，checked 中的兩個名稱是說明，不是實際票種。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Fare without checked baggage",
+        "Fare with checked baggage"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Fare with checked baggage"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.flyzair.com/travel-info/baggage/checked-baggage/",
+      "quote": "The 1st checked baggage item may be included free of charge, depending on the purchased fare.",
+      "rbd": true
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fare without checked baggage"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.flyzair.com/travel-info/baggage/checked-baggage/",
+      "quote": "The 1st checked baggage item may be included free of charge, depending on the purchased fare.",
+      "rbd": true
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 8,
+      "personalCm": [
+        50,
+        30,
+        10
+      ],
+      "source": "https://www.flyzair.com/travel-info/baggage/cabin-baggage/",
+      "quote": "Allowance: 1 piece weighing a maximum of 8kg. Dimensions: 50 x 30 x 10cm maximum (Soft Bag Only, No Wheels). Must fit under the seat in front of you."
+    }
+  ],
+  "special": [
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "隨身行李須為無輪軟袋",
+      "text": "每人只能帶 1 件隨身行李，須為無輪軟袋並能放進前方座位下。超過 8 公斤或 50×30×10 公分必須託運。",
+      "source": "https://www.flyzair.com/travel-info/baggage/cabin-baggage/",
+      "quote": "Soft Bag Only, No Wheels"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "第 2 件和第 3 件託運行李每件最重 23 公斤，須付費，並視機上空間與載重決定是否接受。報到前購買後不得退款。",
+      "fee": "第 2 件 USD 65；第 3 件 USD 75",
+      "source": "https://www.flyzair.com/travel-info/baggage/checked-baggage/",
+      "quote": "2nd checked baggage item: maximum 23 kg – USD 65*; 3rd checked baggage item: maximum 23 kg – USD 75*"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "單件 23.1 至 27 公斤加收超重費，超過 27 公斤不予託運。",
+      "fee": "USD 35",
+      "source": "https://www.flyzair.com/travel-info/baggage/checked-baggage/",
+      "quote": "Checked baggage weighing from 23.1 kg to 27 kg: USD 35; more than 27 kg will not be accepted"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸",
+      "text": "每件託運行李三邊合計不得超過 158 公分，包含把手與輪子。",
+      "source": "https://www.flyzair.com/travel-info/baggage/checked-baggage/",
+      "quote": "H + W + L = 158cm (62 in)* including handles and wheels."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李與嬰兒車",
+      "text": "未滿 2 歲且不占位的嬰兒可免費帶 10 公斤，限嬰兒用品袋、嬰兒車或汽車安全座椅擇一。多帶的物品須付超額行李費；嬰兒車也可在符合手提規定且客艙有空間時帶上機。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://www.flyzair.com/travel-info/baggage/traveling-with-infants/",
+      "quote": "Only one of these items may be carried under the infant’s free 10 kg allowance."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材不含在託運額度內，須另外付費並妥善包裝。長度上限為 2 公尺，超大或超重時可能再加收費用。",
+      "fee": "腳踏車或高爾夫球具 USD 40；風帆或風箏衝浪板 USD 60",
+      "source": "https://www.flyzair.com/travel-info/baggage/sports-equipment/",
+      "quote": "Sports equipment is not included as part of the standard checked baggage allowance and is subject to a separate fee."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器手提或加購座位",
+      "text": "樂器不超過 120×30×20 公分且不超過 10 公斤，可取代隨身行李帶上機，但須能放進客艙置物空間。較大的樂器可加購座位，上限為 140 公分、23 公斤。",
+      "source": "https://www.flyzair.com/travel-info/baggage/music-instruments/",
+      "quote": "dimensions less than or equal to (120H x 30Wx 20L) and weighing no more than 10 kg"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器託運",
+      "text": "託運樂器須裝在硬殼箱內。超過 23 公斤或三邊合計 158 公分時須另外付費。",
+      "source": "https://www.flyzair.com/travel-info/baggage/music-instruments/",
+      "quote": "It must be packed in a hard suitcase."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用電池",
+      "text": "備用鋰電池和一般電池只能隨身攜帶或放在手提行李，不能託運。裝有電池的手機、筆電和相機可手提或託運。",
+      "source": "https://www.flyzair.com/travel-info/baggage/baggage-restrictions/",
+      "quote": "Spare lithium metal or lithium-ion batteries, or standard batteries | ✓ | ✓ | X"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "客艙每人限帶 1 隻小型犬，連同提籠不超過 8 公斤，提籠會占用隨身行李額度。放在貨艙時，寵物連同籠子不超過 23 公斤，更重須加價。",
+      "fee": "客艙 USD 25；貨艙 USD 40",
+      "source": "https://www.flyzair.com/travel-info/baggage/traveling-with-pets/",
+      "quote": "Total weight of your pet and travel bag or kennel combined may be max. 8kg (18 lbs)"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅協助",
+      "text": "輪椅協助須在線上訂位時或向售票處申請，按每個單程航段收費。無法走階梯登機、需要機上走道輪椅時，費用較高。",
+      "fee": "阿魯巴、波奈、古拉索、哥倫比亞 USD 25，需走道輪椅 USD 35；聖馬丁 USD 50",
+      "source": "https://www.flyzair.com/travel-info/special-assistance/",
+      "quote": "Wheelchair requests must be made during online reservation or at one of our ticket offices. Fees apply per one-way flight segment."
+    }
+  ],
+  "gaps": [
+    "官網沒有公布票種名稱，也沒說明哪些票價包含第 1 件託運行李；只能提供 0 至 1 件的範圍，兩個名稱只是說明，不是實際票種。",
+    "費用互相矛盾：Checked Baggage 頁為第 2 件 USD 65、第 3 件 USD 75，23.1 至 27 公斤收 USD 35；FAQ 為 USD 45 與 USD 60，且超過 23 公斤須改算另一件。兩頁都在 2026 年 10 月 22 日更新，本檔採行李專頁。",
+    "寵物提籠尺寸互相矛盾：同一頁同時寫 46×28×24 公分和 50×10×30 公分，未收錄尺寸。",
+    "官網沒有單獨列出行動電源的容量與使用限制。",
+    "官網沒有提到經濟艙以外的艙等；經濟艙為唯一艙等依 Expedia 說明。",
+    "可加購件數互相矛盾：行李專頁與運送條款只列到第 3 件，訂位 FAQ 稱最多可加購 3 件，採行李專頁。"
+  ]
+}

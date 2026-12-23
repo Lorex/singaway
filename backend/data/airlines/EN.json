@@ -1,0 +1,511 @@
+{
+ "iata": "EN",
+ "name": "多洛米蒂航空",
+ "nameEn": "Air Dolomiti",
+ "country": "IT",
+ "website": "https://www.airdolomiti.eu",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airdolomiti.eu/baggage/baggage-essentials",
+  "https://www.airdolomiti.eu/baggage/hand-luggage",
+  "https://www.airdolomiti.eu/baggage/hold-luggage",
+  "https://www.airdolomiti.eu/baggage/special-baggage",
+  "https://www.airdolomiti.eu/baggage/electronic-devices-and-batteries",
+  "https://www.airdolomiti.eu/fares",
+  "https://www.airdolomiti.eu/travel-info/pets",
+  "https://cms.airdolomiti.it/wp-content/uploads/2026/04/Carta-servizi-AIR-DOLOMITI-4.2026-gb.pdf"
+ ],
+ "notes": "適用向多洛米蒂航空購買並由其承運的機票（票號 101 開頭）。漢莎航空集團旗下公司，多數航班由漢莎掛號銷售：整趟以其他航空公司機票搭乘時，依該公司的行李規則；聯程票依較長航段的承運人規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Economy Light",
+    "Economy Comfort",
+    "Economy Impact",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Comfort",
+    "Business Impact",
+    "Business Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.airdolomiti.eu/baggage/baggage-essentials",
+   "quote": "ECONOMY BASIC: 1 personal item"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Light",
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.airdolomiti.eu/baggage/baggage-essentials",
+   "quote": "ECONOMY LIGHT: 1 personal item + 1 carry-on bag up to 8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Comfort",
+    "Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airdolomiti.eu/baggage/baggage-essentials",
+   "quote": "ECONOMY COMFORT: 1 personal item + 1 carry-on bag up to 8 kg + 1 checked bag, max 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Impact"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airdolomiti.eu/baggage/baggage-essentials",
+   "quote": "ECONOMY IMPACT: 1 personal item + 1 carry-on bag up to 8 kg each + 1 checked bag, max 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airdolomiti.eu/baggage/baggage-essentials",
+   "quote": "ECONOMY FLEX: 1 personal item + 1 carry-on bag up to 8 kg each + 1 checked bag, max 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airdolomiti.eu/baggage/baggage-essentials",
+   "quote": "BUSINESS COMFORT: 1 personal item + 2 carry-on bags up to 8 kg each + 1 checked bag, max 32 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Impact"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airdolomiti.eu/baggage/baggage-essentials",
+   "quote": "BUSINESS IMPACT: 1 personal item + 2 carry-on bags up to 8 kg + 1 checked bag, max 32 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airdolomiti.eu/baggage/baggage-essentials",
+   "quote": "BUSINESS FLEX: 1 personal item + 2 carry-on bags up to 8 kg + 2 checked bags, max 32 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Basic",
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.airdolomiti.eu/baggage/hand-luggage",
+   "quote": "Bookings with the Economy Basic fare include only one personal item; a carry‑on can be purchased for an additional fee."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Light",
+    "Light",
+    "Economy Comfort",
+    "Comfort",
+    "Economy Impact",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.airdolomiti.eu/baggage/hand-luggage",
+   "quote": "The maximum weight for hand baggage is 8kg and dimensions for carry-on baggage: max 55x40x23cm."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.airdolomiti.eu/baggage/hand-luggage",
+   "quote": "the hand baggage allowance in Business class fares includes two pieces of carry-on baggage, each up to 8 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度與嬰兒車",
+   "text": "未滿 2 歲嬰兒可免費託運 1 輛可完全摺疊的嬰兒車；Economy Light 只含嬰兒車。含託運行李的經濟票另有 1 件，依票種上限 12 或 23 公斤；商務艙另有 1 件 23 公斤。嬰兒不能加購行李。",
+   "source": "https://cms.airdolomiti.it/wp-content/uploads/2026/04/Carta-servizi-AIR-DOLOMITI-4.2026-gb.pdf",
+   "quote": "Newborns (0-2 years): 1 x 12 kg (max) hold luggage + 1 x fully collapsible stroller"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "經濟艙票價不含託運時的第一件",
+   "text": "Economy Basic 與 Economy Light 可加購託運行李，每人每航段計價，愈早買愈便宜。6/15 至 9/15 與 12 月至 1/15 出發，線上價另加 5 歐元。透過客服加購每件每航段再加 5 歐元。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Economy Basic",
+    "Economy Light"
+   ],
+   "fee": "線上 EUR 35／40／45（8 天前／7 天至 48 小時前／47 小時內），機場 EUR 65",
+   "source": "https://www.airdolomiti.eu/baggage/hold-luggage",
+   "quote": "Online booking up to 8 days before departure 35,00€* … At the airport 65,00€"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "第二件或超件行李",
+   "text": "票價已含託運的旅客加購第二件以上，每人每航段計價。6/15 至 9/15 與 12 月至 1/15 出發，線上價另加 5 歐元。商務艙要維持每件 32 公斤，官網建議向客服或機場加購。",
+   "fee": "線上 EUR 65／70／75（8 天前／7 天至 48 小時前／47 小時內），機場 EUR 90",
+   "source": "https://www.airdolomiti.eu/baggage/hold-luggage",
+   "quote": "Second or extra baggage fees, for all fares that include hold luggage"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Economy Basic 加購手提行李",
+   "text": "Economy Basic 只含 1 件個人物品，可在線上或向客服加購 1 件 55x40x23 公分、8 公斤的手提行李，機場不販售。7、8、12 月出發另加 5 歐元。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Economy Basic"
+   ],
+   "fee": "EUR 20／25／30（8 天前／7 天至 48 小時前／47 至 2 小時前）",
+   "source": "https://www.airdolomiti.eu/baggage/hand-luggage",
+   "quote": "Booked more than 8 days before departure: €20.00*"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李可免費改託運",
+   "text": "票價內含的手提行李可在機場免費改為託運，Economy Light 也適用。手提行李超過件數、尺寸或重量時，仍要付超件行李費。",
+   "source": "https://www.airdolomiti.eu/baggage/hand-luggage",
+   "quote": "every piece of hand luggage can now be checked in free of charge – even if you have booked an Economy Light fare."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "託運行李超過該艙等的重量或尺寸額度時，機場可能加收費用；單件超過 32 公斤不接受託運。",
+   "kg": 32,
+   "source": "https://www.airdolomiti.eu/baggage/hold-luggage",
+   "quote": "Bags over 32kg cannot be checked in."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超過 2 公尺不收",
+   "text": "一般託運行李三邊合計上限 158 公分。特殊行李長度超過 2 公尺或重量超過 32 公斤，一律拒絕運送。",
+   "kg": 32,
+   "source": "https://www.airdolomiti.eu/baggage/special-baggage",
+   "quote": "For items larger than 2 meters or heavier than 32kg, transportation will be denied."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "票價含託運時，可用運動器材代替 1 件行李；不含託運的票種需付費。須在起飛 48 小時前預約並取得確認。單車每班最多 5 輛並須裝箱，不收電動單車、協力車、風浪板與衝浪板。",
+   "fee": "一般運動器材單一價每航程 EUR 80",
+   "source": "https://www.airdolomiti.eu/baggage/special-baggage",
+   "quote": "FLAT RATES FOR STANDARD SPORTS BAGGAGE: 80€"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪用具免費",
+   "text": "免費行李額度之外，可再免費帶 1 套滑雪用具（滑雪板 1 副、雪杖、雪靴與安全帽），重量依艙等上限，須事先預約。Economy Light 不適用；官網未說明 Economy Basic 是否適用。",
+   "source": "https://www.airdolomiti.eu/baggage/special-baggage",
+   "quote": "In addition to your free baggage allowance, you may take one piece of skiing equipment with you free of charge"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊合計 125 公分、8 公斤以內的小型樂器可代替 1 件手提行李。更大的樂器可加購座位（上限 75 公斤），或裝硬盒託運（上限 32 公斤），須在起飛 48 小時前預約。",
+   "source": "https://www.airdolomiti.eu/baggage/special-baggage",
+   "quote": "They are permitted in the cabin if the sum of length, width, and height does not exceed 125 cm and the maximum weight is 8 kg."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源每人最多 2 個，每個上限 100 Wh，100 至 160 Wh 須航空公司核准。只能隨身，不可託運，也不可放在頭頂置物櫃；機上禁止使用或充電。備用電池合計每人最多 20 顆，同樣只能隨身。",
+   "source": "https://www.airdolomiti.eu/baggage/electronic-devices-and-batteries",
+   "quote": "Quantity limitation: max. 2 power banks per passenger"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動代步工具一律不收",
+   "text": "電動滑板車、電動單車、平衡車、騎乘式電動行李箱、電動嬰兒車等代步工具，不論電池大小或能否拆卸，都不能帶上機或託運。",
+   "source": "https://www.airdolomiti.eu/baggage/electronic-devices-and-batteries",
+   "quote": "This prohibition applies regardless of battery capacity and whether the batteries are fixed or removable"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "持 101 開頭機票的 Miles & More Senator、HON Circle 與星空聯盟金卡會員，可免費多帶 1 件（經濟艙 23 公斤、商務艙 32 公斤）或高爾夫球具；Frequent Traveller 與聯合航空 Premier Silver 經濟艙多 1 件 23 公斤。Economy Light 不適用。",
+   "source": "https://www.airdolomiti.eu/baggage/hold-luggage",
+   "quote": "Additional free baggage (up to 23 kg in Economy class; up to 32 kg in Business class) or free golf equipment"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "旅客可攜帶自己的手動或電動輪椅。電動輪椅須至少在起飛 48 小時前送交資料申請核准，總重上限 80 公斤。輪椅、拐杖與嬰兒車可在機邊交運與領回。",
+   "kg": 80,
+   "source": "https://www.airdolomiti.eu/baggage/electronic-devices-and-batteries",
+   "quote": "total weight (max 80 kg on Air Dolomiti aircrafts)"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "小型犬貓可進客艙，連同 55x40x23 公分軟式提籠上限 8 公斤，每班最多 2 籠；貨艙籠子上限 100x65x70 公分。須在 48 小時前預約。往返倫敦城市機場與伯明罕不收寵物，輔助犬除外。",
+   "fee": "客艙每航程預付 EUR 80，機場付 EUR 100",
+   "source": "https://www.airdolomiti.eu/travel-info/pets",
+   "quote": "Total weight of pet + travel bag or pet carrier must not exceed 8 kg (18 lb)."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯程適用較長航段的規則",
+   "text": "行程含多家航空公司時，託運行李依較長航段承運人的規則。往返或經美國、加拿大的行程，依第一段掛號航空公司的規則。",
+   "source": "https://www.airdolomiti.eu/baggage/baggage-essentials",
+   "quote": "the checked baggage policy of the airline that operates the longer leg will apply"
+  }
+ ],
+ "gaps": [
+  "2026 年 4 月版服務憲章仍用舊票種名稱（Classic、Green、Saver），並寫商務艙各票種皆 2 件 32 公斤；官網行李頁與票價頁寫 Business Comfort、Impact 為 1 件，採官網。",
+  "服務憲章的嬰兒額度依舊票種分為 12 或 23 公斤，無法對應到現行票種名稱。",
+  "官網只說超重或超大可能加收費用，沒有列出 23 至 32 公斤的超重費金額。",
+  "官網沒有說明尾程由漢莎等夥伴掛號時各票種的對應關係。",
+  "官網行李總覽寫手提行李三邊合計上限 115 公分，與 55x40x23 公分（合計 118 公分）不一致，採後者。"
+ ]
+}

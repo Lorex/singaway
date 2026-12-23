@@ -1,0 +1,349 @@
+{
+  "iata": "DK",
+  "name": "Sunclass 航空",
+  "nameEn": "Sunclass Airlines",
+  "country": "DK",
+  "website": "https://www.sunclassairlines.dk",
+  "status": "charter",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+    "https://dk.sunclassairlines.dk/service-ombord/flyklasser",
+    "https://www.spies.dk/flyrejser/bagage/handbagage/sunclass-airlines",
+    "https://www.spies.dk/flyrejser/bagage/indtjekket-bagage/sunclass-airlines",
+    "https://www.spies.dk/flyrejser/bagage/specialbagage/sunclass-airlines",
+    "https://se.sunclassairlines.dk/kundservice/bagageregler",
+    "https://no.sunclassairlines.dk/kundeservice/bagasjeregler",
+    "https://en.wikipedia.org/wiki/Sunclass_Airlines"
+  ],
+  "notes": "北歐度假包機航空，與旅行社 Spies、Ving 同集團，由它們販售套裝行程，也賣單買機票。Economy 票不含託運，訂票時自選重量加購；Plus 與 Premium 內含託運。Plus 的座椅與 Economy 相同，歸在經濟艙票種；Premium 只在泰國航線提供，對應豪華經濟艙。實際額度以訂位資料為準。部分規則取自同集團 Spies 官網的 Sunclass 專頁。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy",
+        "Plus"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://dk.sunclassairlines.dk/service-ombord/flyklasser",
+      "quote": "Ingen tilvalg indgår: Du kan mod betaling selv bestille specifik siddeplads, måltider og indtjekket bagage"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 15,
+      "source": "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+      "quote": "Plus 15 kg indtjekket bagage og 5 kg håndbagage."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "source": "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+      "quote": "Premium 20 kg indtjekket bagage og 5 kg håndbagage."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "手提箱與小包合計 5 公斤，機場買的免稅品也計入。",
+      "source": "https://www.spies.dk/flyrejser/bagage/handbagage/sunclass-airlines",
+      "quote": "maks. 1 kabinekuffert eller 1 sammenklappelig barnevogn og 1 mindre håndtaske/computertaske, som sammenlagt må veje maks. 5 kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "手提箱與小包合計 5 公斤，機場買的免稅品也計入。",
+      "source": "https://www.spies.dk/flyrejser/bagage/handbagage/sunclass-airlines",
+      "quote": "maks. 1 kabinekuffert eller 1 sammenklappelig barnevogn og 1 mindre håndtaske/computertaske, som sammenlagt må veje maks. 5 kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "未滿 2 歲嬰兒額度",
+      "text": "未滿 2 歲嬰兒可託運 10 公斤行李，但沒有手提額度，另可帶一台嬰兒車、推車或一張汽車座椅。",
+      "kg": 10,
+      "source": "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+      "quote": "Børn under 2 år må medbringe 10 kg indchecket bagage (ikke håndbagage) samt en barnevogn, klapvogn eller autostol/selepude."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "2 歲以上兒童的嬰兒車",
+      "text": "2 歲以上兒童的嬰兒車重量計入已購買的託運額度。沒買託運時，可把 5 公斤手提額度轉給託運的嬰兒車。嬰兒車不能推到登機門。",
+      "source": "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+      "quote": "Er barnet 2 år eller ældre, trækkes vognens vægt fra den samlede tilladte bagagevægt."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購 5 公斤手提",
+      "text": "部分航班可替登機箱加購 5 公斤，合計上限 10 公斤，僅限沒有購買託運行李的旅客。可在訂票時加購，或事後到旅行社的「我的行程」頁辦理。",
+      "source": "https://www.spies.dk/flyrejser/bagage/handbagage/sunclass-airlines",
+      "quote": "Du kan også tilkøbe 5 kg ekstra håndbagagevægt, hvilket giver en samlet vægt på maks. 10 kg."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運重量",
+      "text": "短程航線每人最多可加購 20 公斤託運重量，價格以單程計，建議至少在出發 5 天前買妥，機場收的超重費約為預購價的兩倍。泰國等長程航線須直接向航空公司詢問，飛甲米則不能加購。",
+      "source": "https://se.sunclassairlines.dk/kundservice/bagageregler",
+      "quote": "Du kan beställa upp till 20 kg extra bagagevikt per resenär. ... Thailand (gäller ej Krabi), så kontakta oss"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 32 公斤",
+      "text": "每件託運行李不得超過 32 公斤，超過就要分裝成多件。",
+      "kg": 32,
+      "source": "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+      "quote": "En kuffert må aldrig veje mere end 32 kg."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "同行旅客可合併託運重量",
+      "text": "同一訂位中有購買託運的旅客，可以合併計算總重量並自由分配件數，但每件仍不得超過 32 公斤。託運與手提的重量不能互相挪用。",
+      "source": "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+      "quote": "kan I slå den totale vægt for indtjekket bagage sammen og fordele den på det antal kufferter, som I ønsker"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球袋",
+      "text": "高爾夫球袋每件上限 15 公斤，不含在託運額度內，須先打電話預訂，數量有限。長程指泰國等遠程航線。",
+      "kg": 15,
+      "fee": "單程：短程 DKK 220；大加那利、特內里費島、馬德拉 DKK 270；長程 DKK 440",
+      "source": "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+      "quote": "1 golfbag (maks. 15 kg) DKK 220,-"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "自行車每台上限 25 公斤，不含在託運額度內，須先打電話預訂，數量有限。",
+      "kg": 25,
+      "fee": "單程：短程 DKK 350；大加那利、特內里費島、馬德拉 DKK 395；長程 DKK 700",
+      "source": "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+      "quote": "1 cykel (maks. 25 kg) DKK 350,-"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "衝浪板與潛水裝備",
+      "text": "衝浪板、趴板或潛水裝備每件上限 30 公斤，須先預訂。氣瓶不能攜帶。",
+      "kg": 30,
+      "fee": "單程：短程 DKK 300；大加那利、特內里費島、馬德拉 DKK 350；長程 DKK 600",
+      "source": "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+      "quote": "1 surfboard eller bodyboard (maks. 30 kg) DKK 300,-"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "風浪板",
+      "text": "風浪板含一塊板、桅杆、帆和帆桁，合計上限 30 公斤，須先預訂。",
+      "kg": 30,
+      "fee": "單程：短程 DKK 450；大加那利、特內里費島、馬德拉 DKK 495；長程 DKK 900",
+      "source": "https://dk.sunclassairlines.dk/kundeservice/bagageregler",
+      "quote": "Windsurfingudstyr (1 bræt, mast, sejl & bom - maks. 30 kg) DKK 450,-"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滑雪等其他運動器材",
+      "text": "滑雪用具等其他運動器材不含在託運或手提額度內，須另外付費預訂。機上空間有限，請提早預訂。",
+      "source": "https://www.spies.dk/flyrejser/bagage/specialbagage/sunclass-airlines",
+      "quote": "Golfudstyr, ski, cykler og andet sportsudstyr indgår ikke i den tilladte bagagevægt"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "行動電源上限 100 Wh，只能隨身攜帶，不能放在上方行李櫃，只能在巡航時使用，也不能在機上充電。備用鋰電池和電子菸同樣須放手提。",
+      "source": "https://www.spies.dk/flyrejser/bagage/handbagage/sunclass-airlines",
+      "quote": "Powerbanks op til 100 Wh er tilladt ombord og skal altid opbevares i håndbagagen, aldrig i bagagehylden."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "助行器、輪椅與 CPAP",
+      "text": "拐杖、手杖和助行器可當手提帶上機，不須事先通知。輪椅在報到時交運，不能折疊的須先填表；電動輪椅須用乾式或膠體電池，數量有限。CPAP 可當醫療手提行李，但要先填醫療器材表。",
+      "source": "https://www.spies.dk/flyrejser/bagage/specialbagage/sunclass-airlines",
+      "quote": "CPAP kan medtages som håndbagage som medicinsk bagage."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "犬貓",
+      "text": "Airbus 321 可帶犬貓進客艙，連籠袋上限 8 公斤，籠袋須防水，每班最多 10 隻。搭乘 Airbus 330 時寵物須放貨艙。飼主須在出發前已飼養滿 3 個月，去程沒帶的寵物不能只在回程攜帶。",
+      "source": "https://www.spies.dk/flyrejser/bagage/specialbagage/sunclass-airlines",
+      "quote": "Hunden/katten må veje maks. 8 kg inkl. taske, og tasken skal være vandtæt."
+    }
+  ],
+  "gaps": [
+    "樂器、超大託運行李的尺寸限制官網未載明。",
+    "加購託運重量的價格只在訂票流程顯示。",
+    "泰國等長程航線能否加購託運重量，各國站說法不同：丹麥與瑞典站請旅客洽詢（甲米除外），挪威站寫不能加購。",
+    "目的地追加託運重量的期限，Sunclass 官網寫回程前 4 天，Spies 官網寫 2 天。",
+    "運動器材費用只列丹麥站幣值；瑞典、挪威站以當地幣別計價，金額不同。",
+    "滑雪用具的重量上限與費用，官網價目表未列。"
+  ]
+}

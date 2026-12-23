@@ -1,0 +1,361 @@
+{
+ "iata": "LG",
+ "name": "盧森堡航空",
+ "nameEn": "Luxair",
+ "country": "LU",
+ "website": "https://www.luxair.lu",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.luxair.lu/sites/default/files/teaser_pdf/2026-12/2026_08_LG%20AIRLINE_PIECE%20CONCEPT_BAGAGES%20INTERNET%20%281%29.pdf",
+  "https://www.luxair.lu/sites/default/files/LG-LGIT-structure-fare_ENG.pdf",
+  "https://www.luxair.lu/en/information/cabin-baggage/",
+  "https://www.luxair.lu/en/information/special-equipment/",
+  "https://www.luxair.lu/en/information/restricted-items/",
+  "https://www.luxair.lu/en/information/travelling-animals/",
+  "https://www.luxair.lu/en/information/passenger-assistance/",
+  "https://www.luxair.lu/en/offers/miles-more/",
+  "https://www.luxair.lu/en/offers/luxair-business-class/",
+  "https://www.luxair.lu/en/offers/travelling-children/"
+ ],
+ "notes": "適用盧森堡航空全航網的單買機票（Flight only）。LuxairTours 套裝行程的額度可能不同，例如部分套裝含高爾夫球具或潛水裝備。共掛班號由他航執飛時，以實際承運人規定為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Smart",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.luxair.lu/sites/default/files/teaser_pdf/2026-12/2026_08_LG%20AIRLINE_PIECE%20CONCEPT_BAGAGES%20INTERNET%20%281%29.pdf",
+   "quote": "0 piece none included in fare"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart",
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.luxair.lu/sites/default/files/teaser_pdf/2026-12/2026_08_LG%20AIRLINE_PIECE%20CONCEPT_BAGAGES%20INTERNET%20%281%29.pdf",
+   "quote": "1 piece up to 23 kg (w + h + d: max. 158 cm)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "另含 1 套高爾夫球具",
+   "source": "https://www.luxair.lu/sites/default/files/teaser_pdf/2026-12/2026_08_LG%20AIRLINE_PIECE%20CONCEPT_BAGAGES%20INTERNET%20%281%29.pdf",
+   "quote": "2 pieces up to 32 kg / piece (w + h + d: max. 158 cm) + 1 golf equipment"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.luxair.lu/en/information/cabin-baggage/",
+   "quote": "one piece of cabin baggage in Economy Class and two pieces of cabin baggage in Business Class ... must not exceed 8 kg in weight and the dimensions of 55x40x23 cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.luxair.lu/en/information/cabin-baggage/",
+   "quote": "one piece of cabin baggage in Economy Class and two pieces of cabin baggage in Business Class ... must not exceed 8 kg in weight and the dimensions of 55x40x23 cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒額度與推車",
+   "text": "嬰兒與兒童的免費行李額度與成人相同，依所搭艙等與票種計算，Light 票種不含託運。未滿 6 歲可另外免費攜帶 1 個汽車安全座椅或 1 台嬰兒車；機上空間不足時改放貨艙，不收費。",
+   "source": "https://www.luxair.lu/en/offers/travelling-children/",
+   "quote": "Your child is entitled to the same free baggage allowance as adults depending on the travel class. Additionally you can bring your child's stroller or car-seat"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Light 票種加購第一件託運",
+   "text": "Light 票種加購第一件 23 公斤託運行李，起飛前 7 天以前 30 歐元，起飛前 7 天至 36 小時 49 歐元，不到 36 小時 79 歐元。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Light"
+   ],
+   "kg": 23,
+   "fee": "每航段 30／49／79 歐元",
+   "source": "https://www.luxair.lu/sites/default/files/teaser_pdf/2026-12/2026_08_LG%20AIRLINE_PIECE%20CONCEPT_BAGAGES%20INTERNET%20%281%29.pdf",
+   "quote": "up to 7 days before departure 30 € / from 7 days to 36 hours before departure 49 € / < 36 hours before departure 79 €"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "額外行李",
+   "text": "再多帶一件託運行李，訂位或網路報到時購買 79 歐元，機場購買 89 歐元。經濟艙每件 23 公斤，商務艙每件 32 公斤。",
+   "fee": "每件每航段 79 歐元，機場 89 歐元",
+   "source": "https://www.luxair.lu/sites/default/files/teaser_pdf/2026-12/2026_08_LG%20AIRLINE_PIECE%20CONCEPT_BAGAGES%20INTERNET%20%281%29.pdf",
+   "quote": "Additional baggage 79 € upon reservation & online check-in, 89 € at the airport"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "經濟艙託運行李超過 23 公斤、但不超過 32 公斤時，每件收 60 歐元固定費用。任何一件都不得超過 32 公斤，商務艙不能再加購超重。",
+   "kg": 32,
+   "fee": "每件每航段 60 歐元",
+   "source": "https://www.luxair.lu/sites/default/files/teaser_pdf/2026-12/2026_08_LG%20AIRLINE_PIECE%20CONCEPT_BAGAGES%20INTERNET%20%281%29.pdf",
+   "quote": "Excess weight 60 € flat fee (maximum weight authorised for 1 baggage: 32kg)"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大與特殊行李",
+   "text": "超過一般行李尺寸的物品以特殊裝備計費。包裝後長寬高合計不得超過 300 公分，重量不得超過 32 公斤，超過者須改走貨運。",
+   "kg": 32,
+   "maxLinearCm": 300,
+   "source": "https://www.luxair.lu/en/information/special-equipment/",
+   "quote": "The overall dimensions (length+width+height) of the bag/box/crate containing the equipment must not exceed 300cm and the weight must not exceed 32 kg."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李不符規定",
+   "text": "手提行李超過 55x40x23 公分、超過 8 公斤或件數過多時，登機門會收 89 歐元並改放貨艙。個人物品超過 40x30x20 公分也視為多一件手提。",
+   "fee": "每件 89 歐元",
+   "source": "https://www.luxair.lu/sites/default/files/teaser_pdf/2026-12/2026_08_LG%20AIRLINE_PIECE%20CONCEPT_BAGAGES%20INTERNET%20%281%29.pdf",
+   "quote": "Passengers whose cabin baggage exceeds the permitted dimensions 55x40x23 cm must pay an additional fee of 89 € at the gate."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫球具、滑雪板、自行車、衝浪板、潛水與釣魚裝備等每件單程 80 歐元，須在起飛前至少 72 小時預訂。電動自行車必須拆除電池，電池不得隨機運送。商務艙已含 1 套高爾夫球具。",
+   "kg": 32,
+   "fee": "每件單程 80 歐元",
+   "source": "https://www.luxair.lu/en/information/special-equipment/",
+   "quote": "Luxair transports your sport equipment at the standard fee of 80€ per bag / way."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "含琴盒不超過 110x40x23 公分且 8 公斤以內的樂器，可當手提行李。較大的可託運（硬盒、3 公尺與 32 公斤以內），須在 72 小時前加購一件行李；也可另購座位，上限 140x42x41 公分、75 公斤。",
+   "source": "https://www.luxair.lu/en/information/special-equipment/",
+   "quote": "Musical instruments can be accepted as standard cabin luggage if their dimensions – case included - do not exceed 110 cm (length) x 40 cm (width) x 23 cm (height) and if their weight does not exceed 8 kg."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多攜帶 2 個 100 Wh 以下的行動電源，只能放手提，不可放進頭頂置物櫃，也不可在機上使用。超過 100 Wh 的行動電源禁止攜帶。",
+   "source": "https://www.luxair.lu/en/information/restricted-items/",
+   "quote": "Power banks < 100 WH ... Carry-on baggage: Yes, maximum 2 power banks per person. Checked baggage: No"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "其他鋰電池",
+   "text": "備用電池只能放手提。100 至 160 Wh 的備用電池最多 2 個，須事先取得同意；超過 160 Wh 禁止攜帶。智慧行李箱的電池必須能拆下。",
+   "source": "https://www.luxair.lu/en/information/restricted-items/",
+   "quote": "Electronic devices or replacement batteries between 100 WH and 160 WH ... Carry-on baggage: Yes (maximum 2 spare batteries)"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Miles & More 會員加額",
+   "text": "Frequent Traveller 可多帶 1 件託運行李或 1 套高爾夫球具，Senator 與 HON Circle 兩者都可帶。加帶的行李經濟艙 23 公斤、商務艙 32 公斤。Light 票種不適用。",
+   "pieces": 1,
+   "source": "https://www.luxair.lu/en/offers/miles-more/",
+   "quote": "Economy Class: 1 additional piece of baggage in hold up to 23 kg or 1 golf equipment"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "旅客自用輪椅免費託運，不占行李額度。行動不便旅客最多可帶 2 件輔具（含電動輪椅），須在 48 小時前告知，輪椅重量不得超過 150 公斤。",
+   "pieces": 2,
+   "source": "https://www.luxair.lu/en/information/passenger-assistance/",
+   "quote": "Passengers’ own wheelchairs are carried free of charge and in addition to the free baggage allowance."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "含提籠 8 公斤以內的寵物可進客艙，每隻每航班 80 歐元，商務艙免費。較重者走貨艙，每隻 140 歐元，含籠上限 50 公斤。須在 72 小時前預訂。",
+   "fee": "客艙 80 歐元，貨艙 140 歐元",
+   "source": "https://www.luxair.lu/en/information/travelling-animals/",
+   "quote": "The fare for the transport in the cabin is 80 € per flight per animal (in economy - free of charge in business class)."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動與狩獵槍枝",
+   "text": "運動或狩獵槍枝每件單程 150 歐元，須在 72 小時前預訂，槍枝與彈藥分開包裝託運。彈藥每人最多 5 公斤，槍彈合計不得超過 32 公斤。往返土耳其的航班不接受槍枝。",
+   "kg": 32,
+   "fee": "每件單程 150 歐元",
+   "source": "https://www.luxair.lu/en/information/special-equipment/",
+   "quote": "Luxair transports your equipment at the fee of 150€ per bag / way. Please note that Hunting and sports weapons are not allowed on flights to and from Turkey."
+  }
+ ],
+ "gaps": [
+  "restricted-items 頁對 100–160 Wh 電池的舉例含行動電源，但同頁行動電源專條與較新規定都寫明超過 100 Wh 禁止，採後者。",
+  "LuxairTours 套裝行程的一般行李額度未逐一查核。"
+ ]
+}

@@ -1,0 +1,822 @@
+{
+ "iata": "R3",
+ "name": "雅庫特航空",
+ "nameEn": "Yakutia Airlines",
+ "country": "RU",
+ "checkedOn": "2026-12-23",
+ "website": "https://www.yakutia.aero",
+ "status": "active",
+ "sources": [
+  "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+  "https://www.yakutia.aero/bagazh/paket-bagazha/",
+  "https://www.yakutia.aero/bagazh/perevozka-sportivnogo-inventarya/",
+  "https://www.yakutia.aero/bagazh/perevozka-portativnykh-elektronnykh-ustroystv-ped-soderzhashchikh-batarei",
+  "https://www.yakutia.aero/informatsiya/subsidirovannye-perevozki/",
+  "https://www.yakutia.aero/privilegia/urovni-uchastiya-v-programme/",
+  "https://www.yakutia.aero/bagazh/vse-o-bagazhe/r3.excess.baggage.24.pdf",
+  "https://www.yakutia.aero/bagazh/vse-o-bagazhe/r3.baggage.pets.int.pdf",
+  "https://www.yakutia.aero/informatsiya/pravila-perevozki-passazhirov-bagazha-i-gruza-/R3-rules-2r13.pdf",
+  "https://www.yakutia.aero/bagazh/perevozka-zhivotnykh/"
+ ],
+ "notes": "經濟艙分 Промо、Бюджетный、Оптимальный、Премиум эконом 四種票種，後三種各有含託運與不含託運兩種賣法，請看機票標示。Премиум эконом 是經濟艙票種，不是獨立的豪華經濟艙。薩哈共和國境內航線與飛往佩韋克（PWE）的航線額度較低。由 ALROSA 執飛的 5XXX 班號，行李加購管道不同。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Промо",
+    "Бюджетный без багажа",
+    "Оптимальный без багажа",
+    "Премиум эконом без багажа",
+    "Бюджетный багажный",
+    "Оптимальный багажный",
+    "Премиум эконом багажный",
+    "Субсидированный"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Промо",
+    "Бюджетный без багажа",
+    "Оптимальный без багажа",
+    "Премиум эконом без багажа",
+    "Бюджетный багажный",
+    "Оптимальный багажный",
+    "Премиум эконом багажный"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Премиум эконом без багажа",
+    "Премиум эконом багажный",
+    "Субсидированный"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Премиум эконом без багажа",
+    "Премиум эконом багажный"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Бизнес",
+    "Премиум бизнес"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Промо",
+    "Бюджетный без багажа",
+    "Оптимальный без багажа",
+    "Премиум эконом без багажа"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "Норма … на центральных рейсах: промо | бюджетный | оптимальный | премиум эконом … багаж: не включен | не включен | 1PC до 23кг. | не включен | 1PC до 23кг. | не включен | 2PC до 23кг. каждое"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Бюджетный багажный",
+    "Оптимальный багажный"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "Норма … на центральных рейсах: промо | бюджетный | оптимальный | премиум эконом … багаж: не включен | не включен | 1PC до 23кг. | не включен | 1PC до 23кг. | не включен | 2PC до 23кг. каждое"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Премиум эконом багажный"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "Норма … на центральных рейсах: промо | бюджетный | оптимальный | премиум эконом … багаж: не включен | не включен | 1PC до 23кг. | не включен | 1PC до 23кг. | не включен | 2PC до 23кг. каждое"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Субсидированный",
+    "Субсидия"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.yakutia.aero/informatsiya/subsidirovannye-perevozki/",
+   "quote": "Норма бесплатного провоза багажа 1 место весом до 23 кг, ручная кладь до 10 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Промо",
+    "Бюджетный без багажа",
+    "Оптимальный без багажа",
+    "Премиум эконом без багажа"
+   ],
+   "from": [
+    "YKS",
+    "BQJ",
+    "DPT",
+    "OLZ",
+    "ONK",
+    "PYJ",
+    "SEK",
+    "IKS",
+    "USR",
+    "CYX",
+    "CKH",
+    "MJZ",
+    "NER",
+    "TLK",
+    "ULK",
+    "SYS",
+    "BGN",
+    "ZKP"
+   ],
+   "to": [
+    "YKS",
+    "BQJ",
+    "DPT",
+    "OLZ",
+    "ONK",
+    "PYJ",
+    "SEK",
+    "IKS",
+    "USR",
+    "CYX",
+    "CKH",
+    "MJZ",
+    "NER",
+    "TLK",
+    "ULK",
+    "SYS",
+    "BGN",
+    "ZKP"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "на внутриреспубликанских рейсах: багаж | не включен | не включен | 1PC до 23кг. | не включен | 1PC до 23кг. | не включен | 1PC до 23кг."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Бюджетный багажный",
+    "Оптимальный багажный",
+    "Премиум эконом багажный"
+   ],
+   "from": [
+    "YKS",
+    "BQJ",
+    "DPT",
+    "OLZ",
+    "ONK",
+    "PYJ",
+    "SEK",
+    "IKS",
+    "USR",
+    "CYX",
+    "CKH",
+    "MJZ",
+    "NER",
+    "TLK",
+    "ULK",
+    "SYS",
+    "BGN",
+    "ZKP"
+   ],
+   "to": [
+    "YKS",
+    "BQJ",
+    "DPT",
+    "OLZ",
+    "ONK",
+    "PYJ",
+    "SEK",
+    "IKS",
+    "USR",
+    "CYX",
+    "CKH",
+    "MJZ",
+    "NER",
+    "TLK",
+    "ULK",
+    "SYS",
+    "BGN",
+    "ZKP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "на внутриреспубликанских рейсах: багаж | не включен | не включен | 1PC до 23кг. | не включен | 1PC до 23кг. | не включен | 1PC до 23кг."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Премиум эконом без багажа"
+   ],
+   "from": [
+    "VKO",
+    "SVO",
+    "DME",
+    "ZIA"
+   ],
+   "to": [
+    "PWE"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "на рейсах Москва - Певек, Якутск - Певек и обратно: премиум эконом | багажный | багаж 1PC до 15 кг."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Премиум эконом багажный"
+   ],
+   "from": [
+    "VKO",
+    "SVO",
+    "DME",
+    "ZIA"
+   ],
+   "to": [
+    "PWE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 203,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "на рейсах Москва - Певек, Якутск - Певек и обратно: премиум эконом | багажный | багаж 1PC до 15 кг."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Субсидированный"
+   ],
+   "from": [
+    "VKO",
+    "SVO",
+    "DME",
+    "ZIA"
+   ],
+   "to": [
+    "PWE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "субсидированный только Москва - Певек и обратно | подклассы N, О | багаж 1PC до 23 кг."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Премиум эконом без багажа"
+   ],
+   "from": [
+    "YKS"
+   ],
+   "to": [
+    "PWE"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "на рейсах Москва - Певек, Якутск - Певек и обратно: премиум эконом | багажный | багаж 1PC до 15 кг."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Премиум эконом багажный"
+   ],
+   "from": [
+    "YKS"
+   ],
+   "to": [
+    "PWE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 203,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "на рейсах Москва - Певек, Якутск - Певек и обратно: премиум эконом | багажный | багаж 1PC до 15 кг."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Бизнес"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "бизнес | подклассы J,D | багаж 1PC до 32кг."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Премиум бизнес",
+    "Бизнес плюс"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "премиум бизнес | подкласс C | багаж 2PC до 32кг. каждое"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "Экономический класс | 1 | ≤10 | 55х40х20"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "YKS",
+    "BQJ",
+    "DPT",
+    "OLZ",
+    "ONK",
+    "PYJ",
+    "SEK",
+    "IKS",
+    "USR",
+    "CYX",
+    "CKH",
+    "MJZ",
+    "NER",
+    "TLK",
+    "ULK",
+    "SYS",
+    "BGN",
+    "ZKP"
+   ],
+   "to": [
+    "YKS",
+    "BQJ",
+    "DPT",
+    "OLZ",
+    "ONK",
+    "PYJ",
+    "SEK",
+    "IKS",
+    "USR",
+    "CYX",
+    "CKH",
+    "MJZ",
+    "NER",
+    "TLK",
+    "ULK",
+    "SYS",
+    "BGN",
+    "ZKP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "Экономический класс для внутриреспубликанских рейсов | 1 | ≤5"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Премиум эконом без багажа",
+    "Премиум эконом багажный"
+   ],
+   "from": [
+    "VKO",
+    "SVO",
+    "DME",
+    "ZIA",
+    "YKS"
+   ],
+   "to": [
+    "PWE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "不含託運票的手提欄位在官網額度表為「-」，請以機票標示為準。",
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "Москва - Певек, Якутск - Певек: премиум эконом | багажный | ручная кладь 1PC до 5 кг."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Субсидированный",
+    "Субсидия"
+   ],
+   "from": [
+    "VKO",
+    "SVO",
+    "DME",
+    "ZIA"
+   ],
+   "to": [
+    "PWE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "субсидированный только Москва - Певек и обратно | ручная кладь 1PC до 10 кг."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.yakutia.aero/informatsiya/pravila-perevozki-passazhirov-bagazha-i-gruza-/R3-rules-2r13.pdf",
+   "quote": "Экономический класс для международных рейсов | 1 | ≤5"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "RU"
+   ],
+   "to": [
+    "KZ",
+    "MN"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "Экономический класс для международных рейсов в Казахстан и Монголию | 1 | 10"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 15,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "Бизнес класс | 2 | ≤15 | 55х40х20"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "未滿 2 歲且不占位的嬰兒沒有免費託運額度。同行嬰兒車或安全座椅可額外免費帶一件；10 公斤以內、折疊後不超過 55×40×20 公分的嬰兒車可帶進客艙，傘車可推到登機口再託運。",
+   "pieces": 0,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "Для младенцев до 2 лет (без предоставления отдельного места) норма бесплатного провоза регистрируемого багажа не предоставляется."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童",
+   "text": "2 至 12 歲兒童的免費託運額度與成人相同。",
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "Для детей от 2 до 12 лет предоставляется такая же норма бесплатного провоза регистрируемого багажа, как для взрослых пассажиров."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內線加購行李",
+   "text": "起飛前 40 分鐘以前購買，10 公斤收 2,500 盧布、23 公斤收 4,500 盧布、商務艙 32 公斤收 7,000 盧布；登機時才買較貴。每人連同免費額度最多 4 件。",
+   "scope": "domestic",
+   "fee": "23 公斤 4,500 盧布；登機時購買 7,500 盧布",
+   "source": "https://www.yakutia.aero/bagazh/paket-bagazha/",
+   "quote": "До 10 кг. или До 23 кг. | 2 500 руб. или 4 500 руб. | 6 500 руб. или 7 500 руб."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "YKS"
+   ],
+   "to": [
+    "HRB"
+   ],
+   "title": "飛往哈爾濱加購行李",
+   "text": "雅庫茨克－哈爾濱航線加購 1 件 10 公斤收 20 歐元，23 公斤收 40 歐元；登機時才付款一律 60 歐元。",
+   "fee": "10 公斤 20 歐元；23 公斤 40 歐元",
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/r3.baggage.pets.int.pdf",
+   "quote": "Якутск – Харбин … \"Пакет багажа 1РС\" (23 кг) | 40 | не менее 40 минут до вылета | 60 при оплате на посадке"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "YKS",
+    "IKT"
+   ],
+   "to": [
+    "ALA"
+   ],
+   "title": "飛往阿拉木圖加購行李",
+   "text": "伊爾庫茨克－阿拉木圖加購 1 件 10 公斤收 20 歐元、23 公斤收 40 歐元，登機時付款 60 歐元。雅庫茨克－阿拉木圖為 35、65 歐元，登機時付款 95 歐元。",
+   "fee": "伊爾庫茨克出發 20／40 歐元；雅庫茨克出發 35／65 歐元",
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/r3.baggage.pets.int.pdf",
+   "quote": "Якутск – Алматы … \"Пакет багажа 1РС\" (10 кг) 35 … (23 кг) 65 не менее 40 минут до вылета | 95 при оплате на посадке"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "飛往佩韋克與共和國內航線加購須預約",
+   "text": "薩哈共和國境內、莫斯科－佩韋克及雅庫茨克－佩韋克航線，加購行李須至少在起飛前 72 小時取得航空公司同意，獲准後才能付款。",
+   "scope": "domestic",
+   "source": "https://www.yakutia.aero/bagazh/paket-bagazha/",
+   "quote": "должна быть согласована заранее (не позднее чем за 72 часов до времени вылета)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "過重行李",
+   "text": "單件超過 30 公斤、不超過 50 公斤的行李，須於起飛前 72 小時取得同意。國內線超額行李費依航線與總重計算，雅庫茨克－莫斯科 23 公斤內 1,950、32 公斤內 3,300、50 公斤內 6,000 盧布。",
+   "kg": 50,
+   "fee": "雅庫茨克－莫斯科 1,950／3,300／6,000 盧布",
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "вес одного места, которого превышает 30 кг, но не более 50 кг и/или размер … превышает 203 см, то Вам необходимо предварительно согласовать … не позднее 72 часов"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "託運行李每件三邊合計不可超過 203 公分，超過者須於起飛前 72 小時取得同意並付費。雅庫茨克－哈爾濱的超大行李費，10、23、50 公斤以內分別為 5、10、20 歐元。",
+   "maxLinearCm": 203,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "габариты одного места регистрируемого багажа не должны превышать 203 см. в сумме трех измерений"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪、雪板與水上滑板器材",
+   "text": "含託運的機票或已加購行李者，可額外免費帶 1 套滑雪、雪板或滑水器材，總重 23 公斤以內，不限尺寸。須於起飛前 72 小時申報並取得同意。",
+   "kg": 23,
+   "source": "https://www.yakutia.aero/bagazh/perevozka-sportivnogo-inventarya/",
+   "quote": "Пассажир может бесплатно провезти 1 комплект спортивного инвентаря, указанный в таблице 1, в дополнение к основной норме"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "曲棍球、高爾夫與釣具",
+   "text": "曲棍球、高爾夫器材計入機票的託運額度，可分成 2 件但總重不可超過 23 公斤。釣竿折疊後不超過 100 公分且符合手提限制時，可帶進客艙。",
+   "kg": 23,
+   "source": "https://www.yakutia.aero/bagazh/perevozka-sportivnogo-inventarya/",
+   "quote": "Спортивный инвентарь или снаряжение, указанные в таблице 2, входит в норму бесплатного провоза багажа."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊合計不超過 135 公分的樂器可當作 1 件手提行李。較大的吉他或需要另購座位的樂器須於起飛前 72 小時申請；占位樂器最重 80 公斤、最大 135×50×30 公分。",
+   "maxLinearCm": 135,
+   "source": "https://www.yakutia.aero/bagazh/vse-o-bagazhe/",
+   "quote": "вес инструмента не должен превышать 80 кг, размеры не должны превышать 135х50х30 см"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "行動電源與備用電池只能手提，每人最多 2 個行動電源，鋰離子電池不超過 100 Wh。須放在前方座位下或椅背袋，機上不可充電，也不可用來為其他裝置充電。",
+   "source": "https://www.yakutia.aero/bagazh/perevozka-portativnykh-elektronnykh-ustroystv-ped-soderzhashchikh-batarei",
+   "quote": "разрешена перевозка не более 2 (двух) зарядных банков на одно лицо"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "「Якутия Привилегия」會員加額",
+   "text": "銀級可加帶 1 件 10 公斤託運行李，金級 1 件 23 公斤，鑽石級 1 件 32 公斤，Премиум 級 32 公斤與 10 公斤各 1 件。須在訂位中填入卡號，且視班機剩餘載重提供。",
+   "source": "https://www.yakutia.aero/privilegia/urovni-uchastiya-v-programme/",
+   "quote": "Увеличение нормы провоза багажа на одно место багажа 23 кг. (при наличии свободной провозной емкости)."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "付費加帶手提行李",
+   "text": "可付費多帶 1 件 5 公斤、40×40×20 公分的手提行李，放在前方座位下，須於起飛前 72 小時取得同意。",
+   "fee": "2,500 盧布；起飛前 40 分鐘內 6,500 盧布",
+   "source": "https://www.yakutia.aero/bagazh/paket-bagazha/",
+   "quote": "одно место весом 5 кг. и габаритами 40/40/20 см."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物須於起飛前 72 小時申請並付費。連籠 10 公斤以內可帶進經濟艙客艙，放在貨艙則連籠不可超過 50 公斤。雅庫茨克－哈爾濱與伊爾庫茨克－阿拉木圖航線目前不接受寵物。",
+   "source": "https://www.yakutia.aero/bagazh/perevozka-zhivotnykh/",
+   "quote": "На маршрутах Якутск-Харбин-Якутск, Иркутск-Алматы-Иркутск перевозка животных временно не доступна"
+  }
+ ],
+ "gaps": [
+  "國際線手提限重有出入：2026-12-07 版運送規則寫國際線一律 5 公斤，行李頁寫中國 5 公斤、哈薩克與蒙古 10 公斤。此處中國與其他國際線採 5 公斤，哈薩克與蒙古採行李頁。",
+  "雅庫茨克－哈爾濱商務艙手提欄位為「-」，官網未說明，暫用商務艙一般規則。",
+  "機票加購行李表把 C 艙稱為 Бизнес плюс，額度表稱為 Премиум бизнес，判斷為同一票種。",
+  "阿拉木圖的加購價目表仍刊登在官網，但無法確認目前是否有航班。",
+  "莫斯科／雅庫茨克－佩韋克不含託運票的手提欄位為「-」，未說明是否完全不含手提，暫用含託運票的 5 公斤。",
+  "過重行李的門檻不一致：行李頁寫超過 30 公斤，運送規則的定義寫超過 32 公斤，採行李頁。",
+  "備用鋰電池上限不一致：行李頁寫 100 Wh，運送規則允許最多 2 顆 160 Wh 以內，採行李頁。"
+ ]
+}

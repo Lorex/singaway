@@ -1,0 +1,608 @@
+{
+ "iata": "B6",
+ "name": "捷藍航空",
+ "nameEn": "JetBlue Airways",
+ "country": "US",
+ "website": "https://www.jetblue.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.jetblue.com/at-the-airport/baggage-information",
+  "https://www.jetblue.com/flying-with-us/our-fares",
+  "https://www.jetblue.com/legal/fees",
+  "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+  "https://www.jetblue.com/help/sports-gear",
+  "https://www.jetblue.com/help/musical-instruments-and-other-special-items",
+  "https://www.jetblue.com/help/batteries",
+  "https://www.jetblue.com/help/traveling-with-pets"
+ ],
+ "notes": "採用 2026 年 7 月 30 日起販售的新票種 Main、EvenMore、BlueFirst、Mint，此前訂的 Blue Basic、Blue 等舊票種不在此列。EvenMore 是加大腿部空間的經濟座位，列為經濟艙；BlueFirst 列為頭等艙，Mint 列為商務艙。手提沒有公布重量上限。旺季日期見官網，12 月全月與 1 月 1 日至 18 日都算旺季。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Base",
+    "EvenMore Base",
+    "Main",
+    "Main Flex",
+    "EvenMore",
+    "EvenMore Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Mint Base",
+    "Mint",
+    "Mint Flex"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "BlueFirst Base",
+    "BlueFirst",
+    "BlueFirst Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Base",
+    "EvenMore Base",
+    "Main",
+    "Main Flex",
+    "EvenMore",
+    "EvenMore Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "Within the U.S., Latin America, Caribbean and Canada: Main Base/Main/Main Flex, EvenMore Base/EvenMore/EvenMore Flex 1st Bag: $50"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Base",
+    "EvenMore Base"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "Transatlantic flights: Main Base/EvenMore Base 1st Bag: $80/£70/€75"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main",
+    "Main Flex",
+    "EvenMore",
+    "EvenMore Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "Transatlantic flights: Main/Main Flex, EvenMore/EvenMore Flex 1st Bag: Included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Base",
+    "EvenMore Base"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CTG",
+    "GYE",
+    "MDE",
+    "PAP",
+    "GEO",
+    "BAQ",
+    "CLO"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.jetblue.com/flying-with-us/our-fares",
+   "quote": "Main Base: Checked bags included X; EvenMore Base: X"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main",
+    "Main Flex",
+    "EvenMore",
+    "EvenMore Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CTG",
+    "GYE",
+    "MDE",
+    "PAP",
+    "GEO",
+    "BAQ",
+    "CLO"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.jetblue.com/flying-with-us/our-fares",
+   "quote": "First checked bag included on all transatlantic routes as well as flights to/from CTG, GYE, MDE, PAP, GEO, BAQ, & CLO."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Mint Base"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "BlueFirst Base/Mint Base 1st Bag: Included (up to 70lbs./32Kgs.)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Mint",
+    "Mint Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "BlueFirst/BlueFirst Flex, Mint/Mint Flex 1st Bag: Included (up to 70lbs./32Kgs.) 2nd Bag: Included (up to 70lbs/32kgs.)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "BlueFirst Base"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "BlueFirst Base/Mint Base 1st Bag: Included (up to 70lbs./32Kgs.)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "BlueFirst",
+    "BlueFirst Standard",
+    "BlueFirst Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "@EUROPE"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "BlueFirst/BlueFirst Flex, Mint/Mint Flex 1st Bag: Included (up to 70lbs./32Kgs.) 2nd Bag: Included (up to 70lbs/32kgs.)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55.88,
+    35.56,
+    22.86
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43.2,
+    33,
+    20.32
+   ],
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "All fares include a carry-on bag (space permitting) that fits in the overhead bin, plus a personal item"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55.88,
+    35.56,
+    22.86
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43.2,
+    33,
+    20.32
+   ],
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "All fares include a carry-on bag (space permitting) that fits in the overhead bin, plus a personal item"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55.88,
+    35.56,
+    22.86
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43.2,
+    33,
+    20.32
+   ],
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "All fares include a carry-on bag (space permitting) that fits in the overhead bin, plus a personal item"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒車與汽車座椅",
+   "text": "嬰兒車和嬰兒汽車座椅各 1 件可免費託運，不占託運額度。",
+   "source": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+   "quote": "One infant stroller and one infant car seat may be checked in addition to the included baggage allowance at no charge to any Passenger."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "fee": "第一件 $50–70，第二件 $70–85，第三件起 $200",
+   "title": "美洲線託運行李費",
+   "text": "美國境內、拉丁美洲、加勒比海與加拿大：起飛前 24 小時以上購買，第一件淡季 $50、旺季 $55，第二件 $70／$75。24 小時內購買，第一件 $60／$70，第二件 $75／$85。第三件起每件 $200。",
+   "source": "https://www.jetblue.com/legal/fees",
+   "quote": "1st Bag: $50 (incl $10 savings) 2nd Bag: $70 (incl $5 savings)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "fee": "第一件 $80–100，第二件 $115–130，第三件起 $200–210",
+   "title": "跨大西洋線託運行李費",
+   "text": "起飛前 24 小時以上購買，Base 票種第一件淡季 $80、旺季 $90，第二件 $115／$125。24 小時內購買要多付 $5 至 $10。第三件起淡季 $200、旺季 $210。",
+   "source": "https://www.jetblue.com/legal/fees",
+   "quote": "1st Bag: $80/£70/€75 … 2nd Bag: $115/£95/€105"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "fee": "每件 $150（跨大西洋 $150／£120／€140）",
+   "title": "超重行李",
+   "text": "一般託運行李每件以 50 磅（23 公斤）為限，51 至 99 磅每件加收 $150，100 磅以上不收。Mint 與 BlueFirst 票價內含的行李可到 70 磅（32 公斤）。跨大西洋航班每件最重 70 磅。往返多明尼加、海地與西班牙港的航班不收超過 50 磅的加重行李。",
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "51 lbs (23.13 kg) – 99 lbs (44.91 kg): $150 per bag … Bags that exceed 70 pounds (31.75 kg) are not accepted on transatlantic flights"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "maxLinearCm": 203,
+   "fee": "每件 $150（跨大西洋 $150／£120／€140）",
+   "title": "超大行李",
+   "text": "三邊合計超過 62 英吋（158 公分）、最多 80 英吋（203 公分），每件加收 $150，超過 80 英吋不收。同時超重又超大，兩項費用都要付。往返多明尼加、海地與西班牙港的航班不收超大行李。",
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "63\" in (160 cm) – 80 in (203.3 cm, including wheels and handles): $150 per bag"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GY",
+    "HT",
+    "TT"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kg": 32,
+   "maxLinearCm": 158,
+   "title": "蓋亞那、海地、千里達航線限制",
+   "text": "不收三邊合計超過 62 英吋或超過 70 磅的行李，費用頁另寫海地與西班牙港不收超過 50 磅的行李。11 月 16 日至 1 月 15 日以及行李管制期間，每人最多託運 2 件。",
+   "source": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+   "quote": "Checked baggage in excess of two (2) pieces will not be accepted between November 16 and January 15 or during any Carrier baggage embargo period."
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "DO",
+    "PE"
+   ],
+   "scope": "all",
+   "kg": 32,
+   "maxLinearCm": 158,
+   "title": "多明尼加、秘魯航線限制",
+   "text": "不收三邊合計超過 62 英吋（158 公分）或重量超過 70 磅（32 公斤）的行李。費用頁對多明尼加規定更嚴，超過 50 磅（23 公斤）的加重行李也不收。",
+   "source": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+   "quote": "For travel to and from the Dominican Republic and Peru, Carrier will not accept oversized (over sixty-two (62) inches in overall dimensions) baggage or baggage weighing over seventy (70) pounds."
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "EC"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kg": 32,
+   "maxLinearCm": 158,
+   "title": "厄瓜多航線限制",
+   "text": "每人最多託運 2 件，不收三邊合計超過 62 英吋或重量超過 70 磅的行李。",
+   "source": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+   "quote": "For travel to and from Ecuador, Carrier will not accept more than two (2) pieces of checked baggage"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材",
+   "text": "腳踏車、衝浪板、滑雪板、高爾夫球袋、釣具各算一件託運行李，付一般託運費，免收超大費，超過 50 磅仍要付超重費，超過 99 磅不收（跨大西洋航班 70 磅）。立式划槳板、獨木舟和含鋰電池的電動滑板禁止攜帶。",
+   "source": "https://www.jetblue.com/help/sports-gear",
+   "quote": "These items are exempt from the standard size requirements, so you won’t have to pay an oversized bag fee"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材目的地限制",
+   "text": "往返多明尼加、海地、秘魯與西班牙港的航班不收腳踏車。往返百慕達、海地、秘魯、西班牙港、聖多明哥與聖地牙哥（多明尼加）的航班不收衝浪板、風箏衝浪板與風帆板。",
+   "source": "https://www.jetblue.com/help/sports-gear",
+   "quote": "Bicycles are not accepted on flights to/from the Dominican Republic, Haiti, Peru and Port of Spain."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "kg": 45,
+   "maxLinearCm": 381,
+   "title": "樂器",
+   "text": "能放進座位下或上方置物櫃的樂器，可以代替一件手提。託運時算一件託運行李，三邊合計 150 英吋（381 公分）以內免收超大和超重費，超過 99 磅（45 公斤）不收。165 磅（75 公斤）以內的大型樂器可加購靠窗座位帶上機。",
+   "source": "https://www.jetblue.com/help/musical-instruments-and-other-special-items",
+   "quote": "There is no oversize or overweight fee for musical instruments as long as they do not exceed 150 linear inches (381 cm), 165 pounds (75 kg)"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用電池",
+   "text": "每人最多帶 2 個行動電源，不能託運，也不能放上方置物櫃。飛行中不能用機上電源替它充電，也不應拿來替其他裝置充電。備用鋰電池只能放手提，每顆不超過 100 Wh。",
+   "source": "https://www.jetblue.com/help/batteries",
+   "quote": "No more than two power banks allowed per customer"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輔具",
+   "text": "輪椅、拐杖等輔具不占手提或託運額度，機艙放不下時免費託運。",
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "They won’t count towards your carry-on or checked bag limit"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "會員與信用卡加額",
+   "text": "Mosaic 1 會員、JetBlue Plus、Business 與 Premier 卡友免費託運第一件，Mosaic 2 以上免費託運前兩件。同一行程的合資格同行旅客也適用（卡友最多 3 人），卡友優惠限捷藍自營航班。",
+   "source": "https://www.jetblue.com/at-the-airport/baggage-information",
+   "quote": "Mosaic 1 members … get 1 free checked bag. Mosaic 2 and above (and eligible travel companions) get 2 free checked bags."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "只收小型犬貓，寵物籠須放得進前方座椅下，並算作個人物品，仍可另帶一件手提。每位旅客最多帶 2 隻，第二隻要加購座位並另付寵物費。往返巴貝多與千里達及托巴哥的航班不收寵物。",
+   "source": "https://www.jetblue.com/help/traveling-with-pets",
+   "quote": "Your pet and approved pet carrier count as one personal item and must fit under the seat in front of you."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "軍人行李",
+   "text": "軍人可以用一件超過 62 英吋的軍用行李袋，代替一件票價內含的託運行李。",
+   "source": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+   "quote": "military Passengers may check one duffel bag, B-4 bag, or sea bag which exceeds the sixty-two (62) inches in dimensions in lieu of one (1) included bag."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "DO",
+    "HT",
+    "PE",
+    "TT"
+   ],
+   "scope": "all",
+   "title": "滑雪與球棍器材目的地限制",
+   "text": "往返多明尼加、海地、秘魯與千里達的航班，不收滑雪板、滑雪單板、滑水板、曲棍球棍和袋棍球棍。",
+   "source": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+   "quote": "for travel to and from the Dominican Republic, Haiti, Peru or Trinidad and Tobago, bicycles, hockey sticks, lacrosse sticks, skis, snowboards and water skis will not be accepted."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線不收紙箱",
+   "text": "國際線不接受紙箱託運。往返加拿大例外，原廠或專業封裝的箱子可由航空公司酌情接受。",
+   "source": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+   "quote": "No boxes will be permitted as checked baggage except for travel to and from Canada"
+  }
+ ],
+ "gaps": [
+  "行李頁與費用頁寫明 BlueFirst 和 Mint 內含行李每件可到 70 磅，運送條款第 104 版（2026-11-03）仍寫 23 公斤以內。此處採行李頁。",
+  "運送條款寫 Mint 票價含 2 件，行李頁與票種頁寫 Mint Base 只含 1 件，採後者。",
+  "費用頁顯示提前購買可省 $10–15，常見問題寫 $5–10，以費用表為準。",
+  "官網寵物頁沒有列出寵物費金額，未填。占位與不占位嬰兒的託運件數官網頁面未查到。",
+  "超過 50 磅的行李：費用頁寫往返多明尼加、海地與西班牙港一律不收，運送條款則寫 51 至 70 磅可收費承運。Mint 與 BlueFirst 內含的 70 磅行李在這些航線是否適用，官網沒有說明。",
+  "樂器頁同時寫超過 99 磅不收託運，以及 165 磅以內免收超重費，託運上限採較嚴的 99 磅。",
+  "嬰兒專頁本次開啟時顯示找不到頁面。"
+ ]
+}

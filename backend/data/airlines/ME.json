@@ -1,0 +1,252 @@
+{
+ "iata": "ME",
+ "name": "中東航空",
+ "nameEn": "Middle East Airlines",
+ "country": "LB",
+ "website": "https://www.mea.com.lb",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.mea.com.lb/english/traveler-info/baggage-info/travel-wholly-performed-on-mea/list-of-travel/free-baggage-allowance-for-mea-passengers",
+  "https://www.mea.com.lb/english/baggage/baggage-information",
+  "https://www.mea.com.lb/english/traveler-info/baggage-info/travel-wholly-performed-on-mea/list-of-travel/free-baggage-allowance-for-mea-frequent-flyers",
+  "https://www.mea.com.lb/english/traveler-info/baggage-info/excess-baggage-charges",
+  "https://www.mea.com.lb/english/traveler-info/baggage-info/baggage-calculator",
+  "https://www.alternativeairlines.com/mea"
+ ],
+ "notes": "黎巴嫩國籍航空，有經濟艙與商務艙，額度依貝魯特往返的航點而定，部分航線計重、部分計件。官網出現人機驗證，未能開啟原頁，本檔規則取自搜尋引擎對官網頁面的摘要。只收錄現行額度頁明確提到的巴黎、倫敦、羅馬、阿必尚、阿克拉、拉哥斯與納傑夫（納傑夫僅經濟艙）；其他航點請以機票記載為準。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BEY"
+   ],
+   "to": [
+    "CDG",
+    "LHR",
+    "FCO"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/travel-wholly-performed-on-mea/list-of-travel/free-baggage-allowance-for-mea-passengers",
+   "quote": "economy gets 1 piece up to 23 kg ... on routes such as Paris, London and Rome（搜尋摘要）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BEY"
+   ],
+   "to": [
+    "ABJ",
+    "ACC",
+    "LOS"
+   ],
+   "scope": "all",
+   "totalKg": 30,
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/travel-wholly-performed-on-mea/list-of-travel/free-baggage-allowance-for-mea-passengers",
+   "quote": "Up to 30 KG in economy ... for Abidjan, Accra and Lagos（搜尋摘要）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BEY"
+   ],
+   "to": [
+    "NJF"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/travel-wholly-performed-on-mea/list-of-travel/free-baggage-allowance-for-mea-passengers",
+   "quote": "1 piece up to 23KG (for tickets issued on/after 26February 2026)（搜尋摘要）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BEY"
+   ],
+   "to": [
+    "CDG",
+    "LHR",
+    "FCO"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 30,
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/travel-wholly-performed-on-mea/list-of-travel/free-baggage-allowance-for-mea-passengers",
+   "quote": "business gets 2 pieces up to 30 kg on routes such as Paris, London and Rome（搜尋摘要）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BEY"
+   ],
+   "to": [
+    "ABJ",
+    "ACC",
+    "LOS"
+   ],
+   "scope": "all",
+   "totalKg": 60,
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/travel-wholly-performed-on-mea/list-of-travel/free-baggage-allowance-for-mea-passengers",
+   "quote": "up to 60 kg in business for Abidjan, Accra and Lagos（搜尋摘要）"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/baggage-calculator",
+   "quote": "56 x 40 x 25 cm; separate personal accessory 30 x 40 x 15 cm; one piece of hand baggage should not exceed 10 kg（搜尋摘要）",
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/baggage-calculator",
+   "quote": "56 x 40 x 25 cm; separate personal accessory 30 x 40 x 15 cm; one piece of hand baggage should not exceed 10 kg（搜尋摘要）",
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ]
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位的嬰兒可託運 1 件行李，重量上限 10 公斤。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/travel-wholly-performed-on-mea/list-of-travel/free-baggage-allowance-for-mea-passengers",
+   "quote": "Infants not occupying a seat get 1 checked piece of 10 Kg maximum（搜尋摘要）"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限 30 公斤",
+   "text": "計件航線上，單件超過 23 公斤、30 公斤以內的行李每件加收 50 美元。單件超過 30 公斤不收，總額度較高時也須分裝成多件。",
+   "kg": 30,
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/excess-baggage-charges",
+   "quote": "Overweight pieces between 23 kg and 30 kg: 50 USD; pieces above 30 kg are not accepted on board（搜尋摘要）",
+   "fee": "每件 USD 50（23–30 公斤）"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "三邊合計超過 158 公分的託運行李，每件加收 50 美元。",
+   "fee": "每件 USD 50",
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/excess-baggage-charges",
+   "quote": "Oversized baggage above 158 cm: 50 USD per piece（搜尋摘要）"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Cedar Miles 會員加額",
+   "text": "計重航線上，Cedar Miles 白金、金、銀級會員分別可多帶 30、20、10 公斤。",
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/travel-wholly-performed-on-mea/list-of-travel/free-baggage-allowance-for-mea-frequent-flyers",
+   "quote": "30 additional kilograms for Platinum, 20 for Gold and 10 for Silver under the weight system（搜尋摘要）"
+  },
+  {
+   "category": "route",
+   "from": [
+    "BEY"
+   ],
+   "to": [
+    "NJF"
+   ],
+   "title": "納傑夫航線依開票日不同",
+   "text": "往返納傑夫的經濟艙，2026 年 2 月 26 日起開立的機票為 1 件 23 公斤；2 月 25 日以前開立的機票為 1 件 30 公斤。",
+   "source": "https://www.mea.com.lb/english/traveler-info/baggage-info/travel-wholly-performed-on-mea/list-of-travel/free-baggage-allowance-for-mea-passengers",
+   "quote": "1 piece up to 30KG (for tickets issued on/before 25February 2026), and 1 piece up to 23KG (for tickets issued on/after 26February 2026)（搜尋摘要）"
+  }
+ ],
+ "gaps": [
+  "官網出現人機驗證，依規定停止讀取；引文是搜尋摘要，不是原頁逐字內容，需人工開頁核對。",
+  "官網兩頁不一致：旅客額度頁（含 2026 年 2 月更新）寫歐洲商務艙 2 件各 30 公斤，行李資訊頁仍寫 3 件各 23 公斤。採旅客額度頁，行李資訊頁視為舊版。",
+  "只見於行李資訊頁的額度已刪除：伊斯坦堡、杜拜、杜哈經濟艙 30 公斤與商務艙 60 公斤；杜塞道夫、哥本哈根、法蘭克福經濟艙 40 公斤；科威特經濟艙 46 公斤。複查時搜尋摘要沒有 40 與 46 公斤，並指現行頁把杜拜、杜哈、巴格達列為計件，但未列出明確數字。",
+  "雅典、布魯塞爾、日內瓦、米蘭、開羅、利雅德、吉達、安曼等航點的現行額度，以及納傑夫商務艙額度，未能確認。",
+  "官網額度頁只依艙等與航點列出，各票種是否一致未能確認，因此未填 familySets。",
+  "搜尋摘要多寫「自貝魯特出發」；第三方 Alternative Airlines 引述的同類表格寫「貝魯特與下列航點之間」，故視為雙向適用。該第三方資料約為 2020 年版，額度數字未採用。",
+  "手提尺寸官網不一致：行李試算頁等列 56×40×25 公分（合計 121 公分），行李資訊頁寫三邊合計 115 公分。採較多頁面使用的前者；試算頁年代較久，個人物品尺寸也取自該頁。",
+  "超件費只查到貝魯特到開羅第一件加購列有 150 與 100 美元兩個數字，無法判斷各自適用條件，未寫入。",
+  "運動器材只查到引用 2007 年規定的舊頁（20 公斤以下 1 件免費），疑已過時，未寫入。樂器與行動電源規定未能取得。"
+ ]
+}

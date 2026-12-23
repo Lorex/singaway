@@ -1,0 +1,403 @@
+{
+  "iata": "FR",
+  "name": "瑞安航空",
+  "nameEn": "Ryanair",
+  "country": "IE",
+  "website": "https://www.ryanair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+    "https://www.ryanair.com/gb/en/useful-info/help-centre/fees",
+    "https://bagfacts.com/airlines/ryanair/"
+  ],
+  "notes": "依 2026 年 6 月 25 日生效的 Ryanair DAC 運送條款與官網費用表，國際線與各國國內線相同，全機只有經濟艙。基本票價只含一件座位下小包，登機箱與託運都要加購。費用隨航線與日期浮動，部分國家的國內線另加增值稅。Family Plus 每人含一件 20 公斤託運，另有一件 10 公斤託運箱由同訂單旅客共用。Basic 這個票種名稱取自第三方資料 bagfacts.com。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Regular",
+        "Plus",
+        "Family Plus",
+        "Flexi Plus"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Basic Fare"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "You can check in up to three pieces of checked-in luggage for a fee"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "cabin": "economy",
+      "families": [
+        "Regular",
+        "Regular Fare"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "The following services are included in Regular fares: A reserved standard seat; Priority & 2 Cabin Bags"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "cabin": "economy",
+      "families": [
+        "Flexi Plus"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "included in Flexi Plus fares: Any reserved seat; Priority & 2 Cabin Bags; Flexibility on changes to tickets"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "cabin": "economy",
+      "families": [
+        "Plus"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "included in Plus fares: One small bag; One 20kg item of checked-in luggage; A reserved standard seat"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "cabin": "economy",
+      "families": [
+        "Family Plus"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "included in Family Plus fares: One 20kg item of checked-in luggage"
+    }
+  ],
+  "carry": [
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Basic Fare",
+        "Plus",
+        "Family Plus"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "Each passenger can take one small item of carry-on baggage (up to 40 x 30 x 20 cm) on the plane with them."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "cabin": "economy",
+      "families": [
+        "Regular",
+        "Regular Fare",
+        "Flexi Plus"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "including those with a Regular or Flexi Plus ticket ... a large item of carry-on baggage (weighing up to 10kg with maximum dimensions of 55cm x 40cm x 20cm)"
+    }
+  ],
+  "special": [
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "extra_piece",
+      "title": "加購登機箱（Priority & 2 Cabin Bags）",
+      "text": "加購 Priority & 2 Cabin Bags 後，除座位下小包外，可再帶一件 10 公斤、55×40×20 公分以內的登機箱上機。機上空間不足時，登機箱可能改放貨艙。",
+      "fee": "訂票時 €/£12.49–36；訂票後 €/£19.99–45.50",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://www.ryanair.com/gb/en/useful-info/help-centre/fees",
+      "quote": "Priority & 2 Cabin Bags Pricing between €/£12.49-€/£36; €/£19.99- €/£45.50"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "extra_piece",
+      "title": "加購 10 公斤託運箱",
+      "text": "可加購一件 10 公斤託運箱，須在安檢前到行李託運櫃檯交件，抵達後在行李轉盤領取。機場櫃檯現場購買為 €/£35.99。帶到登機門會被拒收，或付 €/£46–75 改放貨艙。",
+      "fee": "訂票時 €/£10.49–44.99；訂票後或機場 €/£24–75",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://www.ryanair.com/gb/en/useful-info/help-centre/fees",
+      "quote": "10kg Check-in Bag Pricing between €/£10.49 - €/£44.99; €/£24.00 - €/£75"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "extra_piece",
+      "title": "加購 20 或 23 公斤託運行李",
+      "text": "每人最多可加購三件 20 公斤託運行李，另可加購一件 23 公斤行李。條款寫明 23 公斤行李只能在訂票時購買。同一訂單且同時託運的旅客可共用已購買的重量。",
+      "fee": "訂票時 20 公斤 €/£21.49–59.99，23 公斤 €/£28.99–80.99",
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "Each passenger can check in up to three items of luggage weighing up to 20kg each ... can further add one 23kg check-in item"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Family Plus 共用的 10 公斤託運箱",
+      "text": "Family Plus 除每人一件 20 公斤託運行李外，整筆訂單另含一件 10 公斤託運箱，可由其中任一位旅客使用。此票種須至少有一名兒童或青少年同行，最多六人。",
+      "families": [
+        "Family Plus"
+      ],
+      "kg": 10,
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "One 10kg check-in bag for any passenger on the booking"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "overweight",
+      "title": "超重費與單件重量上限",
+      "text": "託運行李超過購買的重量時，每公斤加收 €/£13。單件超過 32 公斤一律不收，輔具不受此限。",
+      "fee": "每公斤 €/£13",
+      "kg": 32,
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "This is currently €13/£13 ... for each kilogram over the allowance. / items weighing more than 32kg ... cannot be taken"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "oversize",
+      "title": "超大行李與登機門罰費",
+      "text": "單件尺寸不得超過 81×119×119 公分。手提行李過大時會在登機門被拒收，或在可行時付費改放貨艙。",
+      "fee": "登機門 €/£70–75，國內線另加增值稅",
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "If your carry-on baggage is too large it will be refused at the boarding gate, or ... placed in the hold of the aircraft for a fee of €/£70.00 - €/£ 75.00"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "infant",
+      "title": "嬰兒手提與嬰兒車",
+      "text": "未占位的 2 歲以下嬰兒沒有手提額度，但同行大人可多帶一個 5 公斤以內的嬰兒包。每名孩童可免費託運一台可折疊嬰兒車，另加一件汽車座椅、增高墊或旅行床。",
+      "fee": "其他嬰幼兒用品訂票時每件 €/£15，訂票後 €/£20",
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "You can check in one fully collapsible pushchair ... per child, plus one car seat, booster seat or travel cot, free of charge."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "sports",
+      "title": "運動器材",
+      "text": "運動器材不能帶進客艙，須付費託運，一般每件上限 20 公斤，超過要付超重費。自行車上限 30 公斤，須裝入保護箱或專用袋。電動自行車不收。",
+      "fee": "每件每航段，訂票時／訂票後：自行車 €/£60／75、滑雪具 €/£45／50、高爾夫球具 €/£40／50、大型 €/£60／70、其他 €/£40／45",
+      "source": "https://www.ryanair.com/gb/en/useful-info/help-centre/fees",
+      "quote": "Bike €/£60 €/£75 Fee charged per Item/ Per one way flight a maximum weight of 30kg."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "instrument",
+      "title": "樂器",
+      "text": "大型樂器須付費託運，每件上限 20 公斤。吉他、小提琴等較小樂器若大於 40×20×25 公分，可另購一個座位帶進客艙，該座位不另附行李額度。",
+      "fee": "託運每件每航段：訂票時 €/£60，訂票後 €/£75",
+      "kg": 20,
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "Smaller musical items (such as guitars, violins or violas) larger than 40cm x 20cm x 25cm can be carried in the cabin on a seat you have reserved"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "battery",
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源每人最多 2 個，每個不超過 100Wh，並計入 20 顆備用鋰電池的總上限，須個別防短路。只能隨身攜帶或放在座位下小包，不可託運或放頭頂置物櫃。機上不可替行動電源充電，滑行與起降時也不可用它替裝置充電。",
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "Power banks are limited to a maximum of 2 per passenger and are included within the overall limit of 20 spare batteries"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "battery",
+      "title": "智慧行李箱",
+      "text": "內建鋰電池的行李箱，電池不可拆且超過 2.7Wh 時不能帶上機。託運時必須先拆下電池並隨身攜帶，電池不可拆的行李箱不能託運。",
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "Smart bags with non-removeable batteries above 2.7Wh are not permitted onboard."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "mobility",
+      "title": "輔具與醫療用品",
+      "text": "行動不便旅客可免費攜帶兩件輔具，以及停留期間所需的醫療用品。醫療用品託運或帶上機，都要先向 Assisted Travel Line 申請豁免信。電動輪椅須在 48 小時前告知，折疊後不得超過 81×119×119 公分。",
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "you can take two pieces of mobility equipment, plus medical equipment you need for the duration of your stay, on the plane free of charge"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "pet",
+      "title": "寵物",
+      "text": "不載運動物，部分航線的導盲犬與輔助犬除外。",
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "We do not carry animals on our flights, except for guide dogs and assistance dogs on certain routes."
+    },
+    {
+      "from": [
+        "ES"
+      ],
+      "to": [
+        "ES"
+      ],
+      "category": "route",
+      "title": "西班牙補助航線的票種限制",
+      "text": "西班牙的政府補助航線不提供 Family Plus 票種。",
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "Family Plus fares are not available on Spanish subsidised routes.",
+      "scope": "domestic"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動代步工具",
+      "text": "電動滑板車、平衡車、電動自行車、賽格威等鋰電池代步工具，隨身或託運都不收。符合規定的電動輪椅與行動輔具除外。",
+      "source": "https://www.ryanair.com/ie/en/useful-info/help-centre/terms-and-conditions",
+      "quote": "Lithium-ion battery powered vehicles, including hoverboards, e-scooters, e-bikes, segways, and similar devices — only electric wheelchairs and mobility aids that meet our regulations are accepted."
+    }
+  ],
+  "gaps": [
+    "官方 help center 有驗證頁無法開啟。條款列出 Regular、Plus、Family Plus、Flexi Plus，Basic 名稱未能直接從官網核實，且無法確認各票種目前是否都仍販售。",
+    "條款 3.2 節寫機場或登機門購買 10 公斤箱為 €/£35.99–60，費用表寫機場 €/£35.99、登機門 €/£46–75，兩者不一致，採費用表。",
+    "條款寫 23 公斤行李只能在訂票時購買，費用表卻列有訂票後價格 €/£54–80.99，兩者不一致。",
+    "條款提到 Erasmus 優惠，但沒有寫學生的行李加額；也查無會員加額。",
+    "舊資料只列部分國家的國際線且缺 Family Plus，已改為全航網並補上。"
+  ]
+}

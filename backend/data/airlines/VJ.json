@@ -1,0 +1,691 @@
+{
+  "iata": "VJ",
+  "name": "越捷航空",
+  "nameEn": "VietJet Air",
+  "country": "VN",
+  "website": "https://www.vietjetair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+    "https://www.vietjetair.com/en/pages/baggage-service-1608369253127",
+    "https://www.vietjetair.com/en/pages/fee-and-charges-1599130343851",
+    "https://www.vietjetair.com/en/pages/terms-and-conditions-vietjet-1608015385508",
+    "https://www.vietjetair.com/en/pages/guide-to-codeshare-flights-1780305662063",
+    "https://www.vietjetair.com/en/pages/travelling-with-pets-1717385207739"
+  ],
+  "notes": "適用越捷航空（VJ）自營航班。官網把越南國內線與每段飛行未滿 7 小時的國際線列為第一組，每段 7 小時以上及往返澳洲、哈薩克、歐洲列為第二組，本檔以國家近似分組。伯斯（PER）航線另訂額度。計重制，除伯斯外不限件數。加購費用為官網的越南盾價目，國內線未含稅。不含泰越捷（VZ）自營航班與他社執飛的共掛航班。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco",
+        "Deluxe",
+        "SkyBoss"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Checked baggage Eco: At extra cost"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deluxe"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Group 1 (VJ Domestic flights; international less than 07 hours per segment) Checked baggage Deluxe: 20 kgs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SkyBoss"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "notes": "另含 1 套高爾夫球具；單件不得超過 32 公斤。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Group 1 Checked baggage Skyboss: 30kg and 01 golf set (if any)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business",
+        "SkyBoss Business"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "notes": "另含 1 套高爾夫球具；單件不得超過 32 公斤。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Group 1 Checked baggage Business: 40kg and 01 golf set (if any)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "AU",
+        "KZ",
+        "@EUROPE"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Checked baggage Eco: At extra cost"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deluxe"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "AU",
+        "KZ",
+        "@EUROPE"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Group 2 Deluxe - Other routes: 40kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SkyBoss"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "AU",
+        "KZ",
+        "@EUROPE"
+      ],
+      "scope": "international",
+      "totalKg": 50,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "notes": "另含 1 套高爾夫球具；單件不得超過 32 公斤。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Group 2 Skyboss - Other routes: 50kg. Includes 01 golf set (if any)."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business",
+        "SkyBoss Business"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "AU",
+        "KZ",
+        "@EUROPE"
+      ],
+      "scope": "international",
+      "totalKg": 60,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "notes": "另含 1 套高爾夫球具；單件不得超過 32 公斤。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Group 2 Business - Other routes: 60kg. Includes 01 golf set (if any)."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "PER"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Checked baggage Eco: At extra cost"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deluxe"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "PER"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "totalKg": 20,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Group 2 Deluxe - PER route: 20kg, maximum 01 piece."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SkyBoss"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "PER"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 40,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "notes": "另含 1 套高爾夫球具；單件不得超過 32 公斤。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Group 2 Skyboss - PER route: 40kg, maximum 02 pieces."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business",
+        "SkyBoss Business"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "PER"
+      ],
+      "scope": "international",
+      "pieces": 3,
+      "totalKg": 40,
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "notes": "另含 1 套高爾夫球具；單件不得超過 32 公斤。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Group 2 Business - PER route: 40kg, maximum 03 pieces."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco",
+        "Deluxe"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        30,
+        20,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "個人物品為手提包等小袋；筆電包可至 40×30×10 公分，西裝袋攤開可至 114×60×11 公分。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Carry-on baggage Group 1 Deluxe / Eco: 07 Kgs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SkyBoss"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        30,
+        20,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "個人物品為手提包等小袋；筆電包可至 40×30×10 公分，西裝袋攤開可至 114×60×11 公分。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Carry-on baggage Group 1 Skyboss: 10 Kgs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "AU",
+        "KZ",
+        "@EUROPE"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        30,
+        20,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "個人物品為手提包等小袋；筆電包可至 40×30×10 公分，西裝袋攤開可至 114×60×11 公分。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Carry-on baggage Group 2 Eco: 07 Kgs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deluxe"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "AU",
+        "KZ",
+        "@EUROPE"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "totalKg": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        30,
+        20,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "個人物品為手提包等小袋；筆電包可至 40×30×10 公分，西裝袋攤開可至 114×60×11 公分。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Carry-on baggage Group 2 Deluxe: 10 Kgs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SkyBoss"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "AU",
+        "KZ",
+        "@EUROPE"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "totalKg": 12,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        30,
+        20,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "個人物品為手提包等小袋；筆電包可至 40×30×10 公分，西裝袋攤開可至 114×60×11 公分。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Carry-on baggage Group 2 Skyboss: 12 Kgs"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business",
+        "SkyBoss Business"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 18,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        30,
+        20,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "個人物品為手提包等小袋；筆電包可至 40×30×10 公分，西裝袋攤開可至 114×60×11 公分。",
+      "source": "https://www.vietjetair.com/en/pages/fare-rules-1607053453722",
+      "quote": "Carry-on baggage Business: 18 Kgs"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購託運行李",
+      "text": "票價不含或不夠時可加購 20 公斤以上的託運額度，訂票時到訂票後 24 小時內最便宜，起飛前 3 小時截止。往返日本、韓國的航段預購上限為 40 公斤。",
+      "fee": "20 公斤：越南國內 VND 200,000；東南亞 480,000；港台中 580,000；日韓南亞 680,000；澳洲、哈薩克 950,000；歐洲 1,520,000",
+      "source": "https://www.vietjetair.com/en/pages/fee-and-charges-1599130343851",
+      "quote": "20kg | 200,000 | 480,000 | 580,000 | 680,000 | 950,000 | 1,520,000"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場現場加購",
+      "text": "沒有預購的旅客到機場要先買託運套餐，再依超出重量每公斤計費。國內線套餐為 15 公斤，國際線為 20 公斤。",
+      "fee": "國內 15 公斤 VND 300,000；國際 20 公斤：東南亞 720,000；港台中 1,160,000；日韓南亞 1,360,000；澳洲、哈薩克 1,700,000；歐洲 3,040,000",
+      "source": "https://www.vietjetair.com/en/pages/fee-and-charges-1599130343851",
+      "quote": "BAGGAGE SERVICES ... 300,000/15kg | 720,000/20kg | 1,160,000/20kg | 1,360,000/20kg"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "託運行李超過已有額度時，在機場按每公斤收費。任何單件都不得超過 32 公斤，超過者必須分裝，否則拒收。",
+      "fee": "每公斤：國內 VND 40,000；東南亞 180,000；港台中 290,000；日韓南亞 340,000；澳洲、哈薩克 480,000；歐洲 960,000",
+      "kg": 32,
+      "source": "https://www.vietjetair.com/en/pages/fee-and-charges-1599130343851",
+      "quote": "Overweight baggage (per kg) | 40,000 | 180,000 | 290,000 | 340,000 | 480,000 | 960,000"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "超過 119×119×81 公分、但不超過 200×119×81 公分者屬超大行李，單件仍不得超過 32 公斤。預購超大套餐含 1 件超大行李，每人每航段最多 2 件。僅限 VJ 航班。",
+      "fee": "機場處理費每件：國內 VND 300,000；國際 VND 600,000",
+      "source": "https://www.vietjetair.com/en/pages/baggage-service-1608369253127",
+      "quote": "Dimensions exceeding standard checked baggage but not exceeding 200cm x 119cm x 81cm"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購 2 公斤優先手提",
+      "text": "Eco 與 Deluxe 旅客可加購 2 公斤手提額度，崑島（VCS）航線不適用。訂票後 24 小時內購買最便宜。",
+      "fee": "國內 VND 230,000；國際 VND 530,000 起",
+      "families": [
+        "Eco",
+        "Deluxe"
+      ],
+      "source": "https://www.vietjetair.com/en/pages/fee-and-charges-1599130343851",
+      "quote": "2 kg Priority Carry-on Baggage (****) | 230,000 | 530,000 ... Applicable only to Eco/Deluxe fare passengers on all route groups, except Con Dao (VCS) routes"
+    },
+    {
+      "category": "route",
+      "from": [
+        "VCS"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "崑島航線加購限制",
+      "text": "往返崑島（VCS）的航班另有 7 公斤的託運加購套餐，也不提供 2 公斤優先手提加購。",
+      "fee": "預購 VND 500,000；機場 VND 750,000",
+      "source": "https://www.vietjetair.com/en/pages/fee-and-charges-1599130343851",
+      "quote": "Checked baggage services especially for Con Dao routes | 750,000/7kg"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與嬰兒車",
+      "text": "未滿 2 歲的嬰兒沒有手提與託運額度，嬰兒車可免費託運。",
+      "source": "https://www.vietjetair.com/en/pages/baggage-service-1608369253127",
+      "quote": "Baby strollers, wheelchairs and mobility aids will be transported free of charge. - Infants (under 2 years old) are not entitled to baggage allowance."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與助行器材",
+      "text": "輪椅與行動輔具免費運送。附電池的輪椅須符合電池種類與包裝規定，出發前請先聯絡越捷確認。",
+      "source": "https://www.vietjetair.com/en/pages/baggage-service-1608369253127",
+      "quote": "Baby strollers, wheelchairs and mobility aids will be transported free of charge."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球具與運動器材",
+      "text": "SkyBoss 與 Business 票價另含 1 套高爾夫球具。球具三邊總和在 203 公分以內視為一般託運行李，其他超大運動器材須付超大行李費。",
+      "source": "https://www.vietjetair.com/en/pages/baggage-service-1608369253127",
+      "quote": "Golf equipment with total dimensions (length + width + height) not exceeding 203cm will be considered as standard checked baggage"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "大型樂器",
+      "text": "大型樂器可當超大行李託運，或加購座位帶上機。加購座位時，樂器不得超過 165×44×66 公分與 75 公斤。",
+      "source": "https://www.vietjetair.com/en/pages/baggage-service-1608369253127",
+      "quote": "Large musical instruments may be transported as oversized baggage or occupy an extra seat (max 165cm x 44cm x 66cm, 75kg)."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用鋰電池只能隨身攜帶，不可託運。100 Wh 以下的行動電源每人最多 2 個，備用電池最多 10 個；超過 100 至 160 Wh 的備用電池最多 2 個。超過 160 Wh 一律禁止。",
+      "source": "https://www.vietjetair.com/en/pages/baggage-service-1608369253127",
+      "quote": "Power bank: Allowed Up to 02 batteries/passenger; Transported in checked baggage: Not allowed"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "全面禁帶電子菸",
+      "text": "電子菸、加熱菸等電池式吸菸裝置不論手提或託運都不收，在機場發現會拒絕辦理報到。",
+      "source": "https://www.vietjetair.com/en/pages/baggage-service-1608369253127",
+      "quote": "Vietjet Air does not accept the carriage, in any form, of battery-powered handheld electronic smoking devices such as e-cigarettes, heated tobacco devices"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "共掛與聯程航班",
+      "text": "行程含合作航空執飛的航段時，行李依 IATA 最重要承運人規則處理，額度以機票上所列為準。進出美國或加拿大的行程則全程適用第一段航班的規則。",
+      "source": "https://www.vietjetair.com/en/pages/guide-to-codeshare-flights-1780305662063",
+      "quote": "the baggage rules of the Most Significant Carrier (MSC) apply in accordance with the regulations of the International Air Transport Association (IATA)"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "VN"
+      ],
+      "to": [
+        "VN"
+      ],
+      "title": "貓狗隨客上機",
+      "text": "越南國內線可帶貓狗進客艙，每人限 1 籠 1 隻，含籠最重 7 公斤，籠子最大 35×30×20 公分。商務艙不適用，須另外付費。",
+      "fee": "每籠 VND 4,000,000（未稅）",
+      "source": "https://www.vietjetair.com/en/pages/travelling-with-pets-1717385207739",
+      "quote": "Maximum weight (including the carrier): 7 kg. ... Service charge: VND 4,000,000 / cage/ pet",
+      "scope": "domestic"
+    }
+  ],
+  "gaps": [
+    "第二組以每段飛行 7 小時以上界定，官網沒有列出完整航線。費用表的長程分區只有澳洲、哈薩克與歐洲，本檔據此認定；若另有其他 7 小時以上航線，會低估額度。",
+    "官網票價說明頁下方的文字仍寫澳洲與哈薩克一律 40／50／60 公斤，與同頁表格的伯斯特例不同，採表格。",
+    "官網越南文的澳洲行李文章寫 SkyBoss 手提 14 公斤，與票價規則的 12 公斤不同，採票價規則。",
+    "官網未說明 Business 的 18 公斤手提可分成幾件，件數依一般規定的 1 件手提加 1 件小物。",
+    "查不到 Deluxe、SkyBoss 在崑島航線是否另有較低的免費額度，本檔套用國內線規則。",
+    "查不到移工、學生或會員的加額規定。",
+    "舊資料只列部分鄰近國際線，已補上國內線、其他國際線、第二組與伯斯航線。"
+  ]
+}

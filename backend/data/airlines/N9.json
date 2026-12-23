@@ -1,0 +1,362 @@
+{
+ "iata": "N9",
+ "name": "Shree Airlines",
+ "nameEn": "Shree Airlines",
+ "country": "NP",
+ "website": "https://www.shreeairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.shreeairlines.com/farepolicy",
+  "https://www.shreeairlines.com/baggage-cargo-fare",
+  "https://www.shreeairlines.com/page/prohibited-and-restricted-items",
+  "https://www.shreeairlines.com/page/passengers-with-illness-or-medical-conditions",
+  "https://www.shreeairlines.com/high-flyer-club"
+ ],
+ "notes": "只飛尼泊爾國內線的定期航班，另有直升機包機，直升機不適用本規則。免費託運依艙位代碼（H、I、B、E、S、T）計重，為 15 至 30 公斤。外籍旅客的美元票價只賣 H 艙，依表為 30 公斤。官網票價表沒有商務艙。官網未提託運件數上限。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD H",
+    "RBD I",
+    "RBD B/E/S",
+    "RBD T"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD H"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "rbd": true,
+   "notes": "美元票價只適用 H 艙。",
+   "source": "https://www.shreeairlines.com/farepolicy",
+   "quote": "Free baggage allowance | 30 + 5 kg | 25 + 5 kg | 20 + 5 kg | 20 + 5 kg | 20 + 5 kg | SKH–KTM: 15 + 5 kg Other Sectors: 20 + 5 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD I"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "rbd": true,
+   "source": "https://www.shreeairlines.com/farepolicy",
+   "quote": "Free baggage allowance | 30 + 5 kg | 25 + 5 kg | 20 + 5 kg | 20 + 5 kg | 20 + 5 kg | SKH–KTM: 15 + 5 kg Other Sectors: 20 + 5 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD B/E/S"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "rbd": true,
+   "source": "https://www.shreeairlines.com/farepolicy",
+   "quote": "Free baggage allowance | 30 + 5 kg | 25 + 5 kg | 20 + 5 kg | 20 + 5 kg | 20 + 5 kg | SKH–KTM: 15 + 5 kg Other Sectors: 20 + 5 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD T"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "rbd": true,
+   "source": "https://www.shreeairlines.com/farepolicy",
+   "quote": "Free baggage allowance | 30 + 5 kg | 25 + 5 kg | 20 + 5 kg | 20 + 5 kg | 20 + 5 kg | SKH–KTM: 15 + 5 kg Other Sectors: 20 + 5 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD H"
+   ],
+   "from": [
+    "SKH"
+   ],
+   "to": [
+    "KTM"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "rbd": true,
+   "notes": "美元票價只適用 H 艙。",
+   "source": "https://www.shreeairlines.com/farepolicy",
+   "quote": "Free baggage allowance | 30 + 5 kg | 25 + 5 kg | 20 + 5 kg | 20 + 5 kg | 20 + 5 kg | SKH–KTM: 15 + 5 kg Other Sectors: 20 + 5 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD I"
+   ],
+   "from": [
+    "SKH"
+   ],
+   "to": [
+    "KTM"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "rbd": true,
+   "source": "https://www.shreeairlines.com/farepolicy",
+   "quote": "Free baggage allowance | 30 + 5 kg | 25 + 5 kg | 20 + 5 kg | 20 + 5 kg | 20 + 5 kg | SKH–KTM: 15 + 5 kg Other Sectors: 20 + 5 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD B/E/S"
+   ],
+   "from": [
+    "SKH"
+   ],
+   "to": [
+    "KTM"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "rbd": true,
+   "source": "https://www.shreeairlines.com/farepolicy",
+   "quote": "Free baggage allowance | 30 + 5 kg | 25 + 5 kg | 20 + 5 kg | 20 + 5 kg | 20 + 5 kg | SKH–KTM: 15 + 5 kg Other Sectors: 20 + 5 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD T"
+   ],
+   "from": [
+    "SKH"
+   ],
+   "to": [
+    "KTM"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "rbd": true,
+   "source": "https://www.shreeairlines.com/farepolicy",
+   "quote": "Free baggage allowance | 30 + 5 kg | 25 + 5 kg | 20 + 5 kg | 20 + 5 kg | 20 + 5 kg | SKH–KTM: 15 + 5 kg Other Sectors: 20 + 5 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "totalIncludesPersonal": true,
+   "notes": "5 公斤包含手提包、筆電包等個人物品。",
+   "source": "https://www.shreeairlines.com/baggage-cargo-fare",
+   "quote": "The total permitted cabin baggage allowance, including personal items, must not exceed the following limits: Maximum Weight 5 KG Per Passenger"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "超重費",
+   "text": "超過免費額度的託運行李按公斤收費，加德滿都往返波卡拉與拜拉哈瓦 175、比拉特納加 200、巴德拉普 225、尼泊爾根傑 250、丹加迪與蘇爾凱特 350 盧比，來回方向相同。",
+   "fee": "每公斤 NPR 175–350，依航段",
+   "source": "https://www.shreeairlines.com/baggage-cargo-fare",
+   "quote": "\"effective_date\":\"02 Apr 2026\",\"sector_origin_code\":\"KTM\",\"sector_destination_code\":\"BDP\" … \"eb_rate\":\"225.00\""
+  },
+  {
+   "category": "other",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "外籍旅客的票價與額度",
+   "text": "尼泊爾與印度籍以外的旅客須買美元票價，只適用 H 艙，託運額度為 30 公斤，另加 5 公斤手提。",
+   "source": "https://www.shreeairlines.com/farepolicy",
+   "quote": "USD fare applies of nationalities other than Nepalese and Indian. This fare only on H class."
+  },
+  {
+   "category": "route",
+   "from": [
+    "SKH"
+   ],
+   "to": [
+    "KTM"
+   ],
+   "scope": "domestic",
+   "title": "蘇爾凱特－加德滿都航線",
+   "text": "蘇爾凱特與加德滿都之間，T 艙的託運額度降為 15 公斤，其他航線的 T 艙為 20 公斤。",
+   "kg": 15,
+   "source": "https://www.shreeairlines.com/farepolicy",
+   "quote": "SKH–KTM: 15 + 5 kg Other Sectors: 20 + 5 kg"
+  },
+  {
+   "category": "child",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "兒童手提行李",
+   "text": "兒童的手提行李額度與成人相同，為 1 件 5 公斤。",
+   "source": "https://www.shreeairlines.com/baggage-cargo-fare",
+   "quote": "Children are entitled to the same cabin baggage allowance as adult passengers."
+  },
+  {
+   "category": "member",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "High Flyer 會員加額",
+   "text": "High Flyer Gold 會員可多帶 5 公斤託運行李。",
+   "source": "https://www.shreeairlines.com/high-flyer-club",
+   "quote": "High Flyer Gold members will receive priority check-in privilege and 5 kg excess baggage allowance."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "樂器",
+   "text": "樂器須裝在專用箱盒內，並需要特別處理，請先向航空公司洽詢。",
+   "source": "https://www.shreeairlines.com/baggage-cargo-fare",
+   "quote": "Musical instruments: Case required, special handling"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "運動器材",
+   "text": "運動器材列為限制手提的物品，可能無法帶進客艙。官網沒有運動器材的額外免費額度。",
+   "source": "https://www.shreeairlines.com/page/prohibited-and-restricted-items",
+   "quote": "Restricted Cabin Articles: Knives, scissors and blades; Sporting equipment"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "活體動物",
+   "text": "載運活體動物須事先取得航空公司同意。",
+   "source": "https://www.shreeairlines.com/baggage-cargo-fare",
+   "quote": "Live animals: Prior approval required"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "輪椅與氧氣設備",
+   "text": "需要輪椅請在訂位時告知。自備攜帶型氧氣濃縮機須事先獲准，並出示診斷證明。",
+   "source": "https://www.shreeairlines.com/page/passengers-with-illness-or-medical-conditions",
+   "quote": "Passengers wishing to use their own Portable Oxygen Concentrator (POC) must obtain prior approval"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "電子菸",
+   "text": "電子菸只能放手提行李，機上不可充電，並須防止意外啟動。",
+   "source": "https://www.shreeairlines.com/page/prohibited-and-restricted-items",
+   "quote": "Permitted in cabin baggage only, subject to applicable regulations. They must not be recharged on board"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "液體限制",
+   "text": "手提液體、噴霧與凝膠每瓶不得超過 100 毫升，全部須裝入 1 個 1 公升以下的可重複密封透明袋。",
+   "source": "https://www.shreeairlines.com/page/prohibited-and-restricted-items",
+   "quote": "All containers must fit inside one transparent, resealable plastic bag with a maximum capacity of 1 litre."
+  }
+ ],
+ "gaps": [
+  "官網只以艙位代碼區分額度，沒有對應的票種名稱。",
+  "官網寫「SKH–KTM: 15 + 5 kg」，未說明是否只限蘇爾凱特出發，此處雙向採用較低額度。",
+  "第三方資料（維基百科）指 Q400 設有商務艙，官網票價表沒有商務艙額度。",
+  "查不到行動電源與鋰電池規定。",
+  "查不到嬰兒託運額度與嬰兒車規定。",
+  "查不到託運行李的單件重量與尺寸上限。",
+  "超重費率來自官網費率查詢功能，尼泊爾根傑飛加德滿都的生效日為 2026 年 12 月 10 日，其餘查到的航段為 2026 年 4 月 2 日。",
+  "官網另標示手提尺寸為 20×14×9 吋，與 55×40×20 公分不符，採公分。"
+ ]
+}

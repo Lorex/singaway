@@ -1,0 +1,390 @@
+{
+ "iata": "VK",
+ "name": "ValueJet 航空",
+ "nameEn": "ValueJet",
+ "country": "NG",
+ "website": "https://www.flyvaluejet.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flyvaluejet.com/",
+  "https://www.flyvaluejet.com/help/faqs",
+  "https://www.flyvaluejet.com/ticket",
+  "https://www.flyvaluejet.com/help/power-banks",
+  "https://www.flyvaluejet.com/help/special-assistance",
+  "https://www.flyvaluejet.com/terms-and-conditions",
+  "https://www.flyvaluejet.com/valueflyer",
+  "https://www.flyvaluejet.com/flight-result"
+ ],
+ "notes": "經濟艙有 ValueLite、ValueSaver、ValueXtra、ValuePlus，都含 1 件 23 公斤。豪經 ValuePremium 與商務 ValueBusiness 依訂位流程的行李須知：國內線 2 件合計 30 公斤（不是每件 30 公斤），國際線 1 件 30 公斤。電子機票頁與部分訂位提示仍寫 ValueLite、ValueSaver 不含託運，出發前請核對機票標示。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "ValueLite",
+    "ValueSaver",
+    "ValueXtra",
+    "ValuePlus"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "ValuePremium"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "ValueBusiness"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "ValueLite",
+    "Value Lite",
+    "ValueSaver",
+    "Value Saver"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.flyvaluejet.com/help/faqs",
+   "quote": "ValueLite and ValueSaver services include 7kg hand luggage with 23kg checked baggage."
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "ValueXtra",
+    "Value Extra",
+    "ValuePlus",
+    "Value Plus"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.flyvaluejet.com/help/faqs",
+   "quote": "ValueXtra and ValuePlus include 23kg checked baggage and allow you to add extra checked baggage to your booking (maximum 20kg)."
+  },
+  {
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "cabin": "premium_economy",
+   "families": [
+    "ValuePremium",
+    "Value Premium"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "source": "https://www.flyvaluejet.com/flight-result",
+   "quote": "Premium & Business Class Local Flights: 2 checked-in bags (combined max 30kg)"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabin": "premium_economy",
+   "families": [
+    "ValuePremium",
+    "Value Premium"
+   ],
+   "pieces": 1,
+   "source": "https://www.flyvaluejet.com/flight-result",
+   "quote": "Premium & Business Class International Flights: 1 checked-in bag (max 30kg)",
+   "kgEach": 30
+  },
+  {
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "cabin": "business",
+   "families": [
+    "ValueBusiness",
+    "Value Business"
+   ],
+   "pieces": 2,
+   "totalKg": 30,
+   "source": "https://www.flyvaluejet.com/flight-result",
+   "quote": "Premium & Business Class Local Flights: 2 checked-in bags (combined max 30kg)"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabin": "business",
+   "families": [
+    "ValueBusiness",
+    "Value Business"
+   ],
+   "pieces": 1,
+   "source": "https://www.flyvaluejet.com/flight-result",
+   "quote": "Premium & Business Class International Flights: 1 checked-in bag (max 30kg)",
+   "kgEach": 30
+  }
+ ],
+ "carry": [
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    24
+   ],
+   "personalPieces": 1,
+   "source": "https://www.flyvaluejet.com/help/faqs",
+   "quote": "Carry-on baggage: (55cm x 40cm x 24cm). Weight must not exceed 7kg.",
+   "notes": "另可帶 1 台筆電，女性旅客可再帶 1 個合理大小的手提包（依電子機票頁）"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    24
+   ],
+   "personalPieces": 1,
+   "source": "https://www.flyvaluejet.com/help/faqs",
+   "quote": "Carry-on baggage: (55cm x 40cm x 24cm). Weight must not exceed 7kg.",
+   "notes": "另可帶 1 台筆電，女性旅客可再帶 1 個合理大小的手提包（依電子機票頁）"
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    24
+   ],
+   "personalPieces": 1,
+   "source": "https://www.flyvaluejet.com/help/faqs",
+   "quote": "Carry-on baggage: (55cm x 40cm x 24cm). Weight must not exceed 7kg.",
+   "notes": "另可帶 1 台筆電，女性旅客可再帶 1 個合理大小的手提包（依電子機票頁）"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒沒有託運額度",
+   "text": "嬰兒沒有免費託運額度，只能帶手提行李。",
+   "source": "https://www.flyvaluejet.com/terms-and-conditions",
+   "quote": "There is no checked in baggage allowance for infants, only hand baggage will be accepted."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購託運行李",
+   "text": "ValueXtra 與 ValuePlus 訂位時可加購託運行李，最多 20 公斤，須另外付費。",
+   "source": "https://www.flyvaluejet.com/help/faqs",
+   "quote": "allow you to add extra checked baggage to your booking (maximum 20kg)",
+   "families": [
+    "ValueXtra",
+    "Value Extra",
+    "ValuePlus",
+    "Value Plus"
+   ],
+   "cabins": [
+    "economy"
+   ],
+   "kg": 20
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超額行李與件數上限",
+   "text": "超過免費額度要另外付費，並視班機空間承運；每人最多託運 10 件。",
+   "source": "https://www.flyvaluejet.com/terms-and-conditions",
+   "quote": "The total number of bags allowed for any passenger is up to 10 pieces per passenger."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源與備用鋰電池只能手提，不可託運。100Wh 以下可直接攜帶；100 至 160Wh 須事先取得同意，每人最多 2 個；超過 160Wh 禁止攜帶。須個別防止短路，未經組員同意不得在機上使用或充電。",
+   "source": "https://www.flyvaluejet.com/help/power-banks",
+   "quote": "Power banks and spare lithium batteries must be carried in cabin baggage."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "易損樂器帶上機",
+   "text": "不適合放貨艙的精緻樂器若超出手提限制，須事先告知並取得同意才能帶進客艙，可能要另外付費。",
+   "source": "https://www.flyvaluejet.com/terms-and-conditions",
+   "quote": "Objects not suitable for carriage in the cargo compartment (such as delicate musical instruments)"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與行動輔具",
+   "text": "醫療用品與最多 2 件行動輔具可帶進客艙，不計入手提額度，但須先確認尺寸與空間，放不下時改為託運。請在訂位時或起飛前 48 小時告知；電動輪椅須提供電池種類、尺寸與重量。",
+   "source": "https://www.flyvaluejet.com/help/special-assistance",
+   "quote": "up to two mobility aids with you into the cabin"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "呼吸器",
+   "text": "PAP 或 CPAP 呼吸器可帶上機，不計入行李額度。可帶 2 顆充飽的備用電池，須妥善包裝、防止短路並放在客艙。",
+   "source": "https://www.flyvaluejet.com/help/special-assistance",
+   "quote": "It will not count towards your total baggage limit."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "動物不可進客艙",
+   "text": "動物一律不可帶進客艙，目前也不接受導盲犬與服務犬。要以託運方式運送動物，請先詢問客服。",
+   "source": "https://www.flyvaluejet.com/help/faqs",
+   "quote": "Animals are not permitted in the cabin under any circumstance."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "槍枝與彈藥",
+   "text": "槍枝須持有執照，並在起飛前取得航空公司核准，退膛後裝入行李箱或槍盒。每人彈藥毛重最多 5 公斤，須分開裝在自己的行李中。",
+   "source": "https://www.flyvaluejet.com/help/faqs",
+   "quote": "The maximum gross weight of the ammunition carried by any single customer is 5kg (11lb)."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "ValueFlyer 會員加額",
+   "text": "ValueFlyer 銀卡會員多 5 公斤、金卡多 10 公斤、白金卡多 15 公斤行李額度，一般紫卡會員沒有加額。",
+   "source": "https://www.flyvaluejet.com/valueflyer",
+   "quote": "Extra baggage | — | 5kg | 10kg | 15kg"
+  }
+ ],
+ "gaps": [
+  "ValueLite、ValueSaver 是否含託運，官網說法矛盾：電子機票頁寫不含，訂位流程也留有不含託運的提示；首頁（僅列 ValueLite）、常見問題與訂位流程的行李須知都寫含 23 公斤，採後者。",
+  "豪經與商務的國際線件數：首頁與常見問題不分航線寫 2 件合計 30 公斤，訂位流程的行李須知分列國際線 1 件 30 公斤，採較具體的後者。",
+  "手提厚度有 24 公分（常見問題）與 20 公分（電子機票頁）兩種寫法，採常見問題。",
+  "Uyo 航線轉到合作夥伴網站訂位，該航線是否適用同一額度，官網沒有說明。",
+  "官網查不到超額費率、託運尺寸上限、超過 23 公斤的單件處理方式，以及運動器材與嬰兒車規定。"
+ ]
+}

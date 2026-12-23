@@ -1,0 +1,367 @@
+{
+ "iata": "HP",
+ "name": "PopulAir",
+ "nameEn": "PopulAir (Amapola Flyg)",
+ "country": "SE",
+ "website": "https://www.populair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.populair.com/reseinformation/handbagage/",
+  "https://www.populair.com/reseinformation/incheckat-bagage-bagage/",
+  "https://www.populair.com/reseinformation/specialbagage/",
+  "https://www.populair.com/reseinformation/vara-biljetter/",
+  "https://www.populair.com/reseinformation/oemtaaliga-och-vaerdefulla-foeremaal-bagage/",
+  "https://www.populair.com/reseinformation/resa-med-barn/",
+  "https://www.populair.com/reseinformation/ensamaakande-barn-resa-med-barn/",
+  "https://www.populair.com/reseinformation/resa-med-djur/",
+  "https://www.populair.com/reseinformation/vilka-kan-fa-sarskild-assistans/",
+  "https://www.populair.com/en/travel-information/our-tickets/",
+  "https://www.populair.com/en/travel-information/checked-baggage-luggage/",
+  "https://www.populair.com/en/travel-information/hand-baggage/",
+  "https://www.populair.com/destinationer/",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=HP",
+  "https://en.wikipedia.org/wiki/Amapola_Flyg",
+  "https://www.populair.com/en/travel-information/special-baggage/",
+  "https://www.populair.com/en/travel-information/fragile-and-valuable-items-luggage/"
+ ],
+ "notes": "Amapola Flyg 於 2023 年 10 月改名 PopulAir，IATA 代碼仍是 HP。以福克 50 型機飛瑞典國內線，以及瑪麗港往斯德哥爾摩、圖爾庫的航線，只有經濟艙，全部航線同一套規則。FULL 與 MID 票含 1 件 20 公斤託運，其他票種不含。同行兒童、嬰兒與獨自搭機兒童的票都不含託運。Senior 與 Student & Youth 票限符合資格的旅客。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "FULL",
+    "MID",
+    "LOW",
+    "Campaign",
+    "Senior",
+    "Student & Youth"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "FULL"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.populair.com/en/travel-information/our-tickets/",
+   "quote": "FULL (CDIREKT) … one (1) checked bag with a maximum weight of 20 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "MID"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.populair.com/en/travel-information/our-tickets/",
+   "quote": "MID … as well as one (1) checked bag with a maximum weight of 20 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "LOW"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.populair.com/en/travel-information/our-tickets/",
+   "quote": "LOW … Checked baggage with a maximum weight of 20 kg can be added for 350 SEK per bag and one-way journey."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Campaign",
+    "Kampanj",
+    "Kampanjbiljett"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.populair.com/en/travel-information/our-tickets/",
+   "quote": "Campaign tickets include one (1) carry-on baggage … Checked baggage can be purchased for 350 SEK per bag, one-way."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Senior",
+    "Pensionär",
+    "Pensionärsbiljett"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.populair.com/reseinformation/incheckat-bagage-bagage/",
+   "quote": "Reser du på vår Kampanjbiljett, LOW, Student & Ungdomsbiljett, Pensionärsbiljett … ingår inget incheckat bagage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Student & Youth",
+    "Student & Ungdom",
+    "Student",
+    "Youth"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.populair.com/reseinformation/incheckat-bagage-bagage/",
+   "quote": "Reser du på vår Kampanjbiljett, LOW, Student & Ungdomsbiljett, Pensionärsbiljett … ingår inget incheckat bagage"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.populair.com/en/travel-information/hand-baggage/",
+   "quote": "The maximum dimension are 45x20x35 cm, and maximum weigh is 8 kg. In addition, you may bring one small personal item"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購與超件託運",
+   "text": "票種不含託運，或需要多帶一件時，可在官網或透過客服加購託運行李，每件上限 20 公斤。取消機票不退行李費；自行改票時，已加購的行李不能轉到新航班。",
+   "kg": 20,
+   "fee": "每件單程 350 SEK",
+   "source": "https://www.populair.com/reseinformation/incheckat-bagage-bagage/",
+   "quote": "mot en kostnad på 350 SEK per bagage, enkel resa"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運單件重量上限",
+   "text": "每件託運行李上限 20 公斤。官網沒有公布超重費，行李較多時請改為加購另一件。",
+   "kg": 20,
+   "source": "https://www.populair.com/reseinformation/incheckat-bagage-bagage/",
+   "quote": "Maxvikten per incheckat bagage är 20 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運單件尺寸上限",
+   "text": "每件託運行李長寬高合計不得超過 158 公分。桌上型電腦、電視、畫作等大型物品不能託運，須改走空運貨物。",
+   "source": "https://www.populair.com/reseinformation/incheckat-bagage-bagage/",
+   "quote": "Maxstorleken på ett incheckat kolli är 158 cm (längd + bredd + höjd)."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提超規改託運並收費",
+   "text": "手提行李太大或太重時，必須放進貨艙並另外付費。PopulAir 不賣額外的手提行李。帶寵物進客艙時，寵物籠就算手提行李。",
+   "source": "https://www.populair.com/en/travel-information/hand-baggage/",
+   "quote": "it will need to be placed in the aircraft hold, and an additional fee will apply"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "0 至 2 歲嬰兒票不含託運行李，但可免費託運嬰兒車或兒童安全座椅，兩者擇一。嬰兒車要先拆下輪子，並裝進嬰兒車收納袋。每位大人只能帶一名嬰兒。",
+   "fee": "免費",
+   "source": "https://www.populair.com/en/travel-information/special-baggage/",
+   "quote": "When travelling with and infant you may bring one stroller or child seat without extra charge."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童票不含託運",
+   "text": "與大人同行的兒童，以及 5 至 11 歲獨自搭機的兒童，票價都不含託運行李，可以加購，每件上限 20 公斤。獨自搭機服務須在出發前 48 小時預訂。",
+   "fee": "每件單程 350 SEK",
+   "source": "https://www.populair.com/reseinformation/incheckat-bagage-bagage/",
+   "quote": "Medföljande barn har inget bagage i sin biljett, men kan lägga till detta för en kostnad av 350 SEK per väska och enkel resa."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪、高爾夫與釣具",
+   "text": "滑雪或雪板袋、高爾夫球袋每袋上限 20 公斤，滑雪費用含一個雪靴袋。釣具長度上限 203 公分。這些器材一律另外收費，不能抵用票價內的託運額度，須向客服預訂，取消機票不退費。",
+   "kg": 20,
+   "fee": "單程：滑雪或雪板袋 400 SEK、釣具 400 SEK、高爾夫球袋 500 SEK",
+   "source": "https://www.populair.com/reseinformation/specialbagage/",
+   "quote": "kostar det 400 SEK enkel resa, per väska och en väska får väga max 20 kg"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "自行車須裝入保護袋或硬殼箱，上限 135×85×25 公分、20 公斤，並拆下車輪與踏板、轉正把手。電動自行車和電動滑板車屬危險品，不能載運。",
+   "kg": 20,
+   "fee": "每輛單程 500 SEK",
+   "source": "https://www.populair.com/en/travel-information/special-baggage/",
+   "quote": "Length: 135 cm Height: 85 cm Depth/Width: 25 cm The weight must not exceed 20 kg."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器可算入票價內的行李額度，也可付費當作額外行李。帶上機時須符合手提尺寸，並占用手提額度。也可為樂器加買座位，上限 150×35×50 公分。",
+   "source": "https://www.populair.com/en/travel-information/fragile-and-valuable-items-luggage/",
+   "quote": "The maximum dimensions for musical instruments on an extra seat are 150 cm X 35 cm X 50."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源每人最多 2 個，每個上限 100 Wh，須標示容量並隨身攜帶，不能託運，機上不可使用，也不可放在頭頂行李櫃。備用電池最多 20 顆，同樣只能隨身。手提行李頁另寫裝在設備內的電池也不能託運，含電池的物品建議一律隨身。",
+   "source": "https://www.populair.com/reseinformation/handbagage/",
+   "quote": "Du får ta med upp till 20 lösa batterier och två powerbanks i ditt handbagage."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與助行器",
+   "text": "輪椅或助行器免費託運。輪椅須可折疊，尺寸上限為 123×55×100 公分（長×寬×高），訂位時要告知類型與尺寸。協助服務請在出發前 48 小時聯絡客服。",
+   "fee": "免費",
+   "source": "https://www.populair.com/reseinformation/vilka-kan-fa-sarskild-assistans/",
+   "quote": "Längd: 123 cm, Bredd: 55 cm, Höjd: 100 cm. Rullstolen måste gå att kunna fälla ihop."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貓狗",
+   "text": "只收貓狗，須在 24 小時前向客服申請。進客艙時，寵物連同籠子上限 8 公斤，籠子上限 43×26×29 公分，並占用手提行李額度。較大的寵物可放貨艙，籠子上限 81×56×56 公分。短鼻犬種不能放貨艙。",
+   "fee": "單程：客艙 400 SEK，貨艙每籠 600 SEK",
+   "source": "https://www.populair.com/reseinformation/resa-med-djur/",
+   "quote": "Buren måste vara säker mot läckage och får ej överstiga måtten L43xB26xH29 cm"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝彈藥與其他禁運品",
+   "text": "槍枝與彈藥只能託運，須有有效執照、事先申請並填表，彈藥每人上限 5 公斤，且不能與槍枝放同一件行李。電子菸不能託運。鹽醃鯡魚罐頭和鋰電池驅動的平衡車、自行車，託運與手提都不行。",
+   "fee": "槍枝每件單程 450 SEK",
+   "source": "https://www.populair.com/reseinformation/specialbagage/",
+   "quote": "Ammunitionen skall förvaras i sin originalförpackning och får inte väga mer än 5 kg per passagerare."
+  }
+ ],
+ "gaps": [
+  "官網沒有公布超重費、超大件費，也沒有列出手提超規改託運的金額。",
+  "電池規定互相矛盾：手提行李頁寫所有電池（含裝在設備內的）都不能託運，託運行李頁則寫依 IATA 規定接受。special 採較嚴的說法並註明出處。",
+  "嬰兒用品免費件數不一致：瑞典文特殊行李頁寫嬰兒車和安全座椅各一件，英文特殊行李頁、英文與瑞典文帶小孩頁都寫兩者擇一。這裡採多數且較嚴的「擇一」。",
+  "瑪麗港航線的加購費官網只列瑞典克朗，沒有歐元價。",
+  "官網另有 10 張起購的通勤套票（Buntbiljetter / Pendlarbiljetter），以報價販售，沒有寫行李額度，未列入票種。",
+  "釣具沒有公布重量上限。"
+ ]
+}

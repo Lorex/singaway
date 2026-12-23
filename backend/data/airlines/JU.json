@@ -1,0 +1,657 @@
+{
+  "iata": "JU",
+  "name": "塞爾維亞航空",
+  "nameEn": "Air Serbia",
+  "country": "RS",
+  "website": "https://www.airserbia.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airserbia.com/en/explore/services/baggage",
+    "https://www.airserbia.com/en/explore/flights/fare-choices",
+    "https://www.airserbia.com/Documents/Baggage%20prices%20from%2017APR26-memo.pdf",
+    "https://www.airserbia.com/en/explore/services/baggage/excess-baggage",
+    "https://www.airserbia.com/en/explore/services/baggage/sports-equipment",
+    "https://www.airserbia.com/en/explore/services/baggage/musical-instruments",
+    "https://www.airserbia.com/Documents/guide_for_the_transport_of_dangerous_matters.pdf",
+    "https://www.airserbia.com/en/loyalty/tiers-and-benefits",
+    "https://www.airserbia.com/en/info-and-help/travel-guidelines/traveling-with-your-pets",
+    "https://www.airserbia.com/en/info-and-help/travel-guidelines/special-care/disability-assistance/travel-to-and-from-the-us",
+    "https://flightselects.com/airlines/air-serbia/",
+    "https://airlinebaggagepolicy.com/air-serbia-baggage-policy/",
+    "https://www.cestee.com/airline/air-serbia/luggage"
+  ],
+  "notes": "歐洲與中東航線賣 Light、Standard、Comfort 與 Business All Inclusive，美國、加拿大、中國長程線賣 Deal、Saver、Value、Freedom。官網頁面有驗證機制，無法直接開啟，額度依搜尋引擎擷取的官網內容整理。官網兩張長程線額度表沒有標出適用航線，美加往返塞爾維亞 2 件、中國 1 件、美加轉機 1 件依第三方資料對應（flightselects.com 2026 年 11 月、airlinebaggagepolicy.com 2026 年 9 月、cestee.com）。實際件數以電子機票為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Standard",
+        "Comfort"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deal",
+        "Saver",
+        "Value",
+        "Freedom"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.airserbia.com/en/explore/services/baggage",
+      "quote": "Economy Light: 1 bag up to 4kg, 1 bag up to 8kg, for a fee"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Economy Standard"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/explore/services/baggage",
+      "quote": "Economy Standard: 1 bag up to 4kg, 1 bag up to 8kg, 1 bag up to 23kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort",
+        "Economy Comfort"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/explore/services/baggage",
+      "quote": "Economy Comfort: 1 bag up to 4kg, 1 bag up to 8kg, 1 bag up to 23kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deal",
+        "Economy Deal"
+      ],
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "RS"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/explore/flights/fare-choices",
+      "quote": "2 bags up to 23kg each",
+      "notes": "件數來自官網長程線額度表，適用美加與塞爾維亞之間的航線，依第三方資料判定。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deal",
+        "Economy Deal"
+      ],
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://airlinebaggagepolicy.com/air-serbia-baggage-policy/",
+      "quote": "USA/Canada – Other destinations via Belgrade (connecting flights): 1 bag up to 23 kg",
+      "notes": "第三方資料。經貝爾格勒轉機往返美加的額度，各來源有 1 件與 2 件兩種說法，採較低的 1 件。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver"
+      ],
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "RS"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/explore/flights/fare-choices",
+      "quote": "2 bags up to 23kg each",
+      "notes": "件數來自官網長程線額度表，適用美加與塞爾維亞之間的航線，依第三方資料判定。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver"
+      ],
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://airlinebaggagepolicy.com/air-serbia-baggage-policy/",
+      "quote": "USA/Canada – Other destinations via Belgrade (connecting flights): 1 bag up to 23 kg",
+      "notes": "第三方資料。經貝爾格勒轉機往返美加的額度，各來源有 1 件與 2 件兩種說法，採較低的 1 件。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "RS"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/explore/flights/fare-choices",
+      "quote": "2 bags up to 23kg each",
+      "notes": "件數來自官網長程線額度表，適用美加與塞爾維亞之間的航線，依第三方資料判定。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://airlinebaggagepolicy.com/air-serbia-baggage-policy/",
+      "quote": "USA/Canada – Other destinations via Belgrade (connecting flights): 1 bag up to 23 kg",
+      "notes": "第三方資料。經貝爾格勒轉機往返美加的額度，各來源有 1 件與 2 件兩種說法，採較低的 1 件。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Freedom",
+        "Economy Freedom"
+      ],
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "RS"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/explore/flights/fare-choices",
+      "quote": "2 bags up to 23kg each",
+      "notes": "件數來自官網長程線額度表，適用美加與塞爾維亞之間的航線，依第三方資料判定。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Freedom",
+        "Economy Freedom"
+      ],
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://airlinebaggagepolicy.com/air-serbia-baggage-policy/",
+      "quote": "USA/Canada – Other destinations via Belgrade (connecting flights): 1 bag up to 23 kg",
+      "notes": "第三方資料。經貝爾格勒轉機往返美加的額度，各來源有 1 件與 2 件兩種說法，採較低的 1 件。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deal",
+        "Economy Deal"
+      ],
+      "from": [
+        "CN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/explore/flights/fare-choices",
+      "quote": "1 bag up to 23kg",
+      "notes": "件數來自官網長程線額度表，適用中國航線依第三方資料判定。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Saver",
+        "Economy Saver"
+      ],
+      "from": [
+        "CN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/explore/flights/fare-choices",
+      "quote": "1 bag up to 23kg",
+      "notes": "件數來自官網長程線額度表，適用中國航線依第三方資料判定。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "CN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/explore/flights/fare-choices",
+      "quote": "1 bag up to 23kg",
+      "notes": "件數來自官網長程線額度表，適用中國航線依第三方資料判定。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Freedom",
+        "Economy Freedom"
+      ],
+      "from": [
+        "CN"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/explore/flights/fare-choices",
+      "quote": "1 bag up to 23kg",
+      "notes": "件數來自官網長程線額度表，適用中國航線依第三方資料判定。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://www.airserbia.com/en/explore/services/baggage",
+      "quote": "XL bag up to 32 kg is included free of charge in all our Business Class fares; 2 bags up to 32kg each"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalKg": 4,
+      "source": "https://www.airserbia.com/en/explore/services/baggage",
+      "quote": "up to 8 kg, 40 x 23 x 55 cm; 1 bag up to 4kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalKg": 4,
+      "source": "https://www.airserbia.com/en/explore/services/baggage",
+      "quote": "Business All Inclusive: 1 bag up to 4kg, 2 bags up to 8kg each, 2 bags up to 32kg each"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalKg": 4,
+      "source": "https://www.airserbia.com/en/explore/services/baggage",
+      "quote": "Business Class: 1 bag up to 4kg, 1 bag up to 8kg, 2 bags up to 32kg each",
+      "notes": "官網另一張表寫 2 件 8 公斤；第三方資料指 2 件只適用歐洲與中國航線，因此美加航線採較低的 1 件。"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運與嬰兒車",
+      "text": "未滿 2 歲嬰兒在各航線可託運 1 件行李，但 Light 票種不適用。嬰兒沒有手提行李額度，可另外攜帶折疊式嬰兒車、嬰兒提籃，以及旅途中所需的嬰兒食品。",
+      "pieces": 1,
+      "source": "https://www.airserbia.com/en/explore/services/baggage",
+      "quote": "Infants under 2 years are entitled to 1 checked baggage on all routes and brands, except Light brand."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "標準行李每件上限 23 公斤，23 至 32 公斤要付超重費，商務艙票價已含 32 公斤行李。單件超過 32 公斤只能走貨運。",
+      "kg": 32,
+      "fee": "機場付費每件：歐洲航線 50 歐元，美加航線 70 歐元，中國航線 85 歐元；同時超重又超大加倍",
+      "source": "https://www.airserbia.com/Documents/Baggage%20prices%20from%2017APR26-memo.pdf",
+      "quote": "Overweight/Oversize of baggage allowance"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "標準行李三邊合計上限 158 公分，超過要付超大費。三邊合計超過 203 公分只能走貨運，運動器材可另行申請例外。",
+      "maxLinearCm": 203,
+      "fee": "機場付費每件：美加航線 70 歐元，中國航線 85 歐元",
+      "source": "https://www.airserbia.com/en/explore/services/baggage",
+      "quote": "Baggage that exceeds the weight of 32kg and/or sum of dimensions over 203cm can only be transported as cargo."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "歐洲航線加購行李",
+      "text": "免費額度不足時可加購 23 公斤、158 公分的標準行李。費用依票種與購買時間而定，愈早在線上購買愈便宜。起飛當天在機場購買最貴。",
+      "fee": "歐洲航線機場價每件 70 歐元，Light 以外票種預購 60 歐元（2026 年 4 月 17 日起開票）",
+      "source": "https://www.airserbia.com/Documents/Baggage%20prices%20from%2017APR26-memo.pdf",
+      "quote": "ADDITIONAL BAGGAGE PRICES FOR TICKETS ISSUED FROM April 17th 2026"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "長程線加購行李",
+      "text": "貝爾格勒往返美國、加拿大或中國，可加購 23 公斤、158 公分的標準行李。預購須在起飛前 4 小時以上完成；從歐洲其他城市出發，費用再高 10 歐元。",
+      "fee": "美加：預購 80 歐元，機場第 1 件 100 歐元、第 2 至 5 件各 180 歐元；中國：預購 90 歐元，機場 120／210 歐元",
+      "source": "https://www.airserbia.com/Documents/Baggage%20prices%20from%2017APR26-memo.pdf",
+      "quote": "Standard bag 23kg/158cm: BELGRADE – USA, CANADA, CHINA"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "美加航線直飛與轉機件數不同",
+      "text": "美國、加拿大與塞爾維亞之間，經濟艙可免費託運 2 件 23 公斤。經貝爾格勒轉往其他國家時，多數來源寫只有 1 件，也有來源寫 2 件，請以電子機票上標示的件數為準。",
+      "source": "https://airlinebaggagepolicy.com/air-serbia-baggage-policy/",
+      "quote": "USA/Canada – Other destinations via Belgrade (connecting flights): 1 bag up to 23 kg"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "小型器材長 140 公分、15 公斤以內，且三邊合計不超過 203 公分，可計入免費託運額度。中型上限 180 公分、32 公斤，大型上限 277 公分、45 公斤。超出額度時，去回程各收一次運動器材費。",
+      "source": "https://www.airserbia.com/en/explore/services/baggage/sports-equipment",
+      "quote": "Small Max length: 140cm Max weight: 15kg, Medium Max length: 180cm Max weight: 32kg, Large Max length: 277cm Max weight: 45kg"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "自行車須事先取得同意，每班最多接受 3 輛。託運前要拆下車輪、踏板與突出部分，並將輪胎放氣。電動自行車與機車不接受託運。",
+      "source": "https://www.airserbia.com/en/explore/services/baggage/sports-equipment",
+      "quote": "maximum 3 bicycles can be accepted per aircraft on Air Serbia flights"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器連盒不超過 8 公斤、55×40×23 公分可當手提行李。較大的樂器可加購座位，須事先取得同意。託運要裝在堅固的保護盒內，三邊合計超過 203 公分須事先申請。",
+      "source": "https://www.airserbia.com/en/explore/services/baggage/musical-instruments",
+      "quote": "Musical instruments: hand luggage up to 8 kg, 40 x 23 x 55 cm, including the case"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用鋰電池與行動電源",
+      "text": "備用鋰電池只能隨身攜帶，端子要做好防短路保護。超過 100 Wh 至 160 Wh 須事先取得航空公司同意，最多 2 顆。手提行李若在登機時改放貨艙，要先把備用電池取出。",
+      "source": "https://www.airserbia.com/Documents/guide_for_the_transport_of_dangerous_matters.pdf",
+      "quote": "over 100 Wh but less than 160 Wh are subject to airline approval. Maximum 2 such batteries are permitted."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "每人最多帶 2 個行動電源，只能放手提行李，要放在隨手可取的地方，不可放上方置物櫃。機上不可替行動電源充電，也不可用它替其他裝置充電。超過 100 Wh 至 160 Wh 須經航空公司同意。此為第三方整理的 2026 年 3 月 27 日起國際規定。",
+      "source": "https://flightselects.com/airlines/air-serbia/",
+      "quote": "Each passenger can carry up to two power banks, in cabin baggage only, never in checked bags."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Elevate 會員加額",
+      "text": "Elevate 銀卡與金卡會員可多託運 1 件 23 公斤、三邊合計 158 公分以內的行李，Economy Light 票種不適用。",
+      "pieces": 1,
+      "kg": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airserbia.com/en/loyalty/tiers-and-benefits",
+      "quote": "one additional piece free of charge; does not apply to the Economy Light fare"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "美國航線的輪椅與輔具",
+      "text": "往返美國的航班，自用輪椅或其他輔具可免費運送。其他航線的規定請先洽航空公司。",
+      "source": "https://www.airserbia.com/en/info-and-help/travel-guidelines/special-care/disability-assistance/travel-to-and-from-the-us",
+      "quote": "transport of your own wheelchair or any other disability aid"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "只有貓狗可進客艙，寵物連同提籠不可超過 8 公斤，提籠三邊合計不超過 94 公分，例如 40×30×24 公分。每班名額有限，須事先確認。",
+      "kg": 8,
+      "source": "https://www.airserbia.com/en/info-and-help/travel-guidelines/traveling-with-your-pets",
+      "quote": "combined weight of the pet and carrier no more than 8 kg; 40 x 30 x 24 cm"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "ATR 等小型機的手提行李",
+      "text": "搭乘 ATR 等小型機時，上方置物櫃空間有限，地勤可能請你把手提行李留在登機梯旁改放貨艙，下機後在機邊領回，不另收費。放入貨艙前要先取出行動電源與備用鋰電池。此為第三方資料。",
+      "source": "https://airlinebaggagepolicy.com/air-serbia-baggage-policy/",
+      "quote": "When overhead bin space in the passenger cabin is constrained, ground or cabin crew may require you to leave your compliant hand luggage (marked with a blue tag) next to the aircraft stairs"
+    }
+  ],
+  "gaps": [
+    "官網對自動化讀取回應驗證頁，額度與費用由搜尋引擎擷取的官網內容整理。本次複核官網仍無法開啟，只能以第三方頁面佐證額度；加購、超重與超大費用的金額沒有第二來源。",
+    "官網票種頁有兩張長程線表，經濟艙分別寫 2 件與 1 件 23 公斤，擷取內容看不出各自適用航線；行李頁的美國航線（US DOT）段落又寫 1 件。airlinebaggagepolicy.com 與 cestee.com 都寫美加直飛 2 件、轉機 1 件，flightselects.com 則寫北美航線一律 2 件，轉機採較低的 1 件。",
+    "商務艙手提件數在官網有 1 件與 2 件兩種寫法，美加採 1 件、其他航線採 2 件。",
+    "嬰兒託運行李的重量上限、個人物品的尺寸都查不到。",
+    "運動器材費用依航線與尺寸分級，擷取內容無法對應航線，未列金額。",
+    "行動電源的件數與機上使用規定只有第三方資料，官方危險物品指南沒有單獨規定，也未標示日期。",
+    "俄羅斯、巴爾幹半島航線的加購費另有價目，未逐一收錄。"
+  ]
+}

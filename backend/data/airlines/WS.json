@@ -1,0 +1,616 @@
+{
+ "iata": "WS",
+ "name": "西捷航空",
+ "nameEn": "WestJet",
+ "country": "CA",
+ "website": "https://www.westjet.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.westjet.com/en-ca/flights/our-fares",
+  "https://www.westjet.com/en-ca/flights/fees",
+  "https://www.westjet.com/en-ca/baggage/carry-on",
+  "https://www.westjet.com/en-ca/baggage/checked",
+  "https://www.westjet.com/content/dam/westjet/documents/en/tariffs/WSD_EN_FE_2026-04-23.pdf",
+  "https://www.westjet.com/en-ca/baggage/sports",
+  "https://www.westjet.com/en-ca/baggage/restricted-and-prohibited",
+  "https://www.westjet.com/en-ca/rewards/tiers/platinum",
+  "https://www.westjet.com/en-ca/pets",
+  "https://www.westjet.com/en-ca/baggage"
+ ],
+ "notes": "適用西捷航空自營航班，含 WestJet Encore。額度依票種計件，每件 23 公斤。手提沒有公布重量上限，只要求旅客能自行放上置物櫃。含合作航空的行程，可能改用對方的行李規則；經合作航空前往澳洲、紐西蘭與南太平洋的行程，加購費用比照歐亞航線。費用單位為加幣，因各機場稅金不同而以區間表示。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "UltraBasic",
+    "Econo",
+    "EconoFlex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "UltraBasic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.westjet.com/en-ca/flights/our-fares",
+   "quote": "Checked bags | $$ | $ | 1 | 2 | 2 | 2 | 2 (UltraBasic, Econo, Econo Flex, Premium…)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Econo",
+    "Member Exclusive"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.westjet.com/en-ca/flights/fees",
+   "quote": "Econo or Member Exclusive … Flights within Canada and the U.S. Prepay (best price) First bag: $45 - $53"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EconoFlex",
+    "Econo Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.westjet.com/en-ca/flights/fees",
+   "quote": "EconoFlex … First bag: No fee. Second bag: $60 - $71"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "UltraBasic"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.westjet.com/en-ca/flights/fees",
+   "quote": "UltraBasic … Flights to/from Europe and Asia Prepay (best price) First bag: $80 - 94"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Econo",
+    "Member Exclusive"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.westjet.com/en-ca/flights/fees",
+   "quote": "First bag: $45 - $53 No fee for flights to and from Asia"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EconoFlex",
+    "Econo Flex"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.westjet.com/en-ca/flights/fees",
+   "quote": "EconoFlex … Flights to/from Europe and Asia Prepay (best price) First bag: No fee"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.westjet.com/en-ca/flights/fees",
+   "quote": "Premium and Business. Includes PremiumFlex and Business Flex … First bag: No fee Second bag: No fee"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 157,
+   "source": "https://www.westjet.com/en-ca/flights/fees",
+   "quote": "Premium and Business. Includes PremiumFlex and Business Flex … First bag: No fee Second bag: No fee"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "UltraBasic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    41,
+    33,
+    15
+   ],
+   "source": "https://www.westjet.com/en-ca/baggage/carry-on",
+   "quote": "Guests travelling on an UltraBasic fare may bring one personal item that fits under the seat in front of them."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Econo",
+    "Member Exclusive",
+    "EconoFlex",
+    "Econo Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    41,
+    33,
+    15
+   ],
+   "source": "https://www.westjet.com/en-ca/baggage/carry-on",
+   "quote": "Most guests can bring one carry-on bag and one personal item onboard."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "UltraBasic"
+   ],
+   "from": [
+    "@EUROPE",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    41,
+    33,
+    15
+   ],
+   "source": "https://www.westjet.com/en-ca/baggage/carry-on",
+   "quote": "A carry-on bag is only included when: Travelling to or from Europe or Asia"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Econo",
+    "Member Exclusive",
+    "EconoFlex",
+    "Econo Flex"
+   ],
+   "from": [
+    "@EUROPE",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    41,
+    33,
+    15
+   ],
+   "source": "https://www.westjet.com/en-ca/baggage/carry-on",
+   "quote": "Most guests can bring one carry-on bag and one personal item onboard."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    41,
+    33,
+    15
+   ],
+   "source": "https://www.westjet.com/en-ca/baggage/carry-on",
+   "quote": "Most guests can bring one carry-on bag and one personal item onboard."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    41,
+    33,
+    15
+   ],
+   "source": "https://www.westjet.com/en-ca/baggage/carry-on",
+   "quote": "Most guests can bring one carry-on bag and one personal item onboard."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰幼兒用品",
+   "text": "抱在腿上的嬰兒沒有一般託運額度，但可免費託運 2 件嬰幼兒用品（汽車座椅、遊戲圍欄或嬰兒車）。購票占位的嬰兒與兒童，在票種額度外可再免費託運 1 件。手推拖車與推車式拖車只能託運。",
+   "source": "https://www.westjet.com/en-ca/baggage/checked",
+   "quote": "Two pieces of child/infant equipment (infant restraint system, playpen or stroller) are permitted at no charge"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運：歐亞以外航線",
+   "text": "最早兩件可預付加購，線上報到或到機場才付會更貴。UltraBasic 預付第一件 55–65、第二件 70–83 加幣；Econo 為 45–53、60–71 加幣；EconoFlex 第二件 60–71 加幣。第三、四件只能報到時付費。",
+   "fee": "CAD 45–83（預付，每件）；第三、四件加美境內 CAD 150–189，其他 CAD 200–248",
+   "source": "https://www.westjet.com/en-ca/flights/fees",
+   "quote": "Flights to and from all other destinations follow the same baggage fees as flights to and from Latin Caribbean and Mexico.",
+   "except": [
+    "@EUROPE",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ]
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@EUROPE",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運：歐洲與亞洲航線",
+   "text": "UltraBasic 預付第一件 80–94、第二件 110–130 加幣。Econo 往返歐洲第一件 45–53 加幣，往返亞洲第一件免費；Econo 與 EconoFlex 的第二件都是 110–130 加幣。第三、四件只能報到時付費。",
+   "fee": "CAD 45–130（預付，每件）；第三、四件 CAD 200–248",
+   "source": "https://www.westjet.com/en-ca/flights/fees",
+   "quote": "Second bag: $110 - $130 … Third and fourth bag: $200 - $236 (online) $210 - $248 (airport)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李",
+   "text": "超過 23 公斤、45 公斤以下可付費託運。往返歐洲的航班，每件不得超過 32 公斤。超重與超大同時發生時，兩種費用都要付。",
+   "kg": 45,
+   "fee": "CAD 150–177（每件、每方向）",
+   "source": "https://www.westjet.com/en-ca/baggage/checked",
+   "quote": "Overweight fees apply to bags weighing more than 23 kg (50 lb) and up to 45 kg (100 lb). For flights to and from Europe, bags must not exceed 32 kg (70 lb)."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊總和超過 157 公分、203 公分以下可付費託運，超過 203 公分不收。",
+   "fee": "CAD 150–177（每件、每方向）",
+   "source": "https://www.westjet.com/content/dam/westjet/documents/en/tariffs/WSD_EN_FE_2026-04-23.pdf",
+   "quote": "Oversized checked Baggage with combined dimensions greater than 203 cm (80 in) is not accepted for transport."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "件數上限與 Encore 航班",
+   "text": "每人最多託運 4 件，WestJet Encore 航班最多 3 件。Encore 的 Dash 8 客艙空間較小，手提即使合乎尺寸也可能要在登機前交運。",
+   "source": "https://www.westjet.com/en-ca/baggage/checked",
+   "quote": "You can check up to four bags per guest. Limits vary by route and aircraft, including three bags on WestJet Encore flights"
+  },
+  {
+   "category": "route",
+   "from": [
+    "KIN"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "牙買加京斯敦航線限 2 件",
+   "text": "往返牙買加京斯敦的航班，每人最多託運 2 件。",
+   "pieces": 2,
+   "source": "https://www.westjet.com/en-ca/baggage/checked",
+   "quote": "two bags on flights to Kingston, Jamaica"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "UltraBasic 手提限制",
+   "text": "UltraBasic 只含 1 件個人物品，也不能加購手提。往返歐洲或亞洲，或單一方向所有航段都加購 Extended Comfort 時，才可帶 1 件手提。在登機門被查到會改為託運並收費。",
+   "source": "https://www.westjet.com/en-ca/flights/our-fares",
+   "quote": "UltraBasic guests are not allowed to bring or pay for a carry-on bag except when travelling to and from Europe and Asia or when Extended Comfort has been purchased"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材算一般託運件數，最長 3 公尺。高爾夫球具、冰石壺與滑雪裝備免超大費，冰上曲棍球、美式足球等球具另免超重費。自行車在 45 公斤、292 公分內免超重與超大費，但要付處理費。衝浪板超過 157 公分要付超大費，另加處理費。電動自行車不收。",
+   "fee": "處理費 CAD 50–59（自行車、衝浪板等水上板類、槍枝，每件）",
+   "source": "https://www.westjet.com/en-ca/baggage/sports",
+   "quote": "Sporting equipment is subject to all applicable baggage fees … the maximum length accepted is 3 m (118 in.)"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器可當作 1 件手提，或 1 件託運，都要符合件數與尺寸規定。不能為樂器另外購買座位。託運須用硬殼箱，弦樂器要先放鬆琴弦。",
+   "source": "https://www.westjet.com/content/dam/westjet/documents/en/tariffs/WSD_EN_FE_2026-04-23.pdf",
+   "quote": "Separate seats cannot be purchased for carry-on musical instruments."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與電子菸",
+   "text": "行動電源每人限 1 個，須隨身攜帶並放在拿得到的地方，不可託運或放頭頂置物櫃。機上不得替行動電源充電，座位有電源時也不得用它替其他裝置充電。電子菸同樣限 1 支、只能隨身，機上不得使用。",
+   "pieces": 1,
+   "source": "https://www.westjet.com/en-ca/baggage/restricted-and-prohibited",
+   "quote": "Must be carried on your person and kept accessible (ex. In a seat pocket). Not permitted in checked baggage or overhead bins. Maximum one per guest."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池",
+   "text": "備用鋰電池只能手提，並須個別防短路。100 Wh 以下可攜帶；100 至 160 Wh 須經西捷航空同意，每人最多 2 個；超過 160 Wh 不收。",
+   "source": "https://www.westjet.com/en-ca/baggage/restricted-and-prohibited",
+   "quote": "Require WestJet approval. A maximum of two spare batteries in this range may be carried per guest."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "ICN"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "title": "仁川出發的電池申報",
+   "text": "從仁川機場出發時，行動電源、電子菸等含鋰電池的裝置須在報到櫃檯申報，取得核可貼紙，並以膠帶絕緣或個別裝袋，才能通過安檢。",
+   "source": "https://www.westjet.com/en-ca/baggage/restricted-and-prohibited",
+   "quote": "Devices with lithium batteries must receive an approval sticker at the check-in counter and be insulated with tape or packed individually in a protective bag"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "WestJet Rewards 會員",
+   "text": "銀卡與金卡會員可免費託運 2 件，白金卡 3 件，同訂位最多 8 位同行者也適用。用 WestJet RBC World Elite Mastercard 購票，第一件免費。各項優惠不能相加，只取最高一項。",
+   "source": "https://www.westjet.com/en-ca/rewards/tiers/platinum",
+   "quote": "As a Platinum member, you’ll get three checked bags free. Up to eight (8) guests on your reservation will also receive up to three checked bags free"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "每人可免費託運 1 台醫療所需輪椅，拐杖、助行器與支架等輔具也免費。電動輪椅須先向西捷航空確認電池種類與可否拆卸。",
+   "source": "https://www.westjet.com/en-ca/baggage/checked",
+   "quote": "One medically required wheelchair, per guest, will be carried at no extra charge."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙可帶貓、狗或鳥，每人 1 隻，籠子算個人物品，上限 41×21.5×25.4 公分。託運連籠上限 45 公斤。787 商務艙不收寵物，往返巴貝多、夏威夷、都柏林、牙買加與英國一律不收。請至少在起飛前 48 小時預約。",
+   "fee": "客艙 CAD 50–59（加美境內）／100–118（其他）；託運 CAD 100–118（加美境內）／200–236（其他）",
+   "source": "https://www.westjet.com/en-ca/pets",
+   "quote": "WestJet does not accept pets for travel to/from Barbados, Hawaii, Ireland (Dublin), Jamaica or the United Kingdom."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "軍人免託運費",
+   "text": "加拿大現役軍人與退伍軍人，以及其他國家的現役軍人，出示有效軍人證件可免費託運最多 4 件，Encore 航班最多 3 件，並免超重與超大費。全程須由西捷航空售票並營運，超過最大重量或尺寸仍不收。",
+   "source": "https://www.westjet.com/en-ca/baggage/checked",
+   "quote": "maximum of 4 bags on WestJet flights and a maximum of 3 bags on WestJet Encore flights at no additional charge"
+  }
+ ],
+ "gaps": [
+  "舊資料寫 Econo 一律不含託運且只涵蓋加拿大國內與美國；官網現列往返亞洲的 Econo 第一件免費，已改正並擴為全航網，另補 Premium 與 Business。",
+  "單件尺寸在同一頁有 157 與 159 公分兩種寫法，採票規與限制欄的 157 公分。",
+  "Member Exclusive 也可能是 Premium 或 Business 的會員價，官網費用頁把它與 Econo 並列，因此歸在 Econo。",
+  "官網沒有公布手提重量上限，kgEach 留空。",
+  "票規 PDF 的金額（第一件 80、第二件 95 加幣等）是加拿大國內線含最高價的版本，本檔費用採費用頁。",
+  "亞洲範圍官網沒有逐國定義，以東北亞、東南亞與南亞代入。",
+  "商務艙與豪經艙在京斯敦（牙買加）航線的免費件數仍為 2 件，與該航線件數上限相同；其他航線第三件起要付費。"
+ ]
+}

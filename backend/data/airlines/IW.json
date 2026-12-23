@@ -1,0 +1,199 @@
+{
+  "iata": "IW",
+  "name": "飛翼航空",
+  "nameEn": "Wings Air",
+  "country": "ID",
+  "website": "https://www.lionair.co.id",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.lionair.co.id/en/terms-conditions",
+    "https://www.lionair.co.id/en/manage-booking/prepaid-baggage",
+    "https://www.lionair.co.id/docs/default-source/default-document-library/price-list-iw.pdf?sfvrsn=7bb94b71_28",
+    "https://www.lionair.co.id/en/about-us/newsroom/2025/04/08/must-know!-rules-for-carrying-power-banks-in-aircraft-cabins-for-flight-safety"
+  ],
+  "notes": "獅航集團的螺旋槳支線航空，全機隊為 ATR 72，只有經濟艙，與獅子航空共用官網。適用 2025-07-17 起開立的機票：國內線與國際線都沒有免費託運額度，託運須另購。只適用 IW 航班；同集團的獅子航空（JT）與峇迪航空（ID）額度不同。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.lionair.co.id/en/terms-conditions",
+      "quote": "Wings Air (IW) | Economy | NIL | NIL | NIL"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.lionair.co.id/en/terms-conditions",
+      "quote": "Wings Air (IW) | Economy | NIL | NIL | NIL"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        35,
+        30,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://www.lionair.co.id/en/terms-conditions",
+      "quote": "WINGS AIR (IW) | ATR | 7 KG | 35 x 30 x 20 | 1 piece + 1 Personal items"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒沒有託運額度",
+      "text": "不占位嬰兒沒有免費託運行李額度。機上食用的嬰兒食品與嬰兒提籃，可在隨身額度之外免費帶上機。",
+      "source": "https://www.lionair.co.id/en/terms-conditions",
+      "quote": "Please note Infant without a seat are not entitled for Free Checked-in Baggage allowance"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具免費託運",
+      "text": "身心障礙旅客的輪椅與輔具可免費優先託運。可完全摺疊的輪椅、拐杖等，旅客途中需使用時可免費帶上機。",
+      "source": "https://www.lionair.co.id/en/terms-conditions",
+      "quote": "the Carrier will accept such passenger wheelchairs or other disability-assistive devices as priority checked baggage without charge."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購託運行李",
+      "text": "起飛 6 小時前可預購 5、10、15、20、25 或 30 公斤，每人最多 30 公斤，比機場付費便宜。除非連同機票一起退，預購行李不予退款。",
+      "source": "https://www.lionair.co.id/en/manage-booking/prepaid-baggage",
+      "quote": "Maximum purchase of prepaid baggage for each passenger is 30 Kg.",
+      "fee": "依航線定價：國內線價目表列 31,600 至 74,800 印尼盾，例如峇里島—龍目島 31,600 印尼盾；馬來西亞航線（古晉—坤甸、麻六甲—北干巴魯）列 34.35 馬幣（2026-11-01 起適用）"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "沒有預購或超過預購額度的託運行李，在機場報到時依航線收費。零頭 0.1 至 0.5 公斤捨去，0.6 至 0.9 公斤進位。",
+      "source": "https://www.lionair.co.id/en/terms-conditions",
+      "quote": "Weight starts from 0.1 – 0.5 KG is round down; Weight starts from 0.6 – 0.9 KG is round up",
+      "fee": "依航線定價：國內線價目表列 35,000 至 83,000 印尼盾，例如峇里島—龍目島 35,000 印尼盾；北干巴魯—麻六甲 165,000 印尼盾（2026-11-01 起適用）"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "紙箱、保麗龍箱等大型包裝",
+      "text": "紙箱、保麗龍箱、木棧板、貨櫃箱或布袋包裝的行李超過 35×35×30 公分時，按超重行李收費，最低以 5 公斤計，或改走貨運。",
+      "source": "https://www.lionair.co.id/en/terms-conditions",
+      "quote": "Above type of baggage will be applied as Excess Baggage, with minimum payment of 5 Kg EBT (if the weight less than 5 Kg)"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "衝浪板與自行車另收處理費",
+      "text": "預購行李不含衝浪板與自行車的處理費，託運這兩類器材須另外付費。價目表沒有列出金額，請洽航空公司。",
+      "source": "https://www.lionair.co.id/docs/default-source/default-document-library/price-list-iw.pdf?sfvrsn=7bb94b71_28",
+      "quote": "Pre-paid Baggage tidak termasuk SURFBOARD & BICYCLE handling fee."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "只能隨身，不可託運。須放衣褲口袋或前方座椅下的小包，不能放座位上方置物櫃或椅背袋。100 瓦時以內可直接攜帶；100 至 160 瓦時最多 2 個，合計不得超過 160 瓦時，且須標示清楚；超過 160 瓦時禁帶。機上不得使用或充電。",
+      "source": "https://www.lionair.co.id/en/about-us/newsroom/2025/04/08/must-know!-rules-for-carrying-power-banks-in-aircraft-cabins-for-flight-safety",
+      "quote": "Power bank > 100 Wh up to 160 Wh (max 2 units) with total capacity not exceeding 160 Wh"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "與獅航、峇迪航空轉接的隨身尺寸",
+      "text": "與獅子航空（JT）或峇迪航空（ID）轉接時，全程隨身行李以飛翼航空的 35×30×20 公分、7 公斤為準。",
+      "source": "https://www.lionair.co.id/en/terms-conditions",
+      "quote": "IW connect JT or ID | ATR to Boeing/ Airbus | 7 KG | 35 x 30 x 20"
+    }
+  ],
+  "gaps": [
+    "價目表沒有標示計價單位，依一般做法可能是每公斤，未在費用中斷言。",
+    "官網沒有寫每件託運行李的重量上限與三邊總和上限。",
+    "衝浪板與自行車的處理費金額查不到，集團客服網站須登入。",
+    "官網把樂器、運動器材列為可計入免費額度的品項，但本航空沒有免費額度，沒有另寫樂器規定。",
+    "價目表列有古晉與麻六甲航線的價格，但沒有東帝汶帝力航線。",
+    "官網查不到 2026 年版的行動電源規定，採 2025 年 4 月集團公告。"
+  ]
+}

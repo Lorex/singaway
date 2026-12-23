@@ -1,0 +1,337 @@
+{
+ "iata": "PK",
+ "name": "巴基斯坦國際航空",
+ "nameEn": "Pakistan International Airlines",
+ "country": "PK",
+ "website": "https://www.piac.com.pk",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.piac.com.pk/experience/baggage/baggage-guide",
+  "https://www.piac.com.pk/facilities/baggage-guide",
+  "https://www.piac.com.pk/fare-rules/europe",
+  "https://www.piac.com.pk/experience/baggage/baggage-acceptance-policy-for-ksa",
+  "https://www.piac.com.pk/experience/baggage/advance-purchase-excess-baggage",
+  "https://www.piac.com.pk/fare-rules?start=10",
+  "https://en.wikipedia.org/wiki/Pakistan_International_Airlines"
+ ],
+ "notes": "這份資料不完整。官網有 Cloudflare 驗證頁，無法直接開啟，內容來自搜尋引擎對官網頁面的摘要；標示「搜尋摘要」的引句不是官網原文，且可能是較舊的快照。Executive Economy 對應豪華經濟艙。同一航線去程與回程額度可能不同。官網說額度會隨目的地、票價類型與票券條件而異，請以票面件數與限重為準。營運狀態參考維基百科，為第三方資料。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CDG"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 40,
+   "source": "https://www.piac.com.pk/fare-rules/europe",
+   "quote": "TRAVELLING FROM EUROPE | Economy Class | Executive Economy | From Paris | 40 KG | 50 KG"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CDG"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 50,
+   "source": "https://www.piac.com.pk/fare-rules/europe",
+   "quote": "TRAVELLING FROM EUROPE | Economy Class | Executive Economy | From Paris | 40 KG | 50 KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "CDG"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 30,
+   "source": "https://www.piac.com.pk/fare-rules/europe",
+   "quote": "（搜尋摘要）Pakistan-to-Paris is 30 kg for Economy and 40 kg for Executive Economy."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PK"
+   ],
+   "to": [
+    "CDG"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "totalKg": 40,
+   "source": "https://www.piac.com.pk/fare-rules/europe",
+   "quote": "（搜尋摘要）Pakistan-to-Paris is 30 kg for Economy and 40 kg for Executive Economy."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "RUH"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "pieces": 2,
+   "source": "https://www.piac.com.pk/fare-rules?start=10",
+   "quote": "（搜尋摘要）Riyadh: Economy is 40 kg / 2 pieces and Executive Economy is 46 kg / 2 pieces (Riyadh to Pakistan).",
+   "oneWay": true
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "RUH"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "totalKg": 46,
+   "pieces": 2,
+   "source": "https://www.piac.com.pk/fare-rules?start=10",
+   "quote": "（搜尋摘要）Riyadh: Economy is 40 kg / 2 pieces and Executive Economy is 46 kg / 2 pieces (Riyadh to Pakistan).",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DMM"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "pieces": 1,
+   "source": "https://www.piac.com.pk/fare-rules?start=10",
+   "quote": "（搜尋摘要）Dammam: Economy is 30 kg / 1 piece and Executive Economy is 40 kg / 2 pieces for Dammam to Pakistan.",
+   "oneWay": true
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DMM"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "pieces": 2,
+   "source": "https://www.piac.com.pk/fare-rules?start=10",
+   "quote": "（搜尋摘要）Dammam: Economy is 30 kg / 1 piece and Executive Economy is 40 kg / 2 pieces for Dammam to Pakistan.",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JED",
+    "MED"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "pieces": 2,
+   "source": "https://www.piac.com.pk/fare-rules?start=10",
+   "quote": "（搜尋摘要）Jeddah/Medina: Economy is 40 kg / 2 pieces for Jeddah/Medina to Pakistan.",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "pieces": 1,
+   "source": "https://www.piac.com.pk/fare-rules?start=10",
+   "quote": "（搜尋摘要）Abu Dhabi: Economy is 30 kg / 1 piece and Executive Economy is 35 kg / 2 pieces, in both directions to Pakistan."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AUH"
+   ],
+   "to": [
+    "PK"
+   ],
+   "scope": "international",
+   "totalKg": 35,
+   "pieces": 2,
+   "source": "https://www.piac.com.pk/fare-rules?start=10",
+   "quote": "（搜尋摘要）Abu Dhabi: Economy is 30 kg / 1 piece and Executive Economy is 35 kg / 2 pieces, in both directions to Pakistan."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    38,
+    22
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.piac.com.pk/experience/baggage/baggage-guide",
+   "quote": "Economy · 07 KG MAX (38L, 22W & 55H) 115 cms"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    38,
+    22
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.piac.com.pk/experience/baggage/baggage-guide",
+   "quote": "Executive Economy · 01 piece of 07 KG Dimensions: 07 KG (38L, 22W & 55H) 115 cms"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "往返沙烏地單件重量與尺寸",
+   "text": "往返沙烏地阿拉伯的託運行李，每件不得超過 32 公斤，也不得少於 8 公斤，三邊合計上限 158 公分。",
+   "scope": "international",
+   "kg": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.piac.com.pk/experience/baggage/baggage-acceptance-policy-for-ksa",
+   "quote": "Maximum total weight for each piece of baggage check-in not exceeding 32 Kgs and not less than 08 Kgs"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "總重未超但件數超過",
+   "text": "行李總重仍在免費額度內、但件數多帶 1 件時，須支付相當於 4 公斤的超重行李費才會收運。飛往美國、加拿大的航班不適用這項規定。",
+   "fee": "4 公斤超重行李費",
+   "source": "https://www.piac.com.pk/experience/baggage/baggage-guide",
+   "quote": "passengers carrying an extra piece within the Free Baggage Allowance (FBA) will be required to pay a 04 KG Excess Baggage Ticket (EBT) to accept it.",
+   "except": [
+    "US",
+    "CA"
+   ]
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購超額行李",
+   "text": "部分國內線與國際線可從開票起到起飛前 4 小時預購超額行李，最少 5 公斤，之後以 5 公斤為單位增加。起飛前 4 小時內改按標準超重費率計算。",
+   "source": "https://www.piac.com.pk/experience/baggage/advance-purchase-excess-baggage",
+   "quote": "Excess baggage can be purchased in advance from the time of ticketing till 4 hours before your flight's departure."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球具",
+   "text": "採計件制的航線，高爾夫球具超出一般免費託運額度時，按超額行李費的 50% 收費。",
+   "scope": "all",
+   "fee": "超額行李費的 50%",
+   "source": "https://www.piac.com.pk/experience/baggage/baggage-guide",
+   "quote": "the charge for such golf equipment, if in excess of the normal checked baggage allowance, shall be 50% of the applicable excess baggage charges."
+  }
+ ],
+ "gaps": [
+  "官網各頁均回應 403 驗證頁，未繞過；搜尋額度多次用盡，只能取得部分航線。",
+  "國內線額度官網查不到。第三方 Alternative Airlines 寫經濟艙 1 件 20 公斤，但費率註明為 2022 年，可能過期，未收錄。",
+  "吉達、麥地那出發的 Executive Economy，摘要同時出現 45 與 46 公斤，未收錄。",
+  "巴基斯坦往利雅德、達曼、吉達、麥地那的額度未確認，只收錄沙烏地出發方向。",
+  "杜拜與沙迦在官網有額度表，但摘要未顯示數字；英國、加拿大、馬來西亞與其他中東航線也查不到可引用的額度。",
+  "北京的摘要同時出現經濟艙 40 與 30 公斤，另有商務艙 50 公斤，互相矛盾，未收錄。",
+  "原檔的米蘭、巴塞隆納、奧斯陸、哥本哈根額度（45／50 公斤）只有一次摘要以「通常」描述，無法再次佐證，已刪除。",
+  "官網說經濟艙額度會隨票價類型而異，但查不到票種表，無法確認列全，因此未填 familySets。",
+  "個人物品、嬰兒、超大行李、其他運動器材、樂器、行動電源、輔具與會員加額均未查到。"
+ ]
+}

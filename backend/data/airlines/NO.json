@@ -1,0 +1,1233 @@
+{
+ "iata": "NO",
+ "name": "Neos 航空",
+ "nameEn": "Neos",
+ "country": "IT",
+ "website": "https://www.neosair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.neosair.com/en/information/fare-types",
+  "https://www.neosair.com/us/en/information/fare-types",
+  "https://www.neosair.com/ca/en/information/fare-types",
+  "https://www.neosair.com/en/information/checked-baggages",
+  "https://www.neosair.com/en/information/carry-on-baggages",
+  "https://www.neosair.com/en/information/special-baggages",
+  "https://www.neosair.com/en/information/infants-and-children",
+  "https://www.neosair.com/en/information/restricted-items",
+  "https://www.neosair.com/en/information/traveling-with-pets",
+  "https://www.neosair.com/en/information/plus-neos-premium-class",
+  "https://www.neosair.com/en/destinations/africa",
+  "https://www.neosair.com/en/destinations/africa/cape-verde",
+  "https://www.neosair.com/en/destinations/europe/canary-islands/tenerife",
+  "https://static.neosair.com/dam/neos/pdf/Tabella_Eccedenze_eng.pdf",
+  "https://static.neosair.com/en/dam/jcr:c4118310-5b18-403d-9c33-5719cd2a0196/Optional_service_and_fees.pdf",
+  "https://www.neosair.com/it/destinazioni/africa/madagascar",
+  "https://www.neosair.com/it/destinazioni/asia/maldive/male",
+  "https://www.neosair.com/it/destinazioni/europa/baleari"
+ ],
+ "notes": "適用 Neos 官網販售的定期航班。同一票種的託運額度依目的地為 15、23 或 30 公斤，官網沒有逐航線公布，因此長程線以範圍列出，實際以機票為準。經旅行社購買的套裝或包機航班可能不同。Neos 的 Premium 艙官網也稱 Premium Economy，本檔歸為豪華經濟艙；波音 737 只有部分航線提供。Economy Extra 只是座位加購，不影響行李。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Relax 15 公斤",
+    "Relax 23 公斤",
+    "Relax 30 公斤",
+    "Freedom 1 件 15 公斤",
+    "Freedom 1 件 23 公斤",
+    "Freedom 1 件 30 公斤",
+    "Freedom 2 件 23 公斤",
+    "Freedom 2 件 30 公斤"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Relax",
+    "Freedom"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Relax 15 公斤",
+    "Relax 23 公斤",
+    "Freedom 1 件 15 公斤",
+    "Freedom 1 件 23 公斤"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Relax 1 件 23 公斤",
+    "Premium Relax 1 件 30 公斤",
+    "Premium Relax 2 件 23 公斤",
+    "Premium Freedom 2 件 23 公斤",
+    "Premium Freedom 2 件 30 公斤"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Relax 1 件 30 公斤",
+    "Premium Relax 2 件 23 公斤",
+    "Premium Freedom 2 件 23 公斤",
+    "Premium Freedom 2 件 30 公斤"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "Promo: Not included. Included for specific destinations (i.e. Maldives, Africa, and Oman)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Relax 15 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg, 23 kg, or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Relax 23 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg, 23 kg, or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Relax 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg, 23 kg, or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 1 件 15 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 1 件 23 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 1 件 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 2 件 23 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 2 件 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 30,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "Promo: Not included. Included for specific destinations (i.e. Maldives, Africa, and Oman)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Relax"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://static.neosair.com/en/dam/jcr:c4118310-5b18-403d-9c33-5719cd2a0196/Optional_service_and_fees.pdf",
+   "quote": "FARE SH: 1 PIECE MAX 15KG (Europe – Nord Africa – Cape Verde – Middle East)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@NORTH_AFRICA",
+    "IL",
+    "JO"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "Promo: Not included. Included for specific destinations (i.e. Maldives, Africa, and Oman)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Relax"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@NORTH_AFRICA",
+    "IL",
+    "JO"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://static.neosair.com/en/dam/jcr:c4118310-5b18-403d-9c33-5719cd2a0196/Optional_service_and_fees.pdf",
+   "quote": "FARE SH: 1 PIECE MAX 15KG (Europe – Nord Africa – Cape Verde – Middle East)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@NORTH_AFRICA",
+    "IL",
+    "JO"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "MV",
+    "OM"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/destinations/africa",
+   "quote": "On long-haul African routes, checked baggage is always included with all fares",
+   "except": [
+    "MG"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Relax 15 公斤"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "MV",
+    "OM"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg, 23 kg, or 30 kg, depending on the destination",
+   "except": [
+    "MG"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Relax 23 公斤"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "MV",
+    "OM"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg, 23 kg, or 30 kg, depending on the destination",
+   "except": [
+    "MG"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Relax 30 公斤"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "MV",
+    "OM"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg, 23 kg, or 30 kg, depending on the destination",
+   "except": [
+    "MG"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 1 件 15 公斤"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "MV",
+    "OM"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination",
+   "except": [
+    "MG"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 1 件 23 公斤"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "MV",
+    "OM"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination",
+   "except": [
+    "MG"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 1 件 30 公斤"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "MV",
+    "OM"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination",
+   "except": [
+    "MG"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 2 件 23 公斤"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "MV",
+    "OM"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination",
+   "except": [
+    "MG"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 2 件 30 公斤"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "MV",
+    "OM"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 30,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination",
+   "except": [
+    "MG"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "CV"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "families": [
+    "Promo"
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/destinations/africa/cape-verde",
+   "quote": "On the route to Cape Verde ... checked baggage: it is always included with the Promo, Relax, and Freedom fares"
+  },
+  {
+   "cabin": "economy",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "CV"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "families": [
+    "Relax"
+   ],
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://static.neosair.com/en/dam/jcr:c4118310-5b18-403d-9c33-5719cd2a0196/Optional_service_and_fees.pdf",
+   "quote": "1 PIECE MAX 15KG ... FARE SH: Europe – Nord Africa – Cape Verde – Middle East"
+  },
+  {
+   "cabin": "economy",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "CV"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "families": [
+    "Freedom"
+   ],
+   "kgEach": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1 checked bag of 15 kg for short-/medium-haul flights, or 1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.neosair.com/us/en/information/fare-types",
+   "quote": "Checked luggage: Promo Not included; Relax 1 bag 15/23 kg; Freedom 1 bag 15/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Relax 15 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/us/en/information/fare-types",
+   "quote": "Checked luggage: Promo Not included; Relax 1 bag 15/23 kg; Freedom 1 bag 15/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Relax 23 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/us/en/information/fare-types",
+   "quote": "Checked luggage: Promo Not included; Relax 1 bag 15/23 kg; Freedom 1 bag 15/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 1 件 15 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/us/en/information/fare-types",
+   "quote": "Checked luggage: Promo Not included; Relax 1 bag 15/23 kg; Freedom 1 bag 15/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Freedom 1 件 23 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/us/en/information/fare-types",
+   "quote": "Checked luggage: Promo Not included; Relax 1 bag 15/23 kg; Freedom 1 bag 15/23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Relax 1 件 23 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Relax 1 件 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Relax 2 件 23 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "1–2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Freedom 2 件 23 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Freedom 2 件 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "2 checked bags of 23 kg or 30 kg, depending on the destination"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Relax 1 件 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.neosair.com/us/en/information/fare-types",
+   "quote": "Checked luggage: Premium Relax 2x23 kg (or 1x30 kg); Premium Freedom 2x23 kg (or 2x30 kg)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Relax 2 件 23 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.neosair.com/us/en/information/fare-types",
+   "quote": "Checked luggage: Premium Relax 2x23 kg (or 1x30 kg); Premium Freedom 2x23 kg (or 2x30 kg)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Freedom 2 件 23 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.neosair.com/us/en/information/fare-types",
+   "quote": "Checked luggage: Premium Relax 2x23 kg (or 1x30 kg); Premium Freedom 2x23 kg (or 2x30 kg)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Freedom 2 件 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.neosair.com/us/en/information/fare-types",
+   "quote": "Checked luggage: Premium Relax 2x23 kg (or 1x30 kg); Premium Freedom 2x23 kg (or 2x30 kg)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "2 items: 1 bag ≤ 8 kg (max 55x40x20 cm), 1 small item (max 40x30x20 cm)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "2 items: 1 bag ≤ 8 kg (max 55x40x20 cm), 1 small item (max 40x30x20 cm)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "未滿 2 歲嬰兒沒有託運額度，可帶 1 個裝嬰兒用品的小包。嬰兒車免費託運，可推到機門口；折疊後在 55x40x20 公分以內時可放客艙，但會占用手提額度。",
+   "pieces": 0,
+   "source": "https://www.neosair.com/en/information/infants-and-children",
+   "quote": "Children under the age of two (so-called infants) are not entitled to baggage allowance ... Stroller transport is free of charge."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "IT"
+   ],
+   "to": [
+    "IT",
+    "PMI",
+    "IBZ",
+    "MAH",
+    "TFS",
+    "TFN",
+    "LPA",
+    "FUE",
+    "ACE",
+    "CV",
+    "EG",
+    "GR",
+    "IL",
+    "IS",
+    "TN",
+    "FI"
+   ],
+   "title": "加購行李：短中程",
+   "text": "義大利國內線，以及義大利往返西班牙離島、維德角、埃及、希臘、以色列、冰島、突尼西亞、芬蘭，在網路或機場報到時加購，15 公斤 50 歐元，23 公斤 80 歐元。",
+   "fee": "單程 15 公斤 50 歐元、23 公斤 80 歐元",
+   "source": "https://www.neosair.com/en/information/checked-baggages",
+   "quote": "Italy / Balearic Islands / Canary Islands / Cape Verde / Egypt / Greece / Israel / Iceland / Tunisia / Finland € 50 | € 80"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "IT"
+   ],
+   "to": [
+    "JM",
+    "KE",
+    "MG",
+    "MV",
+    "TZ",
+    "TH",
+    "OM",
+    "CO"
+   ],
+   "title": "加購行李：長程",
+   "text": "義大利往返牙買加、肯亞、馬達加斯加、馬爾地夫、坦尚尼亞、泰國、阿曼、哥倫比亞，在網路或機場報到時加購，15 公斤 100 歐元，23 公斤 150 歐元。",
+   "fee": "單程 15 公斤 100 歐元、23 公斤 150 歐元",
+   "source": "https://www.neosair.com/en/information/checked-baggages",
+   "quote": "Jamaica / Kenya / Madagascar / the Maldives / Tanzania / Thailand / Oman / Colombia € 100 | € 150"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CU",
+    "DO",
+    "MX",
+    "SN",
+    "GM",
+    "US",
+    "KZ"
+   ],
+   "title": "加購行李：古巴、美國等航線",
+   "text": "往返古巴、多明尼加、墨西哥、塞內加爾、甘比亞、美國、哈薩克，網路報到時加購 15 公斤 100 歐元、23 公斤 150 歐元。機場加購依件數遞增，第 2 件 200 或 280 歐元，第 3 件 250 或 330 歐元。",
+   "fee": "網路 100／150 歐元，機場 100–330 歐元",
+   "source": "https://www.neosair.com/en/information/checked-baggages",
+   "quote": "1 piece 15 kg / € 100, 1 piece 23 kg / € 150 (Cuba, Dominican Republic, Mexico, Senegal, Gambia, United States and Kazakhstan)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費：一般航線",
+   "text": "機場報到時超重 10 公斤以內，收 50 歐元；超過 10 公斤就必須加購一件行李。單件上限 32 公斤。同行旅客可合併計算託運額度。",
+   "kg": 32,
+   "fee": "50 歐元",
+   "except": [
+    "CU",
+    "DO",
+    "MX",
+    "SN",
+    "GM",
+    "US",
+    "KZ"
+   ],
+   "source": "https://www.neosair.com/en/information/checked-baggages",
+   "quote": "if there is excess weight up to 10 kg we will apply a penalty of € 50. From the 11th kg onwards, the passenger will have to buy the additional baggage."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CU",
+    "DO",
+    "MX",
+    "SN",
+    "GM",
+    "US",
+    "KZ"
+   ],
+   "title": "超重費：古巴、美國等航線",
+   "text": "往返古巴、墨西哥、多明尼加、塞內加爾、甘比亞、美國、哈薩克，單件超重 5 公斤以內收 75 歐元，超過 5 公斤就必須加購一件行李。單件上限 32 公斤。",
+   "kg": 32,
+   "fee": "75 歐元",
+   "source": "https://www.neosair.com/en/information/checked-baggages",
+   "quote": "if the weight of any single piece exceeds the allowed allowance by up to 5 kg, a flat fee of €75 will be applied."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尺寸上限",
+   "text": "一般託運行李長寬高合計不得超過 158 公分。衝浪板等板類裝備上限為 300x65x15 公分，滑雪板袋長度上限 300 公分。",
+   "maxLinearCm": 158,
+   "source": "https://www.neosair.com/en/information/checked-baggages",
+   "quote": "The maximum size for checked baggage is determined by the sum of its dimensions (length + height + width), which must not exceed 158 cm."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "單程費用：滑雪裝備 30 歐元（15 公斤）、高爾夫與潛水裝備 100 歐元（15 公斤）、自行車 100 歐元（23 公斤）、衝浪板或風箏衝浪 200 歐元（20 公斤）、風浪板 200 歐元（30 公斤）。不含在託運額度內，須在 48 小時前預訂；潛水費率限持潛水執照者。",
+   "fee": "單程 30、100 或 200 歐元",
+   "source": "https://www.neosair.com/en/information/special-baggages",
+   "quote": "The cost of the service is € 100 each way for a maximum weight of 23kg."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器須當手提行李攜帶，大型樂器由航空公司個案處理，都要事先告知。吉他可帶上機，但會占用手提額度。",
+   "source": "https://www.neosair.com/en/information/special-baggages",
+   "quote": "The musical instruments of small dimensions must be carried as hand luggage while the bulky ones are handled specifically case by case."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多 2 個，每個不超過 100 Wh，只能放手提。須放在前方座位下或椅背袋，不可放進頭頂置物櫃；機上不可充電，也不可用它替其他裝置供電。",
+   "source": "https://www.neosair.com/en/information/restricted-items",
+   "quote": "Be limited to a maximum of two (2) pieces per person; Not exceed a rating of 100 Wh"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池",
+   "text": "備用電池須做好防短路保護並放手提。100 Wh 以下每人最多 20 顆，100 至 160 Wh 最多 2 顆，超過 160 Wh 不可當行李攜帶。",
+   "source": "https://www.neosair.com/en/information/restricted-items",
+   "quote": "Max n. 20 pieces per person only if isolated from accede short circuits"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "MV",
+    "OM",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "title": "Promo 票含託運的目的地",
+   "text": "經濟艙 Promo 票通常不含託運行李，但飛馬爾地夫、阿曼、維德角與撒哈拉以南非洲時含託運；馬達加斯加頁寫明 Promo 須另外加購，埃及也不含。官網沒有寫明重量，以機票為準。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Promo"
+   ],
+   "source": "https://www.neosair.com/en/information/fare-types",
+   "quote": "Promo: Not included. Included for specific destinations (i.e. Maldives, Africa, and Oman)",
+   "except": [
+    "MG"
+   ]
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝與個人電動載具",
+   "text": "運動或狩獵槍彈單程 200 歐元、10 公斤以內，須在 4 天前告知。電動自行車、滑板車、懸浮滑板等個人電動載具一律禁止。",
+   "fee": "槍彈單程 200 歐元",
+   "source": "https://www.neosair.com/en/information/special-baggages",
+   "quote": "it is always subjeted to a payment of € 200 each way for a maximum weight of 10kg. It must be always notified within 4 days prior to the flight departure"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只接受犬、貓、雪貂。含籠 10 公斤以內可進客艙，每隻 100 歐元，提籠上限 48x35x29 公分；較重者走貨艙，每隻 200 歐元。冰島、牙買加、馬爾地夫另有入境限制。",
+   "fee": "客艙 100 歐元，貨艙 200 歐元",
+   "source": "https://www.neosair.com/en/information/traveling-with-pets",
+   "quote": "€100 for each animal in the cabin (maximum weight of 10 kg, including the cage) and €200 for each animal in the hold"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "旅客自用的折疊輪椅免費運送。輪椅與其他輔具可在訂位時或透過官網「My Reservation」登記；乾電池（膠體）電動輪椅可託運，須斷開電池並防止短路；濕電池輪椅手提與託運都不收。",
+   "source": "https://www.neosair.com/en/information/restricted-items",
+   "quote": "Folding wheelchairs, in passenger's wake, will be transported without any additional fare."
+  }
+ ],
+ "gaps": [
+  "官網沒有逐航線公布 Relax、Freedom、Premium 的件數與重量，長程線只能列範圍。",
+  "歐洲、北非、以色列、約旦與維德角的 Relax、Freedom 15 公斤，依官方費用表的短程欄推定；特內里費頁也寫 15 公斤，巴利亞利頁寫單件不超過 15 公斤，其他航線未逐一證實。",
+  "Promo 含託運的非洲範圍說法不一：非洲總頁寫長程航線所有票種都含，馬達加斯加頁卻寫 Promo 須另外加購，埃及各頁也寫不含。本檔將馬達加斯加、埃及與北非列為不含；坦尚尼亞、肯亞頁沒有明說。",
+  "Premium Relax 的票種頁寫 1–2 件 23 或 30 公斤，另頁寫 2 件 23 公斤或 1 件 30 公斤，因此不列 2 件 30 公斤。",
+  "包機頁寫標準額度為託運 20 公斤，與定期航班票種表不同，未採用。",
+  "服務憲章說託運額度不可合併，行李頁說可合併，採行李頁。",
+  "槍枝重量上限，網頁寫 10 公斤，超額費用表寫 5 公斤，採網頁。",
+  "加購費率表標示部分舊價適用至 2026/12/16，本檔採其後版本。"
+ ]
+}

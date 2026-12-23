@@ -1,0 +1,943 @@
+{
+ "iata": "TK",
+ "name": "土耳其航空",
+ "nameEn": "Turkish Airlines",
+ "country": "TR",
+ "website": "https://www.turkishairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.turkishairlines.com/en-int/any-questions/checked-baggage/",
+  "https://www.turkishairlines.com/en-int/any-questions/excess-baggage/",
+  "https://www.turkishairlines.com/en-int/any-questions/carry-on-baggage/",
+  "https://www.turkishairlines.com/en-us/any-questions/fare-rules/",
+  "https://www.turkishairlines.com/en-int/any-questions/baggage-information/usa-free-baggage-rules/",
+  "https://www.turkishairlines.com/en-int/terms-and-conditions-for-additional-services/",
+  "https://cdn.turkishairlines.com/m/40f0c8058e683a07/original/Tariff-Canada-Uptaded-27-12-2024.pdf",
+  "https://www.turkishairlines.com/en-int/any-questions/sports-equipment/",
+  "https://www.turkishairlines.com/zh-tw/any-questions/checked-baggage/",
+  "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+  "https://airadvisor.com/en/baggage-allowance/turkish-airlines"
+ ],
+ "notes": "國內線採計重制。國際線依航點採計件或計重，官網不公布各航線各票種的完整表格，只能逐筆用試算器查。美國航線、加拿大與加勒比海往返歐洲、土耳其國內線為官方資料；倫敦、亞洲、波斯灣、中南美與非洲的票種額度為第三方資料，已逐條標明。商務艙計重航線列出 30 至 40 公斤的範圍。實際額度以機票記載為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoFly",
+    "ExtraFly",
+    "FlexFly",
+    "PrimeFly"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoFly",
+    "ExtraFly",
+    "PrimeFly"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "美國航線 1 件票種",
+    "美國航線 2 件票種"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "計重航線 30 公斤",
+    "計重航線 40 公斤"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoFly"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.turkishairlines.com/en-us/any-questions/fare-rules/",
+   "quote": "Checked baggage of 15 kg for EcoFly, 20 kg for ExtraFly, 25 kg for PrimeFly, and 30 kg for Business Class"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ExtraFly"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.turkishairlines.com/en-us/any-questions/fare-rules/",
+   "quote": "Checked baggage of 15 kg for EcoFly, 20 kg for ExtraFly, 25 kg for PrimeFly, and 30 kg for Business Class"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "PrimeFly"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "maxLinearCm": 158,
+   "source": "https://www.turkishairlines.com/en-us/any-questions/fare-rules/",
+   "quote": "Checked baggage of 15 kg for EcoFly, 20 kg for ExtraFly, 25 kg for PrimeFly, and 30 kg for Business Class"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.turkishairlines.com/en-us/any-questions/fare-rules/",
+   "quote": "Checked baggage of 15 kg for EcoFly, 20 kg for ExtraFly, 25 kg for PrimeFly, and 30 kg for Business Class"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "美國航線 1 件票種"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "notes": "官網只說依航線為 1 或 2 件，未公開票種對照，以機票為準。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/baggage-information/usa-free-baggage-rules/",
+   "quote": "Economy Class baggage allowance will either be 2x23 kg or 1x23 kg, depending on the route."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "美國航線 2 件票種"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "notes": "官網只說依航線為 1 或 2 件，未公開票種對照，以機票為準。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/baggage-information/usa-free-baggage-rules/",
+   "quote": "Economy Class baggage allowance will either be 2x23 kg or 1x23 kg, depending on the route."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.turkishairlines.com/en-int/any-questions/baggage-information/usa-free-baggage-rules/",
+   "quote": "Business Class baggage allowance on flights arriving in/departing from the USA will be 2x32 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA",
+    "MX",
+    "@CARIBBEAN"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "運價規則 2023/3 版（檔案 2024/12 更新），未分票種；第三方 2026/8 資料也寫 2 件。",
+   "source": "https://cdn.turkishairlines.com/m/40f0c8058e683a07/original/Tariff-Canada-Uptaded-27-12-2024.pdf",
+   "quote": "2 pieces of checked baggage ... 158 cm (62 inches) and the weight of each piece does not exceed 23 kgs. (50 lbs.)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoFly",
+    "ExtraFly",
+    "PrimeFly"
+   ],
+   "from": [
+    "@SOUTH_AMERICA",
+    "PA",
+    "NG",
+    "MG",
+    "SL",
+    "SD",
+    "MU",
+    "NE",
+    "CI",
+    "GH",
+    "ML",
+    "BF",
+    "CD",
+    "CG",
+    "BJ",
+    "SN",
+    "CM",
+    "GA",
+    "MR",
+    "AO",
+    "GM",
+    "ER",
+    "TD",
+    "GN",
+    "SC",
+    "KM"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "第三方資料，稱多數低價票也是 2 件；計件航點取自官方運價規則。以機票為準。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "Piece routes (Americas/Africa): 2 x 23 kg, except USA–Europe"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA",
+    "MX",
+    "@CARIBBEAN"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "運價規則 2023/3 版（檔案 2024/12 更新）。",
+   "source": "https://cdn.turkishairlines.com/m/40f0c8058e683a07/original/Tariff-Canada-Uptaded-27-12-2024.pdf",
+   "quote": "2 pieces of checked baggage of which the total of the 3 dimensions does not exceed 158 cm (62 inches) provided that weight does not exceed 32 kgs (70 lbs.)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CA",
+    "MX",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA",
+    "PA",
+    "JP",
+    "NG",
+    "MG",
+    "SL",
+    "SD",
+    "MU",
+    "NE",
+    "CI",
+    "GH",
+    "ML",
+    "BF",
+    "CD",
+    "CG",
+    "BJ",
+    "SN",
+    "CM",
+    "GA",
+    "MR",
+    "AO",
+    "GM",
+    "ER",
+    "TD",
+    "GN",
+    "SC",
+    "KM"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "件數為第三方資料；計件航點取自官方加拿大運價規則，每件 32 公斤為官網規定。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "Business: 2 x 32 kg (piece routes)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "計重航線 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "notes": "官方運價規則 2023/3 版的基本額度，實際依航線而定。",
+   "source": "https://cdn.turkishairlines.com/m/40f0c8058e683a07/original/Tariff-Canada-Uptaded-27-12-2024.pdf",
+   "quote": "The free baggage allowance ... paying the adult business class fare, except as otherwise provided, will be 30 kilograms (66 pounds)."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "計重航線 40 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 40,
+   "rbd": true,
+   "maxLinearCm": 158,
+   "notes": "第三方資料，實際依航線而定。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "Business: Weight routes: 40 kg. Piece routes: 2 x 32 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoFly"
+   ],
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "TR"
+   ],
+   "pieces": 0,
+   "notes": "第三方以官網試算器查 2026/12/16 倫敦至伊斯坦堡的結果，回程未查。",
+   "source": "https://airadvisor.com/en/baggage-allowance/turkish-airlines",
+   "quote": "London to Istanbul: EcoFly 0 kg, ExtraFly 23 kg, FlexFly 23 kg, PrimeFly 30 kg",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ExtraFly",
+    "FlexFly"
+   ],
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "TR"
+   ],
+   "totalKg": 23,
+   "maxLinearCm": 158,
+   "notes": "第三方以官網試算器查 2026/12/16 倫敦至伊斯坦堡的結果，回程未查。",
+   "source": "https://airadvisor.com/en/baggage-allowance/turkish-airlines",
+   "quote": "London to Istanbul: EcoFly 0 kg, ExtraFly 23 kg, FlexFly 23 kg, PrimeFly 30 kg",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "PrimeFly"
+   ],
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "TR"
+   ],
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "第三方以官網試算器查 2026/12/16 倫敦至伊斯坦堡的結果，回程未查。",
+   "source": "https://airadvisor.com/en/baggage-allowance/turkish-airlines",
+   "quote": "London to Istanbul: EcoFly 0 kg, ExtraFly 23 kg, FlexFly 23 kg, PrimeFly 30 kg",
+   "oneWay": true
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoFly"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@GCC"
+   ],
+   "oneWay": true,
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "except": [
+    "TR",
+    "JP"
+   ],
+   "notes": "第三方引用官網試算器，限歐洲出發。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "From Europe: EcoFly 20 kg · ExtraFly 25 · FlexFly 30 · PrimeFly 40 · from Istanbul 23 / 30 / 35 / 40"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoFly"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@GCC"
+   ],
+   "oneWay": true,
+   "totalKg": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "JP"
+   ],
+   "notes": "第三方引用官網試算器，限伊斯坦堡出發。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "From Europe: EcoFly 20 kg · ExtraFly 25 · FlexFly 30 · PrimeFly 40 · from Istanbul 23 / 30 / 35 / 40"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ExtraFly"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@GCC"
+   ],
+   "oneWay": true,
+   "totalKg": 25,
+   "maxLinearCm": 158,
+   "except": [
+    "TR",
+    "JP"
+   ],
+   "notes": "第三方引用官網試算器，限歐洲出發。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "From Europe: EcoFly 20 kg · ExtraFly 25 · FlexFly 30 · PrimeFly 40 · from Istanbul 23 / 30 / 35 / 40"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ExtraFly"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@GCC"
+   ],
+   "oneWay": true,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "except": [
+    "JP"
+   ],
+   "notes": "第三方引用官網試算器，限伊斯坦堡出發。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "From Europe: EcoFly 20 kg · ExtraFly 25 · FlexFly 30 · PrimeFly 40 · from Istanbul 23 / 30 / 35 / 40"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "FlexFly"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@GCC"
+   ],
+   "oneWay": true,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "except": [
+    "TR",
+    "JP"
+   ],
+   "notes": "第三方引用官網試算器，限歐洲出發。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "From Europe: EcoFly 20 kg · ExtraFly 25 · FlexFly 30 · PrimeFly 40 · from Istanbul 23 / 30 / 35 / 40"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "FlexFly"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@GCC"
+   ],
+   "oneWay": true,
+   "totalKg": 35,
+   "maxLinearCm": 158,
+   "except": [
+    "JP"
+   ],
+   "notes": "第三方引用官網試算器，限伊斯坦堡出發。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "From Europe: EcoFly 20 kg · ExtraFly 25 · FlexFly 30 · PrimeFly 40 · from Istanbul 23 / 30 / 35 / 40"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "PrimeFly"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@GCC"
+   ],
+   "oneWay": true,
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "except": [
+    "TR",
+    "JP"
+   ],
+   "notes": "第三方引用官網試算器，限歐洲出發。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "From Europe: EcoFly 20 kg · ExtraFly 25 · FlexFly 30 · PrimeFly 40 · from Istanbul 23 / 30 / 35 / 40"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "PrimeFly"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@GCC"
+   ],
+   "oneWay": true,
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "except": [
+    "JP"
+   ],
+   "notes": "第三方引用官網試算器，限伊斯坦堡出發。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "From Europe: EcoFly 20 kg · ExtraFly 25 · FlexFly 30 · PrimeFly 40 · from Istanbul 23 / 30 / 35 / 40"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoFly"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "EG",
+    "LY",
+    "MA",
+    "TN"
+   ],
+   "except": [
+    "CY"
+   ],
+   "pieces": 0,
+   "notes": "第三方資料。其他票種公斤數只有約略值，未列。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "Short-haul (Istanbul or Europe to nearby Europe, the Caucasus, North Africa): the cheapest EcoFly really is hand baggage only"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 4,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.turkishairlines.com/en-int/any-questions/carry-on-baggage/",
+   "quote": "one piece of cabin baggage with a maximum dimensions of 23x40x55 cm and a maximum weight of 8 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 4,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.turkishairlines.com/en-int/any-questions/carry-on-baggage/",
+   "quote": "Business Class passengers may carry two cabin bags if the bag sizes and weights do not exceed 23x40x55 and 8 kg (16 kg in total) and one personal item"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 4,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第二件手提須在櫃檯免費託運。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/carry-on-baggage/",
+   "quote": "TSA rules allow one cabin bag and one personal item through security; the second bag travels as free checked baggage"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒在計件航線可託運 1 件 23 公斤，計重航線可託運 10 公斤。EcoFly 票價本身不含託運的航線，嬰兒也沒有額度。另可帶 8 公斤手提行李，以及三邊合計 115 公分以內的嬰兒車，嬰兒車免費託運。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/checked-baggage/",
+   "quote": "One (1) piece (23 kg) of free baggage allowance is offered on lines that are included in the piece baggage application"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限與超重費",
+   "text": "計件航線經濟艙每件 23 公斤、商務艙 32 公斤。23 至 32 公斤的超重行李按件收費。無論計件或計重，單件超過 32 公斤一律不收，須分裝。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/excess-baggage/",
+   "kg": 32,
+   "fee": "土耳其出發或抵達 100 美元，經土耳其轉機 120 美元（每件）",
+   "quote": "100 USD is charged per piece ... 23-32 kg; on beyond flights (e.g. FRA-LAX), 120 USD"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "三邊合計超過 158 公分、未滿 292 公分的行李按件收超大費，免費額度內的行李也要收，經濟艙與商務艙相同。超過 292 公分不收。費用可能依行程與日期不同。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/checked-baggage/",
+   "maxLinearCm": 292,
+   "fee": "土耳其往返 110 美元、轉機 150 美元、國內線 1,000 里拉",
+   "quote": "Oversize baggage fees are 110 USD for local flights ... 150 USD for beyond flights ... and 1,000 TRY for domestic flights"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購行李",
+   "text": "可在官網或 App 加購，國內線最晚起飛前 60 分鐘、國際線 75 分鐘。一次可買 3 至 230 公斤或 1 至 10 件，計件航線每件 23 公斤。費率依航線與票種而定，須用官網試算器查。嬰兒不能加購。",
+   "source": "https://www.turkishairlines.com/en-int/terms-and-conditions-for-additional-services/",
+   "quote": "Minimum 3 kg or 1 piece, maximum 230 kg or 10 pieces of extra baggage can be purchased at one time"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材不算在一般託運額度內，另按件收費，須事先申請。部分航線與器材有優惠：國際線一套滑雪或雪板裝備可用免費方案至 2027 年底，須在起飛前 48 小時預約，限 23 公斤。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/sports-equipment/",
+   "fee": "國內線高爾夫、衝浪板與其他器材每件 850 里拉",
+   "quote": "one set of ski/snowboard equipment can be transported free of charge on international flights until December 31, 2027"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車與高爾夫球具優惠",
+   "text": "2027 年底前，多數國際航點出發可免費託運一台自行車，土耳其、北賽普勒斯等出發地除外，電動自行車不收。國際線一套高爾夫球具也免費。超過一件要付運動器材費。",
+   "source": "https://www.turkishairlines.com/en-ro/any-questions/sports-equipment/bicycle/",
+   "scope": "international",
+   "quote": "One bicycle travels free on most network departures, excluding Türkiye, Antalya, Alanya (Gazipaşa), Adana, Kayseri, TRNC, and Nevşehir"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "含琴盒三邊合計 118 公分以內、8 公斤以內的樂器可當手提。較大的樂器可加買座位，上限 140×42×25 公分、75 公斤，大提琴須在起飛前 48 小時向營業處預訂。託運樂器須用硬殼箱。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/musical-instruments",
+   "quote": "Including the carrying case, the total dimensions of the musical instrument cannot exceed 118 cm (width + length + height)."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多 2 個行動電源，每個不超過 100 Wh，只能放客艙。須放在前方座位下或椅背袋，不可放頭頂置物櫃，全程不可充電，也不可用來替其他裝置充電。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/restrictions/",
+   "quote": "carried up to a maximum of 2 pieces per passenger, with a lithium-ion rating of 100 Wh or less"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "星空聯盟金卡會員在計件航線多 1 件，計重航線多 20 公斤，加在機票原有的託運額度上。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/checked-baggage/",
+   "quote": "Star Alliance Gold Card holders have the right to carry +1 extra baggage in the Piece System and +20kg in the Weight System"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "學生票",
+   "text": "通過學生身分驗證的會員購買學生票，國際線計重航線可託運 40 公斤，計件航線 2 件各 23 公斤。國內線加購行李另有折扣。",
+   "source": "https://www.turkishairlines.com/en-int/student-flight-discount/",
+   "quote": "40 kg baggage allowance on international flights (2x23 kg on routes where the piece concept applies)"
+  },
+  {
+   "category": "route",
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "EG",
+    "LY",
+    "MA",
+    "TN"
+   ],
+   "except": [
+    "CY"
+   ],
+   "scope": "international",
+   "cabins": [
+    "economy"
+   ],
+   "title": "短程國際線票種差異",
+   "text": "第三方整理指出，土耳其與歐洲、高加索、北非之間，EcoFly 只含手提，不含託運。ExtraFly 約 20 至 23 公斤，PrimeFly 約 25 至 30 公斤。官網沒有公布完整表格，請以機票為準。",
+   "source": "https://aifly.one/guides/turkish-airlines-baggage-allowance/",
+   "quote": "Checked — weight concept, short/medium-haul: ExtraFly ~20 kg · PrimeFly ~25-30 kg (EcoFly intl: none)"
+  },
+  {
+   "category": "route",
+   "from": [
+    "BR",
+    "AR"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "巴西與阿根廷出發",
+   "text": "從巴西或阿根廷出發、前往土耳其或經土耳其轉機的行程，經濟艙與商務艙每件託運行李上限都是 32 公斤。",
+   "source": "https://www.turkishairlines.com/en-int/any-questions/baggage-information/usa-free-baggage-rules/",
+   "oneWay": true,
+   "kg": 32,
+   "scope": "international",
+   "quote": "on journeys starting in Brazil or Argentina ... each piece may be no heavier than 32 kg in both Economy Class and Business Class"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯程與升艙",
+   "text": "與他航聯程時，依主要承運人的行李規定；往返美國或加拿大則依第一家行銷承運人。付費升等商務艙仍用原經濟艙票的託運額度。",
+   "source": "https://www.turkishairlines.com/en-int/terms-and-conditions-for-additional-services/",
+   "quote": "In business upgrade transactions, the baggage allowances of the Economy Class booking is valid"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "貓、狗與小型鳥類可帶入客艙，連同提籠不超過 8 公斤，提籠上限 40×30×23 公分。託運寵物連籠上限 50 公斤，籠子上限 125×75×75 公分。飛往英國的航班不收寵物，費用依航線計算。",
+   "source": "https://www.turkishairlines.com/en-int/terms-and-conditions-for-additional-services/",
+   "quote": "The total weight, including the pet carrier, cannot exceed 8 kg"
+  }
+ ],
+ "gaps": [
+  "複核時官網完全連不上。託運、超額、條款與學生票頁以先前直接下載的內容核對；手提、票價、美國行李、運動器材、樂器、行動電源頁只有搜尋摘要，其中手提、國內線與美國額度另有第三方佐證。",
+  "亞洲與波斯灣往歐洲或土耳其方向（含台灣出發）的經濟艙公斤數查不到，checked 未列。中亞、伊拉克、以色列、約旦、黎巴嫩與計重制非洲航點也沒有資料。",
+  "土耳其與歐洲、高加索、北非之間只確認 EcoFly 不含託運；ExtraFly、PrimeFly 只有第三方約略值，寫在特殊規則，因此這些航線不列完整票種組合。",
+  "中南美與非洲計件航線的經濟艙 2 件只有第三方資料，另有一說 EcoFly 為 0 件，未能以官網確認。日本是計件航線，經濟艙件數未查到。",
+  "加拿大運價規則 PDF 內文為 2023/3/28 生效的第 4 版，檔名標示 2024/12 更新。商務艙計重 30 公斤出自該文件，第三方 2026/8 則寫 40 公斤，兩者並列。",
+  "美國往返經濟艙 1 或 2 件的航線分界官網沒有公布，第三方指最低價票多為 1 件。",
+  "加拿大運價規則寫 23 至 32 公斤超重費 80 美元，官網超額行李頁為 100／120 美元，採較新的官網頁。",
+  "運動器材國內線費用，官網土耳其站舊頁為 500 里拉，國際站為 850 里拉，採後者。滑雪優惠期限部分站仍寫 2026 年底。"
+ ]
+}

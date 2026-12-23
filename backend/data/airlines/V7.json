@@ -1,0 +1,248 @@
+{
+  "iata": "V7",
+  "name": "Volotea 航空",
+  "nameEn": "Volotea",
+  "country": "ES",
+  "website": "https://www.volotea.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.volotea.com/en/legal-conditions/conditions-of-carriage/",
+    "https://www.volotea.com/en/service-fees/",
+    "https://www.volotea.com/en/baggage/",
+    "https://partners.volotea.com/en/agencies/baggage-allowance/",
+    "https://www.volotea.com/en/your-booking/special-assistance/",
+    "https://www.volotea.com/es/combo/",
+    "https://www.volotea.com/en/contact/article/7406089088401-what-baggage-can-babies-carry",
+    "https://www.volotea.com/en/megavolotea/",
+    "https://www.volotea.com/en/families/",
+    "https://www.aeroroutes.com/eng/261210-v7ns27",
+    "https://en.ilsole24ore.com/art/sardinia-starts-new-air-territorial-continuity-season-AIKO8sBC",
+    "https://partners.volotea.com/en/groups/group-luggage-policy/"
+  ],
+  "notes": "只有一種票價，不含託運行李，國內線與國際線相同。託運、優先登機與 Combo 組合都是付費加購，不算免費額度。volotea.com 擋下自動讀取，該站規則取自搜尋引擎顯示的官網內容，整理與核對時都未能開啟原頁；合作夥伴網站的行李頁（2023 年版）有直接讀取，數字一致。費用為起價，會隨航線與購買時間變動。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.volotea.com/en/legal-conditions/conditions-of-carriage/",
+      "quote": "Volotea Fares do not include the carriage of baggage other than cabin baggage"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 10,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://partners.volotea.com/en/agencies/baggage-allowance/",
+      "quote": "all our customers can bring on board for free a small bag (dimensions 40x30x20 cm, maximum permitted weight 10kg), that must fit under the seat in front of you"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "title": "加購登機箱（優先登機）",
+      "text": "加購優先登機後，可多帶 1 件 55×40×25 公分的登機箱上機，與座位下小包合計不得超過 10 公斤。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://partners.volotea.com/en/agencies/baggage-allowance/",
+      "quote": "If the passenger wishes to carry it onboard, a priority boarding needs to be booked. Both pieces must not exceed a maximum combined weight of 10 kg."
+    },
+    {
+      "category": "extra_piece",
+      "title": "加購託運行李",
+      "text": "可加購 10、20 或 25 公斤的託運行李，起飛前 2.5 小時截止。每人最多 5 件，合計 50 公斤。線上購買比機場便宜，第 2 件起每件另加 10 歐元。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "每航段線上起價：10 公斤 6 歐元、20 公斤 10 歐元、25 公斤 14 歐元；機場：45、75、75 歐元",
+      "source": "https://partners.volotea.com/en/agencies/baggage-allowance/",
+      "quote": "Each passenger can check in up to five pieces of luggage to a maximum of 50kg per passenger. It is possible to add to bookings bags weighing 10kg, 20kg or 25kg."
+    },
+    {
+      "category": "extra_piece",
+      "title": "登機門行李罰款",
+      "text": "在登機門才發現行李超過尺寸，或票價未包含該件行李，會改為託運並收費。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "每件每航段 65 歐元",
+      "source": "https://www.volotea.com/en/service-fees/",
+      "quote": "Bag fee at the boarding gate applies when a bag exceeds the specified dimensions or is not included"
+    },
+    {
+      "category": "overweight",
+      "title": "超重費與單件上限",
+      "text": "託運行李超過購買的重量時，按公斤收超重費，單件最多 32 公斤。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "每公斤 12 歐元",
+      "source": "https://partners.volotea.com/en/agencies/baggage-allowance/",
+      "quote": "they will have to pay an additional €12 for each extra kg they carry, up to a maximum of 32kg per bag"
+    },
+    {
+      "category": "sports",
+      "title": "運動器材",
+      "text": "衝浪板、滑雪板、風浪板、高爾夫球袋與自行車須加購特殊行李，單件上限 32 公斤，超過的部分每公斤收 12 歐元。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "每件每航段線上 60 歐元；機場 80 歐元",
+      "source": "https://partners.volotea.com/en/agencies/baggage-allowance/",
+      "quote": "Passengers can check in special baggage such as sports equipment (surfboards or snowboards, windsurf boards, golf bags, bicycles) and musical instruments for 60€ per flight"
+    },
+    {
+      "category": "instrument",
+      "title": "樂器",
+      "text": "託運樂器比照特殊行李收費，單件上限 32 公斤。體積超過隨身尺寸又不能託運的樂器，須在 24 小時前通知並另外付費，才能帶進客艙。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "fee": "託運每航段線上 60 歐元；機場 80 歐元",
+      "source": "https://partners.volotea.com/en/agencies/baggage-allowance/",
+      "quote": "special baggage such as sports equipment ... and musical instruments for 60€ per flight"
+    },
+    {
+      "category": "infant",
+      "title": "嬰兒行李與嬰兒車",
+      "text": "嬰兒沒有自己的行李額度，但可免費託運 2 件嬰兒用品，例如嬰兒車、汽車座椅或折疊嬰兒床，須在報到櫃檯登記。折疊後不超過 55×40×25 公分的嬰兒車可帶上機，但會取代大人的登機箱。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.volotea.com/en/legal-conditions/conditions-of-carriage/",
+      "quote": "Infants do not qualify for any baggage allowance."
+    },
+    {
+      "category": "mobility",
+      "title": "輪椅與輔具",
+      "text": "需要特殊協助的旅客可免費攜帶 2 件輔具，例如輪椅或助行器，須在起飛前 48 小時通知。可拆式鋰電池須拆下並放入保護袋，上限 300 瓦時；備用電池限 1 個 300 瓦時或 2 個各 160 瓦時以下。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.volotea.com/en/your-booking/special-assistance/",
+      "quote": "they can bring up to two-mobility equipment (wheelchair, walker ...) free of charge"
+    },
+    {
+      "category": "battery",
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用鋰電池限 100 瓦時以下，每人最多 2 個，只列為可放手提行李。電極要做好防短路保護，例如貼膠帶或逐一裝袋。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.volotea.com/en/legal-conditions/conditions-of-carriage/",
+      "quote": "Power banks and spare batteries, ≤ 100 Wh ≤ 2 g ... Maximum 2 per person"
+    },
+    {
+      "category": "extra_piece",
+      "title": "Combo 付費組合",
+      "text": "Combo basic 含一般選位與改期彈性，不含託運行李。Combo plus 每人另含 1 件 20 公斤託運行李與優先登機。這是付費加購，每筆訂位要分別購買。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.volotea.com/es/combo/",
+      "quote": "Incluye además una maleta facturada por pasajero"
+    },
+    {
+      "category": "other",
+      "title": "旅行社與團體訂位",
+      "text": "透過旅行社平台或團體平台訂位時，另含 1 件 55×40×25 公分的手提行李，須在報到櫃檯免費託運，要帶上機須加購優先登機。旅行社訂位與座位下小包合計不得超過 10 公斤，團體訂位則是這件上限 10 公斤。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://partners.volotea.com/en/agencies/baggage-allowance/",
+      "quote": "If the booking has been made on our web agencies or through the group platform, a second piece of hand luggage is included"
+    },
+    {
+      "category": "member",
+      "title": "Megavolotea 會員",
+      "text": "付費會員 Megavolotea Plus 可免費帶 10 公斤登機箱並優先登機。一般 Megavolotea 會員也可帶登機箱，但機上沒有空間時會免費改為託運。",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "source": "https://www.volotea.com/en/baggage/",
+      "quote": "free 10kg cabin baggage and priority boarding, as well as other exclusive discounts and benefits for its members"
+    }
+  ],
+  "gaps": [
+    "volotea.com 有防機器人機制，直接讀取為空白頁，因此行李頁、費用頁與運送條款未能逐字核對，只依搜尋結果顯示的內容。",
+    "加購託運的線上起價有兩種：費用頁為 6、10、14 歐元，行李頁為 9、14、19 歐元。採用搜尋結果中較新的費用頁。",
+    "查不到託運行李的長寬高上限與超大行李費。",
+    "Combo 頁的內容約為兩年前版本，20 公斤額度可能已變更。",
+    "嬰兒隨行的說法不一致：法文說明頁指同行大人含優先登機，可帶 10 公斤登機箱與 5 公斤嬰兒用品包；英文條款未提。",
+    "義大利薩丁尼亞公共服務航線的票價曾含 1 件 25 公斤託運，官網仍有說明頁。2026 年 3 月起這些航線改由其他航空營運，故未列入；無法確認 Volotea 是否仍有這類票價。",
+    "運送條款寫加購的託運行李每件不得超過 20 公斤，另付費可到 32 公斤；費用頁與合作夥伴頁則有 25 公斤的選項。採費用頁。",
+    "官網有寵物上機頁，但搜尋結果沒有顯示內容，故未收錄寵物規定。"
+  ]
+}

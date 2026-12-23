@@ -1,0 +1,306 @@
+{
+  "iata": "OE",
+  "name": "FLYONE 羅馬尼亞航空",
+  "nameEn": "FLYONE Romania",
+  "country": "RO",
+  "website": "https://flyone.eu",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://flyone.eu/en/How-to-book/Fare-Families",
+    "https://flyone.eu/en/Before-flights/Baggage",
+    "https://flyone.eu/en/FLYONE-FEES",
+    "https://flyone.eu/en/About-FLYONE/General-Rules-FLYONE-Airlines",
+    "https://flyone.eu/en/How-to-book/Passenger-Types",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=OE"
+  ],
+  "notes": "OE 原為奧地利 Laudamotion 的代碼，IATA 現登記為 Fly One Airlines S.R.L.（羅馬尼亞）。Lauda Europe 改列 LW。票種規則取自官網票種頁的「FLYONE Romania (OE)」段落；加購與特殊行李規則為 FLYONE 集團各公司共用頁面。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "LIGHT",
+        "STANDARD",
+        "LOYAL",
+        "ADVANTAGE"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "LIGHT",
+        "STANDARD"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://flyone.eu/en/Before-flights/Baggage",
+      "quote": "Standard (up to 25 kg): not included / not included / included / included; Heavier (up to 30 kg): not included / not included / not included / included"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "LOYAL"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 25,
+      "source": "https://flyone.eu/en/How-to-book/Fare-Families",
+      "quote": "FLYONE Romania (OE) … LOYAL fares include: … Standard checked bag up to 25 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "ADVANTAGE"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 30,
+      "notes": "官網同時列出 25 公斤與 30 公斤兩項，未說明是否可帶 2 件，此處保守以 1 件 30 公斤計。",
+      "source": "https://flyone.eu/en/How-to-book/Fare-Families",
+      "quote": "FLYONE Romania (OE) … ADVANTAGE fares include: … Standard checked bag up to 25 kg / Standard checked bag up to 30 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "LIGHT"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://flyone.eu/en/How-to-book/Fare-Families",
+      "quote": "Small cabin bag up to 90 cm (40x30x20cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "STANDARD",
+        "LOYAL",
+        "ADVANTAGE"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "maxLinearCm": 120,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://flyone.eu/en/How-to-book/Fare-Families",
+      "quote": "Small cabin bag up to 90 cm (40x30x20cm) / Large cabin bag up to 10 kg and 120 cm (55x40x25cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "未滿 2 歲的嬰兒可帶最多 10 公斤行李，另可帶 1 台折疊式嬰兒車。飛行途中需要的嬰兒食品與小型嬰兒提籃也可帶上機。",
+      "kg": 10,
+      "source": "https://flyone.eu/en/Before-flights/Baggage",
+      "quote": "Children under two years are allowed a folding stroller and up 10 kg baggage."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車免費",
+      "text": "12 歲以下兒童的嬰兒車免費運送，線上預訂或在機場辦理都不收費。折疊式嬰兒車在登機前交給工作人員。",
+      "fee": "免費",
+      "source": "https://flyone.eu/en/FLYONE-FEES",
+      "quote": "Stroller (for Children up to 12 years old) … per stroller, per flight: Free"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "託運行李依每件重量上限計價，分 20、25、30 公斤三級。機場購買較貴。",
+      "fee": "20 kg EUR 25–80、25 kg EUR 32–90、30 kg EUR 37–120；機場 EUR 50–240（每件每航段）",
+      "source": "https://flyone.eu/en/FLYONE-FEES",
+      "quote": "Small checked bag up to 20kg … 25-80 EUR; airport 50-160 EUR"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購大型登機箱",
+      "text": "LIGHT 票可加購 1 件 10 公斤、55×40×25 公分的登機箱。",
+      "fee": "線上 EUR 20–40，機場 EUR 40–80（每人每航段）",
+      "source": "https://flyone.eu/en/FLYONE-FEES",
+      "quote": "Large Cabin bag up to 10kg (55x40x25)cm … 20-40 EUR; airport 40-80 EUR"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "登機門行李費",
+      "text": "隨身行李超過規定時，會在登機門收費並改為託運。",
+      "fee": "EUR 80–210（每件每航段）",
+      "source": "https://flyone.eu/en/Before-flights/Baggage",
+      "quote": "A special “gate baggage fee” between 80 EUR and 210 EUR will be charged while boarding"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "每件託運行李各自計重，不能合併。單件超過 30 公斤須分裝成兩件以上；超過所購額度時，在機場按件補費。",
+      "kg": 30,
+      "fee": "超重 10 公斤內 EUR 45–90，20 公斤內 EUR 80–160（每件每航段）",
+      "source": "https://flyone.eu/en/Before-flights/Baggage",
+      "quote": "In case your baggage weighs more than 30 kg, it needs to be repacked in two or more separate bags."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "滑雪、高爾夫、自行車、釣具等運動器材須另外付費，每件最多 30 公斤，不含在託運額度內。自行車須把手轉正固定、拆下踏板並放掉輪胎的氣。收費表只列 STANDARD、LOYAL、ADVANTAGE 票，LIGHT 票請先向航空公司確認。",
+      "kg": 30,
+      "fee": "預購 EUR 40–120，機場 EUR 90–240（每件每航段）",
+      "source": "https://flyone.eu/en/FLYONE-FEES",
+      "quote": "Sport equipment up to 30kg online and non-airport per equipment, per flight 40-120 EUR; airport 90-240 EUR"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器與易碎品加購座位",
+      "text": "樂器等大型或易碎物品可加購座位帶上客艙，須事先取得航空公司確認。每件最重 75 公斤，尺寸須能放在座位上。",
+      "kg": 75,
+      "fee": "適用票價全額加公司附加費",
+      "source": "https://flyone.eu/en/Before-flights/Baggage",
+      "quote": "The maximum admissible weight for each luggage unit must not exceed 75 kg and its dimensions must allow its placing on the passenger seat."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能放隨身行李，每人合計最多 2 顆，機上不可充電。電子菸也須隨身攜帶，機上不可使用或充電。",
+      "source": "https://flyone.eu/en/About-FLYONE/General-Rules-FLYONE-Airlines",
+      "quote": "Spare batteries and power banks must be transported in the passenger’s carry-on baggage. A maximum of two batteries per passenger is permitted."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅、輔具與導盲犬",
+      "text": "行動不便旅客可另帶 1 台輪椅或 1 副拐杖等輔具，輪椅放貨艙。請在起飛 72 小時前告知尺寸、重量與電池規格；鋰電池輪椅限 2 顆各 160 Wh，或 1 顆 300 Wh。導盲犬與服務犬經同意可免費進客艙。",
+      "source": "https://flyone.eu/en/How-to-book/Passenger-Types",
+      "quote": "Electric wheelchair equipped with a lithium-ion battery … a maximum of two batteries of up to 160 Wh each, or one battery of up to 300 Wh."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "貓狗進客艙",
+      "text": "只接受貓狗進客艙，每人 1 隻，須在起飛至少 24 小時前登記並取得同意。寵物連同籠子最重 8 公斤，籠子最大 50×40×25 公分。往返英國、愛爾蘭、阿聯與葡萄牙的航班不接受寵物。",
+      "kg": 8,
+      "maxLinearCm": 115,
+      "fee": "EUR 70–140（費用表；旅客類型頁寫 EUR 70–210）",
+      "source": "https://flyone.eu/en/How-to-book/Passenger-Types",
+      "quote": "must not exceed 8 kg and 115 cm (50 x 40 x 25)"
+    }
+  ],
+  "gaps": [
+    "ADVANTAGE 票在英、羅、義、德文頁都同時列出 25 與 30 公斤託運行李，沒說明是 2 件或 1 件。同一清單也並列 7 天前與 30 天前報到，像逐級累加的寫法，故保守採 1 件 30 公斤；第三方 CharterShop 則寫 25 與 30 公斤各 1 件。",
+    "官網未公布託運行李的尺寸上限，也沒有獨立的超大行李費。",
+    "運送條款寫鋰電池上限為 0.3 公克或 2.7 Wh，與一般行動電源規格明顯不符，疑為誤植，未列入規則。",
+    "寵物費用矛盾：費用表與行李頁為 EUR 70–140，旅客類型頁為 EUR 70–210。",
+    "行李頁說隨身行李只能帶 1 件，票種頁則列 STANDARD 以上另含 10 公斤登機箱，採票種頁。",
+    "OE 運送條款寫同行旅客可合併計算免費額度，行李頁則寫每件重量不得合併，採較具體的行李頁。",
+    "官網未標示 OE 航班座位下小包的重量上限，只有尺寸。"
+  ]
+}

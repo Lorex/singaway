@@ -1,0 +1,217 @@
+{
+  "iata": "B9",
+  "name": "伊朗旅遊航空",
+  "nameEn": "Iran Airtour",
+  "country": "IR",
+  "website": "https://www.iranairtour.ir",
+  "status": "active",
+  "sources": [
+    "https://www.flytoday.ir/airline/%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D9%84%DB%8C%D8%B7-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%AA%D9%88%D8%B1",
+    "https://respina24.ir/iranairtour",
+    "https://www.trip.ir/blog/207/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%AA%D9%88%D8%B1",
+    "https://www.eligasht.com/airline/iran-air-tour/",
+    "https://www.eligasht.com/Blog/travelguide/%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7%DB%8C%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1-%D8%AA%D9%88%D8%B1/",
+    "https://ghasedak24.com/mag/travel-guide/flight-extra-baggage-fees/",
+    "https://www.alibaba.ir/airlines/iranairtour",
+    "https://www.booking.ir/articles/available-international-flights-from-iran-155095/",
+    "https://en.wikipedia.org/wiki/Iran_Airtour"
+  ],
+  "notes": "全部為第三方資料：官網 iranairtour.ir 連線逾時，無法讀取，改用伊朗訂票平台（flytoday、respina24、trip.ir、eligasht、ghasedak24）整理的規則並互相比對。經濟艙國內 20 公斤、國際 30 公斤各平台大致一致；商務艙各平台有出入。商務艙手提的合計 115 公分取自 flytoday 不分艙等的說明，7 公斤取自 respina24。實際額度以機票所載為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IR"
+      ],
+      "to": [
+        "IR"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://www.flytoday.ir/airline/%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D9%84%DB%8C%D8%B7-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%AA%D9%88%D8%B1",
+      "quote": "پروازهای داخلی 20 کیلوگرم و برای پروازهای خارجی 30 کیلوگرم است."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "source": "https://www.flytoday.ir/airline/%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D9%84%DB%8C%D8%B7-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%AA%D9%88%D8%B1",
+      "quote": "پروازهای داخلی 20 کیلوگرم و برای پروازهای خارجی 30 کیلوگرم است."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IR"
+      ],
+      "to": [
+        "IR"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "source": "https://respina24.ir/iranairtour",
+      "quote": "اگر بلیط بیزینس کلاس ایرتور را خریداری کنید تا 30 کیلوگرم بار می توانید همراه داشته باشید."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "source": "https://respina24.ir/iranairtour",
+      "quote": "با بلیط اکونومی کلاس حداکثر 30 کیلوگرم و با بلیط بیزینسی حداکثر 40 کیلوگرم بار حمل کنید."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxLinearCm": 115,
+      "source": "https://www.flytoday.ir/airline/%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D9%84%DB%8C%D8%B7-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%AA%D9%88%D8%B1",
+      "quote": "حداکثر 5 کیلوگرم است. ابعاد آن نیز نباید از 115 سانتی‌متر تجاوز کند."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "source": "https://respina24.ir/iranairtour",
+      "quote": "بار قابل حمل داخل کابین برای اکونومی کلاس حداکثر 5 کیلوگرم و برای بیزنس حداکثر 7 کیلوگرم است.",
+      "maxLinearCm": 115
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "未滿 2 歲嬰兒託運額度",
+      "text": "未滿 2 歲嬰兒在國內線與國際線都可託運 10 公斤，另可帶一台折疊式嬰兒車（第三方資料）。",
+      "kg": 10,
+      "source": "https://www.trip.ir/blog/207/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%AA%D9%88%D8%B1",
+      "quote": "بار مجاز برای کودکان زیر 2 سال … 10 کیلوگرم به همراه یک کالسکه ی تاشو می باشد."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動輔具",
+      "text": "行動不便旅客除免費額度外，可另帶一張一般輪椅或其他必要的行動輔具，合計最多 20 公斤（第三方資料）。",
+      "kg": 20,
+      "source": "https://www.trip.ir/blog/207/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%AA%D9%88%D8%B1",
+      "quote": "یک صندلی چرخ ‌دار معمولی با هر وسیله ‌ی دیگری که برای حرکت به آن نیاز دارند را می توانند تا حداکثر 20 کیلوگرم به همراه داشته باشند."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李費",
+      "text": "超出免費額度的行李按公斤收費，訂票平台列出的費率是每公斤收該航線普通全票價的 1%。國際線以歐元、國內線以里亞爾計價（第三方資料）。",
+      "fee": "每公斤為該航線普通全票價的 1%",
+      "source": "https://respina24.ir/iranairtour",
+      "quote": "هزینه ای معادل یک درصد نرخ تمام بهای درجه عادی در همان مسیر"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件行李上限",
+      "text": "訂票平台提醒，單件行李在部分情況下不得超過 32 公斤，付費也不收（第三方資料）。",
+      "kg": 32,
+      "source": "https://www.eligasht.com/airline/iran-air-tour/",
+      "quote": "حداکثر وزن مجاز برای هر قطعه بار نباید از ۳۲ کیلوگرم بیشتر شود، حتی با پرداخت هزینه."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物只能放貨艙",
+      "text": "寵物不能進客艙，只能放在貨艙運送，出發前要先聯絡航空公司登記。重量連同籠子與包裝一起計算，未滿 5 公斤以 5 公斤計費，鳥類以實際重量的 2 倍計算（第三方資料）。",
+      "source": "https://respina24.ir/iranairtour",
+      "quote": "حداقل وزن قابل محاسبه برای حمل حیوانات خانگی 5 کیلوگرم است … وزن پرندگان 2 برابر وزنشان محاسبه می شود."
+    }
+  ],
+  "gaps": [
+    "官網 iranairtour.ir 連線逾時，所有規則都沒有官方原文可核對。",
+    "國內線商務艙：respina24 與 eligasht 部落格寫 30 公斤（後者稱引自官網），eligasht 航空公司頁寫 20 公斤，採 30 公斤。",
+    "手提：eligasht 航空公司頁寫兩艙都是 7 公斤、55×40×23 公分，其他平台寫經濟艙 5 公斤、合計 115 公分，採後者。",
+    "寵物：eligasht 部落格寫連籠不得超過 5 公斤，其他平台寫 5 公斤是最低計費重量，採後者。民航主管機關 2023 年公告國內線禁止收運寵物，是否仍適用未能確認。",
+    "查不到票種（票價等級）與額度的對應、託運行李尺寸上限、運動器材、樂器與行動電源規定。"
+  ],
+  "checkedOn": "2026-12-23"
+}

@@ -1,0 +1,281 @@
+{
+ "iata": "BB",
+ "name": "Seaborne Airlines",
+ "nameEn": "Seaborne Airlines",
+ "country": "VI",
+ "website": "https://seaborneairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://seaborneairlines.com/baggage-information/",
+  "https://seaborneairlines.com/contract-of-carriage/",
+  "https://seaborneairlines.com/traveling-with-pets/",
+  "https://seaborneairlines.com/corporate-frequent-travel-program/",
+  "https://seaborneairlines.com/fleet/",
+  "https://seaborneairlines.com/check-in-times/",
+  "https://seaborneairlines.com/your-way/",
+  "https://en.wikipedia.org/wiki/Seaborne_Airlines"
+ ],
+ "notes": "目前只飛美屬維京群島聖克羅伊（SSB）與聖湯瑪斯（SPB）之間的水上飛機，機隊為 1 架 Twin Otter，只有經濟艙。一般票價不含託運；手提與個人物品免費，但登機前要交到貨艙。2026/12/26 至 2027/1/4 有臨時行李限制。母公司 Silver Airways 於 2025 年 6 月停業，Seaborne 仍繼續飛行（第三方資料，代碼 BB 亦同）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "VI"
+   ],
+   "to": [
+    "VI"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "notes": "一般公開票價。企業常客方案帳戶票含 1 件，見特殊規則。",
+   "source": "https://seaborneairlines.com/baggage-information/",
+   "quote": "First Checked Bag (up to 50 lbs. 62 linear inches) | FREE | $30"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "VI"
+   ],
+   "to": [
+    "VI"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 14,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 9,
+   "personalCm": [
+    36,
+    36,
+    23
+   ],
+   "notes": "手提 30 磅、個人物品 20 磅，登機前都要放進貨艙。2026/12/26 至 2027/1/4 個人物品上限為 10 磅。",
+   "source": "https://seaborneairlines.com/baggage-information/",
+   "quote": "1 personal item not to exceed 20lbs (size 9″ x 14″ x 14″) and 1 carry on item not to exceed 30lbs (size 22 x 14 x 9)."
+  }
+ ],
+ "special": [
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "年末臨時行李限制",
+   "text": "2026/12/26 至 2027/1/4，超過 50 磅（23 公斤）或 62 英吋（158 公分）的行李、超額行李與占空間的特殊物品都不收。個人物品上限降為 10 磅（約 5 公斤），第 2 件起的託運行李視載重決定是否收運。",
+   "effectiveFrom": "2026-12-26",
+   "source": "https://seaborneairlines.com/baggage-information/",
+   "quote": "Bags over 50 lbs will not be accepted. Bags over 62 linear inches will not be accepted."
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客艙內只能帶手持小物",
+   "text": "水上飛機沒有頭頂置物櫃，客艙內只能帶水瓶、手機、耳機等可拿在手上的物品。手提行李與個人物品登機前要放進容器，由工作人員裝入貨艙。",
+   "source": "https://seaborneairlines.com/baggage-information/",
+   "quote": "Only handheld items are allowed inside the cabin. This includes a water bottle, cellphone, and headphones."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李費",
+   "text": "每件以 50 磅（23 公斤）、總尺寸 62 英吋（158 公分）為限。第 2 件起視空位收運，不保證同班機抵達。櫃檯不收現金，請準備 Visa 或 Mastercard。",
+   "fee": "第 1 件 USD 30、第 2 件 USD 40、第 3 件 USD 150、第 4 件起 USD 200",
+   "source": "https://seaborneairlines.com/baggage-information/",
+   "quote": "Second Checked Bag (up to 50 lbs. 62 linear inches) | $40 | $40"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "超過 50 磅（23 公斤）的行李，除了該件託運費，還要另付超重費。費率表最高只列到 100 磅（約 45 公斤）。",
+   "fee": "51–70 磅加 USD 50；71–100 磅加 USD 100",
+   "source": "https://seaborneairlines.com/baggage-information/",
+   "quote": "Overweight Bag (51-70 lbs. 62 linear inches) Additional service Charge +$50"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "超大行李上限為長 44 × 寬 25 × 高 36 英吋，總和 105 英吋（約 267 公分），除了該件託運費，另收超大費。",
+   "fee": "加 USD 100",
+   "maxLinearCm": 267,
+   "source": "https://seaborneairlines.com/baggage-information/",
+   "quote": "Oversized Bag (L-44\" x W-25\" x H-36\"= 105 linear inches) Additional service Charge +$100"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "企業常客方案",
+   "text": "使用企業常客方案（Corporate Frequent Travel Program）帳戶票的旅客，可免費託運 1 件 50 磅（23 公斤）行李。此方案須先儲值至少 1,000 美元，不是一般公開票價。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://seaborneairlines.com/corporate-frequent-travel-program/",
+   "quote": "Carry-on, personal item and one checked bag (50 lbs and under) for free"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國現役軍人",
+   "text": "美國現役軍人在櫃檯出示有效現役軍人證，可免費託運 2 件，每件 70 磅（32 公斤）、總尺寸 62 英吋（158 公分）以內。眷屬、後備、國民兵與退役軍人不適用，並受行李限制期間的規定約束。",
+   "pieces": 2,
+   "kg": 32,
+   "maxLinearCm": 158,
+   "source": "https://seaborneairlines.com/contract-of-carriage/",
+   "quote": "2 complimentary checked bag allowed up to 70 pounds each with a maximum dimension of 62 linear inches, free of charge"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池與備用電池",
+   "text": "裝在筆電、手機、相機內的鋰電池可以帶上機。未裝在裝置內的備用鋰電池，手提與託運都不可攜帶上這款水上飛機。損壞的電池一律不收。",
+   "source": "https://seaborneairlines.com/contract-of-carriage/",
+   "quote": "DHC-6 Seaplane: Spare or extra lithium, lithium-ion batteries of any kind that are not installed in a device may not be carried aboard."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "禁運鋰電池平衡車",
+   "text": "使用鋰電池的懸浮滑板、平衡車等自平衡載具，手提與託運都不接受。",
+   "source": "https://seaborneairlines.com/contract-of-carriage/",
+   "quote": "These items are prohibited as both carry-on and checked baggage."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材依一般託運行李收費，超重時另加超重費。未裝在硬殼箱內的器材若損壞，航空公司不負責。",
+   "source": "https://seaborneairlines.com/baggage-information/",
+   "quote": "Sports Equipment | Checked Bag + Overweight Service Charges Apply"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具與氧氣設備",
+   "text": "身心障礙旅客攜帶、獲准帶進客艙且放得下的輔具免費，不計入行李額度。運送電動輪椅須在 48 小時前通知。個人氧氣設備不可攜帶或在機上使用，製氧機也包括在內。",
+   "source": "https://seaborneairlines.com/contract-of-carriage/",
+   "quote": "is accepted free of charge and is in addition to normal baggage allowances, provided such aid or device fits in an approved stowage space."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "抱在腿上的嬰兒",
+   "text": "出生 2 天以上、未滿 2 歲嬰兒由 16 歲以上付費旅客抱著可免費搭乘，每位旅客限 1 名。官網沒有另列嬰兒行李額度，也沒有說明嬰兒車是否免費託運，嬰兒車損壞不賠。",
+   "source": "https://seaborneairlines.com/contract-of-carriage/",
+   "quote": "One infant under 2 years of age accompanied by a fare paying Passenger, may be carried at no charge, on his or her lap"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物只能進貨艙",
+   "text": "貓狗須裝硬殼籠放貨艙，每人限 1 籠，每班限 2 籠。籠子最大 32 × 22.5 × 24 英吋。短鼻犬貓不收，行程任一地氣溫高於華氏 85 度也不收。",
+   "fee": "貓狗每隻單程 USD 98；雞每隻單程 USD 30",
+   "source": "https://seaborneairlines.com/traveling-with-pets/",
+   "quote": "Please be advised that PETS are ONLY ALLOWED in the CARGO HOLD"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "槍枝與彈藥只能託運，報到時須申報。槍枝須退膛並放在上鎖的硬殼箱，彈藥每人限 11 磅（5 公斤）。",
+   "source": "https://seaborneairlines.com/contract-of-carriage/",
+   "quote": "Ammunition is limited to 11 lbs./5kgs. per Passenger"
+  }
+ ],
+ "gaps": [
+  "費率表第 3 件寫「Third +」、第 4 件寫「Fourth +」，此處解讀為第 3 件 150 美元、第 4 件起 200 美元。",
+  "運送條款禁止攜帶未裝入裝置的備用鋰電池，但沒有單獨提到行動電源。",
+  "官網沒有嬰兒車、汽車座椅的免費託運規則。",
+  "樂器只有免責說明（未用硬殼箱不賠），沒有尺寸或費用規定。",
+  "行李頁寫接受貓、狗與家庭飼養鳥類，寵物頁寫貓、狗與雞，兩頁不一致。"
+ ]
+}

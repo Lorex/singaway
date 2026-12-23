@@ -1,0 +1,516 @@
+{
+  "iata": "9R",
+  "name": "哥倫比亞國家領土航空",
+  "nameEn": "SATENA",
+  "country": "CO",
+  "website": "https://satena.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+    "https://satena.com/temp/documentos/informacion-legal/contrato-transporte/contrato-transporte-es.pdf",
+    "https://satena.com/temp/documentos/informacion-legal/contrato-transporte-internacional/contrato-transporte-internacional-es.pdf",
+    "https://satena.com/es/centro-de-ayuda/informacion-sobre-equipaje",
+    "https://satena.com/es/centro-de-ayuda/transporte-de-mascotas",
+    "https://satena.com/es/centro-de-ayuda/preguntas-frecuentes",
+    "https://satena.com/es/centro-de-ayuda/destinos-con-condiciones"
+  ],
+  "notes": "只有經濟艙。PLUS、FLEXI、ECONO、BASIC、PROMO 各票種額度相同，差別在航線與機型。官網沒有公布哪些航線由 19 座以下機型執飛，因此一般國內線與卡利航線以機型分列 10 與 15 公斤。國內線依 2026-07-29 生效的票價條件，國際線依 2026-10-03 生效的票價條件。轉機時採兩段中較低的額度。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "20 座以上機型",
+        "19 座以下機型"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "20 座以上機型"
+      ],
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "pieces": 2,
+      "maxCm": [
+        120,
+        60,
+        35
+      ],
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "Todas las rutas permiten hasta 15kg en bodega y 5kg en equipaje de mano",
+      "rbd": true
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "19 座以下機型"
+      ],
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "pieces": 2,
+      "maxCm": [
+        120,
+        60,
+        35
+      ],
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "Hasta 10kg en bodega y 5kg de mano para las rutas operadas en aeronaves con capacidad para 19 pasajeros o menos",
+      "rbd": true,
+      "notes": "LET 410、Beechcraft 1900、Jetstream、Twin Otter 等機型。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BOG"
+      ],
+      "to": [
+        "AUC",
+        "UIB",
+        "APO",
+        "EOH",
+        "MDE"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "pieces": 2,
+      "maxCm": [
+        120,
+        60,
+        35
+      ],
+      "notes": "若臨時改由 19 座以下機型執飛，請先確認是否降為 10 公斤。",
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "Hasta 20kg en bodega y 5kg en equipaje de mano para las siguientes rutas: Bogotá - Arauca, Bogotá - Quibdó, Bogotá - Apartadó, Bogotá - Medellín"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "EOH",
+        "MDE"
+      ],
+      "to": [
+        "APO",
+        "UIB",
+        "NQU"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "pieces": 2,
+      "maxCm": [
+        120,
+        60,
+        35
+      ],
+      "notes": "若臨時改由 19 座以下機型執飛，請先確認是否降為 10 公斤。",
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "Hasta 20kg en bodega y 5kg en equipaje de mano para las siguientes rutas: Medellín - Apartadó, Medellín - Quibdó, Medellín - Nuquí"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "20 座以上機型"
+      ],
+      "from": [
+        "CLO"
+      ],
+      "to": [
+        "FLA",
+        "BSC",
+        "TBD",
+        "GPI",
+        "COG",
+        "TCO",
+        "NVA",
+        "ECR",
+        "IPI",
+        "PTX",
+        "PUU",
+        "NQU"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "pieces": 1,
+      "maxCm": [
+        120,
+        60,
+        35
+      ],
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "Se permiten hasta 15kg en bodega en máximo 1 pieza sin cobro y 5kg en el articulo personal.",
+      "rbd": true
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "19 座以下機型"
+      ],
+      "from": [
+        "CLO"
+      ],
+      "to": [
+        "FLA",
+        "BSC",
+        "TBD",
+        "GPI",
+        "COG",
+        "TCO",
+        "NVA",
+        "ECR",
+        "IPI",
+        "PTX",
+        "PUU",
+        "NQU"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "pieces": 1,
+      "maxCm": [
+        120,
+        60,
+        35
+      ],
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "En aeronave de 19 sillas se permitiran hasta 10kg en bodega.",
+      "rbd": true,
+      "notes": "LET 410、Beechcraft 1900、Jetstream、Twin Otter 等機型。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 23,
+      "pieces": 2,
+      "maxCm": [
+        120,
+        60,
+        35
+      ],
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "Todas las rutas permiten hasta 23kg en bodega máximo en 2 piezas y 5kg en el articulo personal"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        43,
+        34,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        20,
+        15,
+        10
+      ],
+      "source": "https://satena.com/temp/documentos/informacion-legal/contrato-transporte-internacional/contrato-transporte-internacional-es.pdf",
+      "quote": "una (1) pieza de equipaje de mano y un (1) artículo personal… no debe superar los 5 kg… 43 cm de alto, 34 cm de largo y 20 cm de ancho"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "scope": "domestic",
+      "title": "19 座以下小型機",
+      "text": "國內線由 LET 410、Beechcraft 1900、Jetstream 或 Twin Otter 等 19 座以下飛機執飛時，託運上限為 10 公斤，手提為 5 公斤。",
+      "kg": 10,
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "Hasta 10kg en bodega y 5kg de mano para las rutas operadas en aeronaves con capacidad para 19 pasajeros o menos"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "scope": "domestic",
+      "title": "國內線超重費",
+      "text": "超過免費額度時，每公斤收 9,000 哥倫比亞披索，超過 2 件的行李也按公斤收費。麥德林、卡利、波哥大與布卡拉曼加的部分航線較低，每公斤 3,000 至 6,000 披索。",
+      "fee": "COP 9,000／公斤（部分航線 3,000–6,000）",
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "$9.000 por cada kilo extra que supere la franquicia de equipaje permitido según la ruta"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "CLO"
+      ],
+      "to": [
+        "FLA",
+        "BSC",
+        "TBD",
+        "GPI",
+        "COG",
+        "TCO",
+        "NVA",
+        "ECR",
+        "IPI",
+        "PTX",
+        "PUU",
+        "NQU"
+      ],
+      "scope": "domestic",
+      "title": "卡利航線加購第 2 件",
+      "text": "卡利往返圖馬科、瓜比、弗洛倫西亞、伊皮亞萊斯等指定航線，免費託運限 1 件。第 2 件 15 公斤以內收 60,000 哥倫比亞披索。",
+      "kg": 15,
+      "fee": "COP 60,000",
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "La segunda pieza tendra un cobro de $60.000 hasta 15kg."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "title": "國際線超重費",
+      "text": "超過 23 公斤免費額度時，每公斤收 10 美元，超過 2 件的行李也按公斤收費，在機場報到時付款。",
+      "fee": "USD 10／公斤",
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "Cada kg adicional tiene un valor de USD 10 Para vuelos internacionales"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件與每人重量上限",
+      "text": "單件行李不得超過 32 公斤，每人行李總重（含免費額度）不得超過 50 公斤。超額行李可能因載重限制不被接受。",
+      "kg": 32,
+      "source": "https://satena.com/temp/documentos/informacion-legal/contrato-transporte/contrato-transporte-es.pdf",
+      "quote": "una sola pieza no deberá sobrepasar 32 kilos… No se aceptan más de 50 kilos de equipaje por pasajero"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "超大行李",
+      "text": "託運行李標準上限為 120×60×35 公分。超過尺寸或非一般行李箱的物品視為超大行李，須交到指定櫃檯，並視情況載運。",
+      "source": "https://satena.com/temp/documentos/informacion-legal/contrato-transporte/contrato-transporte-es.pdf",
+      "quote": "Todo equipaje que sobrepase las medidas estándar… será transportado condicionalmente por la aerolínea"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "轉機航線額度",
+      "text": "行程含轉機時，適用兩段航線中較低的行李額度。",
+      "source": "https://satena.com/temp/documentos/informacion-legal/condiciones-tarifarias/condiciones-tarifarias-es.pdf",
+      "quote": "Cuando las rutas son en conexión aplica la franquicia de equipaje más restrictiva de los dos trayectos."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒沒有行李額度",
+      "text": "未滿 2 歲不占位的嬰兒沒有手提或託運額度。大人可帶 1 台折疊式嬰兒車或嬰兒座椅到登機室，算入大人免費額度中的 1 件。",
+      "pieces": 0,
+      "source": "https://satena.com/temp/documentos/informacion-legal/contrato-transporte/contrato-transporte-es.pdf",
+      "quote": "Los pasajeros que viajan en condiciones de infante… no tienen franquicia de equipaje de mano o facturado."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "兒童與受託旅客",
+      "text": "滿 2 歲的兒童有託運額度，但運送契約不給手提額度。使用受託照料服務的旅客也不可帶手提行李，帶到現場須改託運，並可能產生超重費。",
+      "source": "https://satena.com/temp/documentos/informacion-legal/contrato-transporte/contrato-transporte-es.pdf",
+      "quote": "tiene derecho a la franquicia de equipaje de bodega (se excluye el equipaje de mano por motivos de seguridad del viajero)"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "免費輔具",
+      "text": "依賴輔具行動的旅客可免費攜帶 1 張輪椅、1 副拐杖或其他矯具，以及有證明與裝備的導盲犬。",
+      "source": "https://satena.com/temp/documentos/informacion-legal/contrato-transporte/contrato-transporte-es.pdf",
+      "quote": "podrán llevar en el vuelo y libre de cargo los siguientes elementos: 1. Una silla de ruedas."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "運動器材",
+      "text": "運動器材須妥善包裝，以超大行李交運。球棒、高爾夫球桿與長矛不可帶進客艙。",
+      "source": "https://satena.com/temp/documentos/informacion-legal/contrato-transporte-internacional/contrato-transporte-internacional-es.pdf",
+      "quote": "Artículos Deportivos: … deberán ser entregados como equipaje sobredimensionado."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "樂器",
+      "text": "接受載運樂器，依現場丈量結果可能以超大行李處理。",
+      "source": "https://satena.com/temp/documentos/informacion-legal/contrato-transporte-internacional/contrato-transporte-internacional-es.pdf",
+      "quote": "SATENA permite el transporte de instrumentos musicales; dependiendo del aforo… como sobredimensionado"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "行動電源與鋰電池",
+      "text": "每人最多 2 個行動電源，每個不超過 100 Wh，只能手提。滑行、起飛與降落時不可用來幫其他裝置充電。備用鋰電池同樣限 100 Wh，並須妥善保護。",
+      "pieces": 2,
+      "source": "https://satena.com/es/centro-de-ayuda/informacion-sobre-equipaje",
+      "quote": "Bancos de energía (power banks) Se autoriza 02 por pasajero Que no superen los 100 Wh, Solo en equipaje de mano"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "CO"
+      ],
+      "to": [
+        "CO"
+      ],
+      "scope": "domestic",
+      "title": "國內線客艙寵物",
+      "text": "只收滿 4 個月的貓狗，每位旅客 1 隻，含籠最重 10 公斤。軟式提籠上限 40.6×27.9×20.3 公分，須帶有效疫苗證明。",
+      "kg": 10,
+      "fee": "COP 90,000",
+      "source": "https://satena.com/es/centro-de-ayuda/transporte-de-mascotas",
+      "quote": "Hasta 10 Kg. Incluyendo el guacal, tendrá un costo de $90.000"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "託運寵物",
+      "text": "每位旅客限 1 隻貓或狗，含籠最重 40 公斤，每班最多 3 隻，短吻品種不收。重量計入託運額度，超過部分按公斤收費。",
+      "kg": 40,
+      "source": "https://satena.com/es/centro-de-ayuda/transporte-de-mascotas",
+      "quote": "hasta con un peso máximo de 40 Kg (incluyendo el guacal)"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "不可攜帶的物品",
+      "text": "手提與託運都不收：電動滑板車、平衡車等鋰電池載具（依電池條件認定）、超過 100 Wh 的電池、受損的電子產品與電池、壓縮氣瓶、防狼噴霧、易燃噴霧與煙火。",
+      "source": "https://satena.com/es/centro-de-ayuda/informacion-sobre-equipaje",
+      "quote": "Vehículos accionados por baterías de litio: Hoverboards, scooters eléctricos, monociclos eléctricos, segways y equipos similares"
+    }
+  ],
+  "gaps": [
+    "票價條件沒有列出哪些航線由 19 座以下機型執飛，所以一般國內線與卡利航線只能給 10 至 15 公斤的範圍；20 公斤航線若改派小飛機是否降額，官網沒有說明。",
+    "官網「Destinos con condiciones」頁寫卡利往返孔多托、內瓦、巴亞索拉諾、努基、皮塔利托為 10 公斤；較新的票價條件（2026-07-29）寫 15 公斤 1 件，採後者。",
+    "卡利—Pizarro 沒有查到機場代碼，無法單獨列出；該航線官方額度是 15 公斤、限 1 件。",
+    "票價條件在國際線與卡利航線寫「5 公斤個人物品」，運送契約寫 1 件 5 公斤手提加 1 件個人物品，採運送契約。",
+    "國內線運送契約是 2023 年 2 月版，尺寸只標示在圖片上；國際線契約是 2026 年 9 月版，數字相同。",
+    "兒童手提額度的限制只見於運送契約，客服頁沒有提到。",
+    "超大行李、運動器材與樂器的收費，以及國際線寵物費用，官網沒有公布。",
+    "麥德林航線同時套用 EOH 與 MDE，票價條件只寫城市名。",
+    "潛水氣瓶的規定矛盾：兩份運送契約允許空瓶託運，客服頁列為不收，所以特殊規則不列潛水氣瓶。"
+  ]
+}

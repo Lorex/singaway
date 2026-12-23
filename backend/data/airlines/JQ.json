@@ -1,0 +1,279 @@
+{
+ "iata": "JQ",
+ "name": "捷星航空",
+ "nameEn": "Jetstar Airways",
+ "country": "AU",
+ "website": "https://www.jetstar.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.qantas.com/en-au/baggage/checked",
+  "https://bagfacts.com/airlines/jetstar/",
+  "https://bagfacts.com/power-bank-rules-by-airline/",
+  "https://bagfacts.com/pets-in-cabin-by-airline/",
+  "https://bagfacts.com/airline-bag-rules-data/"
+ ],
+ "notes": "適用向捷星購買的 JQ 航班，不含捷星日本（GK）。jetstar.com 無法連線，商務艙額度取自母公司澳航官網，其餘多為第三方資料 BagFacts（2026-10-30 依捷星官網整理）。經濟艙 Starter 不含託運，部分套票含託運，額度未列全。託運採總重制，不限件數。經澳航購買的捷星航班另有額度。2027-02-02 起改用新的手提規則。",
+ "directSaleOnly": true,
+ "familySets": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Starter"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "notes": "第三方資料，整理自捷星官網",
+   "source": "https://bagfacts.com/airlines/jetstar/",
+   "quote": "Starter fares include no checked baggage; select Economy bundles do."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://www.qantas.com/en-au/baggage/checked",
+   "quote": "Jetstar Business n/a 30kg (66lb) total (no piece limit)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Starter"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "notes": "第三方資料，整理自捷星官網；適用至 2027-02-01",
+   "source": "https://bagfacts.com/airlines/jetstar/",
+   "quote": "Starter fares: 2 items (1 main item + 1 small item), 7 kg total across both items."
+  }
+ ],
+ "special": [
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "2027 年 2 月 2 日起的新手提規則",
+   "text": "每筆訂位只含 1 件座位下小包（40×30×20 公分）。座位上方手提（56×36×23 公分）須加購 Priority Carry-on 或選含此項的套票。手提合計 7 公斤的限制取消，改為每件上限 10 公斤。第三方資料。",
+   "effectiveFrom": "2027-02-02",
+   "source": "https://bagfacts.com/airlines/jetstar/",
+   "quote": "On Jetstar Airways (JQ) flights from 2 February 2027, every booking includes an underseat bag only, up to 40 × 30 × 20 cm."
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "新制前已購票者",
+   "text": "2026 年 8 月 5 日前訂購、2027 年 2 月 2 日起搭乘的旅客，免費獲得 Priority Carry-on，團體訂位除外。第三方資料。",
+   "effectiveFrom": "2027-02-02",
+   "source": "https://bagfacts.com/airlines/jetstar/",
+   "quote": "Bookings made before 5 August 2026 for flights from that date get Priority Carry-on at no extra cost, group bookings excepted."
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "經澳航購買的捷星航班",
+   "text": "向澳航購票搭乘捷星時，經濟艙（含 JQ 編號的 Starter、Max 與兌換票）國內線含 23 公斤，國際線含 30 公斤。QF 編號的國內線以 1 件計。手提上限 7 公斤。",
+   "source": "https://www.qantas.com/en-au/baggage/checked",
+   "quote": "Jetstar Classic Flight Rewards, Starter and Max fares where the flight number starts with 'JQ' 23kg (50lb) total (no piece limit) 30kg (66lb) total (no piece limit)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "託運額度依總重購買，每人最多 40 公斤。商務艙已含 30 公斤，最多再加購 10 公斤。事先加購比機場便宜。第三方資料。",
+   "kg": 40,
+   "source": "https://bagfacts.com/airlines/jetstar/",
+   "quote": "You buy only what you need, up to 40 kg per passenger."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "title": "機場加購託運費（澳洲國內線）",
+   "text": "在機場才購買託運額度，前 20 公斤一口價，之後按公斤計費。第三方資料。",
+   "scope": "domestic",
+   "fee": "前 20 公斤 A$120，之後每公斤 A$30",
+   "source": "https://bagfacts.com/airlines/jetstar/",
+   "quote": "Bought at the airport on Australian domestic flights: A$120 for the first 20 kg, then A$30 for each extra kilo."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購 7 公斤手提",
+   "text": "部分航線可加購 7 公斤手提額度，或購買含此項的票種或套票，2 件合計提高到 14 公斤，單件仍不得超過 10 公斤。2027 年 2 月 2 日起停售。第三方資料。",
+   "kg": 14,
+   "source": "https://bagfacts.com/airlines/jetstar/",
+   "quote": "raises this to 14 kg across the 2 items, with the main item no more than 10 kg"
+  },
+  {
+   "category": "other",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "title": "登機門手提超額費（澳洲國內線）",
+   "text": "在登機門被查出手提超過額度時須付費，行李改放貨艙。仍有名額時，也可在登機門加購 7 公斤手提。第三方資料。",
+   "scope": "domestic",
+   "fee": "超額 A$125；加購 7 公斤手提 A$85",
+   "source": "https://bagfacts.com/airlines/jetstar/",
+   "quote": "At the boarding gate on domestic flights, carry-on over your allowance costs A$125 and goes in the hold"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "任何單件託運行李不得超過 32 公斤。額度超過 32 公斤時須分裝成 2 件以上。",
+   "kg": 32,
+   "source": "https://www.qantas.com/en-au/baggage/checked",
+   "quote": "No single piece of checked luggage can exceed 32kg (70lb)."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "任一邊超過 1 公尺（含輪子與把手）即為超大行李，除占用重量額度外，另收處理費。第三方資料。",
+   "fee": "澳洲國內線每件預訂 A$30、機場 A$35",
+   "source": "https://bagfacts.com/airlines/jetstar/",
+   "quote": "Any bag with a side longer than 1 metre, wheels and handles included, is oversized and pays a handling fee on top of its weight."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源只能隨身攜帶，每人最多 2 個，每個上限 100 Wh，100–160 Wh 須事先核准，機上不得使用或充電。備用電池連同行動電源最多 20 個。第三方資料。",
+   "source": "https://bagfacts.com/power-bank-rules-by-airline/",
+   "quote": "2 per person, up to 100 Wh (160 Wh with approval); can’t be used in flight"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "捷星不載運寵物，可另向澳航貨運（Qantas Freight）洽詢。只有經核准的服務犬能進客艙，且不得往返泰國。第三方資料。",
+   "source": "https://bagfacts.com/pets-in-cabin-by-airline/",
+   "quote": "Jetstar isn’t equipped to carry pets. You can book pet travel with Qantas Freight."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "澳航會員額度不適用",
+   "text": "澳航飛行常客與 Qantas Club 會員的加額不適用於捷星執飛的航班。",
+   "source": "https://www.qantas.com/en-au/baggage/checked",
+   "quote": "Your Qantas Frequent Flyer or Qantas Club member allowance do not apply when flying on a Jetstar (JQ) operated service."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "西裝袋可取代手提行李",
+   "text": "114×60×11 公分以內的西裝袋可取代座位上方的手提行李，須能折好放進行李櫃。第三方資料。",
+   "source": "https://bagfacts.com/airlines/jetstar/",
+   "quote": "A garment bag of up to 114 × 60 × 11 cm can take its place if it folds neatly into the locker."
+  }
+ ],
+ "gaps": [
+  "jetstar.com 以 curl、WebFetch 與瀏覽器都無法連線，核對時重試仍失敗，搜尋額度也已用完，未能直接核對捷星官網。",
+  "舊資料列 Starter Plus 澳洲國際線總重 20 公斤（來源為捷星官網商品頁），這次無法重新開啟核實，未列入 checked；並非查到已取消。",
+  "經濟艙各套票（Starter Plus、Flex、Max 等）直售時的託運額度未查得，因此經濟艙不填 familySets。",
+  "第三方網站 alternativeairlines.com 稱商務艙可帶 2 件手提，未寫重量，且同頁部分內容已過時，未採用。",
+  "商務艙直售的手提額度未查得，未列入 carry。澳航官網只寫經澳航購買的捷星航班手提上限為 7 公斤。",
+  "嬰兒、運動器材與樂器規則未查得。",
+  "加購價格僅有澳洲國內線，國際線價格未查得。",
+  "澳航官網公告 2027-01-01 起禁帶超過 100 Wh 的行動電源，頁面未寫明是否適用捷星，未列為捷星規則。捷星 100–160 Wh 的核准由澳航辦理，屆時可能同步改變。"
+ ]
+}

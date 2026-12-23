@@ -1,0 +1,345 @@
+{
+  "iata": "PG",
+  "name": "曼谷航空",
+  "nameEn": "Bangkok Airways",
+  "country": "TH",
+  "website": "https://www.bangkokair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.bangkokair.com/baggage-allowance",
+    "https://www.bangkokair.com/booking-conditions",
+    "https://www.bangkokair.com/dangerous-goods",
+    "https://www.bangkokair.com/traveling-with-pet",
+    "https://www.bangkokair.com/special-baggage/baby_Stroller",
+    "https://www.bangkokair.com/special-baggage/golf",
+    "https://www.bangkokair.com/special-baggage/bicycle",
+    "https://www.bangkokair.com/special-baggage/diving-equipment",
+    "https://www.bangkokair.com/special-baggage/fishing",
+    "https://www.bangkokair.com/special-baggage/surfboard",
+    "https://www.bangkokair.com/special-baggage/CPAP-POC",
+    "https://www.bangkokair.com/special-baggage/zamzam-water",
+    "https://www.bangkokair.com/conditions/condition-baggage",
+    "https://www.bangkokair.com/special-baggage/television"
+  ],
+  "notes": "適用曼谷航空自營航班。計重制，國內線與國際線額度相同，網路票種（Web promotion、Web saver、Web freedom）不影響託運額度，商務艙官網稱 Blue Ribbon。官網沒有寫託運件數上限，只限制單件 32 公斤。共掛或他社執飛的航班須依執飛航空規定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "source": "https://www.bangkokair.com/baggage-allowance",
+      "quote": "Economy Class : Maximum weight allowances is 20 kilograms for adult and child / 10 kilograms for infant."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "source": "https://www.bangkokair.com/baggage-allowance",
+      "quote": "Blue Ribbon Class (Business Class) : Maximum weight allowance is 40 kilograms for adult and child / 10 kilograms for infant."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "notes": "ATR72 機型的尺寸上限為 50×36×23 公分。官網沒有另列個人物品額度。",
+      "source": "https://www.bangkokair.com/baggage-allowance",
+      "quote": "One item of cabin baggage for adult child and infant with seat. Airbus 319/320: 56 x 36 x 23 centimeter, 7 kilograms; ATR72: 50 x 36 x 23 centimeter"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "notes": "ATR72 機型的尺寸上限為 50×36×23 公分。官網沒有另列個人物品額度。",
+      "source": "https://www.bangkokair.com/baggage-allowance",
+      "quote": "One item of cabin baggage for adult child and infant with seat. Airbus 319/320: 56 x 36 x 23 centimeter, 7 kilograms; ATR72: 50 x 36 x 23 centimeter"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "嬰兒可託運 10 公斤，經濟艙與商務艙相同。未占位嬰兒沒有隨身行李額度，占位嬰兒可帶 1 件。",
+      "source": "https://www.bangkokair.com/baggage-allowance",
+      "quote": "20 kilograms for adult and child / 10 kilograms for infant",
+      "kg": 10
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "折疊嬰兒車",
+      "text": "折疊嬰兒車尺寸未超過隨身行李限制時可帶上機。置物空間不足時，地勤會改放貨艙，抵達後在機門歸還，實際作法依各國機場規定。",
+      "source": "https://www.bangkokair.com/special-baggage/baby_Stroller",
+      "quote": "Foldable Baby Stroller / Pram can be carried as carry-on baggage if the size is not over the limitation."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 32 公斤",
+      "text": "每件託運行李最重 32 公斤，超過時須重新分裝才能託運。",
+      "source": "https://www.bangkokair.com/baggage-allowance",
+      "quote": "one checked baggage maximum weight is 32 kilograms. If baggage weight exceeds 32 kilograms per one piece, the baggage must be re-packed.",
+      "kg": 32
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電視與長型物品",
+      "text": "電視可託運，長度不得超過 140 公分，並須裝入有緩衝材的箱子。衝浪板與釣具在空中巴士上不得超過 277 公分，在 ATR72 上不得超過 170 公分；每班衝浪板 ATR72 限 1 個、空中巴士限 3 個。",
+      "source": "https://www.bangkokair.com/special-baggage/television",
+      "quote": "Television length must not exceed 1.40 meters (140 cms/ 55 inches)."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "超過免費額度的重量按公斤計費，國內線每航段每公斤 180 泰銖。國際線依起訖分區計價，出入泰國每公斤 12 至 60 美元，例如泰國與新加坡之間為 12 美元，與香港之間為 15 美元。",
+      "source": "https://www.bangkokair.com/baggage-allowance",
+      "quote": "Domestic : THB 180 per kilogram per sector will be applied",
+      "fee": "國內 THB 180/公斤；國際 USD 12–60/公斤"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購行李",
+      "text": "以 5 公斤為單位，最多加購 40 公斤。國內線 5 公斤 500 泰銖，每加 5 公斤多 500 泰銖；出入泰國的國際線每公斤 8 至 48 美元。官網與客服最晚於起飛前 3 小時購買，訂位管理頁面為 2 小時前。購買後不可退款。",
+      "source": "https://www.bangkokair.com/baggage-allowance",
+      "quote": "Prepaid baggage is available in 5 kg increments, up to a maximum of 40 kg",
+      "fee": "國內 THB 500/5 公斤起；國際 USD 8–48/公斤"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材計入託運額度",
+      "text": "運動器材可當一般託運行李，重量計入免費額度，超出部分按超重費計算。高爾夫球具只能託運，每人限 1 套，含 1 個球袋、球桿與 1 雙球鞋。",
+      "source": "https://www.bangkokair.com/baggage-allowance",
+      "quote": "Bangkok Airways accepts sports equipment as checked baggage as part of your standard baggage allowance."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單車免費託運",
+      "text": "空中巴士執飛的航班，每人可免費託運 1 輛單車，不占行李額度，須在起飛前至少 24 小時預約。ATR72 不適用此優惠，單車須可折疊並裝硬殼箱，超出額度照收超重費。",
+      "source": "https://www.bangkokair.com/special-baggage/bicycle",
+      "quote": "offers special privilege to passenger taking a bike on our flights at no cost ... At least 24-hour reservation in advance of departure time."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "無法收納的樂器",
+      "text": "精緻樂器等不宜放貨艙、又放不進置物櫃或座位下的物品，須事先通知並取得航空公司同意才能帶進客艙，可能另外收費。",
+      "source": "https://www.bangkokair.com/conditions/condition-baggage",
+      "quote": "Objects not suitable for carriage in the cargo compartment ... (such as delicate musical instruments) ... will only be accepted for carriage in the cabin compartment if ... permission has been granted by us."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "只能隨身攜帶，不可託運。行動電源每人最多 2 個，每個不得超過 100 瓦時（約 20,000 毫安時），超過者禁止攜帶。100 至 160 瓦時的其他備用電池須經航空公司同意，最多 2 個。沒有清楚標示容量的電池不得攜帶。",
+      "source": "https://www.bangkokair.com/dangerous-goods",
+      "quote": "*Maximum of 2 power banks not exceeding 100 Wh per person."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輪椅",
+      "text": "電動輪椅等電池動力輔具須在出發前 48 小時聯絡曼谷航空訂位中心，依電池種類確認能否載運與包裝方式。",
+      "source": "https://www.bangkokair.com/dangerous-goods",
+      "quote": "Mobility Aids: Battery-powered wheelchairs or other similar mobility devices ... (Please contact PG's reservation 48 HRs prior traveling.)"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "智慧行李箱",
+      "text": "行李箱的鋰電池必須可拆卸。託運時要先取出電池並隨身攜帶；電池無法拆卸的智慧行李箱，手提或託運都不接受。",
+      "source": "https://www.bangkokair.com/dangerous-goods",
+      "quote": "if the battery is irremovable, the smart bag will not be permitted as carry-on or checked baggage"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "睡眠呼吸器與製氧機",
+      "text": "CPAP 與獲美國 FAA 核可的攜帶式製氧機可帶上機使用，須在出發前至少 24 小時通知航空公司。100 至 160 瓦時的備用鋰離子電池最多 2 個，須個別保護並放隨身行李。",
+      "source": "https://www.bangkokair.com/special-baggage/CPAP-POC",
+      "quote": "Please notify us a minimum of 24 hours in advance prior to your departure date"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "ATR72 隨身行李較小",
+      "text": "搭乘 ATR72 時，隨身行李尺寸上限為 50×36×23 公分，比空中巴士機型的 56×36×23 公分小。重量上限同為 7 公斤。",
+      "source": "https://www.bangkokair.com/baggage-allowance",
+      "quote": "ATR72 | 50 x 36 x 23 centimeter | 7 kilograms"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物託運",
+      "text": "只接受犬貓，放在貨艙，須在出發前至少 24 小時預約。寵物與籠子不計入免費額度，按超重費計價，國內線每公斤 180 泰銖。連籠總重上限為 ATR72 20 公斤、空中巴士 60 公斤，部分航線與短吻品種不接受。",
+      "source": "https://www.bangkokair.com/traveling-with-pet",
+      "quote": "the weight shall not be included in your free baggage allowance and excess baggage charge will apply",
+      "fee": "國內 THB 180/公斤"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滲滲泉水",
+      "text": "前往朝覲或副朝的旅客可另外免費託運 1 桶滲滲泉水，容量不超過 5 公升，須妥善密封包裝。",
+      "source": "https://www.bangkokair.com/special-baggage/zamzam-water",
+      "quote": "one container of Zamzam water that does not exceed 5 liters free of charge, which is in addition to your standard baggage allowance"
+    }
+  ],
+  "gaps": [
+    "官網沒有列出託運行李的件數上限，也沒有一般託運行李的三邊總和限制。",
+    "官網未說明能否另帶個人物品，隨身規則只寫一件。",
+    "官網沒有公布樂器的尺寸或收費，只有運送條款的原則規定。",
+    "簡體與繁體中文頁的國內線預購價為 5 公斤 600 泰銖起，與英文、泰文頁的 500 泰銖不同，採用較新的英文、泰文頁。",
+    "泰文頁寫每位旅客最多 32 公斤，英文頁寫每件最多 32 公斤，採英文頁。",
+    "FlyerBonus 會員的加額在本次開啟的官網頁面沒有寫。"
+  ]
+}

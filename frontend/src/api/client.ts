@@ -1,5 +1,7 @@
 import type {
   Airport,
+  CabinClass,
+  SpecialBaggage,
   ProviderId,
   BookingOptionsResponse,
   BookingRequest,
@@ -43,6 +45,17 @@ export async function fetchAirports(query: string): Promise<Airport[]> {
   }
   const data = (await res.json()) as { airports: Airport[] };
   return data.airports;
+}
+
+/** Resolves to null when the airline has no entry. */
+export async function fetchSpecialBaggage(
+  query: { carrier: string; origin: string; destination: string; cabin: CabinClass },
+  signal?: AbortSignal,
+): Promise<SpecialBaggage | null> {
+  const res = await fetch('/api/v1/baggage/special?' + new URLSearchParams(query), { signal });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(await parseErrorMessage(res));
+  return (await res.json()) as SpecialBaggage;
 }
 
 export interface AirportPosition {

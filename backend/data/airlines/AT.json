@@ -1,0 +1,882 @@
+{
+  "iata": "AT",
+  "name": "摩洛哥皇家航空",
+  "nameEn": "Royal Air Maroc",
+  "country": "MA",
+  "website": "https://www.royalairmaroc.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.royalairmaroc.com/us-en/checked-baggage",
+    "https://www.royalairmaroc.com/us-en/information/fare-conditions",
+    "https://www.royalairmaroc.com/ma-fr/bagages-en-soute",
+    "https://www.royalairmaroc.com/us-en/carry-on-baggage",
+    "https://www.royalairmaroc.com/us-en/excess-baggage",
+    "https://www.royalairmaroc.com/us-en/special-baggage",
+    "https://www.royalairmaroc.com/us-en/sport-equipment",
+    "https://www.royalairmaroc.com/us-en/information/travel-with-animals",
+    "https://www.royalairmaroc.com/us-en/silver-benefits",
+    "https://www.royalairmaroc.com/jo-en/information/checked-baggage",
+    "https://www.royalairmaroc.com/us-en/information/frequently-asked-questions"
+  ],
+  "notes": "適用摩洛哥皇家航空自營航班。短中程指摩洛哥國內、往返歐洲，以及往返阿爾及利亞與突尼西亞；長程包含摩洛哥往返美洲、其他非洲國家、中東與中國。起訖點都不在摩洛哥的行程須經卡薩布蘭卡轉機，適用官網的轉機額度。含寰宇一家夥伴航班的聯程票，額度以機票標示為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Essential",
+        "Family Classic",
+        "Eco Classic",
+        "Eco Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Essential"
+      ],
+      "from": [
+        "MA"
+      ],
+      "to": [
+        "MA"
+      ],
+      "pieces": 0,
+      "scope": "domestic",
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "\"Eco Essential\" fare product: - No baggage allowance for short and medium-haul flights"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Family Classic",
+        "Eco Classic",
+        "Eco Flex"
+      ],
+      "from": [
+        "MA"
+      ],
+      "to": [
+        "MA"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "scope": "domestic",
+      "source": "https://www.royalairmaroc.com/us-en/information/fare-conditions",
+      "quote": "Checked baggage, short and medium haul 1x 23 kg 1x 23 kg 1x 23 kg 2x 32 kg 2x 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MA"
+      ],
+      "to": [
+        "MA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "scope": "domestic",
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "Domestic Flights Europe-Morocco ... 2 pieces of baggage weighing 32 kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Essential"
+      ],
+      "from": [
+        "EH"
+      ],
+      "to": [
+        "EH"
+      ],
+      "pieces": 0,
+      "scope": "domestic",
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "\"Eco Essential\" fare product: - No baggage allowance for short and medium-haul flights"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Family Classic",
+        "Eco Classic",
+        "Eco Flex"
+      ],
+      "from": [
+        "EH"
+      ],
+      "to": [
+        "EH"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "scope": "domestic",
+      "source": "https://www.royalairmaroc.com/us-en/information/fare-conditions",
+      "quote": "Checked baggage, short and medium haul 1x 23 kg 1x 23 kg 1x 23 kg 2x 32 kg 2x 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "EH"
+      ],
+      "to": [
+        "EH"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "scope": "domestic",
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "Domestic Flights Europe-Morocco ... 2 pieces of baggage weighing 32 kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Essential"
+      ],
+      "from": [
+        "MA"
+      ],
+      "to": [
+        "EH"
+      ],
+      "pieces": 0,
+      "scope": "international",
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "\"Eco Essential\" fare product: - No baggage allowance for short and medium-haul flights"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Family Classic",
+        "Eco Classic",
+        "Eco Flex"
+      ],
+      "from": [
+        "MA"
+      ],
+      "to": [
+        "EH"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "scope": "international",
+      "source": "https://www.royalairmaroc.com/us-en/information/fare-conditions",
+      "quote": "Checked baggage, short and medium haul 1x 23 kg 1x 23 kg 1x 23 kg 2x 32 kg 2x 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MA"
+      ],
+      "to": [
+        "EH"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "scope": "international",
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "Domestic Flights Europe-Morocco ... 2 pieces of baggage weighing 32 kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Essential"
+      ],
+      "from": [
+        "MA",
+        "EH"
+      ],
+      "to": [
+        "@EUROPE",
+        "DZ",
+        "TN"
+      ],
+      "pieces": 0,
+      "scope": "international",
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "\"Eco Essential\" fare product: - No baggage allowance for short and medium-haul flights"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Family Classic",
+        "Eco Classic",
+        "Eco Flex"
+      ],
+      "from": [
+        "MA",
+        "EH"
+      ],
+      "to": [
+        "@EUROPE",
+        "DZ",
+        "TN"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "scope": "international",
+      "source": "https://www.royalairmaroc.com/us-en/information/fare-conditions",
+      "quote": "Checked baggage, short and medium haul 1x 23 kg 1x 23 kg 1x 23 kg 2x 32 kg 2x 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MA",
+        "EH"
+      ],
+      "to": [
+        "@EUROPE",
+        "DZ",
+        "TN"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "scope": "international",
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "Domestic Flights Europe-Morocco ... 2 pieces of baggage weighing 32 kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Essential"
+      ],
+      "from": [
+        "MA",
+        "EH"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "BR",
+        "CN",
+        "@SUB_SAHARAN_AFRICA",
+        "EG",
+        "SD",
+        "LY",
+        "AE",
+        "BH",
+        "IL",
+        "IQ",
+        "IR",
+        "JO",
+        "KW",
+        "LB",
+        "OM",
+        "PS",
+        "SA",
+        "SY",
+        "YE"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "1 piece of baggage up to 23 kg for long-haul and transit flights."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Family Classic",
+        "Eco Classic",
+        "Eco Flex"
+      ],
+      "from": [
+        "MA",
+        "EH"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "BR",
+        "CN",
+        "@SUB_SAHARAN_AFRICA",
+        "EG",
+        "SD",
+        "LY",
+        "AE",
+        "BH",
+        "IL",
+        "IQ",
+        "IR",
+        "JO",
+        "KW",
+        "LB",
+        "OM",
+        "PS",
+        "SA",
+        "SY",
+        "YE"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.royalairmaroc.com/us-en/information/fare-conditions",
+      "quote": "Checked baggage, long haul and transit flights 1x 23 kg 2x 23 kg 2x 23 kg 2x 23 kg 3x 32 kg 3x 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MA",
+        "EH"
+      ],
+      "to": [
+        "US",
+        "CA",
+        "BR",
+        "CN",
+        "@SUB_SAHARAN_AFRICA",
+        "EG",
+        "SD",
+        "LY",
+        "AE",
+        "BH",
+        "IL",
+        "IQ",
+        "IR",
+        "JO",
+        "KW",
+        "LB",
+        "OM",
+        "PS",
+        "SA",
+        "SY",
+        "YE"
+      ],
+      "pieces": 3,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "USA/Brazil/Canada/Africa/ Middle East/China ... 3 pieces of baggage weighing 32 kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Essential"
+      ],
+      "from": [
+        "MA",
+        "EH"
+      ],
+      "to": [
+        "QA"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "1 piece of baggage up to 23 kg for long-haul and transit flights."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Family Classic",
+        "Eco Classic",
+        "Eco Flex"
+      ],
+      "from": [
+        "MA",
+        "EH"
+      ],
+      "to": [
+        "QA"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.royalairmaroc.com/us-en/information/fare-conditions",
+      "quote": "Checked baggage, long haul and transit flights 1x 23 kg 2x 23 kg 2x 23 kg 2x 23 kg 3x 32 kg 3x 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MA",
+        "EH"
+      ],
+      "to": [
+        "QA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "Qatar ... 2 pieces of baggage weighing 32 kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Essential"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "except": [
+        "MA",
+        "EH",
+        "QA"
+      ],
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "1 piece of baggage up to 23 kg for long-haul and transit flights."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Family Classic",
+        "Eco Classic",
+        "Eco Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "except": [
+        "MA",
+        "EH",
+        "QA"
+      ],
+      "source": "https://www.royalairmaroc.com/us-en/information/fare-conditions",
+      "quote": "Checked baggage, long haul and transit flights 1x 23 kg 2x 23 kg 2x 23 kg 2x 23 kg 3x 32 kg 3x 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 3,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "except": [
+        "MA",
+        "EH",
+        "QA"
+      ],
+      "source": "https://www.royalairmaroc.com/us-en/information/fare-conditions",
+      "quote": "Checked baggage, long haul and transit flights 1x 23 kg 2x 23 kg 2x 23 kg 2x 23 kg 3x 32 kg 3x 32 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco Essential"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "QA"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "except": [
+        "MA",
+        "EH"
+      ],
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "1 piece of baggage up to 23 kg for long-haul and transit flights."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Family Classic",
+        "Eco Classic",
+        "Eco Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "QA"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "except": [
+        "MA",
+        "EH"
+      ],
+      "source": "https://www.royalairmaroc.com/us-en/information/fare-conditions",
+      "quote": "Checked baggage, long haul and transit flights 1x 23 kg 2x 23 kg 2x 23 kg 2x 23 kg 3x 32 kg 3x 32 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "QA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "except": [
+        "MA",
+        "EH"
+      ],
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "Qatar ... 2 pieces of baggage weighing 32 kg each"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 2,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.royalairmaroc.com/us-en/carry-on-baggage",
+      "quote": "Business Class passengers can carry a cabin baggage of up to 12 kg, while Economy Class passengers are limited to 10 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 2,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.royalairmaroc.com/us-en/carry-on-baggage",
+      "quote": "Business Class passengers can carry a cabin baggage of up to 12 kg, while Economy Class passengers are limited to 10 kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "嬰兒另有 10 公斤託運額度，不占用同行大人的額度，另可帶折疊式嬰兒車或嬰兒提籃 1 件。",
+      "kg": 10,
+      "source": "https://www.royalairmaroc.com/us-en/special-baggage",
+      "quote": "10 kg separate allowance (excluding accompanying adult's allowance). A collapsible stroller or carrycot is accepted in addition."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動輔具免費",
+      "text": "行動不便旅客的輔具可免費運送，例如 2 台輪椅，或 1 台輪椅加 1 個助行器，不影響一般行李額度。電動輪椅的電池必須固定在輪椅上，兩極拆接並絕緣。",
+      "source": "https://www.royalairmaroc.com/us-en/special-baggage",
+      "quote": "Free transport of your mobility aid Ex: 2 wheelchairs or 1 wheelchair + 1 walker"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "單件超過 23 公斤、不超過 32 公斤要付超重費：國內線 705 迪拉姆，往返歐洲與馬格里布 77 歐元，往返非洲與中東 135 歐元，美國出發 66 美元。超過 32 公斤必須走貨運，件數之間不可合併計重。商務艙額度本來就是每件 32 公斤。",
+      "kg": 32,
+      "fee": "MAD 705（國內）／EUR 77／EUR 135／USD 66",
+      "source": "https://www.royalairmaroc.com/us-en/excess-baggage",
+      "quote": "Weight per piece (between 23kg and 32kg Max)"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大費與尺寸上限",
+      "text": "三邊和超過 158 公分、不超過 203 公分要付超大費：國內線 640 迪拉姆，往返歐洲與馬格里布 70 歐元，往返非洲與中東 120 歐元，美國出發 60 美元。超過 203 公分必須走貨運。",
+      "maxLinearCm": 203,
+      "fee": "MAD 640（國內）／EUR 70／EUR 120／USD 60",
+      "source": "https://www.royalairmaroc.com/us-en/excess-baggage",
+      "quote": "Size (between 158 and 203 cm)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "MA"
+      ],
+      "to": [
+        "MA",
+        "@EUROPE",
+        "DZ",
+        "TN",
+        "LY"
+      ],
+      "title": "國內、歐洲與馬格里布線超件費",
+      "text": "國內線每件 23 公斤：第 1 件 705、第 2 件 1,265、第 3 件起 1,905 迪拉姆。往返歐洲與馬格里布第 1 件 100 歐元、第 2 件起 200 歐元。線上預購第 1 件為 560 迪拉姆或 66 歐元，須在起飛 24 小時前完成。",
+      "fee": "MAD 705 起／EUR 100 起",
+      "source": "https://www.royalairmaroc.com/us-en/excess-baggage",
+      "quote": "1st Additional Piece (up to 23 kg) 705 MAD 100 € / 890 MAD"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "@US_CANADA"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "北美洲線超件費",
+      "text": "美國出發每件 210 美元，加拿大出發每件 210 加幣（飛非洲 245 加幣），摩洛哥出發每件 2,025 迪拉姆。線上預購第 1 件為 155 美元、155 加幣（飛非洲 200 加幣）或 1,520 迪拉姆，須在起飛 24 小時前完成。",
+      "fee": "USD 210／CAD 210／MAD 2,025 每件",
+      "source": "https://www.royalairmaroc.com/us-en/excess-baggage",
+      "quote": "From USA 155 $ 210 $ 66 $ 60 $"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "MA"
+      ],
+      "to": [
+        "@SUB_SAHARAN_AFRICA",
+        "EG",
+        "SD",
+        "AE",
+        "JO",
+        "LB",
+        "BR",
+        "CN"
+      ],
+      "title": "非洲、中東、巴西與中國線超件費",
+      "text": "往返非洲與中東第 2 件加購 320 歐元、第 3 件起 450 歐元，線上預購第 1 件 155 歐元。往返巴西第 1、2 件各 135 美元，第 3 件起 210 美元；往返中國第 1、2 件各 1,435 人民幣。沙烏地阿拉伯與卡達另有價目。",
+      "fee": "EUR 155 起／USD 135 起／CNY 1,435 起",
+      "source": "https://www.royalairmaroc.com/us-en/excess-baggage",
+      "quote": "2nd Additional Piece (up to 23 kg) | 1265 MAD | 200 € / 1905 MAD | 320 € / 3170 MAD | 1435 CNY / 1949 MAD | 135 $ / 1265 MAD"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "高爾夫球具與風箏衝浪裝備各 23 公斤以內免費（風箏衝浪限 220 x 40 x 40 公分），釣具限 2 支釣竿。其他器材依重量、尺寸與航線收費：國內 580 至 1,150 迪拉姆，歐洲 70 至 180 歐元，長程 180 至 350 歐元。",
+      "fee": "MAD 580 起／EUR 70 起",
+      "source": "https://www.royalairmaroc.com/us-en/sport-equipment",
+      "quote": "Golf Bag: Up to 23kg. Kitesurf: Up to 23kg (Max dimensions: 220 x 40 x 40 cm)."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "腳踏車",
+      "text": "腳踏車不含在免費額度內，只能託運。踏板要拆下或轉向內側，車輪可拆下固定在車架兩側。",
+      "source": "https://www.royalairmaroc.com/us-en/special-baggage",
+      "quote": "The transport of bicycles is not included in the baggage allowance. They are accepted as check-in baggage only."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池代步工具禁運",
+      "text": "平衡車、Segway、電動獨輪車等鋰電池代步器材禁止運送。",
+      "source": "https://www.royalairmaroc.com/us-en/sport-equipment",
+      "quote": "Transportation of equipment powered by Lithium batteries is strictly prohibited (Hoverboard, Segway, Balance Wheel, Air Wheel...)."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "食用油禁運",
+      "text": "食用油不論手提或託運都禁止攜帶。",
+      "source": "https://www.royalairmaroc.com/us-en/special-baggage",
+      "quote": "The transport of cooking oil, both in the hold and in the cabin on board RAM flights, is strictly PROHIBITED."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "MA"
+      ],
+      "title": "美國航線粉狀物品",
+      "text": "往返美國的航班，350 毫升以上的粉狀物品，例如化妝品、咖啡粉、香料與麵粉，必須託運；嬰兒奶粉、處方藥與密封的免稅品除外。",
+      "source": "https://www.royalairmaroc.com/us-en/carry-on-baggage",
+      "quote": "All powder-like substances ≥ 350 ml must be checked in as hold baggage"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Safar Flyer 會員加額",
+      "text": "Safar Flyer Silver、Gold 與最高級會員，在摩洛哥皇家航空營運並行銷的航班可多託運 1 件；經濟艙 23 公斤，商務艙 32 公斤。",
+      "pieces": 1,
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "+ 1 additional piece of baggage weighing 32 kg (Business class) / 1 additional piece of baggage weighing 23 kg (Economy class)"
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "旺季可能減為 1 件",
+      "text": "原本可託運 2 件的長程線經濟艙，旺季時部分航線與艙等可能減為 1 件，請以機票標示為準。",
+      "cabins": [
+        "economy"
+      ],
+      "source": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "quote": "An exception reducing the baggage allowance to 1PC instead of 2PC may apply to certain routes during peak periods (high season, summer)."
+    },
+    {
+      "category": "route",
+      "from": [
+        "BKO",
+        "SSG"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "巴馬科與馬德里馬拉博線超件上限",
+      "text": "往返巴馬科每人最多 10 件超件行李（旺季另有限制）；馬德里與馬拉博之間最多加 2 件。",
+      "source": "https://www.royalairmaroc.com/us-en/excess-baggage",
+      "quote": "Bamako Flights: Excess baggage limited to 10 pieces per passenger (excluding peak periods)."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "客艙寵物連籠不超過 8 公斤，國內線 290 迪拉姆、往返歐洲與馬格里布 70 歐元、長程 120 歐元。貨艙寵物最重 70 公斤，另依重量收費。往返英國與阿聯的航班多數不收寵物。",
+      "kg": 8,
+      "fee": "MAD 290／EUR 70／EUR 120（客艙）",
+      "source": "https://www.royalairmaroc.com/us-en/information/travel-with-animals",
+      "quote": "The animal must not weigh more than 8 kg including their container (except for service dogs)."
+    }
+  ],
+  "gaps": [
+    "摩洛哥往返阿爾及利亞、突尼西亞：託運頁只寫「非洲」1 至 2 件，但票種頁短中程為 0 至 1 件，超件費與運動器材頁把馬格里布與歐洲同區，舊版約旦站頁面也把這類航線列為 1 件，因此採較低的短中程額度。實際以機票為準。",
+    "利比亞：超件費頁歸在馬格里布，舊版約旦站頁面則與非洲同列 2 件；託運額度依現行託運頁的「非洲」一列採長程額度。",
+    "官網沒有逐條列出哪些非洲航線算中程；西非、埃及與蘇丹依託運頁的「非洲」一列採長程額度，Eco Essential 若算中程則為 0 件。",
+    "約旦站等舊頁面列商務艙 2 件 23 公斤等較低額度，與美國、摩洛哥、阿爾及利亞站現行頁面不同，採現行頁面。",
+    "託運頁寫單件三邊和不得超過 203 公分，超件費頁則從 158 公分起收超大費；免費尺寸採 158 公分。",
+    "阿尤恩與達赫拉（EH）往返摩洛哥依官網的國內線處理。",
+    "舊資料只有摩洛哥往返西歐五國、缺 Eco Essential；額度正確，已補齊國內線、其他區域與該票種。",
+    "官網未找到行動電源容量與數量規定，也沒有樂器專屬規定；網路搜尋額度用完，未能再擴大搜尋。",
+    "兒童（2 至 11 歲）是否與成人同額度，官網未明示。",
+    "超件費頁往返非洲與中東的第 1 件，同一格印了 100 歐元與 210 歐元兩個價格，無法判斷何者有效，未收錄。",
+    "預購第 1 件的期限，超件費頁寫「only 24h before departure」，常見問題頁寫明為起飛前 24 小時以前，採後者。"
+  ]
+}

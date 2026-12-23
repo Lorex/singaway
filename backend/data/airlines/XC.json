@@ -1,0 +1,411 @@
+{
+ "iata": "XC",
+ "name": "科倫登航空",
+ "nameEn": "Corendon Airlines",
+ "country": "TR",
+ "website": "https://www.corendonairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.corendonairlines.com/support-center/baggage-allowence",
+  "https://www.corendonairlines.com/support-center/frequently-asked-questions/baggage-operations",
+  "https://www.corendonairlines.com/general-conditions-of-carriage",
+  "https://content.corendonairlines.com/commercial/condition_of_carriage_ENG_Rev02.pdf",
+  "https://www.corendon.dk/bagageinfo",
+  "https://faq.corendon.nl/s/article/000001277",
+  "https://faq.corendon.nl/s/article/000001759",
+  "https://faq.corendon.nl/s/article/000001390",
+  "https://faq.corendon.nl/s/article/000001399",
+  "https://faq.corendon.nl/s/article/000001374",
+  "https://www.corendon.de/gepaeck"
+ ],
+ "notes": "只有經濟艙，票種為 Promo、Lite、Eco、Comfort、Flex、Premium，各市場販售的組合可能不同。官網主站擋自動化讀取，票種額度取自搜尋結果顯示的官網摘要，並以集團丹麥站的方案說明核對。經旅行社或 Corendon 集團套裝行程購票時，額度可能不同，以訂位確認書為準。集團另有 Corendon Airlines Europe（XR）與 Corendon Dutch Airlines（CD），荷蘭往返古拉索、波奈的航班規則不同，不適用本表。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Lite",
+    "Eco",
+    "Comfort",
+    "Flex",
+    "Premium"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.corendonairlines.com/support-center/baggage-allowence",
+   "quote": "Promo & Lite: only one small underseat bag that fits under the seat (max. dimensions 40 × 30 × 20 cm, max. weight 4 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.corendon.dk/bagageinfo",
+   "quote": "Pakketilbud 1: Lille taske under sædet (maks. 40 × 30 × 20 cm), Kabinekuffert (maks. 10 kg, 55 × 40 × 25 cm), Sædevalg, Prioriteret boarding",
+   "notes": "集團丹麥站未寫票種名稱，依內容對應為 Eco"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.corendonairlines.com/support-center/baggage-allowence",
+   "quote": "Comfort fare includes one small underseat bag in the cabin and one piece of checked baggage free of charge, with a maximum weight of 20 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.corendonairlines.com/support-center/baggage-allowence",
+   "quote": "Flex and Premium fares include one piece of checked baggage with a maximum weight of 23 kg and 30 kg, respectively."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.corendonairlines.com/support-center/baggage-allowence",
+   "quote": "Flex and Premium fares include one piece of checked baggage with a maximum weight of 23 kg and 30 kg, respectively."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 4,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.corendonairlines.com/support-center/baggage-allowence",
+   "quote": "Promo & Lite: only one small underseat bag (max. dimensions 40 × 30 × 20 cm, max. weight 4 kg). A larger piece of hand luggage is not included."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 4,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.corendonairlines.com/support-center/baggage-allowence",
+   "quote": "Comfort fare includes one small underseat bag in the cabin and one piece of checked baggage free of charge"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco",
+    "Flex",
+    "Premium"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 4,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.corendonairlines.com/support-center/baggage-allowence",
+   "quote": "Passengers aged 2 and above can bring one piece of hand luggage (max. 10 kg, 55 x 40 x 25 cm) and one small underseat bag into the cabin."
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "families": [
+    "Premium"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Premium 舊訂位的託運額度",
+   "text": "2026 年 4 月 2 日以前訂的 Premium 票，免費託運為 2 件、每件 20 公斤；之後訂的票為 1 件 30 公斤。",
+   "source": "https://www.corendonairlines.com/support-center/baggage-allowence",
+   "quote": "for bookings made before 2 April 2026, the maximum checked baggage allowance for Premium fares is two pieces of 20 kg each"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "票種額度之外，每人最多可再加購 40 公斤託運行李，事先在網路上買比在機場便宜。",
+   "source": "https://www.corendonairlines.com/support-center/baggage-allowence",
+   "quote": "You can buy up to an extra 40 kg per person above your fare's included allowance."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "每件託運行李不得超過 32 公斤，即使已付超重費也不收。",
+   "kg": 32,
+   "source": "https://content.corendonairlines.com/commercial/condition_of_carriage_ENG_Rev02.pdf",
+   "quote": "One piece of hold baggage should not be heavier than maximum 32 kg, even if you have paid excess fee"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大託運行李",
+   "text": "託運行李三邊合計超過 158 公分時，加收固定費用。",
+   "maxLinearCm": 158,
+   "fee": "€50",
+   "source": "https://www.corendonairlines.com/general-conditions-of-carriage",
+   "quote": "Oversized checked bags (over 158 cm total outer dimensions) carry a flat €50 fee."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李超標罰款",
+   "text": "登機門發現手提行李的重量或尺寸超過規定時，要當場付罰款。",
+   "fee": "€80",
+   "source": "https://www.corendonairlines.com/general-conditions-of-carriage",
+   "quote": "For hand baggage that does not meet the limits, €80 penalty at the gate."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "未滿 2 歲嬰兒沒有託運和手提額度，但每名兒童可免費帶 1 台嬰兒推車，以及途中需要的尿布和食物。輕便可摺疊的推車可推到登機門，其他推車在報到櫃檯免費託運，抵達後在特殊行李轉盤領取。",
+   "source": "https://faq.corendon.nl/s/article/000001399",
+   "quote": "Het is mogelijk om gratis óf 1 buggy óf 1 kinderwagen per kind mee te nemen tijdens de vlucht."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球具",
+   "text": "高爾夫球袋 23 公斤以內按件、按航段收費，超過的重量在機場以超重行李計費。每架班機最多收 50 件，須事先預約。",
+   "fee": "中程 €40；長程或機場購買 €50；超重每公斤 €10",
+   "source": "https://www.corendonairlines.com/support-center/frequently-asked-questions/baggage-operations",
+   "quote": "Golf bags weighing up to 23 kg are transported for a fee of €40 per item, per one-way flight on medium-distance flights, and €50 on long-distance flights and at the airport."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車與潛水氣瓶",
+   "text": "自行車可以託運，踏板須向內轉、把手須與車架平行，每班最多 6 台。潛水氣瓶必須完全洩壓。特殊行李不含在免費額度內，最晚要在起飛前 24 小時預約並付費。",
+   "source": "https://content.corendonairlines.com/commercial/condition_of_carriage_ENG_Rev02.pdf",
+   "quote": "A bicycle is acceptable as hold baggage, if the pedals are turned inside and handle is turned parallel to frame. (6 bicycles max for each flight)"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "含琴盒不超過 25x117x38 公分、8 公斤的小型樂器，可以當作手提行李帶上機，例如小提琴、長笛。更大的樂器要託運，按一般託運行李計費。",
+   "source": "https://content.corendonairlines.com/commercial/condition_of_carriage_ENG_Rev02.pdf",
+   "quote": "Only those musical instruments, including the case, which are no larger than 25 x 117 x 38 cm and no heavier than 8 kg can be transported in the cabin."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池",
+   "text": "鋰離子電池和使用鋰電池的裝置只能放手提行李，飛行途中須關機並拆開電池接線。濕式電池不收。",
+   "source": "https://content.corendonairlines.com/commercial/condition_of_carriage_ENG_Rev02.pdf",
+   "quote": "Lithium ion batteries and devices working on these batteries are only allowed in hand baggage."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與代步車",
+   "text": "必須使用輪椅的旅客事先登記後，輪椅可免費託運。電動輪椅限用不漏液的乾式電池，鋰電池要拆下放手提。代步車須附醫師證明；證明不正確或開立超過 1 個月，會收取運費。",
+   "fee": "代步車證明不符：€100",
+   "source": "https://content.corendonairlines.com/commercial/condition_of_carriage_ENG_Rev02.pdf",
+   "quote": "wheelchairs will be carried free of charge if the passenger is dependent on it and the registration is applied in advance"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客艙寵物",
+   "text": "每人限帶 1 隻寵物進客艙，含提籠最多 8 公斤，提籠不超過 55x40x25 公分，每班最多 4 隻。往返甘比亞班竹與維德角薩爾島的航班不收。須事先申請。",
+   "fee": "€70／單程",
+   "source": "https://faq.corendon.nl/s/article/000001374",
+   "quote": "De afmetingen van de reistas mogen maximaal 55x40x25 cm zijn. Het maximale gewicht, inclusief reistas, is 8 kg. Kosten: € 70 per enkele reis"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場超重費",
+   "text": "行李超過已購重量時，在機場按公斤、按航段計費。事先沒買託運的旅客，可在機場以固定價託運 20 公斤。金額出自 Corendon 集團旅行社網站，各出發國不同。",
+   "fee": "超重每公斤 €10（德國站）或 €15（荷蘭站）；機場購買 20 公斤 €50 起",
+   "source": "https://faq.corendon.nl/s/article/000001759",
+   "quote": "Het tarief voor overbagage is € 15 per kilo per enkele reis ... kun je op de luchthaven bagage inchecken voor een vaste prijs: € 50 per 20 kg per enkele reis"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "AE"
+   ],
+   "title": "杜拜航線託運上限",
+   "text": "Corendon 集團旅行社網站說明，飛往杜拜的旅客每人最多託運 20 公斤，不收超重行李。",
+   "kg": 20,
+   "source": "https://faq.corendon.nl/s/article/000001759",
+   "quote": "met uitzondering van de bestemming Dubai, hiervoor geldt max. 20 kg p.p. Overbagage is niet toegestaan"
+  }
+ ],
+ "gaps": [
+  "官網行李頁與現行運送條款有 Cloudflare 驗證，核對時仍無法開啟。票種額度只有搜尋摘要，quote 為摘要文字。集團丹麥站的三種方案（手提；託運 20 公斤；手提加託運 30 公斤）已重新開啟，可佐證 Eco、Comfort、Premium；Flex 的 23 公斤沒有第二來源。",
+  "手提上限與罰款：2021 年版運送條款 PDF 為 8 公斤、€75，現行網頁為 10 公斤、€80，採用現行網頁。",
+  "單件上限、樂器、電池、輪椅與自行車規則出自 2021-06 版運送條款 PDF，新版是否更動未能確認。",
+  "小件手提限重：航空公司官網寫 4 公斤，集團荷蘭站 FAQ 寫 3 公斤，採用航空公司官網。",
+  "機場超重費：集團德國站每公斤 €10，荷蘭站每公斤 €15，航空公司官網的現行費率無法直接確認。",
+  "土耳其國內線規則查不到，本表只涵蓋國際線。",
+  "行動電源的件數與瓦時上限、滑雪與衝浪器材費用查不到。"
+ ]
+}

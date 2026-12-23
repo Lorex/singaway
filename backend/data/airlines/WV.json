@@ -1,0 +1,174 @@
+{
+  "iata": "WV",
+  "name": "飛翔納米比亞航空",
+  "nameEn": "FlyNamibia",
+  "country": "NA",
+  "website": "https://flynam.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.travelstart.co.za/lp/airlines/flynamibia",
+    "https://www.alternativeairlines.com/flynamibia",
+    "https://www.flynamibiasafari.com.na/info",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=WV",
+    "https://en.wikipedia.org/wiki/Westair_Aviation"
+  ],
+  "notes": "代碼 WV 已在 IATA 代碼查詢確認。主站 flynam.com 拒絕存取，一般航班的額度都是第三方資料（訂票平台 Travelstart 與 Alternative Airlines），兩者的手提重量不同，本檔採較嚴格的 5 公斤。遊獵環線（FlyNamibia Safari）規則來自官方網站，20 公斤已包含手提。自 2023 年 8 月起，部分噴射機航班以 Airlink 的 4Z 班號銷售，這類航班請看 4Z 的規則。只有經濟艙。中文名稱為意譯。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 20,
+      "source": "https://www.alternativeairlines.com/flynamibia",
+      "quote": "Most international routes allow for a free checked baggage allowance of 20kg, with other routes allowing for a free checked baggage allowance of 9kg.",
+      "notes": "第三方資料。Travelstart 也寫每人 1 件 20 公斤。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "NA"
+      ],
+      "to": [
+        "NA"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 20,
+      "source": "https://www.travelstart.co.za/lp/airlines/flynamibia",
+      "quote": "Each passenger is allowed 1 x 20kg checked bag.",
+      "notes": "第三方資料，兩個來源不一致：Travelstart 寫一律 1 件 20 公斤，Alternative Airlines 寫部分航線只有 9 公斤，沒有列出航線。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "source": "https://www.travelstart.co.za/lp/airlines/flynamibia",
+      "quote": "Each passenger is allowed up to 5kg hand luggage free of charge, to be stored in the overhead locker or under your seat.",
+      "notes": "第三方資料。Alternative Airlines 寫 1 件 7 公斤，本檔採較嚴格的數字。"
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "from": [
+        "NA"
+      ],
+      "to": [
+        "NA"
+      ],
+      "title": "部分航線可能只有 9 公斤",
+      "text": "另一個訂票平台寫免費託運額度依航線為 9 或 20 公斤，國際線多為 20 公斤，其他航線可能只有 9 公斤，但沒有列出是哪些航線。搭乘國內線前請核對機票記載。此為第三方訂票平台資料。",
+      "source": "https://www.alternativeairlines.com/flynamibia",
+      "quote": "The airline gives a free checked baggage allowance of 9kg or 20kg. This differs depending on the route that you fly."
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "NA"
+      ],
+      "to": [
+        "NA"
+      ],
+      "title": "遊獵環線行李限制",
+      "text": "FlyNamibia Safari 小型機航班每人最多 20 公斤，手提行李與相機器材都計算在內。只收無硬框、無拉桿、無輪子的軟式旅行袋。",
+      "kg": 20,
+      "source": "https://www.flynamibiasafari.com.na/info",
+      "quote": "LUGGAGE WEIGHT: 20kg (44lbs) maximum with hand luggage, camera equipment, etc. included."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "NA"
+      ],
+      "to": [
+        "NA"
+      ],
+      "title": "遊獵環線超大行李",
+      "text": "遊獵環線每對同行旅客可加訂 1 個座位放超大行李，最多 60 公斤，單件最重 32 公斤。",
+      "source": "https://www.flynamibiasafari.com.na/info",
+      "quote": "An additional seat may be booked per couple for an oversize luggage to a maximum of 60kg (133lbs). The maximum weight of a single luggage piece is 32kg."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "嬰兒最多可託運 10 公斤，另可免費託運 1 台嬰兒車與 1 張汽車安全座椅。此為第三方訂票平台資料。",
+      "kg": 10,
+      "source": "https://www.travelstart.co.za/lp/airlines/flynamibia",
+      "quote": "Infants are allowed up to 10kg of checked baggage, in addition to 1 stroller and 1 car seat free of charge."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "超過額度的行李按公斤收費，國內線與區域線費率不同。查不到費率。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/flynamibia",
+      "quote": "Any excess baggage will be charged per kilogram. Different rates apply for domestic and regional flights."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物不能進客艙，但可能可以託運，費用依航線計算。報到時須出示疫苗與狂犬病證明正本，並自備所需許可文件。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/flynamibia",
+      "quote": "Pets are not allowed in the cabin, but they may be accepted as checked baggage."
+    }
+  ],
+  "gaps": [
+    "主站 flynam.com 拒絕存取（403），flynamibia.com.na 連線逾時，沒有核對到一般航班的官方行李頁。",
+    "Alternative Airlines 寫託運額度依航線為 9 或 20 公斤，國際線多為 20 公斤；Travelstart 寫每人一律 1 件 20 公斤。哪些航線適用 9 公斤查不到。",
+    "手提重量兩家平台不同（5 與 7 公斤），手提尺寸查不到。",
+    "Alternative Airlines 列出 Saver、Classic、Flexi、Premium 四種票種，沒有說明託運額度是否不同。",
+    "目前哪些航班用 WV、哪些用 4Z 班號，查不到最新的官方說明。",
+    "一般航班的超重單件上限、運動器材、樂器、行動電源規定查不到。",
+    "複查時主站仍回應 403，網路搜尋額度也已用完，無法再找其他來源。"
+  ]
+}

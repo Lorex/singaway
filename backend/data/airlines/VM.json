@@ -1,0 +1,357 @@
+{
+ "iata": "VM",
+ "name": "Max Air",
+ "nameEn": "Max Air",
+ "country": "NG",
+ "website": "https://www.maxair.com.ng",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.maxair.com.ng/information/FAQ",
+  "https://www.maxair.com.ng/plan-trip",
+  "https://customer2.videcom.com/MaxAir/VARS/Public/CustomerPanels/requirementsBS.aspx",
+  "https://www.maxair.com.ng/information/destinations",
+  "https://www.maxair.com.ng/fleets"
+ ],
+ "notes": "國內線額度取自官方訂位系統 2026-12-23 卡諾至拉哥斯、拉哥斯至阿布賈航班的票種說明（從訂位入口頁查詢後顯示）：經濟艙與豪華經濟艙 20 公斤、商務艙 30 公斤。訂位系統目前只售奈及利亞國內航點。國際線規則取自官網 FAQ 對「每位旅客」的通用說明，朝覲包機等特殊航班可能另有規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://customer2.videcom.com/MaxAir/VARS/Public/CustomerPanels/requirementsBS.aspx",
+   "quote": "Economy … Baggage Allowance 20Kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://customer2.videcom.com/MaxAir/VARS/Public/CustomerPanels/requirementsBS.aspx",
+   "quote": "Premium economy … Baggage Allowance 20Kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://customer2.videcom.com/MaxAir/VARS/Public/CustomerPanels/requirementsBS.aspx",
+   "quote": "Business … Baggage Allowance 30Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "Every passenger is allowed ONE PIECE weighing a maximum of 20 kg."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "Every passenger is allowed ONE PIECE weighing a maximum of 20 kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://customer2.videcom.com/MaxAir/VARS/Public/CustomerPanels/requirementsBS.aspx",
+   "quote": "Hand Luggage Allowance is one piece 8KG ( 45 cm x 35 cm x 20 cm)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://customer2.videcom.com/MaxAir/VARS/Public/CustomerPanels/requirementsBS.aspx",
+   "quote": "Hand Luggage Allowance is one piece 8KG ( 45 cm x 35 cm x 20 cm)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://customer2.videcom.com/MaxAir/VARS/Public/CustomerPanels/requirementsBS.aspx",
+   "quote": "Hand Luggage Allowance is one piece 8kg (45cm x 35cm x 20cm)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "hand baggage of ONE PIECE weighing a maximum of 10 kg ONLY on international flights and 8kg on domestic flights (maximum dimensions allowed are 56cms x 45cms x 25cms)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "hand baggage of ONE PIECE weighing a maximum of 10 kg ONLY on international flights and 8kg on domestic flights (maximum dimensions allowed are 56cms x 45cms x 25cms)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    45,
+    25
+   ],
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "hand baggage of ONE PIECE weighing a maximum of 10 kg ONLY on international flights and 8kg on domestic flights (maximum dimensions allowed are 56cms x 45cms x 25cms)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "嬰兒沒有託運行李額度，只能帶手提行李。帶嬰兒的旅客可以託運 1 台嬰兒車，並帶 1 個裝有嬰兒用品的包包上機。",
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "you will be allowed to check-in one stroller and carry on a child-care bag"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒安全座椅",
+   "text": "可以為嬰兒加購座位，但機艙內只接受經核准的兒童安全座椅。",
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "Extra seats can be purchased for infants, but only approved car seats are allowed in the cabin of the aircraft."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李",
+   "text": "超過免費額度要另外付費，以出發地當地貨幣收取，並視班機剩餘空間承運。每位旅客最多 10 件行李。費率官網未公布。",
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "The total number of bags allowed for any passenger is up to 10 pieces per passenger."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "奈及利亞出發國際線手提禁止液體",
+   "text": "從奈及利亞出發的所有國際線，手提行李一律不得攜帶液體和凝膠。",
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "On ALL International flights departing Nigeria there is a 100% ban on all liquids and gels in hand baggage.",
+   "scope": "international",
+   "oneWay": true
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李禁止物品",
+   "text": "託運行李不得放入瓦斯、易燃液體、打火機補充液、爆裂物、煙火、強氧化劑、毒性或放射性物質、腐蝕性物質、磁性物質，以及裝有警報器的公事包。",
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "Passengers are not permitted to carry the following items in checked baggage"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貴重與易碎物品",
+   "text": "Max Air 不負責易碎、貴重或易腐物品，也不負責包裝破損或不當的行李。建議自行投保旅行保險。",
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "The airline does not accept liability for fragile, valuable, perishable articles or baggage which is packed in damaged or unsuitable containers."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅協助",
+   "text": "需要輪椅等特殊協助，須在訂位時提出，最晚不得少於起飛前 24 小時。",
+   "source": "https://www.maxair.com.ng/information/FAQ",
+   "quote": "special needs (e.g requests for wheelchairs) must be requested at the time of booking and no less than 24 hours before your flight’s departure"
+  }
+ ],
+ "gaps": [
+  "國內線經濟艙額度矛盾：官網 Plan your trip 頁寫 15 公斤，FAQ 與訂位系統都寫 20 公斤，採用訂位系統現行說明。",
+  "國內線手提尺寸矛盾：FAQ 寫 56×45×25 公分，訂位系統寫 45×35×20 公分，採用後者。",
+  "國際線商務艙託運額度未列入：FAQ 對每位旅客一律寫 1 件 20 公斤，但國內線商務艙實際為 30 公斤，無法確認 FAQ 是否適用商務艙；目前訂位系統也沒有國際航點。",
+  "FAQ 提到的 Checked Baggage Policy 文件在官網上找不到，因此缺超重費率、單件重量與尺寸上限。",
+  "行動電源、運動器材、樂器、寵物與會員加額，官網都沒有說明。"
+ ]
+}

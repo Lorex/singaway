@@ -1,0 +1,456 @@
+{
+  "iata": "3H",
+  "name": "因紐特航空",
+  "nameEn": "Air Inuit",
+  "country": "CA",
+  "website": "https://www.airinuit.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airinuit.com/en/manage/baggage/free-baggage-allowance-and-excess-baggage",
+    "https://www.airinuit.com/en/manage/baggage/carry-on-baggage",
+    "https://www.airinuit.com/en/manage/baggage/special-baggage",
+    "https://www.airinuit.com/en/manage/baggage/restrictions-and-prohibited-items",
+    "https://www.airinuit.com/uploads/Tariffs/PAX/Local_Passenger_Tariff_-_Air_Inuit_-_Update_01OCT26_-_WEB.pdf",
+    "https://www.airinuit.com/en/download/schedule/latest",
+    "https://www.airinuit.com/en/book/tariffs/conditions-of-carriage",
+    "https://www.airinuit.com/en/book/tariffs/fare-options",
+    "https://www.airinuit.com/en/manage/assistance/mobility-assistance",
+    "https://www.airinuit.com/en/manage/assistance/travelling-with-animals-1"
+  ],
+  "notes": "只飛加拿大國內線，全為經濟艙。託運採計重制、不限件數，額度依機型而定，一般票種（Flex、Semi-Flex 等）相同。依 2026 年 12 月 10 日更新的官方班表，只有七島港（YZV）往謝弗維爾（YKL）會用 King Air，而該航線部分班次改用 Dash-8，所以列出 20 與 30 公斤兩種額度。手提尺寸也依機型不同。原住民受益人票種（Ilaujuq、Nunavik 500$）額度較高，另列特殊規則。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "King Air",
+        "Dash-8"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://www.airinuit.com/en/manage/baggage/free-baggage-allowance-and-excess-baggage",
+      "quote": "Boeing 737 | 30 kg (66 lb); Dash-8 or Twin Otter | 30 kg (66 lb); King Air | 20 kg (44 lb)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "King Air"
+      ],
+      "from": [
+        "YZV"
+      ],
+      "to": [
+        "YKL"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "依執飛機型區分，不是票種；King Air（BE-350）班次適用。",
+      "source": "https://www.airinuit.com/en/manage/baggage/free-baggage-allowance-and-excess-baggage",
+      "quote": "King Air | 20 kg (44 lb)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Dash-8"
+      ],
+      "from": [
+        "YZV"
+      ],
+      "to": [
+        "YKL"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "notes": "依執飛機型區分，不是票種；Dash-8 班次適用。",
+      "source": "https://www.airinuit.com/en/manage/baggage/free-baggage-allowance-and-excess-baggage",
+      "quote": "Dash-8 or Twin Otter | 30 kg (66 lb)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        51,
+        37,
+        23
+      ],
+      "personalPieces": 1,
+      "notes": "Boeing 737 與 Dash-8 尺寸；同航線若改由 Twin Otter 執飛，上限為 33×33×23 公分。",
+      "source": "https://www.airinuit.com/en/manage/baggage/carry-on-baggage",
+      "quote": "Boeing 737, Dash-8 | 23cm X 37cm X 51cm | 5kg (11lb)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "YGW"
+      ],
+      "to": [
+        "YGL",
+        "YSK"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        33,
+        33,
+        23
+      ],
+      "personalPieces": 1,
+      "notes": "此航線依官方班表固定使用 Twin Otter（DHC-6）。",
+      "source": "https://www.airinuit.com/en/manage/baggage/carry-on-baggage",
+      "quote": "Twin Otter | 23cm X 33cm X 33cm | 5kg (11lb)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "YSK"
+      ],
+      "to": [
+        "YUD"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        33,
+        33,
+        23
+      ],
+      "personalPieces": 1,
+      "notes": "此航線依官方班表固定使用 Twin Otter（DHC-6）。",
+      "source": "https://www.airinuit.com/en/manage/baggage/carry-on-baggage",
+      "quote": "Twin Otter | 23cm X 33cm X 33cm | 5kg (11lb)"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "YZV"
+      ],
+      "to": [
+        "YKL"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "personalPieces": 1,
+      "source": "https://www.airinuit.com/en/manage/baggage/carry-on-baggage",
+      "families": [
+        "King Air"
+      ],
+      "maxCm": [
+        33,
+        30,
+        20
+      ],
+      "notes": "依執飛機型區分，不是票種；手提與個人物品都放在機尾。",
+      "quote": "King Air * | 20cm X 30cm X 33cm | 5kg (11lb)"
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "YZV"
+      ],
+      "to": [
+        "YKL"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "personalPieces": 1,
+      "source": "https://www.airinuit.com/en/manage/baggage/carry-on-baggage",
+      "families": [
+        "Dash-8"
+      ],
+      "maxCm": [
+        51,
+        37,
+        23
+      ],
+      "notes": "依執飛機型區分，不是票種；Dash-8 班次適用。",
+      "quote": "Boeing 737, Dash-8 | 23cm X 37cm X 51cm | 5kg (11lb)"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "小飛機的手提尺寸較小",
+      "text": "Twin Otter 手提上限為 23×33×33 公分，King Air 為 20×30×33 公分，都限重 5 公斤。King Air 客艙空間有限，手提與個人物品會放到機尾。同一航線可能換機型，請先看訂位上的機型。",
+      "source": "https://www.airinuit.com/en/manage/baggage/carry-on-baggage",
+      "quote": "Due to limited space on the King Air, carry-on baggage and personal items will be loaded at the back of the aircraft."
+    },
+    {
+      "category": "route",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "轉乘不同機型的託運額度",
+      "text": "行程含螺旋槳機（Dash-8、Twin Otter、King Air）航段時，該航段適用該機型的額度。運價規則另載明：同日在額度不同的機型間轉乘，一般旅客適用 30 公斤。",
+      "source": "https://www.airinuit.com/en/manage/baggage/free-baggage-allowance-and-excess-baggage",
+      "quote": "If your itinerary includes a segment on a turboprop …, the allowance for that segment will be the turboprop allowance."
+    },
+    {
+      "category": "other",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "因紐特受益人票種額度",
+      "text": "Ilaujuq 或 Nunavik 500$ 票種限因紐特受益人購買，搭 Boeing 737 可託運 60 公斤，搭 Dash-8、Twin Otter 或 King Air 為 30 公斤。",
+      "source": "https://www.airinuit.com/en/manage/baggage/free-baggage-allowance-and-excess-baggage",
+      "quote": "The 60 kg allowance for Ilaujuq or Nunavik $500 applies only on B737 flights.",
+      "kg": 60
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "超重行李費",
+      "text": "超過免費總重的部分依公斤計費，機位有空間才收運。運價規則規定，每人最多可在免費額度外再加 40 公斤，超過須改走貨運。",
+      "source": "https://www.airinuit.com/en/manage/baggage/free-baggage-allowance-and-excess-baggage",
+      "quote": "Excess baggage will be subject to a fee of $8.40-$9.20/kg (taxes included).",
+      "fee": "每公斤 CAD 8.40–9.20（含稅）"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "單件上限 32 公斤",
+      "text": "單件託運行李不得超過 32 公斤，超過即不收運，須改走貨運。",
+      "source": "https://www.airinuit.com/en/manage/baggage/free-baggage-allowance-and-excess-baggage",
+      "quote": "Any piece of baggage weighing over 32 kg will not be accepted as checked baggage and must be shipped as cargo.",
+      "kg": 32
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "單件三邊合計上限 158 公分",
+      "text": "每件託運行李含輪子與把手，三邊合計不得超過 158 公分。大型或大量器材可洽貨運部門另行運送。",
+      "source": "https://www.airinuit.com/en/manage/baggage/free-baggage-allowance-and-excess-baggage",
+      "quote": "Maximum dimensions per piece: 158 cm (62 in) (sum of height + width + length, including wheels and handles).",
+      "maxLinearCm": 158
+    },
+    {
+      "category": "infant",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "嬰幼兒用品可免費帶上機",
+      "text": "除 5 公斤手提外，每位旅客可再免費帶一項指定物品，包括尿布包、可收折嬰兒車或兒童安全座椅。未滿 2 歲嬰兒免票並須由大人抱乘。",
+      "source": "https://www.airinuit.com/en/manage/baggage/carry-on-baggage",
+      "quote": "In addition to the carry-on allowance, each passenger may carry one of the following items at no additional cost: … Diaper bag … Collapsible stroller … Child safety seat"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "運動器材計入託運總重",
+      "text": "曲棍球、滑雪、狩獵、釣魚等器材妥善包裝後可託運，重量計入免費額度，超過部分照超重費計算。",
+      "source": "https://www.airinuit.com/en/manage/baggage/special-baggage",
+      "quote": "it must be checked in and is normally included in the free baggage allowance"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "腳踏車一律另外收費",
+      "text": "腳踏車不含在免費額度內，不論航程都收固定費用，機上有空間才收運。須鬆開並轉正把手、放掉輪胎的氣並拆下踏板。電動腳踏車不收。",
+      "source": "https://www.airinuit.com/en/manage/baggage/special-baggage",
+      "quote": "Bicycles are transported at a flat fee of $52.50-$57.49 (taxes included) regardless of the routing.",
+      "fee": "CAD 52.50–57.49（含稅）"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "樂器規定",
+      "text": "小型樂器裝硬殼箱、不超過 5 公斤且符合手提尺寸時可帶上機，並計入手提額度；不能為樂器加購座位。託運樂器計入免費總重，單件最重 32 公斤，須用硬殼箱。",
+      "source": "https://www.airinuit.com/en/manage/baggage/special-baggage",
+      "quote": "Seats cannot be purchased for musical instruments … The maximum weight of musical instruments we can carry is 32kg (70lb)."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "行動電源每人最多 2 顆",
+      "text": "行動電源每人最多 2 顆，每顆不得超過 100 Wh，只能手提，不可託運。飛行途中須放在容易拿取的地方，也不可替行動電源充電。",
+      "source": "https://www.airinuit.com/en/manage/baggage/carry-on-baggage",
+      "quote": "Maximum of 2 portable chargers per passenger; The rated energy of each portable charger must not exceed 100 Wh"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "不收鋰電池小型代步工具",
+      "text": "電動滑板車、電動滑板、平衡車、電動腳踏車等鋰電池小型載具，不可手提也不可託運，只能依危險品規定走貨運。",
+      "source": "https://www.airinuit.com/en/manage/baggage/restrictions-and-prohibited-items",
+      "quote": "Air Inuit does not accept small lithium battery-powered vehicles in checked baggage or as carry-on items."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "輪椅等輔具免費",
+      "text": "輪椅與電動輪椅免費並優先運送，建議至少於起飛 48 小時前聯絡訂位部門，並在起飛 2 小時前報到。電池須斷開、端子須防短路。",
+      "source": "https://www.airinuit.com/en/manage/assistance/mobility-assistance",
+      "quote": "Air Inuit will transport mobility aids, such as wheelchairs and power wheelchairs, on a priority basis and free of charge."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "寵物運送",
+      "text": "寵物連籠不超過 10 公斤可帶進客艙，但 Twin Otter 與 King Air 不收。託運寵物依連籠重量收費：22 公斤以下 105–114.98 加元，23–45 公斤 157.50–172.46 加元，超過 45 公斤 236.25–258.69 加元。",
+      "source": "https://www.airinuit.com/en/manage/assistance/travelling-with-animals-1",
+      "quote": "No animal can travel in the cabin on flights operated by Twin Otter or King Air.",
+      "fee": "客艙每方向 CAD 52.50–57.49（含稅）"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "槍械與彈藥",
+      "text": "槍械與彈藥只能託運，報到時須申報並填寫聲明書。槍械須退彈、裝上保險鎖並放入上鎖的不透明或硬殼箱；彈藥須與槍械分開包裝，每人最多 5 公斤。",
+      "kg": 5,
+      "source": "https://www.airinuit.com/en/manage/baggage/restrictions-and-prohibited-items",
+      "quote": "Carried in sturdy baggage and weigh no more than 5 kg (11 lbs) per person"
+    },
+    {
+      "category": "other",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "title": "同行旅客可合併託運額度",
+      "text": "兩人以上搭同一航班前往同一目的地，並同時一起辦理報到與託運時，免費託運重量可以合併計算，超過合計額度才收超重費。",
+      "source": "https://www.airinuit.com/uploads/Tariffs/PAX/Local_Passenger_Tariff_-_Air_Inuit_-_Update_01OCT26_-_WEB.pdf",
+      "quote": "they shall be permitted a total free baggage allowance equal to the combination of their individual free baggage allowances"
+    }
+  ],
+  "gaps": [
+    "行動電源規定矛盾：手提頁寫每顆上限 100 Wh，禁限物品頁寫 160 Wh 以下；採較嚴格的手提頁",
+    "轉乘不同機型時，官網寫各航段適用該機型額度，運價規則寫同日轉乘適用 30 公斤",
+    "YPX–YZG、YPX–AKV、YGW–YUD、YVP–XGR 等航線由 Dash-8 與 Twin Otter 混飛，手提尺寸以 Dash-8 列出，Twin Otter 班次較小，只憑航線無法判定",
+    "官網未說明抱乘嬰兒是否另有託運重量額度"
+  ]
+}

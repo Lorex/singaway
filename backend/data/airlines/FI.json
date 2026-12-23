@@ -1,0 +1,549 @@
+{
+  "iata": "FI",
+  "name": "冰島航空",
+  "nameEn": "Icelandair",
+  "country": "IS",
+  "website": "https://www.icelandair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://bagfacts.com/airlines/icelandair/",
+    "https://upgradedpoints.com/travel/airlines/icelandair-baggage-fees/",
+    "https://bagfacts.com/power-bank-rules-by-airline/",
+    "https://baggagepolicies.com/icelandair-baggage-policy/",
+    "https://bagfacts.com/pets-in-cabin-by-airline/"
+  ],
+  "notes": "第三方資料：官網全站有驗證頁，無法直接開啟，全部規則未能直接對官網核實。國際線額度取自 bagfacts.com，該站註明 2026 年 11 月 4 日對照官網。冰島國內線的託運額度只見於 upgradedpoints.com 2025 年 12 月版本，格陵蘭線每件 20 公斤另有 baggagepolicies.com 2026 年 8 月版本佐證，搭乘前請再確認。Saga Premium 為商務艙，國內線與格陵蘭線沒有販售。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Standard",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Saga Premium",
+        "Saga Premium Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Economy Standard and Flex include 1 bag of 23 kg. Economy Light includes none. Saga Premium includes 1 bag of 32 kg, and Saga Premium Flex 2."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Flex",
+        "Economy Standard",
+        "Economy Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Economy Standard and Flex include 1 bag of 23 kg. Economy Light includes none. Saga Premium includes 1 bag of 32 kg, and Saga Premium Flex 2."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Saga Premium"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "GL"
+      ],
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Economy Standard and Flex include 1 bag of 23 kg. Economy Light includes none. Saga Premium includes 1 bag of 32 kg, and Saga Premium Flex 2."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Saga Premium Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "GL"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Economy Standard and Flex include 1 bag of 23 kg. Economy Light includes none. Saga Premium includes 1 bag of 32 kg, and Saga Premium Flex 2."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "IS"
+      ],
+      "to": [
+        "IS"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://upgradedpoints.com/travel/airlines/icelandair-baggage-fees/",
+      "quote": "Economy Light: Domestic 0 bags (available to purchase)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Flex",
+        "Economy Standard",
+        "Economy Flex"
+      ],
+      "from": [
+        "IS"
+      ],
+      "to": [
+        "IS"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://upgradedpoints.com/travel/airlines/icelandair-baggage-fees/",
+      "quote": "Economy Standard / Economy Flex: Domestic 1 bag, 50 pounds (23 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "GL"
+      ],
+      "pieces": 0,
+      "source": "https://upgradedpoints.com/travel/airlines/icelandair-baggage-fees/",
+      "quote": "Economy Light: Greenland 0 bags (available to purchase)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Flex",
+        "Economy Standard",
+        "Economy Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "GL"
+      ],
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 158,
+      "source": "https://upgradedpoints.com/travel/airlines/icelandair-baggage-fees/",
+      "quote": "Economy Standard / Economy Flex: Greenland 1 bag, 44 pounds (20 kg)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Every ticket includes one, Economy Light too. / up to 55 × 40 × 20 cm, wheels and handles included / The 10 kg is for international flights."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Saga Premium"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "GL",
+        "FO"
+      ],
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Every ticket includes one, Economy Light too. Saga Premium Flex includes 2."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Saga Premium Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "GL",
+        "FO"
+      ],
+      "pieces": 2,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Every ticket includes one, Economy Light too. Saga Premium Flex includes 2."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IS"
+      ],
+      "to": [
+        "IS"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 6,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Within Iceland and to or from Greenland and the Faroe Islands the limit is 6 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "GL"
+      ],
+      "pieces": 1,
+      "kgEach": 6,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Within Iceland and to or from Greenland and the Faroe Islands the limit is 6 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "FO"
+      ],
+      "except": [
+        "GL"
+      ],
+      "pieces": 1,
+      "kgEach": 6,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Within Iceland and to or from Greenland and the Faroe Islands the limit is 6 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Saga Premium"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "FO"
+      ],
+      "except": [
+        "GL"
+      ],
+      "pieces": 1,
+      "kgEach": 6,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Every ticket includes one, Economy Light too. Saga Premium Flex includes 2. / Within Iceland and to or from Greenland and the Faroe Islands the limit is 6 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Saga Premium Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "FO"
+      ],
+      "except": [
+        "GL"
+      ],
+      "pieces": 2,
+      "kgEach": 6,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Every ticket includes one, Economy Light too. Saga Premium Flex includes 2. / Within Iceland and to or from Greenland and the Faroe Islands the limit is 6 kg."
+    }
+  ],
+  "special": [
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "other",
+      "cabins": [
+        "business"
+      ],
+      "families": [
+        "Saga Premium"
+      ],
+      "title": "Saga Premium 舊票的託運額度",
+      "text": "2026 年 8 月 10 日前購買的 Saga Premium 機票，託運額度為 2 件各 32 公斤。之後購買的只有 1 件。",
+      "pieces": 2,
+      "kg": 32,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Saga Premium tickets booked before 10 August 2026 include 2 bags of 32 kg."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "extra_piece",
+      "title": "加購行李",
+      "text": "可在 Manage booking 或 App 預購最多 3 件額外行李，國際線截止時間為起飛前 3 小時，最多比機場價便宜 23%。除格陵蘭線外，每人最多託運 10 件。加購後不退費。",
+      "fee": "機場價每件：歐洲至冰島 €80、至北美 €120、至格陵蘭 €150；美國至冰島 US$100、至歐洲 US$130",
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "At the airport, an added bag from Europe costs EUR 80 to Iceland, EUR 120 to North America and EUR 150 to Greenland."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "overweight",
+      "title": "超重費與單件上限",
+      "text": "超過票種每件限重的行李要在機場付超重費。單件最重 32 公斤，格陵蘭航線為 30 公斤。",
+      "fee": "歐洲出發 €70–125；美國出發 US$85–160",
+      "kg": 32,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "A heavy bag costs EUR 70–125 from Europe, USD 85–160 from the US, paid at the airport. / No bag can weigh more than 32 kg, or 30 kg on Greenland flights."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "oversize",
+      "title": "尺寸上限",
+      "text": "每件託運行李的長、寬、高總和上限為 158 公分，超過的行李要送到特大行李櫃檯。",
+      "maxLinearCm": 158,
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "Each bag can measure up to 158 cm in height + length + depth. Larger items go to the odd-size desk."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "other",
+      "title": "手提行李超標",
+      "text": "手提行李過大或過重就必須託運。在登機門才託運時，要付與超件費相同的登機門費用。",
+      "source": "https://bagfacts.com/airlines/icelandair/",
+      "quote": "A carry-on that’s too big or too heavy has to be checked in. If it’s checked at the gate, you pay a gate fee equal to the excess baggage fee."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "infant",
+      "title": "嬰兒行李與嬰兒車",
+      "text": "嬰兒沒有手提額度，但可免費託運嬰兒車、汽車座椅或提籃其中一件。除 Economy Light 外，嬰兒另有 1 件託運行李，限重與同行大人的票種相同。此為第三方資料。",
+      "pieces": 1,
+      "source": "https://upgradedpoints.com/travel/airlines/icelandair-baggage-fees/",
+      "quote": "Passengers may check a stroller, car seat, or carrying basket free of charge. Passengers may also bring 1 checked bag for an infant (except Economy Light fare)"
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "battery",
+      "title": "行動電源",
+      "text": "每人最多帶 2 個行動電源，每個不超過 100Wh，只能放隨身行李，不可託運或放頭頂置物櫃。每個要分開包裝以防短路，機上不可替行動電源充電。",
+      "source": "https://bagfacts.com/power-bank-rules-by-airline/",
+      "quote": "Up to 2 power banks per passenger, each up to 100 Wh, in your carry-on only. Never in checked baggage."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "member",
+      "title": "Saga Club 會員加額",
+      "text": "Saga Gold 與 Saga Silver 會員可多託運 1 件行李，限重依票種而定，格陵蘭境內航線不適用。此為第三方資料。",
+      "pieces": 1,
+      "source": "https://baggagepolicies.com/icelandair-baggage-policy/",
+      "quote": "Saga Gold and Silver members receive one additional checked bag beyond their fare’s standard allowance on all routes except domestic Greenland flights."
+    },
+    {
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "category": "pet",
+      "title": "寵物",
+      "text": "寵物不可帶進客艙，只有認證的服務犬可免費同行。國際線自 2024 年 11 月 1 日起也不載運動物於貨艙，冰島國內線的動物則放貨艙運送。",
+      "source": "https://bagfacts.com/pets-in-cabin-by-airline/",
+      "quote": "Since 1 November 2024 Icelandair can’t carry animals in the hold on any international flight. On flights within Iceland, animals travel in the hold."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材視為額外行李，須另付費用，並裝入合適的保護箱或專用袋。自行車須裝硬殼箱或車箱並事先登記，單件上限 25 公斤。狩獵裝備只能在機場付費。此為第三方資料。",
+      "source": "https://baggagepolicies.com/icelandair-baggage-policy/",
+      "quote": "Bicycles: Must be packed in a hard protective case or bike box; maximum weight 25 kg; pre-registration required"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "小型樂器裝在硬殼箱內、尺寸在手提限制以內，並事先通知航空公司，可帶進客艙。大型樂器須裝硬殼箱託運，軟袋不收，並另付費用。此為第三方資料。",
+      "source": "https://baggagepolicies.com/icelandair-baggage-policy/",
+      "quote": "Small instruments can travel in the cabin if packed in a hard-shell case, within carry-on size limits, and with advance notice to Icelandair"
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "GL"
+      ],
+      "title": "格陵蘭線行李可能延後送達",
+      "text": "格陵蘭航線 Economy Standard 與 Flex 的託運行李每件限 20 公斤。天候不佳時，行李可能基於安全改由下一班機運送。此為第三方資料。",
+      "source": "https://baggagepolicies.com/icelandair-baggage-policy/",
+      "quote": "The included baggage weight for Economy Standard and Flex drops to 20 kg per bag... Adverse weather conditions on Greenland routes can also result in bags being offloaded"
+    }
+  ],
+  "gaps": [
+    "官網 icelandair.com 有驗證頁，搜尋額度也已用完，所有規則都只有第三方佐證，需要日後直接對官網核實。",
+    "國內線託運額度只有 2025 年 12 月的第三方資料，無法確認之後是否調整。",
+    "Saga Premium 件數有矛盾：upgradedpoints 與 baggagepolicies 寫 2 件，bagfacts 寫 2026 年 8 月 10 日起購票改為 1 件。採較新的 bagfacts，前兩者的更新日都早於改制日。",
+    "國內線與格陵蘭線的手提尺寸互相矛盾：upgradedpoints 都寫 55×35×20 公分，baggagepolicies 寫國內線 55×30×20、格陵蘭線 55×40×20 公分。因此只填 6 公斤，不填尺寸。",
+    "個人物品有矛盾：bagfacts 寫每種票價都含一件，upgradedpoints 寫國內線與格陵蘭線沒有。這兩類航線與法羅群島航線未填個人物品。",
+    "查不到法羅群島航線的手提尺寸與是否另有託運額度，託運暫依一般國際線。",
+    "線上加購截止時間有矛盾：bagfacts 寫起飛前 3 小時，baggagepolicies 寫起飛前 7 天，採較新的前者。",
+    "查不到運動器材、樂器與超大行李的現行收費，也查不到輔具規定。"
+  ]
+}

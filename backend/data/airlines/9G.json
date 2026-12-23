@@ -1,0 +1,443 @@
+{
+  "iata": "9G",
+  "name": "太陽富國航空",
+  "nameEn": "Sun PhuQuoc Airways",
+  "country": "VN",
+  "website": "https://www.sunphuquocairways.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/baggage-allowance",
+    "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/carry-on-baggage",
+    "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/excess-baggage",
+    "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/special-baggage",
+    "https://www.sunphuquocairways.com/vn/en/ticket-info/booking-information/fare-rules",
+    "https://www.sunphuquocairways.com/vn/en/ticket-info/booking-information/fare-rules/korea-vietnam",
+    "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/restricted-baggage",
+    "https://www.sunphuquocairways.com/my/en/legal/conditions-of-carriage/article9",
+    "https://www.sunphuquocairways.com/en/support-center/issue-and-solution/baggage",
+    "https://www.sunphuquocairways.com/tw/tw/ticket-info/booking-information/fare-rules/taiwan-vietnam",
+    "https://www.sunphuquocairways.com/vn/en/ticket-info/booking-information/fare-rules/vietnam-taiwan",
+    "https://sunsignature.vn/en/quyen-loi-hoi-vien/dac-quyen-hoi-vien/"
+  ],
+  "notes": "行李頁未分國內線與國際線，託運額度只依艙等而定。國內線與各條國際線的票價表也顯示，同一艙等的各票種託運額度相同：經濟艙 Economy Plus、Flex、Classic、Lite，商務艙 Business Elite、Prime；豪華經濟艙 Premium Economy Plus、Flex 只列在國內線票價表。隨身限重已包含 1 件個人物品。台灣出發的商務艙隨身額度較高。加購行李的費用取自越南站，未含增值稅，其他國家站會以當地幣別標價。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/baggage-allowance",
+      "quote": "Economy: 01 piece - 23 kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/baggage-allowance",
+      "quote": "Premium Economy: 01 piece - 23 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/baggage-allowance",
+      "quote": "Business: 02 pieces, each 23 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/carry-on-baggage",
+      "quote": "Economy | 01 piece | 07 kg (15 lb) | 115 cm (L56 x W36 x H23)"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/carry-on-baggage",
+      "quote": "Premium Economy | 01 piece | 07 kg (15 lb)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/carry-on-baggage",
+      "quote": "Business | 02 pieces | 14 kg (31 lb) (total)",
+      "notes": "票價表註明每件最多 7 公斤。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "TW"
+      ],
+      "to": [
+        "VN"
+      ],
+      "scope": "international",
+      "oneWay": true,
+      "pieces": 2,
+      "totalKg": 18,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "notes": "每件最多 10 公斤。越南飛台灣的票價表為 14 公斤。",
+      "source": "https://www.sunphuquocairways.com/tw/tw/ticket-info/booking-information/fare-rules/taiwan-vietnam",
+      "quote": "手提行李 | 18 公斤 (2 件，每件最多 10 公斤)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "KR",
+        "TW",
+        "CN",
+        "IN",
+        "RU",
+        "KZ"
+      ],
+      "to": [
+        "VN"
+      ],
+      "title": "嬰兒託運額度（東北亞、中國、印度等）",
+      "text": "往返韓國、台灣、中國、印度、俄羅斯與哈薩克的航線，未滿 2 歲嬰兒可免費託運 1 件 10 公斤行李（三邊總和 115 公分以內），另加 1 台折疊式嬰兒車。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/baggage-allowance",
+      "quote": "Infants under 2 years old are entitled to one complimentary checked baggage piece weighing up to 10 kg (total dimensions not exceeding 115 cm) and one foldable stroller."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "VN"
+      ],
+      "to": [
+        "VN",
+        "@SOUTHEAST_ASIA",
+        "HK"
+      ],
+      "title": "嬰兒無託運額度的航線",
+      "text": "越南國內線，以及往返東南亞與香港的航線，未滿 2 歲嬰兒沒有免費託運行李額度。",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/baggage-allowance",
+      "quote": "Infants under 2 years old traveling on routes to Southeast Asia and Hong Kong are not entitled to a complimentary checked baggage allowance."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "帶嬰兒同行的隨身用品",
+      "text": "帶嬰兒的旅客可另外免費攜帶下列其中一項：3 公斤以內的媽媽包、小型提籃，或放得進座位上方置物櫃的輕便嬰兒車。",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/carry-on-baggage",
+      "quote": "One diaper bag for infants (containing food and diapers for use during the flight) not exceeding 3kg"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與嬰兒車免費託運",
+      "text": "需要輪椅協助或帶嬰幼兒同行的旅客，每人可免費託運 1 台手動輪椅或嬰兒車，不占免費託運額度，並可使用到登機門。不符合條件時會計入託運額度。",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/special-baggage",
+      "quote": "Manual wheelchairs/strollers are not counted toward the free checked baggage allowance if the passenger is traveling with an infant or young child"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購託運行李",
+      "text": "國內線須在起飛 3 小時前、國際線 5 小時前購買。每件三邊總和不得超過 158 公分。",
+      "fee": "國內線 10 公斤 140,000 越南盾、23 公斤 280,000 越南盾；23 公斤往返東北亞、中國、印度 2,080,000 越南盾，東南亞、香港 1,450,000 越南盾（未稅）",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/excess-baggage",
+      "quote": "Small package 10kg: 140,000 VND; Standard package 23kg: 280,000 VND"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場加購託運行李",
+      "text": "過了預購期限只能在機場購買，每件 23 公斤、158 公分以內。能否收運要看當班載運狀況。",
+      "fee": "國內線 555,000 越南盾；東北亞、中國、印度 3,900,000 越南盾；東南亞、香港 2,100,000 越南盾（未稅）",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/excess-baggage",
+      "quote": "Standard additional baggage (≤ 23kg, ≤ 158cm): 555,000 VND"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "每件超過 23 公斤、在 32 公斤以內，須付超大超重費。單件上限為 32 公斤，超過時須重新分裝；若要整件託運，須在訂位時事先取得同意。",
+      "fee": "國內線 740,000 越南盾；東北亞、中國、印度 2,860,000 越南盾；東南亞、香港 1,700,000 越南盾（未稅）",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/excess-baggage",
+      "quote": "Oversize fee (158 – 203 cm) and/or overweight (23 – 32 kg): 740,000 VND"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李上限 203 公分",
+      "text": "三邊總和超過 158 公分、在 203 公分以內，按超大超重費率收費。超過 203 公分須在訂位時事先告知並取得同意，否則不收運。",
+      "source": "https://www.sunphuquocairways.com/my/en/legal/conditions-of-carriage/article9",
+      "quote": "Baggage exceeding 32kg or 203 cm is accepted only with prior notice and approval at booking."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "VN"
+      ],
+      "to": [
+        "@NORTHEAST_ASIA",
+        "@SOUTHEAST_ASIA"
+      ],
+      "title": "高爾夫球具",
+      "text": "往返東北亞與東南亞時，可另外免費託運 1 套 23 公斤、203 公分以內的球具，不占託運額度，但 Economy Lite 與 A、X 訂位艙等不適用。須在起飛 24 小時前預訂。",
+      "pieces": 1,
+      "kg": 23,
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/special-baggage",
+      "quote": "one set of golf equipment is provided free of charge for all booking classes except Economy Lite"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車與其他運動器材",
+      "text": "自行車、衝浪板、滑雪與潛水用具等計入託運額度，23 公斤、203 公分以內免收超大費。23 至 32 公斤須付超重費；超過 32 公斤或 203 公分須改走貨運。",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/special-baggage",
+      "quote": "Weight up to 23kg and total dimensions not exceeding 203cm: Counted toward the standard free baggage allowance; No oversize fee applied."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器等物品加購座位",
+      "text": "樂器、藝術品等不適合進貨艙的物品，可加購 1 個相鄰座位放置，每件上限 75 公斤、40×50×160 公分。須在起飛 24 小時前預訂，票價按成人票計算。",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/special-baggage",
+      "quote": "Each item of baggage must not exceed 75kg per seat, and the 3-dimensional size must not exceed the allowed limit (L40cm x W50cm x H160cm) per seat."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源限 100 瓦時以內、每人最多 2 個，只能隨身，不可託運。機上不得充電或使用，也不能放在座位上方置物櫃。備用電池同樣不可託運，100 至 160 瓦時者最多 2 顆，須經航空公司同意。",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/special-baggage",
+      "quote": "Limited to a maximum of 2 power banks."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子菸禁止攜帶",
+      "text": "電子菸、加熱菸與類似裝置不論隨身或託運都不收運。",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/special-baggage",
+      "quote": "SPA does not accept for carriage portable electronic devices containing batteries that are used for smoking purposes, such as electronic cigarettes"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不載運寵物",
+      "text": "班機不接受活體動物，不能帶進客艙，也不能託運。",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/special-baggage",
+      "quote": "Sun PhuQuoc Airways does not accept the transport of live animals on its flights."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "魚露、榴槤與波羅蜜",
+      "text": "魚露每人最多託運 3 公升，每瓶須封緊並裝進防水箱。榴槤或波羅蜜每人最多託運 5 公斤，須多層包覆，避免氣味外洩。",
+      "source": "https://www.sunphuquocairways.com/vn/en/travel-info/baggage/special-baggage",
+      "quote": "Each passenger is allowed to check in a maximum of 3 liters of fish sauce on SPA flights."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "Sun Signature 會員加額",
+      "text": "金卡（Gold）與白金卡（Platinum）會員可多免費託運 1 件 23 公斤行李，Infinity 會員可多 2 件，每件 23 公斤。銀卡沒有加額。",
+      "source": "https://sunsignature.vn/en/quyen-loi-hoi-vien/dac-quyen-hoi-vien/",
+      "quote": "4. Complimentary Checked Baggage Allowance | + 02 pieces 23kg/piece | + 01 piece 23kg/piece | + 01 piece 23kg/piece | -"
+    }
+  ],
+  "gaps": [
+    "官網客服中心頁寫商務艙每件 32 公斤，與行李頁、票價表的每件 23 公斤不一致，採後兩者。",
+    "客服中心頁寫嬰兒隨身行李為 1 件 3 公斤加 1 台折疊嬰兒車，隨身行李頁則寫三項用品擇一，採隨身行李頁。",
+    "免費高爾夫球具的適用航線只寫東北亞與東南亞，印度、俄羅斯、哈薩克航線未說明。",
+    "加購費用表沒有列出俄羅斯與哈薩克航線的價格。",
+    "台灣飛越南的商務艙票價表（2026-01-21 起開票）仍寫隨身 18 公斤；越南飛台灣自 2026-03-03 起開票已改為 14 公斤。去回程票的回程適用哪一張表，官網未說明。",
+    "越南飛台灣商務艙在 2026-03-03 前開立的機票為託運 2 件各 32 公斤，本檔採現行的 23 公斤。",
+    "嬰兒託運額度頁的東北亞只列韓國與台北，日本航線未說明。",
+    "運送條款第 9.9 條寫可付費載運寵物，特殊行李頁寫不接受活體動物，採特殊行李頁。",
+    "豪華經濟艙未出現在各國際線票價表，國際線額度依行李頁的艙等通則。"
+  ]
+}

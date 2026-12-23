@@ -1,0 +1,272 @@
+{
+ "iata": "JA",
+ "name": "JetSMART",
+ "nameEn": "JetSMART",
+ "country": "CL",
+ "website": "https://jetsmart.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+  "https://home-assets.jetsmart.com/cl/es/tyc/condiciones-generales",
+  "https://home-assets.jetsmart.com/cl/es/tyc/mascota",
+  "https://home-assets.jetsmart.com/us/en/tyc/condiciones-generales",
+  "https://bagfacts.com/airlines/jetsmart/",
+  "https://bagfacts.com/power-bank-rules-by-airline/"
+ ],
+ "notes": "單一經濟艙廉航，全部國內線與國際線只有一種 SMART 票價（含基本組合 Pack Vuela Ligero），票價只含 1 件小包，手提與託運都要加購。Pack SMART 與 Pack FULL 是購票時加購的組合，依加購處理。行動電源與加購價格取自第三方資料 BagFacts（2026-11-04 依官網常見問題與加購頁整理）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "SMART"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "SMART",
+    "Vuela Ligero"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "En JetSMART Airlines existe una única tarifa que aplica para todos los vuelos, la tarifa SMART … Equipaje de bodega … Costo Adicional"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "SMART",
+    "Vuela Ligero"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 10,
+   "personalCm": [
+    45,
+    35,
+    25
+   ],
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "El equipaje incluido consiste en un (1) bolso o mochila pequeña de dimensiones máximas de 45cm x 35cm x 25cm … y un peso máximo de 10 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購手提行李",
+   "text": "票價不含座位上方的手提行李。可加購 1 件，上限 10 公斤、55×35×25 公分（含輪子與把手）。第二件手提須改為付費託運。",
+   "pieces": 1,
+   "kg": 10,
+   "fee": "智利國內線 CLP 12,900 起，登機門 CLP 34,000 起；國際線 USD 27.50–65 起（第三方資料）",
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "Puede pesar hasta 10kg y no puede exceder las siguientes dimensiones: 55cm x 35cm x 25cm"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "託運行李須付費，每件上限 23 公斤、三邊合計 158 公分，每人最多 5 件，視艙位供應而定。愈晚購買愈貴。",
+   "kg": 23,
+   "maxLinearCm": 158,
+   "fee": "智利國內線 CLP 13,000–34,000 起；國際線 USD 27.50–65 起（第三方資料）",
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "Debe pesar hasta 23Kg y no puede exceder los 158cms lineales. Cada Pasajero puede llevar como máximo 5 equipajes de bodega"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "託運行李超過 23 公斤、不超過 32 公斤時須付超重費。單件超過 32 公斤一律不收。",
+   "kg": 32,
+   "fee": "智利國內線機場價 CLP 21,000 起（第三方資料）",
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "No se aceptarán equipajes que pesen más de 32Kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分、未達 230 公分的行李以超大行李付費託運，每件上限 23 公斤，每人最多 3 件。",
+   "kg": 23,
+   "maxLinearCm": 230,
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "dimensiones mayores a 158cm lineales y menores a 230cm lineales con excepción de tablas de surf"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與衝浪板",
+   "text": "運動器材三邊合計超過 158 公分時依超大行李付費託運，每件上限 23 公斤。衝浪板可放寬到三邊合計 300 公分。",
+   "kg": 23,
+   "maxLinearCm": 300,
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "con excepción de tablas de surf que pueden medir hasta 300cm lineales"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "妥善包裝的吉他或貝斯可當作手提行李，手提行李須加購。三邊合計超過 158 公分的樂器依超大行李付費託運，每件上限 23 公斤、230 公分。",
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "Guitarras o bajos debidamente empacados pueden ser considerados como equipaje de mano."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與嬰兒車",
+   "text": "未滿 2 歲、不占位的嬰兒可免費帶 1 件小包和 1 台嬰兒車。",
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "Infantes podrán viajar con un bolso o mochila pequeña y un coche de bebé. Ambos ítems sin costo adicional."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "未滿 6 歲兒童的嬰兒車",
+   "text": "未滿 6 歲的兒童可免費攜帶 1 台嬰兒車，最多拆成 2 件，附帶的提籃或安全座椅免費託運。第 3 件起依一般行李收費。",
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "un (1) coche de bebé de hasta dos (2) piezas, siempre que el menor tenga entre cero (0) y menos de seis (6) años"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅、輔具與製氧機",
+   "text": "輪椅、拐杖、手杖和義肢免費運送。輪椅的拆裝和電池拆卸由旅客自行負責。經 FAA 核可的攜帶式製氧機可免費帶上機，電池續航須達飛行時間的 150%。",
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "Sillas de ruedas, muletas, bastones y prótesis podrán ser transportadas sin costo adicional"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "每人最多帶 2 個備用電池或行動電源，每個上限 100 Wh，只能隨身攜帶，機上不得使用或充電。登機時手提行李若改放貨艙，須先取出電池。此為第三方資料，整理自官網常見問題。",
+   "source": "https://bagfacts.com/power-bank-rules-by-airline/",
+   "quote": "Up to two spare batteries or power banks per passenger. Batteries over 100 Wh aren’t carried."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "只收犬、貓，須付費並在起飛 48 小時前向客服確認名額，僅限直飛航班。每位旅客限 1 隻，連同軟式提籠上限 10 公斤，提籠須在 38×35×22 公分以內。",
+   "kg": 10,
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/mascota",
+   "quote": "El peso máximo permitido de la mascota más el contenedor es diez (10) kilos"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "小包以外可免費帶上機的物品",
+   "text": "除了 1 件小包，還可免費帶外套、無尖端的折疊小傘、小型相機或書報、平板等閱讀用品。",
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/regulaciones-particulares",
+   "quote": "se puede llevar sin costo adicional un abrigo, un paraguas pequeño de bolsillo (sin punta), una cámara fotográfica pequeña o un artículo de lectura"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "酒類",
+   "text": "18 歲以上旅客每人最多攜帶 5 公升酒類，須為原包裝且酒精濃度不超過 70%。酒精濃度 24% 以下不限量，但須符合包裝規定。",
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/condiciones-generales",
+   "quote": "podrá transportar hasta cinco (5) litros de bebidas alcohólicas en su equipaje de mano o de bodega"
+  },
+  {
+   "category": "other",
+   "from": [
+    "AR"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "阿根廷：同訂位合併行李額度",
+   "text": "依阿根廷旅客權益規定，同一訂位的 2 名以上旅客可以合併計算行李重量或件數，以每位旅客的核准額度為限。",
+   "source": "https://home-assets.jetsmart.com/cl/es/tyc/condiciones-generales",
+   "quote": "se permitirá combinar el peso o el número de piezas de sus equipajes hasta el límite autorizado por pasajero"
+  }
+ ],
+ "gaps": [
+  "jetsmart.com 主站回應 403，未繞過。加購價格與電池規則改用第三方資料，未能直接核對官網頁面。",
+  "Pack SMART 與 Pack FULL 各含哪些行李，條款 PDF 未列明，未填入額度。"
+ ]
+}

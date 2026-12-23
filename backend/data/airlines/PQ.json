@@ -1,0 +1,394 @@
+{
+  "iata": "PQ",
+  "name": "SkyUp 航空",
+  "nameEn": "SkyUp Airlines",
+  "country": "UA",
+  "website": "https://skyup.aero/en",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://skyup.aero/en/faq/fares",
+    "https://skyup.aero/en/faq/baggage",
+    "https://skyup.aero/en/faq/additional-services",
+    "https://skyup.aero/en/faq/kids",
+    "https://skyup.aero/en/faq/portable-electronic-devices",
+    "https://skyup.aero/en/faq/animals",
+    "https://skyup.aero/en/rules",
+    "https://skyup.aero/en/news"
+  ],
+  "notes": "烏克蘭空域關閉期間，SkyUp 定期航班主要往返摩爾多瓦基希訥烏，另有大量包機與濕租。SkyUp Airlines LLC（PQ）、SkyUp MT（U5）與摩爾多瓦子公司 SkyUp Nistru 共用 skyup.aero 的票種與行李頁。本檔為定期航班額度，包機列於特殊規則。官網票種表未列商務艙，全部歸為經濟艙。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "JUST FLY",
+        "FLY&SMILE",
+        "FLY&CELEBRATE"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "JUST FLY",
+        "Just Fly",
+        "JustFly"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://skyup.aero/en/faq/fares",
+      "quote": "Checked Baggage | NO"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FLY&SMILE",
+        "Fly & Smile",
+        "Fly&Smile"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://skyup.aero/en/faq/fares",
+      "quote": "1PC 23kg ADT/CHD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FLY&CELEBRATE",
+        "Fly & Celebrate",
+        "Fly&Celebrate"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://skyup.aero/en/faq/fares",
+      "quote": "1PC 32kg ADT/CHD"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "JUST FLY",
+        "Just Fly",
+        "JustFly"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 9,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://skyup.aero/en/faq/baggage",
+      "quote": "Just Fly free piece of carry-on baggage: up to 9 kg dimensions: 40x30x20 cm"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FLY&SMILE",
+        "Fly & Smile",
+        "Fly&Smile"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 9,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 0,
+      "source": "https://skyup.aero/en/faq/baggage",
+      "quote": "Fly & Smile free piece of carry-on baggage: up to 9 kg dimensions: 55x40x20 cm"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FLY&CELEBRATE",
+        "Fly & Celebrate",
+        "Fly&Celebrate"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 9,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 9,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://skyup.aero/en/faq/baggage",
+      "quote": "2 free pieces of carry-on baggage: each piece up to 9 kg dimensions: 55x40x20 cm and 40x30x20 cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李額度",
+      "text": "2 歲以下嬰兒可託運 1 件 10 公斤行李，並可帶 1 件 5 公斤、40×30×20 公分以內的隨身行李，用來放食物與嬰兒用品。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://skyup.aero/en/faq/baggage",
+      "quote": "Infants (INF) 1 piece of checked baggage up to 10 kg; 1 piece of cabin baggage up to 5 kg"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車",
+      "text": "嬰兒與兒童可免費運送 1 台嬰兒車，可在櫃檯託運或在登機口交運。帶進客艙時，收折後三邊合計不可超過 115 公分。",
+      "source": "https://skyup.aero/en/faq/kids",
+      "quote": "One stroller may be transported free of charge."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "汽車安全座椅",
+      "text": "汽車安全座椅視為 1 件託運行李，可代替原有託運額度免費運送。已有託運行李時須另外付費。",
+      "source": "https://skyup.aero/en/faq/baggage",
+      "quote": "You can carry your car seat for free, instead of your main checked baggage."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "可加購 12、23 或 32 公斤的託運行李，三邊合計 158 公分以內。線上價格最晚適用到起飛前 4 小時，之後依機場價格收費。",
+      "fee": "線上：12 公斤 €10 起、23 公斤 €22 起、32 公斤 €30 起；機場：€65、€75、€90",
+      "source": "https://skyup.aero/en/faq/additional-services",
+      "quote": "Additional checked baggage, up to 23 kg"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購隨身行李",
+      "text": "可加購 5 公斤（40×30×20 公分）或 9 公斤（55×40×20 公分）的隨身行李。登機時才補購最貴。",
+      "fee": "5 公斤線上 €8 起、機場 €25；9 公斤線上 €11 起、機場 €40；登機時 €70",
+      "source": "https://skyup.aero/en/faq/additional-services",
+      "quote": "70 € during the Boarding"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李",
+      "text": "託運行李超出購買額度時，機場按每公斤收費。也可在出發前加購，把 23 公斤額度提高到 32 公斤。單件最重 32 公斤。",
+      "kg": 32,
+      "fee": "機場每公斤 €8；線上 23 升 32 公斤 €45",
+      "source": "https://skyup.aero/en/faq/additional-services",
+      "quote": "€8 for each kilogram exceeding the purchased baggage allowance."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊合計 159 至 330 公分的行李須付超大費，單件不可超過 32 公斤及 190×75×65 公分。",
+      "kg": 32,
+      "maxLinearCm": 330,
+      "fee": "線上 €50、機場 €80",
+      "source": "https://skyup.aero/en/faq/additional-services",
+      "quote": "The sum of three parameters from 159 to 330 cm"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材視為額外行李付費託運，每件 23 公斤、三邊合計 330 公分以內，須裝入專用箱或堅固紙箱，袋內不可放個人物品。電動自行車的可拆電池須取下隨身攜帶；雙人自行車只能走貨運。",
+      "kg": 23,
+      "maxLinearCm": 330,
+      "fee": "線上 €50、機場 €80",
+      "source": "https://skyup.aero/en/faq/baggage",
+      "quote": "A piece of sports equipment is considered a separate piece of baggage and is carried at an additional cost."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "行動電源只能隨身攜帶，每人最多 2 個，每個不可超過 100 Wh，超過即禁止攜帶。不可用機上電源替它充電，也不可放在上方行李櫃；滑行、起飛與降落時不可用它替其他裝置充電。",
+      "source": "https://skyup.aero/en/faq/portable-electronic-devices",
+      "quote": "Passengers are limited to a maximum of two lithium-ion power banks not exceeding 100 Wh"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具",
+      "text": "行動不便旅客可將飛行途中需要的折疊輪椅、手杖、拐杖、助行器等輔具帶進客艙。SkyUp MT（U5）的運送條款另載明，每人可免費運送最多 2 件行動輔具，電動輪椅須於 48 小時前告知。",
+      "source": "https://skyup.aero/en/faq/baggage",
+      "quote": "Passengers with disabilities can take the auxiliary equipment they need during the flight into the aircraft cabin"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "只接受貓狗，客艙寵物須於起飛 24 小時前預訂並付費。客艙限連籠 10 公斤、籠子 50×40×25 公分；貨艙連籠最重 32 公斤，籠子三邊合計 250 公分以內。短吻犬貓不可進貨艙，只能依客艙規定隨行。",
+      "fee": "客艙線上 €65、機場 €70；貨艙線上 €100 至 €120、機場 €120 至 €140",
+      "source": "https://skyup.aero/en/faq/additional-services",
+      "quote": "Carriage of an animal in the cabin | Maximum weight - 10 kg (with container)"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "包機 STANDARD 票種",
+      "text": "包機航班的 STANDARD 票種含 1 件 23 公斤、三邊合計 158 公分以內的託運行李，以及 1 件 9 公斤、40×30×20 公分的隨身行李。",
+      "pieces": 1,
+      "kg": 23,
+      "maxLinearCm": 158,
+      "source": "https://skyup.aero/en/faq/baggage",
+      "quote": "Charter Flights STANDARD free piece of carry-on baggage: up to 9 kg … free piece of checked baggage: up to 23 kg"
+    },
+    {
+      "category": "route",
+      "from": [
+        "RMO"
+      ],
+      "to": [
+        "DXB"
+      ],
+      "title": "基希訥烏－杜拜不接受動物",
+      "text": "基希訥烏往杜拜的航班不接受任何動物，包括客艙寵物、貨艙動物、服務犬與情緒支持動物。",
+      "oneWay": true,
+      "source": "https://skyup.aero/en/faq/animals",
+      "quote": "Animals are not accepted for carriage on flights from Chișinău to Dubai."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "武器與彈藥",
+      "text": "SkyUp 不接受運送武器與彈藥。",
+      "source": "https://skyup.aero/en/faq/baggage",
+      "quote": "Weapons and ammunition: Not transported"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "替行李加購座位",
+      "text": "可另購相鄰座位放置行李（代碼 CBBG），價格同機票。在機場加購時，該班機須至少剩 5 個空位；緊急出口排不提供。",
+      "fee": "同機票價格",
+      "source": "https://skyup.aero/en/faq/additional-services",
+      "quote": "Extra passenger seat (CBBG) … With a minimum of 5 spare seats on the flight"
+    }
+  ],
+  "gaps": [
+    "官網沒有樂器專章；只有 SkyUp MT（U5）的運送條款寫不宜託運的物品須事先徵得同意，並依所需座位數付費帶進客艙，每件最重 80 公斤。",
+    "2026 年 9 月起有自家合作品牌行李箱免費上機等限時促銷，未納入額度。",
+    "官網航線頁未標示各航線由 PQ、U5 或 SkyUp Nistru 執飛。",
+    "官網 rules 頁的運送條款屬於 SkyUp MT（U5），頁面上未見 SkyUp Airlines LLC（PQ）自己的版本。"
+  ]
+}

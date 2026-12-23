@@ -1,0 +1,309 @@
+{
+ "iata": "MM",
+ "name": "樂桃航空",
+ "nameEn": "Peach Aviation",
+ "country": "JP",
+ "website": "https://www.flypeach.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flypeach.com/en/lm/fares/fare_rules",
+  "https://www.flypeach.com/en/lm/fares/fare_type",
+  "https://www.flypeach.com/en/lm/fares/fees_and_charges",
+  "https://www.flypeach.com/en/lm/ai/airports/baggage/checked_in_bag",
+  "https://www.flypeach.com/en/lm/ai/airports/baggage/carry_on_bag",
+  "https://www.flypeach.com/en/lm/ai/airports/baggage/limited_bag",
+  "https://www.flypeach.com/en/fm/conditions_of_carriage",
+  "https://www.flypeach.com/en/lm/ai/airports/special_support/pregnant"
+ ],
+ "notes": "全航線單一經濟艙，日本國內線與國際線的免費額度相同，依 Minimum、Standard、Standard Plus 三種票種區分。票種規則適用 2024/10/27 起搭乘的航班；促銷票可能另有條件。費用以日圓列示，實際依行程第一段出發地的幣別計收。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Minimum",
+    "Standard",
+    "Standard Plus"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Minimum",
+    "ミニマム"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flypeach.com/en/lm/fares/fare_rules",
+   "quote": "Minimum: Baggages listed below can be checked in for a fee."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "スタンダード",
+    "Standard Plus",
+    "スタンダードプラス"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 203,
+   "source": "https://www.flypeach.com/en/lm/fares/fare_rules",
+   "quote": "You can check in up to one piece of baggage free of charge. Sum of 3 dimensions not exceeding 203 cm. Up to 20 kg per piece"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "notes": "兩件合計 7 公斤，機場免稅品與伴手禮也計入。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/carry_on_bag",
+   "quote": "1 bag per passenger in addition to 1 personal item (Total: 2 items). Up to 7 kg for 2 items"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與兒童座椅免費託運",
+   "text": "與嬰幼兒同行時，嬰兒車、兒童安全座椅和嬰兒床可免費託運，不計入行李額度。嬰兒車收折後若符合手提的尺寸、件數和重量，也可帶上機。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/special_support/pregnant",
+   "quote": "strollers/child safety seats/cribs(bassinets) can be checked in free of charge."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "fee": "每件網路 JPY 2,000；客服中心或機場櫃檯 JPY 3,100",
+   "title": "國內線託運行李加購費",
+   "text": "日本國內線每件 20 公斤以內。每件費用相同，在網路加購較便宜，客服中心與機場櫃檯較貴。Standard 與 Standard Plus 的第 1 件免費。",
+   "source": "https://www.flypeach.com/en/lm/fares/fees_and_charges",
+   "quote": "Baggage Charges: Fees are the same for all domestic routes in Japan."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "fee": "每件網路：A 區 JPY 2,600、B 區 3,600、C 區 7,500、D 區 6,100",
+   "title": "國際線託運行李加購費",
+   "text": "國際線加購費依航線區分：首爾為 A 區，台北、高雄、香港為 B 區，上海為 C 區，曼谷、新加坡為 D 區。所列為網路加購費用（第 1 至 5 件同價），客服中心與機場櫃檯較貴。",
+   "source": "https://www.flypeach.com/en/lm/fares/fees_and_charges",
+   "quote": "Seat selection charges and Baggage Charges vary depending on the Zone(route)."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 5,
+   "kg": 100,
+   "title": "件數與總重上限",
+   "text": "每人最多託運 5 件，含運動器材與第 2 台起的輪椅，總重不得超過 100 公斤。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/checked_in_bag",
+   "quote": "Up to 5 bags per person; Up to 100 kg per person"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 32,
+   "fee": "每件：國內線 JPY 1,900；A 區 2,300、B 區 3,300、C 區 6,700、D 區 5,400",
+   "title": "超重行李（20 至 32 公斤）",
+   "text": "單件超過 20 公斤、未逾 32 公斤時，除託運費外須另付超重費。單件超過 32 公斤不受理。所列為網路加購費用，客服中心與機場櫃檯較貴。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/checked_in_bag",
+   "quote": "Overweight baggage fee must be paid in addition to checked baggage fee for baggage weighing over 20 kg but less than 32 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "每件：國內線 JPY 1,900；A 區 2,300、B 區 3,300、C 區 6,700、D 區 5,400",
+   "title": "超大行李（三邊和 204 公分以上）",
+   "text": "三邊總和達 204 公分須另購超大行李選項。單邊上限為高 80、寬 80、深 230 公分，超過就不能託運。所列為網路加購費用，客服中心與機場櫃檯較貴。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/checked_in_bag",
+   "quote": "required for checked baggage with a total of 204 cm or more on three sides (maximum of each side: height 80 cm - width 80 cm - depth 230 cm)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材計入每人 5 件的託運上限，超重或三邊和達 204 公分時依一般規則加價。潛水氣瓶不受理；潛水刀須託運，魚槍的槍頭要拆下另外包好。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/limited_bag",
+   "quote": "We do not accept scuba diving tanks. Knives should be placed in checked baggage."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器妥善裝箱後可以託運。無法託運的樂器若要帶進客艙，須事先提出申請並取得樂桃同意。",
+   "source": "https://www.flypeach.com/en/fm/conditions_of_carriage",
+   "quote": "a Passenger may only carry such article into a cabin as Unchecked Baggage ... upon prior request by such Passenger and with prior permission from Peach."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源每人最多 2 個，每個不超過 160Wh，只能手提。須放在座位旁看得到的地方，不可放上方置物櫃，機上不可用它充電，也不可替它充電。100 至 160Wh 備用電池與行動電源合計最多 2 個。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/limited_bag",
+   "quote": "Power banks are not allowed in checked baggage. A maximum of two power banks with a capacity of 160Wh or less are permitted."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "HKG",
+    "TPE",
+    "BKK",
+    "SIN"
+   ],
+   "oneWay": true,
+   "title": "電子菸與加熱菸",
+   "text": "飛往香港、台北（桃園）、曼谷（蘇凡納布）與新加坡的航班，禁止攜帶電子菸與加熱菸，手提和託運都不行。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/carry_on_bag",
+   "quote": "Carrying any electronic cigarettes or smokeless tobacco onto flights arriving to Hong Kong, Taipei (Taoyuan), Bangkok (Suvarnabhumi) and Singapore(Changi) Airports is prohibited."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "PVG"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "title": "上海出發禁帶打火機",
+   "text": "從上海浦東出發的航班禁止攜帶火柴和打火機，手提和託運都不行。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/carry_on_bag",
+   "quote": "Carrying any matches or lighters onto flights departing from Shanghai (Pudong) International Airport is prohibited."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "旅客本人使用的輪椅，第 1 台免費託運；第 2 台起依付費託運行李計，並計入 5 件上限。電動輪椅依電池種類另有限制。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/limited_bag",
+   "quote": "First one: free of charge for checking (* only accepted as mobility aids used personally). From the second one: accepted as paid checked baggage"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不提供行李直掛",
+   "text": "樂桃只提供點對點服務，不轉掛行李。同一天分開訂位接續搭乘時，須在每個抵達地領取行李再重新託運。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/checked_in_bag",
+   "quote": "Currently, Peach only offers point-to-point baggage service."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物不受理",
+   "text": "寵物不能帶上機，也不能託運，昆蟲、金魚與烏龜也包括在內。身心障礙旅客的輔助犬另有規定。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/carry_on_bag",
+   "quote": "Passengers are not allowed to check in/carry pets on board."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電池召回的電子產品",
+   "text": "因鋰電池問題被召回的電子產品只能手提，機上須關機且不可充電。從台北（桃園）與高雄出發的航班，手提和託運都不行。",
+   "source": "https://www.flypeach.com/en/lm/ai/airports/baggage/limited_bag",
+   "quote": "For flights departing from Taipei and Kaohsiung, neither checked-in nor carry-on baggage is permitted."
+  }
+ ],
+ "gaps": [
+  "官網未說明不占位嬰兒是否另有一般託運行李額度，只查到嬰兒車、座椅與嬰兒床免費。",
+  "運動器材沒有單獨的收費表，只查到計入件數並適用超重與超大費用。",
+  "費用頁數字由頁面載入的公開資料檔取得；另有 2027/3/28 起適用的費用頁，行李費目前相同，未列為即將變更。"
+ ]
+}

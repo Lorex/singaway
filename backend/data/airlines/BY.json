@@ -1,0 +1,264 @@
+{
+  "iata": "BY",
+  "name": "途易航空",
+  "nameEn": "TUI Airways",
+  "country": "GB",
+  "website": "https://www.tui.co.uk",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.tui.co.uk/destinations/info/luggage-allowance",
+    "https://www.tui.co.uk/destinations/faq/airport-flights-and-luggage/luggage/can-i-add-extra-luggage-to-my-booking",
+    "https://www.tui.co.uk/destinations/faq/airport-flights-and-luggage/luggage/how-many-bags-can-i-take-on-my-flight",
+    "https://www.firstchoice.co.uk/holiday/faq/luggage",
+    "https://www.firstchoice.co.uk/holiday/info/airline-partners",
+    "https://flightextras.tui.co.uk/minified/js/tui/widget/acss/baggageextras/view/templates/baggageExtraInfo.html",
+    "https://www.tuigroup.com/en/about-us/airline",
+    "https://www.kayak.co.uk/TUI-Airways.BY.airline.html"
+  ],
+  "notes": "只適用英國 TUI Airways，不含 TUI fly 各國子公司。託運額度依購買內容而定，不是依機票票種。官網頁面拒絕自動讀取，託運額度取自搜尋引擎對官網頁面的摘要，手提規則已在同集團 First Choice 官網核對。單買機票不含託運一項是第三方資料（KAYAK）。一般套裝 20 公斤以去回程都搭 TUI Airways 為前提；由其他航空公司承運時適用該公司規則。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Flight only",
+        "Package holiday",
+        "TUI BLUE"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Flight only"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.kayak.co.uk/TUI-Airways.BY.airline.html",
+      "quote": "flight-only passengers can add one 15kg bag for a fee"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Package holiday"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "source": "https://www.tui.co.uk/destinations/info/luggage-allowance",
+      "quote": "20kg per person, or 25kg if you've booked a TUI River Cruise, a TUI BLUE, a Sensatori by TUI BLUE or a Holiday Village holiday"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "TUI BLUE",
+        "Sensatori by TUI BLUE",
+        "Holiday Village",
+        "TUI River Cruise"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 25,
+      "source": "https://www.tui.co.uk/destinations/info/luggage-allowance",
+      "quote": "20kg per person, or 25kg if you've booked a TUI River Cruise, a TUI BLUE, a Sensatori by TUI BLUE or a Holiday Village holiday"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 25,
+      "source": "https://www.tui.co.uk/destinations/info/luggage-allowance",
+      "quote": "If you've upgraded to Premium, you'll get 25kg of checked-in luggage and 10kg of hand luggage, regardless of the holiday type."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.firstchoice.co.uk/holiday/info/airline-partners",
+      "quote": "All bookings include one piece of hand luggage up to 10kg with max dimensions of 55x40x20cm per passenger (excluding infants) plus, one small personal item each"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://www.firstchoice.co.uk/holiday/info/airline-partners",
+      "quote": "All bookings include one piece of hand luggage up to 10kg with max dimensions of 55x40x20cm per passenger (excluding infants) plus, one small personal item each"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "未滿 2 歲嬰兒的手提",
+      "text": "未滿 2 歲嬰兒沒有手提行李額度；2 歲以上兒童與成人相同，可帶 1 件 10 公斤手提行李和 1 件小型個人物品。",
+      "source": "https://www.firstchoice.co.uk/holiday/info/airline-partners",
+      "quote": "All bookings include one piece of hand luggage up to 10kg with max dimensions of 55x40x20cm per passenger (excluding infants) plus, one small personal item each"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 25 公斤",
+      "text": "每件託運行李不得超過 25 公斤，即使多人合併計算額度也一樣。",
+      "source": "https://www.firstchoice.co.uk/holiday/faq/luggage",
+      "quote": "each bag can only weigh up to 25kg."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "同一訂位可合併託運額度",
+      "text": "搭乘 TUI 航班時，同一訂位的旅客可以合併計算託運額度，但每件仍不得超過 25 公斤。",
+      "source": "https://www.firstchoice.co.uk/holiday/faq/luggage",
+      "quote": "For TUI flights, you’re allowed to pool your luggage allowance with anyone else travelling on your booking."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "可加購 15 公斤託運行李。官網一頁寫短中程（7 小時內）55 英鎊、長程 75 英鎊，另一頁寫 60 與 80 英鎊，費用也隨季節變動，以訂位頁顯示為準。",
+      "fee": "每件 15 公斤：短中程約 GBP 55–60，長程約 GBP 75–80",
+      "source": "https://www.tui.co.uk/destinations/faq/airport-flights-and-luggage/luggage/can-i-add-extra-luggage-to-my-booking",
+      "quote": "£55 per 15kg bag and £14 per additional kilo for short and mid-haul flights"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "在機場付超重費比事先加購貴，按公斤、按單程計。官網各頁金額與分界不同：一頁以飛行 6 小時為界，每公斤 13 與 18 英鎊；另一頁以 7 小時為界，每公斤 14 與 18 英鎊。",
+      "fee": "短中程每公斤 GBP 13–14；長程每公斤 GBP 18",
+      "source": "https://flightextras.tui.co.uk/minified/js/tui/widget/acss/baggageextras/view/templates/baggageExtraInfo.html",
+      "quote": "Excess baggage charges at the airport cost £13/EUR13 per kilo, each way, for flights under 6 hours, and £18/EUR18, each way, for flights over 6 hours."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "藥品與醫療器材",
+      "text": "手提的藥品請另外裝袋，不計入手提額度，但袋子不得超過手提尺寸，並須帶醫師信或處方。搭乘 TUI Airways 時醫療器材免費，須先聯絡特殊協助部門確認。",
+      "source": "https://www.firstchoice.co.uk/holiday/faq/luggage",
+      "quote": "If you’re travelling with TUI Airways you can take medication and medical equipment with you at no extra cost"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "套裝行程由其他航空承運",
+      "text": "行程若含其他航空公司的航班，額度依各航空公司規定，去回程可能不同，以訂位文件所載為準。",
+      "source": "https://www.firstchoice.co.uk/holiday/faq/luggage",
+      "quote": "You’ll find your luggage allowance confirmed in your booking documents."
+    }
+  ],
+  "gaps": [
+    "官網 www.tui.co.uk 與條款 PDF 都回覆 403，無法讀取原頁。20 公斤與 25 公斤的託運額度以搜尋摘要為據；KAYAK 頁面也寫一般套裝 20 公斤、Premium 25 公斤，但指定度假村套裝的 25 公斤沒有其他來源佐證。",
+    "單買機票不含託運只有第三方資料支持，官網頁面未能核對。",
+    "加購 15 公斤行李與超重費，官網各頁金額不一致，飛行時間的分界也有 6 小時與 7 小時兩種寫法。",
+    "運動器材、樂器、超大行李、行動電源、嬰兒車與嬰兒託運額度未能查到 TUI Airways 的官方內容；First Choice 只請旅客向承運航空公司確認。"
+  ]
+}

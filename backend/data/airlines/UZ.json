@@ -1,0 +1,202 @@
+{
+  "iata": "UZ",
+  "name": "布拉克航空",
+  "nameEn": "Buraq Air",
+  "country": "LY",
+  "website": "https://buraq.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://buraq.aero/baggage-policy/",
+    "https://buraq.aero/faqs/",
+    "https://buraq.aero/terms-conditions/",
+    "https://buraq.aero/prohibited-items",
+    "https://buraq.aero/check-in-information",
+    "https://www.alternativeairlines.com/buraq-air",
+    "https://en.wikipedia.org/wiki/List_of_airlines_of_Libya"
+  ],
+  "notes": "成人託運 30 公斤為官網公布的標準額度，官網說明可能因票種而異，請以機票所載為準。官網沒有隨身行李重量與尺寸，隨身規則採第三方資料（訂票平台 Alternative Airlines）。該平台並稱目前全機為單一經濟艙，因此只列經濟艙。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "maxLinearCm": 157,
+      "source": "https://buraq.aero/baggage-policy/",
+      "quote": "Adults Up to 30 kg … Maximum total dimensions (L + W + H) per item: 157 cm"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "source": "https://www.alternativeairlines.com/buraq-air",
+      "quote": "All passengers are allowed one piece of hand luggage … 5kg … 55cm (height) x 40cm (width) x 20cm (depth)"
+    }
+  ],
+  "special": [
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童託運額度",
+      "text": "2 至 12 歲兒童可託運 25 公斤，比成人少 5 公斤。",
+      "kg": 25,
+      "source": "https://buraq.aero/baggage-policy/",
+      "quote": "Children (2–12 years) Up to 25 kg"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李",
+      "text": "未滿 2 歲嬰兒的行李額度不固定，可能須辦理託運，請於訂位時向航空公司確認。嬰兒不占位，由成人抱乘。",
+      "source": "https://buraq.aero/baggage-policy/",
+      "quote": "Infants (under 2 years) Varies may require check-in"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與安全座椅",
+      "text": "可摺疊的嬰兒車可隨身或託運。官網物品表把汽車安全座椅列為隨身與託運皆不可，需要攜帶時請先向航空公司確認。",
+      "source": "https://buraq.aero/prohibited-items",
+      "quote": "Baby Stroller/pram … (must be foldable)"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "尺寸上限",
+      "text": "每件行李三邊合計不可超過 157 公分，超過時可能加收費用或受到限制。",
+      "source": "https://buraq.aero/baggage-policy/",
+      "quote": "Oversized baggage may be subject to additional fees or restrictions."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "自行車不可帶進客艙，拆解後可以託運。",
+      "source": "https://buraq.aero/prohibited-items",
+      "quote": "Bicycle … Allowed in Check-in: (should be dismantled)"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電池",
+      "text": "官網把乾電池列在客艙禁帶品項；數位單眼相機託運時，建議取出電池改放隨身行李。",
+      "source": "https://buraq.aero/prohibited-items",
+      "quote": "DSLR … (Batteries are recommended to be removed and carried in the hand baggage)"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電子菸與空拍機",
+      "text": "電子菸隨身與託運皆不可。空拍機、桌上型電腦與路由器不可帶進客艙，只能託運。",
+      "source": "https://buraq.aero/prohibited-items",
+      "quote": "E-cigarettes; Drone camera; Desktop; Broadband routers/Telephone（物品表以圖示標示可否攜帶）"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "酒類",
+      "text": "酒類可隨身或託運，上限為 2 公升或 2 公斤。",
+      "source": "https://buraq.aero/terms-conditions/",
+      "quote": "Alcoholic beverages may be carried in checked or cabin baggage (maximum 2 litres or 2 kg)."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "隨身液體",
+      "text": "隨身液體每瓶不可超過 100 毫升，並須裝入 1 公升可重複密封的透明袋。",
+      "source": "https://buraq.aero/faqs/",
+      "quote": "Yes, in containers of 100ml or less, placed inside a clear resealable 1L bag."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動不便協助",
+      "text": "行動不便旅客需要協助時，請在起飛前至少 48 小時通知航空公司。",
+      "source": "https://buraq.aero/faqs/",
+      "quote": "Please inform us at least 48 hours before your flight to arrange proper support."
+    }
+  ],
+  "gaps": [
+    "行李頁提到的「Fare-Based Baggage」票種額度表並未出現在頁面上，無法確認票種是否列全，因此不填 familySets。",
+    "官網沒有隨身行李的件數、重量與尺寸，只有第三方資料。",
+    "查不到託運件數、單件重量上限、超件與超重費率、樂器規則、行動電源容量限制。",
+    "官網物品表標示共 5 頁，但第 2 至 5 頁都導回第 1 頁，只能讀到字母 E，後面的品項（可能含樂器與行動電源）查不到。",
+    "條款頁部分內容提到特克斯與凱科斯群島，疑似沿用他社範本；只採用與行李頁一致的尺寸上限及酒類限制。"
+  ]
+}

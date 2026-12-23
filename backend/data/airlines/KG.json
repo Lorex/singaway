@@ -1,0 +1,305 @@
+{
+  "iata": "KG",
+  "name": "Denver Air Connection",
+  "nameEn": "Denver Air Connection",
+  "country": "US",
+  "website": "https://denverairconnection.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://denverairconnection.com/check-in-baggage-policies/baggage/",
+    "https://denverairconnection.com/wp-content/uploads/2026/12/Contract-of-Carriage-2026-DEC.pdf",
+    "https://denverairconnection.com/check-in-baggage-policies/bicycle-policy/",
+    "https://denverairconnection.com/check-in-baggage-policies/pet-policy/",
+    "https://denverairconnection.com/check-in-baggage-policies/portable-oxygen-concentrators/",
+    "https://denverairconnection.com/check-in-baggage-policies/firearms-in-checked-baggage/",
+    "https://denverairconnection.com/check-in-baggage-policies/prohibited-items-in-checked-and-carry-on-baggage/",
+    "https://denverairconnection.com/policies/infants-and-children/",
+    "https://denverairconnection.com/fare-rules/"
+  ],
+  "notes": "由 Key Lime Air 營運的美國國內線航空，IATA 代碼 KG。只有單一艙等，票種為 Flexible 與 Non-Refundable，行李規則不分票種，託運一律收費。內容依官網行李頁及 2026-12-16 版運送條款。與 United、American、Delta 聯程時，另需查看對方規定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "maxLinearCm": 158,
+      "notes": "每位旅客最多託運 3 件，全部收費；每件以 50 磅（23 公斤）為標準上限。",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/baggage/",
+      "quote": "All checked baggage is subject to an additional charge."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 14,
+      "maxLinearCm": 127,
+      "personalPieces": 1,
+      "personalCm": [
+        37,
+        33,
+        23
+      ],
+      "notes": "手提行李會在登機門收取，抵達後歸還。Metro 23 的個人物品上限為 37×33×15 公分。",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/baggage/",
+      "quote": "Passengers are permitted one free carry-on bag (not exceeding 30 lbs or 50 linear inches) and one carry-on personal item"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "託運行李費用",
+      "text": "每人最多託運 3 件，第 2 件起視空位承運。多數航線每件依序收 20、25、30 美元；特柳賴德往返丹佛或鳳凰城，以及馬斯基根往返奧蘭多桑福德，依序收 25、40、105 美元。",
+      "fee": "多數航線 USD 20／25／30；上述兩類航線 USD 25／40／105",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/baggage/",
+      "quote": "up to three (3) checked bags per passenger. All baggage beyond the first checked bag is carried on a space available basis."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "超重行李",
+      "text": "超過 50 磅（23 公斤）、未達 75 磅（34 公斤）的行李加收超重費，超過 75 磅不收運。超重、超大與託運費會累加。",
+      "kg": 34,
+      "fee": "多數航線每件 USD 20；特柳賴德航線及馬斯基根—桑福德 USD 55",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/baggage/",
+      "quote": "Bags weighing in excess of 75 LBS will not be accepted for travel."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "超大行李",
+      "text": "三邊合計超過 62 吋（158 公分）至 80 吋（203 公分）的行李加收超大費，超過 80 吋不收運。",
+      "maxLinearCm": 203,
+      "fee": "多數航線每件 USD 35；特柳賴德航線及馬斯基根—桑福德 USD 55",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/baggage/",
+      "quote": "Oversize baggage charges will apply to each bag between 62 and 80 linear inches."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "運動器材",
+      "text": "運動器材另收 55 美元，並與託運、超重及超大費累加。不收運滑翔翼、風箏衝浪板與撐竿。",
+      "fee": "USD 55，另加託運費",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/baggage/",
+      "quote": "golf clubs weighing more than 50 lbs. would incur both overweight and sporting equipment fees."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "自行車",
+      "text": "可託運非電動自行車，一箱最多 2 輛。手把須轉向側邊固定並拆下踏板，零件要包好；視空位承運，滿載時改由下一班有空位的航班運送。",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/bicycle-policy/",
+      "quote": "up to two non-motorized bicycles packed in one case as checked baggage"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "樂器",
+      "text": "小提琴、吉他等小型樂器可取代 1 件手提行李，但須能放進置物櫃或座位下。託運樂器計入託運件數並照樣收費，上限 75 磅（34 公斤）、三邊合計 80 吋（203 公分），應使用硬殼箱。",
+      "kg": 34,
+      "maxLinearCm": 203,
+      "source": "https://denverairconnection.com/wp-content/uploads/2026/12/Contract-of-Carriage-2026-DEC.pdf",
+      "quote": "Checked instruments cannot exceed 75 pounds and 80 linear inches"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "嬰兒車與安全座椅",
+      "text": "每名隨行孩童可免費託運 1 張安全座椅，以及 1 台可收折嬰兒車或折疊推車。不可收折的嬰兒車算 1 件託運行李，須付費。未占位嬰兒的額度只有安全座椅和推車。",
+      "source": "https://denverairconnection.com/wp-content/uploads/2026/12/Contract-of-Carriage-2026-DEC.pdf",
+      "quote": "Lap children will be granted a Baggage Allowance of one stroller or folding wagon and one car seat."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "輪椅與輔具",
+      "text": "每人可免費託運 1 台輪椅，拐杖、支架等輔具也免費。使用電動輪椅的旅客，須比一般報到時間提早至少 1 小時報到。",
+      "source": "https://denverairconnection.com/wp-content/uploads/2026/12/Contract-of-Carriage-2026-DEC.pdf",
+      "quote": "One (1) wheelchair per Passenger will be accepted as Baggage by DAC at no extra charge"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "攜帶式製氧機",
+      "text": "在機上使用攜帶式製氧機，須在起飛前至少 24 小時通知客服，並備妥醫師證明與足夠電池。Metro 23 座位下空間小，部分機型無法使用。",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/portable-oxygen-concentrators/",
+      "quote": "please notify our call center at least 24 hours prior to departure"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "鋰電池與行動電源",
+      "text": "行動電源與備用鋰電池不可託運，也不可放在會於登機門收走的手提行李內，只能放在隨身個人物品中。電池無法拆下的智慧行李箱不收運，電子菸不可託運。",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/baggage/",
+      "quote": "Spare or loose lithium batteries are not permitted in checked or carry-on baggage, and are only permitted as part of your personal item allowance."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "電動平衡車",
+      "text": "電動平衡車不論託運或手提都不收運。",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/baggage/",
+      "quote": "will not accept hoverboards (motorized, two-wheel, skateboard sized scooters) aboard our passenger aircraft in either checked or carry-on baggage"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "槍械",
+      "text": "槍械只能託運，須卸除子彈、鎖在硬殼箱內，並於報到時申報。運送條款另規定須事先安排、旅客須年滿 18 歲，每人限 1 箱，最多 5 支槍和 10 磅（約 5 公斤）彈藥。",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/firearms-in-checked-baggage/",
+      "quote": "The firearm must be in a locked, hard-sided container"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "寵物",
+      "text": "Dornier 328 與 EMB-145 可帶小型犬貓或兔子進客艙，每人 1 隻，提籠算 1 件手提行李，須先向客服預訂；不收比特犬。Metro 23 的寵物只能進貨艙，須未滿 75 磅（34 公斤）並裝在硬殼籠內。",
+      "fee": "客艙寵物單程 USD 50",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/pet-policy/",
+      "quote": "Pets are subject to a $50 non-refundable fare each way."
+    },
+    {
+      "category": "other",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "美國軍人行李優待",
+      "text": "現役軍人與同行眷屬私人旅行，2 件各 50 磅（23 公斤）、三邊合計 62 吋內的行李不收超件與超重費。軍人持命令出行，或軍人與眷屬依命令調遷時，放寬為 2 件各 75 磅（34 公斤）、80 吋內，也不收超大費。",
+      "source": "https://denverairconnection.com/wp-content/uploads/2026/12/Contract-of-Carriage-2026-DEC.pdf",
+      "quote": "Active U.S. military and their accompanying dependents on personal travel are allowed two (2) bags up to 50 pounds each"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "title": "轉機行李",
+      "text": "與 United、American 或 Delta 航班訂在同一訂位時，行李可直掛到目的地。分開購票或轉乘其他航空，須自行領出再重新託運。行李無法直掛到國際目的地。",
+      "source": "https://denverairconnection.com/check-in-baggage-policies/baggage/",
+      "quote": "Denver Air Connection can not check luggage through to any international destinations."
+    }
+  ],
+  "gaps": [
+    "運動器材費互相矛盾：官網行李頁各航線均為 USD 55，運送條款第 16(E) 節寫 USD 15（特柳賴德 USD 50）。行李頁於 2026-11-10 更新，條款也指明費用以官網為準，故採 USD 55。",
+    "自行車包裝未超過 50 磅與 62 吋時，自行車頁前段說另收運動器材費，後段說只收一般託運費。",
+    "運送條款先寫折疊輪椅不可帶上飛機，後面又寫可收各類輪椅，故只收錄免費託運部分。",
+    "託運重量界線：行李頁為不超過 50 磅，運送條款為少於 50 磅。",
+    "寵物提籠：寵物頁寫算 1 件手提行李，運送條款第 16(B) 節寫不計入手提額度，採較嚴格的寵物頁。",
+    "軍人優待條文只寫不收超件、超重（調遷另含超大）費，未明說第 1、2 件的基本託運費是否免收。"
+  ]
+}

@@ -12,8 +12,9 @@ import {
 import { HoverInfo } from './HoverInfo';
 import { compactBaggage } from '../utils/baggageGuide';
 import { BaggageInfo } from './BaggageInfo';
+import { SpecialBaggage } from './SpecialBaggage';
 import { baggageSummary } from '../utils/baggage';
-import { cabinSummary } from '../utils/cabin';
+import { cabinOf, cabinSummary } from '../utils/cabin';
 import { isPoor, servicesByFlight, terminalLabel } from '../utils/flightServices';
 import { serviceIcons } from './FlightAmenities';
 import type { FlightOffer } from '../types/flight';
@@ -275,6 +276,15 @@ export function FlightDetails({ offer, formula }: { offer: FlightOffer; formula:
         ))}
       </ol>
       <FlightServices offer={offer} formula={formula} />
+      {offer.provider === 'serpapi' &&
+        segments.map((seg, i) => (
+          <SpecialBaggage
+            key={i}
+            segment={seg}
+            leg={segments.length > 1 ? i + 1 : undefined}
+            cabin={cabinOf(seg.travelClass) ?? offer.baggageGuide?.cabin ?? 'economy'}
+          />
+        ))}
     </div>
   );
 }

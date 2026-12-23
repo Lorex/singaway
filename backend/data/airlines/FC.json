@@ -1,0 +1,347 @@
+{
+  "iata": "FC",
+  "name": "Link 航空",
+  "nameEn": "Link Airways",
+  "country": "AU",
+  "website": "https://www.linkairways.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+    "https://www.linkairways.com/Plan-Your-Travel/Cabin-Baggage",
+    "https://www.linkairways.com/book/fares",
+    "https://www.linkairways.com/book/fees",
+    "https://www.linkairways.com/Plan-Your-Travel/dangerous-goods",
+    "https://www.linkairways.com/about-us/conditions-of-carriage",
+    "https://www.linkairways.com/Plan-Your-Travel/pregnantinfantschildren"
+  ],
+  "notes": "澳洲國內區域航空，前身為 Fly Corporate，以 Saab 340B Plus 與 Metro 23 飛航，單一經濟艙。Standard 舊稱 Discount，Freedom 舊稱 Saver。本檔適用 FC 班號；Link 代維珍澳洲飛航的班機，行李規則可能不同，請看售票航空公司的規定。金額為澳幣並含 GST。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Deal",
+        "Standard",
+        "Freedom",
+        "Flexible"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Deal"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 140,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "Deal | 1 piece (maximum 15kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Discount"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 140,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "Standard | 1 piece (maximum 15kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Freedom",
+        "Saver"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 140,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "Freedom | 1 piece (maximum 23kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexible"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 140,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "Flexible | 1 piece (maximum 23kg)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        48,
+        34,
+        23
+      ],
+      "personalPieces": 1,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/Cabin-Baggage",
+      "quote": "48(L) x 34 (H) x 23 (D) cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒用品合計 23 公斤免費",
+      "text": "不占位嬰兒沒有一般託運額度，但可免費託運 3 件嬰兒用品，合計最重 23 公斤，例如安全座椅或嬰兒提籃、折疊嬰兒車、折疊嬰兒床。訂位前須先通知航空公司。",
+      "pieces": 3,
+      "kg": 23,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "three infant items, weighing up to a maximum total of 23kg, can be carried free of charge"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒食品可另外手提",
+      "text": "嬰兒沒有手提行李額度，但飛行途中需要的食物與尿布，可在同行大人的手提額度外另外攜帶。嬰兒車可用到登機前，再由機組員放入貨艙。",
+      "source": "https://www.linkairways.com/Plan-Your-Travel/Cabin-Baggage",
+      "quote": "food and nappies required for infants during the flight may be carried in addition to the accompanying adult’s Cabin Baggage allowance"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "最多加購 2 件託運行李",
+      "text": "每人最多可加購 2 件，預先購買每件 77 澳幣，機場購買每件 110 澳幣；每件重量不得超過所購票種的單件免費額度。加購行李可能改由後續航班運送。",
+      "fee": "AUD 77（預購）／AUD 110（機場），每件",
+      "pieces": 2,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "$77.00 if pre-purchased"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "超重費 66 澳幣，單件上限 32 公斤",
+      "text": "託運行李超過票種額度時，機場每件加收 66 澳幣，以單程計。單件超過 32 公斤不收運。",
+      "fee": "AUD 66／件（單程）",
+      "kg": 32,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "No single item of Baggage may exceed 32kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件三邊合計 140 公分",
+      "text": "每件託運行李長、寬、高合計不得超過 140 公分，比一般航空公司的 158 公分小；超過者視同超重行李，須先告知並付費。高爾夫球具、滑雪板與衝浪板不受 140 公分限制。",
+      "maxLinearCm": 140,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "Dimension of each piece must not exceed 140cm total"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "高爾夫球具、雪具與衝浪板",
+      "text": "每件器材算 1 件託運行李，在票種額度內免費，超出則收加購或超重費。不受 140 公分限制，但衝浪板最長 2 公尺。",
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "the maximum permitted length is 2m due to aircraft cargo hold constraints"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "腳踏車",
+      "text": "每人限 1 台非電動單人腳踏車，算 1 件託運行李，超出票種額度須付費。建議裝車箱；沒有車箱時須轉把手、拆踏板與前輪並固定，鏈條也要包好。",
+      "pieces": 1,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "limited to non-motorized single seat and one maximum per passenger"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "樂器",
+      "text": "裝在硬盒內且符合 7 公斤與手提尺寸的樂器可當手提行李。超過者須事先安排並加購座位，最重 20 公斤；也可列入託運額度。",
+      "source": "https://www.linkairways.com/Plan-Your-Travel/Cabin-Baggage",
+      "quote": "purchase an extra seat and the instrument does not exceed a weight limit of 20kg"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "輔具免費託運 1 件",
+      "text": "每人可另外免費託運 1 件自用輔具，如輪椅、電動代步車或助行器，最重 120 公斤，尺寸須在寬 100、高 84、長 125 公分內或可拆至此尺寸。更重者須事先核准並付費。",
+      "pieces": 1,
+      "kg": 120,
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "One piece of mobility equipment per person will be carried free of charge as checked baggage"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "行動電源最多 2 個",
+      "text": "2026 年底前每人最多 2 個，每個不超過 160Wh；超過 100Wh 須向報到櫃台申報。只能手提並關閉電源，機上不可使用，須放在座椅前袋、前方座椅下或隨身。",
+      "source": "https://www.linkairways.com/Plan-Your-Travel/dangerous-goods",
+      "quote": "each passenger can carry a maximum of two (2) power banks, not exceeding 160Wh per power bank"
+    },
+    {
+      "category": "upcoming",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "2027 年起行動電源上限 100Wh",
+      "text": "2027 年 1 月 1 日起，每人仍可帶 2 個行動電源，但每個不得超過 100Wh，超過者一律不可攜帶；備用電池總數上限也由 20 個降為 18 個。",
+      "effectiveFrom": "2027-01-01",
+      "source": "https://www.linkairways.com/Plan-Your-Travel/dangerous-goods",
+      "quote": "Power banks over 100Wh are not permitted."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "不載運寵物",
+      "text": "只有服務動物可進入客艙，其他家庭寵物目前不論客艙或貨艙都不收運。",
+      "source": "https://www.linkairways.com/Plan-Your-Travel/checked-baggage",
+      "quote": "Other domestic animals cannot currently be accepted for travel on our aircraft"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "槍械、彈藥與乾冰須事先申請",
+      "text": "狩獵或運動用槍械與彈藥（每人最多 5 公斤）只能託運，乾冰每人最多 2.5 公斤；都須在訂位時或出發前至少 5 個工作天書面申請。",
+      "source": "https://www.linkairways.com/Plan-Your-Travel/dangerous-goods",
+      "quote": "Note that no more then 5kg of ammunition (per passenger) is to be carried"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "共掛班號的行李規則可能不同",
+      "text": "搭乘與其他航空公司共掛班號的航班時，可能適用不同或額外的行李規則，請向實際飛航的航空公司確認。",
+      "source": "https://www.linkairways.com/about-us/conditions-of-carriage",
+      "quote": "different or additional rules may apply to Baggage on Codeshare Services"
+    }
+  ],
+  "gaps": [
+    "嬰兒用品：託運行李頁寫 3 件合計 23 公斤，運送條款寫嬰兒車、嬰兒床或安全座椅 1 件、最重 23 公斤；採內容較詳細的行李頁。",
+    "輔具：託運行李頁寫 120 公斤，運送條款寫折疊手動輪椅等每人 32 公斤；採內容較詳細的行李頁。",
+    "運送條款仍使用舊票種名稱 Saver、Discount，已與新名稱併列。",
+    "維珍澳洲班號由 Link 飛航時適用哪家規則，運送條款只寫共掛班號可能另有規定，未逐條說明。",
+    "腳踏車是否不受 140 公分限制，官網未說明；只有高爾夫球具、滑雪板與衝浪板明列豁免。"
+  ]
+}

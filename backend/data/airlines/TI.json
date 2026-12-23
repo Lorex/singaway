@@ -1,0 +1,387 @@
+{
+  "iata": "TI",
+  "name": "Tropic Ocean Airways／Tailwind Airlines",
+  "nameEn": "Tropic Ocean Airways / Tailwind Airlines",
+  "country": "US",
+  "website": "https://flytropic.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://flytropic.com/terms-conditions/",
+    "https://flytropic.com/travel-info-and-faq/",
+    "https://flytropic.com/schedule/",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=TI",
+    "https://flytropic.com/",
+    "https://en.wikipedia.org/wiki/Tropic_Ocean_Airways",
+    "https://en.wikipedia.org/wiki/Tailwind_Airlines",
+    "https://www.alternativeairlines.com/tailwind-airlines",
+    "https://www.cestee.com/airline/tailwind-airlines/luggage",
+    "https://chartershop.com.ua/en/tailwind-airlines-air-transportation-rules-pl.html"
+  ],
+  "notes": "IATA 代碼查詢顯示 TI 由兩家共用：美國 Tropic Ocean Airways（TI）與土耳其 Tailwind Airlines（TI*，受控重複代碼），航線不重疊，因此用航線分開。美國、巴哈馬航線為 Tropic，依官網，手提與託運合計 30 或 50 磅，只適用定期航班。土耳其國際線為 Tailwind，以旅行社包機為主，官網無法讀取，額度全是第三方資料，以旅行社合約或機票為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "NSB"
+      ],
+      "scope": "international",
+      "totalKg": 13.6,
+      "notes": "Tropic Ocean Airways。手提與託運合計，所有隨身物品都算在內。",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "North Bimini | 30 lbs allowance | 31–65 lbs: $2.00 per lb over 30 lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MPB",
+        "DJT"
+      ],
+      "to": [
+        "US"
+      ],
+      "scope": "domestic",
+      "totalKg": 13.6,
+      "notes": "Tropic Ocean Airways。手提與託運合計，所有隨身物品都算在內。",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Miami & Palm Beach | 30 lbs allowance | 31–65 lbs: $2.00 per lb over 30 lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "MHH"
+      ],
+      "scope": "international",
+      "totalKg": 23,
+      "notes": "Tropic Ocean Airways。手提與託運合計，所有隨身物品都算在內。",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Marsh Harbour | 50 lbs allowance | 51–65 lbs: $2.00 per lb over 50 lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "CXY"
+      ],
+      "scope": "international",
+      "totalKg": 23,
+      "notes": "Tropic Ocean Airways。手提與託運合計，所有隨身物品都算在內。",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Cat Cay | 50 lbs allowance | 51–65 lbs: $2.00 per lb over 50 lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "NAS",
+        "GHC"
+      ],
+      "scope": "international",
+      "totalKg": 23,
+      "notes": "Tropic Ocean Airways。手提與託運合計，所有隨身物品都算在內。",
+      "source": "https://flytropic.com/travel-info-and-faq/",
+      "quote": "Nassau : 50 lbs per person; Great Harbour Cay : 50 lbs per person"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "TR"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "US",
+        "BS"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 158,
+      "notes": "Tailwind Airlines。第三方資料，通常為 20 公斤，實際以旅行社合約或機票為準。",
+      "source": "https://chartershop.com.ua/en/tailwind-airlines-air-transportation-rules-pl.html",
+      "quote": "1 piece of luggage weighing up to 20 kg, Dimensions - the sum of 3 dimensions up to 158 cm"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "TR"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "US",
+        "BS"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "notes": "Tailwind Airlines。第三方資料。",
+      "source": "https://www.alternativeairlines.com/tailwind-airlines",
+      "quote": "Your hand baggage should not exceed a maximum weight of 8 kg and a maximum size of 20 cm x 40 cm x 55 cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "other",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Tropic：手提與託運合併計算",
+      "text": "沒有另外的手提額度。行李箱、背包、手提包、媽媽包與其他隨身物品全部一起秤重，合計不得超過該航線的 30 或 50 磅。",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Baggage includes all items carried by guests (e.g., suitcases, backpacks, purses, diaper bags, and other personal belongings)."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Tropic：超過額度的費用",
+      "text": "超過額度的部分每磅收 2 美元，最多到 65 磅（約 29 公斤）。單件超過 65 磅時，須在有空間的前提下，以 300 美元加購專用貨艙位。",
+      "fee": "每磅 USD 2；單件超過 65 磅 USD 300",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Any item weighing more than 65 lbs requires the purchase of a dedicated cargo block for $300, space permitting."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Tropic：非標準尺寸物品",
+      "text": "任一邊超過 14×27 英吋（約 36×69 公分）的物品，每磅收 2 美元，視空間接受。須在起飛 72 小時前交出非標準行李表；72 小時內才訂位的，訂位後要立即交。",
+      "fee": "每磅 USD 2",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Items with any dimension greater than 14 x 27 inches are charged at $2.00 per pound, space permitting."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Tropic：需要更多行李",
+      "text": "額外行李須先洽貨運部門。無法隨同一航班運送的物品可能改由較晚航班運送，未隨人託運的行李可能另有稅費。機場不提供多餘行李寄放。",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Items that cannot be carried on the guest’s flight may be scheduled for shipment on a later flight; additional duties or fees may apply to unaccompanied b"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Tropic：小型機重量限制",
+      "text": "全機為水上飛機或小型輪式飛機，旅客與行李的總重都受限制。建議使用軟殼行李。超過重量上限或放不下的行李，航空公司可以拒收。",
+      "source": "https://flytropic.com/travel-info-and-faq/",
+      "quote": "Soft-sided baggage is preferred on our flights. The total weight for the flight includes passengers and baggage."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Tropic：含鋰電池的裝置",
+      "text": "手機、筆電、平板與電子菸等含鋰電池的裝置不可放進託運行李，只能手提或隨身攜帶。",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Lithium battery-operated devices … may not be packed in checked baggage but may be carried in carry-on baggage or on one’s person."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Tropic：嬰兒與汽車安全座椅",
+      "text": "未滿 24 個月的嬰兒只需付稅費，可使用經 FAA 核准的汽車安全座椅，安裝時須有人員在場協助。媽媽包計入行李重量。帶嬰兒同行須先聯絡客服。",
+      "source": "https://flytropic.com/travel-info-and-faq/",
+      "quote": "FAA-approved car seats can be used with supervised installation."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Tropic：寵物",
+      "text": "定期航班每個旅客座位可帶 1 隻寵物。25 磅以下免費，26–65 磅的部分每磅收 2 美元，超過 65 磅須加購座位。往返巴哈馬須備妥入境許可與疫苗文件。",
+      "fee": "超過 25 磅的部分每磅 USD 2",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Pets weighing 26–65 lbs: $2.00 per pound over 25 lbs."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Tropic：槍械與彈藥",
+      "text": "槍械與彈藥須事先取得航空公司書面同意，否則拒收。",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Tropic Ocean Airways will refuse to accept the following articles for transportation unless advance written arrangements have been made … (a) firearms and ammunition"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Tropic：服務性動物與特殊協助",
+      "text": "服務性動物 65 磅（約 29 公斤）以下免費，超過須加購座位。身心障礙旅客需要協助時，請至少在 24 小時前告知。",
+      "source": "https://flytropic.com/terms-conditions/",
+      "quote": "Service animals weighing 65 lbs or less travel free of charge."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "TR"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "US",
+        "BS"
+      ],
+      "title": "Tailwind：超重費與單件上限",
+      "text": "每件託運行李最重 32 公斤。超過額度的部分每公斤約收 8–10 歐元，在機場付款。（第三方資料）",
+      "kg": 32,
+      "fee": "每公斤約 EUR 8–10",
+      "source": "https://chartershop.com.ua/en/tailwind-airlines-air-transportation-rules-pl.html",
+      "quote": "The weight of each piece of luggage should not exceed 32 kg"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "TR"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "US",
+        "BS"
+      ],
+      "title": "Tailwind：嬰兒推車",
+      "text": "折疊式嬰兒推車可免費託運。未滿 2 歲嬰兒有沒有託運額度，各訂票網站說法不同，請先向售票單位確認。（第三方資料）",
+      "source": "https://www.cestee.com/airline/tailwind-airlines/luggage",
+      "quote": "Strollers for small children are carried free of charge."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "TR"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "US",
+        "BS"
+      ],
+      "title": "Tailwind：運動器材",
+      "text": "參考費用：潛水裝備 20 歐元、自行車 50 歐元、15 公斤以內的滑雪或高爾夫球具 30 歐元、衝浪板 40 歐元，其他 15 公斤以內的器材 25 歐元。在機場付款，金額可能調整。（第三方資料）",
+      "fee": "EUR 20–50，依器材",
+      "source": "https://chartershop.com.ua/en/tailwind-airlines-air-transportation-rules-pl.html",
+      "quote": "Bicycle - 250 PLN / 50 EUR; Ski / golf equipment up to 15 kg - 150 PLN / 30 EUR; Surfboard / canoe - 200 PLN / 40 EUR"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "TR"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "US",
+        "BS"
+      ],
+      "title": "Tailwind：寵物",
+      "text": "只收貓狗，客艙每班最多 2 隻、貨艙 4 隻。客艙寵物連同軟式提籠最重 8 公斤，提籠不超過 50×40×20 公分。須在起飛 96 小時前申請，部分航班不收。（第三方資料）",
+      "fee": "客艙每隻約 EUR 50–70",
+      "source": "https://chartershop.com.ua/en/tailwind-airlines-air-transportation-rules-pl.html",
+      "quote": "Tailwind Airlines only accepts dogs and cats for carriage on board: no more than 2 animals in the cabin"
+    }
+  ],
+  "gaps": [
+    "Tailwind Airlines 官網回應 403，未繞過。4 個第三方網站都寫手提 8 公斤、託運 20 公斤，但沒有官方原文可核對。",
+    "Tailwind 嬰兒託運額度矛盾：Cestee 寫沒有，Chartershop 寫 10 公斤或一台推車。土耳其國內線、樂器與行動電源規則查不到。",
+    "Tropic 運送條款（2026-11-29 生效）未列基韋斯特（EYW）、那不勒斯（APF）的額度，因此這些航線沒有託運規則。",
+    "Tropic 條款將「Miami & Palm Beach」列為一條 30 磅規則，未說明指航線或出發地，此處只套用在兩地的美國國內線。",
+    "Tropic 往返拿騷與大港島的 50 磅只出現在常見問題頁，運送條款的表沒有列。官網時刻表仍有這兩條航線。",
+    "Tropic 常見問題頁的寵物費為每磅 1.00 與 1.75 美元，條款為 2.00 美元，採較新且較正式的條款。",
+    "Tropic 官網查不到樂器、運動器材與行動電源的個別規定。"
+  ]
+}

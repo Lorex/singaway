@@ -233,6 +233,30 @@ flightsRouter.get('/airports', (req: Request, res: Response) => {
   res.json({ airports: results });
 });
 
+const specialBaggageSchema = z.object({
+  carrier: z.string().trim().toUpperCase().regex(/^[A-Z0-9]{2}$/),
+  origin: z.string().trim().toUpperCase().regex(airportRegex),
+  destination: z.string().trim().toUpperCase().regex(airportRegex),
+  cabin: z.enum(['economy', 'premium_economy', 'business', 'first']),
+});
+
+flightsRouter.get('/baggage/special', (req, res) => {
+  const query = specialBaggageSchema.safeParse(req.query);
+  if (!query.success) {
+    res.status(400).json({ error: '請提供航空公司、起訖機場與艙等' });
+    return;
+  }
+  const { carrier, origin, destination, cabin } = query.data;
+  try {
+    const store = (policies ??= openBaggagePolicy());
+    const result = store.special(carrier, origin, destination, cabin);
+    if (result) res.json(result);
+    else res.status(404).json({ error: '尚未收錄這家航空公司的行李規定' });
+  } catch {
+    res.status(503).json({ error: '行李規定暫時無法讀取' });
+  }
+});
+
 flightsRouter.get('/airports/map', (_req: Request, res: Response) => {
   res.json({ airports: airportPositions });
 });

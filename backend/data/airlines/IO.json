@@ -1,0 +1,585 @@
+{
+  "iata": "IO",
+  "name": "伊爾航空（IrAero）",
+  "nameEn": "IrAero",
+  "country": "RU",
+  "website": "https://iraero.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://iraero.ru/information/rate/",
+    "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+    "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+    "https://iraero.ru/information/the-rules-of-transportation/",
+    "https://iraero.ru/about/news/pravila-provoza-i-ispolzovaniya-elektronnykh-ustroystv-vo-vremya-poleta/",
+    "https://iraero.ru/about/news/ao-aviakompaniya-iraero-otmenilo-ogranichenie-na-perevozku-sverkhnormativnogo-bagazha-na-reysakh-irk/",
+    "https://iraero.ru/information/questions/",
+    "https://iraero.ru/en/information/rate/",
+    "https://iraero.ru/en/services/dopolnitelnyy-bagazh/"
+  ],
+  "notes": "額度依機型而定。未指定航線的規則適用 Superjet 100、CRJ-200 與 A319；An-24／An-26 執飛的航線額度較低，搭乘前請核對機型。Light 在俄文頁又稱「Базовый」、英文頁稱 Basic，Optimal+ 又稱「Плюс」。CRJ-200 的手提尺寸縮小為 45×35×15 公分。託運行李任一邊不得超過 100 公分。個人物品三邊合計上限 75 公分。只查到經濟艙。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "LIGHT",
+        "STANDARD",
+        "OPTIMAL+"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "LIGHT",
+        "Light",
+        "BASIC",
+        "Basic",
+        "Лайт",
+        "Базовый"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "Без багажа для ВС типа SSJ-100, CRJ-200, A-319"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "STANDARD",
+        "Standard",
+        "Standart",
+        "Стандарт",
+        "OPTIMAL+",
+        "OPTIMAL",
+        "Optimal",
+        "Оптимал+",
+        "Оптимал",
+        "Плюс"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "ДЛЯ ВС SU9 И 319 И CRJ 1 МЕСТО ДО 20 КГ (ГАБАРИТЫ В 3-Х ИЗМЕРЕНИЯХ 203 СМ, ОДНА СТОРОНА НЕ ПРЕВЫШАЕТ 1 М)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "LIGHT",
+        "Light",
+        "BASIC",
+        "Basic",
+        "Лайт",
+        "Базовый"
+      ],
+      "from": [
+        "IKT"
+      ],
+      "to": [
+        "HRB",
+        "NZH"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "Норма бесплатного провоза багажа из Иркутска - Харбин - Иркутск, Иркутск - Маньчжурия - Иркутск: НЕТ"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "STANDARD",
+        "Standard",
+        "Standart",
+        "Стандарт",
+        "OPTIMAL+",
+        "OPTIMAL",
+        "Optimal",
+        "Оптимал+",
+        "Оптимал",
+        "Плюс"
+      ],
+      "from": [
+        "IKT"
+      ],
+      "to": [
+        "HRB",
+        "NZH"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "На направлениях Иркутск - Харбин - Иркутск, Иркутск - Манчжурия - Иркутск норма бесплатного багажа 1 место - 32 кг."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "YKS"
+      ],
+      "to": [
+        "BGN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 203,
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "1 место 15 кг. для ВС типа Ан-24, Ан-26 (либо 20 кг. багажа, но без ручной клади)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "GDX"
+      ],
+      "to": [
+        "SWV",
+        "KPW"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 203,
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "1 место 15 кг. для ВС типа Ан-24, Ан-26 (либо 20 кг. багажа, но без ручной клади)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IKT"
+      ],
+      "to": [
+        "UKX"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 203,
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "1 место 15 кг. для ВС типа Ан-24, Ан-26 (либо 20 кг. багажа, но без ручной клади)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IKT"
+      ],
+      "to": [
+        "ERG"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 203,
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "НА ВС АН24, АН26-100 ОБЩИЙ ВЕС НОРМЫ БЕСПЛАТНОГО БАГАЖА - 20КГ (НОРМА РУЧНОЙ КЛАДИ - 5 КГ, БАГАЖ -15 КГ)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "LIGHT",
+        "Light",
+        "BASIC",
+        "Basic",
+        "Лайт",
+        "Базовый"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 5,
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "1 место 10 кг. для ВС типа SSJ-100, CRJ-200, A-319"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "STANDARD",
+        "Standard",
+        "Standart",
+        "Стандарт",
+        "OPTIMAL+",
+        "OPTIMAL",
+        "Optimal",
+        "Оптимал+",
+        "Оптимал",
+        "Плюс"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 5,
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "1 МЕСТО ДО 5 КГ (ГАБАРИТЫ В ТРЕХ ИЗМЕРЕНИЯХ 55Х40Х20СМ=115СМ)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "YKS"
+      ],
+      "to": [
+        "BGN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 5,
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "1 место 5 кг. для ВС типа Ан-24, Ан-26"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "GDX"
+      ],
+      "to": [
+        "SWV",
+        "KPW"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 5,
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "1 место 5 кг. для ВС типа Ан-24, Ан-26"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IKT"
+      ],
+      "to": [
+        "UKX"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 5,
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "1 место 5 кг. для ВС типа Ан-24, Ан-26"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IKT"
+      ],
+      "to": [
+        "ERG"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 5,
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "1 место 5 кг. для ВС типа Ан-24, Ан-26"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "An-24／An-26 額度較低",
+      "text": "An-24 與客運型 An-26-100 各票種為託運 15 公斤加手提 5 公斤；不帶手提時可託運 20 公斤。貨運型 An-26 為託運 25 公斤，不帶手提時 30 公斤。",
+      "pieces": 1,
+      "kg": 15,
+      "fee": "超重依航線每公斤 90–300 盧布",
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "НА ВС АН24, АН26-100 ОБЩИЙ ВЕС НОРМЫ БЕСПЛАТНОГО БАГАЖА - 20КГ (НОРМА РУЧНОЙ КЛАДИ - 5 КГ, БАГАЖ -15 КГ)"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "CRJ-200 手提尺寸較小",
+      "text": "搭乘 CRJ-200 時，手提行李不得超過 45×35×15 公分，各票種的重量上限不變。",
+      "maxLinearCm": 95,
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "ДЛЯ ВС CRJ ДО 10КГ (ГАБАРИТЫ В ТРЕХ ИЗМЕРЕНИЯХ 45Х35Х15СМ=95СМ)"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒額度與嬰兒車",
+      "text": "未滿 2 歲不占位的嬰兒可託運 1 件 10 公斤行李，沒有手提額度。另可免費託運 1 台嬰兒車。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "Норма бесплатного провоза багажа для младенца на всех направлениях - 1 МЕСТО ДО 10 КГ"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅免費",
+      "text": "旅客使用的輪椅免費載運。摺疊後不超過 55×40×20 公分的輔具可帶進客艙，較大的須放貨艙。",
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "ИНВАЛИДНАЯ КОЛЯСКА - БЕСПЛАТНО"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購 20 公斤託運行李",
+      "text": "Superjet、CRJ、A319 航班可加購 20 公斤、203 公分以內的行李。起飛前 12 小時以上在官網購買較便宜，價格依航線而定；越南、菲律賓與三亞航線最貴。",
+      "kg": 20,
+      "fee": "國內 3,200–4,100（早購）／4,100–5,550 盧布；俄羅斯往中國 4,100／5,500，往越南、菲律賓、三亞 7,990／9,990 盧布；中國出發 500 人民幣",
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "Каждое дополнительное место сверх установленной нормы бесплатного провоза багажа (до 20 кг и габариты до 203 см)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提增重至 10 公斤",
+      "text": "Standard 與 Optimal+ 可付費把手提重量由 5 公斤提高到 10 公斤，件數仍為 1 件，尺寸不變。An-24／An-26 不適用。",
+      "families": [
+        "STANDARD",
+        "OPTIMAL+"
+      ],
+      "pieces": 1,
+      "kg": 10,
+      "fee": "多數航線早購 1,499、一般 2,300 盧布；中國出發 200 人民幣",
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "УВЕЛИЧЕНИЕ НОРМЫ РУЧНОЙ КЛАДИ ДО 10 КГ ДЛЯ ТИПОВ ВС SU9, Аэробус А319, CRJ"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "每件超過 30 公斤屬超重行李，須事先取得航空公司同意並付費。超過 50 公斤改以貨物託運。",
+      "kg": 50,
+      "fee": "Standard／Optimal+ 增至 30 kg：國內 3,900–4,900 盧布；中國出發 500 人民幣",
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "Если вес одного места багажа более 30 кг, он считается тяжеловесным."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊合計超過 203 公分屬超大行李，須事先取得航空公司同意並付費。",
+      "maxLinearCm": 203,
+      "fee": "20 kg 以內國內 5,400–9,400 盧布；中國出發 755 人民幣",
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "Если длина, ширина и высота (в сумме трех измерений) одного места багажа больше 203 см, багаж считается негабаритным."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "雪具 15 公斤內免費",
+      "text": "各票種都可免費託運 1 套 15 公斤、203 公分以內的滑雪或單板裝備。15 至 20 公斤的雪具、20 公斤以內的自行車、23 公斤以內的曲棍球裝備須付費。",
+      "pieces": 1,
+      "kg": 15,
+      "maxLinearCm": 203,
+      "fee": "國內：雪具 15–20 kg 3,700、自行車 3,990、曲棍球裝備 2,690 盧布",
+      "source": "https://iraero.ru/upload/medialibrary/f3f/w7adtjoy90sp5l1bnn82g9sqkla2md0o.pdf",
+      "quote": "1 КОМПЛЕКТ ЛЫЖНОГО ОБОРУДОВАНИЕ ДО 15 КГ, ГАБАРИТЫ 203 СМ. - БЕСПЛАТНО"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "5 公斤、55×40×20 公分以內的樂器可代替手提行李。較大的樂器計入託運額度，或事先取得同意並另購座位，上限 80 公斤、100×50×50 公分。",
+      "source": "https://iraero.ru/services/dopolnitelnyy-bagazh/",
+      "quote": "габариты музыкального инструмента в чехле не превышают 55*40*20 см (для типа ВС CRJ 15*35*45). Вес не превышает 5 кг."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池與行動電源",
+      "text": "行動電源與備用電池只能放手提，不可託運；機上須關機，放在前方座椅下或椅背袋，也不可用來充電。100 Wh 以內可直接攜帶，100 至 160 Wh 須事先取得航空公司同意，超過 160 Wh 不可攜帶。",
+      "source": "https://iraero.ru/about/news/pravila-provoza-i-ispolzovaniya-elektronnykh-ustroystv-vo-vremya-poleta/",
+      "quote": "запрещено заряжать любые электронные устройства от внешних аккумуляторов ... Провозить аккумуляторы можно только в ручной клади"
+    },
+    {
+      "category": "route",
+      "from": [
+        "IKT"
+      ],
+      "to": [
+        "ERG"
+      ],
+      "title": "伊爾庫茨克—葉爾博加喬恩不收超額行李",
+      "text": "這條航線在當地補足航空燃油之前，免費行李額度為 20 公斤（依 An-24 規則為託運 15 公斤加手提 5 公斤），超出的部分一律不載運，也無法事先申請。",
+      "kg": 20,
+      "source": "https://iraero.ru/about/news/ao-aviakompaniya-iraero-otmenilo-ogranichenie-na-perevozku-sverkhnormativnogo-bagazha-na-reysakh-irk/",
+      "quote": "Бесплатная норма провоза багажа — 20 кг. Сверхнормативный багаж — провоз не осуществляется."
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "135 至 138 號班機",
+      "text": "Optimal+（Плюс）票種搭乘 135、136、137、138 號班機時，託運額度為 15 公斤，手提為 5 公斤。",
+      "families": [
+        "OPTIMAL+"
+      ],
+      "kg": 15,
+      "source": "https://iraero.ru/information/rate/",
+      "quote": "Для рейсов 135, 136, 137, 138 по тарифу \"ПЛЮС\": норма ручной клади 5 кг, норма багажа 15 кг."
+    }
+  ],
+  "gaps": [
+    "An-24／An-26 航線沒有完整官方清單。收費表點名且未同時列入噴射機航線的四條，加上葉爾博加喬恩，寫入 15 公斤；馬加丹—佩韋克同時列在兩類，伊爾庫茨克—馬馬查不到機場代碼，仍顯示一般額度。",
+    "Light 在 An-24：票價頁、行李頁與運送規則都寫含 15 公斤，2026-12-08 的收費表只寫「無」，採前者。",
+    "葉爾博加喬恩的公告只寫 20 公斤，未說明是否含 5 公斤手提；機型為 An-24 是第三方班機資料，依 An-24 規則採託運 15 公斤。",
+    "英文版寫俄羅斯—中國所有航線都是 32 公斤；俄文版與收費表只給伊爾庫茨克往返哈爾濱、滿洲里，其他中國航線為 20 公斤，採俄文版。",
+    "運送規則的舊段落寫手提 5 公斤、45×35×15 公分，與票價頁不同，採票價頁與收費表。",
+    "135 至 138 號班機的航線未查到。",
+    "官網未提到商務艙。"
+  ]
+}

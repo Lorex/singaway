@@ -1,0 +1,336 @@
+{
+  "iata": "A9",
+  "name": "喬治亞航空",
+  "nameEn": "Georgian Airways",
+  "country": "GE",
+  "website": "https://georgian-airways.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://georgian-airways.com/en/service/baggage-information",
+    "https://georgian-airways.com/ru/service/baggage-information",
+    "https://georgian-airways.com/en/service/compare-fare-families",
+    "https://georgian-airways.com/en/support/faqs/baggage-information",
+    "https://georgian-airways.com/en/information/conditions-of-carriage",
+    "https://georgian-airways.com/en/specialservices/travelling-with-pets",
+    "https://georgian-airways.com/en/specialservices/passengers-with-reduced-mobility",
+    "https://georgian-airways.com/en/information/dangerous-goods-&-prohibited-items",
+    "https://airdilijans.com/online-timetable-en/"
+  ],
+  "notes": "適用喬治亞航空自營航班，官網依艙等與票種區分額度，未區分航線。經濟艙公開票種為 Light、Standard、Flexi。行李頁列有豪華經濟艙額度，但票種比較頁沒有這個艙等，是否販售以訂位畫面為準。加購與運動器材費率只公布歐洲與以色列航線，其他航線須洽航空公司。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Standard",
+        "Flexi"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://georgian-airways.com/en/service/baggage-information",
+      "quote": "Light – fare free baggage allowance: Hand luggage 1 piece, not more than 8 kg (115 cm by the sum of 3 dimensions); check-in baggage is not allowed"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Flexi"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://georgian-airways.com/en/service/baggage-information",
+      "quote": "check-in baggage 1 piece, not more than 23 kg (158 cm by the sum of 3 dimensions)"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://georgian-airways.com/en/service/baggage-information",
+      "quote": "Premium Economy class Free baggage allowance: … check-in baggage 2 pieces, not more than 32 kg (203 cm by the sum of 3 dimensions)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://georgian-airways.com/en/service/compare-fare-families",
+      "quote": "Checked baggage 2 item up to 32 kg, total linear dimension — up to 158 cm"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxLinearCm": 115,
+      "source": "https://georgian-airways.com/en/service/baggage-information",
+      "quote": "Hand luggage 1 piece, not more than 8 kg (115 cm by the sum of 3 dimensions)",
+      "personalPieces": 1
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 12,
+      "maxLinearCm": 115,
+      "source": "https://georgian-airways.com/ru/service/baggage-information",
+      "quote": "Тариф Premium Economy : 2 единицы, каждая не более 12 кг, 115 см по сумме 3-х измерений",
+      "personalPieces": 1
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 12,
+      "maxLinearCm": 115,
+      "source": "https://georgian-airways.com/ru/service/baggage-information",
+      "quote": "Тариф Business Class : 2 единицы, каждая не более 12 кг, 115 см по сумме 3-х измерений",
+      "personalPieces": 1
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李額度",
+      "text": "未滿 2 歲嬰兒可帶 5 公斤手提行李，並託運 10 公斤行李（三邊合計 115 公分內），另可帶一台嬰兒車或一張汽車安全座椅。經濟艙 Light 票不含嬰兒託運行李。",
+      "kg": 10,
+      "maxLinearCm": 115,
+      "source": "https://georgian-airways.com/en/service/baggage-information",
+      "quote": "Free baggage allowance for the infants under 2 years - Hand luggage 5 kg; Checked baggage 10 kg (115 cm), stroller or a child car seat is also allowed"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童行李額度",
+      "text": "2 至 12 歲兒童的免費行李額度與成人相同，另可帶一張汽車安全座椅。經濟艙 Light 票同樣不含託運行李。",
+      "source": "https://georgian-airways.com/en/service/baggage-information",
+      "quote": "Free baggage allowance for the children aged 2 to 12 years is the same as for the adult passengers. A child car seat is also allowed"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李以外可隨身攜帶的物品",
+      "text": "除了手提行李，旅客還可帶雨傘或手杖、隨身包、書報、筆記型電腦、相機、手機、嬰兒食品與免稅品。",
+      "source": "https://georgian-airways.com/en/service/baggage-information",
+      "quote": "Passengers can also take the following items by hand luggage: An umbrella or a cane; Women's or men's bag"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "歐洲航線每件 23 公斤 150 歐元、32 公斤 200 歐元；以色列航線每件 23 公斤 65 歐元、32 公斤 85 歐元。加購後即使退票也不退費。",
+      "fee": "歐洲 EUR 150／200；以色列 EUR 65／85（23 kg／32 kg）",
+      "source": "https://georgian-airways.com/en/service/baggage-information",
+      "quote": "Cost of additional baggage to Europe and Israel: … Europe 150 EUR 200 EUR; Israel 65 EUR 85 EUR"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "每件託運行李不得超過 32 公斤。",
+      "kg": 32,
+      "source": "https://georgian-airways.com/en/information/conditions-of-carriage",
+      "quote": "The weight of each piece of baggage may not exceed 32 kilograms."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過尺寸的行李",
+      "text": "超過託運尺寸標準的行李，例如大型運動器材或樂器，須事先聯絡航空公司確認能否載運與費用。",
+      "source": "https://georgian-airways.com/en/service/baggage-information",
+      "quote": "If you want to transport special baggage, which dimensions exceeds the allowed norm of checked baggage … please contact us in advance"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材費用",
+      "text": "運動器材須事先預訂並另外付費。歐洲航線的自行車、滑雪、高爾夫與釣具每套 150 歐元，保齡球與衝浪板 100 歐元；以色列航線依器材約 30 至 80 歐元，保齡球與衝浪板 100 美元。自行車限 23 公斤，衝浪板限長 2 公尺。",
+      "fee": "歐洲 EUR 100–150；以色列 EUR 30–80 或 USD 100",
+      "source": "https://georgian-airways.com/en/service/baggage-information",
+      "quote": "Europe 150 EUR 150 EUR 150 EUR 150 EUR 100 EUR 100 EUR"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "易碎樂器帶上客艙",
+      "text": "不適合託運的易碎樂器若超過手提限制，須事先告知並獲得同意才能帶上客艙，航空公司可能加收費用。",
+      "source": "https://georgian-airways.com/en/information/conditions-of-carriage",
+      "quote": "Items that are not suitable for carriage in the cargo hold, e.g. fragile musical instruments … will only be accepted for carriage in the cabin if you have given us prior notice"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源不可託運",
+      "text": "行動電源與未安裝在裝置內的備用電池不可放進託運行李。官網也建議不要託運筆記型電腦等電子產品。",
+      "source": "https://georgian-airways.com/en/information/conditions-of-carriage",
+      "quote": "You must not include any … loose batteries or power banks in your checked baggage."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "行動不便旅客可在手提額度外免費攜帶輪椅、拐杖或其他輔具。需要機場協助時，請在起飛前 48 小時提出。",
+      "source": "https://georgian-airways.com/en/specialservices/passengers-with-reduced-mobility",
+      "quote": "In addition to the regular carry-on baggage allowance, a PRM may take a wheelchair, crutches, braces or other mobility aid device free of charge."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物運送",
+      "text": "只接受滿 4 個月的犬貓，不計入免費行李。經濟艙旅客可帶寵物進客艙，連籠限 8 公斤，外籠 55×40×23 公分；豪華經濟艙與商務艙旅客的寵物只能放貨艙，連籠 8 至 45 公斤。導盲犬免費。",
+      "fee": "每航段客艙 EUR 290、貨艙 EUR 500",
+      "source": "https://georgian-airways.com/en/specialservices/travelling-with-pets",
+      "quote": "weight of the container with a pet in the cabin: 8 kg–290 EUR, on each flight segment"
+    }
+  ],
+  "gaps": [
+    "商務艙託運尺寸互相矛盾：行李頁寫三邊合計 203 公分，票種比較頁與常見問題寫 158 公分，此處採較嚴的 158 公分。",
+    "嬰兒託運額度互相矛盾：行李頁未區分票種，票種比較頁寫明 Light 票不含。",
+    "豪華經濟艙只出現在行李頁，未出現在票種比較頁，無法確認目前是否販售。",
+    "官網沒有公布行動電源的瓦時與數量上限，危險物品頁對鋰電池的說明也前後不一。",
+    "官網沒有公布歐洲與以色列以外航線的加購費，也沒有 23 至 32 公斤的單件超重費與超大費。",
+    "貨艙寵物的重量說明前後不一：文字寫 6 公斤以上須進貨艙，收費表以 8 公斤為界。",
+    "官網允許手提以外再帶一個隨身包，但沒有公布尺寸與重量上限。",
+    "英文版未寫明豪華經濟艙與商務艙手提的 12 公斤是每件或合計；俄文版寫明每件不超過 12 公斤，此處採俄文版。"
+  ]
+}

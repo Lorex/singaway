@@ -1,0 +1,927 @@
+{
+ "iata": "SN",
+ "name": "布魯塞爾航空",
+ "nameEn": "Brussels Airlines",
+ "country": "BE",
+ "website": "https://www.brusselsairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+  "https://press.brusselsairlines.com/lufthansa-group-expands-fare-portfolio",
+  "https://bagfacts.com/airlines/brussels-airlines/",
+  "https://flightselects.com/airlines/brussels-airlines/",
+  "https://bagfacts.com/basic-economy-bag-rules/",
+  "https://baggagepolicies.com/brussels-airlines-baggage-fees/",
+  "https://airlinesbaggage.com/brussels-airlines-baggage-allowance-fees/",
+  "https://bagfacts.com/power-bank-rules-by-airline/",
+  "https://bagfacts.com/pets-in-cabin-by-airline/"
+ ],
+ "notes": "官網行李頁擋自動讀取。額度取自第三方 BagFacts 與 FlightSelects（2026 年 11 月核對官網），並以漢莎公開的集團運價規則（2026/9/24 版）交叉核對；該規則由漢莎發行，部分條款明列適用 SN。「歐洲線」依該規則含喬治亞、摩洛哥、突尼西亞與土耳其，限單獨購票；以色列、埃及、非洲與美加適用長程額度，歐洲段接長程時也用長程額度。Economy Basic 自 2026/5/19 起在歐洲線販售。實際額度以機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light",
+    "Comfort",
+    "Comfort Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Comfort",
+    "Comfort Plus",
+    "Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Comfort",
+    "Comfort Plus",
+    "Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Comfort",
+    "Comfort Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Comfort",
+    "Comfort Plus",
+    "Green",
+    "Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "On European routes, Economy Basic and Light include no checked bag; Economy Comfort, Comfort Green and Flex include one 23 kg bag."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Green",
+    "Economy Green",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Comfort Impact",
+    "Economy Comfort Impact",
+    "Impact",
+    "Economy Impact",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "On European routes, Economy Basic and Light include no checked bag; Economy Comfort, Comfort Green and Flex include one 23 kg bag."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Green",
+    "Economy Green",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Comfort Impact",
+    "Economy Comfort Impact",
+    "Impact",
+    "Economy Impact",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "On long-haul flights, Economy Light includes no checked bag; Economy and Premium Economy Light include one 23 kg bag, Premium Economy two."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "AO",
+    "BJ",
+    "BF",
+    "BI",
+    "CM",
+    "CV",
+    "CF",
+    "TD",
+    "CG",
+    "CD",
+    "CI",
+    "DJ",
+    "ER",
+    "ET",
+    "GQ",
+    "GA",
+    "GM",
+    "GH",
+    "GN",
+    "GW",
+    "KE",
+    "LR",
+    "ML",
+    "MR",
+    "NE",
+    "NG",
+    "RW",
+    "ST",
+    "SN",
+    "SL",
+    "SO",
+    "SS",
+    "SD",
+    "TG",
+    "TZ",
+    "UG"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Green",
+    "Economy Green",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Comfort Impact",
+    "Economy Comfort Impact",
+    "Impact",
+    "Economy Impact",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "AO",
+    "BJ",
+    "BF",
+    "BI",
+    "CM",
+    "CV",
+    "CF",
+    "TD",
+    "CG",
+    "CD",
+    "CI",
+    "DJ",
+    "ER",
+    "ET",
+    "GQ",
+    "GA",
+    "GM",
+    "GH",
+    "GN",
+    "GW",
+    "KE",
+    "LR",
+    "ML",
+    "MR",
+    "NE",
+    "NG",
+    "RW",
+    "ST",
+    "SN",
+    "SL",
+    "SO",
+    "SS",
+    "SD",
+    "TG",
+    "TZ",
+    "UG"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "美加墨經歐洲往返非洲的聯程票。依漢莎發行的集團運價規則，未能與布魯塞爾航空官網核對。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Travel between west, east, central Africa and US/CA/MX 2x23kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "On long-haul flights, Economy Light includes no checked bag; Economy and Premium Economy Light include one 23 kg bag, Premium Economy two."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Comfort",
+    "Premium Economy Comfort",
+    "Comfort Plus",
+    "Premium Economy Comfort Plus",
+    "Green",
+    "Premium Economy Green",
+    "Comfort Green",
+    "Premium Economy Comfort Green",
+    "Comfort Impact",
+    "Premium Economy Comfort Impact",
+    "Impact",
+    "Premium Economy Impact",
+    "Flex",
+    "Premium Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "On long-haul flights, Economy Light includes no checked bag; Economy and Premium Economy Light include one 23 kg bag, Premium Economy two."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Business Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://flightselects.com/airlines/brussels-airlines/",
+   "quote": "Business two 32 kg bags (one on Business Light)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Comfort",
+    "Business Comfort",
+    "Comfort Plus",
+    "Business Comfort Plus",
+    "Green",
+    "Business Green",
+    "Comfort Green",
+    "Business Comfort Green",
+    "Comfort Impact",
+    "Business Comfort Impact",
+    "Impact",
+    "Business Impact",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://flightselects.com/airlines/brussels-airlines/",
+   "quote": "Business two 32 kg bags (one on Business Light)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Comfort",
+    "Business Comfort",
+    "Green",
+    "Business Green",
+    "Comfort Green",
+    "Business Comfort Green",
+    "Comfort Impact",
+    "Business Comfort Impact",
+    "Impact",
+    "Business Impact"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://flightselects.com/airlines/brussels-airlines/",
+   "quote": "Business Comfort: 1 × 32 kg. Business Flex: 2 × 32 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex",
+    "Business Flex",
+    "Flex Green",
+    "Business Flex Green",
+    "Flex Impact",
+    "Business Flex Impact"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://flightselects.com/airlines/brussels-airlines/",
+   "quote": "Business Comfort: 1 × 32 kg. Business Flex: 2 × 32 kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "When travelling on an Economy Basic fare within Europe, the fare includes one personal item (40x30x15CM) only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light",
+    "Comfort",
+    "Economy Comfort",
+    "Green",
+    "Economy Green",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Comfort Impact",
+    "Economy Comfort Impact",
+    "Impact",
+    "Economy Impact",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "Economy Light, Comfort, Comfort Green and Flex include it on European routes; every long-haul Economy fare includes it."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "Economy allows one carry-on bag of up to 8 kg and 55 × 40 × 23 cm, plus one personal item."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flightselects.com/airlines/brussels-airlines/",
+   "quote": "Cabin bag (Economy and Premium Economy, except Economy Basic): 1 bag up to 8 kg and 55 × 40 × 23 cm."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flightselects.com/airlines/brussels-airlines/",
+   "quote": "Cabin bags (Business) 2 bags up to 8 kg each."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒託運額度與嬰兒車",
+   "text": "未滿 2 歲嬰兒可免費託運 1 件 23 公斤行李，但歐洲線 Economy Basic 與各航線 Light 票價不適用。所有票種都可另外免費託運可完全摺疊的嬰兒車、汽車座椅或嬰兒提籃，三者擇一。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "Infants under 2 get one free 23 kg bag, except on Economy Basic in Europe and on Light fares."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "title": "歐洲線超重或超大費",
+   "text": "經濟艙與豪經每件上限 23 公斤、商務艙 32 公斤，三邊合計都是 158 公分。超重或超大要另付費，兩項都超過時收費加倍；超過 32 公斤須走貨運。",
+   "kg": 32,
+   "fee": "機場價：單項超過 EUR 50；兩項都超過 EUR 100",
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "A bag over 23 kg or over 158 cm costs extra: EUR 50 within Europe, or EUR 100 if it’s both, at the airport."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "IL",
+    "EG",
+    "LB",
+    "JO",
+    "US",
+    "CA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "scope": "all",
+   "title": "長程線超重或超大費",
+   "text": "超過該艙單件重量或 158 公分時，在機場依航程收費；重量與尺寸都超過則加倍。每件超過 32 公斤須走貨運。金額依漢莎集團運價規則，請以訂位顯示為準。",
+   "kg": 32,
+   "fee": "單項：以色列、埃及、黎巴嫩、約旦 EUR 75；西非 100；中非、東非與美加東岸 120。兩項都超過：150／200／240",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Baggage weight exceeding 32 kg per piece as per the limitations above, the baggage must be checked as air cargo"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "Light、Basic 加購第一件託運",
+   "text": "票價不含託運時，可加購第一件 23 公斤行李，線上比機場便宜，最晚起飛前 2 小時購買。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Basic",
+    "Light"
+   ],
+   "fee": "單程：歐洲線上 EUR 35–50、機場 65；長程線上 EUR 70–85、機場 105；美加 EUR 80",
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "the first bag costs less, per direction: EUR 35–50 online or EUR 65 at check-in within Europe"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "title": "歐洲線加購第二件託運",
+   "text": "經濟艙歐洲線加購第二件託運行李，線上比報到櫃檯便宜；最晚可在起飛前 2 小時線上或向客服購買。",
+   "cabins": [
+    "economy"
+   ],
+   "fee": "每件單程線上 EUR 65–80，機場 EUR 90",
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "EUR 65–80 online within Europe, EUR 90 at check-in"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "IL",
+    "EG",
+    "LB",
+    "JO",
+    "US",
+    "CA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "scope": "all",
+   "title": "長程線超件費",
+   "text": "超出免費件數時每件另收費，線上比機場便宜。美加航線的第二件適用較低的優惠價。金額依漢莎集團運價規則，請以訂位顯示為準。",
+   "fee": "每件單程（線上／機場）：以色列、埃及等 EUR 80–100／110；西非 120–140／160；中非、東非 160–180／210；美加東岸第二件 110／120、之後每件 160–180／210",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "purchase at airport or at the check-in … Extra piece: 180 160 185"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "免費加帶一套滑雪裝備",
+   "text": "免費額度外可再免費託運 1 套滑雪或滑雪板裝備，重量上限依艙等。Economy Light、Basic 票價，以及往返美國、墨西哥與中美洲的行程不適用。",
+   "pieces": 1,
+   "except": [
+    "US",
+    "MX",
+    "@CENTRAL_AMERICA"
+   ],
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "One set of ski equipment is permitted free of charge for LH/OS/SN/VL flights except for journeys from/to the USA, Mexico & Central America."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "其他運動器材",
+   "text": "高爾夫球具、自行車、潛水裝備等在免費件數與重量內不另收費；超出額度依航程收費，並須事先登記。2 公尺以上的長板、協力車與滑翔翼一律收費，價格較高。",
+   "fee": "一般器材每件單程：歐洲 EUR 80；以色列、埃及等 100；西非 150；中非、東非與美加東岸 200",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "All normal sporting equipment is included in the free baggage allowance and will only be charged when exceeding either the weight per piece or number of permitted pieces."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "手提樂器",
+   "text": "三邊合計 125 公分、8 公斤以內的小型樂器可帶上機，會占用 1 件手提額度。歐洲線 Economy Basic 須先加購手提行李。",
+   "maxLinearCm": 125,
+   "kg": 8,
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "a small musical instrument (up to 125 cm in total and 8 kg) counts as your carry-on bag."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源",
+   "text": "每人最多 2 個行動電源，只能隨身攜帶。100 Wh 以下可直接帶，100–160 Wh 須事先取得同意。機上不能使用或充電，也不能放在上方行李櫃。",
+   "source": "https://bagfacts.com/power-bank-rules-by-airline/",
+   "quote": "2 per person, up to 100 Wh (160 Wh with approval); can’t be used in flight; not in the overhead bin"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅、輔具與醫療用品",
+   "text": "行動不便旅客可免費攜帶 2 台輪椅或其他行動輔具，須事先申請。拐杖、支架等輔具可在手提額度外免費帶上機。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Incapacitated passengers may carry two wheelchairs or other mobility devices they are dependent on free of charge"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "會員加額",
+   "text": "HON Circle、Senator 與星空聯盟金卡可多託運 1 件，重量上限依艙等；Frequent Traveller 限經濟艙。Economy Light 與 Basic 票價不適用，但前三種會員持長程 Light 票，可在機場免費託運 1 件。",
+   "pieces": 1,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Not applicable to economy light and basic tariff. HON/SEN/Star GOLD travelling on a light tariff ticket on intercontinental routes can check in one bag free of charge only at the airport."
+  },
+  {
+   "category": "member",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "title": "高卡會員的 Basic 手提",
+   "text": "HON Circle、Senator 及星空聯盟金卡會員購買 Economy Basic，仍可免費帶 1 件手提行李上機。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Basic"
+   ],
+   "source": "https://bagfacts.com/basic-economy-bag-rules/",
+   "quote": "HON Circle, Senator and Star Alliance Gold members get a carry-on bag on Basic too."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "手提不合規改託運",
+   "text": "手提行李超過重量、尺寸或件數限制時，會改放貨艙並依航線收費，只收信用卡。",
+   "fee": "EUR 60–110，依航線",
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "Bags that break the rules go in the hold for EUR 60 to EUR 110, by route, paid by credit card only."
+  },
+  {
+   "category": "route",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "美國出發手提限制",
+   "text": "從美國出發時，不論艙等或會籍，安檢只能攜帶 1 件手提和 1 件個人物品；商務艙的第 2 件手提須改託運。",
+   "oneWay": true,
+   "source": "https://bagfacts.com/airlines/brussels-airlines/",
+   "quote": "Under TSA rules you can take only one carry-on bag and one personal item through security, whatever your class or status."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "貓狗進客艙",
+   "text": "15 週以上的貓或小型犬可帶進客艙，連同提籠最多 8 公斤，提籠不超過 55×40×23 公分。每人 1 籠、每班最多 4 籠，須事先預訂；飛往英國的航班不開放。",
+   "kg": 8,
+   "fee": "單程歐洲 EUR 80–100；非洲與北美 EUR 105–135；黎凡特與埃及 EUR 100–120",
+   "source": "https://bagfacts.com/pets-in-cabin-by-airline/",
+   "quote": "The pet and its carrier together can weigh no more than 8 kg (18 lb). The carrier can be up to 55 × 40 × 23 cm"
+  }
+ ],
+ "gaps": [
+  "官網行李頁回應 403／機器人驗證，未繞過；第三方引文未能與官網原文逐字核對，網路搜尋額度也已用完。",
+  "以色列、埃及、黎巴嫩、亞美尼亞等中程線歸入長程額度，依據是漢莎集團運價規則的歐洲國家表，布魯塞爾航空自己的分界未能確認。",
+  "BagFacts 稱長程 Economy Basic 含 1 件託運，但集團運價規則的洲際票種沒有 Basic，官方新聞稿也說 Basic 只在短中程販售，因此未列。",
+  "Economy Basic 是否在歐洲以外的中程線販售：新聞稿寫短中程，運價規則與第三方寫歐洲區內，採後者。",
+  "美加墨與非洲之間經濟艙 2 件，只有漢莎發行的運價規則載明，未能確認布魯塞爾航空完全相同。同規則另列日本、中東與印加間例外，布魯塞爾航空自營航線未涉及，未列。",
+  "baggagepolicies.com 另稱 Economy Flex 為 1 件 32 公斤、歐洲 Business Comfort 為 2 件，與其他來源不符，未採用。",
+  "長程票種名稱依集團運價規則，各航線實際販售哪些票種未能確認；Green 票價第三方稱已改名 Impact，兩種名稱並列。",
+  "airlinesbaggage.com 稱每人最多 5 件託運，集團運價規則只寫總重超過 100 公斤須另行申請；件數上限未能確認，未列。"
+ ]
+}

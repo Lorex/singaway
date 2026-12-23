@@ -1,0 +1,265 @@
+{
+  "iata": "8U",
+  "name": "泛非航空",
+  "nameEn": "Afriqiyah Airways",
+  "country": "LY",
+  "website": "https://afriqiyah.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://afriqiyah.aero/en/baggage-information/free-baggage-allowance/",
+    "https://afriqiyah.aero/en/baggage-information/carry-on-baggage/",
+    "https://afriqiyah.aero/en/faqs/",
+    "https://afriqiyah.aero/en/baggage-information/general-conditions-liability/",
+    "https://afriqiyah.aero/en/baggage-information/dangerous-goods/",
+    "https://afriqiyah.aero/en/baggage-information/live-animals/",
+    "https://afriqiyah.aero/en/rahal-program/",
+    "https://afriqiyah.aero/en/before-you-travel/special-needs/",
+    "https://en.wikipedia.org/wiki/List_of_airlines_of_Libya",
+    "https://libyaobserver.ly/news/afriqiyah-airways-denies-suspension-returns-aircraft-service",
+    "https://www.airdatanews.com/libya-plans-new-airline-with-boeing-as-state-carriers-struggle/"
+  ],
+  "notes": "官網託運額度頁只分艙等，沒有分航線或票種；常見問題另說明實際額度仍依票種與目的地而定，請以機票所載為準。件數上限（1 件）出自常見問題。營運不穩：2026 年 6 月傳出全面停飛，公司否認並稱已復飛；11 月媒體引述機隊資料，指 8 架飛機都未列為服役中。訂票前請先確認航班是否照常營運。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 20,
+      "source": "https://afriqiyah.aero/en/faqs/",
+      "quote": "economy class passengers are allowed one checked bag up to 20 kg and one carry-on bag up to 10 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 30,
+      "source": "https://afriqiyah.aero/en/faqs/",
+      "quote": "business class passengers are allowed one checked bag up to 30 kg and one carry-on bag up to 10 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxLinearCm": 115,
+      "source": "https://afriqiyah.aero/en/baggage-information/carry-on-baggage/",
+      "quote": "Each passenger is allowed to carry only one piece … Their weight must not exceed 8 kilograms. The total of the three dimensions must not exceed (115 cm)."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 8,
+      "maxLinearCm": 115,
+      "source": "https://afriqiyah.aero/en/baggage-information/carry-on-baggage/",
+      "quote": "Business class passengers can carry two pieces of hand luggage in the cabin. … Their weight must not exceed 8 kilograms."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李額度",
+      "text": "未滿 12 個月的嬰兒及不占位旅客，隨任何艙等的成人同行時，可攜帶 1 件最重 10 公斤、三邊合計不超過 115 公分的行李。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://afriqiyah.aero/en/baggage-information/free-baggage-allowance/",
+      "quote": "Infants under twelve months old and passengers traveling … without a designated seat are allowed to carry a bag weighing a maximum of 10 kilograms, with dimensions not exceeding a total of 115 cm"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與安全座椅",
+      "text": "嬰兒車與兒童安全座椅屬非標準行李，須掛上有限責任標籤（Limited Release Tag）才會收運，航空公司可能不負損壞責任。",
+      "source": "https://afriqiyah.aero/en/baggage-information/general-conditions-liability/",
+      "quote": "non-standard pieces of luggage such as baby strollers, baby car seats … can only be accepted with a Limited Release Tag (LRT)"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件超過 32 公斤",
+      "text": "單件超過 32 公斤的行李須掛上有限責任標籤才會收運，航空公司可能不負損壞責任，也保留因重量或尺寸拒收的權利。",
+      "source": "https://afriqiyah.aero/en/baggage-information/general-conditions-liability/",
+      "quote": "oversized baggage (in excess of 32kgs) … can only be accepted with a Limited Release Tag (LRT) placed on the item"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材託運",
+      "text": "風浪板、自行車、高爾夫球具與滑雪板須掛上有限責任標籤才會收運，航空公司可能不負損壞責任。",
+      "source": "https://afriqiyah.aero/en/baggage-information/general-conditions-liability/",
+      "quote": "sporting equipment such as windsurfers, bicycles, golf sticks, skis and musical instruments can only be accepted with a Limited Release Tag (LRT)"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不可帶進客艙的運動器材",
+      "text": "棒球棒、高爾夫球桿、撞球桿與滑雪杖不可帶進客艙，須改為託運。",
+      "source": "https://afriqiyah.aero/en/baggage-information/dangerous-goods/",
+      "quote": "Baseball bats, golf clubs, billiard queues, ski sticks, ice picks and other striking objects."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "託運樂器須掛上有限責任標籤才會收運，航空公司可能不負損壞責任。",
+      "source": "https://afriqiyah.aero/en/baggage-information/general-conditions-liability/",
+      "quote": "golf sticks, skis and musical instruments can only be accepted with a Limited Release Tag (LRT) placed on the item"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "可在訂位時或機場報到櫃檯申請輪椅服務。旅客的輪椅在客艙空間足夠時放客艙，空間不足時改放貨艙。",
+      "source": "https://afriqiyah.aero/en/before-you-travel/special-needs/",
+      "quote": "If adequate space is available, the company will store those wheelchairs in the aircraft cabin."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池",
+      "text": "不可充電的鋰電池（一次性鋰電池）禁止隨身與託運；手機與筆記型電腦的充電電池不在此限。",
+      "source": "https://afriqiyah.aero/en/baggage-information/dangerous-goods/",
+      "quote": "Primary (non-rechargeable) lithium batteries and cells; batteries of mobile phones and notebooks (rechargeable) are exempted."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "酒類與藥物",
+      "text": "含酒精飲料或任何毒品、藥物的行李會被拒收。官網另列例外：少量自用的醫療用品、盥洗用品與酒類可隨身攜帶，出發前請向航空公司確認。",
+      "source": "https://afriqiyah.aero/en/baggage-information/general-conditions-liability/",
+      "quote": "Baggage containing Alcoholic drinks and Drugs of all kinds will be refused."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "隨身液體",
+      "text": "隨身液體每瓶不可超過 100 毫升，並須全部裝入容量 1 公升以內、可重複密封的透明塑膠袋。",
+      "source": "https://afriqiyah.aero/en/faqs/",
+      "quote": "each container must not exceed 100 ml. All liquids must be placed in a clear , resealable plastic bag with a maximum capacity of 1 liter"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "客艙只接受導盲犬與導聾犬，其他寵物須走貨艙或貨運，費用與訂位方式須洽航空公司。動物入境利比亞須有利比亞國家動物衛生中心的證明。",
+      "source": "https://afriqiyah.aero/en/baggage-information/live-animals/",
+      "quote": "does not accept any live animals in the cabin except for the following: Guide dogs for blind passengers. Hearing dogs for deaf passengers."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Rahal 會員加額",
+      "text": "Rahal 會員可加帶行李：藍卡 10 公斤、銀卡 15 公斤、金卡 20 公斤。",
+      "source": "https://afriqiyah.aero/en/rahal-program/",
+      "quote": "Silver Rahal Membership … 15 kg extra baggage weight. Gold … 20 kg extra baggage weight. Blue … 10 kilograms extra baggage weight."
+    }
+  ],
+  "gaps": [
+    "隨身行李重量官網矛盾：隨身行李專頁為每件 8 公斤、商務艙 2 件，常見問題為兩艙等各 1 件 10 公斤；採較具體的專頁。",
+    "常見問題稱額度依票種與目的地而定，但官網沒有公布票種或航線差異表，無法確認票種列全，因此不填 familySets。",
+    "嬰兒年齡在英文版為未滿 12 個月，阿拉伯文版寫法不同（字面為未滿 12 歲）；採英文版。",
+    "查不到超件與超重費率、託運行李尺寸上限、行動電源容量限制。",
+    "寵物頁一面只准導盲犬與導聾犬進客艙，一面列出 10 公斤、115 公分的客艙籠具條件，適用對象不明。",
+    "營運狀態報導不一：公司 2026 年 6 月稱已恢復定期航班，11 月媒體引述的機隊資料則顯示沒有服役中的飛機；官網仍在售票，因此 status 暫列 active。"
+  ]
+}

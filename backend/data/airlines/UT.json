@@ -1,0 +1,364 @@
+{
+  "iata": "UT",
+  "name": "優梯航空",
+  "nameEn": "UTair",
+  "country": "RU",
+  "website": "https://www.utair.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://media.utair.ru/family_to_sochi",
+    "https://media.utair.ru/pets",
+    "https://media.utair.ru/blog/kak-obedinit-bagazh/",
+    "https://media.utair.ru/blog/chem-otlichaetsya-biznes-klass-ot-ekonom/",
+    "https://media.utair.ru/blog/ruchnaya-klad/",
+    "https://media.utair.ru/blog/chto-takoe-negabaritnyj-bagazh-v-samolete/",
+    "https://media.utair.ru/blog/gde-iskat-vygodnye-bilety-na-utair/",
+    "https://media.utair.ru/blog/perevozka-sportinventarja-v-samolete/",
+    "https://media.utair.ru/blog/kak-provozit-gornye-lyzhi-i-snoubord-v-samolete/",
+    "https://media.utair.ru/blog/perevozka-velosipeda-v-samolete/",
+    "https://media.utair.ru/blog/power-bank-v-samolete/",
+    "https://media.utair.ru/blog/perevozka-zhivotnih-v-samolete/",
+    "https://media.utair.ru/blog/kak-letat-lyudyam-na-kolyaske/",
+    "https://media.utair.ru/status",
+    "https://media.utair.ru/blog/kak-dobavit-bagazh/"
+  ],
+  "notes": "UTair 主站 utair.ru 拒絕自動讀取，無法核對正式票價條件。以下取自官方媒體站 media.utair.ru，其中 2025 年活動頁列有各票種額度，但不是運送條款，出發前請以機票為準。商務艙票種官方名稱為 Евробизнес。會員頁提到杜拜出發另有限制，但未列數字。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Minimum",
+        "Optimum",
+        "Premium"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Minimum",
+        "Минимум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://media.utair.ru/blog/chem-otlichaetsya-biznes-klass-ot-ekonom/",
+      "quote": "Тариф Минимум ... В его стоимость включена только ручная кладь, весом не более 5 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimum",
+        "Оптимум",
+        "Premium",
+        "Премиум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://media.utair.ru/family_to_sochi",
+      "quote": "Оптимум: ручная кладь 5 кг, багаж 20 кг; Премиум: ручная кладь 5 и 10 кг, багаж 20 кг"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "source": "https://media.utair.ru/family_to_sochi",
+      "quote": "Евробизнес: ручная кладь 5 и 10 кг, багаж 2 х 30 кг, спортинвентарь 20 кг"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Minimum",
+        "Минимум",
+        "Optimum",
+        "Оптимум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://media.utair.ru/blog/ruchnaya-klad/",
+      "quote": "Маленькая сумка размером до 40×30×20 см и весом не более 5 кг входит в любой тариф ... для «Оптимум» и «Минимум» эта опция доступна за доплату"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium",
+        "Премиум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://media.utair.ru/blog/ruchnaya-klad/",
+      "quote": "С крупной сумкой – до 55×40×25 см и до 10 кг – ... пассажиры тарифов «Евробизнес» и «Премиум» берут ее бесплатно"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://media.utair.ru/blog/ruchnaya-klad/",
+      "quote": "С крупной сумкой – до 55×40×25 см и до 10 кг – ... пассажиры тарифов «Евробизнес» и «Премиум» берут ее бесплатно"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒額度與嬰兒車",
+      "text": "未滿 2 歲不占位的嬰兒只有 5 公斤手提額度，沒有託運額度。帶小孩的旅客可在額度外免費託運 1 台嬰兒車或 1 個提籃。",
+      "source": "https://media.utair.ru/blog/kak-obedinit-bagazh/",
+      "quote": "младенец до двух лет ... на ребенка рассчитана только ручная кладь весом до 5 кг",
+      "kg": 5
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購行李",
+      "text": "可加購 10 或 20 公斤託運行李，或 10 公斤手提。起飛前 36 小時以上在網路購買最便宜，機場現場較貴。",
+      "source": "https://media.utair.ru/blog/kak-dobavit-bagazh/",
+      "quote": "приобрести дополнительное место багажа 10 или 20 кг ... покупайте багаж онлайн более, чем за 36 часов до вылета"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Ручная кладь+ 加購大型手提",
+      "text": "所有票種都可加購 Ручная кладь+，多帶 1 件 85×40×25 公分、10 公斤內的行李進客艙。",
+      "source": "https://media.utair.ru/blog/ruchnaya-klad/",
+      "quote": "«Ручная кладь+» – она позволяет провезти дополнительную вещь ... габаритами 85×40×25 см и с весом до 10 кг",
+      "pieces": 1,
+      "kg": 10
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "單件超過 30 公斤屬於超重行李，須付超重費。單件超過 50 公斤不能當行李託運，要走貨運。",
+      "source": "https://media.utair.ru/blog/chto-takoe-negabaritnyj-bagazh-v-samolete/",
+      "quote": "даже доплатив, вы не можете перевозить вещи тяжелее 50 кг (на одно место багажа)",
+      "kg": 50
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "託運行李三邊和上限 203 公分，輪子與把手都算在內。超過屬於超大行李，須另外付費，建議事先向航空公司確認。",
+      "source": "https://media.utair.ru/blog/chto-takoe-negabaritnyj-bagazh-v-samolete/",
+      "quote": "Для Utair сумма трех измерений каждого места не должна превышать 203 см. Ручки, колесики и карманы тоже учитываются",
+      "maxLinearCm": 203
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "合併託運行李",
+      "text": "同行旅客的票都含 20 公斤託運時，可合併成 1 件 30 公斤、203 公分內的行李。10 公斤託運、手提行李與沒有託運額度的 Minimum 票不能合併。",
+      "source": "https://media.utair.ru/blog/kak-obedinit-bagazh/",
+      "quote": "Объединенный багаж — это 1 сумка или чемодан, весом до 30 кг и габаритами до 203 см",
+      "kg": 30,
+      "maxLinearCm": 203
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "Optimum、Premium 與商務艙票除託運行李外，另含 1 件 20 公斤內的運動器材。滑雪與滑雪板裝備三邊和超過 203 公分也不加價。Minimum 票須付費，Silver 以上會員免費。",
+      "source": "https://media.utair.ru/family_to_sochi",
+      "quote": "Оптимум: багаж 20 кг, спортинвентарь 20 кг; Премиум: багаж 20 кг, спортинвентарь 20 кг; Евробизнес: спортинвентарь 20 кг",
+      "kg": 20,
+      "pieces": 1
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "自行車只能託運，限 20 公斤並須妥善包裝，Optimum 以上票種的運動器材額度可以抵用。未滿 12 歲兒童可帶 15 公斤內的兒童自行車託運。",
+      "source": "https://media.utair.ru/blog/perevozka-velosipeda-v-samolete/",
+      "quote": "Важно учесть вес — не более 20 кг. Перевозка велосипеда в самолете осуществляется только в багажном отделении",
+      "kg": 20
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "行動電源只能手提，單個不得超過 160 Wh，100 至 160 Wh 最多 2 個。100 Wh 內的數量上限官方同一篇文章寫了 20 個與 4 個兩種說法，建議不要超過 4 個。",
+      "source": "https://media.utair.ru/blog/power-bank-v-samolete/",
+      "quote": "мощностью до 160 Вт/ч до двух единиц на человека, до 100 Вт/ч до четырех единиц на человека"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Utair Status 會員加額",
+      "text": "Silver 會員託運額度多 5 公斤，Gold 多 10 公斤，Platinum 最高 2 件 40 公斤。實際額度依票種而定，杜拜出發另有限制。",
+      "source": "https://media.utair.ru/status",
+      "quote": "увеличенная норма провоза багажа сверх нормы + 5 кг ... + 10 кг ... до 2 х 40 кг"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "輪椅可在額度外免費託運。折疊式輪椅多半可用到機門口再交運，請在報到櫃檯告知。",
+      "source": "https://media.utair.ru/blog/kak-letat-lyudyam-na-kolyaske/",
+      "quote": "Инвалидная коляска перевозится бесплатно — сверх нормы багажа"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "須在起飛 48 小時前通知航空公司並付費。座位下的軟式提籠限 55×40×25 公分、連寵物 10 公斤；放在加購座位上限 55×40×40 公分、20 公斤；貨艙託運三邊和限 203 公分，寵物專頁寫連籠 20 公斤，部落格寫 50 公斤。",
+      "source": "https://media.utair.ru/pets",
+      "quote": "Мягкая переноска 55х40х25 см, до 10 кг вместе с питомцем ... не более 203 см в сумме трех измерений, до 20 кг вместе с питомцем"
+    }
+  ],
+  "gaps": [
+    "〈如何找便宜機票〉一文寫 Optimum 23 公斤、Premium 2 件 23 公斤、商務 2 件 32 公斤，與其他官方頁面不同。2025 年活動頁的票種表、合併行李與艙等比較兩篇都是 20 公斤、20 公斤與 2 件 30 公斤，採後者。",
+    "會員頁提到杜拜出發有限制，但未列數字，也未能確認個別航線是否另有額度。",
+    "樂器規則只提到可當手提的小型樂器，查無尺寸與加購座位條件。",
+    "加購、超重與超大行李的費率在主站，無法讀取。",
+    "票種英文名未能在官網英文版核對，商務艙官方俄文名為 Евробизнес。",
+    "運動器材：滑雪一文寫「在行李額度內免費或須加價」，其他三處官方頁面都寫為額外附贈，採後者。"
+  ]
+}

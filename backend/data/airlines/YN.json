@@ -1,0 +1,129 @@
+{
+  "iata": "YN",
+  "name": "Air Creebec",
+  "nameEn": "Air Creebec",
+  "country": "CA",
+  "website": "https://www.aircreebec.ca",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://aircreebec.ca/?p=875",
+    "https://creehealth.org/news/reminder-luggage-and-passengers-guidelines-ensure-seamless-travel-experience",
+    "https://airlineshq.com/airlines/canada/air_creebec/baggage.htm",
+    "https://www.alternativeairlines.com/air-creebec",
+    "https://en.wikipedia.org/wiki/Air_Creebec"
+  ],
+  "notes": "加拿大魁北克與安大略北部克里族地區的區域航空，只有國內線與經濟艙。官網要求真人驗證，未繞過；託運額度與嬰兒規則取自搜尋引擎對官網頁面的摘要，未能逐字核對原頁。託運 44 磅與克里族衛生局公告（2025-03-07 更新）及訂票網站一致。手提額度是第三方資料，取自同一份公告，與航空資訊網站相符。營運狀態依維基百科。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "source": "https://aircreebec.ca/?p=875",
+      "quote": "Baggage weight allowance per passenger (excluding infants) of 44lbs/20kg – excess fees will be charged if necessary."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 6,
+      "personalPieces": 1,
+      "personalCm": [
+        30,
+        25,
+        20
+      ],
+      "source": "https://creehealth.org/news/reminder-luggage-and-passengers-guidelines-ensure-seamless-travel-experience",
+      "quote": "1 carry-on item (13 lbs max) / 1 small personal item (10x12x8 inches)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "嬰兒額度與嬰兒車",
+      "text": "不占位嬰兒沒有託運額度，另外買座位才有。嬰兒車與安全座椅不另外收費。",
+      "source": "https://aircreebec.ca/?p=875",
+      "quote": "There is NO baggage allowance for INFANTS. – Unless a seat has been purchased for the baby."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "輪椅與輔具免費",
+      "text": "輪椅，以及旅客日常行動所需的其他輔具，都不另外收費。",
+      "source": "https://aircreebec.ca/?p=875",
+      "quote": "There is NO extra charge for wheelchairs, strollers, car seats and any other device that the passenger needs to function normally."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "超過 20 公斤要付超額費",
+      "text": "託運行李超過 44 磅（20 公斤）會收超額費，目前查不到公開費率，出發前請先向航空公司確認。",
+      "source": "https://aircreebec.ca/?p=875",
+      "quote": "excess fees will be charged if necessary"
+    },
+    {
+      "category": "other",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "克里族衛生局安排的就醫航班",
+      "text": "克里族衛生局（CBHSSJB）安排的旅客，帶未滿 2 歲孩童時行李可多 15 磅（7 公斤）。超額行李會在櫃檯被拒收，須在出發前自費改走貨運。此為衛生局公告，不適用一般購票旅客。",
+      "source": "https://creehealth.org/news/reminder-luggage-and-passengers-guidelines-ensure-seamless-travel-experience",
+      "quote": "Parents traveling with a child under the age of two are authorized to add up to 15 additional pounds (7 kg) to their luggage"
+    }
+  ],
+  "gaps": [
+    "官網回應 403 驗證頁，無法開啟；搜尋結果列出的 2024 年 8 月旅客運價規章 PDF 也回應 404，因此未取得規章內容。",
+    "官網行李頁沒有可見的更新日期，無法確認是否為最新版本。",
+    "手提額度只有第三方資料，且說法不一：衛生局公告等多數來源寫 13 磅（6 公斤），另有網站寫 10 公斤。採用多數來源的數字，尺寸上限查不到。",
+    "克里族衛生局另一頁寫託運最多 3 件、每件 50 磅、合計 100 磅，與 44 磅不同，應是就醫旅客的專屬額度，未採用。",
+    "查不到託運件數、單件重量與尺寸上限、超額費率、運動器材、樂器、寵物、行動電源的規定。"
+  ]
+}

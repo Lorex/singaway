@@ -1,0 +1,275 @@
+{
+  "iata": "C8",
+  "name": "Cronos Airlines",
+  "nameEn": "Cronos Airlines",
+  "country": "GQ",
+  "website": "https://cronosair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://ibe.cronosair.com/home",
+    "https://ibe.cronosair.com/assets/cms/i18nMessages.json?v=2406",
+    "https://cronosair.com/faq/",
+    "https://cronosair.com/our-destinations/",
+    "https://en.wikipedia.org/wiki/Cronos_Airlines"
+  ],
+  "notes": "赤道幾內亞的區域航空，代碼 C8（ICAO CRA）。額度取自官方訂位網站的票價條件，並以 2026 年 12 月底的馬拉博往巴塔（國內）、杜阿拉與哈科特港（國際）航班核對，三條航線的票種與額度相同。票種條件需在訂位網站搜尋航班後，點選「票價條件」才會顯示。官網介紹提到科托努，但訂位網站從馬拉博出發只能選巴塔、杜阿拉與哈科特港。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "LITE",
+        "PLUS",
+        "FLEX"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "BUSINESS"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "LITE"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "source": "https://ibe.cronosair.com/home",
+      "quote": "Equipaje facturado: una maleta gratuita (10 kg)."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "PLUS"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://ibe.cronosair.com/home",
+      "quote": "Equipaje facturado: una maleta gratuita (23 kg)."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "FLEX"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://ibe.cronosair.com/home",
+      "quote": "Equipaje facturado: una maleta gratuita (23 kg)."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "BUSINESS"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://ibe.cronosair.com/home",
+      "quote": "Equipaje facturado: dos maletas gratuitas (23 kg cada una)."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "LITE"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "quote": "Equipaje de cabina: un bolso pequeño de 7 kg (40 × 30 × 20 cm).",
+      "personalPieces": 1,
+      "personalKg": 7,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://ibe.cronosair.com/home"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "PLUS",
+        "FLEX"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "quote": "Equipaje de cabina: un bolso pequeño de 7 kg (40 × 30 × 20 cm) y una maleta grande de cabina de 10 kg (55 × 40 × 23 cm).",
+      "personalPieces": 1,
+      "personalKg": 7,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://ibe.cronosair.com/home"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "BUSINESS"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "quote": "Equipaje de cabina: un bolso pequeño de 7 kg (40 × 30 × 20 cm) y una maleta grande de cabina de 10 kg (55 × 40 × 23 cm).",
+      "personalPieces": 1,
+      "personalKg": 7,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://ibe.cronosair.com/home"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒只能帶手提行李",
+      "text": "嬰兒沒有託運額度，只能攜帶手提行李。",
+      "source": "https://cronosair.com/faq/",
+      "quote": "Only hand luggage will be accepted for infants."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "LITE 票價的登機箱需加購",
+      "text": "LITE 票價只含 1 件 7 公斤的小型隨身包。10 公斤登機箱（55×40×23 公分）須另外付費，金額在訂位時顯示。",
+      "source": "https://ibe.cronosair.com/home",
+      "quote": "Equipaje de cabina: un bolso pequeño de 7 kg (40 × 30 × 20 cm)."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購行李不可退款或轉讓",
+      "text": "LITE、PLUS 與 FLEX 票價加購的行李等付費服務不可退款，也不可轉讓。",
+      "source": "https://ibe.cronosair.com/home",
+      "quote": "Los servicios adicionales de pago (p. ej., selección de asiento, equipaje) no son reembolsables ni transferibles."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅協助須提前申請",
+      "text": "需要輪椅等協助的旅客，請在訂位時提出，最晚須在起飛前 24 小時申請。",
+      "source": "https://cronosair.com/faq/",
+      "quote": "You must however make a request for it when booking and not less than 24 hours before your flight’s departure."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "訂位網站的禁運清單",
+      "text": "訂位網站的線上報到文字把滅火器、電池、爆裂物、油漆、燃料、槍枝、煙火與爐具氣罐列為完全不得攜帶。清單沒有說明「電池」是否包含筆電、手機或行動電源，攜帶前請先向航空公司確認。",
+      "source": "https://ibe.cronosair.com/assets/cms/i18nMessages.json?v=2406",
+      "quote": "Not permitted at all: Fire extinguisher, Batteries, Explosives, Paint, Fuel, Firearms, Fireworks, Stove cylinders"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行李遺失或損壞須 4 小時內申報",
+      "text": "行李遺失、損壞或遭竊時，須在班機抵達後 4 小時內向機場的航空公司人員申報，並準備行李異常報告（PIR）、機票與行李條影本等文件。",
+      "source": "https://cronosair.com/faq/",
+      "quote": "make sure to report it to the airline at the airport within 4 hours of the arrival of your flight"
+    }
+  ],
+  "gaps": [
+    "託運行李每件尺寸上限未公布。",
+    "加購行李、超件、超重與超大行李的價目及單件重量上限未公布。",
+    "訂位系統設定檔另有 BEST、ECONOMIC、STANDARD、FLEXIBLE、COMFORT 等票種代號，抽查航班均未販售，也沒有行李說明，因此未收錄。",
+    "訂位頁連結的 flycronosair.com 憑證已過期，未開啟。",
+    "運動器材、樂器、嬰兒車與寵物的規定查無；電池只出現在線上報到的禁運清單，沒有容量或數量限制。",
+    "哈科特港航班的 BUSINESS 已售完，額度取自同頁顯示的票種說明。科托努航線目前無法在訂位網站查詢。"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+ "iata": "QN",
+ "name": "Skytrans",
+ "nameEn": "Skytrans Australia",
+ "country": "AU",
+ "website": "https://skytrans.au",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://skytrans.au/travel-information/",
+  "https://skytrans.au/assets/documents/Skytrans-Terms-and-Conditions-04082026-841bafa425fc06aa4d2374232336d22c2918a0b93eb4364a668d9dfd7e23929c.pdf",
+  "https://skytrans.au/assets/documents/Skytrans-Australia-Fare-Rules-29.05.26-40292b9f26ab36c74f256fe8128643bf3544def15132afd29d4397d711c95174.pdf",
+  "https://en.wikipedia.org/wiki/Skytrans_Australia"
+ ],
+ "notes": "代碼確認為 QN，官網時刻表班號為 QN53、QN61 等。2025 年 6 月至 2026 年 2 月曾改名 SmartLynx Australia，現已改回 Skytrans（依維基百科，第三方資料）。飛約克角、惠森迪海岸與豪勳爵島，只有經濟艙。Regular、Choice、Deal 票種額度相同，豪勳爵島航線另有規定。金額以澳幣計。豪勳爵島航線與澳航共掛班號（第三方資料），以 QF 班號購票者請向澳航確認額度。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "pieces": 2,
+   "maxLinearCm": 140,
+   "source": "https://skytrans.au/assets/documents/Skytrans-Terms-and-Conditions-04082026-841bafa425fc06aa4d2374232336d22c2918a0b93eb4364a668d9dfd7e23929c.pdf",
+   "quote": "Checked baggage: Two items up to 20kgs total combined weight."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "LDH"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "totalKg": 23,
+   "pieces": 2,
+   "maxLinearCm": 140,
+   "source": "https://skytrans.au/assets/documents/Skytrans-Terms-and-Conditions-04082026-841bafa425fc06aa4d2374232336d22c2918a0b93eb4364a668d9dfd7e23929c.pdf",
+   "quote": "Checked Baggage: One main item up to 14kg. One additional item up to 9kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 7,
+   "maxCm": [
+    48,
+    34,
+    23
+   ],
+   "source": "https://skytrans.au/travel-information/",
+   "quote": "2 items (7 kg total); Carry-on size 23 × 34 × 48 cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "from": [
+    "LDH"
+   ],
+   "to": [
+    "AU"
+   ],
+   "title": "豪勳爵島航線的兩件限重",
+   "text": "往返豪勳爵島的託運額度為 1 件主要行李 14 公斤，加 1 件額外行李 9 公斤。額外行李可能因載重限制改由其他航班運送，必需品請放在主要行李中。",
+   "source": "https://skytrans.au/assets/documents/Skytrans-Terms-and-Conditions-04082026-841bafa425fc06aa4d2374232336d22c2918a0b93eb4364a668d9dfd7e23929c.pdf",
+   "quote": "Due to operational restrictions at Lord Howe Island the additional item may not be carried on the same flight. Customers should pack all essential belongings in their main item."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李費",
+   "text": "超過託運額度可預先加購或在機場按公斤付費。即使已預付，超額行李也可能不與旅客同班運送。",
+   "fee": "預購 5 公斤 AUD 27.50、10 公斤 AUD 55；機場每公斤 AUD 5.50",
+   "source": "https://skytrans.au/assets/documents/Skytrans-Terms-and-Conditions-04082026-841bafa425fc06aa4d2374232336d22c2918a0b93eb4364a668d9dfd7e23929c.pdf",
+   "quote": "Prepaid $27.50 for up to 5 kg or $55 for up to 10kg. At airport $5.50 per kg."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "超過 32 公斤的物品不能當行李託運，必須改訂貨運。",
+   "kg": 32,
+   "source": "https://skytrans.au/assets/documents/Skytrans-Terms-and-Conditions-04082026-841bafa425fc06aa4d2374232336d22c2918a0b93eb4364a668d9dfd7e23929c.pdf",
+   "quote": "Items exceeding 32 kg in weight and/or 140 cm in total dimensions (length + width + height) must be booked as freight."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "三邊總和上限 140 公分",
+   "text": "託運行李長寬高合計不得超過 140 公分，超過者必須改訂貨運。",
+   "source": "https://skytrans.au/travel-information/",
+   "quote": "Items exceeding 32 kg and/or 140 cm in total dimensions must be booked as freight."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "額外物品與運動器材",
+   "text": "額外物品與運動器材按件收費，總重超過額度時另收超額行李費。三邊總和超過 140 公分的器材須改訂貨運。",
+   "fee": "每件 AUD 70",
+   "source": "https://skytrans.au/travel-information/",
+   "quote": "$70 per item, plus excess baggage fees if the total weight exceeds the applicable allowance."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器包裝責任",
+   "text": "樂器與運動器材等大型物品須由旅客自行妥善包裝，包裝不當造成的損壞，航空公司不負責。",
+   "source": "https://skytrans.au/assets/documents/Skytrans-Terms-and-Conditions-04082026-841bafa425fc06aa4d2374232336d22c2918a0b93eb4364a668d9dfd7e23929c.pdf",
+   "quote": "It’s the customer’s responsibility to ensure that baggage is suitably packed for transportation (including oversized items such as sporting equipment or musical instruments)."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具與嬰兒推車不計額度",
+   "text": "輪椅、其他行動輔具與嬰兒推車不計入行李額度。需要輪椅或服務犬等協助者，請在訂位前聯絡航空公司，部分機場只能提供有限協助。",
+   "source": "https://skytrans.au/assets/documents/Skytrans-Terms-and-Conditions-04082026-841bafa425fc06aa4d2374232336d22c2918a0b93eb4364a668d9dfd7e23929c.pdf",
+   "quote": "Wheelchairs, other mobility aids and strollers do not count towards the baggage allowance."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒推車",
+   "text": "嬰兒推車不計入行李額度。官網的行李額度只適用占位旅客，沒有另外列出不占位嬰兒的託運額度。",
+   "source": "https://skytrans.au/assets/documents/Skytrans-Terms-and-Conditions-04082026-841bafa425fc06aa4d2374232336d22c2918a0b93eb4364a668d9dfd7e23929c.pdf",
+   "quote": "Wheelchairs, other mobility aids and strollers do not count towards the baggage allowance."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "約克角航線禁帶酒類",
+   "text": "飛往或途經約克角禁酒社區的航班，託運、手提與隨身都不得攜帶酒類。因攜帶酒類遭拒載者不予退費。",
+   "source": "https://skytrans.au/travel-information/",
+   "quote": "Alcohol is not permitted on Skytrans Australia flights operating into or via dry communities."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尖銳物品、醫療針具與槍械",
+   "text": "手提行李與身上不得有任何長度的尖銳物或刀具。醫療用針具須在報到與安檢時申報。槍械須經核准，且只能託運。",
+   "source": "https://skytrans.au/assets/documents/Skytrans-Terms-and-Conditions-04082026-841bafa425fc06aa4d2374232336d22c2918a0b93eb4364a668d9dfd7e23929c.pdf",
+   "quote": "firearms (may only be carried with approval as checked luggage)"
+  }
+ ],
+ "gaps": [
+  "官網與條款沒有行動電源與備用鋰電池的規定。",
+  "沒有列出不占位嬰兒的託運額度。",
+  "票價規則 PDF 中，居民票（Local Fares Scheme）的 Regular 與 Deal 寫 20 公斤，Choice 未註明；依條款視為相同。",
+  "豪勳爵島額度的兩件限重不同（14 與 9 公斤），欄位以合計 23 公斤、2 件表示，分配方式寫在特殊規則。",
+  "樂器沒有明確的收費或尺寸規定。寵物運送只說部分機場可協助，須在訂位前洽詢，未列費用。"
+ ]
+}

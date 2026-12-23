@@ -1,0 +1,363 @@
+{
+ "iata": "9K",
+ "name": "鱈魚角航空",
+ "nameEn": "Cape Air",
+ "country": "US",
+ "website": "https://www.capeair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.capeair.com/flying_with_us/baggage.html",
+  "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+  "https://www.capeair.com/flying_with_us/traveling-with-pets.html",
+  "https://www.capeair.com/flying_with_us/fees.html"
+ ],
+ "notes": "以 9 人座小飛機飛行美國東北部、蒙大拿州與加勒比海，只有單一艙等。多數航線的免費額度是 1 件小型行李（三邊合計 45 吋內）加 1 件個人物品，較大的行李從第 1 件起收費。楠塔基特、瑪莎葡萄園等短程航線與比林斯往返蒙大拿各地，可帶最多 3 件小型行李，合計 50 磅，但行程不得接其他航空。行程第一段若以夥伴航空班號銷售，行李費依該航空的規定。關島、羅塔與塞班航線以聯合航空名義銷售，不適用本規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 115,
+   "source": "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+   "quote": "One bag not to exceed 50 lbs. or 45 linear inches (length + width + height)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ACK"
+   ],
+   "to": [
+    "MVY",
+    "HYA",
+    "OWD",
+    "HPN",
+    "EWB"
+   ],
+   "scope": "domestic",
+   "pieces": 3,
+   "totalKg": 23,
+   "source": "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+   "quote": "Up to 3 small bags (or items suitably secure for transport) may be checked at the ticket counter free of charge in lieu of the one free bag at 50lbs/45in."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MVY"
+   ],
+   "to": [
+    "HYA",
+    "OWD",
+    "HPN",
+    "EWB"
+   ],
+   "scope": "domestic",
+   "pieces": 3,
+   "totalKg": 23,
+   "source": "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+   "quote": "Up to 3 small bags (or items suitably secure for transport) may be checked at the ticket counter free of charge in lieu of the one free bag at 50lbs/45in."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "HPN"
+   ],
+   "to": [
+    "LEB",
+    "HYA"
+   ],
+   "scope": "domestic",
+   "pieces": 3,
+   "totalKg": 23,
+   "source": "https://www.capeair.com/flying_with_us/baggage.html",
+   "quote": "Up to three bags of small size, such that the weight of all three bags together is not more than 50lbs."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BIL"
+   ],
+   "to": [
+    "GDV",
+    "GGW",
+    "HVR",
+    "SDY",
+    "OLF"
+   ],
+   "scope": "domestic",
+   "pieces": 3,
+   "totalKg": 23,
+   "source": "https://www.capeair.com/flying_with_us/baggage.html",
+   "quote": "Up to three bags of small size, such that the weight of all three bags together is not more than 50lbs."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 9,
+   "source": "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+   "quote": "One Personal Item not to exceed 20 lbs. or 36 linear inches (length + width + height)"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "小飛機的個人物品多半須在機邊託運",
+   "text": "Cessna 402 與 Britten-Norman Islander 沒有座位下或頭頂置物空間，個人物品一律在機邊交運，抵達後在機邊領回。Tecnam Traveller 只能帶 30×15×20 公分以內的物品上機。個人物品三邊合計以 36 吋（約 91 公分）為限。",
+   "source": "https://www.capeair.com/flying_with_us/baggage.html",
+   "quote": "there is no underseat or overhead baggage stoage. Thus all personal items and bags that might be of carry-on size for other airlines will be checked planeside"
+  },
+  {
+   "category": "route",
+   "from": [
+    "ACK",
+    "MVY",
+    "HPN"
+   ],
+   "to": [
+    "ACK",
+    "MVY",
+    "HYA",
+    "OWD",
+    "EWB",
+    "HPN",
+    "LEB"
+   ],
+   "title": "島嶼短程航線可帶 3 小件",
+   "text": "楠塔基特、瑪莎葡萄園往返彼此及海恩尼斯、諾伍德、新貝德福、韋斯特切斯特，以及韋斯特切斯特往返海恩尼斯與黎巴嫩（新罕布夏州），可免費託運最多 3 件小型行李，合計 50 磅（23 公斤）以內。行程只能在這些城市之間，不得接其他航班。",
+   "source": "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+   "quote": "Up to 3 small bags (or items suitably secure for transport) may be checked at the ticket counter free of charge in lieu of the one free bag at 50lbs/45in."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購行李費",
+   "text": "免費小件以外，加購的第 1、2、3 件依航線為 30/40/80 或 40/50/90 美元，適用 2026 年 8 月 12 日起開立的機票。每件以 23 公斤、三邊合計 158 公分為限，視艙位空間接受。",
+   "fee": "第 1 件 USD 30–40；第 2 件 USD 40–50；第 3 件 USD 80–90",
+   "source": "https://www.capeair.com/flying_with_us/baggage.html",
+   "quote": "The following baggage fees in the chart are for tickets issued on/after August 12, 2026."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件 51 至 70 磅（約 23 至 32 公斤）依航線加收 80 或 90 美元，並與行李件數費累計，有空間才運送。超過 70 磅的行李不收。",
+   "fee": "USD 80–90",
+   "source": "https://www.capeair.com/flying_with_us/baggage.html",
+   "quote": "Any bag that is between 51 lbs and 70 lbs is subject to an additional (cumulative)  fee, and carried subject to available space."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "三邊合計超過 62 吋（158 公分）的行李不收。箱子與保冷箱以 42 吋（約 107 公分）為限。",
+   "source": "https://www.capeair.com/flying_with_us/baggage.html",
+   "quote": "No bag may be carried that is greater than 70lbs and/or 62 linear inches."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與兒童額度",
+   "text": "2 歲以下嬰兒沒有額外行李額度，但摺疊式嬰兒車、媽媽包與兒童安全座椅可免費運送。遊戲床、慢跑型嬰兒車與摺疊嬰兒床須算入一般行李。2 至 18 歲兒童的額度與成人相同。",
+   "source": "https://www.capeair.com/flying_with_us/baggage.html",
+   "quote": "An infant (under 2 years of age) is not allocated any baggage allowance in addition to that allocated to the accompanying adult passenger."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具免費",
+   "text": "小型可摺疊輪椅、手杖與拐杖可免費運送，不計入行李額度，但須符合各機型的尺寸限制。",
+   "source": "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+   "quote": "In addition to the Standard Free Bag Allowance, the following will be transported at no charge as Additional Free Bag Allowance"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材以小型為限",
+   "text": "每人可用 1 件特殊物品代替 1 件託運行李，並照付該件行李費。高爾夫球袋三邊合計 158 公分內。雪具長度上限 70 吋（約 178 公分），Tecnam Traveller 為 42 吋（約 107 公分）。自行車、衝浪板、獨木舟等大型器材不收。",
+   "source": "https://www.capeair.com/flying_with_us/baggage.html",
+   "quote": "One special item will be accepted per customer in lieu of one checked bag."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "只要不超過飛機與貨艙的尺寸與重量限制，各種樂器都可運送，條件與費用和一般行李相同。",
+   "source": "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+   "quote": "Musical instruments are carried under the same terms and conditions (including fees, if any) as any other baggage."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池與行動電源",
+   "text": "備用鋰電池不得託運，也不得放進機邊交運的行李，須交給 Cape Air 人員放在客艙。每顆以 100 Wh 為限，超過 100 至 160 Wh 最多 2 顆。行動電源依備用鋰電池規則處理。智慧行李箱的電池須拆下，不能拆的不收。",
+   "source": "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+   "quote": "spare batteries are not permitted in any Checked or Gate-Checked baggage, or in any external baggage compartment of the aircraft."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美國軍人免一般行李費",
+   "text": "持軍人證或眷屬證的美國現役、後備、國民兵與退役軍人及眷屬，免付一般行李費，但尺寸、重量與其他限制照樣適用。",
+   "source": "https://www.capeair.com/flying_with_us/baggage.html",
+   "quote": "holding a Military or Dependent ID are exempt from standard baggage fees, but size/weight and all other limits apply."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "每個寵物籠收 49 美元，最多裝 2 隻同一家庭的小型寵物。每架飛機只接受一位旅客或一個家庭帶寵物。Britten-Norman Islander 機型不收寵物，紐約甘迺迪機場航線連籠以 20 磅（約 9 公斤）為限。",
+   "fee": "USD 49",
+   "source": "https://www.capeair.com/flying_with_us/traveling-with-pets.html",
+   "quote": "Pets are accepted for transport subject to a service charge of $49 for transportation of a pet carrier or kennel containing up to two small pets"
+  },
+  {
+   "category": "route",
+   "from": [
+    "BIL"
+   ],
+   "to": [
+    "GDV",
+    "GGW",
+    "HVR",
+    "SDY",
+    "OLF"
+   ],
+   "title": "比林斯航線可帶 3 小件",
+   "text": "比林斯往返格倫代夫、格拉斯哥、哈弗、西德尼、沃夫波因特，免費行李可選 1 件三邊合計 45 吋（約 115 公分）以內的行李，或最多 3 件小型行李、合計 50 磅（23 公斤）以內。轉接其他航空時只有 1 件。",
+   "source": "https://www.capeair.com/flying_with_us/baggage.html",
+   "quote": "Up to three bags of small size, such that the weight of all three bags together is not more than 50lbs - May be checked at the ticket counter"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "轉接其他航空的行李費",
+   "text": "同一張機票接續其他航空時，全程行李費依機票上第一段的銷售航空公司計算。第一段為 9K 班號時適用 Cape Air 收費。不論適用哪家收費，Cape Air 的件數、尺寸與重量限制都照樣適用。",
+   "source": "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+   "quote": "Regardless of which airline fees apply, Cape Air’s Allowance policies apply, and all bags must meet the size, number and weight restrictions"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "紙箱與大型容器",
+   "text": "裝個人物品的紙箱或大型容器算加購託運行李，須付費。每件以 50 磅（23 公斤）、三邊合計 42 吋（約 107 公分）為限，每人最多 2 件。",
+   "source": "https://www.capeair.com/flying_with_us/carriage_05.pdf",
+   "quote": "must not exceed 50 lbs. and 42 linear inches (length + width + height). Maximum 2 per Customer."
+  }
+ ],
+ "gaps": [
+  "加購費用表的適用日期寫法不一：表頭為 2026-08-12 起開票，舊費率一列卻寫 2026-08-04 以前開票",
+  "個人物品重量上限 20 磅只寫在運送契約，官網行李頁沒有寫",
+  "運送契約未直接提到行動電源一詞，行動電源依備用鋰電池規則處理",
+  "3 小件規則的航線清單兩處不一：運送契約含瑪莎葡萄園與諾伍德之間，行李頁沒有；行李頁含韋斯特切斯特與海恩尼斯之間、比林斯航線，契約沒有。兩邊都收錄",
+  "3 小件航線若接續其他航空，官網規定只剩 1 件 45 吋內行李，資料無法依是否轉機區分"
+ ]
+}

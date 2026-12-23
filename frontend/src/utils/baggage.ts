@@ -103,9 +103,9 @@ function ticketBaggage(ticket?: BookingTicket, candidate?: BaggageGuide) {
   return { checked, carry: carry === checked ? '' : carry, ...(guide && { guide }) };
 }
 
-// Compare like units only. A missing weight or a lower bound isn't a confirmed discrepancy.
+// Compare like units only. A missing weight or a range between fares isn't a confirmed discrepancy.
 export function allowanceDiffers(values: string[]) {
-  const known = values.filter((v) => !v.startsWith('至少'));
+  const known = values.filter((v) => !v.includes('–'));
   const counts = known.map((v) => v.match(/^(\d+) (?:件|×)/)?.[1]).filter(Boolean);
   const weights = known.filter((v) => v.includes('kg'));
   const perPiece = weights.filter((v) => v.includes('×'));

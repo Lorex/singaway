@@ -1,0 +1,523 @@
+{
+ "iata": "EU",
+ "name": "成都航空",
+ "nameEn": "Chengdu Airlines",
+ "country": "CN",
+ "website": "https://www.cdal.com.cn",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadCheckedBaggage",
+  "https://www.cdal.com.cn/webfile/images/xingli20261221.png",
+  "https://www.cdal.com.cn/stdair/airline/eu/images/wcm/xingli_20250928_2.png",
+  "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadNoCheckedBaggage",
+  "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadBaggageLimit",
+  "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=BaggagePurchaseInstructions",
+  "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadLithiumBattery",
+  "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadBaby",
+  "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadDisabledPassenger",
+  "https://www.cdal.com.cn/stdair/airline/eu/images/Rules_for_Jincheng_Economy_Class_and_Comfort_Economy_Class_products.pdf",
+  "https://www.cdal.com.cn/webfile/static_term/HeadHelpPassengesNoticeEU04.pdf",
+  "https://www.cdal.com.cn/webfile/pdf/HeadHelpPassengesNoticeEU09.pdf"
+ ],
+ "notes": "適用成都航空實際承運的航班，共享航班依實際承運方規定。國際及地區額度取自官網託運行李頁的圖表（圖檔名標示 2026-12-21），只列中國內地往返日本、韓國、香港、澳門、東南亞、中亞與俄羅斯亞洲部分。錦程（P 艙）與舒適（M 艙）經濟艙是經濟艙前排票種，產品規則載明只在部分國內航線販售，託運額度與一般經濟艙相同，手提多 1 件。國際聯程票的國內段適用國際額度。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadCheckedBaggage",
+   "quote": "持成人或儿童票的头等舱旅客为40公斤，公务舱旅客为30公斤，经济舱旅客为20公斤。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadCheckedBaggage",
+   "quote": "持成人或儿童票的头等舱旅客为40公斤，公务舱旅客为30公斤，经济舱旅客为20公斤。"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 40,
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadCheckedBaggage",
+   "quote": "持成人或儿童票的头等舱旅客为40公斤，公务舱旅客为30公斤，经济舱旅客为20公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.cdal.com.cn/webfile/images/xingli20261221.png",
+   "quote": "中国内地往返日本行程 经济舱 2件，23公斤/件，每件三边和≤158cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "KR",
+    "HK",
+    "MO",
+    "@CENTRAL_ASIA",
+    "@SOUTHEAST_ASIA",
+    "VVO",
+    "KHV",
+    "IKT",
+    "OVB",
+    "KJA",
+    "YKS",
+    "UUS",
+    "BQS",
+    "HTA",
+    "UUD",
+    "OMS",
+    "TOF"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.cdal.com.cn/webfile/images/xingli20261221.png",
+   "quote": "经济舱 1件，23公斤/件，每件三边和≤158cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "HK",
+    "MO",
+    "@CENTRAL_ASIA",
+    "@SOUTHEAST_ASIA",
+    "VVO",
+    "KHV",
+    "IKT",
+    "OVB",
+    "KJA",
+    "YKS",
+    "UUS",
+    "BQS",
+    "HTA",
+    "UUD",
+    "OMS",
+    "TOF"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.cdal.com.cn/webfile/images/xingli20261221.png",
+   "quote": "头等舱/公务舱 2件，32公斤/件，每件三边和≤158cm"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "HK",
+    "MO",
+    "@CENTRAL_ASIA",
+    "@SOUTHEAST_ASIA",
+    "VVO",
+    "KHV",
+    "IKT",
+    "OVB",
+    "KJA",
+    "YKS",
+    "UUS",
+    "BQS",
+    "HTA",
+    "UUD",
+    "OMS",
+    "TOF"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.cdal.com.cn/webfile/images/xingli20261221.png",
+   "quote": "头等舱/公务舱 2件，32公斤/件，每件三边和≤158cm"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "普通经济舱",
+    "普通經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadNoCheckedBaggage",
+   "quote": "普通经济舱的旅客仅限携带1件非托运行李。每件非托运行李的重量均不得超过5公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Jincheng Economy Class",
+    "Comfort Economy Class",
+    "锦程经济舱",
+    "舒适经济舱",
+    "錦程經濟艙",
+    "舒適經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadNoCheckedBaggage",
+   "quote": "头等舱、公务舱、锦程/舒适经济舱的旅客可携带2件非托运行李。每件非托运行李的重量均不得超过5公斤。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadNoCheckedBaggage",
+   "quote": "头等舱、公务舱、锦程/舒适经济舱的旅客可携带2件非托运行李。每件非托运行李的重量均不得超过5公斤。"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadNoCheckedBaggage",
+   "quote": "头等舱、公务舱、锦程/舒适经济舱的旅客可携带2件非托运行李。每件非托运行李的重量均不得超过5公斤。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線嬰兒",
+   "text": "國內線持嬰兒票的旅客沒有免費託運與手提額度，但可另外免費託運或攜帶 1 個搖籃或 1 輛折疊式嬰兒車。",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadCheckedBaggage",
+   "quote": "持婴儿票的旅客，无免费托运行李额，可额外免费托运或携带一件摇篮或一辆折叠式婴儿车"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線嬰兒",
+   "text": "按成人票價 10% 購票的嬰兒可免費託運 1 件 10 公斤行李，三邊合計不超過 115 公分，另可免費託運 1 輛折疊式嬰兒車或 1 個搖籃。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadCheckedBaggage",
+   "quote": "按适用成人票价10%购票的婴儿可免费托运1件行李，重量不超过10公斤（22磅），体积（三边之和）不超过115厘米"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運單件上限",
+   "text": "當地沒有明文規定時，單件託運行李最重 50 公斤、三邊合計最長 300 公分，超過須改走貨運。",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadCheckedBaggage",
+   "quote": "单件托运行李的三边之和不得超过300厘米（118 英寸），单件托运行李的最大重量不得超过50公斤（110磅）"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線逾重費",
+   "text": "國內線超過免費額度的部分按公斤計費，各艙等費率相同。",
+   "fee": "每公斤為當日單程直達成人經濟艙普通票價的 1.5%",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadCheckedBaggage",
+   "quote": "每公斤按逾重行李票填开当日所适用的单程直达航班成人经济舱普通票价的1.5％计算"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線超件費",
+   "text": "國際及地區航線超出件數時按件收費，每件以 23 公斤、158 公分為限；同時超重或超尺寸時費用疊加。",
+   "fee": "第 1 件 CNY 1,000；第 2 件起每件 CNY 2,000",
+   "source": "https://www.cdal.com.cn/stdair/airline/eu/images/wcm/xingli_20250928_2.png",
+   "quote": "超件 第1件 ≤23kg ≤158cm 1000/件；超件 第2件及更多 2000/件"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線超重與超尺寸費",
+   "text": "國際及地區航線單件超過 23 公斤或三邊合計超過 158 公分時分別收費，兩項都超過會疊加。",
+   "fee": "超過 23 至 32 公斤 CNY 1,000；超過 32 至 45 公斤 CNY 2,000；159 至 300 公分 CNY 1,000",
+   "source": "https://www.cdal.com.cn/stdair/airline/eu/images/wcm/xingli_20250928_2.png",
+   "quote": "超尺寸 159cm-300cm(含) 1000；超重 23-32kg（含）1000；32(不含)-45kg(含) 2000"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "線上加購行李",
+   "text": "可在起飛至少 90 分鐘前且報到前線上加購託運額度，每 2 公斤一級，最高 20 公斤。部分航線不適用，價格以官網顯示為準。",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=BaggagePurchaseInstructions",
+   "quote": "产品行李额以2公斤为一个梯度，最高额度为20公斤"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與自行車",
+   "text": "高爾夫球具、滑雪用具與 1 輛無動力自行車可計入免費託運額，超出部分按逾重費計算，每人限同類 1 套。自行車須妥善包裝；衝浪板含包裝長度不得超過 107 公分，釣竿套管不得超過 158 公分。",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadBaggageLimit",
+   "quote": "大型体育器材（如高尔夫球袋、滑雪板等）须办理托运，可计入旅客免费行李额"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器託運不計入免費行李額，按逾重行李收費，並須使用專用硬殼箱且簽署免責。尺寸在 20×40×55 公分、5 公斤以內者可手提上機。",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadBaggageLimit",
+   "quote": "乐器作为托运行李时不计入旅客行李额，成都航空按照逾重行李费相关规定收取费用"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "只能隨身攜帶，不得託運，也不可放進行李架。行動電源每人最多 2 個，100Wh 以下免申請，超過 100Wh 至 160Wh 須經同意，超過 160Wh 禁止。境內航班禁止攜帶無 3C 標識、標識不清或已召回的行動電源，機上不得使用或充電。",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadLithiumBattery",
+   "quote": "额定能量不超过100Wh，无需批准；额定能量超过100Wh但不超过160Wh，必须经过成都航空批准后方可携带。每人最多可携带2个充电宝"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "助行輔具",
+   "text": "本人使用的折疊輪椅、電動輪椅等輔具可免費託運，不計入行李額，須在航班截止報到前 2 小時交運。",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadDisabledPassenger",
+   "quote": "折叠轮椅、电动轮椅等客舱无法存放的助残设备，予以免费托运，不计入旅客免费行李额"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線寵物託運",
+   "text": "寵物須在離站 24 小時前申請並託運，每人最多 2 隻，不計入免費額度。國內線連同籠子與飼料合併計重，按逾重費率收費，含籠不得超過 32 公斤。國內線與國際線都只收家庭飼養的狗、貓、鳥等。",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadBaggageLimit",
+   "quote": "活体动物（含包装、食物、水等）合并计重，按对应航段逾重行李费率收费，不计入免费行李额"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線寵物託運",
+   "text": "國際線寵物按普通超件行李費的 2 倍計費，不計入免費額度，須事先申請。",
+   "fee": "普通超件行李費的 2 倍",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadBaggageLimit",
+   "quote": "国际航班：按普通超件行李费的2倍收取"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "生鮮易腐物品",
+   "text": "海鮮、肉類、蔬果等生鮮託運時須包裝完好、不滲漏且無明顯異味，單件不得超過 20 公斤；當地機場規定較嚴時從其規定。",
+   "source": "https://www.cdal.com.cn/stdair/tcms?directoryName=head&fileName=HeadBaggageLimit",
+   "quote": "作为托运行李运输时，须包装完好，确保无渗漏、无明显异味，单件重量不超过20公斤"
+  }
+ ],
+ "gaps": [
+  "託運單件尺寸說法不一：託運行李頁寫三邊合計 300 公分，行李易購與特殊行李頁寫 40×60×100 公分。本資料採託運行李頁與運輸總條件的版本。",
+  "國際圖表未列台灣、蒙古、南亞、中東等航線，未寫入額度。",
+  "國際額度圖表為圖片，經目視判讀。",
+  "線上加購行李的價格需進入購買流程才看得到。",
+  "會員加額未在已查閱的官網頁面找到。",
+  "官網只寫俄羅斯「亞洲部分」，未列城市；資料以海參崴、伯力、伊爾庫次克等俄羅斯亞洲主要機場代碼表示，未列到的機場查不到額度。",
+  "備用鋰電池頁面寫不超過 100Wh 者每人最多 20 塊（含行動電源），行動電源另限 2 個。",
+  "嬰兒頁寫嬰兒沒有免費行李額，未區分航線；國際線 10 公斤額度依託運行李頁。"
+ ]
+}

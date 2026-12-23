@@ -1,0 +1,556 @@
+{
+  "iata": "QL",
+  "name": "LASER 航空",
+  "nameEn": "LASER Airlines",
+  "country": "VE",
+  "website": "https://laserairlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://laserairlines.com/equipaje-de-mano",
+    "https://laserairlines.com/equipaje-facturado",
+    "https://laserairlines.com/exceso-de-equipaje",
+    "https://laserairlines.com/equipaje-especial",
+    "https://laserairlines.com/noticias/laser-airlines-retoma-su-vuelo-directo-caracas-madrid-caracas",
+    "https://laserairlines.com/noticias/laser-airlines-reactiva-vuelos-directos-entre-caracas-y-santo-domingo",
+    "https://laserairlines.com/mascotas",
+    "https://laserairlines.com/mercancias-peligrosas",
+    "https://laserairlines.com/silla-de-ruedas",
+    "https://laserairlines.com/menores-acompanados",
+    "https://laserairlines.com/itinerarios"
+  ],
+  "notes": "官網依航線與艙等訂額度，同艙不分票種。國際線只列波哥大、馬德里、聖多明哥、邁阿密、阿魯巴；現行班表的國際線也只有這五地。邁阿密由 Global X 執飛，馬德里由 HiFly 執飛。官網商務艙稱 Ejecutiva 或 Business，經濟艙稱 Turista。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 30,
+      "source": "https://laserairlines.com/equipaje-facturado",
+      "quote": "Destinos Nacionales Turista｜Pieza de Equipaje: 1 Pieza｜Peso Permitido: 30 kg / 66 lbs"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 30,
+      "source": "https://laserairlines.com/equipaje-facturado",
+      "quote": "Destinos Nacionales Ejecutiva｜Pieza de Equipaje: 2 Piezas｜Peso Permitido: 30 kg / 66 lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "LFR"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "source": "https://laserairlines.com/equipaje-facturado",
+      "quote": "La Fría Turista｜Pieza de Equipaje: 1 Pieza｜Peso Permitido: 15 kg / 33 lbs"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "LFR"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://laserairlines.com/equipaje-facturado",
+      "quote": "La Fría Ejecutiva｜Pieza de Equipaje: 1 Pieza｜Peso Permitido: 23 kg / 50.7 lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "BOG"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://laserairlines.com/equipaje-facturado",
+      "quote": "BOG Turista｜Pieza de Equipaje: 1 Pieza｜Peso Permitido: 23 kg / 50.7 lbs"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "BOG"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://laserairlines.com/equipaje-facturado",
+      "quote": "Bog Ejecutiva｜Pieza de Equipaje: 2 Piezas｜Peso Permitido: 23 kg / 50.7 lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "MAD"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://laserairlines.com/equipaje-facturado",
+      "quote": "MAD Turista｜Pieza de Equipaje: 2 Piezas｜Peso Permitido: 23 kg / 50.7 lbs"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "MAD"
+      ],
+      "scope": "international",
+      "pieces": 3,
+      "kgEach": 23,
+      "source": "https://laserairlines.com/equipaje-facturado",
+      "quote": "MAD Business｜Pieza de Equipaje: 3 Piezas｜Peso Permitido: 23 kg / 50.7 lbs"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "SDQ",
+        "MIA",
+        "AUA"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "source": "https://laserairlines.com/equipaje-facturado",
+      "quote": "SDQ / MIA / ARUBA TURISTA｜Pieza de Equipaje: 1 Pieza｜Peso Permitido: 32 kg / 70.5 lbs"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "SDQ",
+        "MIA",
+        "AUA"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://laserairlines.com/equipaje-facturado",
+      "quote": "SDQ / MIA / ARUBA EJECUTIVA｜Pieza de Equipaje: 2 Piezas｜Peso Permitido: 23 kg / 50.7 lbs"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "notes": "個人物品須放在前方座位底下。",
+      "source": "https://laserairlines.com/equipaje-de-mano",
+      "quote": "Económica o ejecutiva｜8 KG. / 17.7 LBS｜55 CM ALTO - 40 CM ANCHO - 20 CM PROFUNDIDAD"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "MAD"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://laserairlines.com/equipaje-de-mano",
+      "quote": "Para la ruta de Madrid los pasajeros de las 2 categorías pueden viajar con 1 equipaje mano de 10 kg. + 1 bolso de artículos personales que quepa debajo del asiento."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "notes": "個人物品須放在前方座位底下。",
+      "source": "https://laserairlines.com/equipaje-de-mano",
+      "quote": "Económica o ejecutiva｜8 KG. / 17.7 LBS｜55 CM ALTO - 40 CM ANCHO - 20 CM PROFUNDIDAD"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "MAD"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "source": "https://laserairlines.com/equipaje-de-mano",
+      "quote": "Para la ruta de Madrid los pasajeros de las 2 categorías pueden viajar con 1 equipaje mano de 10 kg. + 1 bolso de artículos personales que quepa debajo del asiento."
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "title": "國內線超重費",
+      "text": "國內線行李超出免費額度，超重費按單程票價的 1% 計算，單件最重 32 公斤。",
+      "scope": "domestic",
+      "kg": 32,
+      "fee": "單程票價 1%",
+      "source": "https://laserairlines.com/exceso-de-equipaje",
+      "quote": "1% DE LA TARIFA ONE WAY HASTA 32 KG"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "BOG",
+        "AUA",
+        "MIA",
+        "SDQ",
+        "MAD"
+      ],
+      "title": "國際線超重費",
+      "text": "波哥大、阿魯巴、邁阿密、聖多明哥航線與卡拉卡斯出發往馬德里，超重每公斤 10 美元，單件最重 32 公斤，視艙位與載重而定。",
+      "scope": "international",
+      "kg": 32,
+      "fee": "每公斤 10 USD（馬德里出發另計）",
+      "source": "https://laserairlines.com/exceso-de-equipaje",
+      "quote": "BOGOTÁ｜hasta 32 Kg.｜$ 10；MADRID (Saliendo desde Caracas)｜hasta 32 Kg.｜$ 10"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "MAD"
+      ],
+      "to": [
+        "VE"
+      ],
+      "title": "馬德里出發超重費",
+      "text": "由馬德里出發往卡拉卡斯，超重每公斤 16 歐元，單件最重 32 公斤。",
+      "scope": "international",
+      "oneWay": true,
+      "kg": 32,
+      "fee": "每公斤 16 EUR",
+      "source": "https://laserairlines.com/exceso-de-equipaje",
+      "quote": "MADRID (Saliendo desde Madrid)｜hasta 32 Kg.｜$ 16｜€ 16"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "BOG",
+        "SDQ",
+        "AUA"
+      ],
+      "title": "託運紙箱：波哥大、聖多明哥、阿魯巴",
+      "text": "紙箱 23 公斤以內且不超過 55×35×40 公分收 42 美元；較大或 32 公斤以內收 100 美元。",
+      "scope": "international",
+      "kg": 32,
+      "fee": "42 或 100 USD",
+      "source": "https://laserairlines.com/equipaje-especial",
+      "quote": "Caja hasta 23kg-Dimensión hasta 55x35x40 (Bogotá, Santo Domingo RD y Aruba) $ 42"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "MIA"
+      ],
+      "title": "託運紙箱：邁阿密",
+      "text": "紙箱 23 公斤以內且不超過 55×35×40 公分收 60 美元；較大或 32 公斤以內收 140 美元。",
+      "scope": "international",
+      "kg": 32,
+      "fee": "60 或 140 USD",
+      "source": "https://laserairlines.com/equipaje-especial",
+      "quote": "Caja hasta 23kg-Dimensión hasta 55x35x40 MIAMI (Operado por Global X) $ 60"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "MAD"
+      ],
+      "title": "託運紙箱：馬德里",
+      "text": "23 公斤以內且不超過 55×35×40 公分的紙箱，兩方向均收 160 美元或歐元；較大或 32 公斤以內，卡拉卡斯出發 120 美元、馬德里出發 100 歐元。官網的小箱收費高於大箱，請先確認。",
+      "scope": "international",
+      "kg": 32,
+      "fee": "100–160 EUR 或 USD",
+      "source": "https://laserairlines.com/equipaje-especial",
+      "quote": "Caja hasta 23kg-Dimensión hasta 55x35x40 para la ruta Caracas - Madrid € 160 $ 160；Caja hasta 32kg-Dimensión mayor a 55x35x40 para la ruta Caracas- Madrid $ 120"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線預付行李",
+      "text": "國際線可在起飛前先付費加購行李，透過營業處、客服電話或 WhatsApp 辦理。加件能否同機運送，視艙位與載重而定。",
+      "scope": "international",
+      "source": "https://laserairlines.com/noticias/anuncio-de-nuevos-servicios-prepagados",
+      "quote": "podrás pagar por adelantado el equipaje adicional, previo a tu vuelo en nuestras rutas internacionales operativas"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "BOG",
+        "SDQ",
+        "AUA",
+        "MIA"
+      ],
+      "title": "運動器材與自行車",
+      "text": "運動器材、高爾夫、自行車、風帆與風箏衝浪裝備另外收費：波哥大、聖多明哥、阿魯巴 75 美元；邁阿密 100 美元。",
+      "scope": "international",
+      "fee": "75 USD；邁阿密 100 USD",
+      "source": "https://laserairlines.com/equipaje-especial",
+      "quote": "Equipos deportivos (Bogotá, Santo Domingo RD y Aruba) $ 75；Equipos deportivos MIAMI (Operado por Global X) $ 100"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "MAD"
+      ],
+      "title": "馬德里航線運動器材",
+      "text": "卡拉卡斯出發：一般運動器材 120 美元、高爾夫或登山滑雪釣具 100 美元、衝浪板類 150 美元。馬德里出發依序為 110、90、140 歐元。自行車兩方向均為 160 歐元或美元。",
+      "scope": "international",
+      "fee": "90–160 EUR 或 USD",
+      "source": "https://laserairlines.com/equipaje-especial",
+      "quote": "Equipos deportivos para la ruta Caracas - Madrid $ 120；Bicicletas para la ruta Caracas - Madrid € 160 $ 160"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器託運：波哥大、邁阿密、聖多明哥 100 美元，阿魯巴 75 美元。馬德里航線帶進客艙 50 美元或歐元；託運由卡拉卡斯出發 150 美元，馬德里出發 50 歐元。",
+      "scope": "international",
+      "fee": "50–150 USD 或 EUR",
+      "source": "https://laserairlines.com/equipaje-especial",
+      "quote": "Instrumentos musicales en bodega (Bogotá, Curaçao, MIAMI (Operado por Global X) y Santo Domingo RD) $ 100"
+    },
+    {
+      "category": "other",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "BOG",
+        "SDQ",
+        "AUA",
+        "MIA"
+      ],
+      "title": "電視機",
+      "text": "29 吋以內：波哥大、聖多明哥、阿魯巴 85 美元，邁阿密 120 美元。超過 29 吋至 52 吋：分別為 127 與 180 美元。",
+      "scope": "international",
+      "fee": "85–180 USD",
+      "source": "https://laserairlines.com/equipaje-especial",
+      "quote": "Televisor de hasta 29 pulgadas (Bogotá, Santo Domingo RD y Aruba) $ 85"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒推車與安全座椅",
+      "text": "嬰兒安全座椅與推車不算手提行李，也不算個人物品。",
+      "source": "https://laserairlines.com/equipaje-de-mano",
+      "quote": "Asientos de seguridad de bebés, coches, dispositivos médicos o de ayuda para movilizar no cuentan como artículo personal o de pieza de equipaje de mano."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅",
+      "text": "旅客自用的輪椅免費運送。多帶的第二張，國內線按貨運、國際線按特殊行李收費。",
+      "source": "https://laserairlines.com/silla-de-ruedas",
+      "quote": "Están exentas de pago las sillas de ruedas personales de los pasajeros."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池與電子菸",
+      "text": "鋰電池與電子菸列為託運行李禁運品，不得放入託運行李。",
+      "source": "https://laserairlines.com/mercancias-peligrosas",
+      "quote": "EQUIPAJE FACTURADO … Bateria de litium … Cigarrillo Electrónico"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "導盲犬與情緒支持動物",
+      "text": "只收導盲犬與情緒支持犬貓，不收一般寵物，也不收貨艙動物。情緒支持動物連同軟籠最重 8 公斤。國內線 20 美元，國際線 100 美元，馬德里出發 90 歐元；導盲犬免費。",
+      "kg": 8,
+      "fee": "國內 20 USD；國際 100 USD；馬德里出發 90 EUR",
+      "source": "https://laserairlines.com/mascotas",
+      "quote": "Se aceptarán pasajeros con mascotas de apoyo emocional en cabina con un peso máximo de 8 kg. incluyendo el kennel blando"
+    }
+  ],
+  "gaps": [
+    "官網未公布託運行李的尺寸上限。",
+    "國內線商務艙寫 2 件、30 公斤，依同頁其他航線的寫法解讀為每件 30 公斤，官網未明說是每件或合計。",
+    "庫拉索出現在樂器收費表，但託運額度頁與現行班表都沒有該航線。",
+    "官網查不到嬰兒託運額度與行動電源容量限制；鋰電池只列在託運禁運品圖示。",
+    "國內線超重費只寫單程票價 1%，未明說是否按每公斤計。",
+    "馬德里航線紙箱收費：官網小箱（23 公斤）160 高於大箱（32 公斤）100–120，疑似兩列對調，照原表收錄。"
+  ]
+}

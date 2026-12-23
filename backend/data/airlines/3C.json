@@ -1,0 +1,323 @@
+{
+  "iata": "3C",
+  "name": "查塔姆航空",
+  "nameEn": "Air Chathams",
+  "country": "NZ",
+  "website": "https://www.airchathams.co.nz",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airchathams.co.nz/book-and-manage/baggage",
+    "https://www.airchathams.co.nz/air-chathams-terms-and-conditions",
+    "https://www.airchathams.co.nz/book-and-manage/faqs",
+    "https://www.airchathams.co.nz/air-new-zealand-and-air-chathams-interline",
+    "https://www.airchathams.co.nz/pets-animals",
+    "https://www.airchathams.co.nz/where-we-fly",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=3C",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=CV"
+  ],
+  "notes": "IATA 官網登記的代碼是 3C；常見的 CV 屬於盧森堡貨運航空 Cargolux，因此以 3C 建檔。定期航點都在紐西蘭境內（奧克蘭、瓦卡塔尼、旺加努伊、威靈頓、基督城、查塔姆群島），全機經濟艙，採計件制。皮特島是視需求飛行的包機，另有專屬條款，不適用本檔的免費額度。由紐西蘭航空開票的聯程，行李額度依各段票種。費用為紐幣。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Thrifty",
+        "Saver",
+        "Full Economy"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "scope": "domestic",
+      "families": [
+        "Thrifty",
+        "Thrifty Fare"
+      ],
+      "pieces": 0,
+      "source": "https://www.airchathams.co.nz/air-chathams-terms-and-conditions",
+      "quote": "Passengers traveling on a Thrifty Fare have zero (0) 23kg pieces of checked baggage included in their ticket."
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "scope": "domestic",
+      "families": [
+        "Saver",
+        "Saver Fare"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airchathams.co.nz/air-chathams-terms-and-conditions",
+      "quote": "Passengers traveling on a Saver Fare are entitled to one (1) 23kg piece of checked baggage included in their ticket."
+    },
+    {
+      "cabin": "economy",
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "scope": "domestic",
+      "families": [
+        "Full Economy",
+        "Full Economy Fare"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airchathams.co.nz/air-chathams-terms-and-conditions",
+      "quote": "Passengers traveling on a Full Economy Fare are entitled to two (2) 23kg pieces of checked baggage included in their ticket."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "scope": "domestic",
+      "families": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 7,
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "notes": "個人物品限小皮包或手提包。客艙空間不足時，部分手提行李會改放貨艙，下機時在機邊取回。",
+      "source": "https://www.airchathams.co.nz/air-chathams-terms-and-conditions",
+      "quote": "one item of carry-on baggage that must weigh less than 7 kilograms and have a maximum total linear dimension (length + width + height) of 115cm. Passengers may additionally carry a small purse or handbag."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "AKL",
+        "WHK",
+        "WAG",
+        "WLG",
+        "CHC"
+      ],
+      "to": [
+        "AKL",
+        "WHK",
+        "WAG",
+        "WLG",
+        "CHC"
+      ],
+      "title": "本島航線加購行李",
+      "text": "紐西蘭本島航線每加 1 件 23 公斤以內的託運行李，線上預購 35 紐幣，機場櫃檯 55 紐幣。是否能同班運送視酬載而定。",
+      "fee": "線上 NZD 35、機場 NZD 55／件",
+      "source": "https://www.airchathams.co.nz/book-and-manage/baggage",
+      "quote": "For mainland New Zealand flights, each additional piece of luggage up to 23 kilograms will incur a charge of $35 if pre-booked online and $55 if added at the airport check-in."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "CHT"
+      ],
+      "to": [
+        "AKL",
+        "WHK",
+        "WAG",
+        "WLG",
+        "CHC"
+      ],
+      "title": "查塔姆群島航線加購行李",
+      "text": "往返查塔姆群島每加 1 件 23 公斤以內的託運行李，線上預購 70 紐幣，機場櫃檯 90 紐幣。是否能同班運送視酬載而定。",
+      "fee": "線上 NZD 70、機場 NZD 90／件",
+      "source": "https://www.airchathams.co.nz/book-and-manage/baggage",
+      "quote": "For Chatham Island flights, each additional piece of luggage up to 23 kilograms will incur a charge of $70 if pre-booked online and $90 if added at the airport check-in."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "託運行李超過 23 公斤的部分每公斤收 3.50 紐幣，單件最重 32 公斤，超過須事先取得書面同意。",
+      "kg": 32,
+      "fee": "NZD 3.50／公斤",
+      "source": "https://www.airchathams.co.nz/book-and-manage/baggage",
+      "quote": "Additional weight will incur a standard excess weight charge of $3.50 per kilogram up to a maximum of 32 kilograms for one piece of luggage."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李處理費",
+      "text": "長寬高合計超過 158 公分即為大型行李，每件收 50 紐幣處理費。若屬額外件數，還要另付加購行李費；空間不足時改由下一班運送。",
+      "maxLinearCm": 158,
+      "fee": "NZD 50／件",
+      "source": "https://www.airchathams.co.nz/book-and-manage/faqs",
+      "quote": "For all Air Chathams flights across our network, a handling fee of $50 per item is applicable for bulky or oversized items."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球具、衝浪板與自行車",
+      "text": "高爾夫球袋、衝浪板、釣竿與自行車等視為大型行李，每件收 50 紐幣處理費，可使用票價內含的託運件數，超過 23 公斤的部分每公斤加收 3.50 紐幣。",
+      "fee": "NZD 50／件",
+      "source": "https://www.airchathams.co.nz/book-and-manage/baggage",
+      "quote": "Air Chathams charge extra for bulky or oversized items such as golf bags, surfboards, fishing rods, firearms, instruments and bicycles."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "託運的大型樂器比照大型行李，每件收 50 紐幣處理費，並計入託運件數。",
+      "fee": "NZD 50／件",
+      "source": "https://www.airchathams.co.nz/book-and-manage/baggage",
+      "quote": "Air Chathams charge extra for bulky or oversized items such as golf bags, surfboards, fishing rods, firearms, instruments and bicycles."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒加額與嬰幼兒用品",
+      "text": "帶 7 天至未滿 24 個月嬰兒的旅客可多帶 5 公斤行李。嬰兒與兒童另可免費託運 2 件用品，例如嬰兒車、汽車座椅、增高墊或攜帶式嬰兒床，視機上空間而定。",
+      "kg": 5,
+      "source": "https://www.airchathams.co.nz/air-chathams-terms-and-conditions",
+      "quote": "infants and children will be permitted to check-in two additional items free-of-charge, where such items are a bassinet, portable cot, car seat, booster seat, stroller, pram, pushchair"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與行動輔具",
+      "text": "旅客自用的輪椅、柺杖或助行器免費載運，不計入行李件數。有行動輔助需求者須事先與航空公司聯絡安排。",
+      "source": "https://www.airchathams.co.nz/air-chathams-terms-and-conditions",
+      "quote": "wheelchairs, crutches, or walking frames will be carried at no additional charge and do not count toward the piece count."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能隨身，不可託運。行動電源每人最多 2 個，須放在前方座位下、椅背袋或身上，不可放頭頂置物櫃。滑行與起降時不可用來充電，全程也不可為行動電源充電。",
+      "source": "https://www.airchathams.co.nz/air-chathams-terms-and-conditions",
+      "quote": "Unless otherwise permitted, no more than two power banks per passenger may be carried."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池代步工具與電子菸",
+      "text": "平衡車、電動獨輪車等鋰電池小型代步工具一律不載運，託運、隨身與貨運都不行。電子菸只能隨身攜帶，不可託運，機上禁止使用。",
+      "source": "https://www.airchathams.co.nz/air-chathams-terms-and-conditions",
+      "quote": "Small transport vehicles powered by Lithium batteries (e.g., Hover boards, Air wheel, Solo wheel, Mini-Segway, or balance wheel"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "槍枝須退彈、拆除槍機並放入上鎖硬盒託運，報到時主動申報並出示有效執照正本。彈藥須分開包裝，含容器不得超過 5 公斤。",
+      "source": "https://www.airchathams.co.nz/book-and-manage/faqs",
+      "quote": "A current Firearms license must be presented at check-in. Copies are not acceptable."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "隨旅客託運的寵物",
+      "text": "寵物計入託運行李件數，另依寵物加籠重量收處理費。官網寵物寄送頁的費率為 23 公斤以內 100 紐幣，超過 23 至 32 公斤 150 紐幣；隨旅客同行須先電話預約並確認費用。運輸籠限可上鎖的硬質塑膠籠，不收木籠與軟籠。",
+      "fee": "NZD 100 或 150／籠",
+      "source": "https://www.airchathams.co.nz/pets-animals",
+      "quote": "$100 per crate (including animal) weighing up to 23 kg. $150 per crate (including animal) weighing over 23 kg and up to 32 kg."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "與紐西蘭航空聯程",
+      "text": "透過紐西蘭航空網站或 App 訂的聯程票，託運行李可直掛到最終目的地，額度依所訂票種而定。兩家分開訂票時，須在中轉站領行李重新報到。僅適用紐西蘭國內線。",
+      "source": "https://www.airchathams.co.nz/air-new-zealand-and-air-chathams-interline",
+      "quote": "If your Air Chathams and Air New Zealand flights are booked separately, you will need to collect your baggage at the intermediate point"
+    },
+    {
+      "category": "route",
+      "from": [
+        "CHT"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "皮特島包機的行李",
+      "text": "查塔姆島與皮特島之間是視需求飛行的小型包機，不是定期航班，訂位時須申報每位旅客的行李重量。行李不能從其他航班直掛，須在查塔姆島領出後重新報到。",
+      "source": "https://www.airchathams.co.nz/air-chathams-terms-and-conditions",
+      "quote": "There is no through booking of baggage from other Air Chathams flights."
+    }
+  ],
+  "gaps": [
+    "行李頁嬰兒段落寫全航線加購都是 35／55 紐幣，但同頁加購段落與 FAQ 寫查塔姆群島航線為 70／90 紐幣，本檔採後者。",
+    "條款另有 Multi-Pass 預購票與不定期特價票（Special Fares），官網未寫明各自的行李額度。",
+    "寵物處理費金額列在貨運寄送頁；條款只說隨旅客託運的寵物也依重量收處理費，實際金額以電話確認為準。",
+    "官網部分頁面仍提到卡皮蒂海岸與諾福克島，但現行航點與時刻表選單已無這兩站，本檔未收國際線規則。",
+    "行李頁的禁止託運清單列有鋰電池及內含鋰電池的設備，條款只明文禁止託運備用電池、行動電源與電子菸；裝在設備內的鋰電池能否託運，官網說法不一致。",
+    "條款未寫明行動電源的瓦時上限，只要求符合適用法規。"
+  ]
+}

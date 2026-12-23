@@ -1,0 +1,229 @@
+{
+ "iata": "F2",
+ "name": "Safarilink",
+ "nameEn": "Safarilink Aviation",
+ "country": "KE",
+ "website": "https://www.flysafarilink.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flysafarilink.com/travel-information/baggageallowance",
+  "https://www.flysafarilink.com/travel-information/terms",
+  "https://www.flysafarilink.com/travel-information/faqs",
+  "https://www.flysafarilink.com/travel-information/prohibited-items"
+ ],
+ "notes": "以奈洛比威爾遜機場為基地，飛航野生動物保護區簡易跑道與海岸航線，單一經濟艙。託運與手提合併計重：一般航線合計 15 公斤，尚西巴、基蘇木、迪亞尼、拉穆、馬林迪、恩德培與蒙巴薩航線合計 20 公斤，手提沒有另外的額度。須使用軟質行李袋。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "scope": "all",
+   "maxCm": [
+    60,
+    45,
+    30
+   ],
+   "source": "https://www.flysafarilink.com/travel-information/baggageallowance",
+   "quote": "STRICTLY limited to 15 kgs per person, except for Zanzibar, Kisumu, Diani, Lamu, Malindi, Entebbe and Mombasa which is 20Kgs, inclusive of hand baggage and in soft bags",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 15,
+   "notes": "15 公斤已包含手提行李，須用軟質行李袋。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "scope": "all",
+   "maxCm": [
+    60,
+    45,
+    30
+   ],
+   "source": "https://www.flysafarilink.com/travel-information/baggageallowance",
+   "quote": "STRICTLY limited to 15 kgs per person, except for Zanzibar, Kisumu, Diani, Lamu, Malindi, Entebbe and Mombasa which is 20Kgs, inclusive of hand baggage and in soft bags",
+   "from": [
+    "ZNZ",
+    "KIS",
+    "UKA",
+    "LAU",
+    "MYD",
+    "EBB",
+    "MBA"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 20,
+   "notes": "20 公斤已包含手提行李，須用軟質行李袋。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "maxCm": [
+    60,
+    45,
+    30
+   ],
+   "notes": "手提與託運合併計重，沒有獨立額度。尺寸為所有行李的共同上限，官網未另訂手提尺寸。",
+   "source": "https://www.flysafarilink.com/travel-information/terms",
+   "quote": "The total baggage allowance for each passenger ..., inclusive of hand baggage and cameras, is 15kgs ... All baggage dimensions should be within the following specifications 60 x 45 x 30cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "須使用軟質行李袋",
+   "text": "多數航班使用貨艙小且形狀不規則的飛機，行李須裝在軟質袋內。大型硬殼行李箱不易裝載，極端情況下可能改由下一班有空位的航班運送。",
+   "source": "https://www.flysafarilink.com/travel-information/baggageallowance",
+   "quote": "Most of our flights are operated by aircraft whose luggage compartments have limited volume and are of an irregular shape"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "事先加購超額行李",
+   "text": "可在起飛 48 小時前加購超額行李：10 公斤以內 50 美元、11 至 20 公斤 80 美元、21 至 30 公斤 145 美元。須視機上空間而定。",
+   "fee": "USD 50／80／145（10／20／30 公斤）",
+   "source": "https://www.flysafarilink.com/travel-information/baggageallowance",
+   "quote": "Alternatively, excess baggage can be bought up to 48 hours in advance of a flight for bundles of 10 kgs, 20 kgs or 30 kgs"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "報到時的超重費",
+   "text": "超重 2 公斤以內，報到人員通常可酌情通融。報到時加購 10 公斤以內 50 美元、11 至 20 公斤 100 美元、21 至 30 公斤 165 美元，是否載運由機長依載重與空間決定。",
+   "fee": "USD 50／100／165（10／20／30 公斤）",
+   "source": "https://www.flysafarilink.com/travel-information/baggageallowance",
+   "quote": "In most circumstances, our Check-in staff will use their discretion and allow a leeway of up to 2 kgs"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購貨運座位",
+   "text": "行李明顯超量時，可用成人票價加購一個貨運座位，確保多載 75 公斤。只適用保護區與國際航線，其他航線不提供，並須經 Safarilink 營運部門同意。",
+   "kg": 75,
+   "source": "https://www.flysafarilink.com/travel-information/terms",
+   "quote": "it is recommended that they book a 'freight' seat at an adult rate (applicable on Y class fares), which permits confirmed carriage of an extra 75kgs"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "所有行李的尺寸須在 60×45×30 公分以內。",
+   "source": "https://www.flysafarilink.com/travel-information/terms",
+   "quote": "All baggage dimensions should be within the following specifications 60 x 45 x 30cm"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒沒有行李額度",
+   "text": "不占位的嬰兒沒有行李額度。官網未說明嬰兒車如何處理，請先向航空公司確認。",
+   "source": "https://www.flysafarilink.com/travel-information/baggageallowance",
+   "quote": "Infants not paying for a seat, are not entitled to baggage allowance"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "大型運動器材",
+   "text": "衝浪板、自行車、高爾夫球袋等大型器材須事先申請，只在部分由 Dash 8 飛航的航線個案受理。每件每航段 20 美元，不計入行李額度。",
+   "fee": "每件每航段 USD 20",
+   "source": "https://www.flysafarilink.com/travel-information/terms",
+   "quote": "ALL such sports equipment will be charged at usd $ 20 per piece per sector, regardless of passenger's baggage weight"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "保護區航線與 Cessna Caravan 航班不載運寵物。Dash 8 航班可載運，須裝在航空核可的籠內、不超過 20 公斤並放貨艙，每籠每航段 40 美元。",
+   "fee": "每籠每航段 USD 40",
+   "source": "https://www.flysafarilink.com/travel-information/terms",
+   "quote": "Carriage of pets is permitted on services operated by Dash 8 aircraft, subject to the animal being placed in an airline approved container, not exceeding 20 kgs in weight"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "免費寄放多餘行李",
+   "text": "威爾遜機場辦公室提供免費的行李寄放，可在報到櫃檯洽詢，適合先把用不到的行李留在奈洛比。",
+   "source": "https://www.flysafarilink.com/travel-information/baggageallowance",
+   "quote": "there is a complimentary secure store at our Wilson Airport Office"
+  }
+ ],
+ "gaps": [
+  "超額費率表標示為 2023/2024 年度，但仍是官網現行頁面；常見問題頁另寫每公斤 400 肯亞先令或 4 美元",
+  "費率表標示國內每公斤 3.5 美元、國際每公斤 10 美元，僅列於無人隨行行李欄下，適用範圍不明，未收錄",
+  "禁止攜帶物品頁只有圖片，查不到行動電源的文字規定",
+  "查不到樂器與輔具規定"
+ ]
+}

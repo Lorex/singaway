@@ -1,0 +1,123 @@
+{
+ "iata": "F4",
+ "name": "Air Flamenco",
+ "nameEn": "Air Flamenco",
+ "country": "PR",
+ "website": "https://flyairflamenco.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.alternativeairlines.com/air-flamenco",
+  "https://en.wikipedia.org/wiki/Air_Flamenco",
+  "https://en.wikipedia.org/wiki/Benjam%C3%ADn_Rivera_Noriega_Airport"
+ ],
+ "notes": "行李規則全部是第三方資料（訂票平台 Alternative Airlines），頁面沒有標示更新日期。官網 flyairflamenco.com 需通過機器人驗證，未能核對。30 磅是託運與手提合計，換算約 14 公斤，不可把兩項相加。代碼與營運狀態依維基百科，航線以波多黎各本島、庫萊布拉與別克斯為主，只有經濟艙。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 14,
+   "pieces": 1,
+   "maxCm": [
+    56,
+    38,
+    23
+   ],
+   "notes": "30 磅為託運與手提合計，不可另加手提額度。第三方資料。",
+   "source": "https://www.alternativeairlines.com/air-flamenco",
+   "quote": "The ticket includes 1 piece of checked baggage, with a maximum total weight of 30 pounds, for both check and carry-on baggage. The maximum size for each piece is 22 x 15 x 9."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 14,
+   "maxCm": [
+    56,
+    38,
+    23
+   ],
+   "notes": "手提包 1 件，重量計入與託運合計的 30 磅。第三方資料。",
+   "source": "https://www.alternativeairlines.com/air-flamenco",
+   "quote": "One carry-on hand bag (brief case, purse,laptop, ect) per ticketed passenger is allowed. It is important to note that the maximum total weight of 30 pounds is for both carry-on and checked baggage."
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超過 30 磅的費用",
+   "text": "託運與手提合計超過 30 磅（約 14 公斤）時，每超過 1 磅收 1 美元。此為訂票平台資料，請向航空公司確認。",
+   "fee": "每磅 USD 1",
+   "source": "https://www.alternativeairlines.com/air-flamenco",
+   "quote": "Additional weight will be charged $1.00 per additional pound."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加帶行李件數",
+   "text": "可加帶額外行李，每件收 5 美元，另依重量每磅收 1 美元。此為訂票平台資料，請向航空公司確認。",
+   "fee": "每件 USD 5，另加每磅 USD 1",
+   "source": "https://www.alternativeairlines.com/air-flamenco",
+   "quote": "Additional pieces can be added for $5.00 each plus $1.00 per pound."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "每件行李尺寸上限",
+   "text": "每件行李最大為 22 × 15 × 9（來源未標單位，應為英吋，約 56 × 38 × 23 公分）。此為訂票平台資料，請向航空公司確認。",
+   "source": "https://www.alternativeairlines.com/air-flamenco",
+   "quote": "Pieces maximum size is 22 x 15 x 9."
+  }
+ ],
+ "gaps": [
+  "官網出現機器人驗證頁，依規定停止，沒有取得官方行李規則；官網網域的搜尋也因搜尋額度用完而未能執行。",
+  "另一訂票平台 Kiwi.com 的搜尋摘要寫手提 3 公斤、託運 10 公斤，尺寸皆為 55 × 38 × 22 公分。合計約 13 公斤，與 30 磅合計額度相近，但分配方式不同；該頁面現在打不開（404），未採用。",
+  "訂票平台把託運與手提的說明放在相反的標題下，此處依內文判讀；尺寸未標單位，依英吋換算。",
+  "查不到嬰兒、輔具、運動器材、樂器、鋰電池與寵物規則。",
+  "營運狀態與代碼只有第三方資料。不確定美屬維京群島、多明尼加等航線或包機是否適用同一額度。"
+ ]
+}

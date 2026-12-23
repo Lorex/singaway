@@ -1,0 +1,283 @@
+{
+ "iata": "9Q",
+ "name": "凱可斯快運航空",
+ "nameEn": "Caicos Express Airways",
+ "country": "TC",
+ "website": "https://turksandcaicosflights.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://turksandcaicosflights.com/flights-baggage",
+  "https://turksandcaicosflights.com/caicos-flights-d-goods",
+  "https://turksandcaicosflights.com/caicos-flights-schedules",
+  "https://turksandcaicosflights.com/fleet"
+ ],
+ "notes": "總部在普羅維登西亞萊斯，以 Beechcraft 1900C（19 人座）與 Cessna 402C 飛行國內線及加勒比海短程線，單一艙等，官網未區分票種。官網只公布國內線、海地角、京斯敦、聖地牙哥（多明尼加）的託運額度。超額行李視機位空間運送。費用原文只寫「$」，依當地通用貨幣記為美元。隨身行李須能放進前方座椅下方，沒有另列置物櫃手提行李。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TC"
+   ],
+   "to": [
+    "TC"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "Domestic Baggage Allowance: 1st 50 LBS (23 KG) Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TC"
+   ],
+   "to": [
+    "CAP"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "International Baggage Allowance Cap-Haïtien Haiti: 1st 50 LBS (23 KG) Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TC"
+   ],
+   "to": [
+    "KIN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "International Baggage Allowance Kingston Jamaica: 1st 50 LBS (23 KG) Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TC"
+   ],
+   "to": [
+    "STI"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "International Baggage Allowance Santiago Dominican Republic: 1st 50 LBS (23 KG) Free"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 4.5,
+   "maxCm": [
+    38,
+    36,
+    23
+   ],
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "You may place a personal carry-on item … not to exceed 15\" × 14\" × 9\". … Max weight 10 pounds (4.5 kg) for carry-on bag and must be able to fit under the seat in front of you."
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "TC"
+   ],
+   "to": [
+    "TC"
+   ],
+   "title": "特克凱可群島國內線超重費與單件上限",
+   "text": "特克凱可群島國內線託運行李單件超過 23 公斤（50 磅）時，除行李費外另收 50 美元超重費；超過 32 公斤（70 磅）一律不收。",
+   "fee": "50 USD／件",
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "Bags over 50 LBS (23 KG) will be charged a penalty of $50.00 in addition to the bag fee.* *All bags over 70 LBS (32 KG) will NOT BE ACCEPTED.",
+   "scope": "domestic",
+   "kg": 32
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TC"
+   ],
+   "to": [
+    "CAP",
+    "KIN",
+    "STI"
+   ],
+   "title": "國際線超重費與單件上限",
+   "text": "往返海地角、京斯敦、聖地牙哥（多明尼加）的託運行李單件超過 23 公斤（50 磅）時，除行李費外另收 100 美元超重費；超過 32 公斤（70 磅）一律不收。",
+   "fee": "100 USD／件",
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "Bags over 50 LBS (23 KG) will be charged a penalty of $100.00 in addition to the bag fee.* *All bags over 70 LBS (32 KG) will NOT BE ACCEPTED.",
+   "scope": "international",
+   "kg": 32
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TC"
+   ],
+   "to": [
+    "TC"
+   ],
+   "title": "國內線超件費",
+   "text": "國內線第 2 件起每件 35 美元，每件限重 23 公斤；以收納箱（bin）託運每件 40 美元。",
+   "scope": "domestic",
+   "fee": "35 USD／件；收納箱 40 USD",
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "2nd Bag & More 50 LBS (23 KG) $35; Bins 50 LBS (23 KG) $40"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TC"
+   ],
+   "to": [
+    "CAP"
+   ],
+   "title": "海地角航線超件費",
+   "text": "往返海地角航線，第 1 件 23 公斤免費；第 2 件 70 美元，第 3 件 120 美元，第 4 件起每件 200 美元，每件限重 23 公斤。",
+   "scope": "international",
+   "fee": "第2件 70、第3件 120、第4件起 200 USD",
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "Cap-Haïtien Haiti: 2nd $70, 3rd $120, 4th+ $200"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TC"
+   ],
+   "to": [
+    "KIN"
+   ],
+   "title": "京斯敦航線超件費",
+   "text": "往返京斯敦航線，第 1 件 23 公斤免費；第 2 件 50 美元，第 3 件 100 美元，第 4 件起每件 180 美元，每件限重 23 公斤。",
+   "scope": "international",
+   "fee": "第2件 50、第3件 100、第4件起 180 USD",
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "Kingston Jamaica: 2nd $50, 3rd $100, 4th+ $180"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TC"
+   ],
+   "to": [
+    "STI"
+   ],
+   "title": "聖地牙哥（多明尼加）航線超件費",
+   "text": "往返聖地牙哥（多明尼加）航線，第 1 件 23 公斤免費；第 2 件 60 美元，第 3 件 110 美元，第 4 件起每件 150 美元，每件限重 23 公斤。",
+   "scope": "international",
+   "fee": "第2件 60、第3件 110、第4件起 150 USD",
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "Santiago Dominican Republic: 2nd $60, 3rd $110, 4th+ $150"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李視空間運送",
+   "text": "機型小，超額行李只在有空間時運送，並可能加收費用；行李掛上 excess 標籤不代表一定上不了同班機。要加運行李請先致電航空公司。",
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "Excess baggage is transported on a space available basis and additional charges may apply."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "大型與異形物品不收",
+   "text": "腳踏車、衝浪板、獨木舟、輕艇等大型物品或運動器材超過貨艙容量，不接受運送，有需要請先洽航空公司。",
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "Bicycles, surfboards, canoes, kayaks and other such large pieces or sporting equipment exceed the capacity of the compartments and are not accepted for transport."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球袋與釣具",
+   "text": "可託運高爾夫球袋，依尺寸與重量收費；可託運釣具，須簽有限責任標籤。球袋未密封或釣具未裝硬殼箱時，航空公司不負損壞責任。",
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "We accept golf bags however; … Charges apply depending on size and weight."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電池須放隨身行李",
+   "text": "散裝電池須以原包裝或保護盒防止短路，並放在隨身行李；已正確安裝在設備內的電池可隨設備託運。",
+   "source": "https://turksandcaicosflights.com/caicos-flights-d-goods",
+   "quote": "They must be protected against contact with other metal items … and carried in your hand baggage."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙可帶小型犬貓，體重上限 15 磅（約 6.8 公斤），須全程待在軟式提籠內，單程 45 美元；貨艙寵物 65 美元起。較大的寵物可能要包機，能否載運視機型而定。比特犬、羅威納、杜賓、秋田等犬種禁止入境特克凱可群島。",
+   "fee": "客艙 45 USD／單程；貨艙 65 USD 起",
+   "source": "https://turksandcaicosflights.com/flights-baggage",
+   "quote": "There is a charge of $45.00 each way for pets in the cabin. Pets in the Hold $65 minimum. … The size limit is 15 lbs. maximum."
+  }
+ ],
+ "gaps": [
+  "航線圖另列拿索（NAS）、大開曼（GCM）及古巴等航點，但行李頁沒有這些航線的託運額度，因此未寫規則。",
+  "官網沒有託運行李尺寸上限。",
+  "官網沒有嬰兒、嬰兒車、樂器與行動電源容量（Wh）的規定。",
+  "隨身物品頁同時稱為 personal carry-on item 與 carry-on bag，解讀為總共 1 件。"
+ ]
+}

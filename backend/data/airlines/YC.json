@@ -1,0 +1,269 @@
+{
+  "iata": "YC",
+  "name": "亞馬爾航空",
+  "nameEn": "Yamal Airlines",
+  "country": "RU",
+  "website": "https://yamalaero.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://avia.tutu.ru/airline/yamal/",
+    "https://ru.wikipedia.org/wiki/%D0%AF%D0%BC%D0%B0%D0%BB_(%D0%B0%D0%B2%D0%B8%D0%B0%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F)",
+    "https://en.wikipedia.org/wiki/Yamal_Airlines",
+    "https://www.alternativeairlines.com/yamal-airlines"
+  ],
+  "notes": "全部額度為第三方資料：官網 yamalaero.ru 與 yamal.aero 對本次查詢的地區回應 403，未能核對。額度取自俄羅斯訂票平台 Tutu.ru 的亞馬爾航空頁，該頁提醒票規可能變動，且未區分國內與國際航線。基地為薩列哈爾德，樞紐為秋明，以俄羅斯國內線為主，出發前請以官網或機票為準。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Лёгкий",
+        "Эконом Лёгкий"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "notes": "第三方資料",
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Эконом Лёгкий | 5 кг | платно"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Гибкий",
+        "Эконом Гибкий"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxLinearCm": 203,
+      "notes": "第三方資料",
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Эконом Гибкий | 5 кг | 1*12 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Стандарт",
+        "Эконом Стандарт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "notes": "第三方資料",
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Эконом Стандарт | 10 кг | 2*23 кг"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "notes": "第三方資料",
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Бизнес Стандарт | 10 кг | 2*30 кг"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Лёгкий",
+        "Эконом Лёгкий",
+        "Гибкий",
+        "Эконом Гибкий"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "maxLinearCm": 120,
+      "notes": "第三方資料",
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Размеры ручной клади не должны превышать 120 см по сумме всех измерений (55 ×40×25)."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Стандарт",
+        "Эконом Стандарт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "maxLinearCm": 120,
+      "notes": "第三方資料",
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Эконом Стандарт | 10 кг | 2*23 кг"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "maxLinearCm": 120,
+      "notes": "第三方資料",
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Бизнес Стандарт | 10 кг | 2*30 кг"
+    }
+  ],
+  "special": [
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材（第三方資料）",
+      "text": "票規表在各票種的運動器材欄都列出 1 件 20 公斤，未說明適用的器材種類與條件，請先向航空公司確認。",
+      "pieces": 1,
+      "kg": 20,
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Спортивное снаряжение | 1*20 кг"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限（第三方資料）",
+      "text": "單件超過 30 公斤須另付費，最重不可超過 50 公斤。費用在機場報到時於票務櫃檯支付。",
+      "kg": 50,
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Максимально допустимый вес единицы багажа — 50 кг. … вес превышает 30 кг, взимается дополнительная плата"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李（第三方資料）",
+      "text": "三邊合計超過 203 公分的託運行李視為超大，須另付費，可在機場票務櫃檯辦理。",
+      "maxLinearCm": 203,
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Если размеры багажа превышают в сумме трёх измерений 203 см или вес превышает 30 кг, взимается дополнительная плата"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超件行李（第三方資料）",
+      "text": "託運行李超過票種額度時須付超額費，可在機場報到時於票務櫃檯支付。",
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Если багаж превышает норму бесплатного провоза багажа по тарифу, необходимо оплатить дополнительный (сверхнормативный) багаж."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物（第三方資料）",
+      "text": "可帶貓、狗或鳥 1 隻，或同胎幼獸最多 2 隻同籠，須於起飛 24 小時前取得航空公司同意。連同籠子最重 8 公斤，籠子三邊合計 115 公分以內，高不超過 35 公分，寬與深各不超過 40 公分。",
+      "kg": 8,
+      "source": "https://avia.tutu.ru/airline/yamal/",
+      "quote": "Вес животного вместе с контейнером не должен превышать 8 кг.",
+      "maxLinearCm": 115
+    }
+  ],
+  "gaps": [
+    "官網 yamalaero.ru 與 yamal.aero 對本次查詢回應 403，所有數字都未能與官網核對。",
+    "familySets 依 Tutu.ru 票規表所列的 3 種經濟艙票種與 1 種商務艙票種填寫，無法向官網確認是否另有其他公開票種。",
+    "另一家訂票平台 Alternative Airlines 寫經濟艙 20 公斤、商務艙 30 公斤，未分票種也未標日期，與 Tutu.ru 不同；本檔採用列有票種明細的 Tutu.ru。",
+    "查不到嬰兒額度、樂器、行動電源、超額行李金額與個人物品規定。",
+    "第三方頁面未提供票種的英文名稱。"
+  ],
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Лёгкий",
+        "Гибкий",
+        "Стандарт"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ]
+}

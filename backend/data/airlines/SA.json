@@ -1,0 +1,494 @@
+{
+ "iata": "SA",
+ "name": "南非航空",
+ "nameEn": "South African Airways",
+ "country": "ZA",
+ "website": "https://www.flysaa.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+  "https://www.flysaa.com/manage-fly/baggage/checked-baggage",
+  "https://www.flysaa.com/manage-fly/baggage/hand-baggage",
+  "https://www.flysaa.com/manage-fly/baggage/checked-baggage/additional-baggage",
+  "https://www.flysaa.com/manage-fly/baggage/checked-baggage/special-baggage",
+  "https://www.flysaa.com/manage-fly/baggage/checked-baggage/animals",
+  "https://www.flysaa.com/manage-fly/baggage/restricted-items",
+  "https://www.flysaa.com/manage-fly/before-flying/travelling-with-infants"
+ ],
+ "notes": "依 2026 年 9 月 15 日起生效的 Bulletin 09/2026，適用南非航空自營航班，同艙不分票價。杜拜（阿聯酋航空營運）、阿迪斯阿貝巴（衣索比亞航空營運）與塞席爾的共掛班號適用營運航空公司規則，因此未列額度。南非境內由 Airlink（5Z）營運的共掛班號適用南非航空額度。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "AE",
+    "ET",
+    "SC"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "If any destination is not mentioned above it will default to ... Economy class – 1 piece up to 23kg per piece (50lb) & maximum dimensions of 158cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "Domestic (Within South Africa): 1 piece up to 23kg per piece (50lb) & maximum dimension of 158cm(62inches) per piece"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA"
+   ],
+   "except": [
+    "AE",
+    "ET",
+    "SC"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "Within Africa: 2 pieces up to 23kg per piece (50lb) & maximum dimensions of 158cm (62inches) per piece"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA",
+    "AU"
+   ],
+   "except": [
+    "AE",
+    "ET",
+    "SC"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "Between Brazil – Africa/Australia effective for Sales from 02June2026: 2 pieces up to 23kg per piece (50lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA"
+   ],
+   "except": [
+    "AE",
+    "ET",
+    "SC"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "Between Australia - Africa: 2 piece up to 23kg per piece (50lb) & maximum dimension of 158cm (62inches) per piece"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "except": [
+    "AE",
+    "ET",
+    "SC"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "Business class – 2 pieces up to 32kg per piece (70lb) & maximum dimensions of 158cm (62inches) per piece"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "source": "https://www.flysaa.com/manage-fly/baggage/hand-baggage",
+   "quote": "Economy Class: 1 piece not exceeding 8kg, 56cm (l) 36cm (w) 23cm (h); 1 small handbag or small slimline laptop bag not exceeding dimensions of 30cm x 40cm x 10cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "source": "https://www.flysaa.com/manage-fly/baggage/hand-baggage",
+   "quote": "Business Class: 2 pieces not exceeding 8kg each, 56cm (l) 36cm (w) 23cm (h); 1 small handbag or small slimline laptop bag"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒可免費託運 1 件 23 公斤，另加 1 台折疊式嬰兒車與 1 張汽車座椅。也可帶 1 件 8 公斤以內的嬰兒用品包上機。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.flysaa.com/manage-fly/before-flying/travelling-with-infants",
+   "quote": "Infants are permitted 1 piece of checked baggage up to 23kg plus 1 collapsible pram or buggy and car seat, free of charge."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童託運額度",
+   "text": "支付成人票價一半以上的兒童與嬰兒，託運額度和同艙等成人相同。",
+   "source": "https://www.flysaa.com/manage-fly/baggage/checked-baggage",
+   "quote": "Children and infants paying at least 50% of the adult fare are entitled to the same baggage allowance as adults."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超過 23 公斤",
+   "text": "經濟艙行李重 23–32 公斤，加收 1 件超件費；若該件本身也是超件，則收 2 件。單件超過 32 公斤不能託運，須分裝或改走貨運。",
+   "kg": 32,
+   "fee": "同航線 1 件超件費",
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "Economy Class - Each bag exceeding the maximum prescribed weight (overweight) of 23kg, where applicable, but not exceeding 32kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分、未超過 203 公分的行李，加收 1 件超件費。同時超重時收 2 件；超件、超重又超大時收 3 件。",
+   "maxLinearCm": 203,
+   "fee": "同航線 1 件超件費",
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "Each bag exceeding the dimensions (oversize) (H + L + W) of 158cm (62inches), but not exceeding 203cm (80 inches)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "title": "南非國內線加購",
+   "text": "國內線最多加購 3 件，經濟艙與商務艙同價。起飛前 24 小時以前購買較便宜。",
+   "scope": "domestic",
+   "fee": "第 1／2／3 件 ZAR 450／470／500；24 小時內 500／520／550",
+   "source": "https://www.flysaa.com/manage-fly/baggage/checked-baggage/additional-baggage",
+   "quote": "Domestic: ZAR 450 (VAT incl.), ZAR 470 (VAT incl.), ZAR 500 (VAT incl.)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線加購與件數上限",
+   "text": "免費額度外最多再帶 3 件，聖保羅出發則連同免費額度最多 10 件。非洲航線在 12 月 1 日至 1 月 15 日旺季價格較高，機場購買比預付貴。",
+   "scope": "international",
+   "fee": "經濟艙首件預付 USD：哈拉雷等 60（旺季 70）；拉哥斯 120（135）；阿克拉 130（150）；巴西 100；澳洲 300",
+   "source": "https://www.flysaa.com/manage-fly/baggage/checked-baggage/additional-baggage",
+   "quote": "South Africa ↔ Brazil (GRU): More than 24 hours before departure USD 100, USD 120, USD 150"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫、單車、滑雪、潛水、釣具等可用免費額度託運，每件 23 公斤，多數長度上限 200 公分，須事先登記 SPEQ。超過 200 公分的衝浪板，以及獨木舟、風浪板，只能走貨運。",
+   "kg": 23,
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "Sporting equipment will form part of the free baggage allowance. If the free baggage allowance is exceeded the standard excess baggage charges will apply."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊合計 115 公分、8 公斤以內的樂器可當手提，經濟艙旅客就不能再帶其他手提行李。較大樂器可託運或加購座位，每個座位最重 75 公斤。",
+   "kg": 8,
+   "maxLinearCm": 115,
+   "source": "https://www.flysaa.com/manage-fly/baggage/checked-baggage/special-baggage",
+   "quote": "The total dimension of the instrument or its carrying case must not exceed 115cms ... The total weight must not exceed 8kg."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與醫療輔具",
+   "text": "行動不便旅客可免費攜帶 1 台輪椅及必要輔具，視情況託運或帶上機。攜帶式製氧機與睡眠呼吸器也可免費帶進客艙。",
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "Persons with reduce mobility may carry free of charge one wheelchair and/or other assistive devices they are depended on, as checked baggage or in the cabin (as applicable)"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "行動電源每人最多 2 個，單顆不得超過 100 瓦時，只能手提，並須個別防短路。備用電池不得託運，也不能用機上電源為行動電源充電。LED 提燈與平衡車（hoverboard）手提、託運都禁止。",
+   "source": "https://www.flysaa.com/manage-fly/baggage/restricted-items",
+   "quote": "Limit power banks to a maximum of two"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "南非航空自營航班上，Voyager 銀卡多 1 件 23 公斤，金卡多 1 件（依艙等重量），白金卡多 1 件 32 公斤，終身白金卡多 2 件 32 公斤。星空聯盟金卡多 1 件。",
+   "source": "https://www.flysaa.com/manage-fly/baggage/checked-baggage",
+   "quote": "SAA Voyager Silver Card holder: 1 extra piece of 23kg, irrespective of class of travel"
+  },
+  {
+   "category": "student",
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "HRE",
+    "LUN",
+    "WDH",
+    "MRU"
+   ],
+   "title": "學生票 3 件行李",
+   "text": "購買學生票往返南非與哈拉雷、路沙卡、文豪克或模里西斯，經濟艙可託運 3 件各 23 公斤，商務艙 3 件各 32 公斤。",
+   "pieces": 3,
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "STUDENT FARES Between South Africa and HRE/LUN/WDH/MRU: 3 pieces up to 23kg per piece(50lb)"
+  },
+  {
+   "category": "worker",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "船員託運額度",
+   "text": "船員與海事人員適用商務艙託運額度，也就是 2 件各 32 公斤。",
+   "pieces": 2,
+   "kg": 32,
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "Ships Crews / Marine / baggage allowance: Free baggage allowance is the applicable business class allowance."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯程與共掛航班",
+   "text": "全程由南非航空營運時適用本規則。與其他航空公司聯程時，依主要承運人的額度；停留點之後可能改變。共掛航班的超件費依營運航空公司規定。",
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "The free baggage allowance for joint transport service is based on the policy of the most significant carrier (MSC) in the trip"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "除導盲犬等服務犬外，寵物不能進客艙。南非國內線可託運狗、貓、鳥，籠子上限 1×1 公尺、23 公斤，不占行李額度；國際線須以貨運辦理。",
+   "fee": "國內線每籠 ZAR 300",
+   "source": "https://www.flysaa.com/manage-fly/baggage/checked-baggage/animals",
+   "quote": "Excess charge of ZAR 300 inclusive of VAT is payable, irrespective of class of travel."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "槍枝與彈藥須在機場槍枝櫃檯申報並分開包裝，每人彈藥最多 5 公斤，每箱最多 2 把槍，另收處理費。",
+   "kg": 5,
+   "fee": "國內線 ZAR 500／USD 31；國際線 ZAR 800／USD 52（每航段）",
+   "source": "https://www.flysaa.com/documents/d/south-african-airways/baggage-allowance-as-at-15sep26-final-doc",
+   "quote": "A maximum of 5kg of securely packed ammunition per traveler is permitted for carriage as a separate piece of baggage."
+  },
+  {
+   "category": "route",
+   "cabins": [
+    "economy"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA",
+    "@NORTH_AFRICA",
+    "AU"
+   ],
+   "except": [
+    "AE",
+    "ET",
+    "SC"
+   ],
+   "title": "巴西航線舊票額度",
+   "text": "2026 年 6 月 1 日以前售出的巴西往返非洲或澳洲經濟艙機票，仍可託運 2 件各 32 公斤；6 月 2 日起售出的票改為 2 件各 23 公斤。",
+   "pieces": 2,
+   "kg": 32,
+   "source": "https://www.flysaa.com/manage-fly/baggage/checked-baggage",
+   "quote": "Between Brazil and Africa For sales until 01 June 2026: 2 pieces up to 32kg per piece (70lb)"
+  }
+ ],
+ "gaps": [
+  "官網 PDF 的旺季加購價只列哈拉雷與路沙卡，加購網頁則併入模里西斯、維多利亞瀑布、文豪克與嘉柏隆里；此處採網頁版本。",
+  "超過 32 公斤的行李，PDF 前段與網頁寫可改走貨運，RTW 段落又寫不得以貨運託運。",
+  "滲滲泉水：PDF 寫每人 1 桶 5 公升，特殊行李網頁寫 1.5 公升。",
+  "備用電池數量在限制物品頁同時出現最多 2 顆（100–160 瓦時）與最多 18 顆的說法；行動電源則明確為 2 個。",
+  "杜拜、阿迪斯阿貝巴、塞席爾共掛航班的實際額度由營運航空公司決定，南非航空沒有公布數字。"
+ ]
+}

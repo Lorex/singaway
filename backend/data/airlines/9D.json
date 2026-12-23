@@ -1,0 +1,659 @@
+{
+ "iata": "9D",
+ "name": "天驕航空",
+ "nameEn": "Tianjiao Airlines",
+ "country": "CN",
+ "website": "https://www.tianjiao-air.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+  "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/47a74488-2b5d-4c81-bddf-3d183afaabb3/c3038abb-27b9-47dc-bace-1a2db22c91f1",
+  "https://www.tianjiao-air.com/stcontent/gridpage/513ada3b-bd30-41c1-89b1-d89dfba6435c/91dcbb90-a349-46f3-bd4d-5e1647191f6e",
+  "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/cc0be3b6-439d-480d-bd12-ca2558bf74f2/6e459a50-da1c-4d72-bd76-beff9e5d878e",
+  "https://www.tianjiao-air.com/stcontent/gridpage/513ada3b-bd30-41c1-89b1-d89dfba6435c/a9577425-f509-49a8-9861-eabe5f4e1c69",
+  "https://www.tianjiao-air.com/stcontent/gridpage/b77c484f-b902-4e88-bff4-29fc4cef5c65/dbf07c03-062b-4d93-9ed2-9d87c27404f6",
+  "https://www.tianjiao-air.com/"
+ ],
+ "notes": "早期英文名為 Genghis Khan Airlines，官網現用 Tianjiao Airlines。規則依 2026-08-12 起施行的運輸總條件與官網行李須知，只收中國國內線。超級經濟艙在總條件中是獨立服務等級，歸在豪華經濟艙。優享逸艙是經濟艙產品，只在官網列出的內蒙古區內航線與烏蘭浩特－長春販售，出票與航班日期到 2027-03-27，這些航線另列。",
+ "familySets": [
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱",
+    "优享逸舱"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "持成人或儿童票的超级经济舱为30千克，经济舱为20千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "持成人或儿童票的超级经济舱为30千克，经济舱为20千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ],
+   "from": [
+    "HET"
+   ],
+   "to": [
+    "TGO",
+    "CIF",
+    "HLH",
+    "XIL",
+    "ERL",
+    "HLD",
+    "NZH",
+    "AXF"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "持成人或儿童票的超级经济舱为30千克，经济舱为20千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "优享逸舱"
+   ],
+   "from": [
+    "HET"
+   ],
+   "to": [
+    "TGO",
+    "CIF",
+    "HLH",
+    "XIL",
+    "ERL",
+    "HLD",
+    "NZH",
+    "AXF"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/gridpage/513ada3b-bd30-41c1-89b1-d89dfba6435c/91dcbb90-a349-46f3-bd4d-5e1647191f6e",
+   "quote": "1件5KG手提行李 + 30KG免费托运"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ],
+   "from": [
+    "HLH"
+   ],
+   "to": [
+    "CGQ",
+    "XIL",
+    "UCB",
+    "WUA",
+    "TGO",
+    "BAV",
+    "CIF",
+    "RLK"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "持成人或儿童票的超级经济舱为30千克，经济舱为20千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "优享逸舱"
+   ],
+   "from": [
+    "HLH"
+   ],
+   "to": [
+    "CGQ",
+    "XIL",
+    "UCB",
+    "WUA",
+    "TGO",
+    "BAV",
+    "CIF",
+    "RLK"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/gridpage/513ada3b-bd30-41c1-89b1-d89dfba6435c/91dcbb90-a349-46f3-bd4d-5e1647191f6e",
+   "quote": "1件5KG手提行李 + 30KG免费托运"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ],
+   "from": [
+    "TGO"
+   ],
+   "to": [
+    "HLD",
+    "DSN",
+    "AXF",
+    "BAV",
+    "ERL"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "持成人或儿童票的超级经济舱为30千克，经济舱为20千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "优享逸舱"
+   ],
+   "from": [
+    "TGO"
+   ],
+   "to": [
+    "HLD",
+    "DSN",
+    "AXF",
+    "BAV",
+    "ERL"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/gridpage/513ada3b-bd30-41c1-89b1-d89dfba6435c/91dcbb90-a349-46f3-bd4d-5e1647191f6e",
+   "quote": "1件5KG手提行李 + 30KG免费托运"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ],
+   "from": [
+    "CIF"
+   ],
+   "to": [
+    "NZH",
+    "XIL",
+    "ERL",
+    "RLK"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "持成人或儿童票的超级经济舱为30千克，经济舱为20千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "优享逸舱"
+   ],
+   "from": [
+    "CIF"
+   ],
+   "to": [
+    "NZH",
+    "XIL",
+    "ERL",
+    "RLK"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/gridpage/513ada3b-bd30-41c1-89b1-d89dfba6435c/91dcbb90-a349-46f3-bd4d-5e1647191f6e",
+   "quote": "1件5KG手提行李 + 30KG免费托运"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ],
+   "from": [
+    "XIL"
+   ],
+   "to": [
+    "HLD",
+    "UCB",
+    "WUA"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "持成人或儿童票的超级经济舱为30千克，经济舱为20千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "优享逸舱"
+   ],
+   "from": [
+    "XIL"
+   ],
+   "to": [
+    "HLD",
+    "UCB",
+    "WUA"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/gridpage/513ada3b-bd30-41c1-89b1-d89dfba6435c/91dcbb90-a349-46f3-bd4d-5e1647191f6e",
+   "quote": "1件5KG手提行李 + 30KG免费托运"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ],
+   "from": [
+    "DSN"
+   ],
+   "to": [
+    "AXF"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "持成人或儿童票的超级经济舱为30千克，经济舱为20千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "优享逸舱"
+   ],
+   "from": [
+    "DSN"
+   ],
+   "to": [
+    "AXF"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/gridpage/513ada3b-bd30-41c1-89b1-d89dfba6435c/91dcbb90-a349-46f3-bd4d-5e1647191f6e",
+   "quote": "1件5KG手提行李 + 30KG免费托运"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "经济舱"
+   ],
+   "from": [
+    "NZH"
+   ],
+   "to": [
+    "HLD"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "持成人或儿童票的超级经济舱为30千克，经济舱为20千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "优享逸舱"
+   ],
+   "from": [
+    "NZH"
+   ],
+   "to": [
+    "HLD"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/gridpage/513ada3b-bd30-41c1-89b1-d89dfba6435c/91dcbb90-a349-46f3-bd4d-5e1647191f6e",
+   "quote": "1件5KG手提行李 + 30KG免费托运"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "超级经济舱 2 5kg 每件手提行李的体积均不得超过20×40×55厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "持经济舱客票的旅客，每人可随身携带一件。每件手提行李的体积均不得超过20×40×55厘米。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "嬰兒車與搖籃",
+   "text": "嬰兒票沒有免費行李額，但可免費託運 1 台嬰兒車或嬰兒搖籃。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "婴儿可免费托运一个婴儿车或婴儿摇篮"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "單件重量上限",
+   "text": "託運行李每件最重 50 公斤，超過者須事先取得航空公司同意。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "托运行李的重量每件不能超过50千克，体积不能超过40×60×100厘米"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "單件尺寸上限",
+   "text": "託運行李每件不得超過 100×60×40 公分，超過者須事先取得航空公司同意。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "托运行李的重量每件不能超过50千克，体积不能超过40×60×100厘米"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "超重行李費",
+   "text": "託運行李超過免費額度時，每公斤按當日成人經濟艙普通票價的 1.5% 收費，總額四捨五入到元。",
+   "fee": "每公斤為成人經濟艙普通票價的 1.5%",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "逾重行李费以每千克按逾重行李票填开当日适用的成人经济舱普通票价的1.5%计算"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "運動器材",
+   "text": "高爾夫球桿、滑雪杖、登山杖、球棒與曲棍球桿等不能隨身攜帶，須放入託運行李。官網沒有運動器材的額外免費額度。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/47a74488-2b5d-4c81-bddf-3d183afaabb3/c3038abb-27b9-47dc-bace-1a2db22c91f1",
+   "quote": "棍棒（含伸缩棍、双节棍）、球棒、桌球杆、板球球拍、曲棍球杆、高尔夫球杆、登山杖、滑雪杖"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "占座行李與樂器",
+   "text": "樂器與貴重易碎物品可在訂位時申請占座，每件不超過 75 公斤，一般占座行李不超過 100×60×40 公分。占座行李沒有免費行李額。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/47a74488-2b5d-4c81-bddf-3d183afaabb3/c3038abb-27b9-47dc-bace-1a2db22c91f1",
+   "quote": "每件占座行李的重量不得超过75KG。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "行動電源與備用鋰電池禁止託運，行動電源每人最多 2 個，機上不得使用或充電，也不能放在頭頂行李櫃。100 至 160 Wh 須經批准，超過 160 Wh 禁止攜帶。中國境內航班禁帶沒有 3C 標示、標示不清或已召回的行動電源。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "每人限带2块充电宝。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "輔具",
+   "text": "身心障礙旅客必須攜帶的折疊輪椅、手杖、義肢等輔具免費運送。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "对其必须携带的辅助器具（折叠轮椅、手杖、 假肢等），给予免费携带"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動輪椅",
+   "text": "電動輪椅須事先取得批准。鋰電池必須可拆卸，卸下的電池每塊不超過 300 Wh 並帶進客艙。電池不可拆卸的鋰電代步工具不收。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/cc0be3b6-439d-480d-bd12-ca2558bf74f2/6e459a50-da1c-4d72-bd76-beff9e5d878e",
+   "quote": "公司不承运锂电池不可拆卸的代步工具"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "酒類",
+   "text": "酒類不能隨身攜帶，須以零售包裝託運，每個容器不超過 5 公升。酒精濃度超過 24% 至 70% 者每人最多 5 公升，超過 70% 不收。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/45fa09be-ef6d-4108-94da-02d3717307bc/f7bfda93-3ed1-43de-8ecc-a1d2504fe699/ce2fa4bd-d8ed-4ac9-9f0d-2035ce6d3210",
+   "quote": "酒精的体积百分含量大于24%、小于或等于70%时：每位旅客托运数量不超过5L"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不收寵物",
+   "text": "目前不運送活體動物，包括寵物。導盲犬與助聽犬等服務犬除外，可免費帶進客艙。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/47a74488-2b5d-4c81-bddf-3d183afaabb3/c3038abb-27b9-47dc-bace-1a2db22c91f1",
+   "quote": "公司暂不承运活体动物，包括小动物；导盲犬、助听犬等服务犬类除外"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "呼和浩特轉機行李",
+   "text": "官網轉機服務頁說明，經呼和浩特轉機的託運行李由工作人員轉運，不必提領後再託運，從內蒙古支線機場出發者可直掛到目的地。該頁沒有標示日期，機場服務之後又有調整，出發前請先向航空公司確認。",
+   "source": "https://www.tianjiao-air.com/stcontent/gridpage/513ada3b-bd30-41c1-89b1-d89dfba6435c/a9577425-f509-49a8-9861-eabe5f4e1c69",
+   "quote": "经呼和浩特机场中转的旅客，托运行李由工作人员办理转运，旅客无需提取后再次托运。"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國際行程的國內段",
+   "text": "屬於國際運輸的國內段，免費行李額按適用的國際航線額度計算。",
+   "source": "https://www.tianjiao-air.com/stcontent/menupage/38c32e84-cd2b-41e2-82c4-f2dc2c6fda62/47a74488-2b5d-4c81-bddf-3d183afaabb3/c3038abb-27b9-47dc-bace-1a2db22c91f1",
+   "quote": "属于国际运输的国内段，每位旅客的免费行李额按适用国际航线免费行李额计算"
+  }
+ ],
+ "gaps": [
+  "官網沒有單獨公布國際線額度，只寫國際聯程的國內段依適用的國際航線額度計算，因此只列國內線。",
+  "呼和浩特轉機頁沒有標示日期。優享逸艙頁說明 11 月 26 日後機場相關權益會調整，轉機行李直掛服務是否維持，請向航空公司確認。",
+  "查不到高爾夫、滑雪、自行車等運動器材的尺寸與費用，也沒有線上預購行李價格與會員加額。",
+  "超重費只有比例，沒有金額表。官網沒有公布英文票種名稱。",
+  "官網次卡、往返特惠等產品頁只有圖片，部分圖片無法下載，沒有逐一核對額度。"
+ ]
+}

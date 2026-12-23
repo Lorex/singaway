@@ -1,0 +1,259 @@
+{
+  "iata": "IC",
+  "name": "Fly91 航空",
+  "nameEn": "FLY91",
+  "country": "IN",
+  "website": "https://fly91.in",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://fly91.in/conditions-of-carriage",
+    "https://fly91.in/resources/tariff-sheet.pdf",
+    "https://fly91.in/sites/default/files/2026-08/smart-ticket-%2B-smartbag91-creative_1492x404.jpg",
+    "https://fly91.in/"
+  ],
+  "notes": "印度區域航空，票價表只有國內航線，也未區分艙等，資料以經濟艙收錄。IC 過去屬於已併入印度航空的 Indian Airlines，現由 Fly91 使用。所有票價的免費額度相同；Smart Ticket 加購方案只含退改與餐飲，不增加行李。聯營航班適用實際承運航空的條款。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "pieces": 1,
+      "kgEach": 15,
+      "maxCm": [
+        69,
+        53,
+        36
+      ],
+      "scope": "domestic",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "Adult: Hand Baggage 1 Bag Upto 7 Kgs; Checked-in 1 Bag Upto 15 Kgs"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        35,
+        30,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 3,
+      "notes": "個人物品如女用手提包或筆電小包，3 公斤含機場免稅品。",
+      "scope": "domestic",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "one piece of Hand Baggage weighing a maximum of 7 (seven) kgs ... Length: 35 cm. Width: 30 cm. Height: 20 cm."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李",
+      "text": "嬰兒沒有免費託運額度。帶嬰兒同行的旅客可多帶 1 件手提行李，最重 7 公斤，尺寸限制與一般手提相同。",
+      "pieces": 1,
+      "kg": 7,
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "Customers travelling with Infants are granted an extra piece of Hand Baggage weighing a maximum of 7 (seven) kgs"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購託運行李 Smartbag91",
+      "text": "可預先加購託運重量，價格比機場現場低。",
+      "fee": "5／10／20／30 公斤：INR 1,000／2,000／2,500／3,000",
+      "source": "https://fly91.in/sites/default/files/2026-08/smart-ticket-%2B-smartbag91-creative_1492x404.jpg",
+      "quote": "Prebooked baggage rate: 5 KG ₹1000, 10 KG ₹2000, 20 KG ₹2500, 30 KG ₹3000"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費與單件上限",
+      "text": "每件託運行李最重 32 公斤。在機場才處理超重時按公斤收費，費率高於預購，且不同旅客的額度不能合併計算。",
+      "kg": 32,
+      "fee": "每公斤 INR 500 起（依官網首頁公告）",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "Maximum Weight: Upto 32 Kgs Per Bag; Check-in baggage pooling/clubbing is not permitted."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸與電視機",
+      "text": "每件託運行李不得超過 69×53×36 公分。每人最多可託運 2 台電視，連包裝最大 99.06 公分，重量計入免費額度，超過須付超重費。",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "The acceptable size limit for LED/LCD TVs for carriage is up to 99.06 cm, including the packaging."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "滑雪用具、高爾夫球袋、自行車、衝浪板、潛水裝備等計入免費託運額度，超過按一般超重收費。須在至少 48 小時前告知尺寸與重量。",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "Fly91 should be notified at least 48 (forty-eight) hours in advance with the size dimensions and weight details"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "託運樂器計入免費額度，須在至少 48 小時前告知尺寸與重量。無法放進手提限制的樂器，可在首次訂位時加購一個座位擺放，但不能透過網站辦理。",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "to accommodate specific needs, such as fragile luggage or musical instruments"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購座位的行李額度",
+      "text": "加購額外座位者，該座位另享 15 公斤免費託運。額外座位只能在首次訂位時購買，聯營或跨航空訂位不適用。",
+      "kg": 15,
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "Passengers buying an Extra Seat are entitled to 15 Kgs of free check-in baggage allowance."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源與備用電池只能放手提。100 至 160 Wh 的備用鋰電池，須經報到人員與機場安檢同意，最多 2 顆，電極要包覆絕緣。託運行李被驗出行動電源時，該件不會裝機。",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "maximum of 2 (two) spare ... Lithium-ion batteries (including power banks) rated above 100 Wh but below 160 Wh"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與製氧機",
+      "text": "自用手動輪椅可用到機門邊再託運。電動輪椅只能託運，鋰電池限單顆 300 Wh 或兩顆各 160 Wh，須在報到時拆卸並封好電極；濕電池輪椅不收。攜帶製氧機須在 48 小時前申請，重量計入行李額度。",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "wheelchairs powered by lithium-ion batteries (up to 300Wh single battery or max 160Wh two batteries, including spare battery) ... may only be carried as Checked-in Baggage"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "小型犬貓可帶進客艙，每班機限 1 隻，須在 24 小時前聯絡航空公司，不能在網站訂。外籠上限 17×10×8 吋（約 43×25×20 公分），寵物加籠子最重 7 公斤。攜帶嬰兒者、獨行兒童與需要輪椅協助者不能攜帶。",
+      "kg": 7,
+      "fee": "INR 5,000（票價表列示，每航段收取）",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "dimensions not exceeding 17”x10”x8”. The weight of the Pet plus the Container should not exceed 7 (seven) kgs."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝彈藥一律不收",
+      "text": "手槍、步槍、空氣槍與彈藥都不能攜帶或託運。平衡車、獨輪車等小型鋰電池載具與電子煙也不收運。",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "Fly91 enforces a strict prohibition on the carriage of firearms, air guns, and ammunition on its flights."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運酒類",
+      "text": "每人最多可託運 5 公升零售包裝酒類，酒精濃度不得超過 70%；濃度 24% 以下者不受 5 公升限制。在機場管制區內購買的酒可手提，須裝在 1 公升以內的密封防拆袋。",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "Customers can carry a maximum of 5 (five) litres of alcoholic beverages in their Checked-in Baggage"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機行李",
+      "text": "同一訂位的國內線轉機，託運行李會直掛到終點。國內線與國際線互轉時，須在每段結束後提領行李，再重新報到託運。",
+      "source": "https://fly91.in/conditions-of-carriage",
+      "quote": "for domestic to international connections and vice versa, Customers must retrieve their Checked-in Baggage at the end of each leg"
+    }
+  ],
+  "gaps": [
+    "機場超重費官網只寫「每公斤 500 盧比起」，未公布各航線實際費率；票價表只列 1,000 至 3,000 盧比的加購範圍。",
+    "官網未說明嬰兒車的收運方式。",
+    "官網客服知識庫沒有列出可讀的行李文章。"
+  ]
+}

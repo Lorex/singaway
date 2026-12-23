@@ -1,0 +1,377 @@
+{
+ "iata": "5N",
+ "name": "Smartavia",
+ "nameEn": "Smartavia",
+ "country": "RU",
+ "website": "https://flysmartavia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flysmartavia.com/info/passenger/luggage/",
+  "https://flysmartavia.com/info/buying/conditions-fare/",
+  "https://flysmartavia.com/info/passenger/luggage/hand-luggage/",
+  "https://flysmartavia.com/info/passenger/luggage/luggage/",
+  "https://flysmartavia.com/info/passenger/luggage/special-categories/",
+  "https://flysmartavia.com/info/passenger/services/luggage/",
+  "https://flysmartavia.com/info/passenger/services/hand-luggage-plus/",
+  "https://flysmartavia.com/info/passenger/services/hand-luggage/",
+  "https://flysmartavia.com/info/passenger/luggage/luggage-rules/liquids-and-fragile/fragile-luggage/",
+  "https://flysmartavia.com/faq/luggage/carriage-rules/airplane-power-bank/",
+  "https://flysmartavia.com/info/passenger/luggage/luggage-rules/baggage-situations/excess/",
+  "https://flysmartavia.com/info/passenger/luggage/luggage-rules/personal-vehicles/strollers-and-wheelchairs/",
+  "https://flysmartavia.com/info/passenger/luggage/luggage-rules/baggage-situations/aircraft-cabin/",
+  "https://flysmartavia.com/smartup/terms/",
+  "https://flysmartavia.com/en/info/passenger/luggage/",
+  "https://flysmartavia.com/rules/",
+  "https://flysmartavia.com/info/passenger/pets/",
+  "https://flysmartavia.com/info/passenger/subsidy/",
+  "https://flysmartavia.com/flight-map/"
+ ],
+ "notes": "全經濟艙，官網航線圖目前只有俄羅斯國內航點，額度未區分國內與國際。政府補貼票可免費託運 1 件 10 公斤（三邊合計 203 公分），手提額度與一般票相同。官網說明部分航線的 Optimal 與 Advanced 票種額度可能不同，買票前請確認票種規則。共掛班號由他航執飛時，依執飛航空的規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Optimal",
+    "Advanced"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Налегке",
+    "Sub only",
+    "По подписке"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://flysmartavia.com/info/passenger/luggage/",
+   "quote": "Налегке, По подписке: Тарифы включают только ручную кладь. Провоз багажа платный."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Optimal",
+    "Оптимальный"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 203,
+   "source": "https://flysmartavia.com/info/passenger/luggage/",
+   "quote": "Оптимальный: Багаж — Сумма сторон 203 см, 1 место до 10 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Advanced",
+    "Продвинутый"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://flysmartavia.com/info/passenger/luggage/",
+   "quote": "Продвинутый: Багаж — Сумма сторон 203 см, 1 место до 23 кг"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    30,
+    25,
+    7
+   ],
+   "source": "https://flysmartavia.com/info/passenger/luggage/hand-luggage/",
+   "quote": "Вес не более 10 кг, размеры — 40х30х20 см. ... Рюкзак имеет ограничения: размеры — не более 30х25х7 см, вес — не более 3 кг."
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "手提以外可另帶的物品",
+   "text": "手提之外可免費再帶女用手提包、公事包或小後背包（30×25×7 公分、3 公斤以內），以及筆電（含包 55×40×7 公分）、外套、西裝袋、花束和 1 袋免稅品（30×25×7 公分、2 公斤以內）。",
+   "source": "https://flysmartavia.com/info/passenger/luggage/hand-luggage/",
+   "quote": "Можно взять ноутбук в чехле/сумке или без чехла/сумки габаритами 55х40х7 см."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購較大的手提行李",
+   "text": "「手提 Plus」可把手提尺寸放大到 55×40×20 公分，重量仍為 10 公斤，並非所有航線都有。也可另買一件同尺寸的手提。登機口才發現超標須付罰款。",
+   "kg": 10,
+   "fee": "手提 Plus 1,990 盧布起；加買一件 2,890 盧布起；登機口罰款 5,900 盧布",
+   "source": "https://flysmartavia.com/info/passenger/services/hand-luggage-plus/",
+   "quote": "Новые габариты до 55х40х20 см. Вес остаётся прежним — не более 10 кг. Стоимость услуги: от 1990 ₽"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "未占位嬰兒託運額度",
+   "text": "未占位的 2 歲以下嬰兒可免費託運 1 件 10 公斤、三邊合計 115 公分以內的行李。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://flysmartavia.com/info/passenger/luggage/luggage/",
+   "quote": "Детям до 2 лет, не занимающим отдельное место на борту: Бесплатно 1 место багажа до 10 кг, габариты ... не более 115 см."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "兒童推車、童車與安全座椅",
+   "text": "帶 12 歲以下兒童的旅客，可免費託運推車，以及兒童三輪或四輪車、滑板車或滑步車。孩子未滿 2 歲時，還可再免費託運安全座椅或提籃。推車須有孩子同行才免費。",
+   "source": "https://flysmartavia.com/info/passenger/luggage/luggage/",
+   "quote": "Бесплатно в багажном отделении: детский 3- или 4-колесный велосипед, самокат или беговел; детская коляска."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購託運行李",
+   "text": "加購行李三邊合計限 203 公分，費用依航線與購買管道而定，每段分別計價。登機口才發現超額須付罰款。",
+   "maxLinearCm": 203,
+   "fee": "網站 10／23／32 公斤 1,690／2,690／6,380 盧布起；登機口罰款 5,500 盧布",
+   "source": "https://flysmartavia.com/info/passenger/services/luggage/",
+   "quote": "На сайте Smartavia: 10 кг от 1 690 ₽; 23 кг от 2 690 ₽; 32 кг от 6 380 ₽"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重行李",
+   "text": "單件超過 32 公斤的行李不一定收運，須先取得航空公司同意，最重 50 公斤。免費行李超重可補費；件數、重量與尺寸同時超標時，各項費用累加。",
+   "kg": 50,
+   "fee": "10→23 公斤 2,700 盧布起；23→32 公斤 3,700 盧布起；32→50 公斤 7,400 盧布起",
+   "source": "https://flysmartavia.com/info/passenger/services/luggage/",
+   "quote": "Свыше 23 кг, но не более 32 кг — от 3 700 ₽; Свыше 32 кг, но не более 50 кг — от 7 400 ₽"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大行李",
+   "text": "單件三邊合計超過 203 公分，須先取得航空公司同意並付費。",
+   "maxLinearCm": 203,
+   "fee": "3,700 盧布起",
+   "source": "https://flysmartavia.com/info/passenger/services/luggage/",
+   "quote": "Свыше 203 см по согласованию с Авиакомпанией — от 3 700 ₽"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "滑雪與雪板裝備",
+   "text": "含託運的票種可額外免費託運一套滑雪或雪板裝備，限 23 公斤、不計尺寸，不占用票種額度。Light 票種一律付費。",
+   "kg": 23,
+   "source": "https://flysmartavia.com/info/passenger/luggage/special-categories/",
+   "quote": "Бесплатно только для тарифов с багажом. По тарифам группы «Налегке» всегда перевозится платно."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "自行車、曲棍球、釣具與其他器材",
+   "text": "自行車、曲棍球、釣具、高爾夫等器材計入票種的託運額度，超過重量或尺寸須補費；釣具不計尺寸。自行車須包裝、固定把手並拆下踏板，最多分成 2 件。",
+   "source": "https://flysmartavia.com/info/passenger/luggage/special-categories/",
+   "quote": "Вес велосипеда входит в норму багажа, включенного в тариф. Габариты измеряются"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "只帶樂器而不帶其他手提時，40×30×20 公分、10 公斤以內可帶上機。也可依票種額度託運，或在買票時向客服中心加購座位。客艙座位上的行李限 80 公斤、70×36×43 公分。",
+   "source": "https://flysmartavia.com/info/passenger/luggage/luggage-rules/liquids-and-fragile/fragile-luggage/",
+   "quote": "В ручной клади — если у вас с собой только музыкальный инструмент, который соответствует габаритам 40*30*20 см и не превышает по весу 10 кг."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源",
+   "text": "行動電源只能手提，每人最多 2 個，每個不超過 100 Wh。100 至 160 Wh 須事先取得航空公司同意。",
+   "source": "https://flysmartavia.com/faq/luggage/carriage-rules/airplane-power-bank/",
+   "quote": "исключительно в ручной клади при условии, что количество батарей не более 2 штук, и энергоемкость каждого литиевого аккумулятора не превышает 100 Вт/ч"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "電子裝置與電子菸不得託運",
+   "text": "含鋰電池的可攜式電子裝置（包括電子菸與備用電池）只能手提，不得放進託運行李。",
+   "source": "https://flysmartavia.com/info/passenger/luggage/luggage-rules/portable-devices/",
+   "quote": "перевозка портативных электронных устройств в зарегистрированном багаже запрещена"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與助行輔具",
+   "text": "旅客使用的輪椅若放不進客艙，可在額度外免費託運。拐杖、助行器與可收納的折疊輪椅可免費帶上機。請事先告知航空公司。",
+   "source": "https://flysmartavia.com/info/passenger/luggage/luggage-rules/personal-vehicles/strollers-and-wheelchairs/",
+   "quote": "Складную инвалидную коляску ... пассажир в обязательном порядке сдаёт в багаж (сверх установленной нормы) бесплатно"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "付費訂閱優惠",
+   "text": "Smartavia 付費訂閱者在官網加購 11 至 23 公斤行李，每次最多折 300 盧布，次數依方案而定；訂閱專屬票種只含手提。",
+   "source": "https://flysmartavia.com/smartup/terms/",
+   "quote": "Скидка на услугу «Дополнительный багаж» от 11 до 23 кг в размере до 300 рублей"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "同行旅客合併託運",
+   "text": "同行、同目的地的旅客可合併免費託運額度成一件，單件不得超過 30 公斤、三邊合計 203 公分，不另收費。免費額度不能與同一人加購的行李合併。",
+   "kg": 30,
+   "maxLinearCm": 203,
+   "source": "https://flysmartavia.com/rules/",
+   "quote": "Вес одного места объединенного багажа не должен превышать 30 кг, габаритов 203 см по сумме 3-х измерений и принимается к перевозке без взимания дополнительной платы."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "寵物須付費，不計入免費託運額度。客艙寵物連同容器限 12 公斤、三邊合計 115 公分；超過 12 公斤須走貨艙，連同容器最重 50 公斤。A320neo 的貨艙沒有暖氣，只在夏季收運寵物。",
+   "source": "https://flysmartavia.com/info/passenger/pets/",
+   "quote": "В салоне самолета можно провозить животных в клетке/переноске, если общий вес животного с переноской не больше 12 кг."
+  }
+ ],
+ "gaps": [
+  "官網只說個別航線的 Optimal、Advanced 額度可能不同，未列出是哪些航線。",
+  "官網未列出滑雪裝備在 Light 票種的單獨價格。",
+  "運送條款 4.3.2 說 32 至 50 公斤或超過 203 公分的行李經同意可收運，4.3.7 又說超過 203 公分或 50 公斤只能以貨運運送，超大行李能否託運請先向客服確認。",
+  "寵物費用在官網訂票流程中顯示，寵物頁未列出金額。"
+ ]
+}

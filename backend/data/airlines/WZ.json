@@ -1,0 +1,359 @@
+{
+ "iata": "WZ",
+ "name": "紅翼航空",
+ "nameEn": "Red Wings Airlines",
+ "country": "RU",
+ "website": "https://flyredwings.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flyredwings.com/fares/",
+  "https://flyredwings.com/baggage/normy-i-pravila-provoza-bagazha/",
+  "https://flyredwings.com/baggage/ruchnaya-klad/",
+  "https://flyredwings.com/baggage/dopolnitelnyj-bagazh/",
+  "https://flyredwings.com/baggage/sportivnoe-snaryazhenie/",
+  "https://flyredwings.com/baggage/pravila-perevozki-bagazha-dlya-detej/",
+  "https://flyredwings.com/baggage/muzykalnye-instrumenty/",
+  "https://flyredwings.com/faq/bagazh/nestandartnyj-bagazh/",
+  "https://flyredwings.com/upload/redwings/services.pdf",
+  "https://flyredwings.com/upload/PDF/pravila_perevozki_2026_10_07_rev_04.pdf",
+  "https://flyredwings.com/en/fares/"
+ ],
+ "notes": "全經濟艙，國內線與國際線的定期航班額度相同。票價表 PDF 註明「所有航線」適用。包機的額度由旅行社決定；以紅翼代碼銷售、由他航執飛的航班，依執飛航空的規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Standard",
+    "Maximum"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Лайт"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://flyredwings.com/baggage/normy-i-pravila-provoza-bagazha/",
+   "quote": "Лайт: Багаж не включен, его можно оплатить отдельно"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Стандарт"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxLinearCm": 158,
+   "source": "https://flyredwings.com/baggage/normy-i-pravila-provoza-bagazha/",
+   "quote": "Включено одно место (сумка, чемодан, рюкзак) до 20 кг. Габариты по сумме трех измерений — не больше 158 см."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Maximum",
+    "Максимум"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "1 件 20 公斤加 1 件 10 公斤",
+   "source": "https://flyredwings.com/baggage/normy-i-pravila-provoza-bagazha/",
+   "quote": "Включено одно место до 20 кг и одно место до 10 кг. Габариты по сумме трех измерений — не больше 158 см."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://flyredwings.com/baggage/ruchnaya-klad/",
+   "quote": "1 место до 5 кг. Габариты ручной клади должны вписываться в размеры 40x30x20 см."
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "手提以外可另帶的物品",
+   "text": "手提之外可免費再帶 1 個後背包（40×30×20 公分、3 公斤以內）、女用手提包或公事包，以及外套、西裝袋、花束和 1 袋免稅品（40×30×20 公分、2 公斤以內）。多帶免稅品每袋收費。",
+   "fee": "多帶的免稅品每袋 1,200 盧布",
+   "source": "https://flyredwings.com/baggage/ruchnaya-klad/",
+   "quote": "рюкзак с габаритами 40 х 30 х 20 см и максимальным весом 3 кг, дамскую сумку или портфель"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "加購較大的手提行李",
+   "text": "可付費把手提額度提高到 10 公斤、55×40×25 公分，價格依航線與加購時間而定。若登機時才發現手提尺寸超標，須補費並改為託運。",
+   "kg": 10,
+   "fee": "國內線 1,000 盧布起、國際線 1,500 盧布起；登機口補費 3,700 盧布起",
+   "source": "https://flyredwings.com/upload/redwings/services.pdf",
+   "quote": "Увеличение нормы ручной клади до 10 кг, размеры до 55х40×25см: от 1 000 ₽ / от 1 500 ₽"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "未占位嬰兒託運額度",
+   "text": "未占位的 2 歲以下嬰兒可免費託運 1 件 10 公斤、三邊合計 158 公分以內的行李，沒有手提額度。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 158,
+   "source": "https://flyredwings.com/baggage/pravila-perevozki-bagazha-dlya-detej/",
+   "quote": "Для детей до двух лет, которые летят без отдельного места, бесплатная норма багажа — одно место до 10 кг с общими габаритами до 158 см."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒推車與兒童安全座椅",
+   "text": "帶 12 歲以下兒童的旅客，可在額度外免費託運推車、提籃與其他兒童固定裝置。推車想用到登機前，請在報到櫃檯先告知。",
+   "source": "https://flyredwings.com/baggage/pravila-perevozki-bagazha-dlya-detej/",
+   "quote": "Бесплатно и дополнительно к багажу для детей до 12 лет можно перевозить детские коляски, люльки и другие удерживающие устройства."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "RU"
+   ],
+   "to": [
+    "RU"
+   ],
+   "scope": "domestic",
+   "title": "國內線加購託運行李",
+   "text": "國內線每段加購 1 件，三邊合計限 158 公分。起飛前 24 小時內購買較貴，轉機須逐段付費。23 至 32 公斤的行李不能在網站加購。",
+   "fee": "起飛 24 小時前 10／23／32 公斤 1,700／2,700／3,700 盧布起；24 小時內 2,500／3,500／5,000 盧布起",
+   "source": "https://flyredwings.com/baggage/dopolnitelnyj-bagazh/",
+   "quote": "Рейсы внутри РФ: до 10 кг от 1 700 ₽; от 10 до 23кг от 2 700 ₽; от 23 до 32 кг от 3 700 ₽"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線加購託運行李",
+   "text": "國際線每段加購 1 件，三邊合計限 158 公分。以色列、土耳其、喬治亞航線較貴（莫斯科茹科夫斯基往返以色列最貴），烏茲別克航線較便宜。23 至 32 公斤的行李不能在網站加購。轉機須逐段付費。",
+   "fee": "起飛 24 小時前 10／23／32 公斤 2,600／3,800／5,000 盧布起；24 小時內 4,200／4,800／6,000 盧布起",
+   "source": "https://flyredwings.com/baggage/dopolnitelnyj-bagazh/",
+   "quote": "Международные рейсы: до 10 кг от 2 600 ₽; от 10 до 23кг от 3 800 ₽; от 23 до 32 кг от 5 000 ₽"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重與單件上限",
+   "text": "免費行李超重 1 至 9 公斤，須在機場付超重費。運送條款規定單件超過 30 公斤屬超重行李，須事先取得航空公司同意並全額付費。",
+   "fee": "國內線 2,400 盧布起、國際線 3,000 盧布起",
+   "source": "https://flyredwings.com/baggage/dopolnitelnyj-bagazh/",
+   "quote": "Оплата за превышение веса от 1 до 9 кг, оформление только в аэропорту: от 2 400 ₽ / от 3 000 ₽",
+   "kg": 30
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分須先取得航空公司同意，並付超大費；超過 203 公分者不適用免費額度。",
+   "maxLinearCm": 158,
+   "fee": "6,000 盧布起",
+   "source": "https://flyredwings.com/baggage/dopolnitelnyj-bagazh/",
+   "quote": "При суммарных габаритах (длина + ширина + высота) больше 158 см требуется согласование с авиакомпанией."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "滑雪與雪板裝備",
+   "text": "Standard 與 Maximum 票種可額外免費託運一套滑雪裝備，限 23 公斤、不計尺寸，須先通知客服中心。Light 票種須付費。",
+   "kg": 23,
+   "fee": "Light：起飛 24 小時前國內線 2,700、國際線 3,800 盧布起；24 小時內 3,500、4,800 盧布起",
+   "source": "https://flyredwings.com/baggage/sportivnoe-snaryazhenie/",
+   "quote": "Комплект горнолыжного снаряжения весом до 23 кг (размер по сумме трех измерений игнорируется). На тарифе Стандарт и Максимум: бесплатно."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "自行車、高爾夫與其他運動器材",
+   "text": "自行車、高爾夫、曲棍球等運動器材，23 公斤以內且三邊合計超過 158 公分者須付費。",
+   "kg": 23,
+   "fee": "起飛 24 小時前國內線 3,700、國際線 5,000 盧布起；24 小時內 5,000、6,000 盧布起",
+   "source": "https://flyredwings.com/baggage/sportivnoe-snaryazhenie/",
+   "quote": "Велосипед, оборудование для гольфа, хоккея и другое спортивное оборудование весом до 23 кг ... от 3 700 ₽ | от 5 000 ₽"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "樂器在 40×30×20 公分以內可帶上機。更大的樂器須付費託運，或在買票時同步加購一個座位，票後不能單獨補買。",
+   "fee": "23 公斤內、超過 158 公分：國內線 3,700、國際線 5,000 盧布起；24 小時內 5,000、6,000 盧布起",
+   "source": "https://flyredwings.com/baggage/muzykalnye-instrumenty/",
+   "quote": "Для перевозки багажа в салоне габариты музыкального инструмента не должны превышать 40*30*20 см."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池只能手提，每人最多 2 個，每個不得超過 160 Wh，須個別防短路。不得放在頭頂置物櫃，也不得在機上充電；起降與滑行時不得供電給其他裝置。",
+   "source": "https://flyredwings.com/upload/PDF/pravila_perevozki_2026_10_07_rev_04.pdf",
+   "quote": "К перевозке на одного человека допускается не более двух индивидуально защищенных запасных батарей, включая внешние аккумуляторы."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "同行旅客合併行李",
+   "text": "同行、同目的地的旅客可以合併免費額度成一件，單件不得超過 30 公斤，不另收費。",
+   "kg": 30,
+   "source": "https://flyredwings.com/faq/bagazh/nestandartnyj-bagazh/",
+   "quote": "Вес одного места объединенного багажа не должен превышать тридцати килограммов"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物",
+   "text": "客艙寵物連同容器限 8 公斤；託運寵物最重 50 公斤，超過 23 公斤或三邊合計超過 203 公分時費用較高。",
+   "fee": "客艙國內線 4,000、國際線 5,000 盧布；託運 5,000 盧布，超標 9,200 盧布",
+   "source": "https://flyredwings.com/upload/redwings/services.pdf",
+   "quote": "Животное в кабину до 8 кг (с собой): 4 000 ₽ / 5 000 ₽; Животное в багажное отделение до 23 кг и до 203 см: 5 000 ₽"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅",
+   "text": "旅客使用的輪椅免費載運。拐杖、助行器與可收納的折疊輪椅可在手提額度外帶上機。",
+   "source": "https://flyredwings.com/upload/redwings/services.pdf",
+   "quote": "Инвалидная коляска: Бесплатно"
+  }
+ ],
+ "gaps": [
+  "英文版票種頁寫 Maximum 為 23 公斤加 10 公斤，俄文版票種頁、行李頁與 2026-12-08 版費用表均為 20 公斤加 10 公斤，本檔採俄文版。",
+  "滑雪裝備費用：票種頁寫 2,500／3,400 盧布，運動器材頁與費用表寫 2,700／3,500 盧布起，本檔採後者。",
+  "單件上限：運送條款寫 30 公斤、203 公分，加購頁則可買到 32 公斤、158 公分。實際以費用表為準。",
+  "包機（泰國、斯里蘭卡、土耳其、埃及、越南等）的託運額度由旅行社決定，官網未列數字。"
+ ]
+}

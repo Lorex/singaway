@@ -1,0 +1,471 @@
+{
+ "iata": "SZ",
+ "name": "索蒙航空",
+ "nameEn": "Somon Air",
+ "country": "TJ",
+ "website": "https://somonair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://somonair.com/en/baggage?data=9&destination=9",
+  "https://somonair.com/en/information?page=2&data=8",
+  "https://somonair.com/en/information?page=2&data=10",
+  "https://somonair.com/en/baggage?data=9&destination=7",
+  "https://somonair.com/en/baggage?data=9&destination=8",
+  "https://somonair.com/en/baggage?data=9&destination=10",
+  "https://somonair.com/en/baggage?data=9&destination=13",
+  "https://somonair.com/en/baggage?data=9&destination=15",
+  "https://somonair.com/en/baggage?data=9&destination=22",
+  "https://somonair.com/en/baggage?data=9&destination=23",
+  "https://somonair.com/en/baggage?data=9&destination=32",
+  "https://somonair.com/en/information?page=1&data=5",
+  "https://somonair.com/en/information?page=1&data=32",
+  "https://somonair.com/en/information?page=2&data=12",
+  "https://somonair.com/en/information?page=2&data=13",
+  "https://somonair.com/en/information?page=2&data=14",
+  "https://somonair.com/en/information?page=1&data=31"
+ ],
+ "notes": "官網逐城市公布額度，本次查過選單上所有航點。多數航線採計重制，經濟艙 20 公斤、商務艙 30 公斤。例外有兩條：伊斯坦堡飛塔吉克是 30／40 公斤，去程仍是 20／30 公斤；烏魯木齊線改採計件，經濟艙 1 件 23 公斤、商務艙 1 件 32 公斤。官網沒有依票種區分額度。未列出的航點以官網所稱「多數航線」的額度為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://somonair.com/en/information?page=2&data=8",
+   "quote": "Baggage transportation in the economy class — 20 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "TJ"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://somonair.com/en/baggage?data=9&destination=15",
+   "quote": "Dushanbe Khujand … Baggage Economy: 20 KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://somonair.com/en/information?page=2&data=8",
+   "quote": "Baggage transportation in the business class — 30 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "TJ"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://somonair.com/en/baggage?data=9&destination=15",
+   "quote": "Dushanbe Khujand … Baggage Business: 30 KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IST"
+   ],
+   "to": [
+    "TJ"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "oneWay": true,
+   "source": "https://somonair.com/en/baggage?data=9&destination=13",
+   "quote": "Istanbul Dushanbe … Baggage Economy: 30 KG Business: 40 KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IST"
+   ],
+   "to": [
+    "TJ"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "oneWay": true,
+   "source": "https://somonair.com/en/baggage?data=9&destination=13",
+   "quote": "Istanbul Dushanbe … Baggage Economy: 30 KG Business: 40 KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "URC"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://somonair.com/en/baggage?data=9&destination=22",
+   "quote": "Dushanbe Urumqi … Baggage Economy: 1 piece 23 KG Business: 1 piece 32 KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "URC"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 32,
+   "source": "https://somonair.com/en/baggage?data=9&destination=22",
+   "quote": "Dushanbe Urumqi … Baggage Economy: 1 piece 23 KG Business: 1 piece 32 KG"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "source": "https://somonair.com/en/information?page=1&data=31",
+   "quote": "a passenger can carry only one hand luggage no heavier than 7 kg in economy class and 10 kg in business class with dimensions of 55 x 40 x 25 centimeters"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "source": "https://somonair.com/en/information?page=1&data=31",
+   "quote": "a passenger can carry only one hand luggage no heavier than 7 kg in economy class and 10 kg in business class with dimensions of 55 x 40 x 25 centimeters"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒與兒童託運額度",
+   "text": "未滿 2 歲、不占位的嬰兒沒有免費託運額度。滿 2 歲的兒童額度與成人相同。",
+   "source": "https://somonair.com/en/information?page=2&data=10",
+   "quote": "For children younger than 2 years, traveling without a separate seat, there is no free baggage allowance."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車免費託運",
+   "text": "嬰兒車可免費運送。報到時由櫃檯加註在訂位並掛行李條，可推到登機梯旁再交運，抵達後在行李轉盤領取。",
+   "source": "https://somonair.com/en/information?page=1&data=31",
+   "quote": "Is it possible to transport a baby stroller or wheelchair … for free? Yes, transportation is free."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅、拐杖與醫療用品免費",
+   "text": "行動不便旅客的折疊輪椅、拐杖與醫療用品免費運送，不計入託運額度。拐杖、手杖和助行器可帶進客艙，輪椅放貨艙。特殊協助須在起飛前至少 48 小時與航空公司確認。",
+   "source": "https://somonair.com/en/information?page=1&data=5",
+   "quote": "medical preparations, folding chair (wheelchair), crutches are carried free of charge and are not included in the free baggage allowance"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材計入免費託運額度，超出的部分按公斤收超重費。滑雪用具與自行車視為超大行李，依重量按超重費率逐公斤計費。",
+   "source": "https://somonair.com/en/information?page=2&data=13",
+   "quote": "Ski equipment and bicycles are accepted for transportation as oversized baggage, and are charged at the rate of excess baggage per kilogram."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "連硬盒 7 公斤以內的小型樂器可當手提行李。較大的樂器可裝硬盒託運，或加買座位帶進客艙，上限為連盒 75 公斤、120×50×30 公分。",
+   "kg": 75,
+   "source": "https://somonair.com/en/information?page=2&data=14",
+   "quote": "A musical instrument including the protection case shall not exceed 75 kg, and shall not have dimensions above 120 x 50 x 30 cm."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "TJ",
+    "UZ"
+   ],
+   "title": "國內線與塔什干線超重費",
+   "text": "杜尚別往返苦盞、杜尚別往返塔什干，超出免費額度的行李每公斤收 1 歐元。",
+   "scope": "all",
+   "fee": "EUR 1/公斤",
+   "source": "https://somonair.com/en/baggage?data=9&destination=15",
+   "quote": "Dushanbe Khujand … Excess baggage.: 1 € / KG"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "KZ",
+    "KG",
+    "IN",
+    "IR"
+   ],
+   "title": "中亞、印度與伊朗線超重費",
+   "text": "往返阿拉木圖、阿斯塔納、比什凱克、德里與德黑蘭的航線，超出免費額度的行李每公斤收 3 歐元。",
+   "fee": "EUR 3/公斤",
+   "source": "https://somonair.com/en/baggage?data=9&destination=7",
+   "quote": "Dushanbe Almaty … Excess baggage.: 3 € / KG"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "RU"
+   ],
+   "title": "俄羅斯線超重費",
+   "text": "莫斯科與聖彼得堡線雙向每公斤 4 歐元。其他俄羅斯城市由塔吉克出發為 3 歐元，由俄羅斯出發為 4 歐元。",
+   "fee": "EUR 3–4/公斤",
+   "source": "https://somonair.com/en/baggage?data=9&destination=10",
+   "quote": "Dushanbe Ekaterinburg … Excess baggage.: 3 € / KG … Ekaterinburg Dushanbe … Excess baggage.: 4 € / KG"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "IST"
+   ],
+   "title": "伊斯坦堡線超重費",
+   "text": "杜尚別飛伊斯坦堡，超出免費額度每公斤收 4 歐元；伊斯坦堡飛杜尚別每公斤收 5 歐元。",
+   "fee": "EUR 4–5/公斤",
+   "source": "https://somonair.com/en/baggage?data=9&destination=13",
+   "quote": "Dushanbe Istanbul … Excess baggage.: 4 € / KG … Istanbul Dushanbe … Excess baggage.: 5 € / KG"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "AE",
+    "SA",
+    "DE"
+   ],
+   "title": "杜拜、吉達與慕尼黑線超重費",
+   "text": "每公斤費用：杜尚別飛杜拜 3 歐元，杜拜飛杜尚別 10 美元；吉達線雙向 7 美元；慕尼黑線雙向 7 歐元。",
+   "fee": "杜拜 EUR 3／USD 10、吉達 USD 7、慕尼黑 EUR 7（每公斤）",
+   "source": "https://somonair.com/en/baggage?data=9&destination=8",
+   "quote": "Dubai Dushanbe … Excess baggage.: 10 $ / KG"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "URC"
+   ],
+   "title": "烏魯木齊線加購行李",
+   "text": "烏魯木齊線採計件制。杜尚別出發：第 2 件 23 公斤內 70 美元，第 3 件起每件 32 公斤內 185 美元。烏魯木齊出發：第 2 件起每件 32 公斤內 185 美元。",
+   "fee": "USD 70／185 每件",
+   "source": "https://somonair.com/en/baggage?data=9&destination=22",
+   "quote": "2nd piece up to 23kg - 70$ 3rd piece and above up to 32kg – $185"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大、超重行李須經同意",
+   "text": "超件、超大或超重行李須經索蒙航空同意才收，航空公司可拒收。大件、易碎或貴重物品可另買座位放客艙，每個座位上限 75 公斤。",
+   "source": "https://somonair.com/en/information?page=2&data=8",
+   "quote": "Excess/oversized/overweight baggage is accepted for transportation only with Somon Air approval."
+  },
+  {
+   "category": "route",
+   "from": [
+    "TJ"
+   ],
+   "to": [
+    "SA"
+   ],
+   "title": "吉達線滲滲泉水",
+   "text": "吉達線旅客除一般託運額度外，另列有 1 瓶 5 公升的滲滲泉水。",
+   "source": "https://somonair.com/en/baggage?data=9&destination=32",
+   "quote": "Business: 30 KG * 1 bottle of water (5 liters) \"Zam Zam\""
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "合作航空營運的航班",
+   "text": "航班由合作航空營運時額度可能不同。官網建議以商務艙 2 件合計 30 公斤（每件不超過 23 公斤）、經濟艙 1 件 20 公斤估算。",
+   "source": "https://somonair.com/en/information?page=2&data=10",
+   "quote": "In that case you can assume it to be two items totalling 30kg for business class (with the weight of any single item not more than 23kg), or one item up to 20kg for economy class."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "連籠 5 公斤以內的貓狗可進客艙，籠子上限 32×43×20 公分。更重者與其他寵物放貨艙，連籠上限 50 公斤、120×80×80 公分。按超重費率的 2 倍收費，導盲犬免費。杜尚別飛杜拜不收託運寵物。",
+   "fee": "超重費率的 2 倍",
+   "source": "https://somonair.com/en/information?page=1&data=32",
+   "quote": "Animals are transported for a fee and are charged at twice the rate of excess baggage."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝託運",
+   "text": "運動、狩獵與自衛槍枝須有主管機關許可，訂票時告知，退膛裝箱後託運，按超重行李計費，另可能收每件最高 100 歐元處理費。旅客須在起飛前 2 小時到機場。",
+   "fee": "每件最高 EUR 100",
+   "source": "https://somonair.com/en/information?page=2&data=12",
+   "quote": "Additional fees may apply for processing and accompanying luggage with the weapons and cartridges for them - up to EUR 100 per item."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李外可帶的個人物品",
+   "text": "除手提行李外，還可帶手提包、筆電、小型相機、大衣、雨傘或手杖、書報、花束和免稅店購物袋等隨身物品。",
+   "source": "https://somonair.com/en/information?page=2&data=8",
+   "quote": "Additionally, passengers are allowed to carry the following personal items: handbag"
+  }
+ ],
+ "gaps": [
+  "官網沒有公布行動電源與鋰電池規定，常見問答只寫禁止攜帶含液體的電池。",
+  "官網沒有公布託運行李的單件重量上限與尺寸上限，只說超大、超重須經同意。",
+  "庫洛布（TJU）列在選單中，但頁面沒有額度資料，國內線以杜尚別—苦盞為準。",
+  "伊斯坦堡出發經杜尚別轉機到第三國的額度，官網沒有說明，目前只對塔吉克終點套用 30／40 公斤。",
+  "烏魯木齊頁同時列出每公斤 5 美元與計件加購價，沒有說明何時適用哪一種。",
+  "舊資料只有塔什干線，現已補上其他航線、國內線與手提規則。",
+  "官網「帶兒童搭機」頁讀取時沒有內容，嬰兒規定取自運送條件頁與常見問答。"
+ ]
+}

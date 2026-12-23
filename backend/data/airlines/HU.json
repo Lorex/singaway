@@ -1,0 +1,1399 @@
+{
+ "iata": "HU",
+ "name": "海南航空",
+ "nameEn": "Hainan Airlines",
+ "country": "CN",
+ "website": "https://www.hainanairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+  "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CABA",
+  "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CXXL",
+  "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=SBAG",
+  "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=BARE",
+  "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TWAM",
+  "https://www.hainanairlines.com/go/DOCS/GCIC_DOC/GCIC20261015CN.pdf",
+  "https://www.hnair.com/lvxingxinxi/cxzb/ysztj/mfxljyzxlfxz/202111/P020260902474800818577.pdf",
+  "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CEPT"
+ ],
+ "notes": "適用全程由海南航空實際承運的航班，共享與聯運航班以客票為準。國際額度採 2026 年 9 月 2 日起的版本。國際經濟艙依四種品牌運價分級，航線不同額度不同。非品牌運價的一般經濟艙，美洲與西南太平洋航線為 2 件，歐洲、中東、非洲與亞洲航線為 1 件，都落在品牌運價範圍內。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "Basic Economy",
+    "Standard Economy",
+    "Flexible Economy"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Class"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "国内航线 经济舱 20公斤（44磅）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "国内航线 公务舱 30公斤（66磅）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "公务舱 两件（每件行李重量不超过32公斤/70磅，长、宽、高三边之和不超过158厘米/62英寸）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN",
+    "@MIDDLE_EAST",
+    "EG",
+    "SD",
+    "@SUB_SAHARAN_AFRICA",
+    "LY",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS"
+   ],
+   "except": [
+    "GU",
+    "FM",
+    "MH",
+    "MP",
+    "PW"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "美洲与亚洲、欧洲、中东、非洲、西南太平洋之间 超经舱 两件（每件行李重量不超过23公斤/50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE",
+    "@CAUCASUS"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS"
+   ],
+   "except": [
+    "RU"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "欧洲区域内（除俄罗斯） 经济舱 一件（每件行李重量不超过23公斤/50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Class",
+    "经济舱",
+    "經濟艙"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "非品牌運價的一般經濟艙；未列入品牌運價表的亞洲航線才會用到。",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "亚洲区域[国际品牌运价产品除外] 经济舱 一件（每件行李重量不超过23公斤/50磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK",
+    "MO",
+    "TW",
+    "TH",
+    "MY",
+    "ID"
+   ],
+   "pieces": 0,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国大陆=中国港澳台航线；中国=泰国、马来西亚、印度尼西亚航线：无免费托运行李额／一件／一件／两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK",
+    "MO",
+    "TW",
+    "TH",
+    "MY",
+    "ID"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国大陆=中国港澳台航线；中国=泰国、马来西亚、印度尼西亚航线：无免费托运行李额／一件／一件／两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "HK",
+    "MO",
+    "TW",
+    "TH",
+    "MY",
+    "ID"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国大陆=中国港澳台航线；中国=泰国、马来西亚、印度尼西亚航线：无免费托运行李额／一件／一件／两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国=日本航线：特惠一件；基础、标准、灵活经济舱两件（每件不超过23公斤）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙",
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国=日本航线：特惠一件；基础、标准、灵活经济舱两件（每件不超过23公斤）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙",
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "KR"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国=韩国航线：特惠、基础、标准经济舱一件；灵活经济舱两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国=韩国航线：特惠、基础、标准经济舱一件；灵活经济舱两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "SG"
+   ],
+   "pieces": 0,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国=新加坡航线：特惠无免费托运行李额；基础一件；标准、灵活两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "SG"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国=新加坡航线：特惠无免费托运行李额；基础一件；标准、灵活两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙",
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "SG"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国=新加坡航线：特惠无免费托运行李额；基础一件；标准、灵活两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "LA",
+    "VN",
+    "PH",
+    "KH"
+   ],
+   "pieces": 0,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国=老挝、越南、菲律宾、柬埔寨航线：特惠无免费托运行李额；基础、标准、灵活一件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙",
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "LA",
+    "VN",
+    "PH",
+    "KH"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中国=老挝、越南、菲律宾、柬埔寨航线：特惠无免费托运行李额；基础、标准、灵活一件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "VVO",
+    "KHV",
+    "UUS",
+    "PKC",
+    "IKT",
+    "OVB",
+    "KJA",
+    "OMS",
+    "TJM",
+    "HTA",
+    "UUD",
+    "GDX",
+    "YKS",
+    "BQS",
+    "BTK",
+    "TOF",
+    "KEJ",
+    "BAX",
+    "NOZ",
+    "ABA",
+    "SGC",
+    "NJC",
+    "NUX",
+    "NSK",
+    "NYM",
+    "DYR",
+    "KXK",
+    "RGK",
+    "KYZ"
+   ],
+   "pieces": 0,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "俄罗斯（乌拉尔山以东，包括不限于符拉迪沃斯托克）与亚洲之间：无／一件／一件／一件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙",
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "VVO",
+    "KHV",
+    "UUS",
+    "PKC",
+    "IKT",
+    "OVB",
+    "KJA",
+    "OMS",
+    "TJM",
+    "HTA",
+    "UUD",
+    "GDX",
+    "YKS",
+    "BQS",
+    "BTK",
+    "TOF",
+    "KEJ",
+    "BAX",
+    "NOZ",
+    "ABA",
+    "SGC",
+    "NJC",
+    "NUX",
+    "NSK",
+    "NYM",
+    "DYR",
+    "KXK",
+    "RGK",
+    "KYZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "俄罗斯（乌拉尔山以东，包括不限于符拉迪沃斯托克）与亚洲之间：无／一件／一件／一件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙",
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "RU"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "VVO",
+    "KHV",
+    "UUS",
+    "PKC",
+    "IKT",
+    "OVB",
+    "KJA",
+    "OMS",
+    "TJM",
+    "HTA",
+    "UUD",
+    "GDX",
+    "YKS",
+    "BQS",
+    "BTK",
+    "TOF",
+    "KEJ",
+    "BAX",
+    "NOZ",
+    "ABA",
+    "SGC",
+    "NJC",
+    "NUX",
+    "NSK",
+    "NYM",
+    "DYR",
+    "KXK",
+    "RGK",
+    "KYZ",
+    "SVX",
+    "CEK"
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "俄罗斯（乌拉尔山以西，包括不限于圣彼得堡、莫斯科）与亚洲之间：一件／一件／两件／两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙",
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "RU"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "VVO",
+    "KHV",
+    "UUS",
+    "PKC",
+    "IKT",
+    "OVB",
+    "KJA",
+    "OMS",
+    "TJM",
+    "HTA",
+    "UUD",
+    "GDX",
+    "YKS",
+    "BQS",
+    "BTK",
+    "TOF",
+    "KEJ",
+    "BAX",
+    "NOZ",
+    "ABA",
+    "SGC",
+    "NJC",
+    "NUX",
+    "NSK",
+    "NYM",
+    "DYR",
+    "KXK",
+    "RGK",
+    "KYZ",
+    "SVX",
+    "CEK"
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "俄罗斯（乌拉尔山以西，包括不限于圣彼得堡、莫斯科）与亚洲之间：一件／一件／两件／两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙",
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "@MIDDLE_EAST",
+    "EG",
+    "SD",
+    "@SUB_SAHARAN_AFRICA",
+    "LY"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中东与亚洲之间、非洲与亚洲之间[经欧洲中转除外]：一件／一件／两件／两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙",
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "@MIDDLE_EAST",
+    "EG",
+    "SD",
+    "@SUB_SAHARAN_AFRICA",
+    "LY"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "中东与亚洲之间、非洲与亚洲之间[经欧洲中转除外]：一件／一件／两件／两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙"
+   ],
+   "from": [
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN",
+    "@MIDDLE_EAST",
+    "EG",
+    "SD",
+    "@SUB_SAHARAN_AFRICA",
+    "LY"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "GU",
+    "FM",
+    "MH",
+    "MP",
+    "PW"
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "西南太平洋与欧洲、俄罗斯、中东、非洲、亚洲之间：特惠一件；基础、标准、灵活两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙",
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN",
+    "@MIDDLE_EAST",
+    "EG",
+    "SD",
+    "@SUB_SAHARAN_AFRICA",
+    "LY"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "GU",
+    "FM",
+    "MH",
+    "MP",
+    "PW"
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "西南太平洋与欧洲、俄罗斯、中东、非洲、亚洲之间：特惠一件；基础、标准、灵活两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙"
+   ],
+   "from": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN",
+    "@MIDDLE_EAST",
+    "EG",
+    "SD",
+    "@SUB_SAHARAN_AFRICA",
+    "LY",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "GU",
+    "FM",
+    "MH",
+    "MP",
+    "PW"
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "美洲与亚洲、欧洲、俄罗斯、中东、非洲、西南太平洋之间：特惠一件；基础、标准、灵活两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙",
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "@US_CANADA",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN",
+    "@SOUTH_AMERICA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA",
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN",
+    "@MIDDLE_EAST",
+    "EG",
+    "SD",
+    "@SUB_SAHARAN_AFRICA",
+    "LY",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "GU",
+    "FM",
+    "MH",
+    "MP",
+    "PW"
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "美洲与亚洲、欧洲、俄罗斯、中东、非洲、西南太平洋之间：特惠一件；基础、标准、灵活两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light Economy",
+    "特惠经济舱",
+    "特惠經濟艙"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 0,
+   "except": [
+    "RU"
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "欧洲与亚洲之间[经中东中转除外]：特惠无免费托运行李额；基础、标准一件；灵活两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic Economy",
+    "基础经济舱",
+    "基礎經濟艙",
+    "Standard Economy",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "RU"
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "欧洲与亚洲之间[经中东中转除外]：特惠无免费托运行李额；基础、标准一件；灵活两件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible Economy",
+    "灵活经济舱",
+    "靈活經濟艙"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@CENTRAL_ASIA"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "RU"
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "欧洲与亚洲之间[经中东中转除外]：特惠无免费托运行李额；基础、标准一件；灵活两件"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    30,
+    30,
+    20
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CABA",
+   "quote": "国内航班 公务舱2件、经济舱1件，7千克（15磅），不超过55厘米×40厘米×20厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    30,
+    30,
+    20
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CABA",
+   "quote": "国际或地区航班（美国出港航班除外）公务舱2件、经济舱1件，10千克（22磅），总和不超过115厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    30,
+    30,
+    20
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CABA",
+   "quote": "国内航班 公务舱2件、经济舱1件，7千克（15磅），不超过55厘米×40厘米×20厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    30,
+    30,
+    20
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CABA",
+   "quote": "国际或地区航班（美国出港航班除外）公务舱2件、经济舱1件，10千克（22磅），总和不超过115厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    30,
+    30,
+    20
+   ],
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CABA",
+   "quote": "美国出港航班 公务舱、经济舱 1件 10千克（22磅） 总和不超过115厘米（45英寸）"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒託運",
+   "text": "持嬰兒票可免費託運 1 件 10 公斤以內、三邊合計 115 公分以內的行李，另可免費託運一輛折疊式嬰兒車或搖籃。嬰兒車折疊後在 55×40×20 公分以內可帶入客艙。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.hnair.com/lvxingxinxi/cxzb/ysztj/mfxljyzxlfxz/202111/P020260902474800818577.pdf",
+   "quote": "婴儿客票免费托运行李额为一件，重量不超过10公斤（22磅），三边之和不得超过115厘米（45英寸）",
+   "maxLinearCm": 115
+  },
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線嬰兒車",
+   "text": "不占位嬰兒沒有免費託運額度，但可帶一輛折疊式嬰兒推車；超過 55×40×20 公分的嬰兒車須改為免費託運。",
+   "scope": "domestic",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "不占座婴儿无免费行李额，可携带一辆便携式可折叠婴儿推车等类似设备用品"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運",
+   "text": "只收貓狗，國內線另收兔與鴨。連籠上限 32 公斤、121×81×88 公分，不能抵免費行李額，國內線每公斤收經濟艙全價的 1.5%。國內線、北京與海口往返曼谷、海口往返首爾等部分航線另有進客艙服務，須電話預約。",
+   "kg": 32,
+   "fee": "國際線每籠人民幣 3900 元（8 公斤內）、5200 元（23 公斤內）、7800 元（32 公斤內）",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TWAM",
+   "quote": "每个独立包装的宠物和宠物箱的合计重量(含宠物箱内的食物和水)不得超过32kg（含）"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線單件重量與超重費",
+   "text": "單件上限 32 公斤。經濟艙行李超過 23 公斤按航線收超重費，超件、超重、超大同時發生時累加計費。台灣出發亞洲線收新台幣 1040 元（28 公斤內）或 2570 元（32 公斤內）。",
+   "scope": "international",
+   "kg": 32,
+   "fee": "中國出發 23–28／28–32 公斤：台港澳與東南亞 210／520 元；日韓 280／690 元；歐洲 500／1000 元；美國 1000／1400 元（人民幣）",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CXXL",
+   "quote": "单件托运行李重量上限不得超过32公斤（70磅）"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超大行李",
+   "text": "三邊合計超過 158 公分須付超大費，上限 203 公分，再大須改走貨運。",
+   "scope": "international",
+   "maxLinearCm": 203,
+   "fee": "多數航線每件人民幣 1000 元，歐洲區域內 110 英鎊／130 歐元",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CXXL",
+   "quote": "三边尺寸之和不得超过203厘米（80英寸）"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超件費",
+   "text": "超過免費件數時按件收費，第二件起較貴。此收費表適用 2026 年 12 月 18 日起的航班。台灣出發亞洲線（日韓除外）第一件新台幣 4450 元，第二件起 5940 元。",
+   "scope": "international",
+   "fee": "第一／第二件起：亞洲 900／1200 元；日韓、歐洲、紐澳 1300／2200 元；中東 1100／1600 元；加拿大 1600／2200 元；美國 1800／2400 元（人民幣）",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CXXL",
+   "quote": "此政策自2026年12月18日起生效，超限行李收费标准自生效之日起按客票航班日期执行"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線超重費與單件上限",
+   "text": "國內線按公斤計費，超出免費額度的部分每公斤收當日經濟艙單程公布票價的 1.5%。每件須在 2 至 50 公斤、100×60×40 公分以內。",
+   "scope": "domestic",
+   "kg": 50,
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CXXL",
+   "quote": "每公斤按照实际旅行方向、旅行当日海南航空经济舱单程公布运价的1.5%计收"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線高爾夫、滑雪與自行車",
+   "text": "高爾夫、滑雪用具、自行車、釣具與潛水裝備等，1 件 23 公斤且三邊合計 203 公分以內可計入免費件數。高爾夫與滑雪用具超出的第一件按超件費 50% 計。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 23,
+   "fee": "23–32 公斤或超尺寸 1200 元／件；32–45 公斤須經同意，2000 元／件（人民幣）",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=SBAG",
+   "quote": "仅限1件计入免费行李额（并占用免费行李额）：用具总重量不超过23公斤，三边之和不超过203厘米"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板、獨木舟與雪橇",
+   "text": "衝浪板、皮划艇、獨木舟、滑翔器材、撐竿、帆板與雪橇不計入免費行李額，須單獨付費。",
+   "fee": "國際線每件人民幣 2000 元（23 公斤內）、3600 元（32 公斤內）、4600 元（45 公斤內，須經同意）",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=SBAG",
+   "quote": "雪橇、冲浪板/滑浪板、皮划艇、悬挂式滑翔器材、独木舟、皮筏、撑杆、帆板 不计入免费行李额"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線運動器材與樂器",
+   "text": "高爾夫、滑雪用具、自行車、潛水裝備與樂器等，三邊合計 203 公分以內可計入免費額度，超重部分照一般超重費計。超過 203 公分者，以及衝浪板、獨木舟、雪橇等，按件收費。單件超過 32 公斤須經同意。",
+   "scope": "domestic",
+   "maxLinearCm": 203,
+   "fee": "每件人民幣 60 元（3 公斤內）、160（8 內）、290（15 內）、490（23 內）、690（32 內）、990（50 內）",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=SBAG",
+   "quote": "特殊行李包装后三边之和不超过203厘米（含）可计入免费行李额；重量超出免费行李额部分按普通超额行李费计收"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器可計入 1 件免費託運額度，須用硬殼箱包裝，損壞免責。買占位行李票帶入客艙時每件上限 75 公斤，大型樂器尺寸上限 145×50×30 公分。",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=SBAG",
+   "quote": "超大乐器作为占座行李时，含包装在内的长、宽、高三边分别不得超过145CM（57英寸）、50CM（20英寸）、30CM（12英寸）"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "行動電源與備用電池只能隨身帶，每人最多 2 個行動電源。100Wh 內免申請，100 至 160Wh 須經同意，超過 160Wh 禁止。機上禁止使用或充電。中國境內航班須有清楚 3C 標誌且未被召回。",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=BARE",
+   "quote": "每人最多可携带2块充电宝…严禁在托运行李中携带…禁止携带没有3C标志、3C标志不清晰"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "必須依賴輪椅行動的旅客，可在免費額度外免費託運一部輪椅。柺杖、手杖與義肢可免費帶入客艙。電動輪椅須事先聯絡並符合電池規定。",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=SBAG",
+   "quote": "对于必须依赖轮椅活动的乘客…在免费托运行李限额之外，再给予免费托运一部轮椅的关爱服务"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "金鵬俱樂部會員加額",
+   "text": "國際線白金、金、銀卡會員在原艙等額度外加 1 件。國內線白金與金卡加 30 公斤，銀卡加 20 公斤。",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "金鹏白金卡、金卡、银卡贵宾会员在客票相应舱位的免费行李额基础上额外增加1件免费托运行李"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國內接國際線",
+   "text": "國內段與國際段都由海南航空承運，且國內轉機在 24 小時內時，國內段的託運行李比照國際線額度。",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=CXXL",
+   "quote": "国内转机点转机时间在24小时以内时，国内航段的免费行李额按照国际段标准执行"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "經歐洲或中東轉機的行程",
+   "text": "亞洲經歐洲轉往俄羅斯、中東、非洲或美加時，經濟艙額度較低：特惠無、基礎與標準 1 件、靈活 2 件。亞洲與歐洲、俄羅斯、非洲間經中東轉機則為 1、1、2、2 件，每件 23 公斤。",
+   "cabins": [
+    "economy"
+   ],
+   "scope": "international",
+   "source": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=CN&SITE=CBHZCBHZ&PAGE=TYXL",
+   "quote": "亚洲经欧洲至美加：无免费托运行李额／一件／一件／两件"
+  }
+ ],
+ "gaps": [
+  "超級經濟艙官網只列美洲往返其他各洲的額度，中國國內線與其他航線未公布；手提行李表也沒有列超級經濟艙。",
+  "未列入品牌運價表的亞洲航線（例如哈薩克、尼泊爾、馬爾地夫），官網只公布一般經濟艙 1 件，依此列為完整額度；是否另售不含行李的特惠票，官網未說明。",
+  "IATA 一區與三區之間經二區的行程，官網只寫以訂位系統顯示為準；同頁品牌運價表另列亞洲經歐洲至美加，已寫入 special。",
+  "葉卡捷琳堡與車里雅賓斯克位於烏拉山分界附近，官網未說明屬東側或西側，未列額度。",
+  "舊資料缺韓國、新加坡、越南、寮國、菲律賓、柬埔寨與各長程航線，也缺商務艙與國內線，已全數補上；原有數字與官網一致。",
+  "可帶入客艙的嬰兒車尺寸，託運頁寫三邊合計 115 公分且 10 公斤內，手提頁與 2026 年 9 月 PDF 寫折疊後 55×40×20 公分，採後者。",
+  "學生票加件只查到舊文件與限定航線的說明，沒有現行通則，未列入。"
+ ]
+}

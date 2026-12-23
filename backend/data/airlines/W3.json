@@ -1,0 +1,293 @@
+{
+ "iata": "W3",
+ "name": "阿里克航空",
+ "nameEn": "Arik Air",
+ "country": "NG",
+ "website": "https://www.arikair.com/",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.arikair.com/",
+  "https://www.arikair.com/terms-and-conditions.html",
+  "https://aifly.one/guides/arik-air-baggage-allowance/",
+  "https://baggagepolicies.com/arik-air-baggage-policy/",
+  "https://www.flightconnections.com/route-map-arik-air-w3"
+ ],
+ "notes": "官網寫明只飛奈及利亞國內線，訂位選單也只有國內機場。手提、單件上限與特殊行李出自官網首頁的 Baggage Policy 與運送條款；官網把託運額度放在未公開連結的「Checked Baggage Policy document」，因此經濟艙 20 公斤、商務艙 30 公斤是第三方資料，請以機票標示為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "totalKg": 20,
+   "source": "https://baggagepolicies.com/arik-air-baggage-policy/",
+   "quote": "Arik Air’s checked baggage allowance is 20 kg for Economy Class and 30 kg for Business Class.",
+   "notes": "第三方資料，官網未公開數字"
+  },
+  {
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "totalKg": 30,
+   "source": "https://baggagepolicies.com/arik-air-baggage-policy/",
+   "quote": "Arik Air’s checked baggage allowance is 20 kg for Economy Class and 30 kg for Business Class.",
+   "notes": "第三方資料，官網未公開數字"
+  }
+ ],
+ "carry": [
+  {
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    38,
+    33,
+    23
+   ],
+   "source": "https://www.arikair.com/",
+   "quote": "For all Arik Air flights, the hand baggage allowance is ONE PIECE weighing a maximum of 6kg in weight ONLY."
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "source": "https://www.arikair.com/",
+   "quote": "For all Arik Air flights, the hand baggage allowance is ONE PIECE weighing a maximum of 6kg in weight ONLY."
+  },
+  {
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "scope": "domestic",
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    38,
+    33,
+    23
+   ],
+   "source": "https://www.arikair.com/",
+   "quote": "For all Arik Air flights, the hand baggage allowance is ONE PIECE weighing a maximum of 6kg in weight ONLY."
+  },
+  {
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "source": "https://www.arikair.com/",
+   "quote": "For all Arik Air flights, the hand baggage allowance is ONE PIECE weighing a maximum of 6kg in weight ONLY."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒沒有託運額度",
+   "text": "嬰兒沒有免費託運額度，只能帶手提行李。旅途所需的嬰兒食品，以及 1 個手提嬰兒床或折疊式嬰兒車，列在可帶上機的物品中。",
+   "source": "https://www.arikair.com/",
+   "quote": "There is no checked in baggage allowance for infants, only hand baggage will be accepted."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件託運上限 30 公斤",
+   "text": "每件託運行李不得超過 30 公斤，超過就不收。這是單件上限，不是免費額度；免費額度以機票標示為準。官網另列拉哥斯–自由城–班竹–達卡航線不受此限，但目前沒有飛航。",
+   "source": "https://www.arikair.com/",
+   "quote": "Arik Air will not accept baggage that exceeds 30kg (661bs) in weight, per any single piece of baggage",
+   "kg": 30
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "超重費與件數上限",
+   "text": "超過免費額度要付超重費，並視班機空間承運；每人最多託運 10 件。2025 年 3 月 1 日起超重費另加增值稅（VAT）。費率請向航空公司確認。",
+   "source": "https://www.arikair.com/",
+   "quote": "The total number of bags allowed for any passenger is up to 10 pieces per passenger."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "線上加購超重行李",
+   "text": "持已確認機票的旅客可在符合條件的班機線上加購超重行李。加購只限該日該班機使用，不能轉給其他旅客；班機起飛後不退費，航空公司取消班機或無法提供服務時除外。",
+   "source": "https://www.arikair.com/",
+   "quote": "Excess Baggage purchased online is valid only for the flight and date for which it was purchased and is non-transferable to another passenger."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "運動器材",
+   "text": "滑雪用具、高爾夫球袋、衝浪板、風浪板與自行車可以託運，但須有空間並支付特殊行李附加費。請先向客服或票務櫃檯確認。",
+   "source": "https://www.arikair.com/",
+   "quote": "It is permitted to transport ski equipment, golf bags, surfs and windsurfs, bicycle etc, as registered baggage against space availability and payment of special excess baggage supplement."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "易損樂器帶上機",
+   "text": "不適合放貨艙的精緻樂器若超出手提限制，須事先告知並取得同意才能帶進客艙，可能要另外付費。",
+   "source": "https://www.arikair.com/",
+   "quote": "Objects not suitable for carriage in the cargo compartment (such as delicate musical instruments)"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與柺杖",
+   "text": "行動不便旅客所需的 1 台折疊式輪椅、柺杖或類似輔具，列在可帶上機的物品中。需要協助的旅客請在購票前先聯絡客服。",
+   "source": "https://www.arikair.com/",
+   "quote": "One folding wheelchair, a set of crutches or similar devices"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "不可放進託運行李的物品",
+   "text": "現金、珠寶、電腦、個人電子產品、重要文件、鑰匙、旅途中需要的藥品，以及易碎或易腐物品都不可放進託運行李。",
+   "source": "https://www.arikair.com/",
+   "quote": "In your checked baggage, you must not include fragile or perishable items, valuable items"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "攜帶動物",
+   "text": "動物須在訂位時先取得航空公司同意，並遵守其規定的程序與條件，否則不予承運。",
+   "source": "https://www.arikair.com/",
+   "quote": "No animals will be accepted by us for carriage without our prior agreement at the time of booking"
+  }
+ ],
+ "gaps": [
+  "官網沒有公開各艙託運額度；20／30 公斤只有兩個第三方網站支持。官方訂位系統封鎖查詢，無法核對票價內含額度，也無法確認現在是否仍販售商務艙。",
+  "官網仍保留區域與國際線手提尺寸，但目前沒有國際線航班，國際線託運額度未收錄。",
+  "第三方稱國際線手提 12 公斤，現行官網寫所有航班一律 6 公斤，採官網。",
+  "官網列出手提包或筆電可帶上機，又寫只能帶 1 件手提行李，是否另有個人物品額度不明，未填。",
+  "超重費率（第三方稱國內線每公斤 1,100 奈拉起）、託運尺寸上限與行動電源規定，官網查不到。"
+ ]
+}

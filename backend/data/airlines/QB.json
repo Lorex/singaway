@@ -1,0 +1,307 @@
+{
+ "iata": "QB",
+ "name": "格什姆航空",
+ "nameEn": "Qeshm Air",
+ "country": "IR",
+ "website": "https://www.qeshm-air.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://apps.qeshm-air.com/ibe/",
+  "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=21&lang=fa",
+  "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=15&lang=fa",
+  "https://www.qeshm-air.com/web2/knowledge.asp?ctype=guide&cid=5106&lang=fa",
+  "https://www.qeshm-air.com/web2/knowledge.asp?ctype=guide&cid=5779&lang=fa",
+  "https://www.qeshm-air.com/web2/knowledge.asp?ctype=guide&cid=5780&lang=fa",
+  "https://www.qeshm-air.com/web2/knowledge.asp?ctype=fleet&lang=fa"
+ ],
+ "notes": "官網規定頁只寫明杜拜航線的託運額度。其他額度取自官方訂位系統 2026 年 12 月下旬至 2027 年 1 月初的航班：伊斯坦堡、葉里溫、納傑夫航線與四條國內線，同艙各票價額度一致。以總重計算，請以機票所列為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://apps.qeshm-air.com/ibe/",
+   "quote": "IKA-IST、IKA-EVN、IKA-NJF: \"CabinClass\":\"Economy Class\",\"BaggageAllowanceWeight\":30"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "source": "https://apps.qeshm-air.com/ibe/",
+   "quote": "IKA-EVN、IKA-NJF: \"CabinClass\":\"Business Class\",\"BaggageAllowanceWeight\":40"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "DXB"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=21&lang=fa",
+   "quote": "میزان بار مجاز  کلاس های اقتصادی و تجاری  از /به دبی  به ترتیب 30 و 40 کیلو می باشد"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "DXB"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=21&lang=fa",
+   "quote": "میزان بار مجاز  کلاس های اقتصادی و تجاری  از /به دبی  به ترتیب 30 و 40 کیلو می باشد"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "IR"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://apps.qeshm-air.com/ibe/",
+   "quote": "THR-MHD、THR-KIH、THR-GSM、THR-BND: \"CabinClass\":\"Economy Class\",\"BaggageAllowanceWeight\":20"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=21&lang=fa",
+   "quote": "مسافرین مجاز به حمل  فقط یک ساک دستی (20*55*40) و یا حدود 5 کیلو برای مسافران عادی و 7 کیلو برای مسافران بیزنس کلاس  می باشد."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=21&lang=fa",
+   "quote": "مسافرین مجاز به حمل  فقط یک ساک دستی (20*55*40) و یا حدود 5 کیلو برای مسافران عادی و 7 کیلو برای مسافران بیزنس کلاس  می باشد."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "嬰兒的託運額度為 10 公斤。",
+   "kg": 10,
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=21&lang=fa",
+   "quote": "میزان بار نوزاد معادل 10 کیلوگرم  می باشد"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車",
+   "text": "嬰兒車以一般方式交運時會掛上限制責任標籤，損壞時航空公司不負賠償責任。",
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=15&lang=fa",
+   "quote": "بار با بسته بندی ناقص و یا شکستنی و یا فاسد شدنی ، کالسکه که به روش معمول حمل گردد."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童託運額度",
+   "text": "兒童的託運額度與成人相同。",
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=21&lang=fa",
+   "quote": "میزان بار مجاز کودک معادل میزان بار بزرگسال"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李",
+   "text": "超過機票所列額度的行李須付超重費，依航空公司當時規定收取。官網未公布金額。",
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=15&lang=fa",
+   "quote": "حمل هرگونه بار با وزن مازاد با پرداخت هزینه اضافه بار"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購座位不增加行李額度",
+   "text": "一人買兩個座位時，第二個座位只算額外座位，不附行李額度，仍只能使用一個座位的託運額度。",
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=21&lang=fa",
+   "quote": "خرید 2 صندلی یعنی صندلی اضافه و شامل بار نمیشود"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池",
+   "text": "備用鋰電池不得放入託運行李。打火機與火柴也不得託運。",
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=guide&cid=5779&lang=fa",
+   "quote": "اقلام مشخص در بار تحویلی مجاز نمی باشند مانند فندک، کبریت، باتری لیتیوم یدکی."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動輪椅",
+   "text": "電動輪椅與代步輔具須交運並放在貨艙。若使用可拆式鋰離子電池，電池要拆下並帶進客艙。",
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=guide&cid=5780&lang=fa",
+   "quote": "باتری به گونه ای طراحی شده که قابلیت جدا شدن داشته باشد، می بایست باتری فوق در کابین حمل شود."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "IKA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "title": "寵物",
+   "text": "只有從德黑蘭何梅尼機場直飛國外的 A300-600 航班收寵物，另須繳驗晶片、證件與醫療文件。費用為連籠總重的 2 倍乘以該航線超重費率，不足 10 公斤以 10 公斤計，且不能使用免費託運額度。齧齒類動物不收。",
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=15&lang=fa",
+   "quote": "وزن کامل حیوان بانضمام قفس به کیلوگرم *2*نرخ اضافه بار مسیر"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "oneWay": true,
+   "title": "手工地毯出境",
+   "text": "從伊朗出境時，每本護照可帶總面積 20 平方公尺的手工地毯，件數不限，須出示護照與機票。飛往伊拉克、沙烏地阿拉伯與敘利亞的旅客不得攜帶。",
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=21&lang=fa",
+   "quote": "در ازای هر گذرنامه 20 متر مربع فرش دستباف بدون محدودیت در تعداد"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "禁止攜帶的物品",
+   "text": "噴霧罐、瓦斯打火機、各式氣瓶、濕式電池、磁性物品、刀剪與武器、爆裂物和氧化劑都不得攜帶。火柴只能隨身帶一盒，不可放入託運。",
+   "source": "https://www.qeshm-air.com/web2/knowledge.asp?ctype=faq&pid=21&lang=fa",
+   "quote": "کبریت 1 عدد بصورت همراه (در جامه دان ممنوع)"
+  }
+ ],
+ "gaps": [
+  "國內線商務艙額度查不到：查到的國內線航班都只賣經濟艙，第三方網站的說法不一，未收錄。",
+  "國際線手提重量有矛盾：旅遊指南寫商務艙或國際線 7 公斤、經濟艙或國內線 5 公斤；常見問題寫一般旅客約 5 公斤、商務艙 7 公斤。經濟艙採較低的 5 公斤。",
+  "國內線額度在部分第三方網站寫成 10 公斤，與官方訂位系統顯示的 20 公斤不同，以官方系統為準。",
+  "訂位系統的國內線另標示 1 件，但官網沒有說明是否限制件數。",
+  "超重費金額、單件重量上限、託運尺寸、超大行李、運動器材、樂器與行動電源的專門規定都查不到。"
+ ]
+}

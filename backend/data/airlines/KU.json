@@ -1,0 +1,507 @@
+{
+ "iata": "KU",
+ "name": "科威特航空",
+ "nameEn": "Kuwait Airways",
+ "country": "KW",
+ "website": "https://www.kuwaitairways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.kuwaitairways.com/en/is/free-baggage",
+  "https://www.kuwaitairways.com/en/is/free-carry-on-baggage",
+  "https://www.kuwaitairways.com/en/is/excess-baggage-rates",
+  "https://www.kuwaitairways.com/en/online-prepaid-baggage",
+  "https://www.kuwaitairways.com/en/is/animals-on-board",
+  "https://www.kuwaitairways.com/en/services/optionalservices",
+  "https://www.kuwaitairways.com/en/Oasis/Pages/TierBenefits.aspx"
+ ],
+ "notes": "適用科威特航空自營航班；聯營與聯程航班依最重要承運人（MSC）規則。沒有國內線。經濟艙依票種為 2 件、1 件或 0 件，Zero Bag 不適用紐約、馬尼拉與廣州航線。皇家艙（Royal Class）只有波音 777-300 提供，額度與頭等艙相同，一併列為頭等艙。官網提醒額度可能因航線與艙等不同，以機票記載為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Class",
+    "Economy Saver Class",
+    "Economy Class Zero Bag"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Class",
+    "Economy Saver Class"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Class"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    65,
+    75
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "Economy Class | 2 (23kgs each piece)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Saver Class",
+    "Economy Saver",
+    "Saver"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "except": [
+    "JFK"
+   ],
+   "kgEach": 32,
+   "maxCm": [
+    90,
+    65,
+    75
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "1 PCS (32kgs) for all destinations except To/From New York with 2PCS"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Class Zero Bag",
+    "Economy Zero Bag",
+    "Zero Bag"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "except": [
+    "JFK",
+    "MNL",
+    "CAN"
+   ],
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "Checked Baggage is not applicable on Economy Zero bag Fare, excluding the below routes"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Class"
+   ],
+   "from": [
+    "JFK"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    90,
+    65,
+    75
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "Economy Class | 2 (23kgs each piece)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Saver Class",
+    "Economy Saver",
+    "Saver"
+   ],
+   "from": [
+    "JFK"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "maxCm": [
+    90,
+    65,
+    75
+   ],
+   "maxLinearCm": 158,
+   "notes": "官網只寫紐約線為 2 件，沒有寫每件重量。",
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "1 PCS (32kgs) for all destinations except To/From New York with 2PCS"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxCm": [
+    90,
+    65,
+    75
+   ],
+   "maxLinearCm": 158,
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "Business Class | 2 (32kgs each piece)"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxCm": [
+    110,
+    65,
+    75
+   ],
+   "maxLinearCm": 250,
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "Royal Class | 3 (32kgs each piece); First Class | 3 (32kgs each piece)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    46,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.kuwaitairways.com/en/is/free-carry-on-baggage",
+   "quote": "Economy Class | One piece not to exceed a total weight of 7 Kgs."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 11,
+   "maxCm": [
+    56,
+    46,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.kuwaitairways.com/en/is/free-carry-on-baggage",
+   "quote": "Business Class | One piece not to exceed a total weight of 11 Kgs."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 11,
+   "maxCm": [
+    56,
+    46,
+    25
+   ],
+   "personalPieces": 1,
+   "source": "https://www.kuwaitairways.com/en/is/free-carry-on-baggage",
+   "quote": "First Class | One piece not to exceed a total weight of 11 Kgs."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "嬰兒可託運 1 件 10 公斤，長寬高合計不超過 115 公分。嬰兒不能付費加帶超額行李。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "1 Piece (10kgs) not exceeding total dimensions 115 CMS or 45 inches."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒提籃與附加小件",
+   "text": "手提額度以外，可再帶嬰兒提籃，也可帶 1 個女用小手提包、1 件外套、1 把雨傘，以及搭機當天購買的 1 袋免稅品。",
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "an infant's carrying basket; and one bag of Duty Free items purchased on the day of your flight"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "櫃台加購超件",
+   "text": "在報到櫃台加購，依區域計費，每件 25 至 95 科威特第納爾。科威特出發到海灣 25、中東 30、印度次大陸 40、歐洲 45、遠東 55、美國 65。",
+   "fee": "每件 KWD 25–95，依區域",
+   "source": "https://www.kuwaitairways.com/en/is/excess-baggage-rates",
+   "quote": "Below table shows the Excess Baggage rate in KWD per additional piece"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購超件行李",
+   "text": "起飛前 24 小時以前可在官網、App、營業處或客服預購，比櫃台價便宜 15%。每件上限為經濟艙 23 公斤，商務、頭等與皇家艙 32 公斤。未使用不退費，但可在開立日起 1 年內改用於其他科威特航空航班。只適用自營航班，部分航線不提供；運動器材、樂器、超重與超大件不適用。",
+   "fee": "每件 KWD 21–81，依區域",
+   "source": "https://www.kuwaitairways.com/en/online-prepaid-baggage",
+   "quote": "Pre-paid Excess bags, if unused, cannot be refunded but can be utilized on Kuwait Airways flights within one Year"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件超重依區域加收 10 至 38 科威特第納爾；同時超重又超大則為 20 至 76 科威特第納爾。任何一件都不可超過 32 公斤。",
+   "kg": 32,
+   "fee": "每件 KWD 10–38；超重又超大 KWD 20–76",
+   "source": "https://www.kuwaitairways.com/en/is/excess-baggage-rates",
+   "quote": "Any over-size or over-weight baggage combined exceeding permissible limit to be charged (KWD) per piece"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大費與尺寸上限",
+   "text": "經濟艙與商務艙每件長寬高合計上限 158 公分，超過要付超大費，依區域為 10 至 38 科威特第納爾。超大件最多 250 公分（110×65×75 公分），再大須改走貨運。",
+   "maxLinearCm": 250,
+   "fee": "每件 KWD 10–38，依區域",
+   "source": "https://www.kuwaitairways.com/en/is/excess-baggage-rates",
+   "quote": "Any items larger than permissible maximum dimensions require separate shipping as cargo."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材計入搭乘艙等的免費行李額度，沒有另外的免費件數。",
+   "source": "https://www.kuwaitairways.com/en/is/excess-baggage-rates",
+   "quote": "Sports equipment is to be considered in the baggage allowance of the class of travel."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器帶進客艙時，尺寸與重量限制和一般手提行李相同。也可付費加購座位放置，重量不超過 75 公斤，免費行李額度不會因此增加。",
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "Sports equipment and musical instruments are subject to the same size and weight restrictions as other forms of cabin baggage"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Oasis Club 會員加額",
+   "text": "銀卡與金卡可多帶 1 件 23 公斤，白金卡多帶 1 件 32 公斤。金卡與白金卡搭經濟艙時，可改選最多 2 件各多 9 公斤，兩種優惠只能擇一。",
+   "pieces": 1,
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "32 KG (1 Pc) or Overweight waiver of 9 Kg per piece for Maximum 2 pieces"
+  },
+  {
+   "category": "route",
+   "from": [
+    "JFK",
+    "MNL",
+    "CAN"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "紐約、馬尼拉、廣州線例外",
+   "text": "經濟艙 Zero Bag 票價的無託運行李規定，不適用往返紐約、馬尼拉與廣州的航線。Economy Saver 往返紐約為 2 件，其他航點為 1 件 32 公斤。",
+   "cabins": [
+    "economy"
+   ],
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "From/To New York , USA(JFK) b. From/To Manila, Philippines (MNL) c. From/To Guangzhou, China (CAN)"
+  },
+  {
+   "category": "route",
+   "from": [
+    "SA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "沙烏地出發可帶滲滲泉水",
+   "text": "從沙烏地阿拉伯出發可帶 1 件 5 公升滲滲泉水，計入免費行李額度，須妥善包裝並掛上限責標籤。需轉乘其他航空公司時不適用。",
+   "oneWay": true,
+   "pieces": 1,
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "permitted to carry one piece (5L) of ZAMZAM water as part of their free baggage allowance"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電子菸與鋰電池保全箱",
+   "text": "電子菸只能放在手提行李，不可託運，機上也不能使用。內建鋰電池的保全型公事包手提與託運都禁止。官網行李頁沒有寫明行動電源的規定。",
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "containing batteries are strictly prohibited in checked in baggage"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "拐杖與呼吸輔助設備",
+   "text": "手提額度以外，可再帶 1 副拐杖或手杖。要在機上使用呼吸器、CPAP 或攜帶式氧氣濃縮機，須在 48 小時前通知；國際線由航空公司供應醫療氧氣則須 72 小時前通知。",
+   "source": "https://www.kuwaitairways.com/en/services/optionalservices",
+   "quote": "48 hours advanced notice for use of a respirator, ventilator, POC or CPAP."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物不能進客艙，可付費放在貨艙，費用依區域為 25 至 105 科威特第納爾，含籠超過 72 公斤不收。2023 年 9 月起，不接受在科威特轉機的活體動物。往返美國的服務犬可免費進客艙。",
+   "fee": "KWD 25–105，依區域；超重超大另計",
+   "source": "https://www.kuwaitairways.com/en/is/animals-on-board",
+   "quote": "Please note that pets are not allowed to be carried in the passenger cabin on Kuwait Airways."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯營與聯程航班",
+   "text": "聯營或轉乘其他航空公司時，依最重要承運人規則決定行李額度，請以機票記載為準或洽詢科威特航空。",
+   "source": "https://www.kuwaitairways.com/en/is/free-baggage",
+   "quote": "Most Significant Carrier (MSC) rules will apply in case of code share / interline travel."
+  }
+ ],
+ "gaps": [
+  "Economy Saver 往返紐約 2 件的單件重量，官網沒有寫明。",
+  "紐約、馬尼拉、廣州線是否完全不賣 Zero Bag，或賣但另含行李，官網文字不清楚；這三地未列 Zero Bag 規則。",
+  "官網額度表只列三種經濟艙名稱，訂票流程中的其他票種名稱未能核對。",
+  "行李頁沒有行動電源、嬰兒車的規定；客服常見問題頁讀到的內容是空的。",
+  "寵物費用表中杜拜往返科威特與海灣的金額，兩個方向不一致（46 與 60）。",
+  "舊資料只有 Zero Bag 與 Saver 兩種票種，已補上一般經濟艙、商務、頭等與手提；範圍改為官網所寫的所有航點。",
+  "超大規定中的 110×65×75 公分合計 250 公分適用各艙超大件；皇家與頭等艙則以此為正常上限。",
+  "手提額度外可多帶的小件，免費行李頁列出多項，手提行李頁則寫只能從清單中選 1 件，這裡的個人物品採較嚴的 1 件。"
+ ]
+}

@@ -1,0 +1,537 @@
+{
+  "iata": "OM",
+  "name": "蒙古航空 MIAT",
+  "nameEn": "MIAT Mongolian Airlines",
+  "country": "MN",
+  "website": "https://miat.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://miat.com/en/1261/checked-baggage",
+    "https://miat.com/en/1262/cabin-baggage",
+    "https://miat.com/en/1263/baggage-charge",
+    "https://miat.com/en/1264/special-baggage",
+    "https://miat.com/en/1260/restricted-baggage",
+    "https://miat.com/en/1361/restricted-baggages",
+    "https://miat.com/en/864/for-your-attention"
+  ],
+  "notes": "國際線經濟艙 1 件 23 公斤、商務艙 2 件各 32 公斤，不分票種。官網託運頁列法蘭克福、莫斯科、北京、首爾、香港、東京，超件費頁另對伊斯坦堡、廣州、上海、呼和浩特、釜山、大阪、曼谷、普吉、新加坡、胡志明市寫明同一額度。美洲與其他歐洲地點屬聯程，額度不同；聯程或共掛航班由主要承運人的規則決定，請以機票為準。蒙古國內線官網不分艙等，15 公斤。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MN"
+      ],
+      "to": [
+        "DE",
+        "RU",
+        "CN",
+        "HK",
+        "KR",
+        "JP",
+        "TR",
+        "TH",
+        "SG",
+        "VN"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://miat.com/en/1263/baggage-charge",
+      "quote": "Free baggage allowance for Economy Class Passengers – 1 piece/ 23 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MN"
+      ],
+      "to": [
+        "DE",
+        "RU",
+        "CN",
+        "HK",
+        "KR",
+        "JP",
+        "TR",
+        "TH",
+        "SG",
+        "VN"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://miat.com/en/1263/baggage-charge",
+      "quote": "Free baggage allowance for Business Class Passengers – 2 pieces/ 32 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MN"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://miat.com/en/1261/checked-baggage",
+      "quote": "Interline Routes: Ulaanbaatar-Europe V.V ... Economy class 23 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MN"
+      ],
+      "to": [
+        "@EUROPE"
+      ],
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://miat.com/en/1261/checked-baggage",
+      "quote": "Ulaanbaatar-Europe V.V (Not applicable to cities such as Frankfurt, Moscow, Beijing, Seoul, Hong Kong, and Tokyo) Business class 32kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MN"
+      ],
+      "to": [
+        "@US_CANADA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://miat.com/en/1261/checked-baggage",
+      "quote": "Interline Routes: Ulaanbaatar-South America/North America V.V ... Economy class 23kg + 23 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MN"
+      ],
+      "to": [
+        "@US_CANADA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@SOUTH_AMERICA"
+      ],
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://miat.com/en/1261/checked-baggage",
+      "quote": "Interline Routes: Ulaanbaatar-South America/North America V.V Business class 32 kg + 32 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MN"
+      ],
+      "to": [
+        "MN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 158,
+      "maxCm": [
+        69,
+        53,
+        36
+      ],
+      "source": "https://miat.com/en/1261/checked-baggage",
+      "quote": "For Domestic routes, adults and children are allowed 1 pieces of checked baggage, not exceeding 15 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://miat.com/en/1261/checked-baggage",
+      "quote": "For main routes, business class passengers are allowed 2 pieces of checked baggage, each not exceeding 32 kg, while economy class passengers are allowed 1 piece, not exceeding 23 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://miat.com/en/1261/checked-baggage",
+      "quote": "For main routes, business class passengers are allowed 2 pieces of checked baggage, each not exceeding 32 kg, while economy class passengers are allowed 1 piece, not exceeding 23 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://miat.com/en/1262/cabin-baggage",
+      "quote": "Economy 1 piece 8 kg; Total dimensions should not exceed 115 cm (45 inch); Items Allowed Free of Charge: Small handbag"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "source": "https://miat.com/en/1262/cabin-baggage",
+      "quote": "Business 1 piece 12 kg; Total dimensions should not exceed 115 cm (45 inch); Items Allowed Free of Charge: Small handbag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MN"
+      ],
+      "to": [
+        "MN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        40,
+        30,
+        15
+      ],
+      "maxLinearCm": 85,
+      "personalPieces": 1,
+      "source": "https://miat.com/en/1262/cabin-baggage",
+      "quote": "one piece of carry-on baggage not exceeding 5 kg, with total dimensions not exceeding 85 cm (40x30x15cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "嬰兒可免費託運 1 件 10 公斤，三邊合計 115 公分以內。每位旅客另可免費帶 1 台嬰兒車或安全座椅。",
+      "scope": "international",
+      "pieces": 1,
+      "kg": 10,
+      "maxLinearCm": 115,
+      "source": "https://miat.com/en/1261/checked-baggage",
+      "quote": "Infant | Class Not Applicable | 10kg | 115 cm | 1; all passengers are entitled to carry one child stroller or car seat free of charge"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "MN"
+      ],
+      "to": [
+        "MN"
+      ],
+      "title": "國內線嬰兒額度",
+      "text": "國內線嬰兒可免費託運 1 件 10 公斤，尺寸 40×30×15 公分以內。另可免費帶 1 台 5 公斤以內的折疊嬰兒車，須事先申報並寫入訂位。",
+      "scope": "domestic",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://miat.com/en/1261/checked-baggage",
+      "quote": "An infant is allowed to carry one small, foldable stroller (up to 5 kg) free of charge, provided that the information, including its weight, is declared in advance"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費（23 至 32 公斤）",
+      "text": "單件 23 至 32 公斤要付超重費，單件超過 32 公斤須先向購票處確認能否承運。",
+      "scope": "international",
+      "kg": 32,
+      "fee": "依航線，例如法蘭克福出發 50 歐元、東京／大阪出發 6,000 日圓、首爾／釜山出發 50,000 韓元、香港出發 500 港幣",
+      "source": "https://miat.com/en/1263/baggage-charge",
+      "quote": "Overweight charge: Within the 23-32 kg range ... Ulaanbaatar-Tokyo / Osaka 100'000 togrog, 6'000 JPY"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李費",
+      "text": "三邊合計 158 至 203 公分的託運行李要付超大費。超過 158 公分者，須先向購票處確認能否承運。",
+      "scope": "international",
+      "maxLinearCm": 203,
+      "fee": "依航線，例如法蘭克福出發 100 歐元、東京／大阪出發 12,000 日圓、首爾／釜山出發 100,000 韓元、香港出發 1,000 港幣",
+      "source": "https://miat.com/en/1263/baggage-charge",
+      "quote": "Oversize charge: Total linear dimensions within 158 cm - 203 cm range"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超件費",
+      "text": "超出免費件數時，每件 23 公斤以內按件收費，第二件超件比第一件貴，兩個方向的幣別與金額不同。",
+      "scope": "international",
+      "fee": "第一件／第二件：法蘭克福出發 80／150 歐元、東京／大阪出發 9,000／15,000 日圓、首爾／釜山出發 80,000／100,000 韓元、香港出發 700／1,100 港幣",
+      "source": "https://miat.com/en/1263/baggage-charge",
+      "quote": "Ulaanbaatar-Tokyo / Osaka: First excess piece 150'000 togrog, 9'000 JPY; Second excess piece 220'000 togrog, 15'000 JPY"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "MN"
+      ],
+      "to": [
+        "MN"
+      ],
+      "title": "國內線超重費",
+      "text": "國內線超過免費額度的部分按公斤收費，同一訂位的同行旅客可合併計算額度。",
+      "scope": "domestic",
+      "fee": "每公斤 5,000 圖格里克（未稅）",
+      "source": "https://miat.com/en/1263/baggage-charge",
+      "quote": "Domestic routes: Excess Baggage Charge per KG (excluding VAT) 5'000 Togrog"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "聯程與共掛航班",
+      "text": "航段由合作夥伴執飛時，適用主要承運人的行李規則，通常是第一個跨區航段的承運航空。搭聯程前請向購票處確認。",
+      "source": "https://miat.com/en/1263/baggage-charge",
+      "quote": "If your flight or a segment of your flight is operated by one of our many Code Share partner airlines, the most significant carrier baggage policy shall apply."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫、滑雪、釣具與冰球裝備",
+      "text": "包裝妥當且 23 公斤以內的一套裝備算 1 件託運，可用免費額度抵；當第二件就收超件費，超重或超大也另收費。高爾夫球桿、冰球桿等不可帶進客艙。",
+      "kg": 23,
+      "source": "https://miat.com/en/1264/special-baggage",
+      "quote": "One such set will be considered as one piece of baggage if it does not exceed 23 kg, and will be transported free of charge if it falls within the free baggage allowance."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車",
+      "text": "每人限 1 輛非電動單人自行車，須拆踏板、轉正把手並裝箱，尺寸 200×90×50 公分以內。電動自行車、滑板車與平衡車一律不收。",
+      "source": "https://miat.com/en/1264/special-baggage",
+      "quote": "The total dimensions (length × width × height) must not exceed 50 cm × 90 cm × 200 cm."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器與易碎品加買座位",
+      "text": "超過手提尺寸的樂器或易碎品可加買座位帶上機，票價與旅客相同且不適用折扣，重量上限 75 公斤。此規定列在官網國內線手提說明。",
+      "kg": 75,
+      "source": "https://miat.com/en/1262/cabin-baggage",
+      "quote": "Passengers may transport musical instruments or fragile items ... by purchasing an additional seat ... The weight of the item must not exceed 75 kg"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源與備用電池只能手提，不可託運。100 Wh 以下最多 20 顆；100 至 160 Wh 最多 2 顆，須先取得航空公司同意。機上禁止使用行動電源，也不可放在頭頂置物櫃。",
+      "source": "https://miat.com/en/1260/restricted-baggage",
+      "quote": "Rechargeable batteries, such as portable chargers (power banks), are considered spare lithium batteries; Use of portable chargers during the flight is prohibited."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "PEK",
+        "PKX"
+      ],
+      "title": "禁止帶無人機到北京",
+      "text": "2026 年 5 月 1 日起，不可帶無人機進入北京，在北京轉機也不行，手提與託運都禁止，查獲會沒收。",
+      "source": "https://miat.com/en/1361/restricted-baggages",
+      "quote": "effective 1 May 2026, the transportation of drones into Beijing, including those carried by passengers transiting through Beijing, is strictly prohibited",
+      "oneWay": true
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "行動不便旅客的輪椅、拐杖或義肢可免費帶進客艙。使用鋰電池的電動輪椅須在起飛 48 小時前告知，電池規定依可否拆卸而不同。",
+      "source": "https://miat.com/en/1260/restricted-baggage",
+      "quote": "Passengers must notify the airline at least 48 hours before the flight and provide the same information again at the airport check-in counter."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "只收貓狗，另外收費。客艙限連籠 5 公斤，籠高 25 公分以內。託運的國際線上限 42 公斤、230 公分，國內線 32 公斤、203 公分。須先訂位並備妥健康與狂犬病證明。",
+      "fee": "客艙／託運：法蘭克福出發 150／200 歐元、東京／大阪出發 13,000／20,000 日圓、國內線 100,000／150,000 圖格里克（未稅）",
+      "source": "https://miat.com/en/1264/special-baggage",
+      "quote": "The total weight of the pet, including its container, must not exceed 5 kg; For international flights, the total weight of the pet including the container must not exceed 42 kg"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "地毯與電視",
+      "text": "國際線可付費託運 40 公斤以內的地毯與 65 吋以內的電視，費用依航線與尺寸而定。國內線不收電視，烏蘭巴托與呼和浩特之間的航線沒有這項服務。",
+      "fee": "地毯／42 吋以下電視／43 至 65 吋電視：法蘭克福出發 150／150／200 歐元、東京／大阪出發 13,000／13,000／18,000 日圓、首爾出發 121,000／121,000／165,000 韓元",
+      "source": "https://miat.com/en/1264/special-baggage",
+      "quote": "Carpet (up to 40 kg) | TV up to 42 inch | TV 43-65 inch; Frankfurt-Ulaanbaatar EUR 150 | 150 | 200; We are not able to transport TV's on domestic flights."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "槍枝與彈藥只能託運，須在訂位時申報並裝入專用箱，連同彈藥 23 公斤以內，彈藥上限 5 公斤，三邊合計 158 公分以內。當第二件行李時要付超件費。",
+      "kg": 23,
+      "maxLinearCm": 158,
+      "source": "https://miat.com/en/1264/special-baggage",
+      "quote": "The total weight of the firearm set, including ammunition, must not exceed 23 kg, and ammunition must not exceed 5 kg."
+    }
+  ],
+  "gaps": [
+    "「請注意」頁寫國際線手提 8 公斤，未分艙等；手提行李頁寫商務艙 12 公斤，採較明確的手提行李頁。",
+    "託運頁對「往歐洲聯程」的說明文字寫所有旅客 1 件 23 公斤，表格則寫商務艙 1 件 32 公斤，採表格。往美國的文字寫 2 件 23 公斤，表格寫商務艙 2 件 32 公斤，也採表格。",
+    "國內線規則不分艙等，官網沒有寫國內線是否賣商務艙，只列經濟艙。",
+    "聯程超件費頁尾寫商務艙 2 件 32 公斤、經濟艙 1 件 23 公斤，未分地區；歐洲與美洲改採託運頁的航線表，亞洲、澳洲與經烏蘭巴托轉機的行程用這個一般額度。",
+    "歐洲聯程額度以整個歐洲區表示，德國、俄羅斯、土耳其改用直飛額度；這三國非直飛城市的商務艙可能只有 1 件。",
+    "會員加額：官網舊版英文頁寫 Platinum 多 1 件，韓、日文頁寫 Gold 多 10 公斤、Platinum 多 15 公斤，互相矛盾；舊頁已無法開啟，新站查不到，因此未列入。"
+  ]
+}

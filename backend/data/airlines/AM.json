@@ -1,0 +1,1536 @@
+{
+ "iata": "AM",
+ "name": "墨西哥航空",
+ "nameEn": "Aeroméxico",
+ "country": "MX",
+ "website": "https://www.aeromexico.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+  "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-de-mano",
+  "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/exceso-de-equipaje",
+  "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-especial",
+  "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-prohibido-restringido",
+  "https://alpha.aeromexico.com/en-nl/travel-information/baggage/baggage-allowance",
+  "https://live-content-stage.pantheonsite.io/sites/default/files/documents/2026-08/20260811.%20Tabla%20de%20precios%20-%20Profeco%20PTY_SJO_GUA%20Ajustes_envio2%20ESP.pdf"
+ ],
+ "notes": "適用墨西哥航空自營航班。查詢當日主站 www.aeromexico.com 顯示維護頁，資料取自官方子網域 alpha.aeromexico.com 的現行內容，並以官網連結的 2026 年 8 月價目 PDF 核對。AM Plus 是加大腿部空間的經濟座位，歸在經濟艙；Premier 與 787 的 Premier One 歸在商務艙。Light 只在國內、中美洲、加勒比海與哥倫比亞、祕魯、厄瓜多線販售。墨西哥與美國之間各票種手提一律 10 公斤。手提與個人物品合計限重，個人物品 3 公斤為建議值。共掛航班依實際承運航空公司規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Light",
+    "Main Basic",
+    "Main Classic",
+    "Main Flex",
+    "AM Plus Basic",
+    "AM Plus Classic",
+    "AM Plus Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Classic",
+    "Main Flex",
+    "AM Plus Basic",
+    "AM Plus Classic",
+    "AM Plus Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Flex",
+    "AM Plus Basic",
+    "AM Plus Classic",
+    "AM Plus Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Basic",
+    "Premier Classic",
+    "Premier Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Basic",
+    "Premier Classic",
+    "Premier Flex",
+    "Premier One Basic",
+    "Premier One Classic",
+    "Premier One Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Light",
+    "Light",
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "MX"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "México: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "MX"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "México: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Basic",
+    "AM Plus Básica",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "US"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Estados Unidos: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "CA"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Canadá: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "CA"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Canadá: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Light",
+    "Light",
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "PA",
+    "SV",
+    "CR"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Centroamérica (Panamá | El Salvador | Costa Rica): Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "PA",
+    "SV",
+    "CR"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Centroamérica (Panamá | El Salvador | Costa Rica): 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Light",
+    "Light",
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Guatemala | Nicaragua | Honduras | Cuba | República Dominicana: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Guatemala | Nicaragua | Honduras | Cuba | República Dominicana: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Light",
+    "Light",
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "CO",
+    "PE",
+    "EC"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica Colombia | Perú | Quito: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "CO",
+    "PE",
+    "EC"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica Colombia | Perú | Quito: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "BR",
+    "AR",
+    "CL"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica LH Brasil | Argentina | Chile: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "BR",
+    "AR",
+    "CL"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica LH Brasil | Argentina | Chile: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Europa: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Europa: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Asia: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Asia: 2 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Basic",
+    "AM Plus Básica",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "PA",
+    "SV",
+    "CR",
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Centroamérica | Caribe / Estados Unidos: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "CO",
+    "PE",
+    "EC"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica SH / Estados Unidos: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "CO",
+    "PE",
+    "EC"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica SH / Estados Unidos: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "PA",
+    "SV",
+    "CR",
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO",
+    "CO",
+    "PE",
+    "EC"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Centroamérica |Caribe | Sudamérica SH / Canadá: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "PA",
+    "SV",
+    "CR",
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO",
+    "CO",
+    "PE",
+    "EC"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Centroamérica |Caribe | Sudamérica SH / Canadá: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "PA",
+    "SV",
+    "CR",
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO",
+    "CO",
+    "PE",
+    "EC",
+    "BR",
+    "AR",
+    "CL"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica | Centroamérica | Caribe / Europa: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "PA",
+    "SV",
+    "CR",
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO",
+    "CO",
+    "PE",
+    "EC",
+    "BR",
+    "AR",
+    "CL"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica | Centroamérica | Caribe / Europa: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "PA",
+    "SV",
+    "CR",
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO",
+    "CO",
+    "PE",
+    "EC",
+    "BR",
+    "AR",
+    "CL"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica | Centroamérica | Caribe / Asia: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "PA",
+    "SV",
+    "CR",
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO",
+    "CO",
+    "PE",
+    "EC",
+    "BR",
+    "AR",
+    "CL"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica | Centroamérica | Caribe / Asia: 2 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "CO",
+    "PE",
+    "EC",
+    "BR",
+    "AR",
+    "CL"
+   ],
+   "to": [
+    "PA",
+    "SV",
+    "CR",
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica - Centroamérica | Caribe: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "CO",
+    "PE",
+    "EC",
+    "BR",
+    "AR",
+    "CL"
+   ],
+   "to": [
+    "PA",
+    "SV",
+    "CR",
+    "GT",
+    "NI",
+    "HN",
+    "CU",
+    "DO"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Sudamérica - Centroamérica | Caribe: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "AM Plus Basic",
+    "AM Plus Básica",
+    "AM Plus Classic",
+    "AM Plus Clásica"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Estados Unidos / Asia: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Flex",
+    "Flex",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Estados Unidos / Asia: 2 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 0,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Estados Unidos / Europa: Opción de comprar 25 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Estados Unidos / Europa: 1 Equipaje documentado incluido (Máx. 25kg | 158 cm lineales)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Basic",
+    "Premier Básica"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "MX"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "México – Premier: 1 equipaje documentado de 32 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Classic",
+    "Premier Clásica",
+    "Premier Flex"
+   ],
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "MX"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "México – Premier: 2 equipajes documentados de 32 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Basic",
+    "Premier Básica",
+    "Premier One Basic",
+    "Premier One Básica"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Equipaje en Cabina Premier / Premier One: 1 equipaje documentado de 32 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Classic",
+    "Premier Clásica",
+    "Premier Flex",
+    "Premier One Classic",
+    "Premier One Clásica",
+    "Premier One Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Equipaje en Cabina Premier / Premier One: 2 equipajes documentados de 32 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Basic",
+    "Premier Básica",
+    "Premier Classic",
+    "Premier Clásica",
+    "Premier One Basic",
+    "Premier One Básica"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Estados Unidos / Europa: 1 equipaje documentado de 32 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Flex",
+    "Premier One Classic",
+    "Premier One Clásica",
+    "Premier One Flex"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado",
+   "quote": "Estados Unidos / Europa: 2 equipajes documentados de 32 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Light",
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 3,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-de-mano",
+   "quote": "Light: Opción de comprar carry on 10 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "AM Plus Basic",
+    "AM Plus Básica"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-de-mano",
+   "quote": "en conjunto pesen 10 kg para tarifas Básicas y 15 kg para Clásicas y Flex"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 15,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-de-mano",
+   "quote": "en conjunto pesen 10 kg para tarifas Básicas y 15 kg para Clásicas y Flex"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Basic",
+    "Premier Básica",
+    "Premier One Basic",
+    "Premier One Básica"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-de-mano",
+   "quote": "en conjunto pesen 10 kg para tarifas Básicas y 15 kg para Clásicas y Flex"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Classic",
+    "Premier Clásica",
+    "Premier Flex",
+    "Premier One Classic",
+    "Premier One Clásica",
+    "Premier One Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 15,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-de-mano",
+   "quote": "en conjunto pesen 10 kg para tarifas Básicas y 15 kg para Clásicas y Flex"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main Basic",
+    "Main Básica",
+    "Basic",
+    "Básica",
+    "Main Classic",
+    "Main Clásica",
+    "Classic",
+    "Clásica",
+    "Main Flex",
+    "Flex",
+    "AM Plus Basic",
+    "AM Plus Básica",
+    "AM Plus Classic",
+    "AM Plus Clásica",
+    "AM Plus Flex"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "MX"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-de-mano",
+   "quote": "Para vuelos desde y hacia Estados Unidos, podrás llevar 10 kg para todas nuestras familias tarifarias."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Premier Basic",
+    "Premier Básica",
+    "Premier Classic",
+    "Premier Clásica",
+    "Premier Flex",
+    "Premier One Basic",
+    "Premier One Básica",
+    "Premier One Classic",
+    "Premier One Clásica",
+    "Premier One Flex"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "MX"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    45,
+    35,
+    20
+   ],
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-de-mano",
+   "quote": "Para vuelos desde y hacia Estados Unidos, podrás llevar 10 kg para todas nuestras familias tarifarias."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度（國際線）",
+   "text": "國際線嬰兒可託運 1 件 25 公斤以內的行李，另可攜帶嬰兒車、提籃、尿布袋等嬰兒用品共 2 件。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 25,
+   "fee": "超過 25 公斤至 32 公斤 MXN 900",
+   "source": "https://live-content-stage.pantheonsite.io/sites/default/files/documents/2026-08/20260811.%20Tabla%20de%20precios%20-%20Profeco%20PTY_SJO_GUA%20Ajustes_envio2%20ESP.pdf",
+   "quote": "Infante: Hasta 1 Pza 25kg/55lb | 2 Articulos (Carriola, Bambineto, Pañalera)"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "MX"
+   ],
+   "to": [
+    "MX"
+   ],
+   "title": "嬰兒用品（墨西哥國內線）",
+   "text": "墨西哥國內線嬰兒沒有行李箱額度，但可攜帶嬰兒車、提籃、尿布袋等嬰兒用品共 2 件。",
+   "scope": "domestic",
+   "source": "https://live-content-stage.pantheonsite.io/sites/default/files/documents/2026-08/20260811.%20Tabla%20de%20precios%20-%20Profeco%20PTY_SJO_GUA%20Ajustes_envio2%20ESP.pdf",
+   "quote": "Infante: 2 Articulos (Carriola, Bambineto, Pañalera)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "單件超過免費額度的重量要加收超重費，並與加購件數、超大費用累加計算。單件超過 45 公斤或第 8 件起須改走貨運。",
+   "fee": "國內線 MXN 700（未滿 32 公斤）、MXN 1,300（32–45 公斤）；國際線 MXN 1,800、MXN 3,600",
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/exceso-de-equipaje",
+   "quote": "$700 MXN (20.1 - 31.9 kg); $1,300 MXN (32 - 45 kg)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "歐洲線單件上限 32 公斤",
+   "text": "往返歐洲的航班不接受單件超過 32 公斤的行李，只能分裝後加購件數。",
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/exceso-de-equipaje",
+   "quote": "En vuelos hacia/desde Europa no se aceptarán maletas con peso superior a los 32 kg"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "BR"
+   ],
+   "title": "巴西線超規行李計費",
+   "text": "往返巴西的航班只按件數收費。行李若超過重量或尺寸上限，會當作多一件計費。",
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/exceso-de-equipaje",
+   "quote": "En vuelos hacia/desde Brasil se aplicará únicamente el cobro por pieza"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "每件三邊合計上限 158 公分，超過要加收超大費，並可與超重費累加。",
+   "fee": "國內 MXN 800；美洲國際線 MXN 3,000；歐洲與亞洲 MXN 5,000",
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/exceso-de-equipaje",
+   "quote": "Superficie lineal máxima de cada pieza de equipaje (largo+ancho+alto): 1.58m/62pl."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "不含託運的票可加購 25 公斤行李，費用依航線與淡旺季而定，旺季較貴，第 3 至 7 件更高。",
+   "fee": "淡季第 1／2 件：國內 MXN 1,645／2,025；美國 MXN 1,250／1,480；歐洲 MXN 2,640／4,300",
+   "source": "https://live-content-stage.pantheonsite.io/sites/default/files/documents/2026-08/20260811.%20Tabla%20de%20precios%20-%20Profeco%20PTY_SJO_GUA%20Ajustes_envio2%20ESP.pdf",
+   "quote": "1° pieza de 25kg Baja $1,645 (Doméstico); $1,250 (USA); $2,640 (Europa)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提加重與 Light 登機箱",
+   "text": "Basic 系列票種可付費把手提總重從 10 公斤提高到 15 公斤。Light 票不含登機箱，可另購 10 公斤登機箱。",
+   "fee": "加重 5 公斤：國內 MXN 525–810、國際 MXN 660–905；Light 登機箱：國內 MXN 950、國際 MXN 570–960",
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/exceso-de-equipaje",
+   "quote": "Las tarifas aplican únicamente para 5kg adicionales en equipaje de mano en tarifa Básica"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材按件、按單程另外收費，單件上限 32 公斤，須妥善包裝。窄體機最長 204 公分、寬體機 294 公分。滑雪、潛水、釣具、高爾夫等可抵用票價內含的 1 件託運額度。網球拍套 1 個可免費託運，不占額度。",
+   "source": "https://live-content-stage.pantheonsite.io/sites/default/files/documents/2026-08/20260811.%20Tabla%20de%20precios%20-%20Profeco%20PTY_SJO_GUA%20Ajustes_envio2%20ESP.pdf",
+   "quote": "Equipos deportivos intercambiable por una pieza de la Franquicia de equipaje incluida en su boleto. El peso máximo permitido por equipo deportivo será de 32 kg",
+   "fee": "國內 MXN 1,420–1,560；國際 MXN 2,835–3,120 或 USD 158–173。高爾夫球袋往返美國、加拿大與南美長程線另有價格"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器屬特殊行李，須在櫃檯辦理並按飛行航段收費，轉機航班合併算一個航段。",
+   "fee": "國內 MXN 1,520–1,670；國際 MXN 3,035–3,340 或 USD 170–185",
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-especial",
+   "quote": "Costos Vuelos Nacionales: Temporada baja $1,520.00 MXN; Temporada alta $1,670.00 MXN"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，每個 100 Wh 以下，只能放在個人物品內，不可託運或放上方置物櫃。飛行中不可替行動電源充電；高度 10,000 呎以上才可依機組指示用它替裝置供電。",
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-prohibido-restringido",
+   "quote": "Máximo 2 power banks persona. Cada una debe ser de máximo 100 Wh."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動輔具",
+   "text": "折疊式電動輔具可免額度限制託運，須先拆下鋰電池並隨身帶進客艙。單顆電池上限 300 Wh，雙電池機型每顆上限 160 Wh。使用溢漏式電池的輔具不接受運送。建議提前與航空公司安排。",
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-prohibido-restringido",
+   "quote": "Se permiten cuando la batería no supera los 300 Wh. Para equipos que requieren de dos baterías cada batería no puede exceder los 160 Wh."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "內建鋰電池的行李箱只有電池可拆卸時才接受，託運前須取出電池並帶上飛機。可騎乘的電動行李箱不接受運送。",
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-prohibido-restringido",
+   "quote": "solo se aceptan como equipaje las maletas inteligentes con baterías extraíbles"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員與聯名卡加額",
+   "text": "Aeromexico Rewards Titanium、Platinum、Gold 會員，以及 Aeroméxico 美國運通白金卡持卡人，可多帶 1 件與票種同重量的託運行李。Gold 會員持 V 艙票不適用。",
+   "source": "https://alpha.aeromexico.com/en-nl/travel-information/baggage/baggage-allowance",
+   "quote": "1 extra piece of the same weight and size according to the fare class purchased."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "墨西哥停留超過 24 小時",
+   "text": "從國外經墨西哥前往另一國，若在墨西哥停留超過 24 小時，前後兩段分別適用各自航線的行李額度。",
+   "scope": "international",
+   "source": "https://alpha.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/exceso-de-equipaje",
+   "quote": "realiza una escala de más de 24 horas en México, las franquicias de equipajes que se aplican son de los dos tramos"
+  }
+ ],
+ "gaps": [
+  "alpha 子網域可能是官方的測試或預備站，內容雖標示 2026 年且與官方價目 PDF 相符，仍建議主站恢復後複核。",
+  "舊資料寫國內線 Premier 一律 2 件 32 公斤，已改正：Premier Basic 為 1 件，Classic 與 Flex 才是 2 件。",
+  "超重費表起算點寫 20.1 公斤，與經濟艙 25 公斤額度不一致，應是舊文字；額度採 25 公斤。嬰兒超重費 PDF 則寫 25.1 公斤起。",
+  "手提頁首段說往返美國一律 10 公斤，但同頁表格與價目 PDF 都列中南美往返美國的 Classic、Flex 為 15 公斤，PDF 也列美國往返亞洲為 15 公斤。10 公斤只用於墨西哥與美國之間，其餘依表格。",
+  "美國與歐洲間的 Premier Classic 官網列 1 件，其他航線均為 2 件，依官網照錄。",
+  "瓜地馬拉線 Classic、Flex 在規則頁與 PDF 額度列都標示付費加購，但 PDF 未列出加購價，兩者略有出入。",
+  "加拿大往返歐洲與亞洲、巴西阿根廷智利往返美國與加拿大，以及中美洲各國之間、南美各國之間的經濟艙組合，官網未列託運額度，查詢時不會有結果。",
+  "亞洲轉機線商務艙不一致：中南美往返亞洲的 Classic、Flex，以及美國往返亞洲的 Flex，PDF 列 3 件，網頁票種表列 2 件，採較低的網頁數字。會員卡表也仍列亞洲線 3 件。",
+  "樂器費用在官網頁面為國內 MXN 1,520–1,670，價目 PDF 為 MXN 1,420–1,560，採網頁。寵物規則未收錄。"
+ ]
+}

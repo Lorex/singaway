@@ -1,0 +1,156 @@
+{
+  "iata": "SI",
+  "name": "Susi Air",
+  "nameEn": "Susi Air",
+  "country": "ID",
+  "website": "https://susiair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://susiair.com/faq",
+    "https://susiair.com/terms-conditions",
+    "https://en.wikipedia.org/wiki/Susi_Air"
+  ],
+  "notes": "印尼國內線航空，使用 Cessna Caravan、Pilatus Porter、LET 410 等小型機，另有包機業務。規則取自官網 FAQ。免費託運 10 公斤只適用一般商業航線，政府補貼的先鋒航線（perintis）不適用，官網也沒有寫這類航線的額度。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "source": "https://susiair.com/faq",
+      "quote": "Free Checked Baggage allowance for Susi Air is 10 kg, except for all perintis routes."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        30,
+        15,
+        10
+      ],
+      "source": "https://susiair.com/faq",
+      "quote": "The cabin baggage shall not exceed 30cm x 15cm x 10cm and does not weigh more than 5 kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "title": "先鋒航線不適用 10 公斤額度",
+      "text": "政府補貼的先鋒航線（perintis）不適用 10 公斤免費託運。官網沒有寫這些航線的額度，請在訂票時向客服確認。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://susiair.com/faq",
+      "quote": "Free Checked Baggage allowance for Susi Air is 10 kg, except for all perintis routes."
+    },
+    {
+      "category": "extra_piece",
+      "title": "超重費按公斤計算",
+      "text": "託運超過免費額度時按公斤收費，金額要向客服中心詢問。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://susiair.com/faq",
+      "quote": "Guests checking in baggage which exceeds free checked baggage allowance will be charged on a per kg basis"
+    },
+    {
+      "category": "aircraft",
+      "title": "手提超規會改放貨艙或拒收",
+      "text": "每人只能帶 1 件手提行李。超過 5 公斤或 30×15×10 公分，會改放貨艙，也可能被拒收。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://susiair.com/faq",
+      "quote": "If the hand-carry baggage is overweight or oversize, it will be checked and carried in the cargo hold or refused carriage."
+    },
+    {
+      "category": "sports",
+      "title": "衝浪板要先確認並付費",
+      "text": "帶衝浪板要在訂票前聯絡客服，因為小型機可能要調整座位，不是每條航線都能載。最多疊放 2 片，總重上限依長度而定：200 公分以下 15 公斤、201 至 300 公分 25 公斤、301 至 370 公分 35 公斤。要另外付費，金額由客服告知。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://susiair.com/faq",
+      "quote": "surfboard transport is not guaranteed on all routes. Is there an additional fee? Yes, an extra fee applies"
+    },
+    {
+      "category": "infant",
+      "title": "嬰兒同乘人數有限制",
+      "text": "未滿 2 歲的嬰兒可由大人抱著同坐。每班抱嬰兒的大人最多占一半座位，9 人座飛機最多 4 名嬰兒。帶嬰兒搭機前要先聯絡客服，官網沒有寫嬰兒的行李額度。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://susiair.com/faq",
+      "quote": "for 9 passenger capacity, maximum 4 infants"
+    },
+    {
+      "category": "restricted",
+      "title": "禁止攜帶的危險物品",
+      "text": "槍械彈藥、易燃液體、丁烷氣與打火機補充罐、裝滿氣的潛水氣瓶、火柴、水銀溫度計、磁性物質等，不論託運或隨身都不能帶。刀具等器械原則上也禁止，只有航空公司特別同意才能託運。",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "source": "https://susiair.com/faq",
+      "quote": "The following items are prohibited in your baggage whether it is checked in or not"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "title": "不負責銜接其他航空的班機",
+      "text": "線上訂票只賣點對點的國內航段。如果沒趕上其他航空公司的後續班機，Susi Air 不負責，自行轉機請預留足夠時間。",
+      "source": "https://susiair.com/faq",
+      "quote": "We do not provide guarantees or assume responsibility for missed connections with other airlines."
+    }
+  ],
+  "gaps": [
+    "先鋒航線（perintis）的託運額度與航線清單官網都沒有寫，因此沒有標示額度已列全。",
+    "官網沒有公布超重費金額、單件重量與尺寸上限，也沒說可否另帶個人物品。",
+    "查不到樂器、行動電源與嬰兒車的規定。",
+    "售票系統中的運送條款沒有公開連結，未能取得。"
+  ]
+}

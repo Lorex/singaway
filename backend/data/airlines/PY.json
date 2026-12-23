@@ -1,0 +1,403 @@
+{
+ "iata": "PY",
+ "name": "蘇利南航空",
+ "nameEn": "Surinam Airways",
+ "country": "SR",
+ "website": "https://www.flyslm.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flyslm.com/travel-information/pre-flight/baggage",
+  "https://www.flyslm.com/pt/informacoes-sobre-viagens/pre-voo/bagagem",
+  "https://www.flyslm.com/nl/reisinformatie/voor-de-vlucht/bagage",
+  "https://www.flyslm.com/images/pdfs/Exc%20bagg%202023%20upd2%20lb%20airport.pdf",
+  "https://www.flyslm.com/images/pdfs/Exc%20bagg%202023%20upd2%20lb%20prepaid.pdf",
+  "https://www.flyslm.com/travel-information/passengers/travelling-with-pets",
+  "https://www.flyslm.com/travel-information/promos/special-promos/promo-business",
+  "https://www.flyslm.com/travel-information/passengers/flight-schedule",
+  "https://reservations.flyslm.com/ibe/availability",
+  "https://www.flyslm.com/legal/conditionsof-carriage/conditions-of-carriage-brasil",
+  "https://www.flyslm.com/travel-information/onboard-travel-info/safety-and-security/safety-alerts"
+ ],
+ "notes": "適用 2023-10-29 起開立的機票，區域線與中大西洋線（阿姆斯特丹）額度相同。票種 Promo、Promo+、Semi-Flex、Flex 額度一致，只依艙等區分；巴西（貝倫）出發的跨洲行程與往返阿姆斯特丹的行程另有額度。帕拉馬里博—貝倫經濟艙官網各頁寫法不一（23、25、30 公斤），本資料採 25 公斤。每人另可免費託運 1 個高爾夫球袋。跨航空公司聯程可能適用最主要承運人規則，以機票所載額度為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "1 (one) PIECE *, max. 25 kg …, l + w + h max. 158 cm (62 inch) + 1 (one) GOLF BAG **"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "US"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flyslm.com/pt/informacoes-sobre-viagens/pre-voo/bagagem",
+   "quote": "Para viagens de Belém do Brasil para os EUA, na classe Econômica é permitido 1 (um) volume de bagagem despachada com um peso máximo de 23 kg (50 lbs)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "@EUROPE",
+    "@MIDDLE_EAST"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flyslm.com/pt/informacoes-sobre-viagens/pre-voo/bagagem",
+   "quote": "Para viagens originárias do Brasil para a Europa / Oriente Médio são permitidos 2 peças de bagagem despachada, cada uma com um peso máximo de 23 kg (50 lbs)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "NL"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flyslm.com/legal/conditionsof-carriage/conditions-of-carriage-brasil",
+   "quote": "AMS | BEL | 2PC/ 23KG …; BEL | AMS | 2PC/ 23KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "2 (two) PIECES, max. 32 kg (70 lbs), l + w + h max. 158 cm (62 inch) + 1 (one) GOLF BAG **"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "On our Regional flights 1 (one) hand baggage is allowed which may not weigh more than 10 kg and the size (length + width + height) may not be more than 115 cm."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "On our Regional flights 1 (one) hand baggage is allowed which may not weigh more than 10 kg and the size (length + width + height) may not be more than 115 cm."
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "from": [
+    "PBM"
+   ],
+   "to": [
+    "BEL"
+   ],
+   "title": "貝倫線經濟艙額度請看機票",
+   "text": "帕拉馬里博—貝倫線經濟艙可託運 1 件，但官網重量寫法不一：超額行李費表為 25 公斤，巴西運送條款為 23 公斤，葡文與荷文行李頁為 30 公斤。請以機票上的 Baggage Allowance 為準。",
+   "source": "https://www.flyslm.com/legal/conditionsof-carriage/conditions-of-carriage-brasil",
+   "quote": "PBM | BEL | 1PC/ 23KG"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "免費高爾夫球袋",
+   "text": "除免費託運額度外，每人可再免費託運 1 個高爾夫球袋，內含最多 14 支球桿、12 顆球與 1 雙球鞋。額度表寫上限 25 公斤，特殊行李段落寫 23 公斤，建議以 23 公斤為準。",
+   "pieces": 1,
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "On top of the free baggage allowance a person can take along free of charge one golf bag as checked baggage."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運與手提額度",
+   "text": "未滿 2 歲且不占位的嬰兒可託運 1 件 10 公斤的照護用品，另可免費託運 1 台完全折疊式嬰兒車，並可帶 1 件 10 公斤、55×35×25 公分內的手提用品上機。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "1 piece of checked baggage with a maximum weight of 10 kg (22 lbs) containing care products for the child. A completely collapsible buggy or baby carriage as free checked baggage."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "SR"
+   ],
+   "to": [
+    "NL"
+   ],
+   "title": "阿姆斯特丹航線超件費",
+   "text": "帕拉馬里博與阿姆斯特丹間機場價：經濟艙第 1 至 4 件超件 100／200／300／400，商務艙 200／300／400／500；預付每件少 25。阿姆斯特丹出發收歐元，帕拉馬里博出發收美元。",
+   "scope": "international",
+   "fee": "經濟艙 100 起、商務艙 200 起（USD 或 EUR）",
+   "source": "https://www.flyslm.com/images/pdfs/Exc%20bagg%202023%20upd2%20lb%20airport.pdf",
+   "quote": "Economy Class Paramaribo-Amsterdam 1 @ 25kg USD 100.00 200.00 300.00 400.00"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "區域線超件費",
+   "text": "機場價依航線而定：阿魯巴、古拉索、喬治敦每件 50 美元；貝倫第 1 件 50、之後每件 75 美元；帕拉馬里博或喬治敦往返邁阿密第 1 至 4 件為 50／150／175／200 美元。",
+   "except": [
+    "NL"
+   ],
+   "fee": "50–200 USD／件",
+   "source": "https://www.flyslm.com/images/pdfs/Exc%20bagg%202023%20upd2%20lb%20airport.pdf",
+   "quote": "Economy Class Paramaribo-Miami 1 @ 25kg USD 50.00 150.00 175.00 200.00"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超件數量上限",
+   "text": "經濟艙最多可加託 4 件，商務艙最多 3 件，且視空間而定；再多須以貨運運送。",
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "Only 4 (four) extra pieces are allowed as checked baggage, however simultaneous transport of the number of extra pieces depends on availability of space."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件 32 公斤上限",
+   "text": "單件 26 至 32 公斤收超重費：阿姆斯特丹線 100 美元／歐元；多數區域線免費額度內的行李 25 美元、超件行李 100 美元；貝倫線每公斤 10 美元。超過 32 公斤只能走貨運。",
+   "kg": 32,
+   "fee": "25–100 USD；貝倫線 10 USD／公斤",
+   "source": "https://www.flyslm.com/images/pdfs/Exc%20bagg%202023%20upd2%20lb%20airport.pdf",
+   "quote": "Overweight of Free bagg 26kg-32kg … Paramaribo-Amsterdam 100.00 … Paramaribo-Belem 10.00/Kg"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "三邊合計超過 158 公分收超大行李費：阿姆斯特丹線 275 美元或歐元，其他航線 100 美元。超件、超重與超大費用會累加。",
+   "fee": "100 USD；阿姆斯特丹線 275 USD／EUR",
+   "source": "https://www.flyslm.com/images/pdfs/Exc%20bagg%202023%20upd2%20lb%20airport.pdf",
+   "quote": "Oversized: Paramaribo-Amsterdam USD 275.00; Paramaribo-Miami USD 100.00"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "腳踏車、衝浪板與潛水氣瓶",
+   "text": "腳踏車、衝浪板（107 至 292 公分）與潛水氣瓶每件限重 23 公斤，一律另外收費：區域線與美國線 50 美元，阿姆斯特丹線 185 美元或歐元。須事先安排。",
+   "kg": 23,
+   "fee": "50 USD；阿姆斯特丹線 185 USD／EUR",
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "Bicycle max. 23 kg. (50 lbs.) l+h+w max 158 cm (62 inch) | USD 185.00 / EUR 185.00"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "可抵免費額度的運動器材",
+   "text": "滑雪或滑水用具、釣具、潛水裝備（不含氣瓶）、射箭與曲棍球用具等，可用來抵第 1 件免費託運行李，限 1 件 23 公斤；多出的件數按超件收費，須事先安排。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "The maximum weight allowed is 23 kg (50 lbs.) and only one piece will be carried free in lieu of the first piece within the free baggage allowance."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "部分樂器可抵第 1 件免費託運行李，限 1 件 23 公斤；吉他須裝硬殼箱。其他樂器按超件收費，須事先安排。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "Guitar | Accepted in hard carrying case."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具可免費帶上機",
+   "text": "旅客自用的完全折疊式輪椅、一副拐杖或矯具可免費帶上機，不占手提行李額度；外套、手杖、嬰兒食品與折疊嬰兒車也適用。",
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "Completely foldable wheelchair, a pair of crutches, and/or orthopedic aids for the passenger."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "跨航空公司聯程",
+   "text": "聯程中若最長或最主要的航段由其他航空公司飛行，蘇利南航空航段也可能適用該公司的行李規則；往返美國的行程不適用此原則。以機票所載額度為準。",
+   "source": "https://www.flyslm.com/travel-information/pre-flight/baggage",
+   "quote": "If the geographically longest or most significant stretch of your journey is not operated by Surinam Airways … this airline's rules may also apply"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池與行動電源",
+   "text": "備用鋰電池禁止託運，只能隨身攜帶，並須個別包裝或貼住接點防止短路。100 Wh 以下可直接攜帶；101 至 160 Wh 須經航空公司同意，每人最多 2 顆備用。官網沒有另外說明行動電源。",
+   "source": "https://www.flyslm.com/travel-information/onboard-travel-info/safety-and-security/safety-alerts",
+   "quote": "Lithium ion/metal batteries are prohibited as spares in checked baggage. … Limits: Two spare batteries per passenger— with airline approval."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "平衡車與電池不可拆的智慧行李箱",
+   "text": "裝有鋰電池的平衡車、懸浮滑板、電動滑鞋等自平衡載具，手提與託運都禁止。智慧行李箱的鋰電池若不能拆下，同樣不收；要託運時須先拆下電池帶進客艙。",
+   "source": "https://www.flyslm.com/travel-information/onboard-travel-info/safety-and-security/safety-alerts",
+   "quote": "ALL ‘Self Balancing Devices’ containing a Lithium-ion battery are PROHIBITED on Surinam Airways’ flights as checked-in or carry-on luggage."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "客艙可帶小型犬貓，連籠上限 8 公斤、43×31×20 公分，每航班 100 美元，阿姆斯特丹線為 100 美元或歐元。貨艙連籠上限 55 公斤，區域線 175 至 300、阿姆斯特丹線 350 至 450。導盲犬免費。",
+   "fee": "客艙 100 USD／EUR；貨艙 175–450",
+   "source": "https://www.flyslm.com/travel-information/passengers/travelling-with-pets",
+   "quote": "The total weight of kennel and pet together must not exceed 8 KG."
+  }
+ ],
+ "gaps": [
+  "帕拉馬里博—貝倫經濟艙額度互相矛盾：葡文與荷文行李頁寫 2019-08-10 起 1 件 30 公斤，巴西運送條款寫 1 件 23 公斤（未標日期），2023 年版超額行李費表寫 25 公斤，英文行李頁的區域線也是 25 公斤。採費表的 25 公斤，另寫 route 提醒。",
+  "巴西出發往美國 1×23 公斤、往歐洲／中東 2×23 公斤見於葡文、荷文行李頁與巴西運送條款，英文行李頁未列。巴西運送條款列明阿姆斯特丹往貝倫也是 2×23 公斤；美國、其他歐洲與中東往巴西的回程未說明，依一般額度。",
+  "公斤與磅數對不上：英文頁 25 公斤分別標成 50 與 54 磅，商務艙區域線標成 32 公斤（50 磅），其他語言頁為 70 磅。",
+  "安全須知頁的鋰電池表列出備用鋰電池規定，但資料來源標為 2016 年，且沒有單獨寫行動電源的攜帶規定；是否禁止機上使用查無資料。",
+  "查不到會員行李加額：Loyal Wings 頁面連到的條款 PDF 內容是 404 錯誤頁。",
+  "訂位引擎只標示各票種「含託運行李」，沒有公斤數。",
+  "高爾夫球袋重量上限矛盾：額度表寫 25 公斤，特殊行李段落寫 23 公斤。"
+ ]
+}

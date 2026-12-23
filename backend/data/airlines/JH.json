@@ -1,0 +1,231 @@
+{
+ "iata": "JH",
+ "name": "富士夢想航空",
+ "nameEn": "Fuji Dream Airlines",
+ "country": "JP",
+ "website": "https://www.fujidream.co.jp",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.fujidream.co.jp/checkin/baggage.html",
+  "https://www.fujidream.co.jp/checkin/carrybag.html",
+  "https://www.fujidream.co.jp/company/stipulation.html",
+  "https://www.fujidream.co.jp/checkin/kiken_lithium.html",
+  "https://faq.fujidream.co.jp/faq/show/218?category_id=8&site_domain=default",
+  "https://faq.fujidream.co.jp/faq/show/231?category_id=7&site_domain=default",
+  "https://www.fujidream.co.jp/checkin/support/support_pets.html"
+ ],
+ "notes": "適用富士夢想航空（FDA）自營的日本國內定期航班，全機單一經濟艙，各票種額度相同。官網運送條款只涵蓋國內線；國際包機不在此資料範圍。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    120,
+    60,
+    50
+   ],
+   "notes": "不限件數，單件最重 32 公斤。",
+   "source": "https://www.fujidream.co.jp/checkin/baggage.html",
+   "quote": "お一人様20kgまで無料でお預かりいたします／50cm×60cm×120cm以内／個数制限なし"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "maxLinearCm": 100,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.fujidream.co.jp/checkin/carrybag.html",
+   "quote": "身の回り品1個のほか、3辺の和が100cm以内のお手荷物1個まで／(45cm×35cm×20cm以内)／10kgまで"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "超重託運費",
+   "text": "託運行李合計超過 20 公斤的部分，每公斤收 600 日圓，各航線相同，每人合計最多 100 公斤。",
+   "fee": "每公斤 JPY 600",
+   "source": "https://www.fujidream.co.jp/checkin/baggage.html",
+   "quote": "全路線共通 超過料金 600円 お手荷物の合計が20kgを超えた場合、1kg超過ごとに加算されます"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "單件 32 公斤、合計 100 公斤上限",
+   "text": "託運行李單件不可超過 32 公斤，每人合計不可超過 100 公斤，超過者無法託運。",
+   "kg": 32,
+   "source": "https://www.fujidream.co.jp/checkin/baggage.html",
+   "quote": "1個あたりの重量32kg、お一人様合計100kgを超える場合は、お預かりできません"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "超大與長型行李",
+   "text": "一般託運行李每件須在 50×60×120 公分以內，含輪子與把手。運動用品等長型行李最長可收 250 公分，其他兩邊須在 50×60 公分以內，且以貨艙放得下為限。",
+   "source": "https://faq.fujidream.co.jp/faq/show/218?category_id=8&site_domain=default",
+   "quote": "長さ2.5メートル以内のスポーツ用品であればお預かりします。※他の2辺は50cm×60cm以下の必要があります。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "運動器材",
+   "text": "滑雪板、高爾夫球袋、釣具、弓具與衝浪板可託運，長度上限 250 公分，重量計入 20 公斤免費額度。旅客須自行做好足夠的包裝。",
+   "source": "https://www.fujidream.co.jp/checkin/baggage.html",
+   "quote": "スキー/ゴルフバッグ/釣り道具/弓道具/サーフボードなどは…搭載可能な長さは250cmまで"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "樂器",
+   "text": "樂器可以託運，但破損或汙損不予賠償，也沒有出借收納箱。要帶上機並占用一個座位，須事先向客服中心預約並付特別旅客費。",
+   "fee": "占用座位每航段 JPY 10,000",
+   "source": "https://faq.fujidream.co.jp/faq/show/231?category_id=7&site_domain=default",
+   "quote": "1座席を楽器用にご希望の際は、特別旅客料金(1区間につき10,000円)を申し受けます。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "嬰兒行李與嬰兒車",
+   "text": "未滿 3 歲、不占位的嬰兒沒有免費行李額度。同行嬰幼兒使用的折疊式嬰兒車、手提嬰兒床與兒童安全座椅可免費託運，不計入 20 公斤。",
+   "source": "https://www.fujidream.co.jp/company/stipulation.html",
+   "quote": "座席を使用しない幼児については、前2項に規定する無料手荷物許容量の適用はありません。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "輪椅",
+   "text": "旅客本人使用的輪椅可免費託運，不計入 20 公斤額度。",
+   "source": "https://www.fujidream.co.jp/checkin/baggage.html",
+   "quote": "ご搭乗されるお客さまご自身が使用される車椅子…は無料でお預かりいたします"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "行動電源",
+   "text": "行動電源不可託運，每人最多帶 2 個上機，2026 年 12 月 31 日前每個須在 160Wh 以下。須個別防短路、不可放上方置物櫃，機上不可充電或替其他裝置充電。",
+   "source": "https://www.fujidream.co.jp/checkin/kiken_lithium.html",
+   "quote": "モバイルバッテリーは座席上の収納棚へ収納はせずに必ずお手元または座席前ポケットなど、常に確認できる場所に保管すること"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "行動電源上限降為 100Wh",
+   "text": "2027 年 1 月 1 日起，超過 100Wh 的行動電源不可帶上機，也不可託運。",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.fujidream.co.jp/checkin/kiken_lithium.html",
+   "quote": "ワット時定格量が100Whを超え160Wh以下のもの 2027年1月1日より持込不可"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "寵物託運",
+   "text": "小型犬、貓、小鳥等可付費放貨艙託運，不適用免費行李額度。自備運輸籠連同寵物最重 45 公斤，超過 32 公斤須先確認；法國鬥牛犬與鬥牛犬不收。以日本航空便名訂位者無法事先預約。",
+   "fee": "每籠每航段 JPY 5,000",
+   "source": "https://www.fujidream.co.jp/checkin/support/support_pets.html",
+   "quote": "ペット料金 5,000円／フレンチブルドッグおよびブルドッグはお預かりできません"
+  }
+ ],
+ "gaps": [
+  "樂器占位費新舊頁面不同：舊版 FAQ 搜尋摘要為 5,000 日圓，採用 2026 年 11 月更新的 FAQ 所載 10,000 日圓。",
+  "服務指南 PDF 為圖片，未能抽出文字核對。",
+  "官網未列出隨身個人物品的單獨尺寸。",
+  "以日本航空（JAL）便名購買的聯營航班適用哪家額度，未能確認：日本航空網站拒絕自動讀取，富士夢想航空官網也未說明。"
+ ]
+}

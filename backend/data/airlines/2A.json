@@ -1,0 +1,262 @@
+{
+  "iata": "2A",
+  "name": "Air Astra",
+  "nameEn": "Air Astra",
+  "country": "BD",
+  "website": "https://www.airastra.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airastra.com/baggage-information",
+    "https://www.airastra.com/sites/default/ticket_terms_condition.pdf",
+    "https://www.airastra.com/prohibited-items",
+    "https://www.airastra.com/pet-acceptance-policy",
+    "https://www.airastra.com/membership-tier",
+    "https://www.airastra.com/destinations",
+    "https://www.airastra.com/travel-guideline"
+  ],
+  "notes": "孟加拉國內線航空（Astra Airways Limited），官網列出的航點為達卡、吉大港、科克斯巴扎、錫爾赫特、賽德普爾，都在孟加拉境內，因此規則只寫國內線。官網只公布單一成人額度，未區分艙等或票種。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "BD"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxCm": [
+        100,
+        60,
+        40
+      ],
+      "source": "https://www.airastra.com/baggage-information",
+      "quote": "Adult | Maximum 20 Kg, Baggage Dimension: 40 x 60 x 100 cm"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "BD"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        48,
+        34,
+        22
+      ],
+      "personalPieces": 1,
+      "notes": "件數與可另帶的手提包、筆電出自電子機票條款；重量與尺寸採官網行李頁。",
+      "source": "https://www.airastra.com/baggage-information",
+      "quote": "Carrying Baggage: Maximum 7 Kg, Baggage Dimension: 22 x 34 x 48 cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "BD"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "嬰兒可託運最多 10 公斤行李，尺寸上限 40×60×100 公分。",
+      "scope": "domestic",
+      "kg": 10,
+      "source": "https://www.airastra.com/baggage-information",
+      "quote": "Infant | Maximum 10 Kg, Baggage Dimension: 40 x 60 x 100 cm"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒推車與提籃免費",
+      "text": "嬰兒同行時，嬰兒推車、提籃與機上食用的嬰兒食品不計入免費額度；推車與提籃須放進貨艙。",
+      "source": "https://www.airastra.com/sites/default/ticket_terms_condition.pdf",
+      "quote": "Infant stroller, provided the infant is on-board the aircraft, will go in the luggage hold."
+    },
+    {
+      "category": "child",
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "BD"
+      ],
+      "title": "兒童託運與手提額度",
+      "text": "兒童的託運額度為 20 公斤、手提為 7 公斤，與成人相同。",
+      "scope": "domestic",
+      "kg": 20,
+      "source": "https://www.airastra.com/baggage-information",
+      "quote": "Child | Maximum 20 Kg ... Maximum 7 Kg"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "BD"
+      ],
+      "title": "國內線超重行李費",
+      "text": "超出免費額度的行李按公斤計費，國內線每公斤 150 塔卡。",
+      "scope": "domestic",
+      "fee": "BDT 150／公斤",
+      "source": "https://www.airastra.com/baggage-information",
+      "quote": "Extra baggage will cost taka 150/ kg for domestic flights."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運重量上限",
+      "text": "單件託運行李不得超過 32 公斤，超過就不收運。",
+      "kg": 32,
+      "source": "https://www.airastra.com/baggage-information",
+      "quote": "No single piece of checked baggage can be accepted over 32 kgs."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "BD"
+      ],
+      "title": "國際線當日轉國內線加額",
+      "text": "搭國際線抵達後當天轉搭國內線的旅客，出示旅行證件可多享 10 公斤免費託運額度。",
+      "scope": "domestic",
+      "kg": 10,
+      "source": "https://www.airastra.com/baggage-information",
+      "quote": "Passengers from same day international flights will get an extra free baggage allowance of 10 kg for domestic flights."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "額外可免費帶上機的物品",
+      "text": "除一件手提行李外，還可免費攜帶女用手提包、雨傘或手杖、筆記型電腦、小型相機與適量閱讀刊物。",
+      "source": "https://www.airastra.com/sites/default/ticket_terms_condition.pdf",
+      "quote": "A lady's hand bag/purse appropriate for travelling; Laptop/notebook computer, a compact camera"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能手提，行動電源每人最多 2 個。機上不得為行動電源充電，也請勿用它為裝置充電。100 Wh 以下可攜帶；101 至 160 Wh 只列出商用相機與攝影器材。備用電池端子須妥善絕緣。",
+      "source": "https://www.airastra.com/prohibited-items",
+      "quote": "No power bank recharging on board. Maximum 2 power banks per person. Avoid using power banks to charge devices on board"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池輪椅與輔具",
+      "text": "鋰電池輪椅可託運，請在 48 小時前通知。電池不得超過 300 Wh，雙電池者每顆不得超過 160 Wh；備用電池限 1 顆 300 Wh 或 2 顆 160 Wh 以下，只能手提。",
+      "source": "https://www.airastra.com/baggage-information",
+      "quote": "The power rating of the lithium battery must not exceed 300Wh"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "折疊輪椅與拐杖",
+      "text": "有使用需要的旅客，可免費攜帶一台可完全折疊的輪椅、一副拐杖或其他義肢輔具，但只能放在貨艙。",
+      "source": "https://www.airastra.com/sites/default/ticket_terms_condition.pdf",
+      "quote": "A fully collapsible wheelchair and/or a pair of crutches and/or other prosthetic devices ... will be carried only in the luggage hold"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物運送",
+      "text": "寵物不得進客艙。須滿 105 天、已接種狂犬病疫苗，並裝在堅固且門可鎖緊的運輸籠內，籠子上限 100×78×69 公分。請在起飛前至少 1 小時到櫃檯報到。",
+      "source": "https://www.airastra.com/pet-acceptance-policy",
+      "quote": "As per CAAB regulations, pets are not allowed in the cabin."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "魚類與肉類",
+      "text": "魚和肉不得手提，可以託運，但必須妥善冷凍或包裝，不得滲漏。費用依行李或貨運費率計算。",
+      "source": "https://www.airastra.com/travel-guideline",
+      "quote": "You can carry fish and meat or transport it through the checked baggage, but it should be properly frozen or packed"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "球拍與登山杖不得手提",
+      "text": "球拍、球棒與登山杖不得帶進客艙，必須放在託運行李。官網未公布其他運動器材的收費或額度。",
+      "source": "https://www.airastra.com/prohibited-items",
+      "quote": "PROHIBITED ITEM IN CABIN BAGGAGE: SPORTS BAT; HIKING/WALKING POLE"
+    }
+  ],
+  "gaps": [
+    "手提尺寸兩份官方文件不同：行李頁為 22×34×48 公分，2023 年電子機票條款 PDF 為 35×30×20 公分，採行李頁。",
+    "官網未說明大型運動器材的託運規定、樂器與超大行李費。",
+    "Orbit 會員頁只說有額外行李優惠，沒有公布公斤數。",
+    "電子機票條款提到國際線報到時間，但官網沒有國際航點，也沒有國際線行李額度。"
+  ]
+}

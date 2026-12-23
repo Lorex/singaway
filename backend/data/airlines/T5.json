@@ -1,0 +1,361 @@
+{
+ "iata": "T5",
+ "name": "土庫曼航空",
+ "nameEn": "Turkmenistan Airlines",
+ "country": "TM",
+ "website": "https://turkmenistanairlines.tm",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+  "https://turkmenistanairlines.tm/en/information/show/pravila-passazhirskih-aviaperevozok",
+  "https://turkmenistanairlines.tm/en/information/show/usloviya-primeneniya-tarifov-dlya-vnutrennih-reysov",
+  "https://turkmenistanairlines.tm/en/information/show/usloviya-primeneniya-tarifov-dlya-mezhdunarodnyh-reysov",
+  "https://turkmenistanairlines.tm/en/information/show/uteryannyy-i-povrezhdennyy-bagazh",
+  "https://turkmenistanairlines.tm/en/information/show/online-pokupka-awiabileta",
+  "https://turkmenistanairlines.tm/tm/information/show/pravila-passazhirskih-aviaperevozok"
+ ],
+ "notes": "官網說明所有國際線都採計件制：經濟艙 1 件 23 公斤，豪華經濟艙與商務艙各 2 件 23 公斤。2026-10-25 至 2027-03-27 的國際線票價條件也列經濟艙 1 件 23 公斤。國內線經濟艙合計 20 公斤，包含手提行李。官網沒有依票種區分額度。手提尺寸取自官網行李說明頁。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+   "quote": "In economy class 1PC (1 piece) 23 kg, and 7 kg of hand baggage (including 2 kg of bag with duty free items)."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+   "quote": "In premium-economy class the free baggage allowance is 2PC (2 pieces) 46kg=2x23kg, and 7 kg of hand baggage"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+   "quote": "In the business class the free baggage allowance is 2PC (2 pieces) 46kg=2x23kg, and 7 kg of hand baggage (including 2 kg of bag with duty free items)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TM"
+   ],
+   "to": [
+    "TM"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    50,
+    50
+   ],
+   "notes": "20 公斤包含手提行李，件數不限，單件不得超過 32 公斤。",
+   "source": "https://turkmenistanairlines.tm/en/information/show/pravila-passazhirskih-aviaperevozok",
+   "quote": "On local flights 20 kg of luggage including hand baggage is allowed, seat limit is not limited, but 1 place must not exceed 32 kg, size 100×50×50 cm"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 7,
+   "maxCm": [
+    50,
+    40,
+    20
+   ],
+   "notes": "7 公斤已包含最多 2 公斤的免稅品袋。",
+   "source": "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+   "quote": "In economy class 1PC (1 piece) 23 kg, and 7 kg of hand baggage (including 2 kg of bag with duty free items)."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 7,
+   "maxCm": [
+    50,
+    40,
+    20
+   ],
+   "notes": "7 公斤已包含最多 2 公斤的免稅品袋。",
+   "source": "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+   "quote": "In premium-economy class the free baggage allowance is 2PC (2 pieces) 46kg=2x23kg, and 7 kg of hand baggage"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 7,
+   "maxCm": [
+    50,
+    40,
+    20
+   ],
+   "notes": "7 公斤已包含最多 2 公斤的免稅品袋。",
+   "source": "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+   "quote": "In the business class the free baggage allowance is 2PC (2 pieces) 46kg=2x23kg, and 7 kg of hand baggage (including 2 kg of bag with duty free items)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TM"
+   ],
+   "to": [
+    "TM"
+   ],
+   "scope": "domestic",
+   "totalKg": 5,
+   "maxCm": [
+    50,
+    40,
+    20
+   ],
+   "notes": "5 公斤計入國內線 20 公斤總額度。",
+   "source": "https://turkmenistanairlines.tm/en/information/show/pravila-passazhirskih-aviaperevozok",
+   "quote": "Personal items of a passenger (briefcase, notebook, handbag) weighing up to 5 kg and with dimensions not more than 50×40×20 cm are allowed on flights as hand baggage."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超件費",
+   "text": "國際線超出免費件數時，23 公斤以內的額外行李每件收 80 美元。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 23,
+   "fee": "USD 80",
+   "source": "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+   "quote": "up to 23 kg 1PC - 80 USD"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重費（23–32 公斤）",
+   "text": "國際線單件行李超過 23 公斤、32 公斤以內，收 160 美元。",
+   "scope": "international",
+   "kg": 32,
+   "fee": "USD 160",
+   "source": "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+   "quote": "more than 23 kg and up to 32 kg - 160 USD"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線大件重物（32–75 公斤）",
+   "text": "無法分裝的重物超過 32 公斤、75 公斤以內，收 240 美元。",
+   "scope": "international",
+   "kg": 75,
+   "fee": "USD 240",
+   "source": "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+   "quote": "which cannot be split with a weight of more than 32 kg and up to 75 kg - 240 USD"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TM"
+   ],
+   "to": [
+    "TM"
+   ],
+   "title": "國內線單件上限",
+   "text": "國內線 20 公斤額度包含手提行李，件數不限。單件超過 32 公斤或 100×50×50 公分就不計入免費額度，須全額付費。",
+   "scope": "domestic",
+   "kg": 32,
+   "source": "https://turkmenistanairlines.tm/en/information/show/pravila-passazhirskih-aviaperevozok",
+   "quote": "On local flights 20 kg of luggage including hand baggage is allowed, seat limit is not limited, but 1 place must not exceed 32 kg, size 100×50×50 cm"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "單件超過 100×50×50 公分視為超大行李，須另外付費。請在機場票務櫃檯或航空公司辦公室繳費，再憑收據領登機證。",
+   "source": "https://turkmenistanairlines.tm/en/information/show/uteryannyy-i-povrezhdennyy-bagazh",
+   "quote": "For excess baggage (dimensions of one piece of baggage exceeding 50x50x100 cm), the airline will charge an additional fee."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與特殊行李須先申請",
+   "text": "運動器材、動物、超大物品等特殊行李，須在付款買票前先向航空公司申請並取得同意。官網沒有列出運動器材的重量與費用。",
+   "source": "https://turkmenistanairlines.tm/en/information/show/online-pokupka-awiabileta",
+   "quote": "In cases where a passenger plans to transport special baggage (e.g., animals, sports equipment, oversized cargo, etc.), an application for permission … must be submitted"
+  },
+  {
+   "category": "child",
+   "from": [
+    "TM"
+   ],
+   "to": [
+    "TM"
+   ],
+   "title": "國內線兒童票與嬰兒",
+   "text": "國內線每位成人可免費帶 1 名未滿 5 歲、不占位的幼兒。第 2 名起的幼兒與 5 至 12 歲兒童付成人票價的 50%，並有座位。官網沒有另列兒童行李額度。",
+   "scope": "domestic",
+   "source": "https://turkmenistanairlines.tm/en/information/show/pravila-passazhirskih-aviaperevozok",
+   "quote": "the passenger has the right to carry one child under 5 years old free of charge (INF) without providing a separate seat"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物與鳥類可帶進客艙，須裝在籠子或容器內，連籠不得超過 8 公斤，飛行中放在前方座位下。連籠超過 8 公斤時改放貨艙（見官網土庫曼文版）。",
+   "kg": 8,
+   "source": "https://turkmenistanairlines.tm/en/information/show/pravila-passazhirskih-aviaperevozok",
+   "quote": "the weight of container (cage) with the animal must not exceed 8 kgs"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "禁止放入行李的物品",
+   "text": "槍械與刀械、爆裂物與煙火、壓縮或液化氣體、易燃液體與固體、毒物都不得放入行李。",
+   "source": "https://turkmenistanairlines.tm/en/information/show/uteryannyy-i-povrezhdennyy-bagazh",
+   "quote": "Compressed and condensed gases. 4. Flammable liquids. 5. Flammable firm substances."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線免稅品袋",
+   "text": "國際線的免稅品袋最多 2 公斤，並計入 7 公斤手提總重。",
+   "scope": "international",
+   "kg": 2,
+   "source": "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights",
+   "quote": "7 kg of hand baggage (including 2 kg of bag with duty free items)"
+  }
+ ],
+ "gaps": [
+  "「遺失與損壞行李」頁寫商務艙平均 40 公斤、經濟艙 20 公斤，與國際線專頁的計件額度不同，採用專頁。",
+  "同一頁寫免稅品袋上限 3 公斤，國際線專頁與票價條件寫 2 公斤，採用 2 公斤。",
+  "手提重量說法不一：運送規則頁寫 5 公斤，國際線專頁與現行國際票價條件寫 7 公斤；國際線採 7 公斤，國內線採 5 公斤。",
+  "國內線票價條件只列經濟艙，國內線商務艙額度沒有單獨公布，未列。",
+  "官網沒有公布嬰兒託運額度、嬰兒車、運動器材費用、樂器、行動電源與會員加額。",
+  "國內線超重費率沒有公布。",
+  "舊資料只列部分國際航線，官網寫明適用所有國際線，已改為全部國際線並補上國內線。"
+ ]
+}

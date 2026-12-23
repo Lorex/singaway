@@ -1,0 +1,205 @@
+{
+ "iata": "J4",
+ "name": "巴德爾航空",
+ "nameEn": "Badr Airlines",
+ "country": "SD",
+ "website": "https://badrairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+  "https://badrairlines.com/en/terms-and-conditions.php",
+  "https://badrairlines.com/en/wheel-chair.php",
+  "https://badrairlines.com/en/request-for-special.php",
+  "https://badrairlines.com/en/unaccompanied-minor.php",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=J4"
+ ],
+ "notes": "規則取自官網 2023 年 9 月 20 日版的銷售與運送條款。條款只規定手提行李，免費託運的重量與件數沒有公布，只說超出免費額度要付費，請以機票所載為準。手提規定沒有區分艙等。",
+ "checked": [],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "only one (1) piece of baggage is allowed ... 55cm X 40cm X 20cm and provided that it does not weigh more than 5kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "only one (1) piece of baggage is allowed ... 55cm X 40cm X 20cm and provided that it does not weigh more than 5kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李費",
+   "text": "託運行李超出免費額度時，是否收運由航空公司決定，並依訂位時或機場櫃檯的費率收費。官網沒有公布金額。",
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "you shall pay a charge for the carriage of that excess baggage at the rate determined at the time of booking and/or at the airport check-in counters"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材另外收費",
+   "text": "潛水裝備、衝浪板、弓箭、自行車、釣具等需特別處理的物品按件另外收費，不到 15 公斤也要付，重量不併入一般託運行李計算。",
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "are entitled additional charges per piece even though total weight does not exceed 15 kg"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客艙不可帶嬰兒車與嬰兒座椅",
+   "text": "客艙內不可使用嬰兒座椅，也不可帶嬰兒車。未滿 2 歲的嬰兒由成人抱坐，每位成人限帶一名，出生未滿 14 天不予載運。",
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "No baby seats or perambulators are allowed in the cabin of the aircraft."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自備輪椅免費託運",
+   "text": "旅客自用的輪椅可免費託運，不計入免費行李額度。",
+   "source": "https://badrairlines.com/en/wheel-chair.php",
+   "quote": "We shall accept your own wheelchair as baggage without charge and in addition to the free baggage allowance provided."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不載運動物",
+   "text": "運送條款明訂不接受載運動物。",
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "BADR AIRLINES does not accept the carriage of animals."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不可託運的物品",
+   "text": "電腦、手機等個人電子用品、現金珠寶、易碎與易腐物品、旅途中需要的藥品、食用油都不可放進託運行李。",
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "You must not include in Checked Baggage: ... Computers; Personal electronic devices (including cellular telephones)"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不可帶進客艙的物品",
+   "text": "任何刀具、剪刀、指甲銼刀、金屬餐具、工具、開瓶器、編織針，以及高爾夫球桿、棒球棒、板球拍、撞球桿、硬質球類都不可放手提行李。網球拍、羽球拍與壁球拍除外。",
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "sporting bats and clubs (including, for example, baseball and softball bats, golf clubs, cricket bats but excluding tennis, badminton and squash racquets)"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提液體限制",
+   "text": "手提行李的液體每瓶不可超過 100 毫升，全部裝進一個約 20×20 公分、不超過 1 公升的透明夾鏈袋，每人限一袋。必要藥品、特殊飲食與嬰兒食品除外。",
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "containers must hold no more than 100ml"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "榴槤等氣味強烈水果",
+   "text": "水果包裝密封後可帶上飛機，但榴槤、波羅蜜與其他氣味強烈的水果一律禁止。",
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "except durian, jackfruit and fruits with a pungent smell"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍械彈藥",
+   "text": "託運槍械彈藥須先取得出發地與目的地政府許可，並在起飛至少 4 個工作天前取得航空公司同意，可能另外收費。",
+   "source": "https://badrairlines.com/en/J4_General_Sales_&_Conditions_Rev_01.pdf",
+   "quote": "Obtain approval from us (including paying any applicable additional fees) no less than 4 Business Days before your flight"
+  }
+ ],
+ "gaps": [
+  "官網與運送條款都沒有公布免費託運的重量、件數與尺寸，因此 checked 留空。",
+  "訂位系統（ttinteractive.com）查價時出現驗證碼，依規定停止，無法核對各票種額度。",
+  "訂票平台 Alternative Airlines 寫每人 23 公斤，但該頁資料為 2021 年 8 月且稱只有經濟艙，不足採信，未收錄。",
+  "官網沒有公布超額費率、單件重量上限、超大行李、樂器與行動電源的規定。條款只規定電腦、手機等電子用品不可託運，沒有提到備用鋰電池。",
+  "官網未說明嬰兒與兒童的託運額度。",
+  "官網訂位查詢頁列有經濟艙與商務艙，票價類別為 Best fares、Flexible fares、Business fares，但沒有公布各類的託運額度。"
+ ]
+}

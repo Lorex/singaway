@@ -1,0 +1,213 @@
+{
+  "iata": "PF",
+  "name": "AirSial",
+  "nameEn": "AirSial",
+  "country": "PK",
+  "website": "https://www.airsial.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airsial.com/baggage",
+    "https://www.airsial.com/general_documents/AirSial_Conditions_of_Carriage.01092026.pdf",
+    "https://www.airsial.com/general_documents/SpecialPersonDiscountPolicy.pdf",
+    "https://baggagepolicies.com/airsial-baggage-rules/",
+    "https://aviation-looks.com/airsial-baggage-policy-2026-allowance-weight-limits-fees/",
+    "https://en.wikipedia.org/wiki/AirSial"
+  ],
+  "notes": "全機隊只有經濟艙（第三方資料）。官網行李頁只公布一種託運額度：20 公斤、1 件，未分國內線與國際線。官網的優惠政策文件（2021 年）列出三種票種：Nil Baggage、Standard Baggage、Extra Baggage，但沒有寫出各票種的公斤數；Extra Baggage 的額度查無官方資料，請以機票記載為準。運送條款為 2026 年 7 月 1 日修訂版。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard Baggage",
+        "Standard"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 137,
+      "notes": "行李頁只寫一般額度，沒有標票種；票種名稱出自官網優惠政策文件，額度對應參考第三方資料。",
+      "source": "https://www.airsial.com/baggage",
+      "quote": "Weight: 20kg (01 pieces). Dimension: 54 inches (L+W+H=54)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Nil Baggage"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "notes": "票種名稱見官網優惠政策文件；不含託運、只含 7 公斤手提的說明出自第三方資料。",
+      "source": "https://baggagepolicies.com/airsial-baggage-rules/",
+      "quote": "A Nil Baggage ticket is a lower-cost fare type that includes only the 7 kg hand carry allowance. No checked baggage is included."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        38,
+        20
+      ],
+      "maxLinearCm": 115,
+      "notes": "筆記型電腦不計入手提行李。",
+      "source": "https://www.airsial.com/baggage",
+      "quote": "Weight : 7 Kg (1 piece) Dimension: 45 inches (L22+W15+H8=45)"
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "單件託運行李最重 32 公斤，超過請先分裝。免費額度仍是 1 件 20 公斤，超出的部分要付超重費。",
+      "kg": 32,
+      "source": "https://www.airsial.com/baggage",
+      "quote": "Maximum luggage weight limit Weight: 32 Kg"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸上限",
+      "text": "託運行李的長、寬、高合計不得超過 54 吋（約 137 公分）。",
+      "maxLinearCm": 137,
+      "source": "https://www.airsial.com/baggage",
+      "quote": "Dimension: 54 inches (L+W+H=54)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李費",
+      "text": "超出免費額度的行李須付超重費，費率以航空公司公告或機票記載為準，並視機上空間承運。",
+      "source": "https://www.airsial.com/general_documents/AirSial_Conditions_of_Carriage.01092026.pdf",
+      "quote": "The Passenger shall pay a charge for the carriage of Baggage in excess of the free Baggage allowance at the rate and in the manner as laid down by Carrier or as provided in the Ticket."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "筆記型電腦",
+      "text": "筆記型電腦不計入 7 公斤手提行李額度，可另外攜帶。",
+      "source": "https://www.airsial.com/baggage",
+      "quote": "Note: Laptop will be excluded from hand carry."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "每人最多可帶 2 個行動電源進客艙，每個不得超過 100 瓦（條款原文單位為 Watts），且不可收在行李內。",
+      "pieces": 2,
+      "source": "https://www.airsial.com/general_documents/AirSial_Conditions_of_Carriage.01092026.pdf",
+      "quote": "Only 02 Power Banks of 100 Watts or less are allowed in the cabin and same must not be packed the bag."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池不可託運",
+      "text": "鋰離子電池不可放在託運行李，請隨身攜帶。",
+      "source": "https://www.airsial.com/general_documents/AirSial_Conditions_of_Carriage.01092026.pdf",
+      "quote": "Lithium-Ion Batteries are prohibited in the checked baggage."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "易損樂器若不適合放貨艙，須事先通知並取得同意才能帶進客艙，可能另外收費。超過手提尺寸或重量時，須加購一個座位放置。",
+      "source": "https://www.airsial.com/general_documents/AirSial_Conditions_of_Carriage.01092026.pdf",
+      "quote": "a musical instrument or diplomatic bag [...] exceeds our size or weight limitation, you must purchase an extra seat (subject to availability)"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "犬、貓、家養鳥類等寵物須事先取得同意、裝籠，並備妥健康與疫苗證明及入境許可。寵物連同籠子與食物不計入免費額度，按超重行李收費。",
+      "source": "https://www.airsial.com/general_documents/AirSial_Conditions_of_Carriage.01092026.pdf",
+      "quote": "the animal together with its container and food carried, shall not be included in the free Baggage allowance of the Passenger but constitute excess Baggage"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "導盲犬與導聾犬",
+      "text": "陪同視障或聽障旅客的導盲犬、導聾犬，連同籠子與食物可免費承運，不占免費行李額度。",
+      "source": "https://www.airsial.com/general_documents/AirSial_Conditions_of_Carriage.01092026.pdf",
+      "quote": "Guide dogs accompanying sight/hearing impaired passengers together with containers and food, will be carried free of charge in addition to the normal free Baggage allowance."
+    }
+  ],
+  "gaps": [
+    "官網文件提到 Extra Baggage 票種，但查無額度。第三方網站稱另有 Value（30 公斤）與 Plus（40 公斤 2 件），同一篇文章的 Value 額度前後不一，未採用。因票種無法列全，未填 familySets。",
+    "官網未註明國際線額度是否不同；第三方網站稱國際線同為 20 公斤 1 件。",
+    "運送條款的手提尺寸寫 22x18x10 吋（56x45x25 公分）合計 45 吋，加總不符，採用行李頁的 22x15x8 吋。",
+    "官網查無超重費率。第三方網站稱巴基斯坦飛沙烏地阿拉伯、阿聯、阿曼每公斤 PKR 2,000，國內線每公斤 PKR 250，因無官方依據未列入規則。",
+    "官網查無超大件費用與運動器材規則。",
+    "嬰兒無免費託運額度、嬰兒床或推車免費的說法只見於第三方網站，未採用。"
+  ]
+}

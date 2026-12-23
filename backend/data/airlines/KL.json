@@ -1,0 +1,980 @@
+{
+ "iata": "KL",
+ "name": "荷蘭皇家航空",
+ "nameEn": "KLM Royal Dutch Airlines",
+ "country": "NL",
+ "website": "https://www.klm.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+  "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+  "https://afkldocs.info/assets/006_zusaetzliche-service-optionen.pdf",
+  "https://www.klm.com/travel/us_en/prepare_for_travel/customer_commitment/klm_fees/index.htm",
+  "https://www.klm.com/information/baggage/checked-baggage-allowance",
+  "https://www.klm.com/information/baggage/hand-baggage-allowance",
+  "https://www.klm.com/information/ticket-services/ticket-options",
+  "https://www.klm.com/information/legal/fees-paid-options",
+  "https://www.klm.com/information/baggage/extra-oversized-overweight-baggage",
+  "https://www.klm.com/information/legal/extra-options/extra-baggage",
+  "https://www.klm.com/information/baggage/special-baggage",
+  "https://www.klm.com/information/baggage/restricted-items-hand-baggage",
+  "https://www.klm.com/information/kids",
+  "https://www.klm.com/information/pets/reservation",
+  "https://deeparrival.com/airlines/klm/baggage-fees/"
+ ],
+ "notes": "各票種額度取自法航荷航官方 PDF（2026-05-29 英文版、2026-07-08 德國版），已直接開啟核對。非洲線的加額依德國版，自其他國家出發可能不同，請以機票記載為準。klm.com 拒絕自動連線，其餘條文取自搜尋引擎對官網的摘要與第三方整理。適用一般成人票。荷航沒有頭等艙，也沒有荷蘭國內線。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 0,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class (short-haul and medium-haul): Check-in baggage (max. 23 kg per piece) Basic 0 PC, Light 0 PC, Standard 1 PC, Flex 1 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 0,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class (short-haul and medium-haul): Check-in baggage (max. 23 kg per piece) Basic 0 PC, Light 0 PC, Standard 1 PC, Flex 1 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class (short-haul and medium-haul): Check-in baggage (max. 23 kg per piece) Basic 0 PC, Light 0 PC, Standard 1 PC, Flex 1 PC"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "pieces": 0,
+   "source": "https://www.klm.com/information/baggage/checked-baggage-allowance",
+   "quote": "Light ticket: no checked baggage included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "部分航線票價另含第 2 件，請看機票記載。",
+   "source": "https://www.klm.com/information/baggage/checked-baggage-allowance",
+   "quote": "Standard or Flex ticket: 1 item of checked baggage, up to 158 cm (length + width + height) including handles and wheels and with a maximum weight of 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "pieces": 0,
+   "notes": "票種表的非洲加額不含約翰尼斯堡與開普敦",
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "票種表的非洲加額不含約翰尼斯堡與開普敦",
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "ZA",
+    "RE",
+    "YT",
+    "MU",
+    "SC"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發；北非、約翰尼斯堡、開普敦除外",
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "ZA",
+    "RE",
+    "YT",
+    "MU",
+    "SC"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發；北非、約翰尼斯堡、開普敦除外",
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "BW",
+    "ZA",
+    "NA",
+    "LS",
+    "MZ",
+    "SZ",
+    "RE",
+    "YT",
+    "MU",
+    "SC"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "官網表未分票種，Light 件數未確認",
+   "source": "https://www.klm.com/travel/us_en/prepare_for_travel/customer_commitment/klm_fees/index.htm",
+   "quote": "Between the USA and/or Canada and/or Mexico to Africa | 2 pieces, 23 kg max/piece"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Comfort Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "pieces": 0,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Premium Economy, Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 2x 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Premium Comfort Standard",
+    "Flex",
+    "Premium Comfort Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Premium and Premium Comfort: Check-in baggage (max. 23 kg per piece) Light 0 - 1 PC, Standard 2 PC, Flex 2 PC"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Comfort Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "pieces": 0,
+   "notes": "票種表的非洲加額不含約翰尼斯堡與開普敦",
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Premium Economy, Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 2x 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Premium Comfort Standard",
+    "Flex",
+    "Premium Comfort Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Premium Economy, Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 2x 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Comfort Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "ZA",
+    "RE",
+    "YT",
+    "MU",
+    "SC"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "法航荷航 2026-07-08 票種表，適用德國出發；北非、約翰尼斯堡、開普敦除外",
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Premium Economy, Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 2x 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Standard",
+    "Premium Comfort Standard",
+    "Flex",
+    "Premium Comfort Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "except": [
+    "ZA",
+    "RE",
+    "YT",
+    "MU",
+    "SC"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Premium Economy, Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 2x 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Business Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Business Class (long-haul): Check-in baggage (max. 32 kg per piece) Light 1 PC, Standard 2 PC, Flex 2 PC"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Business Standard",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Business Class (long-haul): Check-in baggage (max. 32 kg per piece) Light 1 PC, Standard 2 PC, Flex 2 PC"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Standard",
+    "Business Standard",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "短程與中程商務艙只售 Standard 與 Flex",
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Business Class (short-haul and medium-haul): Check-in baggage (max. 32 kg per piece) Standard 2 PC, Flex 2 PC"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://afkldocs.info/assets/006_zusaetzliche-service-optionen.pdf",
+   "quote": "Der Basic-Tarif von Air France und KLM beinhaltet die Möglichkeit, eine kleine Tasche mit in die Kabine zu nehmen. Maximal 40 x 30 x 15 cm.",
+   "personalKg": 12
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light",
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE",
+    "@CAUCASUS",
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class: Light, Standard, Flex Hand baggage 1 PC + 1 small bag (total max. 12 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light",
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Economy Class: Light, Standard, Flex Hand baggage 1 PC + 1 small bag (total max. 12 kg)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Premium and Premium Comfort: Hand baggage 2 PC + 1 small bag (total max. 12 kg)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.klm.com/information/baggage/hand-baggage-allowance",
+   "quote": "limited to 1 piece of hand baggage and 1 small bag per passenger, regardless of travel class"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf",
+   "quote": "Business Class: Hand baggage 2 PC + 1 small bag (total max. 18 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "totalKg": 18,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "totalIncludesPersonal": true,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.klm.com/information/baggage/hand-baggage-allowance",
+   "quote": "limited to 1 piece of hand baggage and 1 small bag per passenger, regardless of travel class"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不占位嬰兒的行李",
+   "text": "未滿 2 歲、坐在大人腿上的嬰兒，可託運 1 件 10 公斤以內的行李，Basic 與 Light 票種除外。另可多帶 1 件手提行李，上限 55 × 35 × 25 公分、12 公斤。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.klm.com/information/kids",
+   "quote": "Basic or Light ticket: no checked bags included. Other ticket types: 1 checked bag of max 10 kg."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與兒童座椅",
+   "text": "每個小孩可免費帶 1 台嬰兒車或嬰兒背架，另加 1 張兒童汽車座椅，任何票種都適用。",
+   "source": "https://www.klm.com/information/kids",
+   "quote": "You can bring 1 buggy, stroller, or back carrier for each child free of charge."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "加購行李每件上限 23 公斤、158 公分。歐洲境內 20–70 歐元，洲際線 30–240 歐元；多數航線 8 天前買最便宜，起飛前 24 小時內最貴。每人最多託運 10 件，超過 3 件要先聯絡荷航確認艙位。",
+   "fee": "EUR 20–240",
+   "source": "https://www.klm.com/information/baggage/extra-oversized-overweight-baggage",
+   "quote": "We can never transport more than 10 items of checked baggage per passenger."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "美國－歐洲加購費",
+   "text": "美國往返歐洲，票價沒含的第一件 75 美元、第二件 100 美元、第三件 285 美元（2026/7/1 起的費率，第三方整理自官網費用表）。",
+   "fee": "USD 75／100／285",
+   "source": "https://deeparrival.com/airlines/klm/baggage-fees/",
+   "quote": "U.S.–Europe fees of $75 for a first bag, $100 for a second, and $285 for a third when not included"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "超過 23 公斤、32 公斤以內的行李要在報到時付超重費，歐洲往返美國多為 240 歐元、285 美元或 330 加幣，部分機場改按超重級距計費，最低 40 歐元。額度本來就是 32 公斤的艙等不必付。超過 32 公斤只能走貨運。",
+   "kg": 32,
+   "fee": "EUR 40–240",
+   "source": "https://www.klm.com/information/baggage/extra-oversized-overweight-baggage",
+   "quote": "you do not pay a fee for excess weight if your allowance includes baggage up to 32 kg"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊總和超過 158 公分要付超大費，歐洲境內 75–100 歐元，洲際線 100–300 歐元。超過 300 公分不收。",
+   "maxLinearCm": 300,
+   "fee": "EUR 75–300",
+   "source": "https://www.klm.com/information/baggage/extra-oversized-overweight-baggage",
+   "quote": "Oversized baggage is larger than 158 cm (length + width + height), including handles and wheels."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "腳踏車與衝浪板",
+   "text": "腳踏車不能抵用免費託運額度，須另外付費，並在起飛 48 小時前預約。107–300 公分的衝浪板須預約，上限 23 公斤。腳踏車歐洲境內約 55 歐元。",
+   "maxLinearCm": 300,
+   "fee": "腳踏車約 EUR 55 起",
+   "source": "https://www.klm.com/information/baggage/special-baggage",
+   "quote": "Make sure to reserve for the transport as early as possible, but no later than 48 hours before departure."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪板與其他運動器材",
+   "text": "一套滑雪板或單板等多數運動器材，300 公分、23 公斤（商務艙 32 公斤）以內，可抵 1 件免費託運額度。Basic 與 Light 沒有額度，須加購。此為第三方整理。",
+   "maxLinearCm": 300,
+   "source": "https://deeparrival.com/airlines/klm/baggage-fees/",
+   "quote": "A ski or snowboard set, and most sports equipment up to 300 cm and 23 kg, 32 kg in Business, can travel as a checked bag"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "放得進登機箱尺寸（55 × 35 × 25 公分）的樂器可手提。更大的可加買座位，上限 45 公斤、高 140 公分，Embraer 班機為 122 公分，而且要和自己的機位同時訂。也可以託運。",
+   "kg": 45,
+   "source": "https://www.klm.com/information/baggage/special-baggage"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源算備用電池，每人最多 2 顆，只能手提並放在身邊，不可放進上方行李櫃，也不可在機上使用或充電。100–160 Wh 要先取得荷航同意，超過 160 Wh 不可攜帶。",
+   "source": "https://www.klm.com/information/baggage/restricted-items-hand-baggage",
+   "quote": "It's not allowed to put it in the overhead bin, and using or charging it on board is also not allowed."
+  },
+  {
+   "category": "route",
+   "cabins": [
+    "economy",
+    "premium_economy"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "title": "往返非洲經濟艙多含 1 件",
+   "text": "歐洲往返非洲的經濟艙多含 1 件：Light 1 件、Standard 與 Flex 2 件，每件 23 公斤；豪華經濟艙 Light 也有 1 件。北非、約翰尼斯堡與開普敦除外。此表適用德國出發，其他國家請看機票記載。",
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Aufgabegepäck: Light kein Gepäck, außer für Afrika: 1x 23 kg; Standard/Flex 1x 23 kg, außer für Afrika: 2x 23 kg"
+  },
+  {
+   "category": "route",
+   "cabins": [
+    "economy"
+   ],
+   "from": [
+    "BR"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "title": "在巴西購票出發可託運 2 件",
+   "text": "在巴西購買、第一段航班自巴西出發的行程，經濟艙可託運 2 件各 23 公斤。其他地方購買的來回票，回程從巴西出發不適用。",
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://www.klm.com/travel/us_en/prepare_for_travel/customer_commitment/klm_fees/index.htm",
+   "quote": "For trips whose 1st flight departs from Brazil (valid for tickets purchased in Brazil only) | 2 pieces, 23 kg max/piece"
+  },
+  {
+   "category": "route",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自美國出發手提限 1 件",
+   "text": "受美國運輸安全規定限制，從美國出發的班機，不論艙等都只能帶 1 件手提行李加 1 個小包。",
+   "oneWay": true,
+   "source": "https://www.klm.com/information/baggage/hand-baggage-allowance",
+   "quote": "limited to 1 piece of hand baggage and 1 small bag per passenger, regardless of travel class"
+  },
+  {
+   "category": "other",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Basic",
+    "Economy Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Basic 票加購登機箱",
+   "text": "Basic 票只含前座下小包。可加購 1 件登機箱，每航段 15 歐元起，最晚起飛前 4 小時購買，與小包合計 12 公斤。Flying Blue 金卡、白金卡與 Ultimate 會員免費。",
+   "source": "https://afkldocs.info/assets/006_zusaetzliche-service-optionen.pdf",
+   "quote": "Die Gebühr beginnt bei 15 EUR pro Flugsegment. Flying Blue Ultimate-, Platinum- und Gold-Mitglieder profitieren von kostenlosem Handgepäck",
+   "fee": "每航段 EUR 15 起"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Flying Blue 會員加額",
+   "text": "搭乘荷航或法航行銷並執飛的班機，銀卡與金卡多託運 1 件，白金卡與 Ultimate 多 2 件；其他天合聯盟航班多 1 件。每件重量上限依艙等為 23 或 32 公斤。",
+   "source": "https://www.klm.com/information/legal/fees-paid-options",
+   "quote": "Gold and Silver members are entitled to 1 extra checked baggage item on flights marketed and operated by Air France and KLM"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "貓狗連同提籠 8 公斤以內可帶進客艙，提籠上限 46 × 28 × 24 公分，只限經濟艙與歐洲線商務艙。豪華經濟艙與洲際商務艙不收客艙寵物。",
+   "kg": 8,
+   "source": "https://www.klm.com/information/pets/reservation",
+   "quote": "The bag or kennel can weigh no more than 8 kg (17.6 lb), with your pet inside."
+  },
+  {
+   "category": "student",
+   "cabins": [
+    "economy"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "青年與學生票",
+   "text": "青年票（12–24 歲）與學生票（18–29 歲）可免費託運 2 件各 23 公斤，報到或登機時須出示年齡或學籍證明。此為德國出發的票種表所載，其他國家是否販售請以訂位頁為準。",
+   "pieces": 2,
+   "kg": 23,
+   "source": "https://www.afkldocs.info/assets/220_AFKL_branded_fares.pdf",
+   "quote": "Jugendliche/Studierende: Aufgabegepäck 2 x 23 kg"
+  }
+ ],
+ "gaps": [
+  "klm.com 各國站中斷連線，無法開啟原頁；特殊規則的引文為搜尋摘要所示文字，多未標示頁面日期。",
+  "非洲線加額的票種細分只有德國出發的官方表；英文國際版只寫經濟艙 Light 0–1 件、Standard／Flex 1–2 件。歐洲與美加墨以外地區往返撒哈拉以南非洲的經濟艙、豪經 Light 額度未收錄。",
+  "美加墨往返非洲的 2 件取自官網美國費用頁，未分票種，Light 未確認。同站另有一處寫美加往返非洲、中東、亞洲為 1 件，兩者不一致。",
+  "美加墨往返波札那、南非、納米比亞、賴索托、莫三比克、史瓦帝尼，法航同一張表列為 1 件，荷航頁未見說明，未收錄。",
+  "往返留尼旺、馬約特、模里西斯、塞席爾是否適用非洲加額，官方表未說明，未收錄。",
+  "Basic 票於 2026/9/8 起擴及 IATA 歐洲區全部航線（含部分北非），官方票種表以短程與中程概括，逐國清單查不到。",
+  "豪華經濟艙手提合計限重，舊費用頁寫 18 公斤，官方票種表與手提頁均為 12 公斤，採後者。",
+  "尺寸上限有 300 公分與舊頁 330 公分兩說，採 300 公分。",
+  "滑雪、高爾夫器材與美國－歐洲加購費為第三方整理，未能以官網原頁核實。"
+ ]
+}

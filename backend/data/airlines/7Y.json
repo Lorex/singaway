@@ -1,0 +1,208 @@
+{
+ "iata": "7Y",
+ "name": "Mann Yadanarpon Airlines",
+ "nameEn": "Mann Yadanarpon Airlines",
+ "country": "MM",
+ "website": "https://airmyp.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://airmyp.com/terms-conditions/",
+  "https://airmyp.com/information/",
+  "https://airmyp.com/extra-baggage/",
+  "https://airmyp.com/wp-content/uploads/2026/08/20260804-01.jpg",
+  "https://airmyp.com/wp-content/uploads/2026/08/20260804-02.jpg",
+  "https://airmyp.com/flight-schedule/",
+  "https://airmyp.com/royal-service/",
+  "https://airmyp.com/wp-content/uploads/2026/11/20261113-royal-service-01.jpg"
+ ],
+ "notes": "以 ATR72-600 飛緬甸國內線，官網載有 2026 年 12 月班表。官網只公布一套額度，成人與兒童都是託運 20 公斤、手提 5 公斤。Royal Plus（E、S 艙）屬豪華經濟艙，沒有另列行李額度，因此比照相同額度。官網沒有中文名稱。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MM"
+   ],
+   "to": [
+    "MM"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://airmyp.com/terms-conditions/",
+   "quote": "For adult or child baggage allowance of 20 kgs is permitted."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MM"
+   ],
+   "to": [
+    "MM"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://airmyp.com/terms-conditions/",
+   "quote": "For adult or child baggage allowance of 20 kgs is permitted.",
+   "notes": "Royal Plus 說明未另列行李額度，採全體旅客適用的規則。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MM"
+   ],
+   "to": [
+    "MM"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "source": "https://airmyp.com/terms-conditions/",
+   "quote": "it is allowed to carry on board only one cabin baggage within reasonable size and not weighting more than 5 kgs"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MM"
+   ],
+   "to": [
+    "MM"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "source": "https://airmyp.com/terms-conditions/",
+   "quote": "it is allowed to carry on board only one cabin baggage within reasonable size and not weighting more than 5 kgs"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒沒有託運額度",
+   "text": "購買成人票價 10% 嬰兒票的旅客，沒有免費託運額度。",
+   "source": "https://airmyp.com/terms-conditions/",
+   "quote": "No free baggage allowance for infants paying 10% of adult base fare."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童額度與成人相同",
+   "text": "2 至 12 歲兒童的免費託運額度與成人相同，都是 20 公斤。",
+   "kg": 20,
+   "source": "https://airmyp.com/terms-conditions/",
+   "quote": "For adult or child baggage allowance of 20 kgs is permitted."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費",
+   "text": "超出免費額度的部分按公斤收費，依航線每公斤 15,000 或 20,000 緬元。超重 10 公斤以內一律收最低費用，分別是 150,000 或 200,000 緬元。費率自 2026 年 8 月 4 日起適用。",
+   "fee": "MMK 15,000–20,000／公斤，最低 MMK 150,000–200,000",
+   "source": "https://airmyp.com/extra-baggage/",
+   "quote": "Effective from 4th August, 2026 to until further notice; Yangon-Mandalay: Excess Baggage Rate, Minimum Rate (MMK) 150,000, Rate Per Kg (MMK) 15,000"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "每公斤 20,000 緬元的航線",
+   "text": "下列航線超重費每公斤 20,000 緬元，最低 200,000 緬元：仰光往返奈比都、大其力、實兌、皎漂、密支那、葡萄、霍馬林、坎底、葛禮（Kalay）與高當；曼德勒往返霍馬林、坎底；黑河往返大其力。",
+   "fee": "MMK 20,000／公斤，最低 MMK 200,000",
+   "source": "https://airmyp.com/extra-baggage/",
+   "quote": "Yangon-Naypyitaw | Excess Baggage Rate 200,000 | 20,000"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用電池與行動電源",
+   "text": "行動電源視為備用電池，只能手提，單顆不超過 100Wh，每人備用電池合計最多 20 顆，並須個別包好以防短路。100 至 160Wh 的備用電池須經航空公司同意，最多 2 顆，也只能手提。",
+   "source": "https://airmyp.com/terms-conditions/",
+   "quote": "power banks are considered as spare batteries. ... Each person is limited to a maximum of 20 spare batteries."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "內建鋰電池的行李箱",
+   "text": "智慧行李箱的電池若可拆，託運前必須拆下並帶上機。電池不可拆且超過 0.3 公克鋰金屬或 2.7Wh 的行李箱不得攜帶。",
+   "source": "https://airmyp.com/terms-conditions/",
+   "quote": "Batteries must be removed if baggage is to be checked in. Remove batteries must be carried in the cabin."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "乾冰",
+   "text": "冷藏易腐物品用的乾冰，經航空公司同意後每人最多可帶 2.5 公斤，包裝須能排出二氧化碳；託運時要標明乾冰與淨重。",
+   "kg": 2.5,
+   "source": "https://airmyp.com/terms-conditions/",
+   "quote": "Dry ice (Carbon dioxide, solid), in quantities not exceeding 2.5 kg per person"
+  }
+ ],
+ "gaps": [
+  "官網未提供手提與託運行李的尺寸上限，也沒有單件重量或件數上限。",
+  "官網查不到運動器材、樂器、嬰兒車、超大行李、寵物與會員加額規則。",
+  "Royal Plus（豪華經濟艙）的官網說明只列優先領行李等服務，沒有寫不同的行李額度，因此比照全體旅客。",
+  "超重費率表是圖片檔，由圖片判讀，已逐列核對；表上註明費率可能不另行通知就調整。「10 公斤以內收最低費用」的註解原文寫的是貨物，超重行李的最低費用剛好等於 10 公斤的費用，因此比照解讀。"
+ ]
+}

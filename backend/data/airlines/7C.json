@@ -1,0 +1,546 @@
+{
+ "iata": "7C",
+ "name": "濟州航空",
+ "nameEn": "Jeju Air",
+ "country": "KR",
+ "website": "https://www.jejuair.net",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+  "https://www.jejuair.net/ko/linkService/boardingProcessGuide/cabinBaggage.do",
+  "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do",
+  "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+  "https://www.jejuair.net/ko/prepare/fare/domesticBenefit.do",
+  "https://www.jejuair.net/ko/prepare/fare/internationalBenefit.do",
+  "https://www.jejuair.net/ko/premium/businesslite/main.do",
+  "https://www.jejuair.net/en/linkService/boardingProcessGuide/trustBaggage.do",
+  "https://www.jejuair.net/en/prepare/fare/internationalBenefit.do",
+  "https://web.archive.org/web/20261203213217/https://www.jejuair.net/ko/linkService/boardingProcessGuide/cabinBaggage.do",
+  "https://web.archive.org/web/20260922084845/https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+  "https://web.archive.org/web/20261025114615/https://www.jejuair.net/ko/prepare/fare/internationalBenefit.do",
+  "https://web.archive.org/web/20260610055523/https://www.jejuair.net/ko/prepare/fare/domesticBenefit.do",
+  "https://web.archive.org/web/20260610053419/https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do",
+  "https://web.archive.org/web/20260610070512/https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+  "https://web.archive.org/web/20261218153640/https://www.jejuair.net/ko/premium/businesslite/main.do"
+ ],
+ "notes": "BIZ LITE 視為商務艙，僅部分航線提供。FLEX 只在國內線販售。關島、塞班屬官網所稱「美洲航線」，按件計算；其他航線按重量計算。加購的「行李 PLUS」等票價選項不算免費額度。官網擋自動讀取，內容依網際網路檔案館保存的官網頁面整理，日期介於 2026 年 6 月 10 日至 12 月 18 日，並與搜尋引擎摘要對照。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "BASIC",
+    "STANDARD",
+    "FLEX"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "BASIC",
+    "STANDARD"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "BIZ LITE"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "BASIC",
+    "베이직"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "베이직 무료 수하물 없음"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "STANDARD",
+    "스탠다드"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxLinearCm": 158,
+   "notes": "單件上限 32 公斤。",
+   "source": "https://www.jejuair.net/ko/prepare/fare/domesticBenefit.do",
+   "quote": "기내 수하물 10KG 위탁 수하물 15KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "FLEX",
+    "플렉스"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxLinearCm": 158,
+   "notes": "單件上限 32 公斤。",
+   "source": "https://www.jejuair.net/ko/prepare/fare/domesticBenefit.do",
+   "quote": "플렉스 여행을 즐기는 고객이라면 부담 없이 꼭 필요한 수하물만 챙겨 가세요. 기내 수하물 10KG 위탁 수하물 15KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "BIZ LITE",
+    "Business Lite",
+    "비즈라이트",
+    "비즈니스 라이트"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "單件上限 32 公斤。",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "BIZ LITE 30KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "BASIC",
+    "베이직"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "베이직 무료 수하물 없음"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "STANDARD",
+    "스탠다드"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 15,
+   "maxLinearCm": 158,
+   "notes": "單件上限 32 公斤。",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "스탠다드 15KG 베이직 무료 수하물 없음"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "BIZ LITE",
+    "Business Lite",
+    "비즈라이트",
+    "비즈니스 라이트"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "單件上限 32 公斤。",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "국제선(괌/사이판 제외) 수하물 정보 구분 성인/소아 유아 BIZ LITE 30KG 10KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "BASIC",
+    "베이직"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GU",
+    "MP"
+   ],
+   "pieces": 0,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "베이직 무료 수하물 없음"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "STANDARD",
+    "스탠다드"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GU",
+    "MP"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "스탠다드 1개*23KG"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "BIZ LITE",
+    "Business Lite",
+    "비즈라이트",
+    "비즈니스 라이트"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GU",
+    "MP"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "BIZ LITE 2개*23KG"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "notes": "免稅品算在手提與個人物品合計 2 件內。",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/cabinBaggage.do",
+   "quote": "휴대 수하물 및 개인 소지품 합산 10KG ( 22lbs ) 이하."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "totalIncludesPersonal": true,
+   "notes": "免稅品算在手提與個人物品合計 2 件內。",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/cabinBaggage.do",
+   "quote": "휴대 수하물 및 개인 소지품 합산 10KG ( 22lbs ) 이하."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒託運",
+   "text": "國際線不占位嬰兒可免費託運 10 公斤，關島與塞班航線為 1 件 10 公斤，但 BASIC 等票種可能受限。可完全折疊的嬰兒車、嬰兒提籃或安全座椅擇一，可另外免費託運或帶上機。",
+   "scope": "international",
+   "kg": 10,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "국제선: 좌석을 점유하지 않는 유아에게는 10KG의 무료 위탁수하물이 허용됩니다."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "title": "國內線嬰兒託運",
+   "text": "國內線不占位嬰兒沒有免費託運額度。可完全折疊的嬰兒車、嬰兒提籃或安全座椅擇一，可免費託運或帶上機。",
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "국내선: 좌석을 점유하지 않는 유아에게는 무료 위탁수하물 허용량이 제공되지 않습니다."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客本人使用的輪椅與輔具免費託運，不占行李額度。電動輪椅須事先取得航空公司同意。無法躺放或傾斜的輪椅，總高度須低於 80 公分才能載運。",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "휠체어 및 기타 보조기구는 상기의 무료 위탁 수하물 허용량과는 별도로 무료 운송할 수 있습니다."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購與超重費（關島、塞班除外）",
+   "text": "費用依航線而定。BASIC 上網預購首 15 公斤為 15,000 至 80,000 韓元，之後每 5 公斤 10,000 至 80,000 韓元。機場付款時，超出部分每公斤收 3,000 至 24,000 韓元。連同免費額度最多可買到 40 公斤。",
+   "fee": "機場每公斤 KRW 3,000–24,000；非韓國出發以 USD 計價",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do",
+   "quote": "위탁 수하물 구매 시 기본 제공 수하물을 포함하여 최대 40KG까지 구매할 수 있습니다.",
+   "except": [
+    "GU",
+    "MP"
+   ]
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GU",
+    "MP"
+   ],
+   "title": "關島、塞班加件費",
+   "text": "關島與塞班航線按件計算，每件 23 公斤，不能合併重量。加購 1 件，上網預購 45,000 韓元，機場 60,000 韓元。最多可買到 3 件。",
+   "fee": "每件 KRW 45,000（網路）／60,000（機場）",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do",
+   "quote": "(1개당) USD 45 / 45,000 원 (1개당) USD 60 / 60,000 원"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "關島與塞班以外的航線，單件最重 32 公斤，三邊合計不超過 158 公分。",
+   "kg": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "1개의 수하물의 3면의 합이 158CM 이내이며, 무게는 32KG까지만 위탁이 가능합니다.",
+   "except": [
+    "GU",
+    "MP"
+   ]
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GU",
+    "MP"
+   ],
+   "title": "關島、塞班超重費",
+   "text": "單件重量在 24 到 32 公斤之間時，每件收超重費 60,000 韓元。",
+   "kg": 32,
+   "fee": "每件 KRW 60,000／USD 60",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do",
+   "quote": "무게 초과 요금 (24KG~32KG)* : USD 60 / 60,000원"
+  },
+  {
+   "category": "route",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "SPN"
+   ],
+   "title": "塞班航線件數上限",
+   "text": "塞班航線每次最多辦理 10 件託運，超過要先與客服協調。當天載重不足時，行李可能無法上機。",
+   "pieces": 10,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/cabinBaggage.do",
+   "quote": "사이판 노선의 경우 위탁수하물 최대 10개까지 수속이 가능하며"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "特殊行李尺寸上限",
+   "text": "樂器、自行車等特殊行李連同外箱，三邊合計不可超過 292 公分，並須在報到櫃檯簽切結書。",
+   "maxLinearCm": 292,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/cabinBaggage.do",
+   "quote": "세 변의 합(가로+세로 +높이의 합) 292CM를 초과해서는 안 됩니다."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材處理費",
+   "text": "自行車、滑雪板、衝浪板、潛水裝備等單獨託運時，每件收處理費；高爾夫球具、釣具、球拍、滑板不收。重量計入託運額度，超出部分另付超重費。",
+   "fee": "每件機場 KRW 20,000；網路預購 KRW 15,000",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/cabinBaggage.do",
+   "quote": "공항 현장 지불 시 원 20,000 원 / USD 20 (개당)"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊合計 115 公分、單邊 55 公分以內的小型樂器可帶上機。115 到 195 公分的大提琴等樂器帶上機，要在訂票時同時透過客服加購座位。託運須用硬殼箱並簽切結書。",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/cabinBaggage.do",
+   "quote": "세변의 합이 115CM~195CM의 악기는 고객센터를 통해서만 예약 가능하며 항공권 예약과 동시에 별도의 좌석을 함께 구매해야 합니다."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "160 Wh 以下最多帶 2 個，只能隨身攜帶，不可託運、不可放上方置物櫃，機上不可使用或充電。超過 100 Wh 須到報到櫃檯取得同意。端子要做防短路保護，標示不出容量的不能攜帶。",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+   "quote": "160Wh(43,000mAh) 이하 휴대 수하물 (2개) 160Wh(43,000mAh) 초과 운송 금지"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "TH"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "泰國出發的行動電源",
+   "text": "從泰國出發時，行動電源容量超過 32,000 mAh 不能攜帶。",
+   "oneWay": true,
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+   "quote": "태국 출발 노선은 보조배터리가 32,000mAh를 초과할 경우 운송이 금지됩니다."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "無線直髮器",
+   "text": "電池無法拆下的無線直髮器或捲髮器，原則上不能帶上機也不能託運；有防止發熱的安全模式且經確認者，可帶上機。電池可拆時，須拆下電池隨身攜帶。",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+   "quote": "배터리가 분리되지 않는 무선 고데기는 운송 금지"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "轉機的行李費",
+   "text": "同一張聯程票依起點到最終目的地收一次行李費。多航段票或分開訂位，每段行程要分別付費。",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/baggageFare.do",
+   "quote": "연결발권(경유)으로 구매하신 경우, 출발지-최종 도착지 기준으로 수하물 요금이 부과되며"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "優先提領行李",
+   "text": "在機場櫃檯加購優先提領服務，抵達後可較早領到行李。BIZ LITE 已包含這項服務。",
+   "fee": "每件國內線 KRW 3,000；國際線 KRW 5,000",
+   "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/trustBaggage.do",
+   "quote": "국내선 3,000원 / USD 3 (1개당) 국제선 5,000원 / USD 5 (1개당)"
+  }
+ ],
+ "gaps": [
+  "官網回應錯誤頁，未能開啟當下頁面。國內線票種、行李費與電池規定的保存版本是 2026-06-10，建議人工複查。",
+  "行李費頁的航線分頁標籤沒有保存，無法把各組金額對到航線，因此只列最低到最高的範圍。",
+  "舊資料缺國內線、FLEX 與關島塞班的 STANDARD、BIZ LITE，已補上；國際線範圍也由列明國家擴大到所有國際線。",
+  "關島、塞班的單件尺寸上限，官網只說 158 公分適用於其他航線，未寫明數字。",
+  "其他航空公司自 2027-01-01 起把行動電源上限降為 100 Wh，未查到濟州航空的公告。",
+  "會員加額與寵物的行李規則未查證。",
+  "核對時官網仍無法直接開啟，改以前一階段保存的官網頁面逐條比對原文，12 月 23 日當下的內容未能確認。"
+ ]
+}

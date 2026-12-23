@@ -1,0 +1,402 @@
+{
+  "iata": "KI",
+  "name": "KrasAvia",
+  "nameEn": "KrasAvia",
+  "country": "RU",
+  "website": "https://www.krasavia.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/tarify-i-usloviya",
+    "https://www.krasavia.ru/en/dlya-passazhirov/vazhnaya-informaciya/tarify-i-usloviya-en",
+    "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+    "https://www.krasavia.ru/storage/app/media/docs/pravila-vozdushnyh-perevozok-passajirov-bagaja-gruzov-050626.pdf",
+    "https://www.krasavia.ru/dlya-passazhirov/dopolnitelnye-uslugi/perevozka-zhivotnyh"
+  ],
+  "notes": "俄羅斯克拉斯諾亞爾斯克的區域航空，全經濟艙。規則適用定期固定翼航班，國內線與蒙古烏蘭巴托線的免費額度相同。北方戶籍票（Северная прописка）只賣給克拉斯諾亞爾斯克邊疆區北部居民，不算公開票種。包機（四位數航班號）與直升機航班另有條件。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Standard",
+        "Optimum"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Лайт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+      "quote": "тариф Лайт - не предусматривает провоз бесплатного багажа"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Стандарт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxLinearCm": 203,
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+      "quote": "Стандарт: 1 место багажа до 10 кг, габариты: не более 203 см в сумме 3-х измерений"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimum",
+        "Оптимум",
+        "Оптимум+"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+      "quote": "Оптимум, Оптимум+: 1 место багажа до 23 кг, габариты: не более 203 см в сумме 3-х измерений"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Северная прописка"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/tarify-i-usloviya",
+      "quote": "Северная прописка: Багаж 1 место 23 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Северная прописка лайт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxLinearCm": 203,
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/tarify-i-usloviya",
+      "quote": "Северная прописка лайт: Багаж 1 место 10 кг"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Лайт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 3,
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/tarify-i-usloviya",
+      "quote": "Лайт: Ручная кладь 1 место 10 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Стандарт",
+        "Optimum",
+        "Оптимум",
+        "Оптимум+"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 3,
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/tarify-i-usloviya",
+      "quote": "Стандарт, Оптимум: Ручная кладь 1 место 5 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Северная прописка",
+        "Северная прописка лайт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 3,
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/tarify-i-usloviya",
+      "quote": "Ручная кладь: 1 место 5 кг"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與嬰兒車",
+      "text": "未滿 2 歲不占位的嬰兒沒有免費託運額度，但有 5 公斤手提行李。未滿 12 歲兒童的嬰兒車、提籃與固定裝置可額外免費託運。",
+      "pieces": 0,
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+      "quote": "Для детей до 2 лет, которые летят без отдельного места, бесплатная норма багажа не предусмотрена"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "占位兒童",
+      "text": "未滿 12 歲且有獨立座位的兒童，託運與手提額度和成人相同。",
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+      "quote": "Для детей до 12 лет, которые летят на отдельном кресле, нормы бесплатного багажа и ручной клади такие же"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "單件超過 30 公斤屬於超重行李，不適用免費額度，須事先經航空公司同意並付費。單件不得超過 50 公斤。",
+      "kg": 50,
+      "source": "https://www.krasavia.ru/storage/app/media/docs/pravila-vozdushnyh-perevozok-passajirov-bagaja-gruzov-050626.pdf",
+      "quote": "Вес одного места багажа не должен превышать 50 килограмм"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "跨區與國際線超重費",
+      "text": "單件不超過 203 公分時，超重至 30 公斤：西伯利亞聯邦管區內 3,000 盧布，區外 3,500 盧布，蒙古線 34 歐元。超重至 50 公斤分別為 6,000 盧布、7,500 盧布、68 歐元。",
+      "fee": "3,000–7,500 RUB；蒙古線 34–68 EUR",
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+      "quote": "Перевес 1 места до 30 кг 3 000 ₽ 3 500 ₽ 34 € / 38 $"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "跨區與國際線加購行李",
+      "text": "加購 1 件 10 公斤：西伯利亞聯邦管區內 2,000 盧布，區外 3,000 盧布，蒙古線 30 歐元。11 至 23 公斤分別為 3,400 盧布、4,600 盧布、45 歐元。",
+      "fee": "2,000–4,600 RUB；蒙古線 30–45 EUR",
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+      "quote": "Дополнительное место багажа от 11 до 23 кг 3 400 ₽ 4 600 ₽ 45 € / 51 $"
+    },
+    {
+      "category": "route",
+      "from": [
+        "RU"
+      ],
+      "to": [
+        "RU"
+      ],
+      "title": "區內航線按公斤收超額費",
+      "text": "克拉斯諾亞爾斯克邊疆區內與托木斯克—斯特列熱沃伊航線，超額行李按公斤計費，一般票每公斤 70 至 249 盧布，依航線而定。",
+      "fee": "70–249 RUB／公斤",
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+      "quote": "Красноярск - Хатанга / Хатанга - Красноярск 212 ₽ 249 ₽"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊和超過 203 公分屬於超大行李，須事先申請，貨艙放得下才收。只超尺寸不超重時，西伯利亞聯邦管區內 7,000 盧布，區外 8,000 盧布，蒙古線 78 歐元。",
+      "maxLinearCm": 203,
+      "fee": "7,000–8,000 RUB；蒙古線 78 EUR",
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+      "quote": "Превышение габаритов (без перевеса в кг) 7 000 ₽ 8 000 ₽ 78 € / 88 $"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "票價含託運行李的旅客可免費託運一套運動器材，限 10 公斤、三邊和 203 公分，須事先向航空公司確認。Light 票或超過限制時要付費。",
+      "kg": 10,
+      "maxLinearCm": 203,
+      "source": "https://www.krasavia.ru/storage/app/media/docs/pravila-vozdushnyh-perevozok-passajirov-bagaja-gruzov-050626.pdf",
+      "quote": "Общий вес одного комплекта спортивного снаряжения не должен превышать 10 кг"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器不計入免費託運額度，按超額行李收費。易碎樂器經航空公司同意後可加買一個座位帶進客艙，票價為旅客票價的 100%，單件不超過 80 公斤，須與機票同時訂。",
+      "kg": 80,
+      "source": "https://www.krasavia.ru/storage/app/media/docs/pravila-vozdushnyh-perevozok-passajirov-bagaja-gruzov-050626.pdf",
+      "quote": "Вес одного места багажа, перевозимого в салоне воздушного судна, не должен превышать восемьдесят килограммов"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "每人最多帶 2 個行動電源，每個不超過 160 瓦時，只能放手提行李。機上不得充電或用來替其他裝置充電，也不得放在座位上方的行李櫃。",
+      "source": "https://www.krasavia.ru/storage/app/media/docs/pravila-vozdushnyh-perevozok-passajirov-bagaja-gruzov-050626.pdf",
+      "quote": "не более 2 (двух) внешних аккумуляторов удельной мощностью до 160 Вт/ч каждый"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "行動不便旅客自用的輪椅免費託運，不計入行李額度。使用電動輪椅的旅客須自備拆卸電池端子的工具與電池包裝。",
+      "source": "https://www.krasavia.ru/storage/app/media/docs/pravila-vozdushnyh-perevozok-passajirov-bagaja-gruzov-050626.pdf",
+      "quote": "Используемые пассажирами кресла-коляски принимаются к воздушной перевозке без взимания дополнительной платы"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物連籠不超過 10 公斤、籠子不超過 55×40×20 公分可進客艙，單程 3,000 盧布。An-26 機型的籠子限 45×30×20 公分。超過 10 公斤須託運，上限 50 公斤。",
+      "fee": "3,000 RUB／單程",
+      "source": "https://www.krasavia.ru/dlya-passazhirov/dopolnitelnye-uslugi/perevozka-zhivotnyh",
+      "quote": "Вес домашнего животного (вместе с контейнером, переноской или клеткой) не более 10 кг"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "與俄羅斯航空聯程",
+      "text": "與俄羅斯航空（Aeroflot）的聯程票適用另一套額度：經濟 Лайт 沒有託運行李，經濟 Классик 可託運 1 件 23 公斤，兩者手提都是 1 件 10 公斤。",
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/tarify-i-usloviya",
+      "quote": "Эконом Классик: Багаж 1 место 23 кг; Ручная кладь 1 место 10 кг"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提行李",
+      "text": "定期固定翼航班可用 1,200 盧布加購一件手提行李或補足超出的額度，尺寸仍限 55×40×20 公分、5 公斤。直升機航班不提供。",
+      "fee": "1,200 RUB",
+      "source": "https://www.krasavia.ru/dlya-passazhirov/vazhnaya-informaciya/bagazh-i-ruchnaya-klad",
+      "quote": "Стоимость сверхнормативной ручной клади - 1200 рублей"
+    }
+  ],
+  "gaps": [
+    "行李頁寫手提一律 5 公斤，票價表寫 Light 為 10 公斤、其他票種 5 公斤；採用票價表（俄文與英文版一致）。",
+    "運動器材在運送條款中有 10 公斤免費額度，行李頁只列付費價目，實際以訂位時確認為準。",
+    "手提背包的尺寸以三邊和 80 公分表示，格式只能存三邊長度，因此未填尺寸。"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+ "iata": "GY",
+ "name": "多彩貴州航空",
+ "nameEn": "Colorful Guizhou Airlines",
+ "country": "CN",
+ "website": "https://www.cgzair.com",
+ "status": "active",
+ "sources": [
+  "https://www.alternativeairlines.com/colorful-guizhou-airlines",
+  "https://en.wikipedia.org/wiki/Colorful_Guizhou_Airlines"
+ ],
+ "notes": "第三方資料。官網 cgzair.com 從本機多次連線都逾時，沒有讀到任何官方頁面。以下額度取自訂票平台 Alternative Airlines，頁面內容約為 2019 年、開航國際線之前寫的，因此只套用國內線，低價票現在可能不含託運。出發前請以票面或航空公司客服為準。營運狀態依維基百科。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "pieces": 2,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.alternativeairlines.com/colorful-guizhou-airlines",
+   "quote": "Economy Class and Super Economy Class passeners are entitled to two pieces of checked baggage with a maximum combined weight of 20kg, free of charge.",
+   "notes": "第三方資料，內容約為 2019 年，未能以官方資料證實。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 40,
+   "pieces": 2,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.alternativeairlines.com/colorful-guizhou-airlines",
+   "quote": "First Class and Business Class passengers are entitled to two pieces of checked baggage with a maximum combined weight of 40kg checked baggage, free of charge.",
+   "notes": "第三方資料，內容約為 2019 年，未能以官方資料證實。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.alternativeairlines.com/colorful-guizhou-airlines",
+   "quote": "maximum weight limit of 10kg and maximum size limit of 20 x 40 x 55 cm. … Economy Class … allowed one piece of carry-on baggage",
+   "notes": "第三方資料，內容約為 2019 年，未能以官方資料證實。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.alternativeairlines.com/colorful-guizhou-airlines",
+   "quote": "maximum weight limit of 10kg and maximum size limit of 20 x 40 x 55 cm. First Class and Business Class passengers … are allowed two pieces of carry-on baggage",
+   "notes": "第三方資料，內容約為 2019 年，未能以官方資料證實。"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "單件重量與尺寸上限",
+   "text": "訂票平台資料：託運行李每件不可超過 50 公斤，尺寸須在 100×60×40 公分以內。",
+   "source": "https://www.alternativeairlines.com/colorful-guizhou-airlines",
+   "quote": "must be no heavier than 50kg per piece and must fit within the dimensions of 40 x 60 x 100 cm."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "加購行李",
+   "text": "訂票平台資料：可另外付費加購託運行李，未列出價格。",
+   "source": "https://www.alternativeairlines.com/colorful-guizhou-airlines",
+   "quote": "Additional baggage is available to purchase on Colorful Guizhou Airlines flights."
+  }
+ ],
+ "gaps": [
+  "官網 www.cgzair.com 與 m.cgzair.com 都連線逾時，無法核對現行規則。",
+  "查不到各票種的託運額度，因此沒有填 familySets，不能把 20 公斤當成最低額度。",
+  "查不到國際線（越南、韓國）的行李規則。",
+  "查不到嬰兒、超重費、運動器材、樂器、行動電源與會員規則。",
+  "第三方頁面內容老舊，提到的頭等艙與手提 10 公斤未能用官方資料證實。",
+  "維基百科另列的官網 dcair.net 已無法解析。A320neo 有商務艙，部分 E190 只有經濟艙，是否販售商務艙依機型而定。"
+ ],
+ "checkedOn": "2026-12-23"
+}

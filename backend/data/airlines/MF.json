@@ -1,0 +1,586 @@
+{
+ "iata": "MF",
+ "name": "廈門航空",
+ "nameEn": "Xiamen Airlines",
+ "country": "CN",
+ "website": "https://www.xiamenair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+  "https://www.xiamenair.com/en-jp/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-en-jp%2Fchannels%2F10516.json",
+  "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F10816.json",
+  "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fcontents%2F97001.json",
+  "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F10822.json"
+ ],
+ "notes": "適用廈門航空承運的航班。中國大陸國內線按總重計算，國際與港澳台線按件計算，所有航線採同一份票種對照。官網行李表沒有豪華經濟艙。票面未標明品牌的國際線經濟艙，按標準經濟艙 1 件 23 公斤計算。共享航班依代碼共享協議辦理。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "Economy Comfort",
+    "Economy Standard",
+    "Economy Light"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "国内（不含港澳台）经济舱 20千克"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "国内（不含港澳台）商务舱 30千克"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 40,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "国内（不含港澳台）头等舱 40千克"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.xiamenair.com/en-jp/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-en-jp%2Fchannels%2F10516.json",
+   "quote": "First Class All: 3 pieces, 32 kilograms (70 pounds) per piece, ≤158 centimeters"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.xiamenair.com/en-jp/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-en-jp%2Fchannels%2F10516.json",
+   "quote": "Business All: 2 pieces, 32 kilograms (70 pounds) per piece, ≤158 centimeters"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex",
+    "便捷经济舱",
+    "便捷經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.xiamenair.com/en-jp/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-en-jp%2Fchannels%2F10516.json",
+   "quote": "ECONOMY FLEX: 2 pieces, 23 kilograms (50 pounds) per piece"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Comfort",
+    "舒适经济舱",
+    "舒適經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 25,
+   "maxLinearCm": 158,
+   "source": "https://www.xiamenair.com/en-jp/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-en-jp%2Fchannels%2F10516.json",
+   "quote": "ECONOMY COMFORT: 1 pieces, 25 kilograms (55 pounds) per piece"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Standard",
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.xiamenair.com/en-jp/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-en-jp%2Fchannels%2F10516.json",
+   "quote": "ECONOMY STANDARD: 1 pieces, 23 kilograms (50 pounds) per piece"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Light",
+    "低碳经济舱",
+    "低碳經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.xiamenair.com/en-jp/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-en-jp%2Fchannels%2F10516.json",
+   "quote": "ECONOMY LIGHT: No free checked luggage allowance"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "经济舱 1件 不超过8千克（17磅） 三边分别不得超过55厘米、40厘米、20厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "商务舱 2件 不超过8千克（17磅） 三边分别不得超过55厘米、40厘米、20厘米"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "头等舱 2件 不超过8千克（17磅） 三边分别不得超过55厘米、40厘米、20厘米"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際與港澳台線嬰兒",
+   "text": "不占位嬰兒可免費託運 1 件 10 公斤、三邊合計 115 公分的行李。購買低碳經濟艙的嬰兒沒有這項額度。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "不占座婴儿的免费托运行李额是1件，每件行李三边之和不超过115厘米、重量不超过10千克；订低碳经济舱时，无免费托运行李额"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車、搖籃與安全座椅",
+   "text": "不占位嬰兒可另外免費託運一輛嬰兒車、一個搖籃或一張兒童安全座椅。符合手提尺寸的折疊嬰兒車可帶上機，空間不足時須託運。兒童安全座椅不得帶進客艙。國內線不占位嬰兒沒有其他託運額度。",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "允许免费运输一辆婴儿车或者摇篮，或一个儿童安全座椅；旅客携带的儿童安全座椅应作为行李托运，不得带入客舱"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "留學生、勞務與海員",
+   "text": "國際與港澳台線的留學生、勞務與海員旅客，經濟艙可託運 2 件各 23 公斤，低碳經濟艙除外。商務艙為 3 件、頭等艙為 4 件，每件 32 公斤。須在購票時申請並提供證明，不能與會員加額併用。",
+   "scope": "international",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "头等舱：4件；商务舱：3件；经济舱：订低碳经济舱时，无免费托运行李额。订其他经济舱时，2件，重量不超过23千克"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線逾重費",
+   "text": "國內線超出免費額度的重量，每公斤按超額行李票填開當日經濟艙普通票價的 1.5% 計算。多段行程分段計算後相加。",
+   "scope": "domestic",
+   "fee": "每公斤為經濟艙普通票價的 1.5%",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "超额行李费率以每千克按超额行李票填开当日所适用的经济舱普通票价1.5%计算"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際與港澳台線超件費",
+   "text": "每件 23 公斤以內，中國大陸往返港澳台、東南亞、南亞與中西亞第一件 800 人民幣，第二件起 1,500。中國往返東北亞、中東、大洋洲、美洲、歐洲與非洲為 1,200 與 2,000。美洲或歐洲等跨洲第三地行程為 1,400 與 2,200。",
+   "scope": "international",
+   "fee": "第一件 CNY 800–1,400；第二件起 CNY 1,500–2,200",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "航程组三 超件第一件 800/件；航程组二 1200/件；航程组一 1400/件"
+  },
+  {
+   "category": "route",
+   "from": [
+    "JFK"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "紐約航線超件費",
+   "text": "起點或終點為紐約且含廈航實際承運紐約航班的行程，第一件超件費為 1,580 人民幣或 235 美元，第二件起為 2,180 人民幣或 320 美元。福州飛紐約單程在櫃檯辦理第一件 12 公斤以內為 900 人民幣。",
+   "scope": "international",
+   "fee": "第一件 CNY 1,580／USD 235；第二件起 CNY 2,180／USD 320",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "始发地或目的地为“纽约”：超件第一件 1580/件 235/件；超件第二件及更多 2180/件 320/件"
+  },
+  {
+   "category": "route",
+   "from": [
+    "FOC"
+   ],
+   "to": [
+    "NRT",
+    "HND",
+    "CGK"
+   ],
+   "oneWay": true,
+   "title": "福州出發櫃檯首件優惠",
+   "text": "從福州單程飛東京，在福州機場櫃檯辦理時，第一件超件行李 12 公斤以內為 700 人民幣或 105 美元，超過 12 至 23 公斤為 1,200 人民幣。飛雅加達 15 公斤以內為 400 人民幣或 60 美元，超過 15 至 23 公斤為 800 人民幣。",
+   "scope": "international",
+   "fee": "CNY 400–1,200／件",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "福州→东京（单向） 超件第一件 ≤12kg 700/件；福州→雅加达（单向） ≤15kg 400/件；仅限福州出港值机柜台办理"
+  },
+  {
+   "category": "route",
+   "from": [
+    "XMN"
+   ],
+   "to": [
+    "CGK"
+   ],
+   "title": "廈門－雅加達超件費優惠",
+   "text": "2026 年 12 月 31 日前，廈門－雅加達航線第一件超件行李 15 公斤以內為 400 人民幣或 60 美元，15 至 23 公斤為 800 人民幣或 120 美元。",
+   "scope": "international",
+   "fee": "CNY 400–800／件",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "2024年4月1日-2026年12月31日期间，“厦门-雅加达”航线：≤15kg 400/件；15-23kg(含) 800/件"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際與港澳台線超重費",
+   "text": "單件超過 23 至 32 公斤加收 1,000 人民幣或 150 美元，32 至 45 公斤加收 3,000 人民幣或 440 美元。超過 32 公斤須事先取得廈航同意。超件、超重與超尺寸費用累加。",
+   "scope": "international",
+   "fee": "CNY 1,000／3,000 每件",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "超重 23-32kg(含） 1000/件 150/件；32-45kg(含） 3000/件 440/件"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量與尺寸上限",
+   "text": "國內線單件上限為 50 公斤、100 × 60 × 40 公分。國際與港澳台線單件上限 32 公斤，涉及美國的航線為 45 公斤，三邊合計不超過 203 公分。超過 45 公斤或 300 公分的國際線行李不收。",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "国内航线 50千克 40*60*100厘米；涉及美国国际航线 45千克；不涉及美国国际/地区航线 32千克；三边之和不超过203厘米"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際與港澳台線超尺寸費",
+   "text": "單件三邊合計 159 至 203 公分加收 1,000 人民幣或 150 美元。超過 203 公分、未滿 300 公分須事先取得廈航同意。",
+   "scope": "international",
+   "maxLinearCm": 203,
+   "fee": "CNY 1,000／USD 150 每件",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "超尺寸 159cm-203cm(含） 1000/件 150/件"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線高爾夫、滑雪與釣具",
+   "text": "每位成人可另外免費託運一套 23 公斤以內的高爾夫球具、釣具（三邊合計 158 公分）或滑雪用具（203 公分），不占免費額度。同時攜帶多種時只有一套免費。",
+   "scope": "international",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "每位成人旅客可免费托运一套总重量不超过23公斤、三边之和不超过158厘米（62英寸）的高尔夫球具，该用具不占用旅客免费行李额"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線高爾夫、滑雪與釣具",
+   "text": "國內線攜帶高爾夫球具、滑雪用具或釣具時，免費託運額度增加 10 公斤，與其他行李合併計重。同時攜帶多種也只增加 10 公斤。",
+   "scope": "domestic",
+   "kg": 10,
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "旅客免费托运行李额在一般标准上额外增加10KG；该额度不可叠加使用"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車與衝浪板",
+   "text": "只收非電動自行車，可計入免費額度，國際線包裝後三邊合計超過 203 公分收超尺寸費。衝浪板不計入免費額度，國際線按件數與重量收費，不收超尺寸費。",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "包装后的自行车三边之和若超过203厘米（80英寸），计收超尺寸费用；冲浪板：不计入旅客免费行李额"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "三邊合計 115 公分、8 公斤以內的小型樂器可當手提行李。託運時計入免費額度。也可加購占位行李，最多占 3 個座位，上限為 75 公斤、140 × 60 × 40 公分，沒有免費託運額度。",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "长、宽、高三边之和不超过115厘米且重量不超过8公斤的小型乐器（包括乐器箱）可作为非托运行李带入客舱"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源每人限 2 個，只能隨身攜帶。備用電池 100 至 160 Wh 須經核准，每人限 2 顆。不得放在行李架，須放在前座椅背口袋或座椅下方，機上不得充電或對外供電。",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fcontents%2F97001.json",
+   "quote": "充电宝每人2个；在客舱中严禁放置在行李架内"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "拐杖、助行器、折疊輪椅與義肢等可隨身攜帶，客艙空間不足時免費託運。符合乘機條件的身心障礙旅客還可另外免費託運一件輔具。不可折疊的手動輪椅與電動輪椅須託運，使用電動輪椅者請在起飛前至少 2 小時到特殊服務櫃檯辦理。",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F10822.json",
+   "quote": "客舱内没有存放设施或空间的，可将助残设备免费托运；具备乘机条件的残疾人还可免费托运一件以下规定外的助残设备"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "白鷺會員與天合聯盟加額",
+   "text": "國際與港澳台線的白鷺黑鑽卡、白金卡、金卡、銀卡，以及天合聯盟超級精英與精英會員可多託運 1 件。經濟艙每件限 23 公斤，商務艙與頭等艙限 32 公斤。",
+   "scope": "international",
+   "pieces": 1,
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "免费托运行李额在一般标准上额外增加1件，重量不超过32千克（搭乘头等/商务舱）或23千克（搭乘经济舱）"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "寵物",
+   "text": "寵物限家庭飼養的貓狗，只收廈航國內直達航班，不含經停航班。須事先取得廈航同意，並出具動物檢疫合格證明。",
+   "scope": "domestic",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F10816.json",
+   "quote": "仅限家庭驯养的猫、狗；仅限厦航国内直达航班（不含经停航班），事先经厦航同意"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際聯程的國內段",
+   "text": "國際行程中由廈航承運的國內航段，免費額度按適用的國際線規定計算。",
+   "source": "https://www.xiamenair.com/en-au/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-au%2Fchannels%2F12864.json",
+   "quote": "构成联运的国际运输的厦航航段，每位旅客的免费行李额按适用的国际航线免费行李额计算"
+  }
+ ],
+ "gaps": [
+  "官網未提到手提額度外可另帶個人物品，因此未填個人物品欄位。",
+  "舊資料把國際線額度限定在部分國家，官網寫明適用所有國際及地區航線，已改為全部適用，並補上國內線。",
+  "行李頁與危險品頁均未提到中國境內航班的 3C 標識要求，未收錄。",
+  "2026 年 7 月 1 日版總條件的手提條文同時把商務艙列在 2 件與 1 件，現行行李頁列為 2 件，採用行李頁。"
+ ]
+}

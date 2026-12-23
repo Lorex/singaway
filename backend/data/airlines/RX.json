@@ -1,0 +1,542 @@
+{
+  "iata": "RX",
+  "name": "利雅德航空",
+  "nameEn": "Riyadh Air",
+  "country": "SA",
+  "website": "https://www.riyadhair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+    "https://www.alternativeairlines.com/riyadh-air"
+  ],
+  "notes": "全部為第三方資料。官網拒絕自動讀取，未能直接核對；額度取自 airlinesbaggage.com（標示 2026-11-22 更新，並列出官網行李頁為參考），託運與手提數字和訂票平台 Alternative Airlines 逐項一致。採計重制，額度是所有託運行李的合計重量。國內線豪華經濟艙的兩個來源都沒有 Lite 票種。Elite 是商務艙的最高票種。出發前請在官網確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Smart",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Lite",
+        "Smart",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Smart",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Smart",
+        "Flex",
+        "Elite"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 25,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "International, Economy: Lite 25 kg, Smart 30 kg, Flex 35 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "International, Economy: Lite 25 kg, Smart 30 kg, Flex 35 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 35,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "International, Economy: Lite 25 kg, Smart 30 kg, Flex 35 kg."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Lite"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 35,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "International, Premium Economy: Lite 35 kg, Smart 40 kg, Flex 45 kg."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Smart"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "International, Premium Economy: Lite 35 kg, Smart 40 kg, Flex 45 kg."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 45,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "International, Premium Economy: Lite 35 kg, Smart 40 kg, Flex 45 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Smart"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 45,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "International, Business: Smart 45 kg, Flex 50 kg, Elite 65 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 50,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "International, Business: Smart 45 kg, Flex 50 kg, Elite 65 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Elite"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 65,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "International, Business: Smart 45 kg, Flex 50 kg, Elite 65 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "SA"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Domestic, Economy: Lite no free checked bag (can be purchased), Smart 25 kg, Flex 30 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "SA"
+      ],
+      "scope": "domestic",
+      "totalKg": 25,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Domestic, Economy: Lite no free checked bag (can be purchased), Smart 25 kg, Flex 30 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "SA"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Domestic, Economy: Lite no free checked bag (can be purchased), Smart 25 kg, Flex 30 kg."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Smart"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "SA"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Domestic, Premium Economy: Smart 30 kg, Flex 35 kg."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Flex"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "SA"
+      ],
+      "scope": "domestic",
+      "totalKg": 35,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Domestic, Premium Economy: Smart 30 kg, Flex 35 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Smart"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "SA"
+      ],
+      "scope": "domestic",
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Domestic, Business: Smart 40 kg, Flex 45 kg, Elite 55 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Flex"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "SA"
+      ],
+      "scope": "domestic",
+      "totalKg": 45,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Domestic, Business: Smart 40 kg, Flex 45 kg, Elite 55 kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Elite"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "SA"
+      ],
+      "scope": "domestic",
+      "totalKg": 55,
+      "maxLinearCm": 158,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Domestic, Business: Smart 40 kg, Flex 45 kg, Elite 55 kg."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        25
+      ],
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "1 bag 56 x 36 x 23 cm: 7 kg Economy, 12 kg Premium Economy, 15 kg Business. Plus 1 personal item 45 x 35 x 25 cm.",
+      "notes": "個人物品重量上限的說法不一：7 公斤或 5 公斤。"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        25
+      ],
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "1 bag 56 x 36 x 23 cm: 7 kg Economy, 12 kg Premium Economy, 15 kg Business. Plus 1 personal item 45 x 35 x 25 cm.",
+      "notes": "個人物品重量上限的說法不一：7 公斤或 5 公斤。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        25
+      ],
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "1 bag 56 x 36 x 23 cm: 7 kg Economy, 12 kg Premium Economy, 15 kg Business. Plus 1 personal item 45 x 35 x 25 cm.",
+      "notes": "個人物品重量上限的說法不一：7 公斤或 5 公斤。"
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 32 公斤",
+      "text": "不論總額度多少，每件託運行李不得超過 32 公斤。",
+      "kg": 32,
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "no single piece may exceed 32 kg"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "每件託運行李三邊合計以 158 公分為限。超過 158 公分、300 公分以內，報到時加收超大行李費；超過 300 公分不能託運。",
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Bags between 158 cm and 300 cm pay an oversized baggage fee at check-in, and bags over 300 cm are not accepted",
+      "maxLinearCm": 158
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購行李重量",
+      "text": "額外重量可在線上以每 5 公斤為單位或按公斤加購，提前付款最多可省 30%。",
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Extra baggage can be bought online in 5 kg blocks or per kg, with savings of up to 30% when you prepay."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材可手提或託運，每件不得超過 32 公斤，三邊合計不得超過 300 公分。",
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "each piece up to 32 kg and up to 300 cm in total size"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球具加額 15 公斤",
+      "text": "攜帶高爾夫球具可多得 15 公斤免費額度。",
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Golf equipment gets an additional 15 kg of free allowance."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器依特殊行李規定處理，出發前請先向航空公司確認該項目的規定與費用。",
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "Musical instruments, mobility aids and other special items are handled under the airline’s unusual baggage rules"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動輔具免費",
+      "text": "行動輔具可免費運送，不計入行李額度。",
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "mobility aids travel free without counting in your allowance"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李超限",
+      "text": "手提行李超過重量或尺寸限制時，可能會改為託運並收費。個人物品建議控制在 5 公斤以內，因為來源對上限有 7 公斤與 5 公斤兩種說法。",
+      "source": "https://airlinesbaggage.com/riyadh-air-baggage-allowance-fees/",
+      "quote": "weighing under 7 kg (the carry-on policy page mentions 5 kg for the personal item)... If your bag exceeds the weight or dimension limits, it may be checked in and charged."
+    }
+  ],
+  "gaps": [
+    "官網回應 403，所有規則都未能以官網原文核對。",
+    "個人物品重量上限說法不一：同一來源寫 7 公斤，又註明官網手提行李頁寫 5 公斤，因此未填重量。",
+    "查不到加購、超重與超大行李的金額。",
+    "查不到嬰兒託運額度與嬰兒車規定。",
+    "查不到行動電源規定。",
+    "樂器只查到依特殊行李規定處理，沒有尺寸、件數與費用。"
+  ]
+}

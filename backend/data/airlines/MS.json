@@ -1,0 +1,739 @@
+{
+ "iata": "MS",
+ "name": "埃及航空",
+ "nameEn": "EgyptAir",
+ "country": "EG",
+ "website": "https://www.egyptair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+  "https://www.egyptair.com/en/Pages/baggage-allowance-US.aspx",
+  "https://www.egyptair.com/en/Pages/Light.aspx",
+  "https://www.egyptair.com/en/Pages/BestOffer.aspx",
+  "https://www.egyptair.com/en/Pages/GoodDeal.aspx",
+  "https://www.egyptair.com/en/Pages/EconomyFlex.aspx",
+  "https://www.egyptair.com/en/Pages/Business.aspx",
+  "https://www.egyptair.com/en/fly/baggage/Pages/excess-baggage.aspx",
+  "https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx",
+  "https://www.egyptair.com/en/fly/baggage/Pages/sports-equipments.aspx",
+  "https://www.egyptair.com/en/fly/baggage/Pages/Musical-Instruments.aspx",
+  "https://www.egyptair.com/en/fly/baggage/Pages/restricted-items.aspx",
+  "https://www.egyptair.com/en/fly/special-services/Pages/traveling-with-pets.aspx",
+  "https://www.egyptair.com/en/fly/special-services/Pages/special-needs.aspx"
+ ],
+ "notes": "適用埃及航空自營航班，共掛與聯程以承運航空公司或機票所載為準。經濟艙票種為 Light、Best offer、Good Deal、Economy Flex，額度不同；行李總表只寫「依票規」，件數取自各票種頁。官網另提到部分國際促銷票只有 1 件，但沒有寫出票種名稱，因此列為 Promotional fares。商務艙各票種相同。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Promotional fares",
+    "Best offer",
+    "Good Deal",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Best offer",
+    "Good Deal",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.egyptair.com/en/Pages/Light.aspx",
+   "quote": "Zero checked in Baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promotional fares"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.egyptair.com/en/Pages/baggage-allowance-US.aspx",
+   "quote": "some promotional fares tickets on international flights are entitled for Only 01 piece with total 23 Kgs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Best offer"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/BestOffer.aspx",
+   "quote": "International routes: 2 pieces up to (23 kgs/ 50 lbs), maximum size 158 cm (62 in)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Good Deal"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/GoodDeal.aspx",
+   "quote": "International routes: 2 pieces up to (23 kgs/ 50 lbs), maximum size 158 cm (62 in)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/EconomyFlex.aspx",
+   "quote": "International routes: 2 pieces up to (23 kgs/ 50 lbs), maximum size 158 cm (62 in)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "ER"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.egyptair.com/en/Pages/Light.aspx",
+   "quote": "Zero checked in Baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promotional fares"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "ER"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "rbd": true,
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "the baggage allowance for all tickets to and from Asmara will be limited to one checked piece for both Business Class and Economy Class passengers"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Best offer"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "ER"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/BestOffer.aspx",
+   "quote": "Passengers traveling to, from, or via Asmara are permitted one (1) piece of checked baggage."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Good Deal"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "ER"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/GoodDeal.aspx",
+   "quote": "Passengers traveling to, from, or via Asmara are permitted one (1) piece of checked baggage."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "ER"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/EconomyFlex.aspx",
+   "quote": "Passengers traveling to, from, or via Asmara are permitted one (1) piece of checked baggage."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "EG"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.egyptair.com/en/Pages/Light.aspx",
+   "quote": "Zero checked in Baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Best offer"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "EG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/BestOffer.aspx",
+   "quote": "Domestic routes within Egypt: 1 piece up to (23 kgs/ 50 lbs), maximum size 158 cm (62 in) each."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Good Deal"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "EG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/GoodDeal.aspx",
+   "quote": "Domestic routes within Egypt: 1 piece up to (23 kgs/ 50 lbs), maximum size 158 cm (62 in) each."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Flex"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "EG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/EconomyFlex.aspx",
+   "quote": "Domestic routes within Egypt: 1 piece up to (23 kgs/ 50 lbs), maximum size 158 cm (62 in) each."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/Business.aspx",
+   "quote": "International routes: 2 pieces up to (32 kgs/ 70 lbs), maximum size 158 cm (62 in)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "ER"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/Pages/Business.aspx",
+   "quote": "Passengers traveling to, from, or via Asmara are permitted one (1) piece of checked baggage."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "EG"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "Domestic Routes: Business Class | 1 piece | 32 kgs / 70 lbs | 158 cm / 62 in"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "maxLinearCm": 118,
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "1 piece with a maximum weight of 8 kg & Maximum dimensions 118 Cm ( 55 + 40 + 23 )"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "maxLinearCm": 118,
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "2 pieces with a maximum weight of 8 kg & Maximum dimensions 118 Cm ( 55 + 40 + 23 )"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "maxLinearCm": 118,
+   "personalPieces": 1,
+   "except": [
+    "ZA"
+   ],
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "For flights to/from/within U.S.,only (1) carry-on and a personal item are allowed , due to government regulations."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "maxLinearCm": 118,
+   "personalPieces": 1,
+   "except": [
+    "ZA"
+   ],
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "For flights to/from/within U.S.,only (1) carry-on and a personal item are allowed , due to government regulations."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "oneWay": true,
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx",
+   "quote": "1 bag plus one slim line laptop bag per economy class passenger. No bag should exceed these dimensions: 56cm + 36cm + 23cm. Weight limit per bag: 7 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "oneWay": true,
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx",
+   "quote": "2 bags plus one slim line laptop bag per business/first class passenger. No bag should exceed these dimensions: 56cm + 36cm + 23cm. Weight limit per bag: 7 kg."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒可託運 1 件，最重 10 公斤；往返美國或加拿大的航線可到 23 公斤。三邊和都限 115 公分，另可帶 1 台折疊式嬰兒車。",
+   "pieces": 1,
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "All Classes To/from USA & Canada | 1 piece | 23 kgs / 50 lbs | 115 cm / 45 in | 1 fold-up collapsible stroller"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤與超重費",
+   "text": "託運行李每件最重 32 公斤，超過者須分裝或改以貨運寄送。加購的行李每件 23 公斤，超過 23 公斤到 32 公斤要另付超重費，費用依航線而定。",
+   "kg": 32,
+   "fee": "開羅出發：國內 USD 15、中東 USD 80、歐洲 USD 90、美加 USD 115、遠東 USD 140（未稅）",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/excess-baggage.aspx",
+   "quote": "in case its weight is between 23 kg/50 lbs. and 32 kg/70 lbs. an extra charge should be collected"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊和超過 158 公分、未滿 203 公分的行李要付超大費，金額與超重費相同；同時超重又超大時收兩倍。超過 203 公分不收。",
+   "fee": "開羅出發：國內 USD 15、中東 USD 80、歐洲 USD 90、美加 USD 115、遠東 USD 140（未稅）",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/excess-baggage.aspx",
+   "quote": "Oversize: more than 158cm (Total sum of Length +Width+ Height) /62 inch till 203cm"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購 23 公斤行李",
+   "text": "加購行李按件收費，線上或電話購買須在起飛前 24 小時完成，部分航線比機場便宜。從開羅及各地飛往非洲的航班只能在機場櫃檯辦理，並視艙位接受。個別城市另有優惠價。",
+   "fee": "開羅出發每件（機場／線上）：國內 USD 30／30、中東 USD 160／140、歐洲 USD 180／160、美加 USD 230／230、遠東 USD 280／250（未稅）",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/excess-baggage.aspx",
+   "quote": "Additional pieces over your free allowance are charged at the rates listed below"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場加購 10 公斤行李",
+   "text": "行李不重時，可在機場加購 1 件 10 公斤的託運行李，價格低於 23 公斤的行李。",
+   "fee": "開羅出發：國內 USD 20、中東 USD 100、歐洲 USD 110、美加 USD 140、遠東 USD 170（未稅）",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/excess-baggage.aspx",
+   "quote": "Airport One Checked- in Bag of (10 K.G)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "一般運動器材",
+   "text": "高爾夫球具、滑雪用具、潛水裝備、釣具與射箭器材可計入免費額度，每件最重 23 公斤。超出額度時，按超件費的 50% 收費。潛水氣瓶必須清空。",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/sports-equipments.aspx",
+   "quote": "The charge shall be equal to 50% of the applicable excess baggage charge if the piece is over the free baggage allowance."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車與衝浪板",
+   "text": "自行車可計入免費額度，須裝箱，最重 32 公斤、三邊和 250 公分以內，超過 23 公斤或 220 公分要另付費。未滿 2 公尺的衝浪板與風箏板不計入免費額度，按超件費的 50% 收費，最重 32 公斤。超過 2 公尺的衝浪板與風浪板只能走貨運。",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/sports-equipments.aspx",
+   "quote": "The maximum total weight 32 Kg, The maximum total dimensions 250 Cm (140 length + 28 width+82 height)"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "8 公斤、118 公分以內的小型樂器裝硬盒後可帶上機，經濟艙旅客會因此占用手提行李額度。大型樂器可託運，上限 32 公斤、203 公分；也可在起飛 24 小時前加購座位，機上每人限 1 件、75 公斤以內。",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/Musical-Instruments.aspx",
+   "quote": "Maximum weight for the musical instrument inside the cabin is 75 KGS"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人限帶 1 個 100 Wh 以內的行動電源，只能隨身，不得託運。容量標示不清者不能帶上機。機上禁止使用或充電，須放在前方椅袋或前座下的包內。官網另列出數款 Anker 與 MOBIKINS 產品禁運。",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/restricted-items.aspx",
+   "quote": "Each passenger is allowed to carry one power bank with a capacity of 100 watts in their personal bags on the plane without using or charging it on board."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與醫療器材",
+   "text": "輪椅免費託運，行動不便旅客最多可帶 2 件輔具。電動輪椅須在 48 小時前通知，不收濕式電池。手提氧氣濃縮機與 CPAP 呼吸器及備用電池不占手提行李額度，氧氣濃縮機須在 48 小時前聯絡。",
+   "source": "https://www.egyptair.com/en/fly/special-services/Pages/special-needs.aspx",
+   "quote": "PPOC and their supplemental batteries are permitted in-addition to the carry-on baggage allowance."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "星空聯盟金卡會員可在原本額度外多託運 1 件。埃及航空 EGYPTAIR Plus 會員依等級可多託運 1 件，或在埃及航空航班享超件費半價，或託運 1 件 10 公斤的手提包。",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "Economy Class \"Staralliance Gold\" | according to fare rules + 1 extra piece"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "ER"
+   ],
+   "title": "往返厄利垂亞阿斯馬拉",
+   "text": "2026 年 1 月 1 日起，前往、離開或途經阿斯馬拉的機票，商務艙與經濟艙都只能託運 1 件。加購行李的費用也高很多。",
+   "pieces": 1,
+   "effectiveFrom": "2026-01-01",
+   "fee": "開羅出發加購每件 USD 600",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "Effective 1 January 2026, the baggage allowance for all tickets to and from Asmara will be limited to one checked piece"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "RUH"
+   ],
+   "title": "利雅德機場行李尺寸",
+   "text": "利雅德哈立德國王機場第 1 至第 3 航廈的託運行李不得超過 92×61×76 公分與 32 公斤。高爾夫球具、輪椅、嬰兒推車、樂器與活體動物不受此限。",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "allowable size and weight shall not exceed (92x61x76cm) and 32 Kilograms each respectively"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "小型機與美國航線的第二件手提",
+   "text": "搭乘 E170 等小型機，或往返美國等管制較嚴的國家時，商務艙旅客的第 2 件手提行李可能要改為託運。",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "In Certain cases we may ask First and Business class customers to Check-in their second piece of hand bag"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只收貓狗，獵鷹須個別洽詢。請在 48 小時前聯絡訂位部門，費用另計，不含在免費額度內。帶進客艙時，寵物加籠子限 8 公斤，籠子限 55×40×20 公分。前往英國、阿聯、肯亞及往返南非只能走貨運。貨艙運送的寵物目前不能在開羅機場轉機。",
+   "source": "https://www.egyptair.com/en/fly/special-services/Pages/traveling-with-pets.aspx",
+   "quote": "Live animals are not allowed For carriage as checked baggage or as pet in cabin to some countries such as the United Kingdom, United Arab Emirates, Kenya & To / From South Africa"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "EG"
+   ],
+   "title": "經埃及國內機場轉機的行李直掛",
+   "text": "從國外出發、經埃及其他城市再轉國內線到開羅的行程，行李不能直掛到開羅，反方向也一樣。",
+   "source": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
+   "quote": "Baggage through Check in is not allowed from international overseas stations to Cairo via domestic Stations in Egypt and Vice Versa"
+  }
+ ],
+ "gaps": [
+  "行李總表的國際線經濟艙只寫 according to fare rules；0 件與 2 件取自官網各票種頁，那些頁面沒有標示更新日期。",
+  "「部分國際促銷票只有 1 件 23 公斤」只見於舊的美國站行李頁，沒有說明對應的票種。Best offer 票種頁寫的是 2 件。",
+  "Light 票種頁寫零託運，並提到國內線里程，因此國內線也列 0 件；但行李總表的國內線經濟艙一律寫 1 件，兩者不一致。",
+  "商務艙手提「2 pieces with a maximum weight of 8 kg」沒有明說是每件或合計，依南非與樂器頁的每件限重寫法，採每件 8 公斤。",
+  "英國機場段落寫手提可到 58×45×25 公分，與總表的 55×40×23 不同，採總表。",
+  "個人物品只有往返美國、南非出發，以及以樂器代替手提時有明文，其他航線的件數與尺寸官網沒有寫。",
+  "往返美國的手提規則沒有寫重量，8 公斤沿用總表。",
+  "行李頁仍有 First & Business Class 字樣，新版表格已只列商務艙，因此未列頭等艙。",
+  "寵物費用沒有查到數字。舊資料沒有任何規則，本次全部新增。"
+ ]
+}

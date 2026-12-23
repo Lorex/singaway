@@ -1,0 +1,666 @@
+{
+  "iata": "KR",
+  "name": "柬埔寨航空（Cambodia Airways）",
+  "nameEn": "Cambodia Airways",
+  "country": "KH",
+  "website": "https://www.cambodia-airways.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+    "https://www.cambodia-airways.com/#/main/article-details/rule/47",
+    "https://www.cambodia-airways.com/#/main/article-details/rule/70",
+    "https://www.cambodia-airways.com/#/main/article-details/rule/86",
+    "https://www.cambodia-airways.com/#/main/article-details/rule/40",
+    "https://www.cambodia-airways.com/caweb/backend//getFatherRuleListByPlace?placePosition=0&language=1"
+  ],
+  "notes": "與國家航空 Air Cambodia（K6）是不同公司。託運為計重制，官網逐條航線列出額度，同一艙等內 Premium、Grand、Basic、Value 各票種相同。額度適用官網與 App 訂票，其他平台須向出票單位確認。多數航線規定適用 2026 年 10 月 21 日起出票、11 月 17 日起搭乘的機票。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "BKK"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Phnom Penh (KTI)-Bangkok (BKK) & Bangkok (BKK)-Phnom Penh (KTI) flights: Business classes 40 KG, All Economy classes 30 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "BKK"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Phnom Penh (KTI)-Bangkok (BKK) & Bangkok (BKK)-Phnom Penh (KTI) flights: Business classes 40 KG, All Economy classes 30 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "SAI",
+        "DSY",
+        "SIN",
+        "KUL",
+        "PEN",
+        "SGN",
+        "DAD",
+        "SZX",
+        "TFU",
+        "CKG",
+        "CAN",
+        "SWA",
+        "CSX",
+        "NGB",
+        "HKG"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Business classes (adult and child): 40 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "SAI",
+        "DSY",
+        "SIN",
+        "KUL",
+        "PEN",
+        "SGN",
+        "DAD",
+        "SZX",
+        "TFU",
+        "CKG",
+        "CAN",
+        "SWA",
+        "CSX",
+        "NGB",
+        "HKG"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "All Economy classes (adult and child): 20 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SAI"
+      ],
+      "to": [
+        "KOS",
+        "BKK",
+        "DAD",
+        "SGN",
+        "CAN"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Business classes (adult and child): 40 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SAI"
+      ],
+      "to": [
+        "KOS",
+        "BKK",
+        "DAD",
+        "SGN",
+        "CAN"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "All Economy classes (adult and child): 20 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KOS"
+      ],
+      "to": [
+        "CAN",
+        "KUL",
+        "SIN"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Business classes (adult and child): 40 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KOS"
+      ],
+      "to": [
+        "CAN",
+        "KUL",
+        "SIN"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "All Economy classes (adult and child): 20 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "PKX",
+        "TNA",
+        "MFM"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "金边 (KTI)-北京大兴（PKX)/ 济南 (TNA)/ 澳门 (MFM) … 公务舱（成人和儿童）：40 KG 所有经济舱（成人和儿童）: 15 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "PKX",
+        "TNA",
+        "MFM"
+      ],
+      "scope": "all",
+      "totalKg": 15,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "金边 (KTI)-北京大兴（PKX)/ 济南 (TNA)/ 澳门 (MFM) … 公务舱（成人和儿童）：40 KG 所有经济舱（成人和儿童）: 15 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MFM"
+      ],
+      "to": [
+        "ROR"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Macau (MFM)-Palau (ROR) & Palau (ROR)-Macau (MFM) flights: Business classes 40 KG, All Economy classes 13 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MFM"
+      ],
+      "to": [
+        "ROR"
+      ],
+      "scope": "all",
+      "totalKg": 13,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Macau (MFM)-Palau (ROR) & Palau (ROR)-Macau (MFM) flights: Business classes 40 KG, All Economy classes 13 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "NTG",
+        "HAK",
+        "SYX"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "金边 (KTI)-南通 (NTG) … 海口 (HAK)-芽庄 (CXR) … 三亚 (SYX)-新加坡 (SIN) … 公务舱（成人和儿童）：30 KG 所有经济舱（成人和儿童）: 20 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KTI"
+      ],
+      "to": [
+        "NTG",
+        "HAK",
+        "SYX"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "金边 (KTI)-南通 (NTG) … 海口 (HAK)-芽庄 (CXR) … 三亚 (SYX)-新加坡 (SIN) … 公务舱（成人和儿童）：30 KG 所有经济舱（成人和儿童）: 20 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "HAK"
+      ],
+      "to": [
+        "CXR"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "金边 (KTI)-南通 (NTG) … 海口 (HAK)-芽庄 (CXR) … 三亚 (SYX)-新加坡 (SIN) … 公务舱（成人和儿童）：30 KG 所有经济舱（成人和儿童）: 20 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "HAK"
+      ],
+      "to": [
+        "CXR"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "金边 (KTI)-南通 (NTG) … 海口 (HAK)-芽庄 (CXR) … 三亚 (SYX)-新加坡 (SIN) … 公务舱（成人和儿童）：30 KG 所有经济舱（成人和儿童）: 20 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SYX"
+      ],
+      "to": [
+        "SIN"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "金边 (KTI)-南通 (NTG) … 海口 (HAK)-芽庄 (CXR) … 三亚 (SYX)-新加坡 (SIN) … 公务舱（成人和儿童）：30 KG 所有经济舱（成人和儿童）: 20 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SYX"
+      ],
+      "to": [
+        "SIN"
+      ],
+      "scope": "all",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "金边 (KTI)-南通 (NTG) … 海口 (HAK)-芽庄 (CXR) … 三亚 (SYX)-新加坡 (SIN) … 公务舱（成人和儿童）：30 KG 所有经济舱（成人和儿童）: 20 KG"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SAI",
+        "KTI"
+      ],
+      "to": [
+        "MWX"
+      ],
+      "scope": "all",
+      "totalKg": 15,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Siem Reap (SAI)/ Phnom Penh (KTI)-Muan (MWX): Business classes 15 KG, All Economy classes 15 KG"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "SAI",
+        "KTI"
+      ],
+      "to": [
+        "MWX"
+      ],
+      "scope": "all",
+      "totalKg": 15,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Siem Reap (SAI)/ Phnom Penh (KTI)-Muan (MWX): Business classes 15 KG, All Economy classes 15 KG"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "notes": "手提與隨身物品合計不超過 7 公斤，且合計尺寸不超過 55×40×20 公分，免稅品也計入。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/47",
+      "quote": "one carry-on bag (maximum weight: 7 kg) and one additional personal item ... should not exceed the following dimensions: 55 cm x 40 cm x 20 cm (maximum total: 115 cm)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "notes": "手提與隨身物品合計不超過 7 公斤，且合計尺寸不超過 55×40×20 公分，免稅品也計入。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/47",
+      "quote": "one carry-on bag (maximum weight: 7 kg) and one additional personal item ... should not exceed the following dimensions: 55 cm x 40 cm x 20 cm (maximum total: 115 cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒額度與嬰兒車",
+      "text": "不分航線，嬰兒可託運 10 公斤，摺疊式嬰兒車的重量包含在內。",
+      "kg": 10,
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Infant: 10 kg (inclusive foldable pram/stroller)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "KH"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李費：柬埔寨出發",
+      "text": "以總重計算，不看件數，按航段收費。起飛前 48 小時以上預購較便宜。國內線最多 2 件、合計 60 公斤；國際線最多 3 件、合計 80 公斤。",
+      "oneWay": true,
+      "fee": "每公斤：國內預購 USD 5、機場 7；國際預購 USD 9、機場 12",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "Departure Ex-Cambodia: Domestic 5.00 / 7.00, International 9.00 / 12.00 (Charge per KG, USD)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "CN",
+        "HK",
+        "MO",
+        "TH",
+        "SG",
+        "MY",
+        "LA",
+        "MM"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李費：境外出發",
+      "text": "從柬埔寨以外的機場出發時，超重費以當地貨幣按公斤計算，最多 3 件、合計 80 公斤。",
+      "oneWay": true,
+      "fee": "每公斤預購／機場：CNY 65／84、HKD 70／94、MOP 72／96、THB 290／380、SGD 12／16、MYR 38／50、LAK 196,010／261,350、MMK 18,955／25,272",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "SZX, TFU, CSX, CKG, SYX, CAN and all other airports in mainland China: CNY 65.00/KG, CNY 84.00/KG"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "任何單件託運行李都不得超過 32 公斤。",
+      "kg": 32,
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "No single bag may weigh more than 32kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸上限",
+      "text": "託運行李長、寬、高總和不得超過 158 公分。體積過大或無法拆開重新打包的物品，航空公司可以拒收。",
+      "maxLinearCm": 158,
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "The summation of the length, width, and height of checked baggage must not exceed 158 cm."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "可併入額度的運動器材",
+      "text": "保齡球、滑雪、潛水、射箭、曲棍球、網球、攀岩器材與腳踏車等可算入免費託運額度，超出部分依該航線超重費計算。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/70",
+      "quote": "Bowling, paragliding/parachute, skiing/water skiing gear ... diving gear ... tennis gear, climbing gear, bicycle: Taking up free baggage allowance - Yes"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "另外收費的運動器材",
+      "text": "高爾夫球袋、獨木舟、滑翔翼、雪橇、衝浪板、風浪板與橡皮艇不能使用免費額度，須按件付費，每件 20 公斤內，超過再按公斤加收。",
+      "fee": "每件 USD 100，超過 20 公斤每公斤 USD 10",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/70",
+      "quote": "Billing by piece: Each piece: not exceeding (including) 20KG Charge: 100USD ... Excess charge: 1KG/10USD."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與醫療輔具",
+      "text": "手動輪椅免費託運，不占行李額度；拐杖等醫療輔具可免費帶 1 件上機。電動輪椅須在起飛前 24 小時申請，可拆電池要取下帶進客艙，每顆不超過 300 Wh。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/86",
+      "quote": "Manual wheelchairs may be checked in free of charge and will not count toward the passenger’s baggage allowance."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池",
+      "text": "鋰電池只能手提，不可託運。100 Wh 以下每人最多 4 個；超過 100 至 160 Wh 須先經航空公司同意，每人最多 2 個；超過 160 Wh 禁止攜帶。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/47",
+      "quote": "You may carry a maximum of 4 batteries with a total storage capacity of 100 WH without obtaining approval from the airline."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "其他平台訂票",
+      "text": "官網公布的託運額度適用於在官網或 App 訂的機票。透過其他平台或旅行社訂票時，行李額度可能不同，請向原出票單位確認。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "If you book ticket from other platforms or channels, please contact the original ticket issuing channel for the baggage policy."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器與其他特殊行李",
+      "text": "官網沒有另列樂器規定。未列名的特殊行李可與一般託運行李合併計算，超過免費額度的部分依一般超重費收取。",
+      "source": "https://www.cambodia-airways.com/#/main/article-details/rule/44",
+      "quote": "The fees for the special baggage not specified in this document can be calculated in combination with ordinary checked baggage"
+    }
+  ],
+  "gaps": [
+    "官網訂票系統另有南京、永珍、仰光等航點，但行李頁沒有列出這些航線的額度，未填。",
+    "嬰兒車矛盾：行李頁內文寫 10 公斤額度包含嬰兒車，同頁附的特殊行李表（2024 年 8 月生效）寫 1 台摺疊嬰兒車免費且不占額度，採內文。",
+    "英文手提頁的 7 公斤像是只限手提袋，中文頁寫總重 7 公斤，採中文頁。",
+    "北京大興、濟南、澳門、南通、海口與三亞航線的英文頁把重量單位漏打成 K，已用中文頁確認為公斤。",
+    "超重費的境外出發價目表沒有列越南、韓國與帛琉。",
+    "官網只寫鋰電池規定，沒有單獨說明行動電源與機上使用限制，也沒有樂器專屬規定。"
+  ]
+}

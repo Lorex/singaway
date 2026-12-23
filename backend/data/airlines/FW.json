@@ -1,0 +1,286 @@
+{
+ "iata": "FW",
+ "name": "IBEX Airlines",
+ "nameEn": "IBEX Airlines",
+ "country": "JP",
+ "website": "https://www.ibexair.co.jp",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.ibexair.co.jp/fare/guide.html",
+  "https://www.ibexair.co.jp/flight/checkin/baggage.html",
+  "https://www.ibexair.co.jp/flight/support/child.html",
+  "https://www.ibexair.co.jp/fare/fee.html",
+  "https://www.ibexair.co.jp/information/20261214info.html",
+  "https://www.ibexair.co.jp/assets/20261127_baggageinfo.pdf",
+  "https://www.ibexair.co.jp/flight/checkin/pet.html",
+  "https://www.ibexair.co.jp/en/fare/",
+  "https://www.ibexair.co.jp/yakkan/"
+ ],
+ "notes": "全機經濟艙，只飛日本國內線，使用小型噴射機，隨身行李尺寸比大型機小。額度適用 2026-05-19 起搭乘的航班，四種公開票價都是 2 件、每件 23 公斤。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "I-FLEXIBLE",
+    "I-SPECIAL",
+    "I-SALE"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "普通運賃",
+    "I-FLEXIBLE",
+    "I-フレキシブル",
+    "I-SPECIAL",
+    "I-スペシャル",
+    "I-SALE",
+    "I-セール"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.ibexair.co.jp/fare/guide.html",
+   "quote": "2個/23kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "maxLinearCm": 100,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.ibexair.co.jp/flight/checkin/baggage.html",
+   "quote": "身の回り品＋機内持ち込み手荷物の総重量10kg以内 100cm以内（45cm×35cm×20cm以内） 1個"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "嬰兒車與安全座椅",
+   "text": "嬰兒車、攜帶式嬰兒籃與安全座椅免費託運。嬰兒車折疊後符合隨身行李的重量、尺寸與件數才能帶上機。",
+   "scope": "domestic",
+   "source": "https://www.ibexair.co.jp/flight/support/child.html",
+   "quote": "ベビーカー／ゆりかご／チャイルドシートは無料でお預かりいたしますので、ANA手荷物カウンターにてお預けください。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "不占位嬰兒的行李",
+   "text": "未滿 2 歲、不占位的嬰兒沒有自己的託運額度，行李併入同行大人的額度計算。",
+   "scope": "domestic",
+   "source": "https://www.ibexair.co.jp/yakkan/",
+   "quote": "座席を使用しない幼児については、前項に規定する無料手荷物許容量の適用は受けず、当該幼児の手荷物は、同伴する旅客の手荷物とみなします。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "輪椅與醫療輔具",
+   "text": "本人使用的輪椅、醫療器材等輔具免費託運。貨艙門較小，輪椅太大或太重可能無法收運，訂位時請先告知。",
+   "scope": "domestic",
+   "source": "https://www.ibexair.co.jp/flight/checkin/baggage.html",
+   "quote": "ご搭乗されるお客様ご自身が使用される障がいを補助する器具（車椅子、医療機器など）及び折りたたみ式ベビーカー、携帯用ゆりかご、チャイルドシートは無料でお預かりいたします。"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "小型機收納空間有限",
+   "text": "隨身行李上限為 45 × 35 × 20 公分。即使通過安檢，客艙放不下時仍可能在登機口改為託運。",
+   "scope": "domestic",
+   "source": "https://www.ibexair.co.jp/flight/checkin/baggage.html",
+   "quote": "保安検査場をご通過頂けた上記サイズ以内の手荷物であっても、搭乗口にてお預かり手荷物として貨物室に搭載させていただく場合がございます"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超件費",
+   "text": "超過免費件數時，每件收 5,500 日圓。同時超件、超重或超尺寸，費用會累加。每人最多託運 20 件。",
+   "scope": "domestic",
+   "fee": "每件 JPY 5,500",
+   "source": "https://www.ibexair.co.jp/fare/fee.html",
+   "quote": "個数が超過する場合の料金(1個あたり・税込)※上限20個まで 全国一律：5,500円"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超重費與單件上限",
+   "text": "單件超過 23 至 32 公斤收 1,100 日圓，超過 32 至 45 公斤收 5,500 日圓。超過 45 公斤不收。單件超過 32 公斤或總重超過 100 公斤要事先詢問。",
+   "scope": "domestic",
+   "kg": 45,
+   "fee": "JPY 1,100（32 公斤內）／JPY 5,500（45 公斤內）",
+   "source": "https://www.ibexair.co.jp/fare/fee.html",
+   "quote": "23kg超～32kg以下：1,100円 32kg超～45kg以下：5,500円"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超大行李",
+   "text": "免費尺寸為三邊合計 158 公分，且高 75、寬 105 公分以內。超過時每件收 5,500 日圓，最大 292 公分。超過 203 公分要事先詢問。",
+   "scope": "domestic",
+   "maxLinearCm": 292,
+   "fee": "每件 JPY 5,500",
+   "source": "https://www.ibexair.co.jp/flight/checkin/baggage.html",
+   "quote": "3辺（縦、横、高さ）の合計が158cm以内 (かつ高さ75cm・幅105cm以内)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "自行車與運動器材",
+   "text": "自行車與運動器材三邊合計 292 公分以內不收超尺寸費。超過 203 公分可能無法收運，請先詢問。",
+   "scope": "domestic",
+   "maxLinearCm": 292,
+   "source": "https://www.ibexair.co.jp/flight/checkin/baggage.html",
+   "quote": "自転車/スポーツ用品をお預けになる場合、3辺（縦・横・高さ）の合計が292cmまでは、サイズ超過料金をいただかずお預かりいたします。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "樂器",
+   "text": "三邊合計 100 公分以內可帶上機。託運時 203 公分以內不收超尺寸費，較大的可加購座位帶上機。低音提琴不能帶上機，也不能託運。",
+   "scope": "domestic",
+   "maxLinearCm": 203,
+   "source": "https://www.ibexair.co.jp/flight/checkin/baggage.html",
+   "quote": "コントラバスは機内持込み、お預かりともに取り扱いができません。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "行動電源（2026 年底前）",
+   "text": "每人最多 2 個，每個 160 Wh 以下，只能隨身攜帶。不可託運、不可放上方置物櫃，也不可在機上替其他裝置充電。",
+   "scope": "domestic",
+   "source": "https://www.ibexair.co.jp/flight/checkin/baggage.html",
+   "quote": "ワット時定格量100Whを超え160Wh以下の予備のリチウムイオン電池 ◯ × 2個"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "行動電源上限降為 100 Wh",
+   "text": "2027 年 1 月 1 日起，可帶上機的行動電源上限降為 100 Wh，仍以每人 2 個為限。",
+   "scope": "domestic",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.ibexair.co.jp/information/20261214info.html",
+   "quote": "モバイルバッテリーの機内持ち込みはワット時定格量100Wh以下に限る"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "轉乘天馬航空行李直掛",
+   "text": "2026 年 12 月 1 日起，同日在同一機場轉乘天馬航空，行李可直掛到目的地，轉機至少要 30 分鐘。寵物與大型行李除外。ANA、AIRDO、STARFLYER、Solaseed 原本就可直掛。",
+   "scope": "domestic",
+   "source": "https://www.ibexair.co.jp/assets/20261127_baggageinfo.pdf",
+   "quote": "乗り継ぎ空港での手荷物の受け取り、預け直しが不要となり、最終目的地で手荷物をお引き取りいただけます。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "寵物",
+   "text": "小型犬、貓、小鳥等可付費託運，大型犬與未滿 4 個月的寵物不收。短鼻犬種每年 5 月到 10 月不收。",
+   "scope": "domestic",
+   "fee": "每籠 JPY 6,600",
+   "source": "https://www.ibexair.co.jp/flight/checkin/pet.html",
+   "quote": "ペット料金は、1ケージあたり 税込 6,600円 です。"
+  }
+ ],
+ "gaps": [
+  "運送約款（2026-05-19 版）第 35 條仍寫免費 20 公斤，但註明會社規則另有規定者除外。採手提與票價頁的 2 件 23 公斤。",
+  "同時超重又超大時，運送約款寫只收較高的一項，其他料金頁則寫兩項相加並附算例。採料金頁。",
+  "旅行社套裝票價的件數，官網沒有列出。",
+  "加購座位的現行金額只在運費表中，未逐一查核。英文頁寫 JPY 11,300，可能是舊資料。",
+  "法人票價 IBEX Biz 的額度，官網公開頁沒有列出。"
+ ]
+}

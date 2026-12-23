@@ -1,0 +1,505 @@
+{
+  "iata": "VY",
+  "name": "伏林航空",
+  "nameEn": "Vueling",
+  "country": "ES",
+  "website": "https://www.vueling.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://help.vueling.com/hc/en-gb/articles/19798843450129-Bundle-Comparison",
+    "https://help.vueling.com/hc/en-gb/articles/19798784049041-Checked-Luggage-Allowance",
+    "https://help.vueling.com/hc/en-gb/articles/19798835176081-Hand-Luggage-Allowance-Cabin-bags-allowance",
+    "https://help.vueling.com/hc/en-gb/articles/19798811975569-Special-Luggage",
+    "https://help.vueling.com/hc/en-gb/articles/49897017809425-Portable-batteries-Power-Banks",
+    "https://help.vueling.com/hc/en-gb/articles/19798800323729-Flying-with-babies-7-days-to-2-years-old",
+    "https://help.vueling.com/hc/en-gb/articles/27947464715153-Baby-stroller-or-pushchair-on-the-plane",
+    "https://help.vueling.com/hc/en-gb/articles/19798818168337-Fly-with-my-Pet",
+    "https://help.vueling.com/hc/en-gb/articles/19798834819345-Extra-Seat",
+    "https://help.vueling.com/hc/en-gb/articles/30891224305425-Wheelchair-Check-in",
+    "https://help.vueling.com/hc/en-gb/articles/29186971085073-Carriage-of-battery-powered-wheelchairs",
+    "https://help.vueling.com/hc/en-gb/articles/19798798803985-Vueling-Club-tiers",
+    "https://help.vueling.com/hc/en-gb/articles/19798837313809-Vueling-Bundles-Packs",
+    "https://help.vueling.com/hc/en-gb/articles/19798767245841-Codeshare-Bag-Allowance",
+    "https://help.vueling.com/hc/en-gb/articles/19798807387409-Connecting-Flights",
+    "https://help.vueling.com/hc/en-gb/articles/28341858518673-Flying-with-children-2-to-12-years-old",
+    "https://help.vueling.com/hc/en-gb/articles/19798797204753-Drone",
+    "https://help.vueling.com/hc/en-gb/articles/19798809241745-Seats",
+    "https://help.vueling.com/hc/en-gb/articles/19798820331281-Restricted-Items-for-Hand-Luggage"
+  ],
+  "notes": "西班牙廉價航空，只有經濟艙，官網的票種額度沒有區分國內線與國際線。Fly 票可在購票時選 1 件 10 公斤登機箱或 1 件 25 公斤託運行李，因此同一票種有兩種額度。加購的託運行李分 15、20、25、30 公斤四級。非洲（加那利群島除外）與中東部分航線，每人託運件數可能限 1 或 2 件。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly Light",
+        "Fly（選登機箱）",
+        "Fly（選託運行李）",
+        "Fly Pro",
+        "Fly Pro Flex",
+        "Fly Grande",
+        "Fly Grande Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798843450129-Bundle-Comparison",
+      "quote": "Fly Light: 1 underseat cabin bag (max. 40x30x20 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly Pro",
+        "Fly Pro Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798843450129-Bundle-Comparison",
+      "quote": "Fly Pro: 1 underseat cabin bag; 1 piece of luggage in the overhead locker (max. 10 kg and 55x40x20 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly（選登機箱）"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "rbd": true,
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798843450129-Bundle-Comparison",
+      "quote": "Fly: Choice of luggage (1 piece of luggage in the overhead locker (max. 10 kg and 55x40x20 cm) or 1 checked bag up to 25 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly（選託運行李）"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 25,
+      "maxLinearCm": 158,
+      "rbd": true,
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798843450129-Bundle-Comparison",
+      "quote": "Fly: Choice of luggage (1 piece of luggage in the overhead locker (max. 10 kg and 55x40x20 cm) or 1 checked bag up to 25 kg)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly Grande",
+        "Fly Grande Flex",
+        "Optima"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 25,
+      "maxLinearCm": 158,
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798784049041-Checked-Luggage-Allowance",
+      "quote": "25 kg bag: Included with Fly (if you select this option during the purchase process), Fly Grande, Fly Grande Flex & Optima"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798835176081-Hand-Luggage-Allowance-Cabin-bags-allowance",
+      "quote": "Fly Light bundle: 1 free underseat cabin bag size (max. 40x30x20 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly Pro",
+        "Fly Pro Flex",
+        "Fly Grande",
+        "Fly Grande Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798835176081-Hand-Luggage-Allowance-Cabin-bags-allowance",
+      "quote": "1 free underseat cabin bag size (max. 40x30x20 cm) + 1 piece of luggage in the overhead locker (max. 10 kg and 55x40x20 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly（選登機箱）"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798835176081-Hand-Luggage-Allowance-Cabin-bags-allowance",
+      "quote": "1 free underseat cabin bag size (max. 40x30x20 cm) + 1 piece of luggage in the overhead locker (max. 10 kg and 55x40x20 cm) *If you select this luggage option"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly（選託運行李）"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798843450129-Bundle-Comparison",
+      "quote": "Fly: 1 underseat cabin bag (max. 40x30x20 cm); Choice of luggage (1 piece of luggage in the overhead locker … or 1 checked bag up to 25 kg)"
+    }
+  ],
+  "special": [
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Fly 票行李二選一",
+      "text": "Fly 票除了 1 件座位下小包，購票時還可選 1 件 10 公斤登機箱，或 1 件 25 公斤託運行李，兩者不能同時享有。",
+      "families": [
+        "Fly"
+      ],
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798843450129-Bundle-Comparison",
+      "quote": "Fly: Choice of luggage (1 piece of luggage in the overhead locker (max. 10 kg and 55x40x20 cm) or 1 checked bag up to 25 kg)"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "可加購 15、20、25、30 公斤的託運行李，每人每種重量各限 1 件。機場只賣 25 公斤，線上購買較便宜。非洲（加那利群島除外）與中東部分航線，每人限 1 或 2 件。",
+      "fee": "15 公斤 10–95 歐元；20 公斤 14–96；25 公斤 18–99（機場 50–160）；30 公斤 25–120",
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798784049041-Checked-Luggage-Allowance",
+      "quote": "Allowed weights: 15 kg, 20 kg, 25 kg and 30 kg. You can hire one bag of each type per passenger"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購登機箱",
+      "text": "Fly Light 票只含座位下小包。加購「2 件隨身行李」服務，或選購 Space One、Space Plus、Space 座位，可多帶 1 件 10 公斤、55 × 40 × 20 公分的登機箱。",
+      "families": [
+        "Fly Light"
+      ],
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798835176081-Hand-Luggage-Allowance-Cabin-bags-allowance",
+      "quote": "Option of carrying a piece of luggage in the overhead locker (max. 10 kg and 55x40x20 cm) by adding the 2 pieces on board service or choosing Space One, Space Plus or Space seats."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李超重",
+      "text": "託運行李超過已購重量時，在機場按每公斤收費。單件上限為 32 公斤。",
+      "kg": 32,
+      "fee": "超過 25 公斤的部分，每公斤 12 歐元",
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798784049041-Checked-Luggage-Allowance",
+      "quote": "Excess baggage: from 25 kg will be charged EUR 12 per extra kg, up to a maximum of 32 kg"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸上限",
+      "text": "不論重量，一般託運行李的長寬高合計不得超過 158 公分。放不進行李箱的物品須另外加購特殊行李。",
+      "maxLinearCm": 158,
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798784049041-Checked-Luggage-Allowance",
+      "quote": "Maximum dimension, independent of weight: length + height + width = 158 cm"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "登機門手提超規",
+      "text": "在登機門發現小包超過 40 × 30 × 20 公分，或登機箱超過 55 × 40 × 20 公分，都要付費改為託運。沒有事先購買的登機箱也會收費。",
+      "fee": "每件每航班：小包 60–75 歐元；登機箱 110–140 歐元",
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798835176081-Hand-Luggage-Allowance-Cabin-bags-allowance",
+      "quote": "it will be checked in at a cost of 60 EUR to 75 EUR per item and flight… 110 EUR to 140 EUR per item and flight"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "滑雪板、高爾夫球具、自行車、衝浪板等須加購特殊行李，費用依種類而異。自行車要盡量拆解、輪胎放氣並拆下踏板。部分機場在另一條轉盤領取。",
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798811975569-Special-Luggage",
+      "quote": "bicycle disassembled as much as possible, with the tyres deflated and pedals removed… The price of the service varies depending on the type of special luggage."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器可加購特殊行李託運。超過手提尺寸時，也可加購一個鄰座帶進客艙，須向客服中心預訂。",
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798811975569-Special-Luggage",
+      "quote": "If you are traveling with a musical instrument, you can also book an extra seat to transport it with you on board"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李額度",
+      "text": "不論票種，與未滿 2 歲嬰兒同行者可帶 1 件 10 公斤登機箱，以及 1 件 5 公斤嬰兒用品包。另可免費託運 2 件嬰兒用品，例如嬰兒車、搖籃、嬰兒床或 0+ 級安全座椅。",
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798800323729-Flying-with-babies-7-days-to-2-years-old",
+      "quote": "you can take a 10 kg cabin bag (max. 55x40x20 cm) and a 5 kg bag for baby items… You can also check in up to 2 items of infant luggage free of charge"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車帶進客艙",
+      "text": "嬰兒車可在櫃檯或機門口免費託運。折疊後符合 55 × 40 × 20 公分、10 公斤的輕便嬰兒車可帶進客艙，但原本的登機箱要改為免費託運。",
+      "fee": "免費",
+      "source": "https://help.vueling.com/hc/en-gb/articles/27947464715153-Baby-stroller-or-pushchair-on-the-plane",
+      "quote": "ultralightweight folding pushchair (like a YOYO), that meets the hand luggage size requirements (max.55x40x20 cm and 10 kg)"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童行李",
+      "text": "2 至 12 歲兒童的行李額度與成人相同，嬰兒車可免費攜帶。大童用的汽車安全座椅須付費，以特殊行李託運。",
+      "source": "https://help.vueling.com/hc/en-gb/articles/28341858518673-Flying-with-children-2-to-12-years-old",
+      "quote": "Children can travel with the same luggage allowance as adults… If you need to bring a car seat, you'll need to check it in as special luggage, at an additional cost."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "每人最多帶 2 個行動電源，每個不超過 100 Wh，只能放在客艙並防止短路。須放在看得到的地方，不可放頭頂置物櫃，機上也不能充電或為其他裝置充電。",
+      "pieces": 2,
+      "source": "https://help.vueling.com/hc/en-gb/articles/49897017809425-Portable-batteries-Power-Banks",
+      "quote": "Maximum of 2 devices per passenger; Each battery must have a capacity of 100 Wh or less; They must always travel with you in the cabin and never in checked baggage"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員登機箱權益",
+      "text": "Vueling Club Premium 會員不論票種，都可多帶 1 件 10 公斤登機箱。權益只限會員本人，須在訂位、管理訂位或報到時登入會員。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798835176081-Hand-Luggage-Allowance-Cabin-bags-allowance",
+      "quote": "Premium customers or passengers travelling with infants: 1 free underseat cabin bag + 1 piece of luggage in the overhead locker (max. 10 kg and 55x40x20 cm)"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "每人最多可免費託運 2 件輔具，例如輪椅加助行器，也可用到登機門再交運。電動輪椅須先在機場查驗電池，會漏液的濕式電池不接受。",
+      "pieces": 2,
+      "fee": "免費",
+      "source": "https://help.vueling.com/hc/en-gb/articles/30891224305425-Wheelchair-Check-in",
+      "quote": "you can check in up to two mobility devices free of charge"
+    },
+    {
+      "category": "upcoming",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輪椅電池新規定",
+      "text": "2027 年 1 月 1 日起，不可拆電池的電動輪椅，鋰電池合計不得超過 300 Wh。可拆電池本來就以合計 300 Wh 為限，新規定生效後備用電池只能帶一組，上限也是 300 Wh。",
+      "effectiveFrom": "2027-01-01",
+      "source": "https://help.vueling.com/hc/en-gb/articles/29186971085073-Carriage-of-battery-powered-wheelchairs",
+      "quote": "From 1 January 2027, in accordance with the new dangerous goods regulations, batteries must not exceed a combined capacity of 300 Wh."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物進客艙",
+      "text": "狗、貓、鳥（猛禽除外）與龜可進客艙，每人限 1 個軟式寵物籠，含寵物不超過 10 公斤、45 × 39 × 21 公分，不能託運。須選 Fly Light 票。往返英國與冰島的航班不提供。",
+      "kg": 10,
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798818168337-Fly-with-my-Pet",
+      "quote": "Your pet must travel in an approved, non-rigid carrier (max. 45x39x21 cm and 10 kg with the pet inside)."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "聯名與轉機行李",
+      "text": "聯名航班的手提規定依執飛航空而定，託運額度依所購票價。轉機兩段由不同航空執飛時，兩段都適用較嚴格的行李規定。",
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798767245841-Codeshare-Bag-Allowance",
+      "quote": "the most restrictive policy of the two airlines as regards baggage allowance shall apply to both legs"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動平衡車與無人機",
+      "text": "使用鋰電池的電動平衡車、獨輪車與懸浮滑板，手提或託運都不接受。無人機只能放在手提行李內或取代手提行李，電池不得超過 100 Wh，不能託運。",
+      "source": "https://help.vueling.com/hc/en-gb/articles/19798820331281-Restricted-Items-for-Hand-Luggage",
+      "quote": "The following items cannot be carried as hand luggage or checked in: light duty vehicles powered by lithium batteries … mini-segway, hoverboard, airwheel, solowheel"
+    }
+  ],
+  "gaps": [
+    "Fly 票在購票時選登機箱或託運行李，單看票種名稱無法判斷，因此託運與手提都分列兩種額度。",
+    "託運行李頁仍列出 Optima 票種含 25 公斤，但票種比較頁已沒有這個票種，無法確認是否仍販售，手提額度也不明。",
+    "官網主站的特殊行李頁、收費表與運送條款都拒絕連線，現行的運動器材與樂器重量、尺寸上限及費用查不到。舊版收費表與團體條款有數字，但年份太久，未採用。",
+    "非洲與中東哪些航線限 1 件或 2 件託運，官網沒有列出名單。",
+    "舊資料只列西班牙往返部分歐洲國家，官網的票種規則沒有航線限制，因此改為所有航線並補上 Fly、Fly Pro 與 Fly Pro Flex。"
+  ]
+}

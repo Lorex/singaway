@@ -29,6 +29,7 @@
 | PUT | `/flights/star` | 設定或取消目前瀏覽器的星號航班 |
 | POST | `/flights/operations` | 按班號、機場和日期查航班。可傳當地出發時間 `departureTime` 與銷售班號 `marketedAs` 反查，回傳 `codeshares`。詳見 [AviationStack 串接](aviationstack.md) |
 | POST | `/flights/terminals` | 查清單上各班次的航廈。傳入 `flights`（1 至 300 筆的 `origin`、`destination`、`date`、`flightNumber`）與 `refresh`，依序回傳 `terminals`。詳見[航廈查詢](aviationstack.md#航廈查詢) |
+| GET | `/baggage/special?carrier=CI&origin=TPE&destination=SGN&cabin=economy` | 取得航空公司在該航線與艙等的特殊行李規則。未收錄時回傳 404 |
 | POST | `/flights/booking-options` | 使用訂票權杖或指定班次查詢平台、方案、票規與訂票連結 |
 
 前端在載入或開啟搜尋設定時檢查 `/providers/status`。連線失敗時自動重試兩次，仍無法連線時提供手動重試。設定狀態只表示後端是否有金鑰，未驗證供應商額度。
@@ -163,14 +164,37 @@
 - 航班列表、詳情和旅程時間線共用 `resolveTerminal`。依序採用同日同班的航班動態、資料庫中同日同班的航廈、其他日期的同班航廈、同航司同航線一致的航廈，最後才是[機場與航司的常用航廈](aviationstack.md#資料可信度)。空白和 `N/A` 等占位文字會略過。清單上的班次透過 `/flights/terminals` 按航線批次查詢，收合時也會顯示航廈。登機門與動態仍在選擇或展開後才查。
 - 艙等由 `cabinSummary` 依各班次 `flights[].travel_class` 產生。航班詳情在每段各自標示。行李提示與直飛的機上服務提示顯示整段摘要，同艙合併，不同艙或部分缺漏時按班號列出。缺值顯示 N/A，不以搜尋條件補值。訂位代碼與票價基礎碼的限制詳見[艙等與票規](fare-rules.md)。
 - 航班詳情只取同幣別且有報價的最低價方案，同價時取第一筆。先依整組票價選擇方案，再依方向讀取分開開票的 `departing` 或 `returning`。行李列只顯示隨身和託運條件，含行李加購費。票價與方案名稱保留在比價區。
-- 各平台讀取自己的 `baggage_prices` 和 `extensions`。分開開票時各自讀取去回票，額度不同或有一程缺資料時分列。手提和託運分別比較，僅同類單位可直接比較的數值差異標為橘色，未知與「至少」不視為確定差異。沒有可用報價時，詳情才依序讀取方向、全程共用規定和班次資訊。收合的航班卡片不顯示行李。旅程時間線只讀已取得的報價，滑過班次時不另發查詢。
+- 各平台讀取自己的 `baggage_prices` 和 `extensions`。分開開票時各自讀取去回票，額度不同或有一程缺資料時分列。手提和託運分別比較，僅同類單位可直接比較的數值差異標為橘色，未知與票種間的範圍不視為確定差異。沒有可用報價時，詳情才依序讀取方向、全程共用規定和班次資訊。收合的航班卡片不顯示行李。旅程時間線只讀已取得的報價，滑過班次時不另發查詢。
 
 ### 行李對照表
 
-- [初始化腳本](../backend/scripts/seed-baggage.mjs)由後端 `postinstall`、`predev`、`prestart` 呼叫。可用 `npm --prefix backend run seed:baggage` 手動執行。資料以版控內的 JSON 為準。檢查欄位、機場國別與規則後，依 `baggage_seed` 的版本雜湊判斷是否需要交易式更新。行李表與星號共用 SQLite 檔案，匯入只改寫行李表。
-- `baggage_airlines` 保存航司、查核日與來源。`baggage_rules` 按航司、艙等、起訖國家或地區、票種展開。預設雙向，`oneWay` 限單向。`pieces` 為件數，`kgEach` 為每件限重，`totalKg` 為合計限重。`baggage_cabins` 另存手提、個人物品、託運限制與航線例外。`baggage_reference` 分開保存兩組比較網站數據。`baggage_airports` 依 [OurAirports](https://ourairports.com/data/) 整理機場代碼及國別，排除停用、缺值或國別有歧義的機場。
-- [後端查表](../backend/src/baggagePolicy.ts)在回傳 SerpApi 搜尋結果時依航班號前綴、機場與實際艙等附上選填的 `baggageGuide`。艙等欄位缺漏時，限查表參考可使用該段搜尋艙等。多航段逐段查表。轉機時需航段相連且所有班次查表結果一致。模擬、搜尋結果明示由其他航司執飛或共掛、查表失敗時不附上規則。沒有額外對外查詢。
-- [前端比對](../frontend/src/utils/baggageGuide.ts)優先保留報價中的重量、付費或排除條款。缺少額度時，比對 `optionTitle` 與完整票種別名，可去除英文艙等前綴。`*` 只用於該航線和艙等不分票種的規則。部分規則限航空公司直售。有銷售班號時依各段完整班號核對。若僅訂票方案的 `marketedAs` 與所選班次不同，保留搜尋航班的艙等限制與已驗證的票種下限，提示核對票面。這時不套用平台票種名稱、不用其他航司的單件限重補全已列出的託運條款，直售限定規則也不適用。已確認免費件數時可用一致的單件限重補公斤數。華航與長榮經濟艙另用 `verifiedFamilies` 核對完整票種集合。只有該航線查齊所有列明票種，且都含免費託運並有一致的每件限重時，才可顯示最低件數與「至少」。不能把單件規格當成免費件數，也不能把總重當成每件重量。票種不明，但該航線與艙等已收錄不含託運的票種時，顯示「無」並標示參考，明細以 `faresWithBags` 列出含託運的票種。沒有任何票種資料才顯示 N/A。詳見[收錄清單](baggage-catalog.md)與[票規來源](fare-rules.md)。
+| 檔案 | 內容 |
+| --- | --- |
+| [data/airlines](../backend/data/airlines) | 每個航空公司代碼一個 JSON，含託運 `checked`、手提 `carry`、特殊規則 `special`、來源、原文短句和未確認事項 `gaps`。見[收錄清單](baggage-catalog.md) |
+| [regions.json](../backend/data/regions.json) | 規則可用的區域，例如 `@EUROPE`、`@SOUTHEAST_ASIA` |
+| [baggage-schema.mjs](../backend/scripts/baggage-schema.mjs) | 欄位格式與規則比對，由匯入與檢查程式共用 |
+| [check-baggage.mjs](../backend/scripts/check-baggage.mjs) | 檢查格式，以及同一航線、艙等與票種是否出現兩種額度 |
+| [seed-baggage.mjs](../backend/scripts/seed-baggage.mjs) | 匯入 SQLite |
+| [build-baggage-catalog.mjs](../backend/scripts/build-baggage-catalog.mjs) | 產生收錄清單 |
+
+- 修改航空公司資料後，在 `backend/` 依序執行 `node scripts/check-baggage.mjs data/airlines/CI.json`、`npm run seed:baggage` 和 `node scripts/build-baggage-catalog.mjs`。檢查會比對所有國家組合，只需傳入改過的檔案。
+- 匯入由 `postinstall`、`predev`、`prestart` 自動執行，依 `baggage_seed` 的版本雜湊判斷是否需要更新。全部在一個交易內完成，只改寫行李表，不影響同一檔案內的星號與快取。
+- 航線範圍以 `from`、`to` 表示，可用機場、國家、區域或 `*`。預設雙向，`oneWay` 限單向，`except` 排除例外地點，`scope` 區分國際線與國內線。愈具體的規則會取代較籠統的，優先順序為機場、國家、區域、`*`，以兩端合計。
+- `pieces` 為件數，`kgEach` 為每件限重，`totalKg` 為合計限重。`familySets` 表示該艙等公開販售的票種已經列全。官網以訂位代碼區分額度時標記 `rbd`，不與平台的票種名稱比對。`follows` 表示沿用另一個代碼的規則，例如威茲航空英國 W9 沿用 W6。
+- 資料表有 `baggage_airlines`、`baggage_rules`、`baggage_carry`、`baggage_special`，以及保存航線範圍的 `baggage_scopes` 和 `baggage_places`。`baggage_reference` 分開保存兩組比較網站數據。`baggage_airports` 依 [OurAirports](https://ourairports.com/data/) 整理機場代碼及國別，排除停用、缺值或國別有歧義的機場。
+- [後端查表](../backend/src/baggagePolicy.ts)在回傳 SerpApi 搜尋結果時，依航班號前綴、機場與實際艙等附上選填的 `baggageGuide`。艙等欄位缺漏時使用該段的搜尋艙等。各票種的手提規則不同時，只列出共同限制，完整內容放在 `carryRules`。轉機時需航段相連且所有班次查表結果一致。模擬、由其他航司執飛或共掛、查表失敗時不附上規則。沒有額外對外查詢。
+- [前端比對](../frontend/src/utils/baggageGuide.ts)優先保留報價中的重量、付費或排除條款。缺少額度時，比對 `optionTitle` 與票種名稱，可去除英文艙等前綴。`*` 用於該航線和艙等不分票種的規則。部分規則限航空公司直售。
+- SerpApi 不提供 RBD，票種也常缺漏，因此票種不明時以艙等判斷：
+
+| 該航線與艙等的票種 | 顯示 |
+| --- | --- |
+| 有票種不含託運 | 「無」，並以 `faresWithBags` 列出含託運的票種 |
+| 各票種額度相同 | 該額度，例如 `2 × 23 kg` |
+| 額度不同，票種已列全 | 範圍，例如 `1–2 × 23 kg` 或 `20–30 kg` |
+| 額度不同，票種未列全 | N/A |
+
+- 查表結果一律標示「參考」。有銷售班號時依各段完整班號核對。訂票方案的 `marketedAs` 與所選班次不同時，保留搜尋航班的艙等限制，不套用平台票種名稱，也不補全已列出的託運條款。已確認免費件數時，可用一致的單件限重補公斤數。不把單件規格當成免費件數，也不把總重當成每件重量。
+- [特殊行李規定](../frontend/src/components/SpecialBaggage.tsx)在航班詳情內逐段列出，展開時才呼叫 `/baggage/special`。
 
 ### 旅程總覽與本機資料
 
@@ -266,7 +290,7 @@ npm run test:frontend
 | [airports.test.ts](../backend/src/data/airports.test.ts) | 中英文、IATA 與 ICAO 搜尋、排序、同城市分組及資料一致性 |
 | [airports.test.ts](../frontend/src/utils/airports.test.ts) | 機場短名、城市分組、文字標示、地區清單與航線路徑 |
 | [routeDraft.test.ts](../frontend/src/utils/routeDraft.test.ts) | 地圖點選規則、單段修改與票種判斷 |
-| [baggagePolicy.test.ts](../backend/src/baggagePolicy.test.ts) | 行李資料匯入與航線比對 |
+| [baggagePolicy.test.ts](../backend/src/baggagePolicy.test.ts) | 行李資料匯入、航線比對與特殊規則 |
 | [flightStars.test.ts](../backend/src/flightStars.test.ts) | 星號儲存與排序 |
 | [前端測試](../frontend/src/utils) | 行李判讀、票規、機上服務、航廈順序、日曆區間、時間檢查與查詢規劃 |
 

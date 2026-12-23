@@ -1,0 +1,582 @@
+{
+ "iata": "MY",
+ "name": "AirBorneo",
+ "nameEn": "AirBorneo",
+ "country": "MY",
+ "website": "https://airborneo.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://airborneo.com/en/reservation-and-ticketing",
+  "https://airborneo.com/en/condition-of-carriage",
+  "https://airborneo.com/en/our-fleets",
+  "https://airborneo.com/en/flights-to-long-akah/airfares-to-lkh",
+  "https://airborneo.com/en/news/airborneo-opens-sales-for-new-direct-kuching-jakarta-route-adjusts-regional-flight-frequencies",
+  "https://airborneo.com/en/news/air-borneo-opens-ticket-sales-for-kuala-lumpur-route-with-rm-375-all-in-sarawakku-sayang-fare",
+  "https://airborneo.com/en/travel-alerts/important-information-for-travelers-effective-10-december-2025"
+ ],
+ "notes": "AirBorneo 於 2026 年 1 月 1 日接手 MASwings 的航班，運送條款載明承運人代碼為 MY，新聞稿的航班編號也是 MY。額度依機型而定：國際線與吉隆坡－古晉由波音 737 執飛，設商務艙與經濟艙；砂拉越、沙巴境內為 ATR 72-500 或雙水獺小型機，只有單一艙等，以經濟艙收錄。737 的額度隨票價不同，官網只公布上下限，經濟艙先以 15 公斤估算較保險。境內航線無法從官網確認每條航線的機型，因此列 10 至 20 公斤；官網寫明只有雙水獺能到的 Long Akah（LKH）、Long Seridan（ODN）、Long Lellang（LGL），以及介紹文相同的 Long Banga（LBP）則為 10 公斤。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy lowest fare",
+    "Economy highest fare"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ATR 72-500",
+    "DHC-6 Twin Otter"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business lowest fare",
+    "Business highest fare"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy lowest fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 15,
+   "rbd": true,
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "JET Services – Economy class – 15 to 33 kg depending on fare selected"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy highest fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 33,
+   "rbd": true,
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "JET Services – Economy class – 15 to 33 kg depending on fare selected"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business lowest fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "rbd": true,
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "JET Services – Business Class – 30 to 43 kg, depending on fare selected"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business highest fare"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 43,
+   "rbd": true,
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "JET Services – Business Class – 30 to 43 kg, depending on fare selected"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy lowest fare"
+   ],
+   "from": [
+    "KUL"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "except": [
+    "ODN",
+    "LKH",
+    "LBP",
+    "LGL"
+   ],
+   "totalKg": 15,
+   "rbd": true,
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "JET Services – Economy class – 15 to 33 kg depending on fare selected"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy highest fare"
+   ],
+   "from": [
+    "KUL"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "except": [
+    "ODN",
+    "LKH",
+    "LBP",
+    "LGL"
+   ],
+   "totalKg": 33,
+   "rbd": true,
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "JET Services – Economy class – 15 to 33 kg depending on fare selected"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business lowest fare"
+   ],
+   "from": [
+    "KUL"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "except": [
+    "ODN",
+    "LKH",
+    "LBP",
+    "LGL"
+   ],
+   "totalKg": 30,
+   "rbd": true,
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "JET Services – Business Class – 30 to 43 kg, depending on fare selected"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business highest fare"
+   ],
+   "from": [
+    "KUL"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "except": [
+    "ODN",
+    "LKH",
+    "LBP",
+    "LGL"
+   ],
+   "totalKg": 43,
+   "rbd": true,
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "JET Services – Business Class – 30 to 43 kg, depending on fare selected"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "ATR 72-500"
+   ],
+   "from": [
+    "MY"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "rbd": true,
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "ATR72-500 Services - 20 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "DHC-6 Twin Otter"
+   ],
+   "from": [
+    "MY"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "rbd": true,
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "DHC-6 Twin Otter Services - 10 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ODN",
+    "LKH",
+    "LBP",
+    "LGL"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "Flight DHC-6 Twin Otter | - | Adult / Child / Infant | 10 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "Flight B737-800NG | Economy | 1 piece / Adult | 10kg | 56cm x 36cm x 23cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 15,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "Flight B737-800NG | Business | 2 pieces / Adult | 15kg | 56cm x 36cm x 23cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KUL"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "except": [
+    "ODN",
+    "LKH",
+    "LBP",
+    "LGL"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "Flight B737-800NG | Economy | 1 piece / Adult | 10kg | 56cm x 36cm x 23cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KUL"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "except": [
+    "ODN",
+    "LKH",
+    "LBP",
+    "LGL"
+   ],
+   "pieces": 2,
+   "totalKg": 15,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "Flight B737-800NG | Business | 2 pieces / Adult | 15kg | 56cm x 36cm x 23cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MY"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    30,
+    18
+   ],
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "Flight ATR 72-500 | - | 1 piece / Adult | 7kg | 56cm x 30cm x 18cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ODN",
+    "LKH",
+    "LBP",
+    "LGL"
+   ],
+   "to": [
+    "MY"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    29,
+    33,
+    36
+   ],
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "Flight DHC-6 Twin Otter | - | 1 piece / Adult | 7kg | 29cm x 33cm x 36cm"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "持嬰兒票的嬰兒可託運 1 件可完全收合的嬰兒推車或提籃，合計不超過 10 公斤，各機型相同。",
+   "kg": 10,
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "One fully collapsible baby pushchair or stroller or carrying basket the weight of the allowed items may not exceed 10kg in total",
+   "pieces": 1
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒手提行李",
+   "text": "未滿 24 個月的嬰兒可帶 1 件嬰兒用品上機，上限 6 公斤，尺寸 29×33×36 公分，各機型相同。",
+   "pieces": 1,
+   "kg": 6,
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "1 piece / Infant (below 24 months) | 6kg | 29cm x 33cm x 36cm"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "小型機行李額度較低",
+   "text": "雙水獺（DHC-6 Twin Otter）航班每人只能託運 10 公斤，手提 1 件 7 公斤且須在 29×33×36 公分以內。ATR 72-500 航班可託運 20 公斤。訂位時請確認機型。",
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "Flight ATR 72-500 | - | Adult / Child | 20 kg; Flight DHC-6 Twin Otter | - | Adult / Child / Infant | 10 kg"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "雙水獺航班須臨櫃報到",
+   "text": "雙水獺航班因飛機載重限制，只能在機場櫃檯報到，不能網路報到。",
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "For Twin-Otter flights, check-in is only available via Check in Counter at Airport, due to the aircraft’s weight limitation."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "大件行李視貨艙空間收運",
+   "text": "ATR 與雙水獺的貨艙空間有限，大件託運行李要視當班空間才能收運。",
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "For ATR and Twin otter services - Due to the limited cargo space in the aircraft type, bulky checked-in item is subject to cargo space availability."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李",
+   "text": "託運不限件數，總重在額度內即可。超出額度的行李要另外付費，航空公司可視空間與載重決定是否收運。官網未公布費率。",
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "We reserve the right to refuse to carry Baggage that exceeds the free baggage allowance ... There is a charge for the carriage of Baggage more than the free baggage allowance."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電子菸須隨身攜帶",
+   "text": "含電池的電子菸與電子霧化器只能放在隨身行李，不可託運，機上也不得使用或充電。",
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "E-cigarettes including e-cigars and other personal vaporizers containing batteries ... safely stowed in carry-on or cabin baggage only."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不可放入託運行李的貴重物品",
+   "text": "託運行李不可放易碎或易腐物品、現金、珠寶、相機、電腦與電子設備、處方藥、護照、商務文件及其他貴重物品。",
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "You shall not include in Checked Baggage fragile or perishable items, artwork, cameras, money, jewelry, precious metals, computers, electronic and/or telecommunications equipment"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具免費且不計額度",
+   "text": "輪椅、手杖等輔具免費運送，不計入免費託運額度。攜帶攜帶式氧氣設備須事先聯絡航空公司。",
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "There is no charge for transporting any assistive device, such as a wheelchair or a cane, and such assistive device will not be counted towards your free Baggage allowance."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物運送",
+   "text": "寵物不能進客艙。波音 737 航班完全不收活體動物，只有 ATR 與雙水獺航班可放貨艙運送。須事先核准並備妥籠具與健康證明，連同籠具全部按超額行李收費。",
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "Live Animals (AVI) shall not be accepted for carriage on AirBorneo jet-operated flights ... only accepted for carriage on AirBorneo ATR72 and DHC-6 aircraft operations."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "導盲犬與導聾犬",
+   "text": "陪同視障或聽障旅客的導盲犬、導聾犬，連同籠具與食物免費運送，不計入託運額度。",
+   "source": "https://airborneo.com/en/reservation-and-ticketing",
+   "quote": "guide dogs accompanying sight or hearing impaired Passengers, together with containers and food, will be carried free of charge in addition to the free baggage allowance."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "乾電池與濕電池",
+   "text": "運送條款規定乾電池不可帶進客艙，濕電池屬腐蝕性危險品，不可放入託運行李。條款沒有提到行動電源與鋰電池，攜帶前請先向航空公司確認。",
+   "source": "https://airborneo.com/en/condition-of-carriage",
+   "quote": "Carriage of dry cell batteries, knives, scissors, sharp instruments, tools ... are prohibited in the cabin"
+  }
+ ],
+ "gaps": [
+  "737 額度官方說法不一：運送條款（2026 年 7 月 1 日生效、7 月 15 日版）寫經濟艙 15–33 公斤、商務艙 30–43 公斤；訂位政策頁寫經濟艙 23–33 公斤、商務艙 33–43 公斤，未標日期。採用運送條款，下限也較保守。",
+  "官網未公開 737 各票價方案的名稱與對應公斤數，只收錄上下限，中間級距不明。",
+  "官網目的地頁只點名 Long Seridan、Long Akah、Long Lellang 由雙水獺抵達，Long Banga 頁沿用同一段介紹。Bario、Ba’kelalan、Marudi、Lawas、Tanjung Manis 等小機場的機型沒有官方說明，因此以 10 至 20 公斤範圍呈現。",
+  "商務艙手提寫 2 件、15 公斤，沒說明是合計或每件；運送條款則寫一件 15 公斤。以合計 15 公斤收錄。",
+  "官網沒有公布超額行李費率。MASwings 舊站的每公斤 5 馬幣是接手前的資料，未收錄。",
+  "官網沒有單件重量上限、一般尺寸上限、運動器材、樂器與行動電源規則。"
+ ]
+}

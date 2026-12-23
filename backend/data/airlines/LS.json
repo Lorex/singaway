@@ -1,0 +1,169 @@
+{
+  "iata": "LS",
+  "name": "捷二航空",
+  "nameEn": "Jet2.com",
+  "country": "GB",
+  "website": "https://www.jet2.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://bagfacts.com/airlines/jet2/",
+    "https://bagfacts.com/basic-economy-bag-rules/",
+    "https://bagfacts.com/power-bank-rules-by-airline/",
+    "https://bagfacts.com/pets-in-cabin-by-airline/",
+    "https://travellote.com/baggage/jet2/",
+    "https://www.budgetair.co.uk/airlines/jet2"
+  ],
+  "notes": "官網 www.jet2.com 與 www.jet2holidays.com 連線逾時，未能直接讀取，全部為第三方資料。主要依 BagFacts（2026 年 10 月 30 日依捷二航空行李頁整理），並以 TravelLote、BudgetAir 對照。只有經濟艙，單訂機票的行李內容都相同，託運須加購；Jet2holidays 旅遊套裝另含託運。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "notes": "第三方資料，適用單訂機票",
+      "source": "https://www.budgetair.co.uk/airlines/jet2",
+      "quote": "Checked baggage is charged in addition to the airfare, but each bag can weigh up to 22 kg (48 lb)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        56,
+        45,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "notes": "第三方資料；尺寸含輪子與把手",
+      "source": "https://bagfacts.com/airlines/jet2/",
+      "quote": "Jet2 allows one hand luggage bag up to 56 × 45 × 25 cm (22 × 17.7 × 9.8 in), wheels and handles included, plus a small under-seat bag up to 40 × 30 × 20 cm"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "每人每航班最多可加購 3 件，每件 22 公斤。官網沒有公布固定價格，訂票加購時才顯示。（第三方資料）",
+      "pieces": 3,
+      "kg": 22,
+      "source": "https://bagfacts.com/airlines/jet2/",
+      "quote": "Up to three 22 kg bags per person per flight."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Jet2holidays 套裝含託運",
+      "text": "透過 Jet2holidays 購買旅遊套裝，已含 1 件 22 公斤託運行李；單訂機票則不含。（第三方資料）",
+      "pieces": 1,
+      "kg": 22,
+      "source": "https://travellote.com/baggage/jet2/",
+      "quote": "Jet2holidays package fares include a free 22 kg hold bag; flight-only fares pay extra."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運超重費",
+      "text": "託運行李超過購買的重量，每公斤加收 12 英鎊。（第三方資料）",
+      "fee": "每公斤 GBP 12",
+      "source": "https://travellote.com/baggage/jet2/",
+      "quote": "Overweight is £12/kg."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李",
+      "text": "嬰兒沒有自己的手提或託運額度，但可把最多 10 公斤的嬰兒用品免費放進成人加購的 22 公斤託運行李。（第三方資料）",
+      "kg": 10,
+      "source": "https://bagfacts.com/airlines/jet2/",
+      "quote": "Infants have no bag of their own, but 10 kg of their things can go free in an adult’s 22 kg bag."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源規定",
+      "text": "行動電源只能手提，每人最多 2 個，上限 160Wh，須防短路，容量標示不清者禁止攜帶。機上不得使用或充電，裝有行動電源的包包要放在前方座位下，不得放頭頂置物櫃。（第三方資料）",
+      "source": "https://bagfacts.com/power-bank-rules-by-airline/",
+      "quote": "Hand luggage only, never the hold … A power bank that doesn’t clearly show its Wh rating is banned."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不載運寵物",
+      "text": "不載運任何動物，只有登記過的輔助犬可在允許的航線同行，須事先在訂票、管理訂位或透過協助服務團隊告知。（第三方資料）",
+      "source": "https://bagfacts.com/pets-in-cabin-by-airline/",
+      "quote": "Jet2 carries no animals except registered assistance dogs, where allowed."
+    }
+  ],
+  "gaps": [
+    "官網連線逾時，網頁搜尋額度也已用完，所有數字需日後對照官網複核。",
+    "運動器材、樂器、嬰兒車、輪椅與輔具的規則和費用查不到。",
+    "託運行李尺寸上限來源不一：TravelLote 寫三邊合計 158 公分，BagFacts 標示未說明，因此未列。單件重量上限也查不到。",
+    "100 至 160Wh 行動電源來源不一：TravelLote 寫須經核准，BagFacts 寫自動核准。",
+    "超重費每公斤 12 英鎊與套裝含託運只有 TravelLote（2026 年 6 月）一個來源。"
+  ]
+}

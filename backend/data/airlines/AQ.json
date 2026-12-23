@@ -1,0 +1,496 @@
+{
+ "iata": "AQ",
+ "name": "九元航空",
+ "nameEn": "9 Air",
+ "country": "CN",
+ "website": "https://www.9air.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+  "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+  "https://www.9air.com/cmsProvider/dblm/cxzb/xlxz.htm",
+  "https://www.9air.com/cmsProvider/dblm/cxzb/yzxlsfbz.htm",
+  "https://www.9air.com/cmsProvider/dblm/khfw/cyhsfxm.htm",
+  "https://www.9air.com/cmsProvider/dblm/ysgd/cwysgd/kccwysgd.htm",
+  "https://www.9air.com/cmsProvider/dblm/cxzb/tslkyssm.htm",
+  "https://www.9air.com/cmsProvider/dblm/ysgd/ddjcwglgd.htm",
+  "https://www.9air.com/cmsProvider/dblm/ysgd/lkxz_gj_.htm"
+ ],
+ "notes": "低成本航空，額度依產品而定：無行李特惠 0、標準經濟艙 10、悅享經濟艙 20、高端經濟艙 40 公斤，國內與國際線相同。依據為國內運輸總條件（2026 年 12 月 8 日生效）與國際運輸總條件（2026 年 9 月 24 日生效）的附件一。官網註明實際額度以購票頁面顯示為準，沒有明示含託運額度的票視為不含。高端經濟艙在第 1、2 排，歸入豪華經濟艙。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "无行李特惠",
+    "标准经济舱",
+    "悦享经济舱"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "无行李特惠",
+    "無行李特惠"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+   "quote": "无行李特惠 不可免费托运"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+   "quote": "标准经济舱 10KG 40×60×100cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "悅享經濟艙"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+   "quote": "悦享经济舱 20KG 40×60×100cm"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 40,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+   "quote": "高端经济舱 40KG 40×60×100cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "无行李特惠",
+    "無行李特惠"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+   "quote": "无行李特惠 不可免费托运"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "标准经济舱",
+    "標準經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+   "quote": "标准经济舱 10KG 40×60×100cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济舱",
+    "悅享經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+   "quote": "悦享经济舱 20KG 40×60×100cm"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+   "quote": "高端经济舱 40KG 40×60×100cm"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+   "quote": "无行李特惠、标准经济舱、悦享经济舱 1件 7公斤 20×30×40厘米（不含轮）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+   "quote": "高端经济舱 1件 7公斤 20×40×55厘米（不含轮）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+   "quote": "无行李特惠、标准经济舱、悦享经济舱 1件 7公斤 20×30×40厘米（不含轮）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+   "quote": "高端经济舱 1件 7公斤 20×40×55厘米（不含轮）"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線機場逾重費",
+   "text": "機場櫃檯每公斤 12 元（未滿 800 公里）、15 元（800–1,999 公里）、18 元（2,000 公里以上）。線上以 5 公斤為單位預購較便宜，須在截止報到前 2 小時完成。",
+   "scope": "domestic",
+   "fee": "CNY 12–18／公斤",
+   "source": "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+   "quote": "0—799公里 12元/公斤；800—1999公里 15元/公斤；2000公里及以上 18元/公斤"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線機場逾重費",
+   "text": "機場櫃檯依距離每公斤 24、27、30 或 33 人民幣，廣州往返曼谷為 35 人民幣。線上以 5 公斤為單位預購，每 5 公斤 96 至 140 人民幣。",
+   "scope": "international",
+   "fee": "CNY 24–35／公斤",
+   "source": "https://www.9air.com/cmsProvider/dblm/cxzb/yzxlsfbz.htm",
+   "quote": "0-999公里 24元/KG；1000-1999公里 27元/KG；广州-曼谷 35元/KG"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運件數與總重上限",
+   "text": "每人累計最多託運 4 件，廣州往返曼谷最多 3 件，含票價內與加購額度。線上加購後總額最多 60 公斤，國內線機場櫃檯加購後最多 64 公斤，廣州往返曼谷線上最多購 30 公斤。",
+   "source": "https://www.9air.com/cmsProvider/dblm/cxzb/yzxlsfbz.htm",
+   "quote": "每位乘机人可累计托运4件（广州－曼谷限3件）及以下行李（包含机票免费托运行李额、线上购买行李额、线下购买行李额）"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "國內線單件不得超過 50 公斤，國際線單件不得超過 32 公斤。超過須事先取得九元航空同意。",
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+   "quote": "国际航班单件托运行李重量不得超过32公斤，外部尺寸不得超过40×60×100厘米。超过上述标准的，应当事先征得九元航空同意"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "託運行李每件不得超過 100 × 60 × 40 公分（不含輪），超過須事先取得同意，航空公司可因安全或裝載條件拒絕運送。",
+   "source": "https://www.9air.com/cmsProvider/dblm/cxzb/yzxlsfbz.htm",
+   "quote": "单件行李最大重量不得超过32KG、体积不得超过40*60*100厘米（不含轮）"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與嬰兒行李額",
+   "text": "不占位嬰兒可免費託運一輛折疊式嬰兒車。國際線的嬰兒沒有其他免費行李額，兒童的行李額與成人相同。",
+   "scope": "all",
+   "source": "https://www.9air.com/cmsProvider/dblm/cxzb/tslkyssm.htm",
+   "quote": "购买不占座婴儿客票的婴儿，可免费托运一辆折叠式婴儿车。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線高爾夫球具與滑雪用具",
+   "text": "超過免費額度時，每人一套高爾夫球具按逾重費的 50% 收費，滑雪用具每人一套適用特別費率。超過一套按一般逾重行李收費。",
+   "scope": "international",
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+   "quote": "如果超过普通免费行李额，高尔夫球用具应按逾重的50%收费。每个旅客只限一个这样的高尔夫球袋按此标准收费"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線占位行李",
+   "text": "易碎或大件行李需要占用客艙座位時，每個座位收該艙等單程成人全票價的 75%，每座不得超過 75 公斤，且不扣抵免費行李額。",
+   "scope": "international",
+   "fee": "單程成人全票價的 75%",
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+   "quote": "这种行李的收费应为行李运输地点之间、旅客乘坐座位等级的单程成人全票价的75%"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "只能隨身攜帶，不得託運，每人最多 2 個行動電源，且不得放在頭頂行李架，機上禁止使用。超過 100 至 160 Wh 須經批准，超過 160 Wh 禁止攜帶。",
+   "source": "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+   "quote": "每名旅客不应携带超过两个充电宝。包括充电宝在内的备用电池禁止放置在头顶行李架中。"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "精密儀器與電器",
+   "text": "精密儀器與電器原則上應以貨運寄送。堅持託運時須妥善包裝，重量不計入免費行李額，按逾重行李收費。",
+   "source": "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+   "quote": "此类物品的重量不得计算在免费行李额内，按逾重行李费收取运费"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "身心障礙旅客必須攜帶的輔具，例如折疊輪椅、手杖與義肢，可免費託運。",
+   "source": "https://www.9air.com/cmsProvider/info/1011/3352.htm",
+   "quote": "残疾人必须携带的辅助器具（折叠轮椅、手杖、假肢等），给予免费托运。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "寵物",
+   "text": "犬貓可在廣州往返西安、鄭州、三亞、青島等指定國內線帶進客艙，每隻每航段 999 人民幣，占位另加票價。託運寵物限國內線，國際線不承運。須在起飛前 24 小時以電話申請。",
+   "scope": "domestic",
+   "fee": "客艙 CNY 999／隻／航段",
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/cwysgd/kccwysgd.htm",
+   "quote": "999元人民币/航段/每只宠物"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "櫃檯升級高端經濟艙",
+   "text": "在機場櫃檯付費升級高端經濟艙，可選擇 25 公斤託運額度，或把手提行李尺寸放寬到 55 × 40 × 20 公分。國內線 150 至 260 人民幣，國際線 350 至 550 人民幣。",
+   "fee": "CNY 150–550",
+   "source": "https://www.9air.com/cmsProvider/dblm/khfw/cyhsfxm.htm",
+   "quote": "享受25公斤免费托运行李额度或升级手提行李尺寸至20x40x55厘米（参考 20 寸行李箱大小）"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際聯程的國內段",
+   "text": "組成國際運輸的中國大陸國內航段，免費行李額按相應國際航段的規定辦理。",
+   "source": "https://www.9air.com/cmsProvider/dblm/ysgd/ysztj_gj_.htm",
+   "quote": "组成国际运输的国内航段，旅客适用的免费行李额，应当按相应国际航段的规定办理。"
+  }
+ ],
+ "gaps": [
+  "官網沒有公布經濟艙三種產品的英文名稱，票種只列中文，以英文票種名稱比對時可能對不上。",
+  "高端經濟艙在運輸總條件附件為 40 公斤，差異化收費項目頁的櫃檯升級產品則為 25 公斤。前者收為票價額度，後者寫在特殊規則。",
+  "國內線逾重費率有兩個版本：逾重行李收費標準頁分 0–999／1,000–1,999／2,000–2,999／3,000 公里以上四級，總條件附件分三級。採用較新的總條件附件。",
+  "行李須知頁寫單件上限 32 公斤，國內運輸總條件寫 50 公斤，採用後者。國際旅客須知頁寫 50 公斤，國際運輸總條件寫 32 公斤，採用後者。",
+  "官網手提規定只寫一件非託運行李，沒有另列個人物品額度。國內線樂器、高爾夫球具與滑雪用具的計費規則未查到，未收錄。",
+  "總條件寫非託運行李與託運行李合併計重後判定逾重，附件又寫符合限制的手提行李免費，兩處未完全一致，此處依附件分開列出。"
+ ]
+}

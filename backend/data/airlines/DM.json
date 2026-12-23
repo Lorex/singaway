@@ -1,0 +1,202 @@
+{
+  "iata": "DM",
+  "name": "Arajet",
+  "nameEn": "Arajet",
+  "country": "DO",
+  "website": "https://www.arajet.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+    "https://www.aviacionnews.com/2025/10/arajet-lanza-nuevo-esquema-de-paquetes-y-simplifica-sus-politicas-de-equipaje/",
+    "https://www.arecoa.com/aerolineas/2026/11/24/arajet-activa-ofertas-de-black-friday-para-viajar-hasta-mayo-de-2027/",
+    "https://en.wikipedia.org/wiki/Arajet"
+  ],
+  "notes": "第三方資料：官網與客服中心都有存取封鎖，未能開啟。票種與額度依 2025 年 10 月兩家航空媒體對 Arajet 公告的報導整理；2026 年 11 月的報導確認四種套裝仍在販售，但沒有重列額度。Arajet 為低成本航空，只有經濟艙。出發前請以官網為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Classic",
+        "Comfort",
+        "Extra"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "source": "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+      "quote": "el Basic que es la tarifa más baja y ofrece la posibilidad de viajar con un artículo personal de hasta 6 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "source": "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+      "quote": "El nuevo paquete Classic… incluye un artículo personal y un equipaje de mano de hasta 12 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+      "quote": "paquete Comfort… se incluye un artículo personal de hasta 6 kg y el equipaje de bodega que antes era de 20 kg ahora será de hasta 23 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Extra"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "notes": "報導未寫明 Extra 託運行李的重量上限。",
+      "source": "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+      "quote": "En paquete Extra… se incluye un artículo personal, un equipaje de mano y un equipaje de bodega"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 6,
+      "source": "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+      "quote": "el Basic que es la tarifa más baja y ofrece la posibilidad de viajar con un artículo personal de hasta 6 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 12,
+      "personalPieces": 1,
+      "source": "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+      "quote": "El nuevo paquete Classic… incluye un artículo personal y un equipaje de mano de hasta 12 kg",
+      "notes": "報導未寫明 Classic 個人物品的重量上限。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 6,
+      "source": "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+      "quote": "paquete Comfort… se incluye un artículo personal de hasta 6 kg y el equipaje de bodega que antes era de 20 kg ahora será de hasta 23 kg",
+      "notes": "報導只列個人物品與託運行李，沒有提到手提行李，因此視為不含。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Extra"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "personalPieces": 1,
+      "notes": "報導未寫明 Extra 手提行李的重量上限。",
+      "source": "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+      "quote": "En paquete Extra… se incluye un artículo personal, un equipaje de mano y un equipaje de bodega"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購與額外行李改為固定費用",
+      "text": "Arajet 於 2025 年 10 月宣布調降加購託運與額外行李的價格，改收固定金額並放寬重量。報導沒有列出金額，請以訂票時顯示的價格為準。",
+      "source": "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+      "quote": "bajó los precios para registro de maletas y equipajes adicionales, además de que dichos montos serán fijos y permitirán más peso"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場櫃檯報到不另收費",
+      "text": "自 2025 年 10 月的新制起，旅客在機場櫃檯辦理報到不再另外收費。",
+      "source": "https://www.arecoa.com/aerolineas/2025/10/16/cambios-en-arajet-reduce-precio-de-maletas-crea-nuevas-categorias-y-no-cobrara-check-in/",
+      "quote": "de ahora en adelante no cobrará check in en mostrador"
+    }
+  ],
+  "gaps": [
+    "官網 arajet.com 回傳封鎖頁（核對時再試仍為 403），support.arajet.com 需要驗證，都沒有讀到內容；目前沒有官方來源可核對。",
+    "Extra 的託運與手提重量上限、Classic 與 Extra 的個人物品重量上限在報導中未寫明，因此留空。",
+    "KAYAK 西文頁寫手提上限 56x46x25 公分，但沒有日期，無法確認是否適用新制，因此未採用。",
+    "查不到嬰兒、超重、超大、超件費金額、運動器材、樂器、行動電源與寵物規定。",
+    "各票種行李的尺寸上限在報導中都沒有提到。"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "iata": "2D",
+  "name": "東方航空（美國）",
+  "nameEn": "Eastern Airlines, LLC",
+  "country": "US",
+  "website": "https://goeasternair.com",
+  "status": "charter",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://goeasternair.com/",
+    "https://goeasternair.com/passenger-2/",
+    "https://goeasternair.com/acmi-charter/",
+    "https://goeasternair.com/contract-of-carriage/",
+    "https://goeasternair.com/flights-terms-and-conditions/",
+    "https://en.wikipedia.org/wiki/Eastern_Airlines,_LLC"
+  ],
+  "notes": "目前以包機、ACMI 濕租與貨運為主。官網首頁仍寫有邁阿密往聖多明哥與哈瓦那的定期客運，但沒有訂位功能與班表；第三方資料（維基百科）指 2023 年 12 月起已無定期航班。官網也沒有免費託運件數與費用表，因此不列託運額度，只收錄運送契約明載的手提限制與特殊規則。包機旅客應以承租方或旅行社的行李規定為準。與中國東方航空（MU）無關。",
+  "checked": [],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "one item of carry-on Baggage … not to exceed 22 pounds / 10 kilograms and not to exceed external dimensions of 9” x 14” x 22” / 23 cm x 36 cm x 56 cm plus one smaller personal-type item"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒車與兒童安全座椅",
+      "text": "每位付費旅客可免費託運 1 台嬰兒車和 1 張兒童安全座椅，不計入免費託運件數；航空公司以附條件方式收運，損壞風險由旅客承擔。",
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "One stroller and one Child Restraint Device (car seat) per fare-paying Passenger will be conditionally accepted … without charge"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件重量上限 45 公斤",
+      "text": "單件託運行李最重 45 公斤（100 磅），超過即不收運；輪椅等輔具不受此限。超重費用官網未公布。",
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "Maximum Weight: 100 pounds / 45 kilograms.",
+      "kg": 45
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件尺寸上限 292 公分",
+      "text": "單件託運行李三邊合計最大 292 公分（115 吋），超過即不收運；輪椅等輔具不受此限。超大費用官網未公布。",
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "Maximum Dimensions: Outside linear measurements … that exceed 115 inches / 292 centimeters.",
+      "maxLinearCm": 292
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "每人最多託運 6 件",
+      "text": "每位旅客最多託運 6 件行李，部分行李需付費；實際費用依購票時的票種、尺寸、重量與件數計算，官網目前沒有費用表。",
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "Eastern will transport a maximum of 6 Checked Bags per Passenger. Some bags may require a fee for transportation.",
+      "pieces": 6
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "運動器材可抵 1 件託運",
+      "text": "高爾夫球具、滑雪、潛水（氣瓶須清空）、釣具、曲棍球、滑板、箭術等器材，可一件抵一件免費託運行李，仍可能依票種與件數收費。腳踏車須拆下踏板與把手並裝箱，三邊合計 62 吋（158 公分）以內且未滿 50 磅（23 公斤）才可抵用。",
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "may be checked in substitution of one piece of the free Checked Baggage allowance for each Passenger at no charge on a one-item-for-one-bag basis"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "大型樂器可加購座位",
+      "text": "小型樂器在機上空間許可時可當個人物品帶上機。無法當一般手提的大型樂器須裝箱，並以不高於最低票價的費用加購座位，固定在隔板後第一排靠窗座位。",
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "A reservation must be made for the instrument or equipment at a charge no greater than the lowest fare for each seat used."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "輔具不占手提額度",
+      "text": "身障旅客的行動輔具可另外帶進客艙，不計入手提行李額度；放不進客艙時改為託運。",
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "Mobility and other assistive devices used by a Qualified Individual with a Disability may be carried in the aircraft cabin in addition to the carry-on Baggage allowance."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "槍械只限美國國內線",
+      "text": "國際航班不收運組裝好的槍械與彈藥。美國國內線可由航空公司決定是否收運，槍械須退彈並放在上鎖硬殼箱內，彈藥連同包裝每人最多 11 磅（約 5 公斤）。",
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "Eastern will not accept assembled firearms and ammunition for transportation on flights other than entirely within the United States."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "美國現役軍人免超件超重費",
+      "text": "持現役任務或調動（PCS）命令的美軍旅客，免收超件、超大與超重費，但每件仍不可超過 45 公斤與三邊合計 292 公分。",
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "Military Passengers traveling on active duty or permanent change of station (PCS) orders will be exempt from the excess, oversize, or overweight Baggage charges"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "客艙寵物",
+      "text": "客艙只收滿 8 週並已接種疫苗的小型犬貓，每位旅客限帶 1 隻，每班最多 6 隻，全程須留在寵物籠內。寵物籠須符合手提行李尺寸，並須電話訂位、另付寵物費；官網未公布金額。",
+      "source": "https://goeasternair.com/contract-of-carriage/",
+      "quote": "Eastern accepts small domestic cats and dogs that have been vaccinated and are at least eight weeks old and contained in a pet carrier."
+    }
+  ],
+  "gaps": [
+    "運送契約稱免費與付費託運額度公布在官網，但現行官網已無該頁，無法確認任何艙等的免費託運件數",
+    "官網首頁稱有邁阿密往聖多明哥、哈瓦那定期客運，第三方資料則稱 2023 年 12 月起無定期航班，兩者矛盾",
+    "超件、超重、超大費用與行動電源規定，官網未公布",
+    "運送契約未標示手提規定的艙等差異，手提規則以經濟艙收錄"
+  ]
+}

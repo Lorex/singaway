@@ -1,0 +1,384 @@
+{
+  "iata": "ZG",
+  "name": "ZIPAIR 東京",
+  "nameEn": "ZIPAIR Tokyo",
+  "country": "JP",
+  "website": "https://www.zipair.net",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.traicy.com/posts/20230714274382/",
+    "https://www.traicy.com/posts/20261121388882/",
+    "https://www.traicy.com/posts/20201008184569/",
+    "https://www.traicy.com/posts/20231026281942/",
+    "https://www.traicy.com/posts/20261201392271/",
+    "https://seatmaps.com/airlines/zg-zipair/",
+    "https://ja.wikipedia.org/wiki/ZIPAIR_Tokyo",
+    "https://www.tour.ne.jp/w_air/airline/ZG/",
+    "https://www.mlit.go.jp/koku/koku_fr2_000007.html",
+    "https://www.mlit.go.jp/common/001469460.pdf"
+  ],
+  "notes": "官網擋下自動存取，沒有繞過，因此行李規則都是第三方資料，來自日本航空新聞、座位圖網站與百科。所有票價都不含託運，購買 Value 或 Premium 服務組合才附 1 件 30 公斤。只有國際線，沒有日本國內線。經濟艙是 Standard，平躺座位 ZIP Full-Flat 歸在商務艙。訂票前請以官網為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "Value",
+        "Premium"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "ZIP Full-Flat"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "U6 Standard"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "notes": "第三方資料。託運須另購。",
+      "source": "https://www.traicy.com/posts/20201008184569/",
+      "quote": "いずれも機内持ち込み手荷物7キロ分が含まれている。受託手荷物料金や座席指定料金は別途必要となる。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Premium"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "notes": "第三方資料。這是加在票價上的服務組合。尺寸上限取自百科與座位圖網站。",
+      "source": "https://www.traicy.com/posts/20230714274382/",
+      "quote": "「Value」は受託手荷物を30キロ、「Premium」は加えて機内持ち込みを8キロ追加する。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "ZIP Full-Flat"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "notes": "第三方資料。平躺座位的票價同樣不含託運，須另購。",
+      "source": "https://www.traicy.com/posts/20201008184569/",
+      "quote": "いずれも機内持ち込み手荷物7キロ分が含まれている。受託手荷物料金や座席指定料金は別途必要となる。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "U6 Standard",
+        "Value"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        25
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "第三方資料。兩件合計 7 公斤。",
+      "source": "https://seatmaps.com/airlines/zg-zipair/",
+      "quote": "first item: 40×25×55 cm, second item: 35×25×45 cm). Baggage with a total weight of 7 kg is carried free of charge."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "totalKg": 15,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        25
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "第三方資料。7 公斤加上組合附的 8 公斤，尺寸取自座位圖網站。",
+      "source": "https://www.traicy.com/posts/20230714274382/",
+      "quote": "「Value」は受託手荷物を30キロ、「Premium」は加えて機内持ち込みを8キロ追加する。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        25
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "第三方資料。兩件合計 7 公斤。",
+      "source": "https://seatmaps.com/airlines/zg-zipair/",
+      "quote": "first item: 40×25×55 cm, second item: 35×25×45 cm). Baggage with a total weight of 7 kg is carried free of charge."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "託運行李從第 1 件起就要付費，按件計價，每件最重 30 公斤，每人最多 5 件。在機場櫃檯購買要另付手續費。價格是 2023 年公布的，現價請看官網。（第三方資料）",
+      "source": "https://www.traicy.com/posts/20230714274382/",
+      "quote": "受託手荷物料金は北米線が7,000円、バンコク線が5,000円",
+      "kg": 30,
+      "fee": "每件：北美線 JPY 7,000、曼谷線 JPY 5,000（2023 年公布）"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Value 與 Premium 服務組合",
+      "text": "Value 含 1 件 30 公斤託運，Premium 再加 8 公斤手提。組合要另外付費，沒買就沒有託運額度。價格是 2023 年公布的，現價請看官網。（第三方資料）",
+      "source": "https://www.traicy.com/posts/20230714274382/",
+      "quote": "「Value」オプションは北米線が11,000円、バンコク線が6,500円、「Premium」オプションは北米線が18,000円、バンコク線が12,000円となる。",
+      "fee": "Value：北美線 JPY 11,000、曼谷線 JPY 6,500；Premium：北美線 JPY 18,000、曼谷線 JPY 12,000（2023 年公布）"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 30 公斤",
+      "text": "託運行李自 2023 年 10 月 29 日起統一為每件最重 30 公斤，不再分成三種重量級距。（第三方資料）",
+      "source": "https://www.traicy.com/posts/20230714274382/",
+      "quote": "受託手荷物の重量制限を、従来の3つから1つに集約し、1個あたり30キロまでとする。",
+      "kg": 30
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "件數與單件尺寸上限",
+      "text": "每人最多託運 5 件，在機場櫃檯購買要另付手續費。每件託運行李的長寬高總和不得超過 203 公分，高爾夫、滑雪用具等可託運的運動器材除外。（第三方資料）",
+      "source": "https://ja.wikipedia.org/wiki/ZIPAIR_Tokyo",
+      "quote": "最大サイズ（3辺の和）は、1個あたり203cm以下と定められている（ゴルフ用品やスキー用品など預かることができるスポーツ用品は除く",
+      "pieces": 5,
+      "maxLinearCm": 203
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "高爾夫用品、滑雪用具等可託運的運動器材，不受長寬高總和 203 公分的限制。可收的種類與費用請向航空公司確認。（第三方資料）",
+      "source": "https://ja.wikipedia.org/wiki/ZIPAIR_Tokyo",
+      "quote": "ゴルフ用品やスキー用品など預かることができるスポーツ用品は除く"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提重量",
+      "text": "可付費增加 8 公斤手提重量，合計最多 15 公斤，須在起飛 24 小時前購買。不足 24 小時就只能改為託運並付費。價格是 2023 年公布的。（第三方資料）",
+      "source": "https://www.traicy.com/posts/20230714274382/",
+      "quote": "8キロまで追加して計15キロまで持ち込みできるようになる。",
+      "kg": 15,
+      "fee": "北美線 JPY 5,000、曼谷線 JPY 3,000（2023 年公布）"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "付費會員託運折扣",
+      "text": "加入年費 5,000 日圓的 ZIPAIR Point Club Plus，託運行李費可打 7 折。（第三方資料）",
+      "source": "https://ja.wikipedia.org/wiki/ZIPAIR_Tokyo",
+      "quote": "受託手荷物料金が30%割引となる",
+      "fee": "年費 JPY 5,000"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童票 U6 Standard",
+      "text": "6 歲以下可買 U6 Standard 兒童票。票價含 7 公斤手提，託運與選位要另外付費。（第三方資料）",
+      "source": "https://www.traicy.com/posts/20201008184569/",
+      "quote": "6歳以下の子供用普通席運賃「U6 Standard」の3種類。いずれも機内持ち込み手荷物7キロ分が含まれている。"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物與輔助犬",
+      "text": "寵物不能託運，也不能帶進客艙。導盲犬、服務犬與聽障輔助犬可免費陪同旅客搭機。（第三方資料）",
+      "source": "https://seatmaps.com/airlines/zg-zipair/",
+      "quote": "Animals are not accepted as checked-in baggage or as an escort on the aircraft."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "依日本國土交通省規定，行動電源每人最多 2 個，每個不超過 160 Wh，只能隨身攜帶，須逐一做好防短路保護。不可放頭頂置物櫃，機上不可充電，也不可用來替其他裝置充電。（日本通用規定）",
+      "source": "https://www.mlit.go.jp/common/001469460.pdf",
+      "quote": "モバイルバッテリーは２個まで！ 機内電源などからモバイルバッテリーへの充電は禁止されています。",
+      "pieces": 2
+    },
+    {
+      "category": "upcoming",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源可能改為 100 Wh 上限",
+      "text": "日本國土交通省公告，2027 年 1 月 1 日起，部分航空公司會把行動電源上限改為 100 Wh。ZIPAIR 是否採用尚未查到，請在出發前向航空公司確認。",
+      "source": "https://www.mlit.go.jp/koku/koku_fr2_000007.html",
+      "quote": "令和９年１月１日以降、モバイルバッテリーの持込みをワット時定格量100Wh以下に制限する航空会社があります。",
+      "effectiveFrom": "2027-01-01"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "優先報到與行李優先領取",
+      "text": "可加購 ZIPAIR Express Service，享優先報到與託運行李優先領取，須在起飛 24 小時前預訂。使用自助託運機的行李不能優先領取。（第三方資料）",
+      "source": "https://www.traicy.com/posts/20231026281942/",
+      "quote": "自動手荷物預け機を利用した場合、優先受託手荷物返却サービスは利用できない。",
+      "fee": "JPY 3,000（2023 年公布）"
+    },
+    {
+      "category": "route",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "US"
+      ],
+      "title": "美國線和牛伴手禮",
+      "text": "成田飛美國的旅客，可在官網預訂神戶牛，出發當天領取後託運，不收託運費。每人最多買 22.6 公斤。（第三方報導）",
+      "source": "https://www.traicy.com/posts/20261201392271/",
+      "quote": "受託手荷物料金はかからない。日米両政府の定めにより、1人あたり最大22.6キログラム（50ポンド）まで購入できる。",
+      "oneWay": true
+    }
+  ],
+  "gaps": [
+    "zipair.net 所有頁面都被擋下，沒有讀到官方原文；整份行李規則都是第三方資料，應以瀏覽器人工核對官網。",
+    "Value 與 Premium 的內容出自 2023 年報導，與舊資料記錄的官網說明一致，但沒有找到 2026 年的新報導。",
+    "平躺座位 ZIP Full-Flat 能不能加買 Value、Premium 組合，內容是否與經濟艙相同，沒有查到。票價本身不含託運。",
+    "加購費用是 2023 年公布的北美線與曼谷線價格，其他航線與現行價格查不到。",
+    "運動器材的種類與費用、樂器、嬰兒車與嬰兒行李的規定，都沒有查到可靠資料。",
+    "座位圖網站仍列 14、23、32 公斤三種託運級距，是 2023 年 10 月以前的舊制，沒有採用。",
+    "舊資料把組合限定在部分國家並包含菲律賓；報導寫的是全線的服務變更，已改為所有國際線。馬尼拉線自 2026 年 3 月 29 日起停飛，吉隆坡線 2026 年 10 月 20 日開航（百科資料）。",
+    "手提 7 公斤與尺寸、託運每件 30 公斤與 203 公分，都和舊資料先前記錄的 zipair.net 說明相符，但這次無法重新開啟官網核對。",
+    "日本國土交通省公告沒有點名哪些航空公司自 2027 年起改為 100 Wh，ZIPAIR 自己的公告讀不到。"
+  ]
+}

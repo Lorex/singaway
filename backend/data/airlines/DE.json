@@ -1,0 +1,1782 @@
+{
+ "iata": "DE",
+ "name": "神鷹航空",
+ "nameEn": "Condor",
+ "country": "DE",
+ "website": "https://www.condor.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+  "https://www.condor.com/us/flight-preparation/baggage-and-animals/free-baggage-allowance.jsp",
+  "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+  "https://www.condor.com/en-us/information-services/baggage/excess-baggage/",
+  "https://www.condor.com/en-us/information-services/baggage/additional-baggage/",
+  "https://www.condor.com/en-us/information-services/baggage/sports-equipment/",
+  "https://www.condor.com/en-us/information-services/baggage/special-baggage/",
+  "https://www.condor.com/en-us/information-services/baggage/baggage-kids-infants/",
+  "https://www.condor.com/en-us/information-services/baggage/dangerous-goods/",
+  "https://www.condor.com/en-us/information-services/travel-information/regulations-feeder-connecting-flights/",
+  "https://www.condor.com/en-us/legal-information/optional-services-fee-summary/",
+  "https://www.condor.com/en-gb/information-services/baggage/carry-on-baggage/"
+ ],
+ "notes": "額度依航線群組與票種而定。歐洲中短程線賣 Zero 或 Light，兩者都不含託運；長程線最低票種為 Zero。除美國與加拿大採計件外，其他航線採總重計算，可分裝多件。合作航空執飛的航段適用該公司規則。2027 年 5 月 1 日起改為全航網統一計件，本檔為現行規則。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Economy Light",
+    "Economy Classic",
+    "Economy Choice",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Economy Classic",
+    "Economy Choice",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero",
+    "Economy Light",
+    "Light"
+   ],
+   "from": [
+    "DE",
+    "EG",
+    "FR",
+    "GR",
+    "IL",
+    "IT",
+    "HR",
+    "MA",
+    "AT",
+    "PT",
+    "CH",
+    "ES",
+    "CZ",
+    "TR",
+    "HU",
+    "GB",
+    "CY"
+   ],
+   "to": [
+    "DE",
+    "EG",
+    "FR",
+    "GR",
+    "IL",
+    "IT",
+    "HR",
+    "MA",
+    "AT",
+    "PT",
+    "CH",
+    "ES",
+    "CZ",
+    "TR",
+    "HU",
+    "GB",
+    "CY"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Light and Economy Zero: not included."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "DE",
+    "EG",
+    "FR",
+    "GR",
+    "IL",
+    "IT",
+    "HR",
+    "MA",
+    "AT",
+    "PT",
+    "CH",
+    "ES",
+    "CZ",
+    "TR",
+    "HU",
+    "GB",
+    "CY"
+   ],
+   "to": [
+    "DE",
+    "EG",
+    "FR",
+    "GR",
+    "IL",
+    "IT",
+    "HR",
+    "MA",
+    "AT",
+    "PT",
+    "CH",
+    "ES",
+    "CZ",
+    "TR",
+    "HU",
+    "GB",
+    "CY"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Classic, Economy Choice and Economy Flex: 20 kg (44.0 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DE",
+    "EG",
+    "FR",
+    "GR",
+    "IL",
+    "IT",
+    "HR",
+    "MA",
+    "AT",
+    "PT",
+    "CH",
+    "ES",
+    "CZ",
+    "TR",
+    "HU",
+    "GB",
+    "CY"
+   ],
+   "to": [
+    "DE",
+    "EG",
+    "FR",
+    "GR",
+    "IL",
+    "IT",
+    "HR",
+    "MA",
+    "AT",
+    "PT",
+    "CH",
+    "ES",
+    "CZ",
+    "TR",
+    "HU",
+    "GB",
+    "CY"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Business Class: 30 kg (66.1 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero",
+    "Economy Light",
+    "Light"
+   ],
+   "from": [
+    "DE"
+   ],
+   "to": [
+    "DE"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Light and Economy Zero: not included."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "DE"
+   ],
+   "to": [
+    "DE"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxLinearCm": 158,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Classic, Economy Choice and Economy Flex: 20 kg (44.0 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DE"
+   ],
+   "to": [
+    "DE"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Business Class: 30 kg (66.1 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Zero: not included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AE"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "totalKg": 20,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Classic, Economy Choice and Economy Flex: 20 kg (44.0 lb)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AE"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "totalKg": 25,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Premium Economy Class: 25 kg (55.1 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "IQ",
+    "LB"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Zero: not included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "IQ",
+    "LB"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "totalKg": 23,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Classic, Economy Choice and Economy Flex: 23 kg (50.7 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "IQ",
+    "LB"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "totalKg": 32,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Business Class: 32 kg (70.5 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AG",
+    "BB",
+    "CN",
+    "DO",
+    "GD",
+    "JM",
+    "KE",
+    "PA",
+    "MV",
+    "MU",
+    "MX",
+    "SC",
+    "ZA",
+    "TZ",
+    "TH",
+    "TT"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Zero: not included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AG",
+    "BB",
+    "CN",
+    "DO",
+    "GD",
+    "JM",
+    "KE",
+    "PA",
+    "MV",
+    "MU",
+    "MX",
+    "SC",
+    "ZA",
+    "TZ",
+    "TH",
+    "TT"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "totalKg": 20,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Classic, Economy Choice and Economy Flex: 20 kg (44.0 lb)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AG",
+    "BB",
+    "CN",
+    "DO",
+    "GD",
+    "JM",
+    "KE",
+    "PA",
+    "MV",
+    "MU",
+    "MX",
+    "SC",
+    "ZA",
+    "TZ",
+    "TH",
+    "TT"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "totalKg": 25,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Premium Class: 25 kg (55.1 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AG",
+    "BB",
+    "CN",
+    "DO",
+    "GD",
+    "JM",
+    "KE",
+    "PA",
+    "MV",
+    "MU",
+    "MX",
+    "SC",
+    "ZA",
+    "TZ",
+    "TH",
+    "TT"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "totalKg": 30,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Business Class: 30 kg (66.1 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero"
+   ],
+   "from": [
+    "@EUROPE",
+    "EG",
+    "MA",
+    "IL",
+    "IQ",
+    "LB",
+    "AM",
+    "GE",
+    "AE"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Zero: not included"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "@EUROPE",
+    "EG",
+    "MA",
+    "IL",
+    "IQ",
+    "LB",
+    "AM",
+    "GE",
+    "AE"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Economy Classic, Economy Choice and Economy Flex: 1 x 23 kg (50.7 lb)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE",
+    "EG",
+    "MA",
+    "IL",
+    "IQ",
+    "LB",
+    "AM",
+    "GE",
+    "AE"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "pieces": 1,
+   "kgEach": 32,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Premium Class: 1 x 32 kg (70.5 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE",
+    "EG",
+    "MA",
+    "IL",
+    "IQ",
+    "LB",
+    "AM",
+    "GE",
+    "AE"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "pieces": 2,
+   "kgEach": 32,
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Business Class: 2 x 32 kg (70.5 lb)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Light",
+    "Light",
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "DE"
+   ],
+   "to": [
+    "DE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 8 kg (17.6 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DE"
+   ],
+   "to": [
+    "DE"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 16,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 16 kg. A single baggage item must not weigh more than 10 kg (22.0 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Light",
+    "Light",
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "DE",
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU"
+   ],
+   "to": [
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 8 kg (17.6 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DE",
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU"
+   ],
+   "to": [
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 16,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 16 kg. A single baggage item must not weigh more than 10 kg (22.0 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Light",
+    "Light",
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "DE",
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU"
+   ],
+   "to": [
+    "FCO",
+    "MXP",
+    "LIN"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 8 kg (17.6 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DE",
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU"
+   ],
+   "to": [
+    "FCO",
+    "MXP",
+    "LIN"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 16,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 16 kg. A single baggage item must not weigh more than 10 kg (22.0 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero"
+   ],
+   "from": [
+    "DE",
+    "GB",
+    "IT",
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU",
+    "EG",
+    "AM",
+    "GE",
+    "GR",
+    "IQ",
+    "HR",
+    "IL",
+    "LB",
+    "MA",
+    "PT",
+    "ES",
+    "TR",
+    "CY"
+   ],
+   "to": [
+    "EG",
+    "AM",
+    "GE",
+    "GR",
+    "IQ",
+    "HR",
+    "IL",
+    "LB",
+    "MA",
+    "PT",
+    "ES",
+    "TR",
+    "CY"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "not included, bookable from USD 13.00 up to 3 hours before departure"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "DE",
+    "GB",
+    "IT",
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU",
+    "EG",
+    "AM",
+    "GE",
+    "GR",
+    "IQ",
+    "HR",
+    "IL",
+    "LB",
+    "MA",
+    "PT",
+    "ES",
+    "TR",
+    "CY"
+   ],
+   "to": [
+    "EG",
+    "AM",
+    "GE",
+    "GR",
+    "IQ",
+    "HR",
+    "IL",
+    "LB",
+    "MA",
+    "PT",
+    "ES",
+    "TR",
+    "CY"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 8 kg (17.6 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DE",
+    "GB",
+    "IT",
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU",
+    "EG",
+    "AM",
+    "GE",
+    "GR",
+    "IQ",
+    "HR",
+    "IL",
+    "LB",
+    "MA",
+    "PT",
+    "ES",
+    "TR",
+    "CY"
+   ],
+   "to": [
+    "EG",
+    "AM",
+    "GE",
+    "GR",
+    "IQ",
+    "HR",
+    "IL",
+    "LB",
+    "MA",
+    "PT",
+    "ES",
+    "TR",
+    "CY"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 16,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 16 kg. A single baggage item must not weigh more than 10 kg (22.0 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero"
+   ],
+   "from": [
+    "DE",
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU"
+   ],
+   "to": [
+    "IT"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "not included, bookable from USD 13.00 up to 3 hours before departure"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "DE",
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU"
+   ],
+   "to": [
+    "IT"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 8 kg (17.6 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DE",
+    "FR",
+    "AT",
+    "CH",
+    "CZ",
+    "HU"
+   ],
+   "to": [
+    "IT"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 16,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 16 kg. A single baggage item must not weigh more than 10 kg (22.0 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AE"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "not included, bookable from USD 25.00"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AE"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 8 kg (17.6 lb)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AE"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 10 kg (22.0 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AG",
+    "BB",
+    "CN",
+    "DO",
+    "GD",
+    "JM",
+    "KE",
+    "PA",
+    "MV",
+    "MU",
+    "MX",
+    "SC",
+    "ZA",
+    "TZ",
+    "TH",
+    "TT"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "not included, bookable from USD 35.00"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Zero",
+    "Zero"
+   ],
+   "from": [
+    "@EUROPE",
+    "EG",
+    "MA",
+    "IL",
+    "IQ",
+    "LB",
+    "AM",
+    "GE",
+    "AE"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "not included, bookable from USD 35.00"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AG",
+    "BB",
+    "CN",
+    "DO",
+    "GD",
+    "JM",
+    "KE",
+    "PA",
+    "MV",
+    "MU",
+    "MX",
+    "SC",
+    "ZA",
+    "TZ",
+    "TH",
+    "TT"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 8 kg (17.6 lb)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Classic",
+    "Classic",
+    "Economy Choice",
+    "Choice",
+    "Economy Flex",
+    "Flex"
+   ],
+   "from": [
+    "@EUROPE",
+    "EG",
+    "MA",
+    "IL",
+    "IQ",
+    "LB",
+    "AM",
+    "GE",
+    "AE"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 8 kg (17.6 lb)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AG",
+    "BB",
+    "CN",
+    "DO",
+    "GD",
+    "JM",
+    "KE",
+    "PA",
+    "MV",
+    "MU",
+    "MX",
+    "SC",
+    "ZA",
+    "TZ",
+    "TH",
+    "TT"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 10 kg (22.0 lb)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE",
+    "EG",
+    "MA",
+    "IL",
+    "IQ",
+    "LB",
+    "AM",
+    "GE",
+    "AE"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 10 kg (22.0 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "AG",
+    "BB",
+    "CN",
+    "DO",
+    "GD",
+    "JM",
+    "KE",
+    "PA",
+    "MV",
+    "MU",
+    "MX",
+    "SC",
+    "ZA",
+    "TZ",
+    "TH",
+    "TT"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 16,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 16 kg. A single baggage item must not weigh more than 10 kg (22.0 lb)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE",
+    "EG",
+    "MA",
+    "IL",
+    "IQ",
+    "LB",
+    "AM",
+    "GE",
+    "AE"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 16,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "Total permissible weight: 16 kg. A single baggage item must not weigh more than 10 kg (22.0 lb)"
+  }
+ ],
+ "special": [
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "2027 年 5 月起統一託運額度",
+   "text": "自 2027 年 5 月 1 日起，神鷹航空所有航班採用相同的計件額度：經濟艙 1 件 23 公斤、豪華經濟艙 1 件 32 公斤、商務艙 2 件 32 公斤。官網未說明以出票日或搭乘日認定。",
+   "effectiveFrom": "2027-05-01",
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "Starting May 1, 2027, standard free baggage allowances will apply on all Condor flights."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲的嬰兒，經濟艙可託運 8 公斤、豪華經濟艙 10 公斤、商務艙 16 公斤，沒有手提額度。Economy Zero 與 Economy Light 不含嬰兒託運。往返美國與加拿大限 1 件。",
+   "source": "https://www.condor.com/en-us/information-services/baggage/baggage-kids-infants/",
+   "quote": "Infants under 2 years of age have the following free baggage allowance"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與安全座椅",
+   "text": "嬰兒車、嬰兒床與安全座椅可免費託運，每名孩童最多 2 件，不必事先登記。慢跑用嬰兒車與自行車拖車不適用。",
+   "source": "https://www.condor.com/en-us/information-services/baggage/baggage-kids-infants/",
+   "quote": "Strollers, pushchairs, cots and child car seats are carried in the hold at no extra charge."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "線上加購託運重量",
+   "text": "可在起飛前 8 小時以前加購 5 至 20 公斤，價格依航線分級。往返美國與加拿大改按件計，每件上限 23 公斤，Economy Zero 的第一件另有較低價。",
+   "fee": "加 5 公斤 25–60 USD、20 公斤 80–175 USD；美加第一件加購 120 USD，之後每件 150 USD，Zero 第一件 75 USD",
+   "source": "https://www.condor.com/en-us/information-services/baggage/additional-baggage/",
+   "quote": "First additional baggage item: USD 120.00 (up to max. 23 kg (50.7 lb))"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場超重費",
+   "text": "託運總重超過額度時，在機場按公斤收費。Zero 與 Light 票種沒有託運額度，前 20 公斤收一次性費用。超出 20 公斤以上須事先登記。",
+   "fee": "每公斤 12–20 EUR；Zero／Light 前 20 公斤 75–100 EUR",
+   "source": "https://www.condor.com/en-us/information-services/baggage/excess-baggage/",
+   "quote": "Please note that excess baggage of more than 20 kg (44.0 lb) must be registered.",
+   "except": [
+    "US",
+    "CA"
+   ]
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "US",
+    "CA"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "美加航線機場超件與超重費",
+   "text": "往返美國與加拿大按件計費。每加一件收超件費，單件 23 至 32 公斤另收超重費，同時超重與超大則收合併費用。商務艙額度內的 32 公斤行李不收費。",
+   "fee": "超件 180 USD；超重 120 USD；超重且超大 360 USD",
+   "source": "https://www.condor.com/en-us/information-services/baggage/excess-baggage/",
+   "quote": "Additional baggage item: USD 180.00 per baggage item (up to max. 23 kg (50.7 lb))"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量與尺寸上限",
+   "text": "每件託運行李三邊合計上限為 158 公分，超過要付超大費。單件一律不得超過 32 公斤，付費也不收。",
+   "kg": 32,
+   "maxLinearCm": 158,
+   "fee": "每件：中短程 100 EUR；長程與美加 200 EUR",
+   "source": "https://www.condor.com/en-us/information-services/baggage/excess-baggage/",
+   "quote": "Checked baggage must not weigh more than 32 kg (70.5 lb) per item"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "多數運動器材須在起飛前 8 小時以前登記並付費，每件上限 30 公斤，尺寸上限為 200×40×100 或 300×40×60 公分。商務艙第一件免費，須在起飛前 48 小時登記。電動自行車須拆下電池，電池不得運送。",
+   "kg": 30,
+   "fee": "單程 55–115 USD；機場 145–160 USD",
+   "source": "https://www.condor.com/en-us/information-services/baggage/sports-equipment/",
+   "quote": "Therefore, please register your sports equipment at least 8 hours before departure."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "不適合託運的樂器須事先登記並經航空公司同意，才能帶進客艙，並要另外付費。託運時算 1 件特殊行李，會占用託運額度。",
+   "source": "https://www.condor.com/en-us/information-services/baggage/special-baggage/",
+   "quote": "will only be accepted for carriage in the cabin if they have been registered with us and accepted by us in advance."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與鋰電池",
+   "text": "行動電源只能手提，每人最多 2 個，100 至 160 Wh 須經航空公司同意。須放在前方座椅下、椅背袋或隨身攜帶，不得放頭頂置物櫃，機上不得充電或替其他裝置供電。",
+   "source": "https://www.condor.com/en-us/information-services/baggage/dangerous-goods/",
+   "quote": "Permission is required for a rated energy capacity of between 100 and 160 Wh."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提超重或超大費",
+   "text": "手提超過重量或尺寸上限時，在報到櫃台或登機門收費，登機門可能更貴。",
+   "fee": "中短程 90 USD／75 EUR；阿聯與長程 120 USD／100 EUR",
+   "source": "https://www.condor.com/en-us/information-services/baggage/carry-on-baggage/",
+   "quote": "the following excess baggage fees will be charged at check-in or at the gate: USD 90.00"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "合併額度與神鷹自家轉機",
+   "text": "同一訂位的旅客可共用託運總重，往返美國與加拿大除外。兩段都由神鷹執飛時，適用較寬鬆的額度，但超額費用可能按段收取。",
+   "source": "https://www.condor.com/en-us/information-services/baggage/checked-baggage/",
+   "quote": "the more generous baggage rules for free baggage allowance and weight always apply."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "合作航空接駁航段",
+   "text": "直接向神鷹購買的行程，全程適用神鷹的託運規則。透過旅行社或訂票平台購買時，第一段額度依神鷹航段的艙等認定。手提規則依各執飛航空公司而定。",
+   "source": "https://www.condor.com/en-us/information-services/travel-information/regulations-feeder-connecting-flights/",
+   "quote": "Condor's policy will apply to the entire journey"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "可付費帶小型寵物進客艙，連同提籠上限 8 公斤，提籠上限為 55×40×23 公分，須事先登記。往返中國、牙買加、模里西斯、南非與阿聯的航班不提供。",
+   "kg": 8,
+   "fee": "每隻單程：短程 75 USD、中短程 90 USD、長程與美加 115 USD；未登記 145 USD 起",
+   "source": "https://www.condor.com/en-us/legal-information/optional-services-fee-summary/",
+   "quote": "max. length 55 cm × width 40 cm × height 23 cm.",
+   "except": [
+    "CN",
+    "JM",
+    "MU",
+    "ZA",
+    "AE"
+   ]
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "輪椅、助行器與拐杖等行動輔具可免費託運，每人最多 2 件，須在起飛前至少 48 小時登記。合作航空執飛的航段請直接聯絡該公司。",
+   "source": "https://www.condor.com/en-us/information-services/baggage/special-baggage/",
+   "quote": "We transport up to two mobility aids free of charge."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱與電子菸",
+   "text": "內建鋰電池或行動電源的智慧行李箱，電池可拆下並帶進客艙才能託運。電子菸只能手提，不得放頭頂置物櫃，機上不得使用或充電。",
+   "source": "https://www.condor.com/en-us/information-services/baggage/dangerous-goods/",
+   "quote": "may not be checked in unless the lithium battery (or power bank) can be removed and transported in carry-on baggage."
+  }
+ ],
+ "gaps": [
+  "官網以 WebFetch 讀取，拿到的是頁面整理內容，quote 為工具擷取的短句或摘要，未能對照原始 HTML。以 curl 直接讀取回傳 403。",
+  "託運頁沒有列亞美尼亞與喬治亞的額度，只出現在手提、加購與超重頁，因此未填託運規則。",
+  "手提頁沒有列英國往返德國等城市線，因此未填；阿聯航線的託運與手提都沒有列商務艙額度。",
+  "官網只寫手提合計重量，沒有說明是否包含 40×30×15 公分小包；Economy Zero 只含小包時的重量上限也未寫清楚。",
+  "阿聯經濟艙與各長程線豪華經濟艙手提只寫「allowed」，沒有寫件數，本檔填 1 件。",
+  "Economy Light 在美加航線：嬰兒行李頁仍提到此票種且不含託運，現行託運表沒有列，因此未列入票種組合。",
+  "商務艙手提單件上限 10 公斤無法與合計 16 公斤同時填入，只保留合計；原文見 quote。",
+  "行動電源 100 至 160 Wh：內文寫須經同意，同頁表格卻寫不必聯絡客服，採較嚴的內文。",
+  "樂器進客艙的費用與尺寸，官網沒有寫出數字。搜尋額度用盡，未查到會員加額規則。"
+ ]
+}

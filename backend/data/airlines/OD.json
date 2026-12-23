@@ -1,0 +1,1277 @@
+{
+  "iata": "OD",
+  "name": "馬來西亞峇迪航空",
+  "nameEn": "Batik Air Malaysia",
+  "country": "MY",
+  "website": "https://www.batikair.com.my",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+    "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/brand_config.json",
+    "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/addons_menu.json",
+    "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/en.translation.json",
+    "https://www.lionair.co.id/en/terms-conditions",
+    "https://kedah.anm.gov.my/images/JANM/AO/Kedah/02-Berita/2026/BATIK_AIR_-_FAEDAH_WPUA_2026.pdf",
+    "https://bagfacts.com/airlines/batik-air-malaysia/",
+    "https://klia.info/airlines/malindo_air/baggage_allowance.htm",
+    "https://aifly.one/guides/batik-air-baggage-allowance/",
+    "https://baggagepolicies.com/batik-air-baggage-policy/"
+  ],
+  "notes": "以總重計算。Super Saver 0 公斤、Flexi 25 公斤、Business Flexi 40 公斤與各航線例外，取自官方訂位管理網站載入的公開票種資料；票種代碼 SS、VL、FL、BP、BF 依名稱對應。Value 區分東協 15 公斤與其他 20 公斤、Business Promo 30 公斤、各國 Super Saver 加額與手提規則為第三方資料，主要是 bagfacts.com 於 2026-12-22 核對官網的內容。官方航線例外以班號記載，航線依 FlightAware 對照。集團條款寫明額度以電子機票為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Value",
+        "Flexi"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Promo",
+        "Business Flexi"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "BD",
+        "SA",
+        "UZ"
+      ],
+      "pieces": 0,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId SS; matchingText \"no free checked baggage allowance\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "BD",
+        "SA",
+        "UZ"
+      ],
+      "totalKg": 20,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: Economy Value 20 kg ... On domestic and ASEAN routes Economy Value gets 15 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "BD",
+        "SA",
+        "UZ"
+      ],
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId FL; matchingText \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "MY"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId SS; matchingText \"no free checked baggage allowance\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "MY"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: Economy Value 20 kg ... On domestic and ASEAN routes Economy Value gets 15 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "MY"
+      ],
+      "scope": "domestic",
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId FL; matchingText \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "BN",
+        "ID",
+        "KH",
+        "LA",
+        "MM",
+        "PH",
+        "SG",
+        "TH",
+        "VN"
+      ],
+      "pieces": 0,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId SS; matchingText \"no free checked baggage allowance\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "BN",
+        "ID",
+        "KH",
+        "LA",
+        "MM",
+        "PH",
+        "SG",
+        "TH",
+        "VN"
+      ],
+      "totalKg": 15,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: Economy Value 20 kg ... On domestic and ASEAN routes Economy Value gets 15 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "BN",
+        "ID",
+        "KH",
+        "LA",
+        "MM",
+        "PH",
+        "SG",
+        "TH",
+        "VN"
+      ],
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId FL; matchingText \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "SA",
+        "UZ",
+        "PK",
+        "NP"
+      ],
+      "totalKg": 35,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "on Bangladesh routes even Super Saver includes 35 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "SA",
+        "UZ"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "BD",
+        "PK",
+        "NP"
+      ],
+      "totalKg": 30,
+      "source": "https://aifly.one/guides/batik-air-baggage-allowance/",
+      "quote": "On Super Saver, Bangladesh routes include 35 kg, Saudi Arabia and Uzbekistan 30 kg, and Pakistan and Nepal 20 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "PK",
+        "NP"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "BD",
+        "SA",
+        "UZ"
+      ],
+      "totalKg": 20,
+      "source": "https://aifly.one/guides/batik-air-baggage-allowance/",
+      "quote": "On Super Saver, Bangladesh routes include 35 kg, Saudi Arabia and Uzbekistan 30 kg, and Pakistan and Nepal 20 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "PK",
+        "NP"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "BD",
+        "SA",
+        "UZ"
+      ],
+      "totalKg": 20,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: Economy Value 20 kg ... On domestic and ASEAN routes Economy Value gets 15 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "PK",
+        "NP"
+      ],
+      "to": [
+        "*"
+      ],
+      "except": [
+        "BD",
+        "SA",
+        "UZ"
+      ],
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId FL; matchingText \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "SYD"
+      ],
+      "totalKg": 20,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"SYD FBA\"; flightNo 119|120|121|122; brandId SS; text \"checked baggage allowance 20kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "SYD"
+      ],
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"SYD FBA\"; flightNo 119|120|121|122; brandId VL; text \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "SYD"
+      ],
+      "totalKg": 30,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"SYD FBA\"; flightNo 119|120|121|122; brandId FL; text \"checked baggage allowance 30kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "SYD"
+      ],
+      "to": [
+        "IN"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"SYD - IN 35Kg\"; text \"checked baggage allowance 35kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "SYD"
+      ],
+      "to": [
+        "IN"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"SYD - IN 35Kg\"; text \"checked baggage allowance 35kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "SYD"
+      ],
+      "to": [
+        "IN"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"SYD - IN 35Kg\"; text \"checked baggage allowance 35kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "MEL"
+      ],
+      "totalKg": 20,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"MEL FBA\"; flightNo 125|126|127|128; brandId SS; text \"checked baggage allowance 20kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "MEL"
+      ],
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"MEL FBA\"; flightNo 125|126|127|128; brandId VL; text \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "MEL"
+      ],
+      "totalKg": 30,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"MEL FBA\"; flightNo 125|126|127|128; brandId FL; text \"checked baggage allowance 30kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "MEL"
+      ],
+      "to": [
+        "IN"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"MEL - IN 35Kg\"; text \"checked baggage allowance 35kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "MEL"
+      ],
+      "to": [
+        "IN"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"MEL - IN 35Kg\"; text \"checked baggage allowance 35kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "MEL"
+      ],
+      "to": [
+        "IN"
+      ],
+      "oneWay": true,
+      "totalKg": 35,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"MEL - IN 35Kg\"; text \"checked baggage allowance 35kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "KCH"
+      ],
+      "to": [
+        "CAN"
+      ],
+      "totalKg": 20,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "flightNo 662|663; brandId SS, FL; text \"checked baggage allowance 20kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "KCH"
+      ],
+      "to": [
+        "CAN"
+      ],
+      "totalKg": 20,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: Economy Value 20 kg ... On domestic and ASEAN routes Economy Value gets 15 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "KCH"
+      ],
+      "to": [
+        "CAN"
+      ],
+      "totalKg": 20,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "flightNo 662|663; brandId SS, FL; text \"checked baggage allowance 20kg\""
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flexi"
+      ],
+      "from": [
+        "KCH"
+      ],
+      "to": [
+        "CAN"
+      ],
+      "totalKg": 30,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "flightNo 662|663; brandId BF; text \"checked baggage allowance 30kg\""
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Promo"
+      ],
+      "from": [
+        "KCH"
+      ],
+      "to": [
+        "CAN"
+      ],
+      "totalKg": 30,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: ... Business Promo 30 kg, Business Flexi 40 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "PEN"
+      ],
+      "to": [
+        "KMG"
+      ],
+      "totalKg": 20,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "flightNo 666|667; brandId SS, FL; text \"checked baggage allowance 20kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "PEN"
+      ],
+      "to": [
+        "KMG"
+      ],
+      "totalKg": 20,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: Economy Value 20 kg ... On domestic and ASEAN routes Economy Value gets 15 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "PEN"
+      ],
+      "to": [
+        "KMG"
+      ],
+      "totalKg": 20,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "flightNo 666|667; brandId SS, FL; text \"checked baggage allowance 20kg\""
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flexi"
+      ],
+      "from": [
+        "PEN"
+      ],
+      "to": [
+        "KMG"
+      ],
+      "totalKg": 30,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "flightNo 666|667; brandId BF; text \"checked baggage allowance 30kg\""
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Promo"
+      ],
+      "from": [
+        "PEN"
+      ],
+      "to": [
+        "KMG"
+      ],
+      "totalKg": 30,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: ... Business Promo 30 kg, Business Flexi 40 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "BKI"
+      ],
+      "to": [
+        "ICN"
+      ],
+      "totalKg": 15,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "flightNo 822|823; brandId SS; text \"checked baggage allowance 15kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "BKI"
+      ],
+      "to": [
+        "ICN"
+      ],
+      "totalKg": 20,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: Economy Value 20 kg ... On domestic and ASEAN routes Economy Value gets 15 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "BKI"
+      ],
+      "to": [
+        "ICN"
+      ],
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId FL; matchingText \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "PEN",
+        "SZB"
+      ],
+      "to": [
+        "CGK"
+      ],
+      "totalKg": 20,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "flightNo 346-349, 340-343; brandId SS, VL; text \"checked baggage allowance 20kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "PEN",
+        "SZB"
+      ],
+      "to": [
+        "CGK"
+      ],
+      "totalKg": 20,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "flightNo 346-349, 340-343; brandId SS, VL; text \"checked baggage allowance 20kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "PEN",
+        "SZB"
+      ],
+      "to": [
+        "CGK"
+      ],
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId FL; matchingText \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "SZB"
+      ],
+      "to": [
+        "MY"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"Subang 10kg\"; brandId SS; text \"checked baggage allowance 10kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "SZB"
+      ],
+      "to": [
+        "MY"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: Economy Value 20 kg ... On domestic and ASEAN routes Economy Value gets 15 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "SZB"
+      ],
+      "to": [
+        "MY"
+      ],
+      "scope": "domestic",
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId FL; matchingText \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "SZB"
+      ],
+      "to": [
+        "SIN",
+        "DPS",
+        "DMK"
+      ],
+      "totalKg": 10,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"Subang 10kg\"; brandId SS; text \"checked baggage allowance 10kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "SZB"
+      ],
+      "to": [
+        "SIN",
+        "DPS",
+        "DMK"
+      ],
+      "totalKg": 15,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: Economy Value 20 kg ... On domestic and ASEAN routes Economy Value gets 15 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "SZB"
+      ],
+      "to": [
+        "SIN",
+        "DPS",
+        "DMK"
+      ],
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId FL; matchingText \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Super Saver",
+        "Economy Super Saver"
+      ],
+      "from": [
+        "SZB"
+      ],
+      "to": [
+        "KMG"
+      ],
+      "totalKg": 10,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"Subang 10kg\"; brandId SS; text \"checked baggage allowance 10kg\""
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "SZB"
+      ],
+      "to": [
+        "KMG"
+      ],
+      "totalKg": 20,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: Economy Value 20 kg ... On domestic and ASEAN routes Economy Value gets 15 kg."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "SZB"
+      ],
+      "to": [
+        "KMG"
+      ],
+      "totalKg": 25,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId FL; matchingText \"checked baggage allowance 25kg\""
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flexi"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "BD"
+      ],
+      "totalKg": 40,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId BF; matchingText \"checked baggage allowance 40kg\""
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Promo"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "BD"
+      ],
+      "totalKg": 30,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: ... Business Promo 30 kg, Business Flexi 40 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flexi"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "MY"
+      ],
+      "scope": "domestic",
+      "totalKg": 40,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId BF; matchingText \"checked baggage allowance 40kg\""
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Promo"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "MY"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Free allowance on most international routes: ... Business Promo 30 kg, Business Flexi 40 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flexi"
+      ],
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 40,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "brandId BF; matchingText \"checked baggage allowance 40kg\""
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Promo"
+      ],
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 40,
+      "source": "https://aifly.one/guides/batik-air-baggage-allowance/",
+      "quote": "Business Promo: 30 kg (Bangladesh 40 kg)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Economy: one cabin bag and one personal item, 7 kg combined."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Business: two cabin bags and one personal item, 10 kg combined."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒額度與嬰兒車",
+      "text": "第三方資料：不占位嬰兒可託運 10 公斤，最低價票種除外；每位嬰兒可免費帶 1 台嬰兒車，在機門交運與領取。官網無法核對，請以機票為準。",
+      "kg": 10,
+      "source": "https://klia.info/airlines/malindo_air/baggage_allowance.htm",
+      "quote": "Infants (without a paid seat) are granted 10 kg free checked baggage (except on certain lowest-fare classes)."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 32 公斤",
+      "text": "第三方資料（2026-12-22 核對官網）：額度以總重計算，但單件託運行李不可超過 32 公斤。",
+      "kg": 32,
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "No bag can weigh more than 32 kg."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "第三方資料（2026-12-22 核對官網）：每人最多 2 個行動電源，單個須低於 100 Wh，只能隨身攜帶，不可放進手提或託運行李。機上禁止使用。電池不可拆的智慧行李箱不能帶進客艙。",
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Up to two, each under 100 Wh, and they must be carried on your person, not packed in a cabin bag or a checked bag. Using them on board is strictly prohibited."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購託運行李",
+      "text": "可在訂票時或訂位管理頁加購，須在起飛 12 小時前且尚未線上報到前完成。第三方資料：分 10、20、30、40 公斤四種，訂票時買比事後買便宜。",
+      "fee": "訂票時 10 公斤 50–290 馬幣、20 公斤 85–520 馬幣；訂票後 10 公斤 100–330 馬幣、20 公斤 200–610 馬幣，依航線而定",
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/en.translation.json",
+      "quote": "Pre-purchase of additional baggage allowance should be completed 12 hours prior to scheduled time of departure."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "第三方資料（2026-12-22 核對官網）：櫃檯超重費按公斤收，馬來西亞國內線 37 馬幣，多數國際線 48 馬幣。登機門發現手提超重，每公斤 50 馬幣。",
+      "fee": "每公斤 37／48／50 馬幣",
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "Excess baggage at check-in is charged by the kilo: RM 37 on domestic flights from Malaysia, RM 48 to most international destinations."
+    },
+    {
+      "category": "student",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "學生票加額",
+      "text": "購買學生票（票價代碼以 STU 結尾）時，Value 託運額度提高到 30 公斤，Flexi 提高到 45 公斤。",
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"Student fare\"; brandId VL => checked baggage allowance 30kg; brandId FL => checked baggage allowance 45kg"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉乘與泰國獅航聯程",
+      "text": "跨航空公司（與泰國獅航 SL）或多城市轉機的行程，最終額度以電子機票記載為準。訂票畫面顯示的額度只適用直飛航班。",
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/brand_config.json",
+      "quote": "For Multi Airline (OD+SL) or Multi City connections - the final checked baggage allowance is based on your VCR. This is indicative allowance for your direct flights only."
+    },
+    {
+      "category": "route",
+      "from": [
+        "SYD",
+        "MEL"
+      ],
+      "to": [
+        "IN"
+      ],
+      "title": "雪梨、墨爾本飛印度",
+      "text": "從雪梨或墨爾本經吉隆坡轉機到印度，經濟艙三種票種都可託運 35 公斤。回程未列在官方資料中，請以機票為準。",
+      "scope": "international",
+      "oneWay": true,
+      "kg": 35,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"SYD - IN 35Kg\" / \"MEL - IN 35Kg\"; checked baggage allowance 35kg"
+    },
+    {
+      "category": "route",
+      "from": [
+        "SZB"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "梳邦機場航班",
+      "text": "從梳邦機場（SZB）起降的多數航班，Super Saver 含 10 公斤託運；往返雅加達的航班含 20 公斤。其他機場的 Super Saver 大多不含託運。",
+      "kg": 10,
+      "source": "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/published/custom-brand-marketing-text.json",
+      "quote": "\"title\":\"Subang 10kg\"; brandId SS; text \"checked baggage allowance 10kg\""
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "第三方資料：衝浪板、自行車等大型器材不能用預購行李額度抵，要另付特殊處理費。出發前請先向航空公司確認費用與包裝規定。",
+      "source": "https://baggagepolicies.com/batik-air-baggage-policy/",
+      "quote": "Surfboards, bicycles, and other special items are not covered by prepaid baggage and require separate special handling fees"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "馬國公務機票（WPUA）",
+      "text": "持馬來西亞政府公務機票的旅客，經濟艙與商務艙都可託運 40 公斤。運動器材另有 20 公斤，但須先經航空公司確認。",
+      "kg": 40,
+      "source": "https://kedah.anm.gov.my/images/JANM/AO/Kedah/02-Berita/2026/BATIK_AIR_-_FAEDAH_WPUA_2026.pdf",
+      "quote": "Business Class Free Baggage Allowance - 40 Kgs. Economy Class Free Baggage Allowance - 40 Kgs. Sports Equipment Baggage Allowance is subject to Batik Air confirmation - 20 Kgs."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "經濟艙可另帶小包與免稅品",
+      "text": "第三方資料（2026-12-22 核對官網）：經濟艙除手提行李與個人物品外，另可帶 1 個 22×27×8 公分以內的女用手提包，或 10×15×20 公分以內的男用小包，再加 1 袋機場購買的免稅品。手提超過尺寸會改為託運。",
+      "source": "https://bagfacts.com/airlines/batik-air-malaysia/",
+      "quote": "In Economy you can also bring a ladies’ handbag up to 22 × 27 × 8 cm (57 cm in total) or a men’s pouch bag up to 10 × 15 × 20 cm (45 cm in total), plus one bag of duty-free bought at the airport."
+    }
+  ],
+  "gaps": [
+    "官網行李頁、FAQ 與條款頁要求瀏覽器驗證，未繞過，行李規則全文無法核對。",
+    "官方資料只有「票種代碼、班號、額度」，沒有寫 Value 額度適用哪些航線，但同時出現 15 與 20 公斤。東協與國內線 15 公斤的分法來自第三方，與官方數字相符。",
+    "Business Promo 30 公斤只有第三方支持，孟加拉航線 40 公斤只見於 aifly.one。aifly.one 另列 Value 10／20、Flexi 20／30 公斤，與官方資料不符，判斷為舊制，未採用。沙烏地、烏茲別克、巴基斯坦、尼泊爾的 Super Saver 加額也只有 aifly.one 支持，可靠度較低。",
+    "孟加拉、沙烏地阿拉伯、烏茲別克只查到 Super Saver 的加額（第三方），Value 與 Flexi 額度不明，所以這些航線的經濟艙票種不完整。",
+    "昆明與廣州航線（班號 662、663、666、667）官方把 Flexi 列為 20 公斤，Value 未列例外，沿用 20 公斤。",
+    "孟加拉、沙烏地阿拉伯、烏茲別克、巴基斯坦、尼泊爾之間轉乘的額度查不到，未列。",
+    "帝力航線 25 公斤與巴基斯坦飛雪梨 30 公斤的促銷，旅行日期已於 2026-11-30 截止，未列入。",
+    "個人物品官網只要求能放座位下，沒有公布尺寸。aifly.one 寫商務艙手提 2 件各 10 公斤，本檔採合計 10 公斤。",
+    "樂器、超大尺寸與輔具規則查不到可用來源，留空。",
+    "官方名單把班號 586、587 的 Super Saver 列為 15 公斤，但沒有寫航線。原本記為吉隆坡—合艾，複核時查到這組班號最近一次（2026-02）是飛吉隆坡—喀比，近期沒有航班，無法確認航線，已刪除。",
+    "官方名單的班號 1610、1611 曾用於達卡—吉隆坡，1612 為梳邦—古晉。前者航線不明，未另列；後者併入梳邦國內線。",
+    "巴基斯坦的 Super Saver 20 公斤與官方促銷資料的基準額度相符，但該資料也涵蓋雪梨段，只能算間接佐證；沙烏地、烏茲別克、尼泊爾仍只有第三方來源。"
+  ]
+}

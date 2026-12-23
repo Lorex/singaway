@@ -1,0 +1,235 @@
+{
+  "iata": "D3",
+  "name": "達洛航空",
+  "nameEn": "Daallo Airlines",
+  "country": "AE",
+  "website": "https://www.daallo.com",
+  "status": "active",
+  "sources": [
+    "https://www.daallo.com/checked/",
+    "https://www.daallo.com/handbag/",
+    "https://www.daallo.com/restricted/",
+    "https://www.daallo.com/infants/",
+    "https://www.daallo.com/assistance/",
+    "https://www.daallo.com/contact/",
+    "https://www.daallo.com/",
+    "https://reservations.daallo.com/assets/cms/i18nMessages.json",
+    "https://reservations.daallo.com/assets/cms/airlineData.json",
+    "https://en.wikipedia.org/wiki/Daallo_Airlines"
+  ],
+  "notes": "託運額度為計重制，全航線同一標準，不限件數。官方訂位系統列出五種票種：經濟艙 Economy Basic、Economy Basic Plus、Economy Flex，商務艙 Business Basic Plus、Business Flex，同艙額度相同。手提行李的重量與尺寸官網沒有公布，請看機票或向航空公司確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "source": "https://www.daallo.com/checked/",
+      "quote": "There is no limit on the number of pieces. Your allowance is the total weight of all your checked bags together — 30 kg in Economy and 40 kg in Business."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 40,
+      "source": "https://www.daallo.com/checked/",
+      "quote": "There is no limit on the number of pieces. Your allowance is the total weight of all your checked bags together — 30 kg in Economy and 40 kg in Business."
+    }
+  ],
+  "carry": [],
+  "special": [
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源與備用鋰電池只能放手提行李，不可託運，每顆電池的電極要個別保護以防短路。",
+      "source": "https://www.daallo.com/handbag/",
+      "quote": "Spare lithium batteries and power banks belong in cabin baggage — never in checked baggage."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "大容量電池與智慧行李箱",
+      "text": "攜帶大容量電池或電動輔具，請在出發前先詢問航空公司。智慧行李箱要事先告知電池能否拆下，並提供電池的額定容量。",
+      "source": "https://www.daallo.com/restricted/",
+      "quote": "Tell us whether the battery can be removed, and provide its rating before travel."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李限制以機票為準",
+      "text": "官網沒有公布手提行李的重量與尺寸，須符合機票所列限制。手提包、電腦包等個人物品是否另計，請先向航空公司或開票單位確認。機場免稅品不會增加額度，量尺寸時要包含輪子、把手與口袋。",
+      "source": "https://www.daallo.com/handbag/",
+      "quote": "Your hand baggage — also called cabin baggage — must meet the limits for your ticket and be suitable for safe storage on board."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過免費額度",
+      "text": "託運行李預計超過免費額度時，請在出發前提供航線、日期、尺寸與重量給航空公司，費用與艙位須事先確認。官網沒有公布費率。",
+      "source": "https://www.daallo.com/checked/",
+      "quote": "Charges, capacity and handling must be confirmed in advance — arriving at check-in with an item does not guarantee acceptance."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "攜帶運動器材須在出發前聯絡航空公司，提供包裝後的尺寸與重量，並確認費用與載運方式。直接帶到櫃檯不保證收運。",
+      "source": "https://www.daallo.com/checked/",
+      "quote": "bringing sports equipment, a musical instrument, or an oversized or fragile item? Contact us before travel with your route, date, packed dimensions and weight."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "攜帶樂器須在出發前聯絡航空公司，提供包裝後的尺寸與重量，並確認費用與載運方式。直接帶到櫃檯不保證收運。",
+      "source": "https://www.daallo.com/checked/",
+      "quote": "bringing sports equipment, a musical instrument, or an oversized or fragile item? Contact us before travel with your route, date, packed dimensions and weight."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大或易碎物品",
+      "text": "超大或易碎物品須在出發前聯絡航空公司並取得確認，直接帶到櫃檯不保證收運。官網沒有公布單件尺寸上限。",
+      "source": "https://www.daallo.com/checked/",
+      "quote": "bringing sports equipment, a musical instrument, or an oversized or fragile item? Contact us before travel with your route, date, packed dimensions and weight."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李與嬰兒車",
+      "text": "嬰兒行李、嬰兒車與兒童安全座椅另有規定，但官網沒有公布額度。要帶嬰兒車或安全座椅，請在訂位前把細節告知航空公司。",
+      "source": "https://www.daallo.com/infants/",
+      "quote": "If you plan to use a child restraint, bring a stroller or request a particular seat, share the details so the arrangements can be checked for your flight."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "需要醫療或特殊協助，請至少在出發前 48 小時提出。攜帶輪椅或輔具要提供種類、重量與尺寸，電動輔具另須提供電池種類與製造商資料，並在出發前確認可以收運。",
+      "source": "https://www.daallo.com/assistance/",
+      "quote": "Request medical or special assistance at least 48 hours before departure."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機與他航營運航段",
+      "text": "部分航段由其他航空公司營運時，該航段可能適用對方的行李規定。行李不一定會直掛到目的地，報到時請確認行李掛到哪裡，以及途中是否要提領。",
+      "source": "https://www.daallo.com/checked/",
+      "quote": "If another airline operates part of your journey, its own baggage rules may apply to that flight."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提行李改為託運時",
+      "text": "客艙空間不足時，手提行李可能改為託運。交出前請先取出旅行證件、貴重物品、必要藥品、備用電池與行動電源，並確認是否收費。",
+      "source": "https://www.daallo.com/handbag/",
+      "quote": "If staff need to check your cabin bag, first remove travel documents, valuables, essential medication, spare batteries and power banks."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "禁止攜帶的物品",
+      "text": "煙火、信號彈、爆炸性粉末、防狼噴霧或催淚噴霧一律不可攜帶。燃料、腐蝕性化學品、毒物等危險物質須經評估，也可能不准攜帶。槍枝、彈藥與仿真武器要在安排行程前先聯絡航空公司。",
+      "source": "https://www.daallo.com/restricted/",
+      "quote": "Fireworks, flares, explosive powders, pepper spray or mace. Fuels, corrosive chemicals, poisons and other dangerous substances require assessment and may be prohibited."
+    }
+  ],
+  "gaps": [
+    "官網手提行李頁只說須符合機票所列限制，沒有公布重量、尺寸、件數與個人物品規定。",
+    "第三方網站 seatmaps.com 列手提 7 公斤、55×38×20 公分，但該頁託運額度（經濟艙 20 公斤、商務艙 30 公斤）與現行官網不符，判斷已過時，未採用。",
+    "官網沒有公布單件重量與尺寸上限、超重或超件費率、嬰兒託運額度、運動器材與樂器費用。",
+    "國家代碼依官網聯絡頁的 Corporate Office 所在地填 AE（杜拜）。維基百科（第三方資料）列為索馬利亞資本、主要樞紐在摩加迪休。"
+  ],
+  "checkedOn": "2026-12-23"
+}

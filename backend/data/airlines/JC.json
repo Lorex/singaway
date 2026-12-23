@@ -1,0 +1,235 @@
+{
+ "iata": "JC",
+ "name": "日本空中通勤航空",
+ "nameEn": "Japan Air Commuter",
+ "country": "JP",
+ "website": "https://www.jac.co.jp",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.jac.co.jp/baggage/",
+  "https://www.jac.co.jp/info/pdf/ba765b95f9ebbea30f5fe92ec801e6f5575c7fcc.pdf",
+  "https://www.jac.co.jp/info/pdf/acb666aa87efa8ac791e13cc65afffbb27b3d81d.pdf",
+  "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003362dom",
+  "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003361dom",
+  "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003363dom",
+  "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000015921dom",
+  "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000015451dom",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp26101610175070735256dom",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000026312dom",
+  "https://www.jac.co.jp/aircraft/atr42-600.html",
+  "https://www.jac.co.jp/network/"
+ ],
+ "notes": "日航集團子公司，只飛日本國內線，以鹿兒島與奄美群島航線為主，在日航網站以日航國內線販售。機型為 48 席 ATR42-600 與 70 席 ATR72-600，都未滿 100 席，因此手提尺寸比日航大型機小。官網寫明手提與大型行李以外的規則依日航網站，託運額度與寵物等規則取自日航國內線 Q&A。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    120,
+    60,
+    50
+   ],
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003362dom",
+   "quote": "50cm×60cm×120cm以内 合計重量 普通席/クラスJ 20kgまで ※個数制限はありません"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "maxLinearCm": 100,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.jac.co.jp/baggage/",
+   "quote": "3辺の和が100cm以内（幅45cm×高さ35cm×奥行20cm）のどちらも超えない手荷物1個まで"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "小型機手提尺寸",
+   "text": "全部航班都是未滿 100 席的小型機，手提限 45×35×20 公分。即使通過安檢的尺寸量框，超過這個尺寸仍可能要改為託運。",
+   "source": "https://www.jac.co.jp/baggage/",
+   "quote": "幅45cm×高さ35cm×奥行20cm以上のものは受託手荷物としてお預けいただくことがあります。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "超重費",
+   "text": "託運總重超過 20 公斤時，搭乘當天在機場支付超重費後可以託運。",
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003362dom",
+   "quote": "無料でお預かりできる重さを超えるお手荷物は、ご搭乗当日空港にて超過手荷物料金をいただきお預かりします。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "單件上限",
+   "text": "每件託運行李最重 32 公斤。",
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003362dom",
+   "quote": "お手荷物1個あたりの重量は32kgまでです。",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "超大行李",
+   "text": "超過 50×60×120 公分的運動用品，貨艙放得下時才收，兩種機型可放的長度約以 210 公分為限。實際能否託運要看當天貨艙狀況。",
+   "source": "https://www.jac.co.jp/baggage/",
+   "quote": "3辺が50cm×60cm×120cmを超えるスポーツ用品については、航空機の貨物室に搭載可能な場合に限りお預かりいたします。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "運動器材",
+   "text": "重量與件數標準和一般行李相同，須裝入專用袋或妥善包裝。滑雪板、衝浪板、高爾夫球袋與潛水器材可能因小型機空間不足而不收，屆時須自行安排宅配。長 110 公分以上不能用自助行李託運機。",
+   "source": "https://www.jac.co.jp/baggage/",
+   "quote": "スキー板やサーフボード・ゴルフバッグ・ダイビング機材等の大きな手荷物はお預かりできない場合がございます。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "自行車",
+   "text": "自行車拆解或折疊後須在 50×60×120 公分以內，並裝入保護袋或箱。不接受預約，可能因貨艙空間或天候不收。附電池者須在櫃檯申報，容量不明可能拒收。",
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000015921dom",
+   "quote": "車体を分解または折り畳んだ状態で規定内のサイズとなるものもお預かりの対象"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "嬰兒車與安全座椅",
+   "text": "同行兒童使用的嬰兒車、搖籃與安全座椅可免費託運，不計入 20 公斤額度。",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp26101610175070735256dom",
+   "quote": "Strollers, cradles, and child seats will be checked free of charge only when used by the child traveling with the passenger."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "行動電源（2026 年底前出發）",
+   "text": "行動電源不得託運，每人最多帶 2 個，每個 160 Wh 以下，容量不明者拒收。機上禁止用行動電源充電，也禁止用機上電源替它充電。",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000026312dom",
+   "quote": "Each passenger may carry on board up to two portable chargers, each with a watt-hour rating of 160 Wh or less"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "行動電源上限降為 100 Wh",
+   "text": "2027 年 1 月 1 日起搭乘的航班，可帶上機的行動電源上限由 160 Wh 降為 100 Wh。",
+   "source": "https://www.jac.co.jp/info/pdf/acb666aa87efa8ac791e13cc65afffbb27b3d81d.pdf",
+   "quote": "容量上限（ワット時定格量：Wh）を 160Wh 以下から 100Wh 以下へ変更いたします。",
+   "effectiveFrom": "2027-01-01"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "title": "寵物",
+   "text": "寵物放貨艙運送，起飛前 40 分鐘須到櫃檯。可借用寵物籠，L 與 XL 尺寸須事先預約。貨艙空間不足時，可能要改搭其他航班。",
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000015451dom",
+   "quote": "貸出用ペットクレートのL・XLサイズは配備数に限りがあり、ご予約が必要です。"
+  }
+ ],
+ "gaps": [
+  "日航主站 www.jal.co.jp 拒絕自動讀取，未繞過。國內線運送條款與超重費頁都無法核對，因此未填超重費與每人總重上限。日航（JL）的資料依搜尋摘要記為每公斤 440 日圓、總重 100 公斤，但 48 席的 ATR42-600 可能適用較低的總重上限，未套用。",
+  "國內線樂器的規則沒有查到，只找到日航國際線 Q&A，未列入。",
+  "日航已公告 2028 年 3 月 26 日起國內線改為計件制，本次未能確認公告是否列明適用日本空中通勤航空，未列為規則。",
+  "日航會員在國內線的加額無法核對，未列入。",
+  "官網的行動電源公告內文日期寫成 2027 年 12 月 17 日，首頁列為 2026 年 12 月 17 日，視為誤植。",
+  "未查到官方中文名稱，name 為意譯。",
+  "不占位嬰兒的託運額度與輪椅等輔具規則，日航國內線頁面無法開啟，未列入。"
+ ]
+}

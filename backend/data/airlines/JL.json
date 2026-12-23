@@ -1,0 +1,655 @@
+{
+ "iata": "JL",
+ "name": "日本航空",
+ "nameEn": "Japan Airlines",
+ "country": "JP",
+ "website": "https://www.jal.co.jp",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.jal.co.jp/jp/en/inter/baggage/checked/",
+  "https://www.jal.co.jp/jp/en/inter/baggage/large/",
+  "https://www.jal.co.jp/jp/en/inter/carriage/241228/",
+  "https://www.jal.co.jp/jp/en/inter/baggage/inflight/",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003403int",
+  "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003362dom",
+  "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003361dom",
+  "https://www.jal.co.jp/jp/en/dom/baggage/checked/",
+  "https://www.jal.co.jp/en-jp/news/general/2026/dom/260915.html",
+  "https://www.jal.co.jp/ar/en/fees/",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000026313int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000026312dom",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003727int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000015339int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp26101610175070735256dom",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000009480int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000031057int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003363dom",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000004419dom",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000015336int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp26011312495856573182dom",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp26101318543468946803dom",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003728int",
+  "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000015917int"
+ ],
+ "notes": "日航自營航班的一般成人額度，不含其他航空承運的共掛與聯程、會員加贈。國際線同艙各票種額度相同；國內線按總重計算，不限件數，每件最重 32 公斤。國內線 Class J 對應為豪華經濟艙。jal.co.jp 主站拒絕自動讀取，該網域內容取自搜尋引擎顯示的官網原文；faq-jp.jal.co.jp 內容為直接開啟核對。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.jal.co.jp/jp/en/inter/carriage/241228/",
+   "quote": "two pieces of Baggage the weight of each piece of which shall not exceed 23 kilograms (50 pounds)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://www.jal.co.jp/jp/en/inter/carriage/241228/",
+   "quote": "two pieces of Baggage the weight of each piece of which shall not exceed 23 kilograms (50 pounds)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://www.jal.co.jp/jp/en/inter/baggage/large/",
+   "quote": "Up to 3 pieces of free baggage for First Class and Business Class passengers Max 32kg (70lbs) and total outside dimensions within 203cm for each piece."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://www.jal.co.jp/jp/en/inter/baggage/large/",
+   "quote": "Up to 3 pieces of free baggage for First Class and Business Class passengers Max 32kg (70lbs) and total outside dimensions within 203cm for each piece."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    120,
+    60,
+    50
+   ],
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003362dom",
+   "quote": "50cm×60cm×120cm以内 普通席/クラスJ 20kgまで ※個数制限はありません"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    120,
+    60,
+    50
+   ],
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003362dom",
+   "quote": "普通席/クラスJ 20kgまで ※個数制限はありません"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "totalKg": 45,
+   "maxCm": [
+    120,
+    60,
+    50
+   ],
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003362dom",
+   "quote": "ファーストクラス 45kgまで ※お手荷物1個あたりの重量は32kgまでです。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003403int",
+   "quote": "The total of its three dimensions must not exceed 115 cm (45 inches), and its weight combined with the personal item must not exceed 10 kg (22 lbs)."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003403int",
+   "quote": "The total of its three dimensions must not exceed 115 cm (45 inches), and its weight combined with the personal item must not exceed 10 kg (22 lbs)."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003403int",
+   "quote": "The total of its three dimensions must not exceed 115 cm (45 inches), and its weight combined with the personal item must not exceed 10 kg (22 lbs)."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003403int",
+   "quote": "The total of its three dimensions must not exceed 115 cm (45 inches), and its weight combined with the personal item must not exceed 10 kg (22 lbs)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003361dom",
+   "quote": "合計重量　10kg以内まで。座席数100席以上の飛行機の場合は、3辺の合計が115cm以内。115cm以内とは、55cm×40cm×25cmを指します。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003361dom",
+   "quote": "合計重量　10kg以内まで。座席数100席以上の飛行機の場合は、3辺の合計が115cm以内。115cm以内とは、55cm×40cm×25cmを指します。"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "personalPieces": 1,
+   "totalKg": 10,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003361dom",
+   "quote": "合計重量　10kg以内まで。座席数100席以上の飛行機の場合は、3辺の合計が115cm以内。115cm以内とは、55cm×40cm×25cmを指します。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒行李",
+   "text": "不占位嬰兒可託運 1 件，重量上限與同行大人的艙等相同，經濟艙與豪華經濟艙 23 公斤，商務艙與頭等艙 32 公斤，三邊和 203 公分以內。",
+   "scope": "international",
+   "pieces": 1,
+   "source": "https://www.jal.co.jp/jp/en/inter/baggage/checked/"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒車與安全座椅",
+   "text": "旅客本人使用的嬰兒車、搖籃、安全座椅與嬰兒搖椅可免費託運，不計入免費行李額。",
+   "scope": "international",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000031057int",
+   "quote": "Strollers, cradles, child seats, and bouncers will be checked free of charge only when used by the passenger themselves."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線嬰兒車與安全座椅",
+   "text": "同行兒童使用的嬰兒車、搖籃與安全座椅可免費託運，不計入 20 公斤額度。不占位嬰兒沒有免費行李額，也不能與同行者合併計算。",
+   "scope": "domestic",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp26101610175070735256dom",
+   "quote": "Strollers, cradles, and child seats will be checked free of charge only when used by the child traveling with the passenger."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重費與單件上限",
+   "text": "經濟艙與豪華經濟艙超過 23 公斤、各艙等超過 32 公斤的行李要付超重費，單件最重 45 公斤。倫敦、巴黎、赫爾辛基、杜拜與澳洲航線原則上不收超過 32 公斤的行李。",
+   "scope": "international",
+   "fee": "日本往來亞洲、關島、大洋洲：23–32 公斤 JPY 6,000、32–45 公斤 JPY 30,000；歐美等長程：JPY 10,000、JPY 60,000",
+   "source": "https://www.jal.co.jp/jp/en/inter/baggage/checked/",
+   "quote": "On London, Paris, Helsinki, Dubai and Australia routes, checked baggage exceeding 32 kg for one piece cannot be accepted in principle."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超大費",
+   "text": "三邊和超過 203 公分的行李要付超大費，並須事先聯絡日航。首爾金浦機場原則上不收單件超過 200×90×90 公分的行李。",
+   "scope": "international",
+   "fee": "日本往來亞洲、關島、大洋洲 JPY 10,000；歐美等長程 JPY 20,000",
+   "source": "https://www.jal.co.jp/jp/en/inter/baggage/checked/",
+   "quote": "Seoul (Gimpo) airport checked baggage exceeding 200cm×90cm×90cm for one piece cannot be accepted in principle"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超件費",
+   "text": "超過免費件數時按件收費，超件、超重、超大同時發生時費用相加。最多可託運免費件數再加 7 件。",
+   "scope": "international",
+   "fee": "每件：日本往來亞洲、關島、大洋洲 JPY 10,000；歐美等長程 JPY 20,000",
+   "source": "https://www.jal.co.jp/jp/en/inter/baggage/checked/"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線超重費",
+   "text": "國內線超過免費總重時，可付費託運到總重 100 公斤，每件不得超過 32 公斤。費用在出發當天於機場支付，不能預先購買。",
+   "scope": "domestic",
+   "fee": "每公斤 JPY 440",
+   "source": "https://www.jal.co.jp/jp/en/dom/baggage/checked/",
+   "quote": "440 yen per kilogram"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線運動器材",
+   "text": "國際線衝浪板與風浪板不能計入免費額度，須另外付費，每袋最多 2 片。高爾夫球具、滑雪用具、自行車等按一般行李計算。自行車須裝入保護袋，超大者要事先聯絡。",
+   "scope": "international",
+   "fee": "衝浪板每袋：日本往來亞洲、關島、大洋洲 JPY 10,000；其他國際線 JPY 20,000",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003727int",
+   "quote": "These items cannot be included in the free baggage allowance and will incur an additional fee."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線運動器材",
+   "text": "滑雪板、衝浪板、潛水裝備、釣竿等與一般行李適用相同的重量標準，須裝入專用袋或完整包裝。超過一般尺寸時，可收長度依機型而定。琉球空中通勤（RAC）與日本空中通勤（JAC）的小型機可能不收長型物品。",
+   "scope": "domestic",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003363dom",
+   "quote": "The weight and number of items follow the same standards as standard baggage."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線樂器",
+   "text": "符合手提尺寸的樂器可以帶上機，超過時可託運，但過大的可能不收。國際線託運樂器須事先聯絡日航客服。",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000015339int",
+   "quote": "It can be brought onboard as long as the size is within the regulations for carry-on baggage.",
+   "scope": "international"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線樂器",
+   "text": "琴盒三邊和 115 公分以內，且各邊不超過 55×40×25 公分時可當手提行李。三邊和超過 115 公分時，可選擇託運，或付特別旅客票價帶進客艙。未滿 100 席的飛機，手提上限為三邊和 100 公分。",
+   "scope": "domestic",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000004419dom",
+   "quote": "Passengers carrying onboard must pay a special passenger fee."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源（2026 年底前出發）",
+   "text": "2026 年 12 月 31 日前出發的航班適用。行動電源不得託運，每人最多帶 2 個，每個 160 Wh 以下，標示不明者拒絕運送。機上禁止用行動電源充電，也禁止用機上電源替它充電。",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000026313int",
+   "quote": "For departures up to and including December 31, 2026 (Japan time): Up to 2 per person, each rated at 160 Wh or less"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源上限降為 100 Wh",
+   "text": "日本時間 2027 年 1 月 1 日起出發的國內線與國際線航班，每人仍可帶 2 個行動電源，但每個上限降為 100 Wh。",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000026313int",
+   "quote": "For departures on or after January 1, 2027 (Japan time): Up to 2 per person, each rated at 100 Wh or less"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線改為計件制",
+   "text": "2028 年 3 月 26 日起搭乘的國內線，免費託運將由按總重計算改為 2 件、每件 23 公斤以內。超件費用另行公布。",
+   "scope": "domestic",
+   "effectiveFrom": "2028-03-26",
+   "source": "https://www.jal.co.jp/en-jp/news/general/2026/dom/260915.html",
+   "quote": "free checked baggage allowance updated to 2 pcs, up to 23 kg each"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國內線小型機手提尺寸",
+   "text": "未滿 100 席的飛機，手提行李限 45×35×20 公分、三邊和 100 公分以內。手提行李與個人物品合計仍為 10 公斤。",
+   "scope": "domestic",
+   "source": "https://faq-jp.jal.co.jp/ja/s/article/jdsp000000R0000000003361dom",
+   "quote": "座席数100席未満の飛行機の場合は、3辺の合計が100cm以内"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加贈行李額",
+   "text": "JMB FLY ON 與 JGC 會員搭乘日航自營國際線可多託運 1 件，商務艙與頭等艙合計 4 件，經濟艙與豪華經濟艙合計 3 件，每件 32 公斤以內。",
+   "scope": "international",
+   "source": "https://www.jal.co.jp/jp/en/inter/baggage/checked/"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "共掛與美加行程",
+   "text": "搭乘其他航空承運的共掛航班時，原則上依機票顯示的免費額度。往返美國或加拿大的行程，全程適用第一段行銷航空公司的行李規則。",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000003728int",
+   "quote": "The baggage rules of the marketing carrier for the first itinerary apply to the entire journey."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "國際機票內的日本國內段",
+   "text": "日本國內段與國際段開在同一張國際機票或同一個訂位代號時，國內段適用國際線的行李規則。分開訂位時，國內段仍按國內線規則。",
+   "scope": "domestic",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000015336int",
+   "quote": "If you are traveling on a domestic segment included in an international ticket, the baggage rules for international flights will apply."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物只能放貨艙託運，不能帶進客艙，須先向日航客服預約並滿 8 週。費用另計。",
+   "scope": "international",
+   "source": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000015917int",
+   "quote": "Pets will be kept in the cargo hold (bulk cargo room). They cannot be accommodated in the same cabin as passengers."
+  }
+ ],
+ "gaps": [
+  "jal.co.jp 主站對自動讀取回應 403，未繞過，核對時再試仍相同，而且搜尋額度已用完。國際線託運件數與重量、嬰兒託運額度、超重超大與超件費、會員加贈、國內線每公斤 JPY 440、2028 年變更，都只來自整理時搜尋結果顯示的官網內容，尚未能獨立核對原頁。來源為 www.jal.co.jp 的 quote 可能與原文略有出入；嬰兒、會員與超件三條原為轉述，已移除 quote。",
+  "搜尋結果中 JGC 會員頁寫經濟艙一般額度為每件 32 公斤，與託運行李頁及運送條款的 23 公斤不同。已採用後兩者。",
+  "未找到國際線有不含託運行李或只含 1 件的經濟艙票種；本次未能開啟票價規則頁逐一確認。",
+  "Class J 沒有完全對應的標準艙等，歸在豪華經濟艙，額度與普通席相同。",
+  "國內線 FAQ 註記把小型機三邊和寫成 110 公分，正文為 100 公分，且 45×35×20 合計為 100 公分，已採 100 公分。",
+  "國際線樂器的可託運尺寸，以及國內外線樂器帶進客艙的費用沒有查到數字。國內線未滿 50 席小型機的總重上限只在運送條款提及，未列入。",
+  "舊資料只列日本往來 18 個國家，現改為所有日航自營國際線，並補上國內線。"
+ ]
+}

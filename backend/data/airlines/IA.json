@@ -1,0 +1,179 @@
+{
+ "iata": "IA",
+ "name": "伊拉克航空",
+ "nameEn": "Iraqi Airways",
+ "country": "IQ",
+ "website": "https://www.iraqiairways.com.iq",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.iraqiairways.com.iq/",
+  "http://www.iraqiairways.co.uk/en/baggage_allowance.html",
+  "http://www.iraqiairways.co.uk/ia-baggage-allowance.pdf",
+  "http://www.iraqiairways.co.uk/en/dangerous_goods.html",
+  "https://shafaq.com/en/society/Iraqi-Airways-to-resume-Baghdad-Beijing-flights"
+ ],
+ "notes": "官方主站沒有公布行李額度。唯一查得到的官方數字來自英國站，只適用英國與伊拉克之間的經濟艙，出自 2017 年 2 月起實施的公告，英國站首頁至今仍掛著這份公告。主站的航點選單目前沒有英國城市，可能已不飛。其他航線與商務艙留空。訂票平台多寫經濟艙 20 至 30 公斤，彼此不一致，請以機票所列額度為準。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "IQ"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 25,
+   "source": "http://www.iraqiairways.co.uk/ia-baggage-allowance.pdf",
+   "quote": "Passengers are allowed to check in one piece of luggage (maximum weight of 25 KG) only.",
+   "notes": "2017 年公告，請以機票所列額度為準"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "IQ"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    43,
+    28,
+    23
+   ],
+   "personalPieces": 1,
+   "source": "http://www.iraqiairways.co.uk/en/baggage_allowance.html",
+   "quote": "Your hand baggage must not exceed 10 kg in weight or 43 cm x 28 cm x 23cm in size.",
+   "notes": "2017 年公告；手提包、相機、雨傘等可另帶 1 件"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "LGW"
+   ],
+   "to": [
+    "IQ"
+   ],
+   "oneWay": true,
+   "title": "倫敦蓋威克機場單件上限",
+   "text": "從倫敦蓋威克機場出發時，單件託運行李超過 25 公斤一律不收，每人也只能託運 1 件。",
+   "kg": 25,
+   "source": "http://www.iraqiairways.co.uk/en/baggage_allowance.html",
+   "quote": "Under the health and safety laws at London Gatwick airport no bag will be allowed through checking if it exceeds 25kg."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "IQ"
+   ],
+   "title": "手提行李超重費（英國航線）",
+   "text": "英國航線只能帶一件手提行李。登機門會抽查重量，超過 10 公斤須付費或減重，拒絕配合者可能不得登機。",
+   "fee": "每公斤 7.5 英鎊",
+   "source": "http://www.iraqiairways.co.uk/ia-baggage-allowance.pdf",
+   "quote": "may force the passenger to pay an excess fee of £7.50 per extra kilogram"
+  },
+  {
+   "category": "child",
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "IQ"
+   ],
+   "title": "兒童行李（英國航線）",
+   "text": "2 至 12 歲兒童的額度與成人相同，可託運 1 件 25 公斤，另帶 10 公斤手提行李。",
+   "pieces": 1,
+   "kg": 25,
+   "source": "http://www.iraqiairways.co.uk/ia-baggage-allowance.pdf",
+   "quote": "Children (from 2 years to 12 years): Are permitted a maximum baggage allowance of 25 KG (One piece of check in luggage) and 10 KG carry-on luggage."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "IQ"
+   ],
+   "title": "嬰兒行李（英國航線）",
+   "text": "未滿 2 歲的嬰兒只能帶 10 公斤手提行李，沒有託運額度，也不提供座位。",
+   "kg": 10,
+   "source": "http://www.iraqiairways.co.uk/ia-baggage-allowance.pdf",
+   "quote": "Infants (up to 2 years old) : Are permitted a maximum baggage allowance of 10 KG carry-on luggage only"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "IQ"
+   ],
+   "title": "折疊式輪椅與輔具",
+   "text": "依賴輔具的旅客可免費攜帶一台可完全折疊的輪椅、一副拐杖或其他義肢輔具。可託運，客艙有空間時也可帶上機。",
+   "source": "http://www.iraqiairways.co.uk/en/baggage_allowance.html",
+   "quote": "A fully collapsible wheelchair and/or pair of crutches and/or other prosthetic device for the passenger's use"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動輪椅",
+   "text": "電動輪椅與代步輔具只能託運，且須先取得航空公司同意。電池須斷電、端子做好絕緣，並牢固固定在輔具上。依據是英國站 2010 年的頁面，搭乘前請向航空公司確認。",
+   "source": "http://www.iraqiairways.co.uk/en/dangerous_goods.html",
+   "quote": "These will be accepted provided that the battery is disconnected, the battery terminals are insulated to prevent accidental short circuits"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動用彈藥",
+   "text": "自用的運動用彈藥須妥善裝箱，每人毛重不得超過 5 公斤，不可與其他旅客合併包裝。只能託運，須先取得航空公司同意，不收爆裂彈與燃燒彈。依據是英國站 2010 年的頁面，搭乘前請向航空公司確認。",
+   "kg": 5,
+   "source": "http://www.iraqiairways.co.uk/en/dangerous_goods.html",
+   "quote": "Your allowance is not to exceed 5 kgs / 11 lbs gross weight and must be for your own use."
+  }
+ ],
+ "gaps": [
+  "查不到商務艙、英國以外航線與伊拉克國內線的官方額度。官方訂位網站有防機器人驗證，未繞過；flyiraqiairways.com 憑證過期，只看得到搜尋摘要，且沒有寫重量。",
+  "第三方資料互相矛盾：經濟艙有 20、23、25、30 公斤，商務艙有 30、40 公斤及計件等說法，都沒有官方依據，未寫入。",
+  "查不到行動電源、一般運動器材、樂器、超大行李與託運超重費的規定。",
+  "主站訂位選單列有經濟艙、商務艙與頭等艙，但都沒有額度。familySets 只代表英國航線的經濟艙：公告對所有成人旅客寫同一額度。",
+  "英國站手提尺寸有兩種：網頁（2017 年 5 月修改）寫 43x28x23 公分，2017 年 2 月的 PDF 寫 40x30x15 公分。採較晚修改的網頁。",
+  "英國站最後的航班公告是 2021 年 7 月蓋威克飛巴格達與蘇萊曼尼亞，無法確認是否仍在營運。"
+ ],
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ]
+}

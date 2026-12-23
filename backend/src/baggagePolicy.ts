@@ -1,7 +1,7 @@
 import { isDeepStrictEqual } from 'node:util';
 import Database from 'better-sqlite3';
 import { fileURLToPath } from 'node:url';
-import type { BaggageGuide, CabinClass, FlightOffer } from './providers/types.js';
+import type { BaggageGuide, CabinClass, CarryAllowance, FlightOffer } from './providers/types.js';
 
 const cabinNames = new Map<string, CabinClass>([
   ['economy', 'economy'],
@@ -18,10 +18,85 @@ interface ReferenceRow {
   origin: string;
   destination: string;
   direct_only: number;
+  family_sets: string;
+  notes: string;
+  policy: string;
   travel_lote: string | null;
   bag_facts: string | null;
-  details: string | null;
 }
+
+interface Scored {
+  score: number;
+}
+interface CheckedRow extends Scored {
+  family: string;
+  pieces: number | null;
+  kgEach: number | null;
+  totalKg: number | null;
+  rbd: number;
+  maxCm: string | null;
+  maxLinearCm: number | null;
+}
+interface CarryRow extends Scored {
+  family: string;
+  pieces: number | null;
+  kgEach: number | null;
+  totalKg: number | null;
+  maxCm: string | null;
+  maxLinearCm: number | null;
+  personalPieces: number | null;
+  personalKg: number | null;
+  personalCm: string | null;
+  notes: string | null;
+}
+interface SpecialRow extends Scored {
+  category: string;
+  cabins: string | null;
+  families: string | null;
+  title: string;
+  text: string;
+  fee: string | null;
+  effectiveFrom: string | null;
+  source: string;
+}
+interface Route {
+  originAirport: string;
+  destinationAirport: string;
+  origin: string;
+  destination: string;
+}
+
+// Resolve the published wording of a route. A broader rule never adds to a specific one.
+const scoredRules = (table: string, columns: string, filter: string) => {
+  const rank = (side: string, end: string) => `(
+    SELECT max(rank) FROM baggage_places
+    WHERE scope_id = s.id AND side = '${side}' AND place IN (@${end}Airport, @${end}, '*'))`;
+  return `
+    SELECT ${columns}, max(
+      ifnull(${rank('from', 'origin')} + ${rank('to', 'destination')}, -1),
+      CASE WHEN s.one_way THEN -1
+        ELSE ifnull(${rank('from', 'destination')} + ${rank('to', 'origin')}, -1) END
+    ) AS score
+    FROM ${table} r JOIN baggage_scopes s ON s.id = r.scope_id
+    WHERE r.airline = @airline ${filter}
+      AND s.scope IN ('all', CASE WHEN @origin = @destination THEN 'domestic' ELSE 'international' END)
+      AND NOT EXISTS (
+        SELECT 1 FROM baggage_places WHERE scope_id = s.id AND side = 'except'
+          AND place IN (@originAirport, @origin, @destinationAirport, @destination, '*'))
+  `;
+};
+
+function mostSpecific<T extends Scored>(rows: T[]) {
+  const top = Math.max(0, ...rows.map((r) => r.score));
+  return rows.filter((r) => r.score === top);
+}
+
+function agreed<T>(values: (T | null | undefined)[]): T | undefined {
+  const [first] = values;
+  return first != null && values.every((v) => isDeepStrictEqual(v, first)) ? first : undefined;
+}
+
+const parse = (value: string | null) => (value ? JSON.parse(value) : undefined);
 
 // Do not turn a generic economy chart into a fare or a domestic baggage policy.
 function economyGuide(row: ReferenceRow, carrier: string): Partial<BaggageGuide> {
@@ -57,19 +132,59 @@ export function openBaggagePolicy(
   filename = fileURLToPath(new URL('../data/singaway.sqlite', import.meta.url)),
 ) {
   const db = new Database(filename, { readonly: true });
-  const reference = db.prepare<[CabinClass, string, string, string], ReferenceRow>(`
-    SELECT o.country AS origin, d.country AS destination, a.direct_only, r.travel_lote, r.bag_facts, c.details
+  const reference = db.prepare<[string, string, string], ReferenceRow>(`
+    SELECT o.country AS origin, d.country AS destination, ifnull(p.iata, a.iata) AS policy,
+      ifnull(p.direct_only, a.direct_only) AS direct_only,
+      ifnull(p.family_sets, a.family_sets) AS family_sets, ifnull(p.notes, a.notes) AS notes,
+      r.travel_lote, r.bag_facts
     FROM baggage_airlines a
-    LEFT JOIN baggage_reference r ON a.iata = r.iata
-    LEFT JOIN baggage_cabins c ON a.iata = c.airline AND c.cabin = ?
+    LEFT JOIN baggage_airlines p ON p.iata = a.follows
+    LEFT JOIN baggage_reference r ON r.iata = ifnull(p.iata, a.iata)
     JOIN baggage_airports o ON o.iata = ?
     JOIN baggage_airports d ON d.iata = ?
     WHERE a.iata = ?
   `);
-  const rules = db.prepare<[string, CabinClass, string, string], BaggageGuide['rules'][number]>(`
-    SELECT family, pieces, kg_each AS kgEach, total_kg AS totalKg FROM baggage_rules
-    WHERE airline = ? AND cabin = ? AND origin = ? AND destination = ?
-  `);
+  type Query = Route & { airline: string; cabin: CabinClass };
+  const checkedRules = db.prepare<[Query], CheckedRow>(
+    scoredRules(
+      'baggage_rules',
+      'family, pieces, kg_each AS kgEach, total_kg AS totalKg, rbd, max_cm AS maxCm, max_linear_cm AS maxLinearCm',
+      'AND r.cabin = @cabin',
+    ) + 'ORDER BY family',
+  );
+  const carryRules = db.prepare<[Query], CarryRow>(
+    scoredRules(
+      'baggage_carry',
+      `family, pieces, kg_each AS kgEach, total_kg AS totalKg, max_cm AS maxCm,
+       max_linear_cm AS maxLinearCm, personal_pieces AS personalPieces, personal_kg AS personalKg,
+       personal_cm AS personalCm, r.notes`,
+      'AND r.cabin = @cabin',
+    ) + 'ORDER BY family',
+  );
+  const specialRules = db.prepare<[Route & { airline: string }], SpecialRow>(
+    scoredRules(
+      'baggage_special',
+      'category, cabins, families, title, text, fee, effective_from AS effectiveFrom, source',
+      '',
+    ) + 'ORDER BY r.id',
+  );
+
+  function carryLimits(row: CarryRow): CarryAllowance {
+    return {
+      family: row.family,
+      ...(row.pieces != null && { carryPieces: row.pieces }),
+      ...(row.kgEach != null && { carryKgEach: row.kgEach }),
+      ...(row.totalKg != null && { carryTotalKg: row.totalKg }),
+      ...(row.maxCm && { carryCm: parse(row.maxCm) }),
+      ...(row.maxLinearCm != null && { carryLinearCm: row.maxLinearCm }),
+      ...(row.personalPieces != null && { personalPieces: row.personalPieces }),
+      ...(row.personalKg != null && { personalKg: row.personalKg }),
+      ...(row.personalCm
+        ? { personalItem: parse(row.personalCm) }
+        : row.personalPieces === 0 && { personalItem: 'none' as const }),
+      ...(row.notes && { notes: row.notes }),
+    };
+  }
 
   function single(
     offer: Pick<FlightOffer, 'provider' | 'segments' | 'extensions'>,
@@ -97,64 +212,70 @@ export function openBaggagePolicy(
       )
     )
       return;
-    const row = reference.get(cabin, s.originCode, s.destinationCode, carrier);
+    const row = reference.get(s.originCode, s.destinationCode, carrier);
     if (!row) return;
-    const matches = rules.all(carrier, cabin, row.origin, row.destination);
-    const international = row.origin !== row.destination;
-    const raw = row.details && JSON.parse(row.details);
+    const query: Query = {
+      airline: row.policy,
+      cabin,
+      originAirport: s.originCode,
+      destinationAirport: s.destinationCode,
+      origin: row.origin,
+      destination: row.destination,
+    };
+    const checked = mostSpecific(checkedRules.all(query).filter((r) => r.score >= 0));
+    const carry = mostSpecific(carryRules.all(query).filter((r) => r.score >= 0));
     if (
-      raw?.airportPair &&
-      ![s.originCode, s.destinationCode].every((code) => raw.airportPair.includes(code))
-    )
-      return;
-    // Domestic travel may follow different rules even in the same cabin.
-    if (!international && raw?.domestic?.country === row.origin) {
-      const { country, ...local } = raw.domestic;
-      return { carrier, cabin, directOnly: !!row.direct_only, rules: matches, ...local };
-    }
-    const inScope = raw?.domesticCountry
-      ? !international && row.origin === raw.domesticCountry
-      : international;
-    const details = inScope ? raw : undefined;
-    if (
-      !matches.length &&
-      !details &&
+      !checked.length &&
+      !carry.length &&
       (cabin !== 'economy' || (!row.travel_lote && !row.bag_facts))
     )
       return;
+    const families = new Set(checked.map((r) => r.family));
+    const verified = (JSON.parse(row.family_sets) as { cabin: string; families: string[] }[]).find(
+      (set) => set.cabin === cabin && set.families.every((f) => families.has(f)),
+    )?.families;
     const guide: BaggageGuide = {
       carrier,
       cabin,
       directOnly: !!row.direct_only,
-      rules: matches,
-      ...(cabin === 'economy' ? economyGuide(row, carrier) : {}),
+      rules: checked.map(({ family, pieces, kgEach, totalKg, rbd }) => ({
+        family,
+        pieces,
+        kgEach,
+        totalKg,
+        ...(rbd && { rbd: true }),
+      })),
+      ...(verified && { verifiedFamilies: verified }),
+      ...(cabin === 'economy' ? economyGuide(row, row.policy) : {}),
     };
-    if (details) {
-      const {
-        airportPair,
-        domestic,
-        checkedKgEach,
-        checkedLinearCm,
-        personalCm,
-        domesticCountry,
-        overrides,
-        ...carry
-      } = details;
-      for (const { from, between, skip, ...change } of overrides ?? []) {
-        const matchesRoute = between
-          ? between.includes(row.origin) && between.includes(row.destination)
-          : from === row.origin;
-        if (!matchesRoute) continue;
-        if (skip) return;
-        Object.assign(carry, change);
-      }
-      // A limit omitted from a route-dependent cabin policy cannot be filled by a generic chart.
-      delete guide.carryKgEach;
-      delete guide.carryTotalKg;
-      Object.assign(guide, carry);
-      guide.personalItem = personalCm ?? guide.personalItem;
-      guide.linearCm = checkedLinearCm ?? guide.linearCm;
-      guide.standardKg = checkedKgEach ?? guide.standardKg;
+    const included = checked.filter((r) => r.pieces !== 0);
+    if (included.length) {
+      // Published route rules win over a generic chart, including its missing limits.
+      guide.standardKg = agreed(included.map((r) => r.kgEach));
+      guide.checkedCm = agreed(included.map((r) => r.maxCm).map(parse)) ?? guide.checkedCm;
+      guide.linearCm = agreed(included.map((r) => r.maxLinearCm)) ?? guide.linearCm;
+    }
+    if (carry.length) {
+      const limits = carry.map((r) => carryLimits(r));
+      for (const key of [
+        'carryKgEach',
+        'carryTotalKg',
+        'carryCm',
+        'carryLinearCm',
+        'carryIncluded',
+        'personalKg',
+      ] as const)
+        delete guide[key];
+      // Without a fare name, state only what every fare of the cabin has in common.
+      const { family, ...first } = limits[0];
+      const shared = Object.fromEntries(
+        Object.entries(first).filter(([key, value]) =>
+          limits.every((l) => isDeepStrictEqual(l[key as keyof CarryAllowance], value)),
+        ),
+      );
+      Object.assign(guide, shared);
+      if (limits.length > 1 && limits.some((l) => !isDeepStrictEqual({ ...l, family }, limits[0])))
+        guide.carryRules = limits;
     }
     return guide;
   }
@@ -179,5 +300,30 @@ export function openBaggagePolicy(
       flightNumbers: segments.map((s) => s.flightNumber.replace(/\s/g, '').toUpperCase()),
     };
   }
-  return { lookup, close: () => db.close() };
+
+  /** Rules that depend on the traveller or the item, loaded when the details are opened. */
+  function special(carrier: string, originAirport: string, destinationAirport: string, cabin: CabinClass) {
+    const row = reference.get(originAirport, destinationAirport, carrier);
+    if (!row) return;
+    const rules = specialRules
+      .all({
+        airline: row.policy,
+        originAirport,
+        destinationAirport,
+        origin: row.origin,
+        destination: row.destination,
+      })
+      .filter((r) => r.score >= 0 && (!r.cabins || JSON.parse(r.cabins).includes(cabin)))
+      .map(({ category, title, text, fee, families, effectiveFrom, source }) => ({
+        category,
+        title,
+        text,
+        ...(fee && { fee }),
+        ...(families && { families: JSON.parse(families) as string[] }),
+        ...(effectiveFrom && { effectiveFrom }),
+        source,
+      }));
+    return { carrier, policy: row.policy, notes: row.notes, rules };
+  }
+  return { lookup, special, close: () => db.close() };
 }

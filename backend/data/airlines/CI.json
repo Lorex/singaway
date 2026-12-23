@@ -1,0 +1,565 @@
+{
+ "iata": "CI",
+ "name": "中華航空",
+ "nameEn": "China Airlines",
+ "country": "TW",
+ "website": "https://www.china-airlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/checked-baggage",
+  "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/carry-on-baggage?tab=BasicRegulationsTab",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/carry-on-baggage?tab=SpecialItemsTab",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/special-baggage?tab=sportingequipment",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/special-baggage?tab=musicalinstruments",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/special-baggage?tab=mobilityaids",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/dangerous-goods?tab=LithiumBatteries",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/excess-baggage",
+  "https://www.china-airlines.com/tw/zh/itinerary-booking/add-ons/purchase-excess-baggage",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/pet-transport",
+  "https://cms-externalcontent-prod.s3.ap-northeast-1.amazonaws.com/ci/announcement/20261006-EB-en.pdf",
+  "https://www.china-airlines.com/us/en/itinerary-booking/exclusive-offers/latest-events/global-student-promotion",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/announcements",
+  "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/inflight-safety-and-health-care/inflight-safety-care"
+ ],
+ "notes": "適用華航自營國際線。經濟艙依票種與航程（亞洲短程、美加歐澳紐長程、紐澳之間）區分，豪經與商務全航線同額度。聯營航班依實際承運航空規定。台灣國內線由華信航空營運，不在此列。超件費以 2026 年 10 月 16 日起開票的費率為準。超額行李頁與加購行李頁的內容取自搜尋引擎對官網頁面的摘要。實際額度以電子機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "特惠",
+    "基本",
+    "標準",
+    "靈活"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "特惠",
+    "Basic",
+    "基本"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "Short Haul (Within Asia): Discount / Basic \"1 piece 23 kg (50 lbs) / piece\"; Standard / Flex \"2 pieces 23 kg (50 lbs) / piece\""
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "標準",
+    "Flex",
+    "靈活",
+    "Reward Ticket",
+    "酬賓機票"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "Short Haul (Within Asia): Discount / Basic \"1 piece 23 kg (50 lbs) / piece\"; Standard / Flex \"2 pieces 23 kg (50 lbs) / piece\""
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "特惠"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "@EUROPE",
+    "@AUSTRALIA_NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "Long Haul: Discount \"1 piece 23 kg (50 lbs) / piece\"; Basic / Standard / Flex \"2 pieces 23 kg (50 lbs) / piece\""
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "基本",
+    "Standard",
+    "標準",
+    "Flex",
+    "靈活",
+    "Reward Ticket",
+    "酬賓機票"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "@EUROPE",
+    "@AUSTRALIA_NZ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "Long Haul: Discount \"1 piece 23 kg (50 lbs) / piece\"; Basic / Standard / Flex \"2 pieces 23 kg (50 lbs) / piece\""
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "特惠",
+    "Basic",
+    "基本"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 0,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "Trans-Tasman: Discount / Basic \"0 piece\"; Standard / Flex \"1 piece 23 kg (50 lbs) / piece\""
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "標準",
+    "Flex",
+    "靈活",
+    "Reward Ticket",
+    "酬賓機票"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "Trans-Tasman: Discount / Basic \"0 piece\"; Standard / Flex \"1 piece 23 kg (50 lbs) / piece\""
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 28,
+   "maxLinearCm": 158,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "2 pieces 28 kg (61 lbs) / piece"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "2 pieces 32 kg (70 lbs) / piece"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/carry-on-baggage?tab=BasicRegulationsTab",
+   "notes": "個人物品三邊合計上限 85 公分，超過則計入手提行李。",
+   "quote": "不可超過 7 公斤（15 磅）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/carry-on-baggage?tab=BasicRegulationsTab",
+   "notes": "個人物品三邊合計上限 85 公分，超過則計入手提行李。",
+   "quote": "不可超過 7 公斤（15 磅）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/carry-on-baggage?tab=BasicRegulationsTab",
+   "notes": "個人物品三邊合計上限 85 公分，超過則計入手提行李。",
+   "quote": "不可超過 7 公斤（15 磅）"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒可免費託運 1 件行李，尺寸與重量上限和同艙等成人相同。占位嬰兒與兒童的額度與成人相同。",
+   "pieces": 1,
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "1 件每件行李尺寸 / 重量與同艙等之成人相同"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車或安全座椅",
+   "text": "帶嬰兒或兒童同行時，可另外免費託運 1 部摺疊式嬰兒車或 1 張兒童安全座椅，兩者只能擇一。",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "一部摺疊式嬰兒車或兒童安全座椅兩者僅能擇一"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超重費",
+   "text": "單件超過免費限重但在 32 公斤以內，加收 0.5 件超額行李費。超過 32 公斤原則上不收，特殊物品須在起飛前至少 48 小時聯絡訂位組並取得同意，32 至 45 公斤收 3 件費用。超過 45 公斤只能走貨運。",
+   "kg": 32,
+   "fee": "23（豪經 28）至 32 公斤：0.5 件費；32 至 45 公斤：3 件費",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/excess-baggage"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超大費",
+   "text": "託運行李三邊合計上限為 158 公分。158 至 203 公分加收 1 件超額行李費，超過 203 公分加收 2 件。超過 292 公分時，只有貨艙裝得下才受理。",
+   "maxLinearCm": 158,
+   "fee": "158 至 203 公分：1 件費；超過 203 公分：2 件費",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/excess-baggage"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超件費（機場收費）",
+   "text": "台灣出發單程每件：日韓、港、中國、東南亞主要航點、帛琉與關島 160 美元，澳紐與印度 210 美元，美西、紐約、溫哥華、倫敦、法蘭克福、羅馬等第三區 240 美元，其他北美與歐洲航點 270 美元。適用 2026 年 10 月 16 日起開立的機票，其他起訖點另有費率。",
+   "fee": "每件 USD 160 / 210 / 240 / 270；中南美 290、緬甸 340",
+   "effectiveFrom": "2026-10-16",
+   "source": "https://cms-externalcontent-prod.s3.ap-northeast-1.amazonaws.com/ci/announcement/20261006-EB-en.pdf",
+   "quote": "Excess Baggage Charge (USD) … Taiwan 160 210 240 270 290 340"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "NZ"
+   ],
+   "title": "紐澳之間超件費",
+   "text": "澳洲與紐西蘭之間的航段，超件費每件 50 美元，預購每件 48 美元。",
+   "fee": "機場 USD 50／件；預購 USD 48／件",
+   "effectiveFrom": "2026-10-16",
+   "source": "https://cms-externalcontent-prod.s3.ap-northeast-1.amazonaws.com/ci/announcement/20261006-EB-en.pdf",
+   "quote": "Between Australia and New Zealand shall charge USD 50/per PC"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購額外行李",
+   "text": "開票後到起飛前 4 小時可在官網預購，享 95 折，每人每航段限購一次、最多 5 件。台灣出發每件：日韓、港、中國、東南亞主要航點、帛琉與關島 152 美元，澳紐與印度 200 美元，美西、紐約、倫敦等第三區 228 美元。限全程搭乘華航或華信自營航班，超大、超重、運動器材與寵物不適用。",
+   "fee": "每件 USD 152 / 200 / 228",
+   "effectiveFrom": "2026-10-16",
+   "source": "https://cms-externalcontent-prod.s3.ap-northeast-1.amazonaws.com/ci/announcement/20261006-EB-en.pdf",
+   "quote": "Prepaid Excess Baggage Charge (USD) … Taiwan 152 200 228"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材計入免費託運件數，須在訂位時告知。高爾夫球具、腳踏車、滑雪、潛水、釣魚、衝浪板等指定項目只限重量，不限總尺寸。未列名的運動器材三邊合計超過 292 公分時收 2 件超額行李費，且貨艙裝得下才受理。同一套分開包裝時依件數計費。",
+   "maxLinearCm": 292,
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/special-baggage?tab=sportingequipment"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器在 100×36×23 公分、7 公斤以內可當手提行李。託運樂器計入免費件數，三邊合計超過 292 公分時收 2 件超額行李費。大提琴等大型樂器可另購座位放置，或改為託運。",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/special-baggage?tab=musicalinstruments",
+   "quote": "超過292公分 (115英吋) 時才需支付2件超額行李費用"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池數量",
+   "text": "行動電源只能手提，每人最多 2 個，每個不得超過 100 瓦時，超過即禁止上機。備用鋰電池 100 瓦時以下與行動電源合計最多 20 個；101 至 160 瓦時須經華航同意，每人最多 2 個。備用電池一律不得託運。",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/dangerous-goods?tab=LithiumBatteries",
+   "quote": "若同時攜帶備用鋰電池 (≤ 100 瓦時 (Wh) / 2 克)，合計不得超過 20 個。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機上禁用行動電源",
+   "text": "行動電源與備用鋰電池在航程中全程禁止使用及充電，建議不要放進座位上方的行李櫃。",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/inflight-safety-and-health-care/inflight-safety-care",
+   "quote": "行動電源及備用鋰電池於本公司航班全程禁止使用及充電"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱",
+   "text": "電池可拆卸的智慧行李箱託運時，須先取出電池並隨身手提。電池不可拆卸且超過 2.7 瓦時（或鋰含量超過 0.3 克）時，禁止手提與託運。",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/dangerous-goods?tab=LithiumBatteries"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "行動不便旅客的輪椅、電動車與輔助器具可免費託運，不另收費。",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/special-baggage?tab=mobilityaids",
+   "quote": "行動輔具可納入免費託運行李額度不另行收費。"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "華夏會員加額",
+   "text": "金卡與翡翠卡會員可多託運 1 件，晶鑽卡可多託運 2 件，每件限重依搭乘艙等。只適用華航與華信自營的國際航班。",
+   "source": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "僅限於搭乘華航/華信航空自營之國際航班"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "學生與打工度假加額",
+   "text": "完成華夏會員學生或打工度假身分驗證並在官網購票，經濟艙與豪經艙可多託運 1 件，特惠票（L 艙）除外。限華航與華信自營航班，聯營航班、延伸航點與中途停留不適用。",
+   "cabins": [
+    "economy",
+    "premium_economy"
+   ],
+   "pieces": 1,
+   "source": "https://www.china-airlines.com/us/en/itinerary-booking/exclusive-offers/latest-events/global-student-promotion",
+   "quote": "Extra ONE piece of baggage . (L class not applicable)."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運",
+   "text": "只收犬、貓，不能算進免費託運額度，須在起飛前 48 小時預訂，每位占位旅客最多 2 籠。台灣往返日韓、東南亞等第一區，32 公斤以下 400 美元；美西、紐約、倫敦等第三區 600 美元，超過 32 公斤費用更高。台灣往返香港不受理，B738 與 32C 機型也不收。",
+   "fee": "32 公斤以下 USD 400 / 525 / 600；超過 32 公斤 USD 640 / 840 / 960",
+   "effectiveFrom": "2026-10-16",
+   "source": "https://cms-externalcontent-prod.s3.ap-northeast-1.amazonaws.com/ci/announcement/20261006-EB-en.pdf",
+   "quote": "Rates for Pets Weighing 32 kg or Less … Taiwan 400 525 600"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "首段由加拿大航空承運",
+   "text": "同一張機票的第一段由加拿大航空營運時，全程改用加拿大航空的行李規定與超額費率：商務艙 2 件各 32 公斤，經濟艙 1 件 23 公斤。",
+   "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/checked-baggage",
+   "quote": "should be applied for the entire journey on the same ticket"
+  }
+ ],
+ "gaps": [
+  "華航官網對一般程式下載回 403，改以網頁擷取工具讀取，引文以頁面擷取結果為準。",
+  "超額行李頁與加購行李頁擷取時內容被截斷，超重、超大級距與預購條件取自搜尋引擎對官網頁面的摘要。",
+  "官網只寫短程線為往返亞洲地區，沒有說明帛琉、關島屬於短程或長程，因此這兩地的經濟艙額度留空。",
+  "託運行李頁寫單件超過 32 公斤不收，超額行李頁則列 32 至 45 公斤經核准可收 3 件費用，已合併說明。",
+  "樂器超大門檻有兩種說法：特殊行李頁為 292 公分收 2 件，一則未能確認日期的旅客須知為 158 公分收 1 件，採用特殊行李頁。",
+  "學生加額的開票期限各國頁面不同：美國與英國頁為 2027/12/31，紐西蘭與中國頁為 2026/12/31。",
+  "查不到不占位嬰兒的手提額度、移工或海員加額，以及小型機的件數限制。",
+  "豪經與商務艙的票種為基本、標準、靈活與酬賓機票，額度全部相同，因此以全票種一筆表示。",
+  "團體票（G 艙）的託運額度官網未列。",
+  "預購的 4 小時期限與 5 件上限，取自搜尋引擎對加購行李頁的摘要；台灣出發各區費率以官方費率表 PDF 核對無誤。",
+  "官方公告頁的公告清單無法載入，另以搜尋確認，沒有查到 2027 年起的免費額度變更。"
+ ]
+}

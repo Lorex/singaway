@@ -1,0 +1,264 @@
+{
+ "iata": "DA",
+ "name": "德安航空",
+ "nameEn": "Daily Air",
+ "country": "TW",
+ "website": "https://www.dailyair.com.tw",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.dailyair.com.tw/dailyair/page/Downloads/20260304%20%20%E5%9C%8B%E5%85%A7%E7%B7%9A%E8%88%AA%E7%A9%BA%E4%B9%98%E5%AE%A2%E9%81%8B%E9%80%81%E5%AE%9A%E5%9E%8B%E5%8C%96%E5%A5%91%E7%B4%84.pdf",
+  "https://www.dailyair.com.tw/dailyair/page/Consignment/",
+  "https://www.dailyair.com.tw/dailyair/page/BoardingMatters/",
+  "https://www.dailyair.com.tw/dailyair/page/FareInfo/",
+  "https://www.dailyair.com.tw/dailyair/page/OrderService/",
+  "https://www.dailyair.com.tw/dailyair/page/QAndA/",
+  "https://www.dailyair.com.tw/Dailyair/Files/News/541_020260330102551/20260330%20%E6%AB%83%E6%AA%AF%E5%85%AC%E5%91%8A(%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90%E6%94%9C%E5%B8%B6%E5%8F%8A%E4%BD%BF%E7%94%A8%E8%A6%8F%E5%AE%9A)_page-0001.jpg"
+ ],
+ "notes": "德安航空只飛台灣離島國內線（台東－蘭嶼、台東－綠島、高雄－七美、高雄－望安、澎湖－七美），全機為 19 人座 DHC6-400，只有經濟艙，各票種託運額度相同。託運額度依國內線航空乘客運送定型化契約為 10 公斤。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "source": "https://www.dailyair.com.tw/dailyair/page/Downloads/20260304%20%20%E5%9C%8B%E5%85%A7%E7%B7%9A%E8%88%AA%E7%A9%BA%E4%B9%98%E5%AE%A2%E9%81%8B%E9%80%81%E5%AE%9A%E5%9E%8B%E5%8C%96%E5%A5%91%E7%B4%84.pdf",
+   "quote": "乘客之免費託運行李額度為十公斤，超過時航空公司得另外收費。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    35,
+    30,
+    25
+   ],
+   "source": "https://www.dailyair.com.tw/dailyair/page/BoardingMatters/",
+   "quote": "DHC6-400型機乘客隨身攜帶之手提行李以一件行李為限，重量不超過七公斤，且尺寸不得超過長＊寬＊高（35*30*25）公分（個人物品不列入此範圍）"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "超重行李費",
+   "text": "超過 10 公斤的部分按公斤計費，費率依航線而定。在離島購買離島出發的航段可享免稅費率，每公斤約 8 至 14 元。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/FareInfo/",
+   "quote": "國內線每位乘客之免費託運行李額度為10KG，超重部份則依上表規定費率計收。",
+   "scope": "domestic",
+   "fee": "每公斤含稅：台東－蘭嶼 TWD 11、台東－綠島 TWD 8、高雄－七美 TWD 14、高雄－望安 TWD 15、澎湖－七美 TWD 8"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "單件重量上限",
+   "text": "託運行李單件達 30 公斤或以上，航空公司得拒絕收運。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/Consignment/",
+   "quote": "行李託運單件超過（含）30公斤或包裝超過前後貨艙門之最大尺寸…得拒絕接受",
+   "scope": "domestic",
+   "kg": 30
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "貨艙門尺寸上限",
+   "text": "託運物品不得超過貨艙門尺寸：前貨艙門 77×73×65 公分，後貨艙門 71×98×95 公分，超過可能無法收運。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/Consignment/",
+   "quote": "前貨艙門尺寸不得超過長X寬X高77*73*65公分，後貨艙門尺寸不得超過長X寬X高71*98*95公分",
+   "scope": "domestic"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "小飛機的手提行李放置規定",
+   "text": "機上沒有座位上方置物櫃，手提行李須放在前座椅下方。第一排（1A、1C、1D）旅客的手提行李一律放貨艙，不能帶上機。筆電、皮包等個人物品不計入手提行李。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/BoardingMatters/",
+   "quote": "第一排（1A、1C、1D）乘客之手提行李一律放置於貨艙，不可攜帶上機。",
+   "scope": "domestic"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "客滿時的額外託運限制",
+   "text": "19 人座小飛機客滿時，每人託運以 10 公斤為原則。能否加付超重費多帶行李，由當班貨艙裝載狀況決定。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/QAndA/",
+   "quote": "惟客滿時每人限重以10公斤為原則，並依當班機貨艙裝載狀況決定是否可託運額外之行李且酌收行李超重費。",
+   "scope": "domestic",
+   "kg": 10
+  },
+  {
+   "category": "infant",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "嬰兒車與兒童座椅",
+   "text": "嬰兒車和輕便式手提嬰兒籃須託運。兒童安全座椅要另購座位，並有 FAA 認可標籤、不超過 40×40×70 公分，才能在機上使用，否則須託運。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/OrderService/",
+   "quote": "本公司接受搭機乘客自行攜帶經認證合格「兒童安全座椅」，且需另外為乘坐「兒童安全座椅」的嬰兒或兒童購買座位。…如不符合客艙座椅尺寸規定則視為手提行李，應辦理託運。",
+   "scope": "domestic"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "輪椅與助行器",
+   "text": "自備輪椅視同大件行李，一律放貨艙。機型貨艙空間有限，無法載運動力輪椅。助步器須託運，單支拐杖可帶進客艙沿艙壁放置。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/OrderService/",
+   "quote": "本公司DHC6-400機型，因貨艙空間限制無法安置動力輪椅。",
+   "scope": "domestic"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "title": "運動器材須託運",
+   "text": "球棒、高爾夫球桿、滑板、釣魚竿、划槳、冰鞋等運動用品不能手提上機，須託運並計入 10 公斤額度，單件不得達 30 公斤，也不能超過貨艙門尺寸。充氣的潛水氣瓶屬危險物品，禁止載運。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/Consignment/",
+   "quote": "運動用品類｜如棒球棒、高爾夫球桿、曲棍球棍、板球球板、撞球桿、滑板、愛斯基摩划艇和獨木舟划槳、冰球球桿、釣魚竿…（應放置於託運行李內）"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "樂器",
+   "text": "小型樂器須裝在堅固硬殼箱，能放進前座椅下方才可手提，每人限一件。大型樂器放不進貨艙時可加購座位，大提琴箱不超過 45×28×135 公分、30 公斤，每航班只收一件。軟袋包裝的樂器不能託運。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/BoardingMatters/",
+   "quote": "大型樂器…得以購買額外的座位放置客艙，且須接受「客艙座椅前」直立式固定模式，每航班僅限辦理一件CBBG大型樂器。",
+   "scope": "domestic"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "行動電源",
+   "text": "每位旅客最多攜帶 2 個行動電源，飛行途中禁止用行動電源為任何電子設備充電。",
+   "source": "https://www.dailyair.com.tw/Dailyair/Files/News/541_020260330102551/20260330%20%E6%AB%83%E6%AA%AF%E5%85%AC%E5%91%8A(%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90%E6%94%9C%E5%B8%B6%E5%8F%8A%E4%BD%BF%E7%94%A8%E8%A6%8F%E5%AE%9A)_page-0001.jpg",
+   "quote": "每位旅客最多僅可攜帶2個行動電源。飛行途中禁止使用行動電源為任何電子設備充電。",
+   "scope": "domestic"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "電動代步工具禁止載運",
+   "text": "電動滑板、平衡車、獨輪車、可騎乘行李箱等以鋰電池驅動的小型代步工具，不論有沒有裝電池，都不能手提或託運，卸下的電池也不收。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/Consignment/",
+   "quote": "基於安全考量無論是否含鋰電池，本公司一律禁止以手提或託運方式運送（包含卸下之鋰電池，不管其鋰電池容量為多少瓦特小時）。",
+   "scope": "domestic"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "榴槤與氧氣裝備",
+   "text": "榴槤等氣味強烈的物品禁止攜帶上機和託運。氧氣裝備不能帶進客艙，須放空氣體後才能託運。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/BoardingMatters/",
+   "quote": "榴槤有強烈氣味，為維持服務品質及乘客權益，禁止攜帶上機及托運。",
+   "scope": "domestic"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "title": "寵物託運",
+   "text": "寵物不能進客艙，只能託運，每航班限一籠一隻，寵物 10 公斤以下，籠具不超過 50×32×38 公分。貨艙沒有空調，寵物不適用免費行李額度，費用須洽航空公司。",
+   "source": "https://www.dailyair.com.tw/dailyair/page/Consignment/",
+   "quote": "每一航班僅限「一籠」，每「一籠」限10公斤(含)以下寵物「一隻」",
+   "scope": "domestic"
+  }
+ ],
+ "gaps": [
+  "官網沒有列出不占位嬰兒的託運行李額度。",
+  "官網沒有衝浪板、自行車等運動器材的收費或尺寸專則，只有禁止手提的器材清單、貨艙門尺寸與 30 公斤單件上限。",
+  "行動電源公告沒有寫瓦特小時上限，也沒有寫能否託運。",
+  "問與答頁列出的部分超重費（例如台東－蘭嶼 10 元、高雄－望安 14 元）與票價資訊頁不同，採用票價資訊頁的費率表。",
+  "手提行李尺寸：定型化契約寫個人合計一件七公斤，搭機事項頁另說明個人物品不計入，但沒有列出個人物品的件數與尺寸。",
+  "兒童安全座椅：搭機事項頁寫請辦理託運，訂位服務頁寫購買座位並符合尺寸與認證即可使用，採用內容較完整的訂位服務頁。"
+ ]
+}

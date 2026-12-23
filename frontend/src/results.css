@@ -1643,6 +1643,38 @@ p.error {
   line-height: 1.55;
   font-variant-numeric: tabular-nums;
 }
+.special-bags {
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+  font-size: 13px;
+}
+.special-bags summary {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted);
+  cursor: pointer;
+}
+.special-bags[open] summary svg {
+  transform: rotate(180deg);
+}
+.special-bags h4 {
+  margin: 10px 0 2px;
+  font-size: 13px;
+}
+.special-bags p {
+  margin: 0 0 6px;
+  line-height: 1.55;
+}
+.special-bags small {
+  display: block;
+  color: var(--muted);
+}
+.special-bags a {
+  color: var(--teal);
+  white-space: nowrap;
+}
 .bag-info + .bag-info {
   margin-top: 10px;
   padding-top: 10px;

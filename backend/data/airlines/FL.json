@@ -1,0 +1,240 @@
+{
+ "iata": "FL",
+ "name": "Fly Lili",
+ "nameEn": "Fly Lili",
+ "country": "RO",
+ "website": "https://www.flylili.com",
+ "status": "charter",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flylili.com/en/baggage",
+  "https://www.flylili.com/en/travel-classes",
+  "https://www.flylili.com/en/infants",
+  "https://www.flylili.com/en/pets",
+  "https://www.flylili.com/en/sport-equipment",
+  "https://www.flylili.com/en/charter",
+  "https://www.flylili.com/en/taxes-and-fees",
+  "https://www.flylili.com/en/travel-compliance-hub",
+  "https://en.wikipedia.org/wiki/Fly_Lili"
+ ],
+ "notes": "目前以包機與代飛為主。維基百科引述 airways.cz 報導，該公司於 2024 年 12 月宣布，2025 年 1 月 9 日前結束布拉索夫的全部定期航線，此後查無恢復定期客運的消息。以下是官網仍刊登的票價、收費與行李規則，運送條款為 2024 年 5 月 6 日生效版，原為自售定期航班而寫。包機的行李額度請以旅行社或包機合約為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Comfort",
+    "Premium"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.flylili.com/en/baggage",
+   "quote": "If you have opted for a travel class that does not includes hold baggage (Basic or Comfort) you can add your hold baggage by upgrading to Premium travel class."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    80,
+    30
+   ],
+   "source": "https://www.flylili.com/en/baggage",
+   "quote": "Maximum weight allowed is 23 kg. Maximum dimensions allowed are 100 x 80 x 30 cm Included in the Premium travel class"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalKg": 6,
+   "personalCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.flylili.com/en/travel-classes",
+   "quote": "Big Cabin Bag (10kg)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度與嬰兒車",
+   "text": "未滿 2 歲的嬰兒可免費託運 1 件 23 公斤行李，沒有手提額度。託運嬰兒車會占用這 1 件，其他行李須付費。輕型折疊嬰兒車折起後符合手提尺寸，可由同行成人另外帶上機。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.flylili.com/en/infants",
+   "quote": "Infants traveling under infant services are entitled to a baggage allowance of 23 kg for checked bag."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "2 至 5 歲兒童的嬰兒車",
+   "text": "同行兒童年滿 2 歲、在 5 歲以下時，每名兒童可免費攜帶 1 台嬰兒車。",
+   "source": "https://www.flylili.com/en/travel-compliance-hub",
+   "quote": "Passengers travelling with children between the ages of 2 (two) and 5 (five) years are entitled to bring one stroller per child free of charge."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購行李與升級票種",
+   "text": "Basic 與 Comfort 不含託運行李，可加購 23 公斤行李，每件 50 歐元，每人最多 4 件；也可付費升級到 Premium。大型手提已含在所有票種，35 歐元是另外加購的價格。託運重量不可合併。",
+   "fee": "託運 50 EUR／件；大型手提 35 EUR；升級 Premium 70–100 EUR",
+   "source": "https://www.flylili.com/en/taxes-and-fees",
+   "quote": "Allowed(up to 4 pieces / passenger)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "託運行李超過 23 公斤要付超重費 30 歐元，只能在機場支付。單件不得超過 32 公斤。",
+   "kg": 32,
+   "fee": "30 EUR",
+   "source": "https://www.flylili.com/en/baggage",
+   "quote": "one piece of baggage may not exceed 32 kg"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "自行車、滑雪、高爾夫、衝浪與潛水等器材須付費託運並妥善包裝，專頁列每件上限 32 公斤、三邊總和 158 公分。運送條款則寫不得超過 23 公斤，超過前請先確認。不收電動自行車及使用鋰電池的運動器材。",
+   "kg": 32,
+   "source": "https://www.flylili.com/en/sport-equipment",
+   "quote": "Maximum dimensions per piece: 158 cm (length + width + height)",
+   "fee": "50 EUR"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "只收貓狗，連同籠子最重 8 公斤，籠子上限 55×40×20 公分，免費帶進客艙，不占手提額度。須滿 12 週大，往德國須滿 15 週。每班最多 5 隻，須事先申請，不提供貨艙運送。",
+   "fee": "免費",
+   "source": "https://www.flylili.com/en/pets",
+   "quote": "do not exceed a maximum weight of 8 (eight) kg, can be carried as extra hand luggage"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器符合手提尺寸與重量時可帶上機，須裝在保護盒內。大提琴、吉他等較大樂器可加購座位，最重 40 公斤；也可裝硬盒託運，超出額度要付超額費用。",
+   "fee": "費用依情況而定",
+   "source": "https://www.flylili.com/en/travel-compliance-hub",
+   "quote": "Musical instruments must be carried in a protective case."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池裝置與備用電池",
+   "text": "筆電、手機、平板、電子菸等含鋰電池的裝置，以及備用鋰電池，都要放在手提行李帶進客艙。",
+   "source": "https://www.flylili.com/en/travel-compliance-hub",
+   "quote": "watches or spare lithium batteries must be carried as carry-on baggage in the passenger cabin"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具與醫療用品",
+   "text": "行動不便旅客於起飛前 48 小時通知，可免費託運 1 件輔具，含電動輪椅。需要攜帶醫療用品時，出示醫師證明可多帶 1 件 5 公斤手提行李。不收氧氣瓶。",
+   "source": "https://www.flylili.com/en/travel-compliance-hub",
+   "quote": "a piece of additional cabin baggage weighing a maximum of 5 (five) kg, containing medical supplies"
+  }
+ ],
+ "gaps": [
+  "官網未公布包機旅客適用的行李額度，也沒有停止定期航線的公告；首頁仍展示舊的定期航線促銷。",
+  "Premium 託運件數：票種頁只列 1 件 23 公斤，收費頁寫「Included(up to 3 pieces / passenger)」，語意不明，採票種頁的 1 件。",
+  "託運件數上限不一致：行李頁與收費頁寫 4 件，運送條款寫 3 件，採前者。",
+  "運動器材重量上限不一致：專頁寫 32 公斤，運送條款寫 23 公斤。",
+  "寵物費用不一致：寵物頁與收費頁寫免費，運送條款寫須付費，採前者；最低年齡也有 12 週與 3 個月兩種寫法。",
+  "超大行李收費與行動電源的容量、數量上限，官網查無資料。",
+  "超重費 30 歐元的計費單位（每件或每航段）未說明。"
+ ]
+}

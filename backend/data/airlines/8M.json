@@ -1,0 +1,243 @@
+{
+ "iata": "8M",
+ "name": "緬甸國際航空",
+ "nameEn": "Myanmar Airways International",
+ "country": "MM",
+ "website": "https://www.maiair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.maiair.com/",
+  "https://elevenmyanmar.com/news/mai-restores-full-baggage-allowance-and-resumes-normal-flight-operations",
+  "https://www.gnlm.com.mm/286507-2/",
+  "https://www.moi.gov.mm/moi:eng/news/20565",
+  "https://www.akbartravels.com/in/airlines/myanmar-airways-international",
+  "https://www.alternativeairlines.com/myanmar-airways"
+ ],
+ "notes": "官網行李頁有防機器人驗證，無法讀取，本檔規則全部取自第三方資料：緬甸新聞媒體對航空公司公告的報導，以及兩家訂票平台。2026 年 3 月 22 日曾因燃油短缺減為經濟艙 20 公斤、商務艙 30 公斤，3 月 26 日恢復。官網首頁置頂一則託運行李公告，日期與內容不明，額度請以電子機票為準。國內線額度查不到。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "notes": "第三方資料。",
+   "source": "https://elevenmyanmar.com/news/mai-restores-full-baggage-allowance-and-resumes-normal-flight-operations",
+   "quote": "passengers on international routes can now carry up to 30 kg for Economy Class and 40 kg for Business Class"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "notes": "第三方資料。",
+   "source": "https://elevenmyanmar.com/news/mai-restores-full-baggage-allowance-and-resumes-normal-flight-operations",
+   "quote": "passengers on international routes can now carry up to 30 kg for Economy Class and 40 kg for Business Class"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ICN"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "第三方資料。首爾仁川航線採計件制。",
+   "source": "https://www.akbartravels.com/in/airlines/myanmar-airways-international",
+   "quote": "If you’re travelling to Seoul, you must follow the piece allowance of 1 bag weighing up to 23 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ICN"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "第三方資料。首爾仁川航線採計件制。",
+   "source": "https://www.akbartravels.com/in/airlines/myanmar-airways-international",
+   "quote": "If you’re travelling to Seoul, you must follow the piece allowance of 2 bags, weighing up to 32 kg each"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    58,
+    34,
+    23
+   ],
+   "personalPieces": 1,
+   "notes": "第三方資料。",
+   "source": "https://www.alternativeairlines.com/myanmar-airways",
+   "quote": "Passengers are permitted 1 x 7kg bag on any MAI flight, which must not exceed the dimensions of 58 x 34 x 23cm."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 7,
+   "personalPieces": 1,
+   "notes": "第三方資料。",
+   "source": "https://www.akbartravels.com/in/airlines/myanmar-airways-international",
+   "quote": "Business Class: Two bags weighing 7 kg each"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "嬰兒可託運 1 件 10 公斤行李，另可帶一台嬰兒車。兒童額度與成人相同。此為訂票平台整理的資料。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.akbartravels.com/in/airlines/myanmar-airways-international",
+   "quote": "infants are entitled to one check-in baggage of 10 kg and a stroller, pushchair, or buggy"
+  },
+  {
+   "category": "route",
+   "from": [
+    "ICN"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "首爾仁川航線採計件制",
+   "text": "往返首爾仁川以件數計算，經濟艙 1 件 23 公斤、商務艙 2 件各 32 公斤，每件三邊合計 158 公分以內；其他國際線以總重量計算。此為訂票平台整理的資料。",
+   "maxLinearCm": 158,
+   "source": "https://www.akbartravels.com/in/airlines/myanmar-airways-international",
+   "quote": "When travelling to or from Seoul-Incheon, you must follow the baggage piece concept."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李與預購",
+   "text": "超過重量額度時按公斤收費。起飛前 3 小時為止可預購額外額度，價格比機場便宜。各航線費率查不到。此為訂票平台整理的資料。",
+   "source": "https://www.akbartravels.com/in/airlines/myanmar-airways-international",
+   "quote": "You can also pre-book additional baggage allowance up to 3 hours before departure to pay a lower fee than at the Airport."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "Sky Smile 的 Ruby 與 Diamond 會員有額外託運額度，2026 年 3 月曾暫停，3 月 26 日起恢復。加額的公斤數請向航空公司確認。",
+   "source": "https://elevenmyanmar.com/news/mai-restores-full-baggage-allowance-and-resumes-normal-flight-operations",
+   "quote": "members of the Sky Smile (Ruby & Diamond) program will once again receive their original extra baggage privileges"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "學生與就醫旅客加額",
+   "text": "學生與就醫旅客可享較高的行李額度，數字與證明文件請向航空公司確認。此為訂票平台整理的資料。",
+   "source": "https://www.akbartravels.com/in/airlines/myanmar-airways-international",
+   "quote": "Sky Smile loyalty program members, students, and medical travellers are entitled to more baggage allowance"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材須先聯絡",
+   "text": "可運送潛水裝備、高爾夫球袋等運動器材，出發前要先聯絡航空公司安排。是否另外收費查不到。此為訂票平台整理的資料。",
+   "source": "https://www.alternativeairlines.com/myanmar-airways",
+   "quote": "MAI are happy to transport sporting equipment, accepting a wide range of items such as diving equipment or golf bags. Contact the airline before you fly"
+  }
+ ],
+ "gaps": [
+  "官網行李頁與公告「Passenger Advisory: Checked Baggage Policy」（編號 450）都出現防機器人驗證，未繞過；公告內容若有新額度，本檔尚未反映。",
+  "國內線的託運額度查不到。",
+  "經濟艙、商務艙是否再依票種區分額度，無法從官網確認；第三方資料只分艙等。",
+  "3 月 23 日的報導提到減額期間手提最多 2 件合計 7 公斤，恢復公告的報導只提託運，手提依訂票平台資料填寫。",
+  "超重費率、單件重量上限、超大行李、樂器與行動電源規則查不到；運動器材只查到須事先聯絡，費用不明。",
+  "商務艙手提件數有兩種說法：Akbar Travels 寫 2 件各 7 公斤，Alternative Airlines 寫所有航班一律 1 件 7 公斤。此處採分艙等列出的前者。",
+  "Alternative Airlines 沒有提到首爾仁川採計件制，只寫轉接其他航空公司往返美國、加拿大時採 2 件合計 30 公斤；該頁部分內容停在 2022 年，未採用。仁川的計件額度只有 Akbar Travels 一個來源。"
+ ]
+}

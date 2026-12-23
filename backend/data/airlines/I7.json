@@ -1,0 +1,262 @@
+{
+  "iata": "I7",
+  "name": "IndiaOne Air",
+  "nameEn": "IndiaOne Air",
+  "country": "IN",
+  "website": "https://www.indiaoneair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.indiaoneair.com/pdf/conditions-of-carriage-indiaone-air.pdf",
+    "https://www.indiaoneair.com/pdf/fare-rules.pdf",
+    "https://www.indiaoneair.com/pdf/baggage-policy-indiaone-air-rev.pdf",
+    "https://www.indiaoneair.com/pdf/special-assistance-disability-or-reduced-mobility.pdf",
+    "https://www.indiaoneair.com/pdf/Dangerous_Goods_IOA.pdf",
+    "https://www.indiaoneair.com/pdf/tariff-sheet.pdf",
+    "https://www.indiaoneair.com/pdf/summer-schedule-2026.pdf",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=I7",
+    "https://en.wikipedia.org/wiki/IndiaOne_Air",
+    "https://en.wikipedia.org/wiki/Int%27Air_%C3%8Eles"
+  ],
+  "notes": "I7 原屬葛摩的 Int'Air Îles，維基百科記載該公司已於 2024 年 2 月停業（第三方資料）。IATA 官方代碼查詢目前把 I7 列給印度的 IndiaOne Air，該公司官網時刻表也使用 I7 班號，因此本檔收錄 IndiaOne Air。它以塞斯納 208B 小型機飛印度國內線，樞紐為布巴內斯瓦爾。額度取自官網票價規則與運送條款（官網檔案更新日皆為 2026-09-25），規則不分票種。官網其他行李、危險物品與特殊協助文件較舊（2026-01-09），互相矛盾時以前兩份為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        56,
+        45,
+        25
+      ],
+      "maxLinearCm": 126,
+      "source": "https://www.indiaoneair.com/pdf/fare-rules.pdf",
+      "quote": "Adult … One Bag upto 08 kgs – Free … Dimension H: 56cm W: 45cm D: 25cm"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 3,
+      "maxCm": [
+        30,
+        30,
+        20
+      ],
+      "personalPieces": 1,
+      "personalKg": 3,
+      "source": "https://www.indiaoneair.com/pdf/conditions-of-carriage-indiaone-air.pdf",
+      "quote": "only one Hand Baggage weighing a maximum of 3 (Three) kgs … length - 30cm + width- 20cm + height- 30cm … one additional personal article … not weigh more than 3 kgs"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "嬰兒行李額度",
+      "text": "未滿 2 歲嬰兒沒有託運額度，隨行大人可為嬰兒多帶 1 件最多 3 公斤的手提行李。嬰兒票每航段 1,500 印度盧比。",
+      "source": "https://www.indiaoneair.com/pdf/conditions-of-carriage-indiaone-air.pdf",
+      "quote": "Passengers are only allowed an additional Hand Baggage allowance of a maximum weight of 3 (three) kgs for Infants."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "超額行李費",
+      "text": "託運超過 8 公斤的部分，每公斤收 315 印度盧比，視機上空間決定是否接受。",
+      "fee": "INR 315／公斤",
+      "source": "https://www.indiaoneair.com/pdf/fare-rules.pdf",
+      "quote": "Excess Baggage … INR 315 per Kg … The carriage of excess baggage is subject to space availability."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "單件重量上限",
+      "text": "每件託運行李含超額部分最重 21 公斤。",
+      "kg": 21,
+      "source": "https://www.indiaoneair.com/pdf/fare-rules.pdf",
+      "quote": "Maximum Weight … Upto 21 Kgs per baggage"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "託運尺寸上限",
+      "text": "託運行李三邊合計不得超過 126 公分。電視最多 1 台，含包裝不得超過 139.7 公分，重量計入託運額度。",
+      "source": "https://www.indiaoneair.com/pdf/conditions-of-carriage-indiaone-air.pdf",
+      "quote": "The dimension of a Checked-in Baggage must not exceed 126 cm (49 inches) (L+W+H)."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "運動器材",
+      "text": "高爾夫球袋、自行車、衝浪板、滑雪與潛水裝備等可作為特殊託運行李，須在 48 小時前向客服中心申請，每件每航段另收費用，重量也計入託運額度。球棒、高爾夫球桿等不可帶進客艙。",
+      "source": "https://www.indiaoneair.com/pdf/conditions-of-carriage-indiaone-air.pdf",
+      "quote": "sports equipment, skiing equipment, golf bags, bicycle, surfboards, snowboard, water ski, scuba diving equipment, kayak … notified at least 48 (forty eight) hours in advance"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源與備用鋰電池只能手提，合計最多 2 顆，每顆不超過 100Wh，電極須絕緣或分袋包裝。機上不得使用行動電源或為其充電，也不可放在座位下方。",
+      "source": "https://www.indiaoneair.com/pdf/conditions-of-carriage-indiaone-air.pdf",
+      "quote": "in Hand Baggage only, a maximum of 2(two) spare or loose: lithium-ion batteries rated up to 100 (one hundred) Wh"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "輪椅、嬰兒車與醫療輔具",
+      "text": "輔具不計入行李額度，須在 48 小時前聯絡航空公司。手動輪椅可用到登機前再放貨艙；鋰電池或非溢漏式電池的電動輪椅須託運，溼式電池輪椅不收。特殊協助文件另寫因機型限制，輪椅、嬰兒車、製氧機與 CPAP 不能帶上飛機，出發前請先確認。",
+      "source": "https://www.indiaoneair.com/pdf/conditions-of-carriage-indiaone-air.pdf",
+      "quote": "Battery-powered wheelchairs (powered by lithium-ion, or non-spillable batteries) must be checked-in … Wheelchairs powered by spillable (wet-cell) battery(ies) shall not be accepted"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "動物與導盲犬",
+      "text": "除運送條款另有明文准許外，不接受活體動物作為行李。因塞斯納 208B 客艙沒有加壓，導盲犬也不能搭乘。",
+      "source": "https://www.indiaoneair.com/pdf/special-assistance-disability-or-reduced-mobility.pdf",
+      "quote": "IndiaOne Air does not accept any Guide dogs on Cessna Grand Caravan Ex Model 208B."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "轉機行李不接駁",
+      "text": "託運行李不會轉運到其他航空公司，轉搭他航的旅客須先提領再重新報到。只有預訂 IndiaOne Air 自家聯程航班時，行李才會轉運。",
+      "source": "https://www.indiaoneair.com/pdf/conditions-of-carriage-indiaone-air.pdf",
+      "quote": "IndiaOne Air does not connect Checked-in Baggage to other airlines."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "電子菸、平衡車與無人機",
+      "text": "不可攜帶電子菸、無人機，以及平衡車、懸浮滑板等小型鋰電池載具。",
+      "source": "https://www.indiaoneair.com/pdf/Dangerous_Goods_IOA.pdf",
+      "quote": "For safety reasons, you cannot carry E-Cigarettes … Remote Devices like Drone as like such items are not allowed"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "槍械與彈藥",
+      "text": "槍械與彈藥不可隨身或手提，只能在書面申報後託運，須退出子彈並與彈藥分開包裝，每件收 5,500 印度盧比，超額另計。官網較舊的危險物品文件寫一律不收，出發前務必先向航空公司確認。",
+      "fee": "INR 5,500／件",
+      "source": "https://www.indiaoneair.com/pdf/conditions-of-carriage-indiaone-air.pdf",
+      "quote": "A firearm or ammunition is not permitted to be carried on person or in the Hand Baggage and should be carried only as Checked-in Baggage."
+    },
+    {
+      "category": "other",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "title": "酒類攜帶",
+      "text": "酒精濃度 24% 以下的酒類可託運，不限公升數；超過 24% 至 70% 者合計最多 5 公升。須為零售包裝並妥善包好。",
+      "source": "https://www.indiaoneair.com/pdf/conditions-of-carriage-indiaone-air.pdf",
+      "quote": "When the alcohol content in the beverage is more than 24% but not more than 70% (seventy percent), the total quantity of alcohol must not be more than 5 liters"
+    }
+  ],
+  "gaps": [
+    "手提限制互相矛盾：2024 年 3 月行李政策的表格寫 3 公斤、55×35×25 公分，內文又寫 7 公斤；採用較新的運送條款與票價規則（3 公斤、30×30×20 公分）。",
+    "嬰兒手提額度在特殊協助文件寫 5 公斤，與運送條款、票價規則的 3 公斤不同，採用 3 公斤。",
+    "超額費在 2024 年行李政策寫每公斤 300 盧比加 GST，票價規則寫 315 盧比，採用後者。",
+    "官網未公布運動器材等特殊行李的每件費用，也沒有樂器規則。",
+    "槍械規定矛盾：2026-09-25 的運送條款允許申報後託運（每件 5,500 盧比），2026-01-09 的行李政策與危險物品文件寫一律不得攜帶；採較新的運送條款並在文字提醒先確認。",
+    "輪椅、嬰兒車與製氧機規定矛盾：特殊協助文件寫因機型限制不得攜帶上機，較新的運送條款允許輪椅放貨艙，並允許經 48 小時前申請的製氧機手提。嬰兒車能否託運未說明。"
+  ]
+}

@@ -1,0 +1,249 @@
+{
+ "iata": "GD",
+ "name": "Nexus Airlines",
+ "nameEn": "Nexus Airlines",
+ "country": "AU",
+ "website": "https://nexusairlines.com.au",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://nexusairlines.com.au/before-you-fly/luggage/",
+  "https://nexusairlines.com.au/before-you-fly/conditions-of-carriage/",
+  "https://nexusairlines.com.au/before-you-fly/travelling-with-an-infant/",
+  "https://nexusairlines.com.au/before-you-fly/fly-with-pets/",
+  "https://nexusairlines.com.au/wp-content/uploads/2025/06/NEXUS-Dangerous-Goods-Poster-Final-2025.pdf",
+  "https://nexusairlines.com.au/flight-information/flight-schedules/"
+ ],
+ "notes": "西澳區域航空，只飛西澳境內定期航線（伯斯、傑拉爾頓、卡拉薩、黑德蘭港、布魯姆、卡爾古利），只有經濟艙。額度以運送條款的票價表為準：NexLevel 為 2 件各 23 公斤，其他票種合計 23 公斤、最多 2 件。NexYou 與 NexEase 是符合資格的地區居民票價。官網金額以澳幣計。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "NexLevel",
+    "NexLink",
+    "NexNow",
+    "NexYou",
+    "NexEase"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "NexLevel"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://nexusairlines.com.au/before-you-fly/conditions-of-carriage/",
+   "quote": "NexLevel – 2 x 23kg checked baggage allowance."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "NexLink",
+    "NexNow",
+    "NexYou",
+    "NexYou (Resident)",
+    "NexEase",
+    "NexEase (Resident)"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "totalKg": 23,
+   "pieces": 2,
+   "source": "https://nexusairlines.com.au/before-you-fly/conditions-of-carriage/",
+   "quote": "All fares include 23kg checked luggage, with a maximum of 2 pieces, except NexLevel fares which include 2 pieces of 23kg each."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "AU"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "totalKg": 7,
+   "maxCm": [
+    48,
+    34,
+    23
+   ],
+   "source": "https://nexusairlines.com.au/before-you-fly/conditions-of-carriage/",
+   "quote": "Passengers may carry on a maximum of 2 pieces for a combined total weight of 7kg. The maximum size of hand luggage is 48cm x 34cm x 23cm."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李費",
+   "text": "託運超過票價額度時按公斤計費，出發 24 小時前預先加購較便宜，每人最多可購買 64 公斤。能否載運視當天的空間與載重而定；要帶超過 2 件行李，請先聯絡訂位組。",
+   "fee": "預購每公斤 AUD 5.50；報到時每公斤 AUD 20",
+   "source": "https://nexusairlines.com.au/before-you-fly/luggage/",
+   "quote": "The charge for extra luggage is $5.50 per kilogram if pre-booked, and $20 per kilogram if booked at the time of check-in."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "任何單件託運行李不得超過 32 公斤，過重行李是否收運由航空公司決定。",
+   "kg": 32,
+   "source": "https://nexusairlines.com.au/before-you-fly/conditions-of-carriage/",
+   "quote": "The maximum weight for any single luggage item is 32kg and carriage of overweight luggage remains at the discretion of Nexus Airlines."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "託運行李有尺寸限制，超大行李不保證能載運，也可能要另外付費。官網沒有列出尺寸數字，請事先向訂位組確認。",
+   "source": "https://nexusairlines.com.au/before-you-fly/conditions-of-carriage/",
+   "quote": "All oversized items of luggage will not be guaranteed carriage and may incur an additional fee."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李",
+   "text": "未滿 2 歲、不占位的嬰兒沒有託運額度，運送條款載明汽車座椅與嬰兒推車要另收行李費。搭機途中需要的衣物、尿布、奶品與嬰兒車不受手提件數限制。推車收費的說法官網前後不一，請先向航空公司確認。",
+   "source": "https://nexusairlines.com.au/before-you-fly/conditions-of-carriage/",
+   "quote": "An infant travelling free of charge is not allocated a luggage allowance; additional luggage charges will apply for car seats and pushchairs."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童額度與成人相同",
+   "text": "2 至 15 歲兒童按全額票價搭乘，行李額度與成人相同，為託運 23 公斤與手提 7 公斤。",
+   "source": "https://nexusairlines.com.au/before-you-fly/travelling-with-an-infant/",
+   "quote": "Children travel on a full fare and are given the same baggage allowance as an adult, this includes 23kg of checked baggage and 7kg carry-on."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與醫療器材",
+   "text": "從報到到登機之間需要使用的輪椅、嬰兒車與醫療器材，不計入託運費用與件數限制。",
+   "source": "https://nexusairlines.com.au/before-you-fly/luggage/",
+   "quote": "Checked baggage charges and quantity limits do not apply for passengers travelling with wheelchairs, prams and medical equipment required between check-in and boarding."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "禁止使用行動電源",
+   "text": "公司營運的所有班機上都禁止使用鋰電池行動電源。",
+   "source": "https://nexusairlines.com.au/before-you-fly/conditions-of-carriage/",
+   "quote": "The use of lithium power banks is not permitted on board any company-operated aircraft."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池",
+   "text": "備用鋰電池只能放手提行李，並須保護電極。100 Wh 以下可攜帶；超過 100 Wh 至 160 Wh 每人最多 2 顆，且須航空公司核准。",
+   "source": "https://nexusairlines.com.au/wp-content/uploads/2025/06/NEXUS-Dangerous-Goods-Poster-Final-2025.pdf",
+   "quote": "Lithium ion batteries — exceeding 100Wh up to 160Wh (rechargeable) Note: Only two spares per passenger are permitted and operator (airline) approval is required"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍械",
+   "text": "槍械須事先取得核准，且只能託運。煙火等爆裂物、易燃液體與壓縮氣體不得攜帶。",
+   "source": "https://nexusairlines.com.au/before-you-fly/conditions-of-carriage/",
+   "quote": "Firearms (may only be carried with pre-arranged approval as checked luggage)"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "轉乘 Aviair 額度較低",
+   "text": "轉乘 Aviair 航班時，額度上限為託運 15 公斤、手提 4 公斤。只有 Aviair 的德比至布魯姆航段可託運 23 公斤。",
+   "kg": 15,
+   "source": "https://nexusairlines.com.au/before-you-fly/conditions-of-carriage/",
+   "quote": "if you are travelling on a connecting Aviair flight, the maximum baggage allowance is 15kg checked baggage and 4kg carry on"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不載運寵物",
+   "text": "除事先告知且經認證的服務犬等協助動物外，動物不得進入客艙，目前也不接受以貨物方式託運寵物。",
+   "source": "https://nexusairlines.com.au/before-you-fly/fly-with-pets/",
+   "quote": "At this stage, Nexus Airlines is unable to carry animals as cargo."
+  }
+ ],
+ "gaps": [
+  "行李說明頁寫所有票價皆為 23 公斤、最多 2 件，運送條款則列出 NexLevel 為 2 件各 23 公斤；採較詳細的運送條款票價表。",
+  "運送條款說嬰兒推車與汽車座椅要收行李費，行李與嬰兒頁面卻說嬰兒車不受收費與件數限制，兩者矛盾。",
+  "官網未公布託運行李的尺寸上限、超大行李費、運動器材與樂器的規定。",
+  "危險物品海報允許備用鋰電池手提，運送條款則禁止在機上使用行動電源；官網未說明是否能隨身攜帶但不使用。"
+ ]
+}

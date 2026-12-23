@@ -1,0 +1,160 @@
+{
+  "iata": "J2",
+  "name": "亞塞拜然航空",
+  "nameEn": "Azerbaijan Airlines",
+  "country": "AZ",
+  "website": "https://www.azal.az",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.azal.az/en/information/baggage/free/",
+    "https://www.azal.az/en/information/baggage/hand/mobileAppsVision/",
+    "https://airport.az/en/flights/departures/",
+    "https://www.alternativeairlines.com/azerbaijan-airlines"
+  ],
+  "notes": "託運規則限亞塞拜然往返所列國家，不含往返俄羅斯的特殊航點。資料為 2026-12-23 稍早讀取官網所得，之後官網回傳驗證頁，無法再次核對。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Budget"
+      ],
+      "from": [
+        "AZ"
+      ],
+      "to": [
+        "TR",
+        "AE",
+        "GB",
+        "DE",
+        "FR",
+        "IT",
+        "GE",
+        "KZ",
+        "SA"
+      ],
+      "pieces": 0,
+      "source": "https://www.azal.az/en/information/baggage/free/"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic"
+      ],
+      "from": [
+        "AZ"
+      ],
+      "to": [
+        "TR",
+        "AE",
+        "GB",
+        "DE",
+        "FR",
+        "IT",
+        "GE",
+        "KZ",
+        "SA"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://www.azal.az/en/information/baggage/free/"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Plus"
+      ],
+      "from": [
+        "AZ"
+      ],
+      "to": [
+        "TR",
+        "AE",
+        "GB",
+        "DE",
+        "FR",
+        "IT",
+        "GE",
+        "KZ",
+        "SA"
+      ],
+      "pieces": 1,
+      "kgEach": 32,
+      "source": "https://www.azal.az/en/information/baggage/free/"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "source": "https://www.azal.az/en/information/baggage/hand/mobileAppsVision/"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "source": "https://www.azal.az/en/information/baggage/hand/mobileAppsVision/"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "source": "https://www.azal.az/en/information/baggage/hand/mobileAppsVision/"
+    }
+  ],
+  "special": [],
+  "gaps": [
+    "官網之後回傳 403 驗證頁，上述數字未能第二次核對，也沒有原文引句。",
+    "缺少商務艙與豪華經濟艙的託運件數、國內線（含納希切萬）與往返俄羅斯的規則。",
+    "嬰兒、超件、超重、超大、運動器材、樂器與行動電源規則都未取得。"
+  ]
+}

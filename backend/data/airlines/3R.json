@@ -1,0 +1,197 @@
+{
+ "iata": "3R",
+ "name": "迪維迪維航空",
+ "nameEn": "Divi Divi Air",
+ "country": "CW",
+ "website": "https://www.flydivi.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flydivi.com/Baggage_restrictions/CarryOnBaggage",
+  "https://www.flydivi.com/baggage_restrictions/FreeCheckedBaggage",
+  "https://www.flydivi.com/baggage_restrictions/ExcessBaggage",
+  "https://www.flydivi.com/baggage_restrictions/Baggageshipedascargo",
+  "https://www.flydivi.com/baggage_restrictions/Dangerousgoods",
+  "https://www.flydivi.com/General/Terms",
+  "https://www.flydivi.com/General/Traveling-with-Pets"
+ ],
+ "notes": "以小型機飛行古拉索、波奈、阿魯巴三島間的定期航線，單一艙等，官網寫每位占位旅客額度相同，未區分票種。免費額度會視班機可用空間調整，超額行李可能由後續班機運送。隨身行李上限採隨身行李頁的 7 公斤；另兩個官網頁面寫 3 至 5 公斤，建議控制在 5 公斤內。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 18,
+   "maxLinearCm": 140,
+   "source": "https://www.flydivi.com/baggage_restrictions/FreeCheckedBaggage",
+   "quote": "1 item of checked baggage‚ up to 140 cm (length + width + height) including handles and wheels and with a weight of 18 kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    35,
+    25,
+    25
+   ],
+   "source": "https://www.flydivi.com/Baggage_restrictions/CarryOnBaggage",
+   "quote": "Each passenger is allowed one (1) piece of carry-on baggage‚ total weight between 3 and 7kg … 10 x 10 x 14 inches or 25 x 25 x 35 cm."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李費",
+   "text": "超過免費額度的託運行李每公斤收 3 美元（或 5.37 加勒比盾）。請在訂位時告知，並比建議時間再提早 20 分鐘報到。預購的加購行李取消後不退費。",
+   "fee": "3 USD 或 5.37 XCG／公斤",
+   "source": "https://www.flydivi.com/baggage_restrictions/ExcessBaggage",
+   "quote": "The charges for this service are calculated at $3 per kg."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 23 公斤",
+   "text": "單件託運行李超過 23 公斤一律不收，須拆開重新打包，機場重新打包的費用由旅客負擔。",
+   "kg": 23,
+   "source": "https://www.flydivi.com/baggage_restrictions/FreeCheckedBaggage",
+   "quote": "Individual bags should however never exceed 23 kgs. Pieces that are too large or heavy will NOT be accepted at all due to handling limitations."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "託運行李三邊合計上限 140 公分，含把手與輪子。過大的行李因裝卸限制不收。",
+   "source": "https://www.flydivi.com/baggage_restrictions/FreeCheckedBaggage",
+   "quote": "up to 140 cm (length + width + height) including handles and wheels"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "小型機空間限制",
+   "text": "免費託運額度會依機上可用空間調整；空間有限的機型可能要求隨身行李改為託運。塞不進座椅下方的隨身行李會在登機時放進貨艙，這種登機口託運不占免費託運額度。",
+   "source": "https://www.flydivi.com/General/Terms",
+   "quote": "Airside checked Baggage shall not apply towards the passenger’s checked baggage allowance."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李可能晚到",
+   "text": "超額行李可能改由後續班機運送，到達後須由旅客自行領取；若能代送，會另外收費。",
+   "source": "https://www.flydivi.com/baggage_restrictions/ExcessBaggage",
+   "quote": "any excess baggage that will arrive on a later flight has to be picked up by the passengers and will not be delivered."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車",
+   "text": "嬰兒車視班機可用空間收運，官網沒有保證免費或同機抵達。",
+   "source": "https://www.flydivi.com/baggage_restrictions/FreeCheckedBaggage",
+   "quote": "Strollers will be accepted according to the availability of space on board our aircraft."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "易碎樂器帶進客艙",
+   "text": "不適合放貨艙的精緻樂器，若超過隨身行李限制，須事先告知並取得同意才能帶進客艙，且視空間而定；可能另外收費，最高為一張全額機票。",
+   "source": "https://www.flydivi.com/General/Terms",
+   "quote": "such as delicate musical instruments … You may have to pay a separate charge for this service up to and including the cost of a full-fare ticket."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "隨身行李禁帶尖銳物與球具",
+   "text": "隨身行李不可攜帶各式刀具、金屬剪刀、金屬指甲銼、開瓶器、螺絲起子、編織針、球棒、高爾夫球桿與撞球桿，頁面要求改放託運行李，安檢查到會沒收。",
+   "source": "https://www.flydivi.com/baggage_restrictions/Dangerousgoods",
+   "quote": "Baseball bat‚ golf club‚ pool cue‚ ice pick … Please remove and pack them in your baggage to be checked-in."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "多數班機可帶寵物進客艙或放貨艙，寵物須滿 10 週、備妥提籠與疫苗文件並提早預約。來自南美、中美、墨西哥、古巴、海地與多明尼加的犬貓不得前往阿魯巴，情緒支持犬也不例外；輔助犬只有當天在阿魯巴轉機才可以。",
+   "source": "https://www.flydivi.com/General/Traveling-with-Pets",
+   "quote": "Your pet is at least 10 weeks old"
+  }
+ ],
+ "gaps": [
+  "隨身行李重量官網互相矛盾：隨身行李頁寫 3 至 7 公斤，免費託運頁與貨運頁寫 3 至 5 公斤，採隨身行李專頁的 7 公斤。",
+  "官網沒有不占位嬰兒的託運額度、運動器材收費、行動電源或鋰電池規定。",
+  "官網沒有寵物運送費用。",
+  "危險品頁把同一份尖銳物與球具清單同時列在「禁止隨身」與「隨身及託運皆禁止」兩欄，但內文又要求改放託運行李，採內文說法。"
+ ]
+}

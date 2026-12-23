@@ -1,0 +1,744 @@
+{
+ "iata": "TP",
+ "name": "葡萄牙航空",
+ "nameEn": "TAP Air Portugal",
+ "country": "PT",
+ "website": "https://www.flytap.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+  "https://www.flytap.com/en-co/information/baggage/hand-baggage",
+  "https://www.flytap.com/en-fr/information/baggage",
+  "https://www.flytap.com/en-fr/bookings/tap-fares",
+  "https://www.flytap.com/en-fr/on-board/economy-prime",
+  "https://www.flytap.com/en-fr/information/babies-and-children",
+  "https://www.flytap.com/en-fr/information/baggage/sports-equipment",
+  "https://www.flytap.com/en-fr/information/baggage/musical-instruments",
+  "https://www.flytap.com/en-fr/information/baggage/dangerous-items",
+  "https://www.flytap.com/en-fr/alerts-and-informations",
+  "https://www.flytap.com/en-fr/information/traveling-with-animals/pets",
+  "https://www.flytap.com/en-fr/information/special-needs/wheelchair"
+ ],
+ "notes": "適用 TAP 與 TAP Express 執飛的航班。經濟艙額度依票種與航線而定：歐洲與北非、葡萄牙本土往返離島、洲際、非洲各有不同。Basic 只在洲際線販售。Economy Prime 是長程線前三排經濟座位加空鄰座的產品，列為豪華經濟艙。離島指馬德拉與亞速群島。中程非洲指維德角、甘比亞、迦納、幾內亞比索、塞內加爾、聖多美普林西比；長程非洲指安哥拉與莫三比克。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "Classic",
+    "Plus"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "Basic",
+    "Classic",
+    "Plus"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Prime",
+    "Top Prime"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Executive",
+    "Top Executive"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount"
+   ],
+   "from": [
+    "@EUROPE",
+    "MA",
+    "DZ",
+    "TN",
+    "EG"
+   ],
+   "to": [
+    "@EUROPE",
+    "MA",
+    "DZ",
+    "TN",
+    "EG"
+   ],
+   "pieces": 0,
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Flights to Europe and Morocco: Plus (1) 1 item up to 23 kg; Classic (1) 1 item up to 23 kg; Basic (2) -; Discount (3) -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Plus"
+   ],
+   "from": [
+    "@EUROPE",
+    "MA",
+    "DZ",
+    "TN",
+    "EG"
+   ],
+   "to": [
+    "@EUROPE",
+    "MA",
+    "DZ",
+    "TN",
+    "EG"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Flights to Europe and Morocco: Plus (1) 1 item up to 23 kg; Classic (1) 1 item up to 23 kg; Basic (2) -; Discount (3) -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount"
+   ],
+   "from": [
+    "PT"
+   ],
+   "to": [
+    "PT"
+   ],
+   "pieces": 0,
+   "scope": "domestic",
+   "notes": "葡萄牙本土境內線依官網「歐洲與北非」票價表",
+   "source": "https://www.flytap.com/en-fr/bookings/tap-fares",
+   "quote": "Discount: Hold baggage: Additional cost"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Plus"
+   ],
+   "from": [
+    "PT"
+   ],
+   "to": [
+    "PT"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "domestic",
+   "notes": "葡萄牙本土境內線依官網「歐洲與北非」票價表",
+   "source": "https://www.flytap.com/en-fr/bookings/tap-fares",
+   "quote": "Classic: 1 x 23 kg / 50 lbs; Plus: 1 x 23 kg / 50 lbs"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount"
+   ],
+   "from": [
+    "LIS",
+    "OPO",
+    "FAO"
+   ],
+   "to": [
+    "FNC",
+    "PXO",
+    "PDL",
+    "TER",
+    "HOR",
+    "SMA"
+   ],
+   "pieces": 0,
+   "scope": "domestic",
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Flights between mainland Portugal and the Islands: Plus (1) 2 items up to 23 kg; Classic (1) 1 item up to 23 kg; Discount (3) -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic"
+   ],
+   "from": [
+    "LIS",
+    "OPO",
+    "FAO"
+   ],
+   "to": [
+    "FNC",
+    "PXO",
+    "PDL",
+    "TER",
+    "HOR",
+    "SMA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "domestic",
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Flights between mainland Portugal and the Islands: Plus (1) 2 items up to 23 kg; Classic (1) 1 item up to 23 kg; Discount (3) -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Plus"
+   ],
+   "from": [
+    "LIS",
+    "OPO",
+    "FAO"
+   ],
+   "to": [
+    "FNC",
+    "PXO",
+    "PDL",
+    "TER",
+    "HOR",
+    "SMA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "domestic",
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Flights between mainland Portugal and the Islands: Plus (1) 2 items up to 23 kg; Classic (1) 1 item up to 23 kg; Discount (3) -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Intercontinental flights: Plus 1 items up to 23 kg; Classic 1 item up to 23 kg; Basic (2) 1 item up to 23 kg; Discount (3) -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Classic",
+    "Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Intercontinental flights: Plus 1 items up to 23 kg; Classic 1 item up to 23 kg; Basic (2) 1 item up to 23 kg; Discount (3) -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CV",
+    "GM",
+    "GH",
+    "GW",
+    "SN",
+    "ST"
+   ],
+   "pieces": 0,
+   "except": [
+    "AO",
+    "MZ"
+   ],
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Intercontinental flights: Plus 1 items up to 23 kg; Classic 1 item up to 23 kg; Basic (2) 1 item up to 23 kg; Discount (3) -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CV",
+    "GM",
+    "GH",
+    "GW",
+    "SN",
+    "ST"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "AO",
+    "MZ"
+   ],
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Intercontinental flights: Plus 1 items up to 23 kg; Classic 1 item up to 23 kg; Basic (2) 1 item up to 23 kg; Discount (3) -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CV",
+    "GM",
+    "GH",
+    "GW",
+    "SN",
+    "ST"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "AO",
+    "MZ"
+   ],
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "(1) Flights to / from Africa (medium and long haul) are entitled to two baggage items of 23 kg / 50 lbs each."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "AO",
+    "MZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "(3) Flights to / from Luanda or Maputo are entitled to one baggage item of 23 kg / 50 lbs each."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "AO",
+    "MZ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "(2) Flights to / from Luanda or Maputo are entitled to two baggage items of 23 kg / 50 lbs each."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Classic",
+    "Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "AO",
+    "MZ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "(1) Flights to / from Africa (medium and long haul) are entitled to two baggage items of 23 kg / 50 lbs each."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Prime",
+    "Top Prime"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "notes": "只在長程線販售",
+   "source": "https://www.flytap.com/en-fr/on-board/economy-prime",
+   "quote": "Prime: Hold baggage 2 x 23 kg; Top Prime: 2 x 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Executive",
+    "Top Executive"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "scope": "all",
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Top Executive / Executive: 2 items up to 32 kg / 70 lbs each"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 2,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.flytap.com/en-co/information/baggage/hand-baggage",
+   "quote": "Hand baggage: Maximum weight: 10 kg / 22 lbs. Maximum dimensions: 55 x 40 x 25 cm; Economy and Economy Prime: 1 item of hand baggage"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 2,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.flytap.com/en-co/information/baggage/hand-baggage",
+   "quote": "Hand baggage: Maximum weight: 10 kg / 22 lbs. Maximum dimensions: 55 x 40 x 25 cm; Economy and Economy Prime: 1 item of hand baggage"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 2,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.flytap.com/en-co/information/baggage/hand-baggage",
+   "quote": "Business to / from Europe, Africa, South America or domestic flights: 2 items of hand baggage"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "CA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 2,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.flytap.com/en-fr/bookings/tap-fares",
+   "quote": "On flights to / from the USA and Canada it is only allowed: 1 x 10 kg / 120 cm (55 x 40 x 25 cm)."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲嬰兒可託運 1 件 10 公斤、三邊合計 115 公分以內的行李（Discount 票種除外），另可免費託運 1 台可完全摺疊的嬰兒車、提籃或合格汽車座椅。嬰兒票不含手提，但同行大人可多帶 1 件育嬰用品。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.flytap.com/en-fr/information/babies-and-children",
+   "quote": "one piece of hold baggage of up to 10 kg (except when travelling on the Discount fare) … does not exceed 115 cm … as well as one fully foldable pushchair, car seat, or carrycot"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童額度與嬰兒車",
+   "text": "2 至 11 歲兒童的額度與大人相同。同行兒童在 5 歲以下時，可免費託運 1 台可完全收合的嬰兒車；要帶進客艙則須在 10 公斤、55×40×25 公分以內，並占用 1 件手提額度。",
+   "source": "https://www.flytap.com/en-fr/information/baggage",
+   "quote": "In the hold: 1 fully collapsible pushchair, free of charge, if travelling with a child aged up to 5 years."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "經濟艙單件超過 23 公斤、在 32 公斤以內要付超重費，金額依航線與淡旺季而定。任何行李超過 32 公斤都不能託運，須改走貨運。",
+   "kg": 32,
+   "fee": "每件 70–190 EUR（葡萄牙境內淡季 70 EUR，歐洲與北美淡季 130 EUR）",
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Baggage weighing more than 32 kg must be transported as Cargo."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "單件三邊合計超過 158 公分要付超大費，費率與超重費相同。同一件又超重又超大時，費用為兩倍。",
+   "maxLinearCm": 158,
+   "fee": "每件 70–190 EUR；同時超重為 140–380 EUR",
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Oversized dimensions larger than 158 cm / 62 in … Flights within Portugal 70 EUR / 86 USD / 119 CAD"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "可在訂票時、「管理訂位」或線上報到時加購託運行李，價格依購買管道、時間、日期與航線而定，提早在線上買較便宜。加購費不退。",
+   "fee": "每件 30 EUR／37 USD／49 CAD 起",
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "Buy online and in advance from 30 EUR / 37 USD / 49 CAD for each extra piece."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機門手提超規費",
+   "text": "手提行李超過件數、尺寸或重量時，會在登機門改為託運並收費，只收信用卡或金融卡。個人物品須能放進前方座位下。",
+   "fee": "每件 70–185 EUR，依航線與淡旺季而定",
+   "source": "https://www.flytap.com/en-co/information/baggage/hand-baggage",
+   "quote": "If, at the boarding gate, you have hand baggage that exceeds the weight, size or number of pieces allowed, it will be sent to the aircraft's hold and the fees mentioned below will be applied."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材可算入免費託運額度，每件上限 32 公斤、158 公分。高爾夫球袋與潛水裝備不論大小都算 1 件標準行李。超出額度可在起飛 24 小時前加購，視艙位而定。衝浪板類須另填運送聲明書。",
+   "kg": 32,
+   "maxLinearCm": 158,
+   "fee": "每件 45 EUR／57 USD／78 CAD 起",
+   "source": "https://www.flytap.com/en-fr/information/baggage/sports-equipment",
+   "quote": "you can book transport up to 24 hours before your flight, subject to availability"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器在 10 公斤、55×40×25 公分以內可當手提。大型樂器可加買座位，上限 30 公斤。特殊託運須於 24 小時前加購，多數航線上限 45 公斤、330 公分；往返美、英、法、愛爾蘭、荷蘭、匈牙利為 32 公斤。",
+   "fee": "特殊託運 50 EUR／63 USD／86 CAD 起",
+   "source": "https://www.flytap.com/en-fr/information/baggage/musical-instruments",
+   "quote": "the packed instrument cannot exceed 45 kg / 99 lbs. However, if the trip has a destination, origin or stopover in the USA, Hungary, France, United Kingdom, Ireland or the Netherlands, the weight limit is 32 kg"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "每位旅客可免費託運最多 2 台輪椅，須在出發前通知，訂票時說明是手動或電動及電池規格。電動輪椅不能推進客艙，TAP 執飛航班會在報到時提供手動輪椅代用。",
+   "pieces": 2,
+   "source": "https://www.flytap.com/en-fr/information/special-needs/wheelchair",
+   "quote": "Each passenger can transport up to two wheelchairs on the aircraft's hold for free."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，每個不超過 100 Wh，只能放客艙，不可託運。機上禁止使用或充電，須個別做好防短路保護，並放在前方座位下或椅背置物袋。",
+   "source": "https://www.flytap.com/en-fr/information/baggage/dangerous-items",
+   "quote": "A maximum of two lithium battery power banks per passenger is permitted. Maximum limit of 100 Wh per power bank."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "Navigator、TAP Miles&Go Gold、星空聯盟金卡會員，以及 TAP Platinum Visa 持卡人，不論票種都可多託運 1 件：經濟艙 23 公斤，商務艙 32 公斤。",
+   "pieces": 1,
+   "source": "https://www.flytap.com/en-fr/information/baggage/hold-baggage",
+   "quote": "you can travel with one piece of extra baggage regardless of your fare: Economy Class 1 extra item up to 23 kg; Business Class 1 extra item up to 32 kg"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GH",
+    "GM",
+    "GW",
+    "SN",
+    "ST",
+    "CV"
+   ],
+   "title": "非洲航線旺季限制加購",
+   "text": "飛往阿克拉、班竹、比索、達卡、聖多美、普拉亞、聖文森，12/5 至 2027/1/4 不得加購超額行李或託運運動器材等特殊行李（比索自 11/1 起）；由阿克拉、聖多美、聖文森出發為 12/25 至 1/15。會員也不例外，Discount 票仍可加購 1 件。復活節與夏季另有管制。",
+   "source": "https://www.flytap.com/en-fr/alerts-and-informations",
+   "quote": "To Accra, Banjul*, Bissau*, Dakar*, São Tomé and Príncipe, Praia and São Vicente: Christmas / New Year – from 5 December 2026 to 4 January 2027 … Departing from Accra: from 25 December 2026 to 15 January 2027"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "貓狗可帶進客艙，連同提籠不超過 8 公斤，軟式提籠上限 45×30×23 公分，每人 1 個提籠。超過者改放貨艙。須事先加購，費用依航線而定。",
+   "kg": 8,
+   "fee": "40 EUR／51 USD／70 CAD 起",
+   "source": "https://www.flytap.com/en-fr/information/traveling-with-animals/pets",
+   "quote": "Maximum total weight: 8 kg / 17 lbs (pets + carrier). Maximum size: 45 x 30 x 23 cm"
+  }
+ ],
+ "gaps": [
+  "官網託運行李頁沒有列出葡萄牙本土境內線（如里斯本—波多）的額度，改依「歐洲與北非」票價表填寫。",
+  "阿爾及利亞、突尼西亞、埃及：託運頁寫「歐洲與摩洛哥」，票價頁寫「歐洲與北非」。這幾國依票價頁列入歐洲組。",
+  "行李總覽頁寫商務艙託運 1 件 32 公斤，託運頁與票價頁都寫 2 件，採用後者。",
+  "更正舊資料：舊資料沒有洲際其他航線、非洲、離島與境內線的額度，也缺 Economy Prime，本次補上。",
+  "官網未列往返以色列等其他洲際航線的額度例外，依「洲際航線」一般規則處理。",
+  "各航線的超重、超大費依淡旺季分列，這裡只列範圍。2026/12/11 至 2027/1/4 屬旺季。",
+  "非洲旺季管制中，由阿克拉等地出發的起始日有出入：公告頁寫 2026/12/25，託運頁的旺季表寫 12/11。後者是收費旺季的期間，條文採公告頁。",
+  "手提頁寫往返「北美」的商務艙限 1 件手提，票價頁寫明是美國與加拿大。官網的北美定義也只含這兩國，因此墨西哥不列入。"
+ ]
+}

@@ -1,0 +1,261 @@
+{
+  "iata": "RQ",
+  "name": "卡姆航空",
+  "nameEn": "Kam Air",
+  "country": "AF",
+  "website": "https://www.kamair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.kamair.com/baggage/",
+    "https://www.kamair.com/conditions-of-carriage/",
+    "https://www.kamair.com/power-bank-lithium-battery-carriage-policy/",
+    "https://www.kamair.com/features-and-benefits/",
+    "https://www.kamair.com/student-discounts/",
+    "https://www.kamair.com/dangerous-goods-regulations/",
+    "https://www.kamair.com/inflight-experience/",
+    "https://www.kamair.com/terms-and-conditions/",
+    "https://www.kamair.com/faq/",
+    "https://www.kamair.com/passenger-rights-and-policies/"
+  ],
+  "notes": "官網行李頁只公布經濟艙額度，並提醒額度會因航線與票種而異，可能是 1 件或 2 件，請以機票上的行程資料為準。官網提到部分航線有商務艙，但沒有公布商務艙行李額度。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 30,
+      "maxLinearCm": 158,
+      "notes": "官網說明額度可能因航線與票種不同，請核對機票。",
+      "source": "https://www.kamair.com/baggage/",
+      "quote": "International Flights … Economy 30 Kg (1 Piece as per your allowance) 158 CM/ 62 IN (W+D+L)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AF"
+      ],
+      "to": [
+        "AF"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 158,
+      "source": "https://www.kamair.com/baggage/",
+      "quote": "Domestic Flights … Economy 20Kg (1 Piece) 158 CM/ 62 IN (W+D+L)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        33,
+        25,
+        20
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "免稅品也計入 7 公斤，且須能放進手提行李或個人物品。",
+      "source": "https://www.kamair.com/baggage/",
+      "quote": "The total combined weight allowed for Cabin Baggage is 07 Kg. This is inclusive of Carry-on bag, personal item and duty free purchases."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車",
+      "text": "嬰兒車不能帶進客艙，須託運到貨艙，免收費用。官網未公布嬰兒的託運額度。",
+      "source": "https://www.kamair.com/faq/",
+      "quote": "Strollers need to be checked into the aircraft hold. There’s no charge for this."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "單件託運行李最重 32 公斤，超過須重新打包或分裝；無法分裝者不收運。若需託運超過 32 公斤的行李，訂位時須事先取得同意。",
+      "kg": 32,
+      "source": "https://www.kamair.com/conditions-of-carriage/",
+      "quote": "Maximum weight of any single piece of Checked Baggage is 32 kg (70 lb.)."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件尺寸上限",
+      "text": "單件託運行李三邊合計不得超過 158 公分，超過時會要求旅客重新打包。",
+      "source": "https://www.kamair.com/baggage/",
+      "quote": "Maximum weight permitted per individual piece of check-in baggage is 32 kgs with total dimensions of 158 CM/ 62 IN (W+D+L)."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李",
+      "text": "超過免費額度的行李須付費；未事先安排的超額行李可能改由較晚航班運送。官網未公布費率。",
+      "source": "https://www.kamair.com/conditions-of-carriage/",
+      "quote": "You will be required to pay a charge for the carriage of Baggage in excess of the free Baggage allowance."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "行動電源只能手提，每人最多 2 個，每個不得超過 100 Wh，超過者未經核准不得攜帶。須個別防短路。機上禁止為行動電源充電，也不建議用它替其他裝置充電。",
+      "source": "https://www.kamair.com/power-bank-lithium-battery-carriage-policy/",
+      "quote": "Each passenger may carry a maximum of two (2) power banks."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輪椅",
+      "text": "電動輪椅僅限行動不便旅客使用，可作為託運行李收運，電池須與輪椅斷開並妥善防漏。需要輪椅協助者，請提前至少 48 小時通知。",
+      "source": "https://www.kamair.com/baggage/",
+      "quote": "These electric wheelchairs are accepted as a part of your checked baggage. The batteries must be disconnected from the wheelchairs."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "小型樂器在尺寸許可內可手提或託運；超過重量限制時，須在同艙等加購一個座位放置。",
+      "source": "https://www.kamair.com/baggage/",
+      "quote": "If the musical instrument exceeds the allowed weight limitations, you must purchase an additional seat in the same class"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "球棒、球桿等不得手提",
+      "text": "球棒、高爾夫球桿、曲棍球桿、撞球桿、滑雪杖、弓箭等運動用品不得放在手提行李。",
+      "source": "https://www.kamair.com/dangerous-goods-regulations/",
+      "quote": "Items Which Cannot Be Carried In Hand Baggage … Sporting Goods"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "動物",
+      "text": "旅客不得攜帶動物登機；獵鷹與服務性動物須透過卡姆航空貨運運送。",
+      "source": "https://www.kamair.com/baggage/",
+      "quote": "Passengers are not allowed to carry any animals onboard the flight."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Orange Miles 會員加額",
+      "text": "依會員卡等級，每人可多帶行李：Basic 5 公斤、Bronze 7 公斤、Silver 10 公斤、Gold 15 公斤。",
+      "source": "https://www.kamair.com/features-and-benefits/",
+      "quote": "+5 kg extra baggage allowance"
+    },
+    {
+      "category": "student",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "學生票額度",
+      "text": "滿 16 歲未滿 26 歲的全時學生購買經濟艙學生票，可託運 30 公斤，另加 7 公斤手提行李。限官網列出的航線與直飛行程，並須向卡姆航空售票處購買及出示學生證。",
+      "kg": 30,
+      "source": "https://www.kamair.com/student-discounts/",
+      "quote": "Free Baggage Allowance: 30kg + 7Kg handbag."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝彈藥",
+      "text": "槍枝、彈藥及相關器材未經主管機關核准不得作為行李。託運時子彈須從槍枝取出並妥善包裝。",
+      "source": "https://www.kamair.com/conditions-of-carriage/",
+      "quote": "Firearms, ammunition and support instruments are prohibited from carriage as Baggage unless having acceptance from the authority."
+    }
+  ],
+  "gaps": [
+    "官網提到部分航線提供商務艙，罰則頁也有 BUSINESS 選項，但未公布商務艙行李額度，因此未收錄。",
+    "官網說額度因航線與票種而異，卻只公布經濟艙單一數字，無法確認票種已列全，故未填 familySets。",
+    "官網未公布嬰兒託運額度與超額行李費率。",
+    "動物規定互相矛盾：運送條款 9.10.3 寫服務犬可免費進客艙或託運，旅客權益頁寫小型寵物可進客艙，行李頁則寫一律不得登機、交由貨運；此處採行李頁。",
+    "第三方 Alternative Airlines 的國際 30 公斤、國內 20 公斤與官網相符，但另列手提 10 公斤及美加航線 2 件各 23 公斤，官網查無，未採用。",
+    "官網使用條款禁止 spider、crawl、scrape。首次蒐集後才讀到此條，核對時未再存取官網，只比對先前存下的頁面；是否採用本檔資料或改由人工查閱，須由使用者決定。"
+  ]
+}

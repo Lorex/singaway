@@ -1,0 +1,520 @@
+{
+ "iata": "SK",
+ "name": "北歐航空",
+ "nameEn": "SAS Scandinavian Airlines",
+ "country": "SE",
+ "website": "https://www.flysas.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://bagfacts.com/airlines/sas/",
+  "https://bagfacts.com/checked-bag-size/",
+  "https://bagfacts.com/power-bank-rules-by-airline/",
+  "https://bagfacts.com/pets-in-cabin-by-airline/",
+  "https://bagfacts.com/basic-economy-bag-rules/",
+  "https://travellote.com/baggage/sas/",
+  "https://www.sasgroup.net/newsroom/press-releases/2025/sas-reintroduces-european-business-class-starting-october-1/",
+  "https://www.sasgroup.net/newsroom/press-releases/"
+ ],
+ "notes": "第三方資料：flysas.com 及各國站封鎖自動讀取，額度採用 BagFacts 於 2026-11-03 對 SAS 官網行李頁、票種頁與費用頁的整理，未能直接對官網核實，訂票前請再確認。SAS Plus 已改稱 Premium，歐洲線自 2025-10-01 恢復商務艙（官方新聞稿）。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Standard",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Economy Light includes no checked bag; Economy Standard and Flex include one of 23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Economy Light includes no checked bag; Economy Standard and Flex include one of 23 kg."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Premium: 2 bags of 23 kg; Business: 2 bags of 32 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Premium: 2 bags of 23 kg; Business: 2 bags of 32 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GL"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Business: 2 bags of 32 kg. ... On flights to and from Greenland, no bag can weigh over 30 kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Economy Light includes one only on flights outside Europe; within Europe you can buy one"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Economy Standard and Flex, Premium and Business include one."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://bagfacts.com/basic-economy-bag-rules/",
+   "quote": "The 8 kg carry-on bag is included only on flights outside Europe."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Economy Standard and Flex, Premium and Business include one."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Economy Standard and Flex, Premium and Business include one."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Premium and Business get two carry-on bags of 8 kg each on flights outside Europe."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Economy Standard and Flex, Premium and Business include one."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Premium and Business get two carry-on bags of 8 kg each on flights outside Europe."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Economy Light 加購第一件託運",
+   "text": "Economy Light 不含託運。起飛前超過 22 小時購買較便宜，歐洲線愈接近起飛愈貴，按單程每件計價。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "kg": 23,
+   "fee": "北歐境內 EUR 18–21、歐洲 EUR 30–40、亞洲與北美 EUR 70",
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Bought more than 22 hours before departure, a first bag costs EUR 18–21 on domestic and Scandinavian flights, EUR 30–40 to Europe and EUR 70 to Asia and North America."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "起飛前 22 小時內加購",
+   "text": "起飛前 22 小時內才加購第一件託運行李，費用明顯較高，按單程每件計價。",
+   "fee": "北歐境內 EUR 55–75、歐洲 EUR 75、亞洲／北美／貝魯特 EUR 120",
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "Within 22 hours of departure, it’s EUR 55–75 on domestic and Scandinavian flights, EUR 75 to Europe and EUR 120 to Asia, North America and Beirut."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "第二件以上託運行李",
+   "text": "每人最多可線上購買 9 件託運行李。第二件和第三件在起飛前超過 22 小時購買較便宜。",
+   "fee": "第二件 EUR 26–90、第三件 EUR 35–95",
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "A second bag costs EUR 26–90, and a third EUR 35–95, bought before the last 22 hours."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "title": "Economy Light 加購手提",
+   "text": "歐洲境內的 Economy Light 只含座位下小包。每人每單程可加購 1 件 8 公斤手提行李。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "pieces": 1,
+   "kg": 8,
+   "fee": "線上 EUR 12 起、機場 EUR 45–50",
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "On Economy Light: from EUR 12 online, by route and how soon you fly; EUR 45–50 at the airport."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李費",
+   "text": "23 至 32 公斤的行李每件收固定超重費，單程計價，在機場付款。",
+   "kg": 32,
+   "fee": "每件單程 EUR 55–135，依航線與重量",
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "A bag of 23–32 kg or over 158 cm is charged a flat fee per bag, one way, paid at the airport: EUR 55–135 by route and weight."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "三邊合計超過 158 公分的行李每件收固定費用，單程計價，在機場付款。",
+   "maxLinearCm": 158,
+   "fee": "每件單程 EUR 55–135，依航線與重量",
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "A bag of 23–32 kg or over 158 cm is charged a flat fee per bag, one way, paid at the airport: EUR 55–135 by route and weight."
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GL"
+   ],
+   "title": "格陵蘭航線單件 30 公斤",
+   "text": "往返格陵蘭的航班，任何一件託運行李都不能超過 30 公斤。",
+   "kg": 30,
+   "source": "https://bagfacts.com/airlines/sas/",
+   "quote": "On flights to and from Greenland, no bag can weigh over 30 kg."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源和備用電池只能放手提，禁止託運。行動電源每人最多 2 個，每個不超過 100 Wh，機上不可使用或充電，也不可放在行李櫃。備用電池最多 20 顆，100 至 160 Wh 的大型鋰電池最多 2 顆。",
+   "source": "https://bagfacts.com/power-bank-rules-by-airline/",
+   "quote": "Up to 2 power banks, each up to 100 Wh, and up to 20 spare batteries. Up to 2 larger lithium-ion batteries of up to 160 Wh are allowed."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "出生滿 8 週的小型犬貓可放軟式提籠進客艙，提籠最大 40×25×23 公分，連籠 8 公斤，並占用手提額度。最晚起飛前 24 小時申請。往返英國不收；往返北美和亞洲的商務艙也不收。",
+   "kg": 8,
+   "fee": "每航班：國內線 EUR 55、北歐／歐洲／中東 EUR 75、亞洲與美加 EUR 99、中國 EUR 149",
+   "source": "https://bagfacts.com/pets-in-cabin-by-airline/",
+   "quote": "carrier up to 40 × 25 × 23 cm, 8 kg with the carrier"
+  }
+ ],
+ "gaps": [
+  "flysas.com 回傳封鎖頁（本次複查三個網址皆為 403），所有額度為第三方整理，未直接對官網核實。",
+  "查不到嬰兒與嬰兒車、運動器材、樂器、輔具，以及 EuroBonus 與天合聯盟會員加額的規則，未填。",
+  "舊資料限北歐往返部分歐洲國家。第三方寫的 Light／Standard／Flex 額度不分航線，本次擴為全航網。",
+  "「歐洲以外」的界線不明。格陵蘭、貝魯特、北非等中程線的 Light 手提，以及 Premium 與商務的手提件數待確認。",
+  "第三方只列 Light、Standard、Flex 三種經濟票，青年票等優惠票是否另有額度未能確認。",
+  "Premium 與商務艙是否另有不含託運的輕便票，第三方資料未提，未能向官網確認。",
+  "官方新聞稿只說歐洲國際線（含北歐之間）有商務艙，瑞典、挪威、丹麥國內線是否販售商務艙未能確認。"
+ ]
+}

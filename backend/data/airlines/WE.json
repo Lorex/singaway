@@ -1,0 +1,427 @@
+{
+ "iata": "WE",
+ "name": "Parata Air",
+ "nameEn": "Parata Air",
+ "country": "KR",
+ "website": "https://www.parataair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.parataair.com/ko/booking/fare/international/airfare",
+  "https://www.parataair.com/ko/booking/fare/domestic/airfare",
+  "https://www.parataair.com/ko/booking/fare/international/charges-penalties",
+  "https://www.parataair.com/ko/contents/baggage/baggage-rule",
+  "https://www.parataair.com/en/contents/baggage/baggage-rule",
+  "https://www.parataair.com/en/contents/ancillary/baggage",
+  "https://www.parataair.com/en/contents/lithium",
+  "https://www.parataair.com/en/contents/customer-information/infants-children",
+  "https://www.parataair.com/en/contents/customer-information/with-pets",
+  "https://www.parataair.com/ko/contents/customer-information/require-wheel-chairs",
+  "https://www.parataair.com/en/contents/notCarry",
+  "https://www.parataair.com/ko/contents/news/151"
+ ],
+ "notes": "代碼為 WE（前身 Fly Gangwon）。艙等有 Business Smart（商務）、Comfort Plus 與 Comfort；Comfort Plus 只是座位較寬，額度和 Comfort 相同，作為經濟艙處理。國內線與中短程國際線按總重計算，長程線按件數計算。官網沒有定義「長程」，但航點中只有洛杉磯屬美洲線，加購費率也只有美國線按件計價，因此套用在美國線。洛杉磯線預定 2027 年 5 月 1 日開航，機票已開賣。國內線運價表只列 Comfort 一種艙等。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 15,
+   "source": "https://www.parataair.com/ko/booking/fare/international/airfare",
+   "quote": "위탁 수하물 (중/단거리) 컴포트/컴포트+ 일반・할인・특가 15kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "source": "https://www.parataair.com/ko/booking/fare/domestic/airfare",
+   "quote": "위탁 수하물 | 특가운임 15Kg | 할인운임 15Kg | 정상운임 15Kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "일반",
+    "정상"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.parataair.com/ko/booking/fare/international/airfare",
+   "quote": "위탁 수하물 (장거리) 컴포트/컴포트+ 일반 23kg 2pc"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "할인"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.parataair.com/ko/booking/fare/international/airfare",
+   "quote": "위탁 수하물 (장거리) 컴포트/컴포트+ 할인 23kg 2pc"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Special",
+    "특가"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.parataair.com/ko/booking/fare/international/airfare",
+   "quote": "위탁 수하물 (장거리) 컴포트/컴포트+ 특가 23kg 1pc"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 32,
+   "maxLinearCm": 203,
+   "source": "https://www.parataair.com/ko/booking/fare/international/airfare",
+   "quote": "위탁 수하물 (중/단거리) 비즈니스 ALL 203cm 32kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 203,
+   "source": "https://www.parataair.com/ko/booking/fare/international/airfare",
+   "quote": "위탁 수하물 (장거리) 비즈니스 ALL 203cm 32kg 2pc"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.parataair.com/en/contents/baggage/baggage-rule",
+   "quote": "total dimension of 115 cm ... 10 kg or less; personal items (laptop bag, handbag, small duty-free amount) within 40 x 30 x 15 cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.parataair.com/ko/booking/fare/international/airfare",
+   "quote": "기내 수하물 전 노선 비즈니스 ALL 115cm 10kg 2pc"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購與超額行李費",
+   "text": "國內線、日本、中國與越南線以公斤計價：機場以 1 公斤、預購以 5 公斤為單位。美國線以件計價。預購可在官網或客服辦理，須在起飛 24 小時前完成。",
+   "fee": "機場每公斤／預購 5 公斤：國內 3,000／10,000 韓元；日本 1,200／3,500 日圓；中國 110／320 人民幣；越南 18／55 美元。美國每件：機場 200、預購 160 美元",
+   "source": "https://www.parataair.com/en/contents/ancillary/baggage",
+   "quote": "Domestic Airport 1kg KRW 3,000 / Pre-purchase 5kg KRW 10,000; United States Airport 1 piece USD 200 / Pre-purchase USD 160"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "經韓國轉機的超額行李費",
+   "text": "經韓國轉機的聯程行程另有費率，例如日本與越南、中國之間，中國與越南之間。預購只能買到最終目的地，單一航段的超額行李只能在機場購買。",
+   "fee": "機場每公斤／預購 5 公斤：日本－越南或中國 24／80 美元；中國－越南 28／95 美元。美洲－日本、中國或越南每件 23 公斤內：機場 200、預購 180 美元",
+   "source": "https://www.parataair.com/en/contents/ancillary/baggage",
+   "quote": "Japan ↔ Vietnam/China Airport 1kg JPY 2,400 / USD 24; Pre-purchase 5kg JPY 8,000 / USD 80"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限 32 公斤",
+   "text": "付超額費後，單件託運行李最重可到 32 公斤，超過就必須拆開分裝。",
+   "source": "https://www.parataair.com/en/contents/ancillary/baggage",
+   "quote": "The weight of one checked baggage can be up to 32kg with additional payment, and if it exceeds, it must be separately packaged."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "特殊行李尺寸上限",
+   "text": "運動器材、樂器等特殊行李的三邊總和須在 292 公分以內，含包裝不超過 32 公斤，並用硬殼箱或有緩衝材的箱子包裝。超過標準須事先洽航空公司，也可能遭拒收。",
+   "source": "https://www.parataair.com/ko/contents/baggage/baggage-rule",
+   "quote": "수하물 삼면의 합 (가로X세로X높이의 합)이 292CM 이하"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材處理費",
+   "text": "滑雪板、衝浪板、潛水裝備、自行車等運動器材，不論是否還有免費額度，每件都要付處理費；總重超過額度時另加超額行李費。潛水氣瓶須完全拆下閥門並確認已清空。",
+   "fee": "每件 20,000 韓元／20 美元／2,000 日圓／100 人民幣",
+   "source": "https://www.parataair.com/ko/contents/baggage/baggage-rule",
+   "quote": "스포츠 용품의 경우 위탁 수하물 무료 허용량과 상관없이 별도의 운임이 부과 됩니다."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球具",
+   "text": "高爾夫球袋不收特殊行李處理費，按一般託運行李計算額度與超額費。球桿不可帶進客艙，建議使用專用硬殼箱；沒有硬殼箱而造成的損壞不予賠償。",
+   "source": "https://www.parataair.com/ko/contents/baggage/baggage-rule",
+   "quote": "골프가방의 경우 특수수하물 요금 징수 없이 일반 위탁수하물 초과요금 규정에 따르며"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "託運樂器須用硬殼箱並加緩衝材，軟盒包裝可能遭拒收。超過手提尺寸的大型樂器若要帶進客艙，須事先預約並另購一張機票。",
+   "source": "https://www.parataair.com/ko/contents/baggage/baggage-rule",
+   "quote": "대형악기의 기내반입을 원하시는 분은 반드시 사전에 예약 및 별도의 항공권을 구입하시기 바랍니다."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能隨身攜帶，不可託運，每人最多 2 個；超過 100Wh、160Wh 以下須經航空公司同意，超過 160Wh 不可攜帶。端子須做絕緣或單獨裝袋，不可放在上方置物櫃，機上也不可充電或使用。",
+   "source": "https://www.parataair.com/en/contents/lithium",
+   "quote": "Spare/auxiliary batteries cannot be stored in the overhead bins ... Charging and using spare/auxiliary batteries is not allowed on board."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池代步工具不可攜帶",
+   "text": "平衡車、電動滑板車、電動自行車等鋰電池代步工具，不論電池容量都不可託運或帶進客艙。行動不便旅客的電動輪椅另有規定。",
+   "source": "https://www.parataair.com/ko/contents/lithium",
+   "quote": "배터리 용량에 관계없이 운송이 불가합니다."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒推車與汽車座椅",
+   "text": "收合後三邊總和 115 公分以內（40×20×55 公分）的小型推車可帶進客艙，較大的須在報到櫃檯或登機門託運。官網沒有說明推車是否免費託運，也沒有列出嬰兒的託運額度。",
+   "source": "https://www.parataair.com/en/contents/customer-information/infants-children",
+   "quote": "Compact strollers that measure a total of 115 cm or less when folded"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "個人輪椅",
+   "text": "個人輪椅可用到登機門再託運。電動輪椅須事先告知電池種類、尺寸與重量並取得同意。",
+   "source": "https://www.parataair.com/ko/contents/customer-information/require-wheel-chairs",
+   "quote": "배터리의 종류, 크기 및 무게에 대한 정보를 알려주시기 바랍니다."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機門託運手續費",
+   "text": "手提行李在登機門改為託運時要付手續費，超過免費託運額度時另加超額行李費。從中國機場出發的航班不能在登機門託運。",
+   "fee": "20,000 韓元／20 美元／2,000 日圓／100 人民幣",
+   "source": "https://www.parataair.com/ko/contents/baggage/baggage-rule",
+   "quote": "탑승 게이트에서 수하물을 위탁하시는 경우, 탑승게이트 위탁 수하물 처리 수수료가 부과됩니다."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電子菸",
+   "text": "電子菸不可託運，只能隨身帶上機。越南、泰國、新加坡、香港、台灣、菲律賓等地禁止攜入、持有或使用。",
+   "source": "https://www.parataair.com/en/contents/notCarry",
+   "quote": "Electronic cigarettes cannot be transported as checked baggage and must be carried on board in your carry-on baggage."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "每位成人可帶 1 籠狗、貓或鳥進客艙，連籠上限 9 公斤，籠子寬 37 公分、高 23 公分以內，須在起飛 48 小時前申請。寵物費與行李費分開計算。",
+   "fee": "每航段：國內線 20,000 韓元；日本、中國線 100,000 韓元；越南線 200,000 韓元；美洲線 300,000 韓元",
+   "source": "https://www.parataair.com/en/contents/customer-information/with-pets",
+   "quote": "Each adult passenger is allowed to bring one pet in one carrier, with a total weight of up to 9kg including the carrier."
+  }
+ ],
+ "gaps": [
+  "官網沒有定義「中短程」與「長程」的航點，長程額度依航網與加購計價方式判斷只適用美國線。",
+  "中短程商務艙的件數欄為「-」，以總重 32 公斤收錄；國際線經濟艙的託運尺寸欄也是「-」，未填尺寸上限。",
+  "國內線運價表只有 Comfort，查不到國內線商務艙的託運額度。",
+  "嬰兒與兒童的託運額度，以及推車是否免費，官網頁面都沒有寫。第三方訂票平台寫推車或汽車座椅可免費託運 1 件，未獲官網證實，故未採用。",
+  "旅客運送條款只提供 PDF 下載，未取得檔案，沒有與運價頁交叉核對。官網內容以網頁讀取工具取得，部分引文為表格欄位的整理。",
+  "沒有查到會員等級的行李加額。"
+ ],
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Discount",
+    "Special"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+  "iata": "C6",
+  "name": "Centrum Air",
+  "nameEn": "Centrum Air",
+  "country": "UZ",
+  "website": "https://centrum-air.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://centrum-air.com/en/baggage/free-baggage-rules",
+    "https://centrum-air.com/ru/baggage/free-baggage-rules",
+    "https://centrum-air.com/en/baggage/extra-baggage",
+    "https://centrum-air.com/en/faq",
+    "https://centrum-air.com/ru/faq",
+    "https://centrum-air.com/en/business-class",
+    "https://centrum-air.com/en/animal-transportation",
+    "https://s3.centrum-air.com/centrum-air-website/dangerous-goods-en.pdf",
+    "https://s3.centrum-air.com/centrum-air-website/carriege-contract-en.pdf",
+    "https://centrum-air.com/en/news/centrum-air-seoul-airbus-a330-flights",
+    "https://centrum-air.com/en/news/tashkent-istanbul-baggage-allowance-may",
+    "https://centrum-air.com/en/news/free-baggage-allowance"
+  ],
+  "notes": "由 My Freighter LLC 以 Centrum Air 品牌營運。額度依票種而定，經濟艙有 Base、Optimal、Comfort 三種。塔什干－首爾自 2026-06-02 起 Optimal 與 Comfort 各為 2 件。官網註明託運額度可能隨航線不同，並舉伊斯坦堡、廣州為例，但沒有公布航線別表格，因此其他航線採官網的通用額度，實際以機票為準。包機額度可能不同。自 2026-10-26 起 Base 不含手提行李。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Base",
+        "Optimal",
+        "Comfort"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Base"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://centrum-air.com/en/baggage/free-baggage-rules",
+      "quote": "With the Base fare, baggage is paid"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimal"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://centrum-air.com/en/baggage/free-baggage-rules",
+      "quote": "Optimal Fare: Free baggage — up to 23 kg, A+B+C=158 cm"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://centrum-air.com/en/baggage/free-baggage-rules",
+      "quote": "Comfort Fare: Free baggage — up to 32 kg, A+B+C=158 cm"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://centrum-air.com/en/business-class",
+      "quote": "you’re allowed 2 pieces of luggage weighing up to 32 kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Base"
+      ],
+      "from": [
+        "TAS"
+      ],
+      "to": [
+        "ICN"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://centrum-air.com/en/baggage/free-baggage-rules",
+      "quote": "With the Base fare, baggage is paid"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimal"
+      ],
+      "from": [
+        "TAS"
+      ],
+      "to": [
+        "ICN"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://centrum-air.com/en/news/centrum-air-seoul-airbus-a330-flights",
+      "quote": "Optimal fare — 2 pieces of checked baggage, 23 kg each"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort"
+      ],
+      "from": [
+        "TAS"
+      ],
+      "to": [
+        "ICN"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://centrum-air.com/en/news/centrum-air-seoul-airbus-a330-flights",
+      "quote": "Comfort fare — 2 pieces of checked baggage, 32 kg each"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Base"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 3,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://centrum-air.com/en/baggage/free-baggage-rules",
+      "quote": "From 26 October 2026, BASE fare passengers are not entitled to carry cabin baggage. 1 personal item weighing up to 3 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimal",
+        "Comfort"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 8,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://centrum-air.com/en/baggage/free-baggage-rules",
+      "quote": "one piece of cabin baggage weighing up to 8 kg and measuring no more than 55 × 35 × 25 cm"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "source": "https://centrum-air.com/en/business-class",
+      "quote": "In Business Class, you can bring a carry-on bag weighing up to 10 kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "IST",
+        "CAN"
+      ],
+      "title": "伊斯坦堡與廣州額度可能不同",
+      "text": "官網註明 Optimal 票種的託運重量可能隨航線不同，並以伊斯坦堡、廣州為例，但未公布這兩條航線的數字。請以機票或訂票頁所列額度為準。",
+      "source": "https://centrum-air.com/en/baggage/free-baggage-rules",
+      "quote": "Baggage weight may vary depending on the route. For example: Istanbul, Guangzhou"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不占位嬰兒託運額度",
+      "text": "不占位嬰兒有獨立的 10 公斤託運額度，三邊合計上限 116 公分。11 至 32 公斤或超過 116 公分者，按超重或超大收費。",
+      "kg": 10,
+      "source": "https://centrum-air.com/en/baggage/extra-baggage",
+      "quote": "Infants without a seat have a separate allowance (10 kg)"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒推車與汽車座椅",
+      "text": "每位旅客可帶折疊推車、大型折疊推車或兒童汽車座椅其中一件，上限 20 公斤。未滿 2 歲兒童免費，2 歲以上須另付費。",
+      "source": "https://centrum-air.com/en/faq",
+      "quote": "foldable baby stroller; large foldable stroller; child car seat. Maximum weight: 20 kg"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "加購採計件制，每件上限 23 或 32 公斤、三邊合計 158 公分。訂票時或之後在網站「My Bookings」預購比較便宜，也可在機場櫃檯付費。官網未公布金額。",
+      "source": "https://centrum-air.com/en/baggage/extra-baggage",
+      "quote": "Each additional checked baggage piece must not exceed 23 kg / 32 kg"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件超重",
+      "text": "單件 24 至 32 公斤收取超重費，用來取代一般的超額行李費。官網未公布金額。",
+      "source": "https://centrum-air.com/en/baggage/extra-baggage",
+      "quote": "Items weighing 24–32 kg incur an overweight fee instead of the standard excess baggage fee"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "單件三邊合計超過 158 公分，除一般超額行李費外，另加收超大費。官網未公布金額。",
+      "source": "https://centrum-air.com/en/baggage/extra-baggage",
+      "quote": "Any piece larger than 158 cm ... is charged an additional oversized fee"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提加重到 10 公斤",
+      "text": "手提行李超過 8 公斤時，可付費增加到 10 公斤，三邊合計仍不得超過 115 公分。超過 10 公斤必須改為託運並付費。",
+      "source": "https://centrum-air.com/en/baggage/free-baggage-rules",
+      "quote": "Carry-on baggage exceeding 8 kg may be accepted for transportation for an additional charge"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源與備用鋰電池只能手提，額定能量上限 160 瓦時。超過 160 瓦時的鋰電池與含這類電池的設備都不能載運。",
+      "source": "https://s3.centrum-air.com/centrum-air-website/dangerous-goods-en.pdf",
+      "quote": "Power banks and spare lithium-ion batteries (power range ≤ 160 Wt/h) hand luggage only!"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "筆電與電子產品須手提",
+      "text": "依烏茲別克航空保安規定，筆電與其他含鋰電池的電子產品只能帶進客艙，不可放入託運行李。",
+      "source": "https://centrum-air.com/en/baggage/free-baggage-rules",
+      "quote": "personal computers and other gadgets containing lithium batteries must be transported exclusively in the passenger cabin"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不可綁成一件",
+      "text": "不可把兩件以上的袋子或箱子綁在一起當作一件託運，每件都必須分開計算，違者另收費。",
+      "source": "https://centrum-air.com/en/baggage/free-baggage-rules",
+      "quote": "The combination of two or more separate bags, boxes, or other baggage items into a single piece (1PC) ... is not permitted"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "只接受客艙載運狗、貓與觀賞鳥，須在起飛前至少 48 小時申請並付費，阿聯航線不提供。放座位下時連籠上限 10 公斤，另購座位時 25 公斤。硬籠上限 55×40×20 公分，軟籠 55×40×30 公分。",
+      "source": "https://centrum-air.com/en/animal-transportation",
+      "quote": "a) 10 (ten) kg when the carrier is placed under the passenger seat; b) 25 (twenty-five) kg"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅服務",
+      "text": "行動不便旅客需要輪椅服務時，須在起飛前至少 24 小時，透過官網帳戶、報到櫃檯或客服提出申請。",
+      "source": "https://centrum-air.com/en/faq",
+      "quote": "Requests must be submitted at least 24 hours before departure"
+    }
+  ],
+  "gaps": [
+    "Comfort 託運重量：英文 FAQ 寫 23 公斤，英文與俄文行李頁、俄文 FAQ 都寫 32 公斤，採 32 公斤。",
+    "官網說件數可能為 1 或 2 件並隨航線不同，但未公布航線別表格；除塔什干－首爾有公告外，Optimal 與 Comfort 以 1 件計。",
+    "FAQ 把個人物品（3 公斤）與手提 8 公斤分列，行李頁則要求隨身包與手提合計不超過 8 公斤，採後者。",
+    "FAQ 票種說明仍寫 Base 含 8 公斤手提，同頁註明 2026-10-26 起取消，採新規定。",
+    "寵物申請期限：寵物頁寫 48 小時，FAQ 寫 24 小時，採 48 小時。FAQ 只列貓狗，寵物頁另含觀賞鳥。",
+    "加購、超重、超大的金額未公布。",
+    "查不到運動器材與樂器規則。",
+    "商務艙手提尺寸未公布。",
+    "官網未區分國內線與國際線額度。",
+    "塔什干－首爾的 2 件額度來自 2026-05-20 公告（配合改飛 A330），公告沒有寫截止日，也查不到後續取消，故視為現行。",
+    "塔什干－伊斯坦堡曾在 2026 年 5 月限時提供 Optimal 2 件 23 公斤、Comfort 2 件 32 公斤；自伊斯坦堡出發的商務艙曾在 2026-06-27 至 07-31 促銷期提供 3 件 32 公斤。兩者都已結束，未收錄。",
+    "官網程式內有一段未顯示的舊文字，寫國內線手提 8 公斤、託運 23 公斤且不分票種，與現行票種規則不符，未採用。"
+  ]
+}

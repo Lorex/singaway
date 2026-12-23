@@ -1,0 +1,246 @@
+{
+  "iata": "OG",
+  "name": "Originair",
+  "nameEn": "Originair",
+  "country": "NZ",
+  "website": "https://originair.co.nz",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://originair.co.nz/flying-with-us/baggage/",
+    "https://originair.co.nz/flying-with-us/fares/",
+    "https://originair.co.nz/flying-with-us/terms-and-conditions/",
+    "https://originair.co.nz/flying-with-us/faqs/",
+    "https://originair.co.nz/flying-with-us/animals-freight/",
+    "https://originair.co.nz/flight-info/flight-schedule/",
+    "https://en.wikipedia.org/wiki/Originair",
+    "https://en.wikipedia.org/wiki/Play_(airline)",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=OG"
+  ],
+  "notes": "僅經營紐西蘭國內線，使用 Jetstream 31／32 小型渦槳客機，全機單一艙等，所有票種額度相同。IATA 官網查無 OG 的現行登記；維基百科（第三方資料）指 OG 是紐西蘭民航局核給的國內線代碼，並非 IATA 指配。冰島 PLAY 曾使用 OG，已於 2025-09-29 停業。費用為紐幣，含 GST。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "scope": "domestic",
+      "families": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 158,
+      "source": "https://originair.co.nz/flying-with-us/terms-and-conditions/",
+      "quote": "Each fare paying guest has one piece up to 15kg baggage allowance. Each piece of baggage must not exceed total dimensions (length + width + height) of 158cm."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "scope": "domestic",
+      "families": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 7,
+      "maxLinearCm": 115,
+      "notes": "所有隨身物品合計不超過 7 公斤，須能放在座位下；較大的手提會在機邊收進貨艙，下機時取回。",
+      "source": "https://originair.co.nz/flying-with-us/terms-and-conditions/",
+      "quote": "Guests are limited to one item of carry-on baggage each that must weigh less than 7kg and have maximum total dimensions (length + width + height) of 115cm."
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "同一件行李的超重費",
+      "text": "同一件託運行李 16–20 公斤收 20 紐幣，21–25 公斤收 40 紐幣，26–30 公斤收 60 紐幣。超重費不能預購，須在機場報到時支付。",
+      "fee": "NZD 20／40／60",
+      "source": "https://originair.co.nz/flying-with-us/baggage/",
+      "quote": "16kg to 20kg – $20 21kg to 25kg – $40 26kg to 30kg – $60"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "第二件行李",
+      "text": "第二件託運行李 20 公斤以內收 60 紐幣，超過 20 公斤再加一般超重費。視機上空間載運，不保證同班。",
+      "fee": "NZD 60",
+      "source": "https://originair.co.nz/flying-with-us/baggage/",
+      "quote": "Second piece – $60 for up to 20kg (carried where space available, bags above 20kg incur standard excess baggage charges)"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "長寬高合計超過 158 公分即為超大行李，32 公斤以內收 50 紐幣，視機上空間載運。",
+      "kg": 32,
+      "fee": "NZD 50",
+      "source": "https://originair.co.nz/flying-with-us/baggage/",
+      "quote": "Oversized item – $50 up to 32kg (carried where space is available)"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "同行旅客可合併額度",
+      "text": "同一訂位代號的旅客可以合併託運額度，但任一件都不得超過 32 公斤。",
+      "kg": 32,
+      "source": "https://originair.co.nz/flying-with-us/terms-and-conditions/",
+      "quote": "Guests travelling together on the same booking number may combine their baggage entitlement provided no individual item weighs more than 32kg."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "高爾夫球具等運動器材依一般超額行李收費。重物或大型器材須事先安排，建議訂位時告知。",
+      "source": "https://originair.co.nz/flying-with-us/baggage/",
+      "quote": "Sporting equipment/goods (e.g. golf clubs): Standard excess baggage charges apply."
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不載運自行車",
+      "text": "Jetstream 31 與 32 客機的貨艙太小，無法載運自行車。",
+      "source": "https://originair.co.nz/flying-with-us/baggage/",
+      "quote": "Due to the size limitations of the baggage hold in our Jetstream 31 and Jetstream 32 aircraft we are unable to carry bikes."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒用品包與汽車座椅",
+      "text": "7 天至 23 個月的嬰兒可帶 1 個 7 公斤以內的嬰兒用品包作為手提行李。汽車座椅或增高墊每名嬰幼兒 1 個免費，不計入行李額度。",
+      "pieces": 1,
+      "kg": 7,
+      "source": "https://originair.co.nz/flying-with-us/baggage/",
+      "quote": "Infants (7 days to 23 months) are entitled to one nursery bag weighing up to 7kgs to be carried as hand luggage."
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度與成人相同",
+      "text": "2 至 11 歲兒童可託運 15 公斤，另帶 1 件 7 公斤以內的手提行李。",
+      "kg": 15,
+      "source": "https://originair.co.nz/flying-with-us/baggage/",
+      "quote": "Children (2 to 11 years inclusive) are entitled to the standard baggage allowance of checked baggage weighing up to 15kgs per person, plus one carry-on bag weighing up to 7kg."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與助行器",
+      "text": "手動輪椅與助行器免費載運，不計入行李額度。旅客須能自行上下飛機階梯，機場沒有升降設備。",
+      "source": "https://originair.co.nz/flying-with-us/baggage/",
+      "quote": "Manual wheelchairs and walking frames are also exempt from the baggage allowance and can be transported free of charge."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池與行動電源",
+      "text": "鋰電池與行動電源列為管制品，可能禁止或限制攜帶。官網沒有公布容量與數量上限，出發前請洽航空公司確認。",
+      "source": "https://originair.co.nz/flying-with-us/baggage/",
+      "quote": "Examples of items that are either prohibited or may be carried under certain restrictions are: Lithium Batteries and Powerbanks"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "危險物品與槍枝",
+      "text": "打火機、火柴、彈藥、噴霧罐、潛水裝備與乾冰等屬管制品，可能禁止或限制攜帶，出發前請洽航空公司確認。槍枝須經同意並託運。",
+      "source": "https://originair.co.nz/flying-with-us/terms-and-conditions/",
+      "quote": "firearms (may only be carried with approval as checked in baggage)"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物只能放貨艙",
+      "text": "可載貓與小型犬，放在貨艙，須電話預約。運輸籠寬度不得超過 43 公分，寵物加籠不得超過 32 公斤。隨主人同行收 75 紐幣；寵物單獨託運 200 紐幣起；空籠單程 30 紐幣。",
+      "kg": 32,
+      "fee": "NZD 75（隨主人同行）",
+      "source": "https://originair.co.nz/flying-with-us/faqs/",
+      "quote": "I am flying and want to take my animal with me? Yes we can do that, it is $75. The animal will travel in the baggage hold, not in the cabin."
+    }
+  ],
+  "gaps": [
+    "票種名稱不一：票價頁列 Advanced Special、Saver、Flexi Change、Flexi Refund，條款列 Special、Saver、Flexi Saver、Flexi Plus，但額度都是 15 公斤。",
+    "官網把行動電源與鋰電池列為管制品，但沒寫瓦時與數量限制。",
+    "官網沒有嬰兒車與樂器的專門規定。",
+    "寵物費用：行李頁只寫 200 紐幣起，FAQ 另寫隨主人同行為 75 紐幣，本檔依 FAQ 區分兩種情況。",
+    "OG 是否會出現在訂票平台無法確認；IATA 官網查無此代碼。",
+    "超重費表只列到 30 公斤；條款允許合併額度時單件最重 32 公斤，31–32 公斤的收費官網未列。"
+  ]
+}

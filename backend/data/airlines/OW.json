@@ -1,0 +1,388 @@
+{
+ "iata": "OW",
+ "name": "Skyward Airlines",
+ "nameEn": "Skyward Airlines",
+ "country": "KE",
+ "website": "https://skywardairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://skywardairlines.com/ticket-policies/",
+  "https://skywardairlines.com/terms-and-conditions/",
+  "https://skywardairlines.com/frequently-asked-questions/",
+  "https://skywardairlines.com/baggage-policy/",
+  "https://skywardairlines.com/applicable-service-fees/",
+  "https://skywardairlines.com/complement-your-journey/",
+  "https://skywardairlines.com/passengers-with-special-needs/",
+  "https://skywardairlines.com/pet-carriage-policy/",
+  "https://skywardairlines.com/children-infants/",
+  "https://skywardairlines.com/our-services/",
+  "https://skywardairlines.com/cheap-flights-to-eldoret/",
+  "https://skywardairlines.com/cheap-flights-to-dar-es-salaam/",
+  "https://skywardairlines.com/dangerous-goods-policy/",
+  "https://skywardairlines.com/cheap-flights-to-kitale/"
+ ],
+ "notes": "肯亞航空公司，2025 年由 Skyward Express 改名，官網只介紹單一客艙。額度依奈洛比的出發機場而定：威爾遜機場（WIL）較低，喬莫甘耶達國際機場（NBO，JKIA）較高，但 JKIA 飛埃爾多雷特由螺旋槳機飛航，額度與威爾遜機場相同。票務頁與航線頁寫每位旅客、每張機票都含託運；條款另寫額度依票種而定並以「最多」表示，官網沒有公開票種表，請以機票記載為準。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "WIL"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "source": "https://skywardairlines.com/ticket-policies/",
+   "quote": "Free baggage allowance at Wilson Airport: Each passenger is allowed 1 checked-in bag (maximum 15 kg) and 1 hand luggage item (maximum 5 kg)",
+   "except": [
+    "NBO"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://skywardairlines.com/ticket-policies/",
+   "quote": "Free Baggage Allowance (JKIA) Each passenger is allowed 1 checked bag (maximum 23 kg) and 1 hand luggage item (maximum 7 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "DAR"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://skywardairlines.com/frequently-asked-questions/",
+   "quote": "What is the baggage allowance for Nairobi–Dar es Salaam? 23 kg checked + 7 kg hand luggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "EDL"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 15,
+   "notes": "JKIA 的一般額度較高，但這條航線由 Dash 8 螺旋槳機飛航，官網航線頁另列較低額度。",
+   "source": "https://skywardairlines.com/cheap-flights-to-eldoret/",
+   "quote": "Each passenger can carry 15kg of checked baggage and 5kg of hand luggage"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "WIL"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "source": "https://skywardairlines.com/ticket-policies/",
+   "quote": "Free baggage allowance at Wilson Airport: Each passenger is allowed 1 checked-in bag (maximum 15 kg) and 1 hand luggage item (maximum 5 kg)",
+   "except": [
+    "NBO"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "source": "https://skywardairlines.com/ticket-policies/",
+   "quote": "Free Baggage Allowance (JKIA) Each passenger is allowed 1 checked bag (maximum 23 kg) and 1 hand luggage item (maximum 7 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "DAR"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "source": "https://skywardairlines.com/frequently-asked-questions/",
+   "quote": "What is the baggage allowance for Nairobi–Dar es Salaam? 23 kg checked + 7 kg hand luggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "EDL"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "notes": "JKIA 的一般額度較高，但這條航線由 Dash 8 螺旋槳機飛航，官網航線頁另列較低額度。",
+   "source": "https://skywardairlines.com/cheap-flights-to-eldoret/",
+   "quote": "Each passenger can carry 15kg of checked baggage and 5kg of hand luggage"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "額度依機型不同",
+   "text": "螺旋槳機為託運 1 件 15 公斤加手提 5 公斤，噴射機為託運 1 件 23 公斤加手提 7 公斤。JKIA 航班若由螺旋槳機飛航，請以機票記載為準。",
+   "source": "https://skywardairlines.com/frequently-asked-questions/",
+   "quote": "Propeller Aircrafts: 1 piece of checked baggage not exceeding 15 kg ... Jet Aircraft: 1 piece of checked baggage not exceeding 23 kg"
+  },
+  {
+   "category": "route",
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "EDL"
+   ],
+   "title": "JKIA—埃爾多雷特航班的額度",
+   "text": "從 JKIA 飛埃爾多雷特由 Dash 8 螺旋槳機飛航，額度為託運 15 公斤加手提 5 公斤，低於 JKIA 其他航線的 23 公斤加 7 公斤。",
+   "source": "https://skywardairlines.com/cheap-flights-to-eldoret/",
+   "quote": "The flight takes just 40 minutes on our Dash 8 aircraft ... Each passenger can carry 15kg of checked baggage and 5kg of hand luggage"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購 1 件行李（JKIA 航班）",
+   "text": "JKIA 航班每航段可加購 1 件 23 公斤以內的行李，費用 2,600 肯亞先令或 20 美元。",
+   "fee": "每航段 KES 2,600／USD 20",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://skywardairlines.com/applicable-service-fees/",
+   "quote": "JKIA Extra Bag Up to 23 Kgs per sector | Kes 2,600 | $20"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "WIL"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購 1 件行李（威爾遜機場航班）",
+   "text": "威爾遜機場航班每航段可加購 1 件 15 公斤以內的行李，費用 1,950 肯亞先令或 15 美元。",
+   "fee": "每航段 KES 1,950／USD 15",
+   "pieces": 1,
+   "kg": 15,
+   "source": "https://skywardairlines.com/applicable-service-fees/",
+   "quote": "WIL Extra Bag Up to 15 Kgs per sector | Kes 1,950 | $15"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "超重行李每公斤每航段收 390 肯亞先令或 3 美元，須視機上空間而定。單件不得超過 32 公斤。",
+   "fee": "每公斤 KES 390／USD 3",
+   "kg": 32,
+   "source": "https://skywardairlines.com/terms-and-conditions/",
+   "quote": "Excess baggage will be charged at USD 3 per kilogram, subject to aircraft space availability. No single bag or item may exceed 32 kg"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李與嬰兒車",
+   "text": "不占位的嬰兒可帶 1 件 5 公斤以內的手提行李，另可帶 1 台可完全折疊的嬰兒車。嬰兒車不能帶進客艙，須託運。",
+   "pieces": 1,
+   "kg": 5,
+   "source": "https://skywardairlines.com/terms-and-conditions/",
+   "quote": "Infants not occupying a seat are permitted one (1) piece of hand baggage not exceeding 5kg and one fully collapsible stroller"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "NBO"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材費用（JKIA 航班）",
+   "text": "潛水、釣具、高爾夫、衝浪器材或自行車，每件 20 公斤以內每航段收 2,600 肯亞先令或 20 美元。大型釣具為 5,330 肯亞先令或 41 美元。",
+   "fee": "每航段 KES 2,600／USD 20；大型釣具 KES 5,330／USD 41",
+   "source": "https://skywardairlines.com/applicable-service-fees/",
+   "quote": "JKIA-Golf Equipment Up to 20 Kgs per sector | Kes 2,600 | $20"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "WIL"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材費用（威爾遜機場航班）",
+   "text": "潛水、釣具、高爾夫、衝浪器材或自行車，每件 15 公斤以內每航段收 2,210 肯亞先令或 17 美元。",
+   "fee": "每航段 KES 2,210／USD 17",
+   "source": "https://skywardairlines.com/applicable-service-fees/",
+   "quote": "WIL-Golf Equipment Up to 15 Kgs per sector | Kes 2,210 | $17"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材包裝",
+   "text": "高爾夫球袋須裝在保護套內。自行車須拆下車輪與踏板、轉平把手、放氣，並裝入專用箱或紙箱。潛水氣瓶須清空。包裝不當者不予載運。",
+   "source": "https://skywardairlines.com/terms-and-conditions/",
+   "quote": "Improperly packaged equipment will not be accepted for transport"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "自備的輪椅、拐杖與助行器免費載運，不計入行李額度，請在 48 小時前告知。不載運濕式電池。可拆式鋰電池須拆下、絕緣並帶進客艙，單顆上限 300 Wh，需要兩顆時每顆上限 160 Wh。",
+   "source": "https://skywardairlines.com/passengers-with-special-needs/",
+   "quote": "you will be able to bring them free of charge in addition to the standard baggage allowance"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不得放手提的物品",
+   "text": "刀具、剪刀等尖銳物品，以及球棒、高爾夫球桿、撞球桿等運動器材不得放手提。登機門查獲的禁帶品可能遭沒收。",
+   "source": "https://skywardairlines.com/terms-and-conditions/",
+   "quote": "Prohibited items discovered at the boarding gate may be confiscated"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "打火機不得攜帶",
+   "text": "打火機不得隨身攜帶，也不得放進手提或託運行李。內含鋰電池的保全型手提箱同樣禁止。",
+   "source": "https://skywardairlines.com/dangerous-goods-policy/",
+   "quote": "Lighters (butane, absorbed fuel, electric, battery-powered, and novelty lighters) are not to be carried on the person, or in the carry-on and checked baggage"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍械申報",
+   "text": "槍械與彈藥須在報到櫃檯申報並接受查驗，每把槍每航段收處理費 1,560 肯亞先令或 12 美元。",
+   "fee": "每把每航段 KES 1,560／USD 12",
+   "source": "https://skywardairlines.com/applicable-service-fees/",
+   "quote": "Firearm Handling Fee per Firearm/ sector | Kes 1,560 | $12"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不載運寵物",
+   "text": "所有航班目前都不接受寵物。",
+   "source": "https://skywardairlines.com/pet-carriage-policy/",
+   "quote": "we do not accept pets for carriage on any of our flights"
+  }
+ ],
+ "gaps": [
+  "條款（2026 年 8 月）寫額度依票種而定且為「最多」1 件，但官網無票種表；較新的航線頁（2026 年 12 月）寫每張機票都含託運，故 familySets 以同艙一致填寫",
+  "分級依據矛盾：條款一處以 50 座以上或以下區分，常見問題頁以噴射機或螺旋槳機區分，票務頁以機場區分；此處採機場",
+  "JKIA 航線機型矛盾：服務頁列蒙巴薩、馬林迪、拉穆、洛德瓦、埃爾多雷特為噴射機，加購頁只列蒙巴薩；馬林迪、拉穆、洛德瓦若改由螺旋槳機飛航，額度可能只有 15 公斤",
+  "三蘭港介紹頁寫含 2 件 23 公斤，常見問題頁、票務頁與條款都寫 1 件；此處採 1 件",
+  "嬰兒額度矛盾：條款另一處寫可免費託運 1 件 5 公斤，兒童頁則寫嬰兒不適用託運額度",
+  "超重費矛盾：票務頁寫每公斤 350 肯亞先令，其他頁面為 390",
+  "查不到行李尺寸上限、樂器與一般行動電源規定"
+ ],
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ]
+}

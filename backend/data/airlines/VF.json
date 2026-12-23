@@ -1,0 +1,528 @@
+{
+ "iata": "VF",
+ "name": "AJet",
+ "nameEn": "AJet",
+ "country": "TR",
+ "website": "https://ajet.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+  "https://ajet.com/en/corporate/rules-and-conditions/excess-baggage",
+  "https://ajet.com/en/corporate/rules-and-conditions/fare-notes",
+  "https://cdn.cloud.ajet.com/prod/others/weboutside/en/xbag_cbag_fee_26.06.2026.pdf",
+  "https://www.alternativeairlines.com/ajet",
+  "https://ajet.com/en/discover/campaigns/fly-abroad-fares-starting-from-this-autumn-and-winter",
+  "https://cdn.cloud.ajet.com/prod/others/weboutside/en/xbag_cbag_fee_01.07.2026.pdf",
+  "https://ajet.com/en/corporate/rules-and-conditions/sports-equipment"
+ ],
+ "notes": "土耳其航空旗下廉航，前身為 AnadoluJet，只有經濟艙。國內線票種為 Basic、Flex、Premium；國際線與北賽普勒斯（ECN）為 Basic、EcoJet、Flex、Premium。託運採計重制，國際線額度依國家而定：中東、阿爾及利亞與開羅較高，其餘列基本額度。官網主站無法直接讀取，額度取自搜尋結果顯示的官網摘要，費用取自官方 PDF。實際額度以機票記載為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "EcoJet",
+    "Flex",
+    "Premium"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Flex",
+    "Premium"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+   "quote": "International: Free Baggage Allowance (1): Basic x | EcoJet 20 kg | Flex 20 kg | Premium 25 kg; Free Baggage Allowance (2): x | 25 kg | 25 kg | 30 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoJet",
+    "Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "notes": "基本額度。德國、奧地利、比利時、丹麥、荷蘭、瑞典、瑞士等航線可能多 5 公斤，此處列較低值",
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+   "quote": "International: Free Baggage Allowance (1): Basic x | EcoJet 20 kg | Flex 20 kg | Premium 25 kg; Free Baggage Allowance (2): x | 25 kg | 25 kg | 30 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 25,
+   "notes": "基本額度。德國、奧地利、比利時、丹麥、荷蘭、瑞典、瑞士等航線可能多 5 公斤，此處列較低值",
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+   "quote": "International: Free Baggage Allowance (1): Basic x | EcoJet 20 kg | Flex 20 kg | Premium 25 kg; Free Baggage Allowance (2): x | 25 kg | 25 kg | 30 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+   "quote": "Packages: Basic · Flex · Premium; Check-in Baggage Allowance 15 kg · 20 kg · 25 kg; Cabin Baggage 8 kg · 8 kg · 8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+   "quote": "Packages: Basic · Flex · Premium; Check-in Baggage Allowance 15 kg · 20 kg · 25 kg; Cabin Baggage 8 kg · 8 kg · 8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "totalKg": 25,
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+   "quote": "Packages: Basic · Flex · Premium; Check-in Baggage Allowance 15 kg · 20 kg · 25 kg; Cabin Baggage 8 kg · 8 kg · 8 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "JO",
+    "BH",
+    "AE",
+    "IQ",
+    "IKA",
+    "KW",
+    "LB",
+    "EG",
+    "SA",
+    "SY"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://cdn.cloud.ajet.com/prod/others/weboutside/en/xbag_cbag_fee_26.06.2026.pdf",
+   "quote": "0-10KG / 11-20KG FEE: for passengers who has no free checked-in baggage allowance; valid for basic package purchases"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoJet"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "JO",
+    "BH",
+    "AE",
+    "IQ",
+    "IKA",
+    "KW",
+    "LB",
+    "EG",
+    "SA",
+    "SY"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/fare-notes",
+   "quote": "The 30 kg tier covers Jordan, Bahrain, United Arab Emirates, Iraq, Iran (IKA), Kuwait, Lebanon, Egypt (HRG/SSH), Saudi Arabia and Syria. EcoJet 20 kg; Flex and Premium 30 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Premium"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "JO",
+    "BH",
+    "AE",
+    "IQ",
+    "IKA",
+    "KW",
+    "LB",
+    "EG",
+    "SA",
+    "SY"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/fare-notes",
+   "quote": "The 30 kg tier covers Jordan, Bahrain, United Arab Emirates, Iraq, Iran (IKA), Kuwait, Lebanon, Egypt (HRG/SSH), Saudi Arabia and Syria. EcoJet 20 kg; Flex and Premium 30 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "DZ"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://cdn.cloud.ajet.com/prod/others/weboutside/en/xbag_cbag_fee_26.06.2026.pdf",
+   "quote": "0-10KG / 11-20KG FEE: for passengers who has no free checked-in baggage allowance; valid for basic package purchases"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "DZ",
+    "CAI"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/fare-notes",
+   "quote": "Cairo and Algeria: Flex 30 kg, Premium 40 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Premium"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "DZ",
+    "CAI"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/fare-notes",
+   "quote": "Cairo and Algeria: Flex 30 kg, Premium 40 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalKg": 4,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+   "quote": "On international and Ercan flights, the Basic Package includes only one (1) bag that fits under the seat, with size and weight not exceeding 40x30x15 cm and 4 kg. However, no cabin baggage allowance is provided."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "EcoJet",
+    "Flex",
+    "Premium"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 4,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+   "quote": "EcoJet, Flex, and Premium include a cabin bag of 55x40x23 cm and 8 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Flex",
+    "Premium"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalKg": 4,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+   "quote": "Every package includes 8 kg of cabin baggage and one 40x30x15 cm underseat bag up to 4 kg."
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "families": [
+    "EcoJet",
+    "Flex",
+    "Premium"
+   ],
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "DE",
+    "AT",
+    "BE",
+    "DK",
+    "NL",
+    "SE",
+    "CH"
+   ],
+   "scope": "international",
+   "title": "歐洲航線額度可能較高",
+   "text": "從德國、奧地利、比利時、丹麥、荷蘭、瑞士出發，飛往或經伊斯坦堡的來回票，EcoJet、Flex 為 25 公斤、Premium 為 30 公斤；安卡拉航線也有類似規則，並含瑞典。官網註明期限為 2026 年 9 月 1 日，之後是否仍適用未能確認，請以機票為準。",
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/fare-notes",
+   "quote": "valid for bookings on or before 1 September 2026: 25 kg for EcoJet and Flex and 30 kg for Premium, from Austria, Belgium, Denmark, Germany, Netherlands, Sweden, Switzerland to Istanbul or to/via Ankara"
+  },
+  {
+   "category": "other",
+   "families": [
+    "Flex",
+    "Premium"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "秋冬促銷加贈託運",
+   "text": "2026 年 9 月 18 日起售出、搭乘 2026 年 10 月 5 日至 2027 年 3 月 4 日直飛航班的促銷機票，Flex 多 5 公斤、Premium 多 10 公斤。適用航線請看活動頁。",
+   "source": "https://ajet.com/en/discover/campaigns/fly-abroad-fares-starting-from-this-autumn-and-winter",
+   "quote": "an additional 5 kg in the Flex bundle and an additional 10 kg in the Premium bundle for tickets sold from September 18, 2026, on direct flights between October 5, 2026 and March 4, 2027"
+  },
+  {
+   "category": "extra_piece",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "ECN"
+   ],
+   "title": "國際線 Basic 加購託運",
+   "text": "沒有免費託運的旅客可加購 0–10 公斤或 11–20 公斤，價格依國家而定，網路購買到起飛前 3 小時為止。機場與客服中心較貴。開羅航線不賣這兩種級距。",
+   "fee": "網路 10 公斤 €12、20 公斤 €20–34；機場 10 公斤 €20、20 公斤 €25–45",
+   "source": "https://cdn.cloud.ajet.com/prod/others/weboutside/en/xbag_cbag_fee_26.06.2026.pdf",
+   "quote": "MOBILE, WEB, AGENCY, KIOSK: 0-10KG FEE 12 € | 11-20KG FEE 20 € - 34 € ... AIRPORT, CALL CENTER 20 € | 25 € - 45 €"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "ECN"
+   ],
+   "title": "國際線超重費",
+   "text": "超過託運額度的重量按公斤計費，機場價格依國家而定。在機場購買超過 40 公斤時，以 5 公斤為單位收費。",
+   "fee": "網路每公斤 €3；機場每公斤 €6–12",
+   "source": "https://cdn.cloud.ajet.com/prod/others/weboutside/en/xbag_cbag_fee_01.07.2026.pdf",
+   "quote": "UNIT KG FEE (OVER 20KG) 3 € ... AIRPORT, CALL CENTER 6 € / 8 € / 10 € / 12 €"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "ECN"
+   ],
+   "scope": "all",
+   "title": "北賽普勒斯航線加購與超重",
+   "text": "往返北賽普勒斯時，沒有免費託運的旅客可加購 10 或 20 公斤，超重另按公斤計費，以土耳其里拉收取。",
+   "fee": "網路 10 公斤 300、20 公斤 400、超重每公斤 150 TRY；機場 350、450、170 TRY",
+   "source": "https://cdn.cloud.ajet.com/prod/others/weboutside/en/xbag_cbag_fee_26.06.2026.pdf",
+   "quote": "KKTC 300 TRY 400 TRY 150 TRY 750 TRY ... KKTC 350 TRY 450 TRY 170 TRY 850 TRY"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TR"
+   ],
+   "to": [
+    "TR"
+   ],
+   "scope": "domestic",
+   "title": "土耳其國內線超重費",
+   "text": "國內線超過免費託運額度時按公斤計費，報到截止前在網站或 App 購買較便宜。",
+   "fee": "網站、App、旅行社每公斤 260 TRY；其他管道 280 TRY",
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/excess-baggage",
+   "quote": "Domestic excess is charged per kg (260 TL/kg via web/app/agency, 280 TL/kg elsewhere)."
+  },
+  {
+   "category": "other",
+   "families": [
+    "Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "ECN"
+   ],
+   "title": "國際線 Basic 加購手提",
+   "text": "國際線 Basic 只含座位下小包。要帶 8 公斤手提行李上機須另外付費，價格依國家而定，機場最貴。",
+   "fee": "網路 €15–18；客服中心 €17–20；機場 €25",
+   "source": "https://cdn.cloud.ajet.com/prod/others/weboutside/en/xbag_cbag_fee_26.06.2026.pdf",
+   "quote": "CABIN BAGGAGE FEE (€) WEB / MOBIL / AGENCY / KIOSK | CALL CENTER | AIRPORT ... Germany € 15 € 17 € 25"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "第三方資料：嬰兒在所有航線可託運 10 公斤以內的行李。資料未註明版本日期，出發前請向航空公司確認。",
+   "kg": 10,
+   "source": "https://www.alternativeairlines.com/ajet",
+   "quote": "Infant passengers checked baggage must not weigh more than 10kg on all flights."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "高爾夫、滑雪、自行車、衝浪等器材要付費託運，可在官網、App、客服中心或機場櫃檯購買。須用硬殼箱包裝，並到櫃檯檢查尺寸。衝浪板上限 292x60 公分、23 公斤。機型不適合或包裝不符時，會改以貨運運送。",
+   "fee": "國內線高爾夫、滑雪 750 TRY，衝浪、自行車 850 TRY；國際線 €55、€65",
+   "source": "https://ajet.com/en/corporate/rules-and-conditions/sports-equipment",
+   "quote": "ski and golf equipment 750 ₺, surfing and bicycles 850 ₺; golf, ski, snowboard 55 €, surfing and bicycles 65 €. A surfboard must not exceed 292 cm in length and 60 cm in width; total weight must not exceed 23 kg."
+  }
+ ],
+ "gaps": [
+  "ajet.com 連線被中斷，核對時仍無法直接開啟；套裝額度只看到搜尋摘要，quote 為摘要文字。",
+  "德國、奧地利、比利時、丹麥、荷蘭、瑞典、瑞士航線：25/25/30 公斤的規則只到 2026-09-01 以前的訂位，之後的額度查不到，checked 套用較低的基本額度 20/20/25 公斤。西班牙、阿爾巴尼亞、摩爾多瓦與北賽普勒斯也沒有查到專屬額度。",
+  "阿爾及利亞與開羅在官網各自列為一級，但表格內容無法完整辨讀：阿爾及利亞的 EcoJet 額度、開羅的 Basic 與 EcoJet 額度查不到，未列。費用表顯示開羅不賣給無託運額度旅客的 10、20 公斤級距，開羅的 Basic 是否含託運不明。",
+  "官網另一規則頁只寫國際線 Premium 25 公斤，沒有分國家，採用較詳細的票價說明頁。",
+  "搜尋摘要提到國內線 Basic 額度在官網不同頁面有出入，採用規則頁表格的 15 公斤。",
+  "秋冬促銷加贈的適用航線未能確認。",
+  "單件重量與尺寸上限、樂器、行動電源、會員加額都查不到。",
+  "嬰兒額度只有第三方資料。",
+  "國際線超重費採 2026-07-01 版價目 PDF（標有 Internal，但公開放在官網），機場每公斤 €6–12；前一版 2026-06-26 為 €5–10。",
+  "運動器材的里拉與歐元兩張價目表，官網摘要未清楚標示適用航線，依幣別判斷為國內線與國際線。"
+ ]
+}

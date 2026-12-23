@@ -1,0 +1,351 @@
+{
+  "iata": "6R",
+  "name": "阿爾羅薩航空（ALROSA）",
+  "nameEn": "Alrosa Airlines",
+  "country": "RU",
+  "website": "https://aero.alrosa.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://aero.alrosa.ru/for-passenger/about-bag/",
+    "https://aero.alrosa.ru/for-passenger/tariffs-and-conditions/",
+    "https://aero.alrosa.ru/en/for-passenger/tariffs-and-conditions/",
+    "https://aero.alrosa.ru/for-passenger/air-transport-rules/",
+    "https://aero.alrosa.ru/extra-services/extra-bag/",
+    "https://aero.alrosa.ru/for-passenger/sport-equipment-transport/",
+    "https://aero.alrosa.ru/extra-services/extra-carry-on-bag/",
+    "https://aero.alrosa.ru/extra-services/pet-transport/",
+    "https://aero.alrosa.ru/for-passenger/granted-transport/",
+    "https://aero.alrosa.ru/airline/news/"
+  ],
+  "notes": "適用 6R 自營定期航班。票價表註明為國內定期航班條件，國際線與加班機須向客服確認；行李頁未區分國內外，故同列。共掛班號（雅庫特、UTair、RusLine 執飛）適用實際營運航空的規則。網站已由 alrosa.aero 移至 aero.alrosa.ru。補助票價含 1 件 23 公斤託運。個人物品三邊合計上限 75 公分。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Light",
+        "Economy Standard"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Light",
+        "Business Standard"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Light",
+        "Economy Lite",
+        "Light",
+        "Lite",
+        "Эконом Лайт",
+        "Лайт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://aero.alrosa.ru/for-passenger/about-bag/",
+      "quote": "ЭКОНОМ ЛАЙТ — не включает в себя возможности бесплатного провоза багажа."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Standard",
+        "Standard",
+        "Эконом Стандарт",
+        "Стандарт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://aero.alrosa.ru/for-passenger/about-bag/",
+      "quote": "ЭКОНОМ СТАНДАРТ – 1 (одно) место сдаваемого багажа весом до 23 кг."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Light",
+        "Business Lite",
+        "Light",
+        "Lite",
+        "Бизнес Лайт",
+        "Лайт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://aero.alrosa.ru/for-passenger/about-bag/",
+      "quote": "БИЗНЕС ЛАЙТ – бесплатно разрешено провозить 1 (одно) место сдаваемого багажа весом до 32 кг."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Standard",
+        "Standard",
+        "Бизнес Стандарт",
+        "Стандарт"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://aero.alrosa.ru/for-passenger/about-bag/",
+      "quote": "БИЗНЕС СТАНДАРТ – бесплатно разрешено провозить 2 (два) места сдаваемого багажа весом до 32 кг каждое место."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "maxLinearCm": 120,
+      "personalPieces": 1,
+      "personalKg": 5,
+      "source": "https://aero.alrosa.ru/for-passenger/air-transport-rules/",
+      "quote": "размерами не более 120 см по сумме трех измерений 55×40×25 см ... и не превышающий 10 кг за 1 место для пассажиров экономического класса"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 15,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "maxLinearCm": 120,
+      "personalPieces": 1,
+      "personalKg": 5,
+      "source": "https://aero.alrosa.ru/for-passenger/about-bag/",
+      "quote": "не более 120 см по сумме трех измерений ... и не превышающий вес – 10 кг для пассажиров экономического класса и 15 кг для пассажиров бизнес-класса.",
+      "pieces": 2
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車免費",
+      "text": "帶嬰幼兒同行可免費託運摺疊嬰兒車。23 公斤以內可推到登機梯旁再交運，須在報到時先告知；超過 23 公斤則在報到櫃檯免費託運。",
+      "source": "https://aero.alrosa.ru/for-passenger/about-bag/",
+      "quote": "Для путешествия младенца/ребенка можно бесплатно провезти складную детскую коляску."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅免費",
+      "text": "旅客行動所需的輪椅免費載運。",
+      "source": "https://aero.alrosa.ru/for-passenger/about-bag/",
+      "quote": "Инвалидное кресло, если оно необходимо для передвижения пассажира, провозится без дополнительной платы."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "每件 23 公斤、三邊合計 203 公分以內可加購，線上愈早買愈便宜；第 3 件起機場價格遞增。",
+      "kg": 23,
+      "fee": "直飛：線上 3,200–3,800 盧布；第 1、2 件 4,000、第 3 件 4,500、第 4 件 6,000、第 5 件起 7,500 盧布",
+      "source": "https://aero.alrosa.ru/extra-services/extra-bag/",
+      "quote": "1-е место сверх установленной нормы бесплатного провоза багажа весом от 0 до 23 кг и с габаритами до 203 см 4 000 ₽ 7 000 ₽"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加重或加購手提行李",
+      "text": "經濟艙可在機場付費，把手提行李重量放寬到 13 公斤，尺寸仍為 55×40×25 公分；An-24 與 An-38 不提供。也可加購 1 件 10 公斤手提。兩者不能併用，且只適用自營航班。",
+      "cabins": [
+        "economy"
+      ],
+      "fee": "放寬至 13 kg 1,500 盧布；加購 1 件每段線上 1,800、報到櫃檯 2,500、登機門 5,000 盧布",
+      "source": "https://aero.alrosa.ru/extra-services/extra-carry-on-bag/",
+      "quote": "1800 ₽ за 1 место ... на сайте; 2500 ₽ ... на стойках регистрации; 5000 ₽ ... у выхода на посадку"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "經濟艙每件超過 30 公斤、商務艙超過 32 公斤屬超重行李，須另外付費；23 至 30 公斤也要補差額。單件超過 50 公斤不接受託運。",
+      "kg": 50,
+      "fee": "直飛：23 kg 額度增至 30 kg 4,000 盧布，增至 50 kg 8,000 盧布",
+      "source": "https://aero.alrosa.ru/for-passenger/about-bag/",
+      "quote": "Место багажа, превышающее 50 кг, к перевозке не допускается."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊合計超過 203 公分屬超大行李，須付費。同時超重時，兩項費用一併收取。",
+      "maxLinearCm": 203,
+      "fee": "23 kg 以內直飛 4,000 盧布、轉機 7,000 盧布",
+      "source": "https://aero.alrosa.ru/extra-services/extra-bag/",
+      "quote": "Превышение размера по сумме 3-х измерений вес от 0 кг до 23 кг, габариты свыше 203 см 4 000 ₽ 7 000 ₽"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "1 套運動器材免費",
+      "text": "票價含託運行李時，可免費多託運 1 套 23 公斤、203 公分以內的滑雪、單板、曲棍球、自行車或充氣立槳裝備。須在起飛前 24 小時取得同意，並視機上空間而定。",
+      "pieces": 1,
+      "kg": 23,
+      "maxLinearCm": 203,
+      "fee": "Economy Light 票 4,500 盧布起",
+      "source": "https://aero.alrosa.ru/for-passenger/sport-equipment-transport/",
+      "quote": "дополнительное место бесплатного регистрируемого багажа ... для провоза спортивного снаряжения весом не более 23 кг и габаритами не более 203 см"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "三邊合計 120 公分以內的樂器可代替 1 件手提行李。較大的樂器計入託運額度，或事先取得同意、以同票種全額票價另購座位，上限 80 公斤、100×50×40 公分。",
+      "maxLinearCm": 120,
+      "source": "https://aero.alrosa.ru/for-passenger/about-bag/",
+      "quote": "один музыкальный инструмент с габаритами по сумме трех измерений не более 120 см"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "每人最多 2 個行動電源，只能放手提，並放在前方座椅下或椅背袋，不可放行李櫃。機上不可充電，也不可用來為其他裝置供電。100 至 160 Wh 須經航空公司同意。",
+      "pieces": 2,
+      "source": "https://aero.alrosa.ru/for-passenger/air-transport-rules/",
+      "quote": "одному пассажиру можно перевозить не более двух зарядных банок; ... не должны находиться в ручной клади, размещаемой на багажных полках"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "UTair 執飛的共掛班機",
+      "text": "班號 6R-4xxx、由 UTair 執飛的航班，經濟艙手提限 5 公斤、40×30×20 公分以內。",
+      "cabins": [
+        "economy"
+      ],
+      "kg": 5,
+      "source": "https://aero.alrosa.ru/for-passenger/about-bag/",
+      "quote": "на рейсах код-шер (рейсы с номерами 6R-4xxx) ... не более 90 см по сумме трех измерений (40×30×20 см) и не превышающий вес – 5 кг"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "只接受狗、貓與鳥，須付費並至少在起飛前 72 小時通知。連籠 10 公斤以內可放在客艙座位下，籠子不超過 45×30×25 公分；貨艙託運含籠上限 50 公斤。導盲犬免費。",
+      "fee": "直飛：10 kg 以內 5,000、23 kg 以內 6,000、30 kg 以內 8,000、50 kg 以內 10,000 盧布",
+      "source": "https://aero.alrosa.ru/extra-services/pet-transport/",
+      "quote": "Вес до 10 кг 5 000 ₽ 7 000 ₽"
+    }
+  ],
+  "gaps": [
+    "商務艙手提：行李頁與運送規則寫 15 公斤，票價表寫「2 件 15 公斤」，未說明是合計或每件，保守採 2 件合計 15 公斤。",
+    "國際線的票種額度未另外公布，票價表要求洽客服。",
+    "官網未列不占位嬰兒的託運額度。",
+    "運動器材頁限含行李的票種免費，行李頁寫法較寬，採前者。",
+    "運送規則說部分航線與機型另有較低額度，但未列出內容。"
+  ]
+}

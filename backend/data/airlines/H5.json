@@ -1,0 +1,255 @@
+{
+  "iata": "H5",
+  "name": "CM 航空",
+  "nameEn": "CM Airlines",
+  "country": "HN",
+  "website": "https://www.cmairlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.cmairlines.com/equipaje",
+    "https://www.cmairlines.com/images/Condicionesdevueloes.pdf",
+    "https://www.cmairlines.com/special-services",
+    "https://www.cmairlines.com/ayuda"
+  ],
+  "notes": "宏都拉斯區域航空，飛宏都拉斯國內線，以及瓜地馬拉、薩爾瓦多與貝里斯。與 Copa 航空（代碼 CM）無關。只有經濟艙。國際線額度依 Opti、Classic、Light 票價而定；國內線額度依票價、購買通路與促銷而異，官網沒有公布數字。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Classic",
+        "Opti"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "source": "https://www.cmairlines.com/equipaje",
+      "quote": "Tarifa Light: N/A"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 16,
+      "source": "https://www.cmairlines.com/equipaje",
+      "quote": "Tarifa Classic: 1 maleta de 35 lb"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Opti"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 2,
+      "kgEach": 16,
+      "source": "https://www.cmairlines.com/equipaje",
+      "quote": "Tarifa Opti: 2 maletas de 35 lb cada una"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 4.5,
+      "source": "https://www.cmairlines.com/images/Condicionesdevueloes.pdf",
+      "quote": "Todas las tarifas incluyen un artículo personal, bolso o mochila, de hasta diez (10) libras."
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "起飛 24 小時前向客服中心購買，第 1 件 35 磅（約 16 公斤）30 美元，僅限票價不含託運時適用，第 2 件 35 美元。起飛前 24 小時內或在機場購買，每件 35 美元。",
+      "fee": "USD 30–35／件",
+      "source": "https://www.cmairlines.com/equipaje",
+      "quote": "La primera maleta de 35 libras pagando $30.00 (si su boleto no incluye ninguna maleta)."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線超重費",
+      "text": "國際線超重行李每磅加收 3 美元（約每公斤 6.6 美元），並視機上空間運送。",
+      "scope": "international",
+      "fee": "USD 3／磅",
+      "source": "https://www.cmairlines.com/equipaje",
+      "quote": "En vuelos internacionales: $3 por cada lb"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "HN"
+      ],
+      "to": [
+        "HN"
+      ],
+      "title": "國內線超重費",
+      "text": "宏都拉斯國內線超重行李每磅加收 1 美元（約每公斤 2.2 美元）。票價不含託運時，從第 1 磅起計費。",
+      "scope": "domestic",
+      "fee": "USD 1／磅",
+      "source": "https://www.cmairlines.com/equipaje",
+      "quote": "En vuelos domésticos dentro de Honduras: $1 por cada lb"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "單件超過 100 磅（約 45 公斤）的行李不收，請分成兩件。官網沒有訂出尺寸上限。",
+      "kg": 45,
+      "source": "https://www.cmairlines.com/equipaje",
+      "quote": "no aceptamos ninguna maleta que pese más de cien libras."
+    },
+    {
+      "category": "route",
+      "from": [
+        "HN"
+      ],
+      "to": [
+        "HN"
+      ],
+      "title": "國內線託運額度",
+      "text": "宏都拉斯國內線的託運額度依票價而定，也會因購買通路或促銷限制而不同，請以機票上標示的額度為準。",
+      "scope": "domestic",
+      "source": "https://www.cmairlines.com/equipaje",
+      "quote": "La franquicia de equipaje dependerá de la tarifa comprada, la misma puede cambiar dependiendo el canal de compra o restricción de la promoción."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材須以貨運寄送",
+      "text": "運動器材不能當作行李攜帶或託運，必須以貨運寄送，並視空間受理。",
+      "source": "https://www.cmairlines.com/images/Condicionesdevueloes.pdf",
+      "quote": "equipo deportivo, instrumentos musicales, cajas de cartón"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器須以貨運寄送",
+      "text": "樂器不能當作行李攜帶或託運，必須以貨運寄送，並視空間受理。",
+      "source": "https://www.cmairlines.com/images/Condicionesdevueloes.pdf",
+      "quote": "Los siguientes artículos deben ser facturados como carga, ya que no están permitidos como equipaje:"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "紙箱、保冰箱與塑膠袋不收",
+      "text": "紙箱、商品、食物、玩具、保冰箱與電器等須以貨運寄送。用軟塑膠袋或家用保鮮膜包裝的行李不收。",
+      "source": "https://www.cmairlines.com/equipaje",
+      "quote": "No se permiten bolsas de plástico blando ni embalajes creados con materiales básicos"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "備用鋰電池",
+      "text": "備用鋰電池與電子煙不可放在託運行李。筆電、平板與手機要隨身帶進客艙。打火機與濕式電池依運送條款禁止攜帶。",
+      "source": "https://www.cmairlines.com/equipaje",
+      "quote": "Encendedores, cigarrillos electrónicos y baterías de litio de repuesto no están permitidos en la bodega de carga."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場輪椅服務",
+      "text": "需要機場輪椅協助時，請在起飛至少 24 小時前聯絡客服中心，並於起飛前 2.5 小時到機場。",
+      "source": "https://www.cmairlines.com/images/Condicionesdevueloes.pdf",
+      "quote": "contactando a nuestro Call Center con al menos 24 horas de anticipación."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "HN"
+      ],
+      "to": [
+        "HN"
+      ],
+      "title": "寵物只限國內線",
+      "text": "寵物運送只在宏都拉斯國內線提供，須付費並符合籠具與文件要求。每位旅客只能申請 1 項特殊服務，請先洽客服中心。",
+      "scope": "domestic",
+      "source": "https://www.cmairlines.com/images/Condicionesdevueloes.pdf",
+      "quote": "Solo aplica para vuelos nacionales."
+    }
+  ],
+  "gaps": [
+    "宏都拉斯國內線各票價的託運件數與重量未公布，未寫 checked；familySets 只代表國際線的完整票種。訂位系統查詢時出現存取限制頁，已停止。",
+    "官網沒有託運與個人物品的尺寸上限。",
+    "官網沒有嬰兒行李與嬰兒車規定。",
+    "行動電源的件數與瓦時上限未說明。",
+    "特殊服務頁要求 48 小時前申請，運送條款寫 24 小時前，輪椅服務採運送條款。"
+  ]
+}

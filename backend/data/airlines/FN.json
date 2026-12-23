@@ -1,0 +1,236 @@
+{
+  "iata": "FN",
+  "name": "辛巴威快捷航空",
+  "nameEn": "Fastjet Zimbabwe",
+  "country": "ZW",
+  "website": "https://www.fastjet.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.travelstart.co.za/lp/airlines/fastjet",
+    "https://www.alternativeairlines.com/fastjet",
+    "https://www.kayak.com/Fastjet.FN.airline.html",
+    "https://www.iata.org/en/publications/directories/code-search/?airline.search=fastjet",
+    "https://en.wikipedia.org/wiki/Fastjet_Zimbabwe"
+  ],
+  "notes": "全部規則都是第三方資料。官網 fastjet.com 要求瀏覽器驗證，沒有讀到官方原文。託運與手提規則取自訂票平台 Travelstart 的說明頁，該頁附有航空公司聯絡窗口，票種名稱為 Value、ValueFlex、ValuePlus。全機只有經濟艙。代碼 FN 已在 IATA 代碼查詢確認。中文名稱為意譯。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "ValueFlex",
+        "ValuePlus"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "ValueFlex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "A Value and ValueFlex fare include one (1) piece of checked baggage (23kg), whilst a ValuePlus fare includes two (2) pieces of checked baggage with a combined weight of 32kgs.",
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "maxLinearCm": 319,
+      "notes": "第三方資料，未核對到官方原文。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "ValuePlus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 32,
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "A Value and ValueFlex fare include one (1) piece of checked baggage (23kg), whilst a ValuePlus fare includes two (2) pieces of checked baggage with a combined weight of 32kgs.",
+      "maxCm": [
+        119,
+        119,
+        81
+      ],
+      "maxLinearCm": 319,
+      "notes": "第三方資料，未核對到官方原文。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        35,
+        20
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "no more than 7 kg with maximum dimensions of 55 x 35 x 20 cm. In addition, a small handbag or personal item may also be taken on board provided it does not exceed 40 x 30 x 15 cm",
+      "notes": "第三方資料，未核對到官方原文。"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒用品",
+      "text": "嬰兒推車或嬰兒車、汽車安全座椅可免費託運。帶嬰兒的旅客可另帶一個小袋，裝機上立即要用的物品。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "Travel systems (baby stroller or pram), baby car seats and up to two mobility aids fly FREE OF CHARGE."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動輔具",
+      "text": "每人最多 2 件行動輔具可免費託運。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "up to two mobility aids fly FREE OF CHARGE"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "每位旅客可加購 1 件託運行李。須事先向航空公司提出，查不到費用。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "Customers may purchase one (1) additional piece of checked baggage."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "超過票種重量額度時，按超過的公斤數收費。單件行李不得超過 32 公斤。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "no single item can exceed 32 kg or a combined maximum dimension of 81cm 119cm 119cm = 319cm"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "單件最大 119 x 119 x 81 公分，合計 319 公分。超大行李另按超額費率收費，並須符合機場規定的尺寸。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "Oversized bags presented as checked baggage will be charged an excess rate provided that the bag is within the acceptable dimensions prescribed by the airport operator."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "託運額度可以改用來託運運動器材。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "Checked baggage allowance is interchangeable with sports equipment or musical instruments."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "託運額度可以改用來託運樂器。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "Checked baggage allowance is interchangeable with sports equipment or musical instruments."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "智慧行李箱",
+      "text": "智慧行李箱的鋰電池必須能拆下，在報到櫃檯取出後隨身帶進客艙。電池無法拆卸的行李箱不予載運。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "The battery must be carried with you into the aircraft cabin. For safety reasons, if you are unable to remove the battery fastjet will not accept it for carriage."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提超過尺寸",
+      "text": "手提行李超過規定尺寸時會改為託運。若因此超過託運額度，按機場價收費。此為第三方訂票平台資料。",
+      "source": "https://www.travelstart.co.za/lp/airlines/fastjet",
+      "quote": "Should any cabin baggage exceed the dimensions mentioned above, it will be checked in and charged as hold baggage at airport prices"
+    }
+  ],
+  "gaps": [
+    "官網 fastjet.com 有 Cloudflare 驗證，無法讀取，沒有官方原文可核對。",
+    "Alternative Airlines 列的票種是 ValueFlyer（1 件 23 公斤）與 FlexiFlyer（2 件各 23 公斤），與 Travelstart 的 Value／ValueFlex／ValuePlus 不同。本檔採說明較完整的 Travelstart，是否為現行版本未能確認。",
+    "三種票種是否已列全，只有 Travelstart 一個來源。",
+    "加購與超重費用、行動電源規定查不到。",
+    "哈拉雷－路沙卡線與 A320 航班是否有不同規則查不到。",
+    "複查時官網仍回應 403，網路搜尋額度也已用完，無法再找其他來源。"
+  ]
+}

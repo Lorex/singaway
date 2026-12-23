@@ -1,0 +1,325 @@
+{
+ "iata": "NE",
+ "name": "flyplus（原 Nesma Airlines）",
+ "nameEn": "flyplus",
+ "country": "EG",
+ "website": "https://www.flyplus.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flyplus.com/services/baggage",
+  "https://www.flyplus.com/help/faq",
+  "https://www.flyplus.com/services/pets-in-cabin",
+  "https://www.flyplus.com/before-you-fly/prohibited-items",
+  "https://www.flyplus.com/about-us/flyplus",
+  "https://www.flyplus.com/about-us/our-fleet",
+  "https://www.flyplus.com/rules-and-conditions",
+  "https://en.wikipedia.org/wiki/Nesma_Airlines",
+  "https://www.flyplus.com/before-you-fly/travel-guidelines",
+  "https://www.thenationalnews.com/travel/2026/12/10/egypts-nesma-airlines-rebrands-as-flyplus-and-announces-new-uae-flights/"
+ ],
+ "notes": "Nesma Airlines 於 2026 年 11 月改名為 flyplus，原網域已轉址到 flyplus.com，IATA 代碼仍為 NE（代碼與改名時間為第三方資料：維基百科）。目前全機為經濟艙；第三方新聞指日後新機將設商務艙與豪華經濟艙，並推出票價組合，尚無日期。額度按國家訂定，官網沒有區分票種，促銷票可能另有額度，以機票標示為準。埃及國內線與官網未列出的國家查不到確切額度。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "SA",
+    "KW",
+    "TR",
+    "IT"
+   ],
+   "source": "https://www.flyplus.com/services/baggage",
+   "quote": "Saudi Arabia, Kuwait, Turkey, Italy: 01 PC 30KG/Carry-on 7KG.",
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 30,
+   "maxCm": [
+    75,
+    50,
+    33
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "DE",
+    "CH"
+   ],
+   "source": "https://www.flyplus.com/services/baggage",
+   "quote": "Germany, Switzerland: 01 PC 20KG/Carry-on 7KG.",
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 20,
+   "maxCm": [
+    75,
+    50,
+    33
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "RU"
+   ],
+   "source": "https://www.flyplus.com/services/baggage",
+   "quote": "Russia: 01 PC 15KG/Carry-on 7KG.",
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 15,
+   "maxCm": [
+    75,
+    50,
+    33
+   ]
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "source": "https://www.flyplus.com/services/baggage",
+   "quote": "Maximum Weight: 7 kg. Maximum Dimensions: 45 × 35 × 15 cm. … No additional separate personal items are allowed.",
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    45,
+    35,
+    15
+   ],
+   "personalPieces": 0,
+   "totalIncludesPersonal": true,
+   "notes": "筆電包、手提包等個人物品須放進這件手提行李內，合計不得超過 7 公斤。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "title": "嬰兒託運額度",
+   "text": "嬰兒可託運 10 公斤行李，沒有另外的手提額度。",
+   "source": "https://www.flyplus.com/help/faq",
+   "quote": "Infants: 10 kg checked baggage only, with no additional cabin baggage.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 10
+  },
+  {
+   "category": "child",
+   "title": "兒童額度",
+   "text": "兒童的託運與手提額度與成人相同。",
+   "source": "https://www.flyplus.com/help/faq",
+   "quote": "Adults and children: 30 kg checked baggage (allowance varies by route) + 7 kg cabin baggage",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "overweight",
+   "title": "單件超重須重新分裝",
+   "text": "單件行李超過規定重量時，須重新分裝到符合限制，否則報到時不予受理，可能要另以貨運寄送。官網未寫明單件重量上限的數字。",
+   "source": "https://www.flyplus.com/services/baggage",
+   "quote": "baggage exceeding the allowed weight cannot be accepted at checkin and may need to be shipped separately as freight or cargo",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "oversize",
+   "title": "託運尺寸上限",
+   "text": "託運行李最大尺寸為 75 x 50 x 33 公分。官網沒有列出超大行李的費用。",
+   "source": "https://www.flyplus.com/services/baggage",
+   "quote": "The checked baggage maximum dimensions should be 75 × 50 × 33 cm",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "extra_piece",
+   "title": "加購上限",
+   "text": "每位成人最多可加購 20 公斤，可透過官網或客服購買。加購費不可退款，更改航班日期時也不會轉到新航班。",
+   "source": "https://www.flyplus.com/help/faq",
+   "quote": "Yes, up to 20 kg per adult for an additional charge through our website or Customer Service.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 20
+  },
+  {
+   "category": "extra_piece",
+   "title": "加購費：埃及出發",
+   "text": "線上預購按公斤收費：飛沙烏地阿拉伯、科威特、義大利每公斤 70 埃及鎊，土耳其 200 埃及鎊，俄羅斯 350 埃及鎊。在埃及境外訂位時另加 1 美元。",
+   "source": "https://www.flyplus.com/services/baggage",
+   "quote": "EGYPT | SAUDI ARABIA | 70.00 EGP … EGYPT | TURKEY | 200.00 EGP; EGYTP | RUSSIA | 350.00 EGP",
+   "from": [
+    "EG"
+   ],
+   "to": [
+    "SA",
+    "KW",
+    "IT",
+    "TR",
+    "RU"
+   ],
+   "oneWay": true,
+   "fee": "每公斤 EGP 70–350"
+  },
+  {
+   "category": "extra_piece",
+   "title": "加購費：國外飛埃及",
+   "text": "線上預購按公斤收費：沙烏地阿拉伯出發 14 里亞爾，科威特 1.5 第納爾，義大利 5.7 歐元，土耳其 85 里拉，俄羅斯 750 盧布。在埃及境外訂位時另加 1 美元。",
+   "source": "https://www.flyplus.com/services/baggage",
+   "quote": "KUWAIT | EGYPT | 1.500 KWD; ITALY | EGYPT | 5.7 EUR; TURKEY | EGYPT | 85.00 TRY; RUSSIA | EGYPT | 750.00 RUB",
+   "from": [
+    "SA",
+    "KW",
+    "IT",
+    "TR",
+    "RU"
+   ],
+   "to": [
+    "EG"
+   ],
+   "oneWay": true,
+   "fee": "每公斤 SAR 14／KWD 1.5／EUR 5.7／TRY 85／RUB 750"
+  },
+  {
+   "category": "sports",
+   "title": "運動器材只能託運",
+   "text": "高爾夫球桿、球棒、保齡球、撞球桿、曲棍球桿、滑雪杖等只能放在託運行李，不可手提。運動器材等特殊物品建議事先登記。",
+   "source": "https://www.flyplus.com/before-you-fly/prohibited-items",
+   "quote": "Sporting goods such as golf clubs, baseball bats, bowling balls, billiard cues, hockey sticks, and ski poles.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "mobility",
+   "title": "電動輪椅鋰電池",
+   "text": "輪椅使用 1 顆鋰電池時不得超過 160Wh；使用 2 顆時合計不得超過 300Wh。",
+   "source": "https://www.flyplus.com/help/faq",
+   "quote": "One lithium battery must not exceed 160 Wh, while two batteries must have a combined capacity of no more than 300 Wh.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "restricted",
+   "title": "冷凍食品",
+   "text": "手提與託運行李都不可放冷凍食品，被沒收或銷毀時航空公司不負責。",
+   "source": "https://www.flyplus.com/help/faq",
+   "quote": "No, frozen food is not permitted in baggage.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "restricted",
+   "title": "紙箱",
+   "text": "紙箱可以託運，但須符合規定的尺寸與包裝要求，細節請向航空公司確認。",
+   "source": "https://www.flyplus.com/rules-and-conditions",
+   "quote": "Cardboard boxes are accepted as checked luggage if they meet specific dimension and wrapping requirements.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "restricted",
+   "title": "懸浮滑板與電子菸",
+   "text": "懸浮滑板與平衡車不可攜帶。電子菸只能放手提行李，機上不可使用。",
+   "source": "https://www.flyplus.com/rules-and-conditions",
+   "quote": "E-cigarettes must be carried in carry-on baggage only … Hoverboards and self-balancing devices are not permitted.",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ]
+  },
+  {
+   "category": "pet",
+   "title": "寵物進客艙",
+   "text": "只接受貓與小型犬進客艙，每人限 1 隻，須事先取得同意。寵物加籠子不超過 7 公斤，籠子不超過 55 x 40 x 20 公分。單程國內線收 3,500 埃及鎊（未稅），國際線 100 美元。不接受放貨艙。",
+   "source": "https://www.flyplus.com/services/pets-in-cabin",
+   "quote": "Domestic Flights: EGP 3,500 without VAT per one-way journey. International Flights: USD 100",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 7,
+   "fee": "單程國內 EGP 3,500（未稅）；國際 USD 100"
+  }
+ ],
+ "gaps": [
+  "官網行李頁沒有列出埃及國內線的額度，常見問答只寫「30 公斤，依航線不同」，旅客須知寫託運最多 30 公斤，都沒有明示國內線，因此未填託運規則。",
+  "官網行李頁沒有列出的其他國家查不到額度。阿聯航線據第三方新聞預計 2027 年開航，額度尚未公布。",
+  "各票種是否有不同額度，官網行李頁沒有說明；訂位系統封鎖自動讀取，無法查證。",
+  "行李頁只寫 1 件 30 公斤，沒有寫單件重量上限的數字。",
+  "官網查不到行動電源、樂器、運動器材費用、超大行李費用、機場超重費與會員加額。",
+  "IATA 代碼 NE 與改名時間只有第三方資料，官網沒有明示。",
+  "德國與瑞士航線在加購費率表中沒有列出，查不到價格。"
+ ]
+}

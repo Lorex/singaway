@@ -1,0 +1,400 @@
+{
+  "iata": "LM",
+  "name": "洛根航空",
+  "nameEn": "Loganair",
+  "country": "GB",
+  "website": "https://www.loganair.co.uk",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.loganair.co.uk/luggage/",
+    "https://www.loganair.co.uk/prohibited-items/",
+    "https://www.loganair.co.uk/conditions-carriage/",
+    "https://www.loganair.co.uk/interisles/",
+    "https://www.loganair.co.uk/faqs/"
+  ],
+  "notes": "適用在 Loganair 官網購買的機票。全機只有經濟艙，票種為 Fly、Fly Flex、Fly Flex +，託運按總重計算。巴拉、坎貝爾敦、泰里與奧克尼離島之間的航班一律 15 公斤。奧克尼離島航班指柯克沃爾（KOI）與 EOI、NRL、PPW、NDY、SOY、WRY 之間，以離島端機場代碼表示。與其他航空公司聯程時，額度可能由對方決定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly",
+        "Fly Flex",
+        "Fly Flex +"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 15,
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "'Fly' fare customers can carry a total allowance of up to 21kg. Split as 15kg hold & 6kg cabin luggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 23,
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "'Fly Flex' fare customers can carry up to 23kg hold luggage & 6kg cabin luggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly Flex +"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 30,
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "'Fly Flex +' fare customers can carry up to 30kg* hold luggage & 6kg cabin luggage."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly",
+        "Fly Flex",
+        "Fly Flex +"
+      ],
+      "from": [
+        "BRR",
+        "CAL",
+        "TRE",
+        "EOI",
+        "NRL",
+        "PPW",
+        "NDY",
+        "SOY",
+        "WRY"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 15,
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "luggage on flights to and from Barra, Campbeltown, and Tiree, and on Orkney inter-isles flights, is limited to 15kg, regardless of your fare."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly",
+        "Fly Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 6,
+      "maxCm": [
+        40,
+        35,
+        18
+      ],
+      "personalPieces": 1,
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "Every fare includes one cabin bag up to 6kg, plus a small handbag."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly Flex +"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 6,
+      "maxCm": [
+        40,
+        35,
+        18
+      ],
+      "personalPieces": 2,
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "30kg One bag up to 6kg, plus a small handbag and a slimline laptop bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Fly",
+        "Fly Flex",
+        "Fly Flex +"
+      ],
+      "from": [
+        "EOI",
+        "NRL",
+        "PPW",
+        "NDY",
+        "SOY",
+        "WRY"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "source": "https://www.loganair.co.uk/interisles/",
+      "quote": "Only very small handbags and slim laptop bags may be carried in the cabin. All other items must be checked in as hold baggage at the Inter-Isles desk."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運與嬰兒車",
+      "text": "未滿 2 歲嬰兒有 15 公斤託運額度，每名嬰兒另可帶 1 台嬰兒車和 1 張汽車安全座椅，須可折疊並放貨艙。2 歲以上兒童同樣有 15 公斤託運額度，但嬰兒車與安全座椅要計入其中。",
+      "kg": 15,
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "You can bring one pram or pushchair and one car seat per infant, plus the 15kg hold luggage allowance."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 25 公斤",
+      "text": "不論票種或是否加購，每件託運行李都不得超過 25 公斤，全程聯程票的託運行李也一樣。",
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "no single bag can weigh more than 25kg, regardless of your fare or any extra luggage you’ve paid for."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "每人可加購 1 件、最重 15 公斤的託運行李。往返巴拉、坎貝爾敦、泰里和奧克尼離島之間的航班，因機型限制不能預購。",
+      "fee": "線上 GBP 25；旅行社或客服電話 GBP 30",
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "You can add one extra piece of hold luggage, up to 15kg"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "BRR",
+        "CAL",
+        "TRE",
+        "EOI",
+        "NRL",
+        "PPW",
+        "NDY",
+        "SOY",
+        "WRY"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "離島小飛機航線",
+      "text": "往返巴拉、坎貝爾敦、泰里和奧克尼離島之間的航班，託運合計上限 15 公斤，不限件數。在格拉斯哥或柯克沃爾轉機時須重新託運；Twin Otter 與 Islander 無法載運部分運動器材。",
+      "kg": 15,
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "Your luggage allowance on these flights is up to 15kg in total, across any number of bags."
+    },
+    {
+      "category": "route",
+      "from": [
+        "EOI",
+        "NRL",
+        "PPW",
+        "NDY",
+        "SOY",
+        "WRY"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "奧克尼離島航班行李合計 15 公斤",
+      "text": "奧克尼離島之間的航班，所有行李合計 15 公斤，客艙只能帶很小的手提包或薄型筆電包，其他物品都要在櫃檯託運。超過 15 公斤須付超額行李費，且要有空間和載重才會運送。",
+      "kg": 15,
+      "source": "https://www.loganair.co.uk/interisles/",
+      "quote": "Your total luggage allowance is 15 kg across all pieces of baggage."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球具",
+      "text": "一袋最多 14 支球桿、12 顆球和 1 雙球鞋。球具是唯一託運行李時免費，另有託運行李時每航段收費。須先打客服電話登記，各機型有數量上限。",
+      "fee": "另有託運行李時每航段 GBP 30",
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "The charge is £30 per sector."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自行車、滑雪與潛水器材",
+      "text": "自行車、釣具、潛水器材和滑雪器材每航段各收 30 英鎊，須事先打電話登記，視機上空間接受。Twin Otter 與 Islander 不載自行車，Twin Otter 也不載滑雪器材、雪板和衝浪板。",
+      "fee": "每航段 GBP 30",
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "We can’t carry bicycles on our Twin Otter or Islander aircraft."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "大型物品長度上限",
+      "text": "在 Embraer 145 與 ATR 上，滑雪器材、雪板、衝浪板和風帆板最長 170 公分，每班機能載的數量也有限；Twin Otter 都不載。其他超大物品依尺寸和重量個別判斷。",
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "Surfboards Max 4, max length 170cm"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "符合手提尺寸的樂器可帶上機；較大者可加購座位，長或高不超過 145 公分、重量不超過 32 公斤。託運須用硬殼箱，Embraer 145 上最長 170、高 150 公分，ATR 上最長 170、高 165 公分。",
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "Instruments with their own seat must be no more than 145cm long or high and weigh no more than 32kg."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源最多 2 個，和備用電池、電子菸都只能隨身攜帶，不可託運。100Wh 以下可帶，超過 100Wh 到 160Wh 須先經核准，超過 160Wh 禁止。機上不可充電或使用行動電源，也不要放在上方置物櫃。",
+      "source": "https://www.loganair.co.uk/prohibited-items/",
+      "quote": "Bring no more than two power banks."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "獵槍與彈藥",
+      "text": "須在報到 72 小時前取得核准，只能託運且不含在行李額度內。彈藥每人最多 5 公斤，槍枝與彈藥不會放在同一航班。",
+      "fee": "每航段 GBP 50",
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "There’s a fixed £50 charge per sector for sporting guns."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "客艙只接受陪同身心障礙旅客的協助犬。其他寵物只在英國與愛爾蘭境內的特定機型以託運方式接受，須滿 12 週並另付超額行李費。飛往其他國家的國際線不載貓狗。",
+      "source": "https://www.loganair.co.uk/conditions-carriage/",
+      "quote": "Pet dogs and pet cats cannot be carried on international flights"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "與合作航空聯程",
+      "text": "同一張聯程票含其他航空公司航班時，行李額度由訂票的航空公司決定；透過旅行社訂票時，由飛最長航段的航空公司決定。",
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "If your booking includes flights with another airline on a single through-booking, the airline you booked with sets your luggage allowance."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員兌換機票額度",
+      "text": "Loganair Loyalty 兌換機票的額度與 Fly 票種相同：託運 15 公斤，手提 1 件 6 公斤，另加 1 個小手提包。",
+      "kg": 15,
+      "source": "https://www.loganair.co.uk/luggage/",
+      "quote": "Loyalty Reward Flights include the same luggage allowance as our standard Fly fare"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "輪椅、手杖等輔具免費運送，不計入免費行李額度。電動輪椅與電動代步車須在出發前提供電池種類資料並取得核准。",
+      "source": "https://www.loganair.co.uk/conditions-carriage/",
+      "quote": "such assistive devices will not be counted towards your free baggage allowance."
+    }
+  ],
+  "gaps": [
+    "官網沒有公布一般託運行李的長寬高總和上限。",
+    "Fly Flex + 的 30 公斤在說明文字中帶有星號，但頁面沒有對應註解。",
+    "超過額度但未預購的機場超重費率，官網只說須洽詢，沒有公布金額。",
+    "居民票、長者票等特殊票價的行李額度，官網沒有另外列出；學生與 Young Scot 就學票只寫「額外行李額度」，沒有公斤數。"
+  ]
+}

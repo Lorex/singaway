@@ -1,0 +1,661 @@
+{
+ "iata": "B7",
+ "name": "立榮航空",
+ "nameEn": "UNI Air",
+ "country": "TW",
+ "website": "https://www.uniair.com.tw",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+  "https://www.uniair.com.tw/rwd/download/Standard%20Contract_zh-tw.pdf",
+  "https://www.uniair.com.tw/rwd/CMS/cargo/cargo_price",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/excess-baggage-and-other-optional-fees/",
+  "https://www.evaair.com/zh-tw/about-eva-air/news/travel-news/2026-08-31-evaair-will-raise-baggage-fees-from-september-29.html",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/sporting-equipment/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/musical-instruments/",
+  "https://www.evaair.com/zh-tw/fly-prepare/baggage/additional-baggage-information/restrictions/"
+ ],
+ "notes": "國內線採計重制，依立榮官網與國內線定型化契約。國際線（含兩岸及區域航線）採計件制，長榮官網行李頁明寫「長榮/立榮國際航線」適用同一份規定，經濟艙額度依票種與航程長短而定。立榮自飛國際線以亞洲短程為主；豪華經濟艙與長程額度是兩家共用表所列，不代表立榮有自飛。含他航航段時依主承運人規定。實際額度以機票上的行李欄位為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "Basic",
+    "Standard",
+    "Up"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "maxLinearCm": 277,
+   "notes": "單件不超過 30 公斤。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "國內線經濟艙每位旅客可免費託運10公斤 (22磅)，每位嬰兒亦有相同額度"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxLinearCm": 277,
+   "notes": "單件不超過 30 公斤。",
+   "source": "https://www.uniair.com.tw/rwd/download/Standard%20Contract_zh-tw.pdf",
+   "quote": "商務艙乘客之免費託運行李額度為二十公斤（除享有票價免費優待者外，不得少於二十公斤）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "輕省",
+    "Basic",
+    "基本"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "短程航線 (往返亞洲地區間)…經濟艙 尊寵 (B/Y) / 經典 (Q/H/M)：兩件各23公斤(50磅)；基本 (V/W/S) / 輕省 (A)：一件23公斤(50磅)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "經典",
+    "Up",
+    "尊寵",
+    "無限萬哩遊酬賓機票"
+   ],
+   "from": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "短程航線 (往返亞洲地區間)…經濟艙 尊寵 (B/Y) / 經典 (Q/H/M)：兩件各23公斤(50磅)；基本 (V/W/S) / 輕省 (A)：一件23公斤(50磅)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Discount",
+    "輕省"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "@EUROPE",
+    "@AUSTRALIA_NZ"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "長程航線(往返美國、加拿大、歐洲、澳洲和紐西蘭)…經濟艙 尊寵 (B/Y) / 經典 (Q/H/M) / 基本 (V/W/S)：兩件各23公斤(50磅)；輕省 (A)：一件23公斤(50磅)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "基本",
+    "Standard",
+    "經典",
+    "Up",
+    "尊寵"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "@US_CANADA",
+    "@EUROPE",
+    "@AUSTRALIA_NZ"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "長程航線(往返美國、加拿大、歐洲、澳洲和紐西蘭)…經濟艙 尊寵 (B/Y) / 經典 (Q/H/M) / 基本 (V/W/S)：兩件各23公斤(50磅)；輕省 (A)：一件23公斤(50磅)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "豪華經濟艙 尊寵 (K) / 經典 (T/L) / 基本 (P)：兩件各23公斤(50磅)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "皇璽桂冠艙 / 桂冠艙 / 商務艙 尊寵 (C) / 經典 (J) / 基本 (D)：兩件各32公斤(70磅)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品以 40×30×10 公分為原則，或三邊總和不超過 80 公分。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "每位旅客僅可攜帶一件手提行李搭機，重量不得超過7公斤(15磅)，尺寸限制：56 × 36 × 23公分"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品以 40×30×10 公分為原則，或三邊總和不超過 80 公分。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "每位旅客僅可攜帶一件手提行李搭機，重量不得超過7公斤(15磅)，尺寸限制：56 × 36 × 23公分"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品以 40×30×10 公分為原則，或三邊總和不超過 80 公分，超過則計入手提行李。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+   "quote": "豪華經濟艙/經濟艙之旅客僅能攜帶一件7公斤/15磅以下的手提行李(登機箱)進入機艙。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品以 40×30×10 公分為原則，或三邊總和不超過 80 公分，超過則計入手提行李。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+   "quote": "豪華經濟艙/經濟艙之旅客僅能攜帶一件7公斤/15磅以下的手提行李(登機箱)進入機艙。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    10
+   ],
+   "notes": "個人物品以 40×30×10 公分為原則，或三邊總和不超過 80 公分，超過則計入手提行李。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+   "quote": "乘坐皇璽桂冠艙/桂冠艙/商務艙的旅客可以攜帶兩件手提行李上機，每件重量不得超過7公斤/15磅。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "kg": 10,
+   "title": "國內線嬰兒額度與嬰兒車",
+   "text": "每位嬰兒可免費託運 10 公斤，另可免費託運 1 件嬰兒車、搖籃或安全座椅，不計入額度。未滿 2 歲嬰兒還可多帶 5 公斤以內的尿片、奶瓶與食品上機。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "每位嬰兒亦有相同額度；攜帶嬰兒車、搖籃或安全座椅，每位嬰幼兒可享有1件免費託運，且不計入免費託運額度中"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "title": "國際線嬰兒額度與嬰兒車",
+   "text": "不占位嬰兒可託運 1 件，重量上限與同艙等成人相同。另可免費託運 1 件折疊式嬰兒車、攜帶式搖籃或安全座椅，客艙空間足夠時也可帶上機。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "不佔位嬰兒 (不論航線艙等) - 一件，每件行李重量與同艙等成人之額度一樣。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "title": "國內線單件重量上限",
+   "text": "單件不得超過 30 公斤，超過請分裝。31 至 45 公斤且無法分裝的行李須經立榮同意，超過 45 公斤不受理。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "介於31至45公斤(68磅至99磅)且無法分裝之行李，須經本公司同意後方可受理。超過45公斤(99磅)之行李，本公司不予受理"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "fee": "每公斤 TWD 11 至 19，例如臺北─金門 TWD 18、臺北─澎湖 TWD 16",
+   "title": "國內線超重費",
+   "text": "超過免費額度時，依貨運單價表按每公斤收費，費率依航線而定。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/cargo/cargo_price",
+   "quote": "臺北─金門 18；臺北─澎湖 16；臺中─南竿 19；澎湖─臺中 11（每公斤單價，新台幣）"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "maxLinearCm": 277,
+   "title": "國內線單件尺寸與貨艙門限制",
+   "text": "每件三邊總和不得超過 277 公分，並須通過貨艙門：ATR 72-600 為寬 130、高 157 公分，A321 為寬 182、高 123 公分。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "每件託運行李之長+寬+高不得超過277公分(109英寸)；ATR 72-600 寬130公分 高157公分；A321 寬182公分 高123公分"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabins": [
+    "economy",
+    "premium_economy"
+   ],
+   "title": "國際線超重費",
+   "text": "經濟艙單件超過 23 公斤、在 32 公斤以內，收 1 件超額行李費。超過 32 至 45 公斤收 3 件費用且須經核可，超過 45 公斤不受理。",
+   "source": "https://www.evaair.com/zh-tw/about-eva-air/news/travel-news/2026-08-31-evaair-will-raise-baggage-fees-from-september-29.html",
+   "quote": "23公斤(50磅) < 重量 ≦ 32公斤(70磅): 每件收取1件超額行李費用。32公斤(70磅) < 重量 ≦ 45公斤(100磅)：每件收取3件超額行李費用且需經本公司核可。",
+   "fee": "每件費用單位依航線分區，台灣往返日韓、中港澳與主要東南亞國家為 USD 160"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "maxLinearCm": 158,
+   "fee": "每件費用單位依航線分區，台灣往返日韓、中港澳與主要東南亞國家為 USD 160",
+   "title": "國際線超大行李費",
+   "text": "三邊總和超過 158 至 203 公分，收 1 件超額行李費；超過 203 至 292 公分收 3 件，再大只能走貨運。超重費與超大費分開計算。",
+   "source": "https://www.evaair.com/zh-tw/about-eva-air/news/travel-news/2026-08-31-evaair-will-raise-baggage-fees-from-september-29.html",
+   "quote": "158公分(62英吋) < 總尺寸 ≦ 203公分(80英吋)：每件需付1件超額行李費用。203公分(80英吋) < 總尺寸 ≦ 292公分(115英吋)：每件需付3件超額行李費用。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "PH",
+    "CN",
+    "HK",
+    "MO",
+    "TH",
+    "MY",
+    "SG",
+    "ID",
+    "VN",
+    "KH"
+   ],
+   "scope": "international",
+   "title": "國際線超件費（台灣出發）",
+   "text": "超過免費件數時按件收費，經濟艙每件 23 公斤、商務艙 32 公斤，尺寸 158 公分以內。最晚可在起飛前 4 小時於官網預付，享 9 折。長程與其他出發地另有費率。",
+   "source": "https://www.evaair.com/zh-tw/about-eva-air/news/travel-news/2026-08-31-evaair-will-raise-baggage-fees-from-september-29.html",
+   "quote": "第一區：日本、韓國、菲律賓、中國、香港、澳門、泰國、馬來西亞、新加坡、印尼、越南、柬埔寨",
+   "oneWay": true,
+   "fee": "每件 USD 160，預付 USD 144"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線運動器材",
+   "text": "高爾夫球具、自行車、滑雪、潛水、衝浪等器材計入免費託運件數。單件超過 23 至 32 公斤收 1 件超額行李費；三邊總和 203 公分以內不收超大費，203 至 292 公分收 3 件。2026 年 9 月 28 日前開票且 2027 年 3 月 31 日前搭乘者適用舊制。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/sporting-equipment/",
+   "quote": "總尺寸 ≦ 203公分(80英吋)：不收取超尺寸費用。",
+   "maxLinearCm": 292
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線樂器",
+   "text": "每人可帶 1 件小型樂器上機，連箱三邊合計 125 公分、7 公斤以內，並計入手提額度。託運樂器比照一般行李計件，須用硬殼箱，軟袋不受理。大型樂器可在起飛前 48 小時洽客服加購座位。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/special-baggage/musical-instruments/",
+   "quote": "小型樂器(包含樂器箱)長寬高總和不超過125公分(49英吋)且重量小於7公斤(15磅)，並將計入您的手提行李額度。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "title": "國內線自行車與衝浪板",
+   "text": "訂位時須告知重量與尺寸。每班 ATR 合計最多 6 件、A321 最多 10 件。自行車須妥善包裝並洩氣，衝浪板與風浪板長度可放寬到 190 公分。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "ATR機型以六(含)件為上限；A321機型以十(含)件為上限；衝浪板/風浪板因造型特殊，可受理長度放寬為190公分"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "title": "國內線樂器",
+   "text": "三邊總和 125 公分以內的小型樂器，在客艙有空間時可當手提行李。更大的樂器須託運或加購座位；託運要用堅固的箱子，軟袋不受理。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "長寬高總和不超過125 公分，可列為手提行李件數攜帶上機；以軟袋/表演袋包裝的樂器則不受理託運"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "title": "國內線行動電源與備用鋰電池",
+   "text": "只能隨身攜帶，不可託運，也不可放上方置物箱，機上全程禁止使用與充電。100 瓦時以下最多 20 個；超過 100 至 160 瓦時最多 2 個且須經許可；超過 160 瓦時禁止攜帶。沒有清楚標示規格者不受理。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "備用鋰電池(含行動電源) 每位旅客限攜帶20個；>100且≤160瓦特/小時 每位旅客限攜帶2個 須經過航空公司許可；不可放置於託運行李"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線行動電源與備用鋰電池",
+   "text": "行動電源每人最多 2 個，和備用鋰電池都只能隨身攜帶，不可託運，也不可放上方置物箱，機上禁止使用與充電。100 瓦時以下的備用電池最多 20 個；超過 100 至 160 瓦時最多 2 個且須經同意。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/additional-baggage-information/restrictions/",
+   "quote": "自2026年3月31日起，每個人最多可攜帶兩個行動電源上機。"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "title": "國際線轉立榮國內線",
+   "text": "同一張機票搭 BR／B7 國際線，或搭其他航空並在同一城市 24 小時內轉機，國內段比照國際線額度。分開開票時，只有 7 日內搭 BR／B7 班號並在同一城市轉乘者可比照，其他航空仍為 10 公斤。須主動出示國際段登機證或機票。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "搭乘長榮/立榮或其代碼共用航班(BR/B7班號)轉乘立榮國內線者：依旅客出示國際線機票票面行李欄位之免費行李件數額度受理"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與助行輔具",
+   "text": "身心障礙旅客可免費攜帶 1 件輪椅、手杖或助行器。電動輪椅須託運，並在起飛前 48 小時聯絡客服中心、提供電池資料。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "每位身心障礙旅客可攜帶一件輪椅/手杖/助行器或一隻服務犬，且不需額外收費；請於起飛前48小時與客服中心聯繫"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "TW"
+   ],
+   "to": [
+    "TW"
+   ],
+   "scope": "domestic",
+   "title": "國內線寵物託運",
+   "text": "寵物只能託運，每班最多 2 籠，須在搭機 1 天前申請，A321 不受理。籠子須小於 80×60×80 公分，連籠不超過 45 公斤。費用另計，不滿 10 公斤以 10 公斤計。",
+   "source": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "quote": "每一航班最多載運2籠寵物；A321機型航班因貨艙無空調溫控設備，故不受理任何寵物託運"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "title": "無限萬哩遊會員加額",
+   "text": "無限萬哩遊鑽石卡、金卡與銀卡會員可多託運 1 件，經濟艙與豪華經濟艙為 23 公斤，商務艙為 32 公斤。銀卡限長榮／立榮飛航且以其班號訂位的國際線。其他星空聯盟航空的金卡加額只限長榮飛航的航班，立榮飛航者不適用。",
+   "source": "https://www.evaair.com/zh-tw/fly-prepare/baggage/free-baggage/checked-baggage/",
+   "quote": "無限萬哩遊鑽石卡/金卡/*銀卡會員 - 一件行李優惠；他航星盟會員(金卡)…限搭乘長榮航空飛航之國際航線且預訂長榮或盟航之班號。"
+  }
+ ],
+ "gaps": [
+  "長榮官網直接開啟時回應 403，國際線內容以同日稍早存下的長榮官網頁面原文核對，頁面明列長榮／立榮共用。",
+  "查不到立榮目前實際執飛的兩岸及區域航點，也沒有立榮專屬的國際線行李表。",
+  "官網短程只寫往返亞洲地區間，中亞、中東、關島與帛琉是否屬短程沒有說明，經濟艙這些地區留空。",
+  "團體票（G 艙）短程 1 件、長程 2 件各 23 公斤，屬非公開販售，未列入。",
+  "運動器材、樂器與行動電源頁只寫長榮航空，立榮官網沒有另列國際線規定。",
+  "行動電源數量不一致：立榮國內線頁與備用電池合計 20 個，長榮國際線頁為 2 個。",
+  "國內線商務艙 20 公斤只見於定型化契約，行李頁未列，也未確認目前是否販售商務艙。"
+ ]
+}

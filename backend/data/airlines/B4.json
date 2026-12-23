@@ -1,0 +1,373 @@
+{
+ "iata": "B4",
+ "name": "beOnd／ZanAir",
+ "nameEn": "beOnd / ZanAir",
+ "country": "MV",
+ "website": "https://www.flybeond.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flybeond.com/faqs",
+  "https://flybeond.com/travel-update/",
+  "https://www.iata.org/en/publications/directories/code-search/?airline.search=B4",
+  "https://www.zanair.com/luggage-allowance/",
+  "https://www.zanair.com/carriage-condition/",
+  "https://www.zanair.com/our-fleet/",
+  "https://airconnect.live/en/airlines/zanair"
+ ],
+ "notes": "IATA 目前把 B4 登記給馬爾地夫 beOnd（全商務艙）；坦尚尼亞 ZanAir 也沿用 B4，但 IATA 查無登記。兩家航線與艙等不重疊，本檔合併收錄：國際線商務艙為 beOnd，坦尚尼亞國內線經濟艙為 ZanAir。beOnd 公告 2027 年 1–2 月定期航班全數取消，只飛包機。ZanAir 用 Cessna 小飛機，只有單一額度，官網頁面未標日期。",
+ "familySets": [
+  {
+   "cabin": "business",
+   "families": [
+    "Delight",
+    "Bliss",
+    "Opulence"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "Delight"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 4,
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "notes": "beOnd。最多 4 件合計，單件不超過 32 公斤。",
+   "source": "https://www.flybeond.com/faqs",
+   "quote": "Delight: Up-to 4 Pieces, total 30 KGs. Each bag must not be heavier than 32kg. The total dimensions (width + depth + height) must not exceed 158 cm."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Bliss"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 4,
+   "totalKg": 40,
+   "maxLinearCm": 158,
+   "notes": "beOnd。最多 4 件合計，單件不超過 32 公斤。",
+   "source": "https://www.flybeond.com/faqs",
+   "quote": "Bliss: Up-to 4 Pieces, total 40 KGs. Each bag must not be heavier than 32kg. The total dimensions (width + depth + height) must not exceed 158 cm."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Opulence"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 4,
+   "totalKg": 60,
+   "maxLinearCm": 158,
+   "notes": "beOnd。最多 4 件合計，單件不超過 32 公斤。",
+   "source": "https://www.flybeond.com/faqs",
+   "quote": "Opulence: Up-to 4 Pieces, total 60 KGs. Each bag must not be heavier than 32kg. The total dimensions (width + depth + height) must not exceed 158 cm."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "source": "https://www.zanair.com/carriage-condition/",
+   "quote": "Baggage allowance is maximum 15 kg check-in luggage and 5 kg as hand luggage, giving you a total of 20 kg.",
+   "notes": "ZanAir。官網未列件數與尺寸上限。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "Delight",
+    "Bliss"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 10,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "notes": "beOnd。官網未寫明重量是兩件合計或每件，這裡採較嚴格的合計。",
+   "source": "https://www.flybeond.com/faqs",
+   "quote": "You are permitted two pieces of carry-on baggage within the weight and dimension as below depending on the fare type/fare family: Delight: 10 KGs. Bliss: 10 KGs. Opulence: 15 KGs. Maximum size per item 56*40*25 cm."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Opulence"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "totalKg": 15,
+   "maxCm": [
+    56,
+    40,
+    25
+   ],
+   "notes": "beOnd。官網未寫明重量是兩件合計或每件，這裡採較嚴格的合計。",
+   "source": "https://www.flybeond.com/faqs",
+   "quote": "You are permitted two pieces of carry-on baggage within the weight and dimension as below depending on the fare type/fare family: Delight: 10 KGs. Bliss: 10 KGs. Opulence: 15 KGs. Maximum size per item 56*40*25 cm."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 5,
+   "source": "https://www.zanair.com/luggage-allowance/",
+   "quote": "we limit baggage allowance to 15 kg per passenger and 5 kg hand luggage",
+   "notes": "ZanAir。官網未列件數與尺寸上限。"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "beOnd 單件上限 32 公斤",
+   "text": "搭乘 beOnd 時，託運行李每件不得超過 32 公斤，並且要符合該票種的合計重量。",
+   "source": "https://www.flybeond.com/faqs",
+   "quote": "Each bag must not be heavier than 32kg.",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "beOnd 單件尺寸上限",
+   "text": "搭乘 beOnd 時，每件託運行李的寬、深、高合計不得超過 158 公分。",
+   "source": "https://www.flybeond.com/faqs",
+   "quote": "The total dimensions (width + depth + height) must not exceed 158 cm.",
+   "maxLinearCm": 158
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "beOnd 不接受嬰兒",
+   "text": "beOnd 只接受 2 歲以上、有大人陪同的兒童，無法為嬰兒訂位，因此沒有嬰兒行李額度。",
+   "source": "https://www.flybeond.com/faqs",
+   "quote": "Passengers with infants cannot be booked on our flights."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "beOnd 不接受寵物",
+   "text": "beOnd 目前不接受旅客攜帶寵物登機。",
+   "source": "https://www.flybeond.com/faqs",
+   "quote": "We currently request that you refrain from bringing pets on board the aircraft."
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "beOnd 2027 年 1–2 月定期航班取消",
+   "text": "2027 年 1 月 1 日至 2 月 28 日的 beOnd 定期航班全數取消，只保留包機。已訂位旅客可免費改日期或目的地、換旅遊抵用金，或全額退款。",
+   "source": "https://flybeond.com/travel-update/",
+   "quote": "All scheduled flights from 1 January to 28 February 2027.",
+   "effectiveFrom": "2027-01-01"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "嬰兒沒有行李額度",
+   "text": "搭乘 ZanAir 的嬰兒沒有免費行李額度。",
+   "source": "https://www.zanair.com/carriage-condition/",
+   "quote": "Infants have no baggage allowance.",
+   "scope": "domestic"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "超重行李費",
+   "text": "超過免費額度的行李按公斤計費，並視當班載重決定能否載運；最後由機長決定。",
+   "fee": "Arusha、Selous 航線每公斤 USD 3；桑吉巴、Pemba、三蘭港航線每公斤 USD 2",
+   "source": "https://www.zanair.com/carriage-condition/",
+   "quote": "For excess luggage, we charge 3 USD per kilo for Arusha and Selous routes and 2 USD per kilo for Zanzibar, Pemba and Dar-Es-Salaam routes, subject to load allowance on the flight.",
+   "scope": "domestic"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "加買座位保證載運行李",
+   "text": "若要確保超額行李能同機運送，可事先加買一個座位，最多增加 50 公斤行李額度。",
+   "kg": 50,
+   "source": "https://www.zanair.com/carriage-condition/",
+   "quote": "buy an extra seat in advance which will give you up to an extra 50 kg of luggage allowance",
+   "scope": "domestic"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "小型機建議使用軟袋",
+   "text": "機上貨艙空間小，大型硬殼行李箱不一定放得下，可能無法同機運送；官方強烈建議改用軟式行李袋。",
+   "source": "https://www.zanair.com/luggage-allowance/",
+   "quote": "We also recommend soft bags as large suitcases take up a lot of space in the cargo bay and your bag may be left behind.",
+   "scope": "domestic"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "運動器材與長形物品",
+   "text": "衝浪板、高爾夫球袋、釣竿、潛水裝備、自行車等大型或長形物品，部分航班或機型可能無法載運，請事先以電子郵件通知航空公司安排。",
+   "source": "https://www.zanair.com/luggage-allowance/",
+   "quote": "surf boards, golf bags, fishing rods, diving equipment, bicycles etc we may not be able to accommodate these items on certain flights or aircraft",
+   "scope": "domestic"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "旅客體重通知",
+   "text": "部分航線可能需要為旅客量體重；體重超過 120 公斤的旅客，請在訂位時告知航空公司。",
+   "source": "https://www.zanair.com/carriage-condition/",
+   "quote": "If you weigh more than a 120 kg kindly notify us at the time of booking",
+   "scope": "domestic"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "託運行李不賠償的物品",
+   "text": "電腦與電子設備、攝影器材、易碎品、現金、珠寶、文件、鑰匙等物品放在託運行李中，航空公司不負賠償責任。",
+   "source": "https://www.zanair.com/carriage-condition/",
+   "quote": "ZanAir does not assume liability for any of the following items in or as checked baggage: antiques, artefacts, artwork, books and documents, china, computers and other electronic equipment",
+   "scope": "domestic"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "TZ"
+   ],
+   "to": [
+    "TZ"
+   ],
+   "title": "活體動物",
+   "text": "載運活體動物須符合 IATA 活體動物運送規定，是否接受由 ZanAir 最後決定。",
+   "source": "https://www.zanair.com/carriage-condition/",
+   "quote": "Carriage of any live animals is strictly subject to the IATA Carriage of Live Animal regulations.",
+   "scope": "domestic"
+  }
+ ],
+ "gaps": [
+  "beOnd 官網沒寫手提 10／15 公斤是兩件合計或每件；個人物品、超重費、運動器材、樂器、行動電源也查不到規定。",
+  "beOnd 行李問答未標示更新日期，也沒有分航線列額度。",
+  "IATA 代碼查詢只列 beOnd 持有 B4，查 ZanAir 無結果；ZanAir 使用 B4 的依據是第三方網站。",
+  "ZanAir 官網沒有託運行李的件數、尺寸及單件重量上限，也沒有手提行李的件數與尺寸。",
+  "ZanAir 官網沒有樂器、行動電源與鋰電池、嬰兒車的規定，也查不到 2026 年的時刻表。"
+ ]
+}

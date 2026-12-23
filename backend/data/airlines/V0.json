@@ -1,0 +1,486 @@
+{
+  "iata": "V0",
+  "name": "委內瑞拉國營航空",
+  "nameEn": "Conviasa",
+  "country": "VE",
+  "website": "https://www.conviasa.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+    "https://www.conviasa.aero/es/guiapasajero/equipajefacturado",
+    "https://www.conviasa.aero/es/guiapasajero/equipajepermitido",
+    "https://www.conviasa.aero/es/guiapasajero/mascotas",
+    "https://www.conviasa.aero/es/guiapasajero/pasajerosespeciales",
+    "https://www.conviasa.aero/es/guiapasajero/transporte_drones",
+    "https://www.conviasa.aero/es/atencion/preguntas_frecuentes"
+  ],
+  "notes": "官網依機型而非票種訂額度：A340、E190 經濟艙 1 件 23 公斤，ATR-42 為 1 件 16 公斤，C-208 無免費託運；只有 A340 設公務艙。國內線的經濟艙額度因此以機型分列。國際線以 A340、E190 的額度計（官網國際超重費只適用這兩型）。卡拉卡斯－哈瓦那自 2026 年 7 月起依 Y、B、H 訂位艙等區分。官網規定託運行李須為行李箱，手提須為背包型軟袋，不符者可能被拒收。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Embraer E-190",
+        "ATR-42",
+        "Caravan C-208"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y",
+        "RBD B",
+        "RBD H"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "notes": "適用 A340 與 E190；若由 ATR-42 執飛，額度為 1 件 16 公斤。",
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "Airbus A-340 / Embraer E-190｜Clase Económica｜1 pieza de 23 kg",
+      "maxLinearCm": 150
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Airbus A-340",
+        "Embraer E-190"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "rbd": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "Embraer E-190｜1 pieza de 23 kg",
+      "maxLinearCm": 150
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "ATR-42"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "rbd": true,
+      "pieces": 1,
+      "kgEach": 16,
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "ATR-42｜1 pieza de 16 kg",
+      "maxLinearCm": 150
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Caravan C-208"
+      ],
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "scope": "domestic",
+      "rbd": true,
+      "pieces": 0,
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "Caravan C-208｜No Aplica｜No Aplica｜1 pieza hasta 10 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y"
+      ],
+      "from": [
+        "CCS"
+      ],
+      "to": [
+        "HAV"
+      ],
+      "scope": "international",
+      "rbd": true,
+      "pieces": 3,
+      "kgEach": 23,
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "A partir de julio 2026, la franquicia para la ruta Caracas-La Habana estará sujeta a la clase tarifaria: Clase \"Y\" (3 piezas de 23 kg), Clase \"B\" (2 piezas de 23 kg), Clase \"H\" (1 pieza de 23 kg).",
+      "maxLinearCm": 150
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD B"
+      ],
+      "from": [
+        "CCS"
+      ],
+      "to": [
+        "HAV"
+      ],
+      "scope": "international",
+      "rbd": true,
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "A partir de julio 2026, la franquicia para la ruta Caracas-La Habana estará sujeta a la clase tarifaria: Clase \"Y\" (3 piezas de 23 kg), Clase \"B\" (2 piezas de 23 kg), Clase \"H\" (1 pieza de 23 kg).",
+      "maxLinearCm": 150
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD H"
+      ],
+      "from": [
+        "CCS"
+      ],
+      "to": [
+        "HAV"
+      ],
+      "scope": "international",
+      "rbd": true,
+      "pieces": 1,
+      "kgEach": 23,
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "A partir de julio 2026, la franquicia para la ruta Caracas-La Habana estará sujeta a la clase tarifaria: Clase \"Y\" (3 piezas de 23 kg), Clase \"B\" (2 piezas de 23 kg), Clase \"H\" (1 pieza de 23 kg).",
+      "maxLinearCm": 150
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "Airbus A-340｜Clase Ejecutiva｜2 piezas de 23 kg",
+      "maxLinearCm": 150
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "notes": "E190、ATR-42 為 5 公斤；A340 為 8 公斤；C-208 為 10 公斤、52×38×20 公分。官網要求用背包型軟袋。",
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "Embraer E-190｜Equipaje de Mano｜1 pieza de 05 kg",
+      "maxCm": [
+        60,
+        40,
+        30
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "Airbus A-340｜Equipaje de Mano｜1 pieza de 08 kg",
+      "maxCm": [
+        60,
+        40,
+        30
+      ],
+      "notes": "只有 A340 設公務艙。官網要求用背包型軟袋。"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "ATR-42 行李限制",
+      "text": "ATR-42 每位旅客可託運 1 件 16 公斤、手提 1 件 5 公斤。官網另列每人合計最多 10 公斤（含任何手提包），且不收超重行李，出發前請向航空公司確認。",
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "Hasta 10 kg totales por pasajero. Incluye cualquier bolso o cartera. Cero excesos permitidos."
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "title": "Caravan C-208 行李限制",
+      "text": "C-208 沒有免費託運額度，只能帶 1 件 10 公斤以內的行李，尺寸上限 52×38×20 公分，不接受超重或加件。",
+      "scope": "domestic",
+      "kg": 10,
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "Dimensiones máx: 52cm (Largo) x 38cm (Alto) x 20cm (Ancho). Prohibido el exceso de equipaje o piezas adicionales."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "title": "國內線超重費",
+      "text": "A340、E190、ATR-42 每超重 1 公斤收單程基本票價的 1%，另加增值稅；C-208 每公斤 3 美元，視艙位而定。",
+      "scope": "domestic",
+      "fee": "每公斤單程基本票價 1% 加稅；C-208 每公斤 3 USD",
+      "source": "https://www.conviasa.aero/es/guiapasajero/equipajefacturado",
+      "quote": "1% tarifa base OW + IVA (Por Kg)"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線超重費：委內瑞拉出發",
+      "text": "由委內瑞拉出發的國際線，超重每公斤 3 美元，只適用 A340 與 E190。",
+      "scope": "international",
+      "oneWay": true,
+      "fee": "每公斤 3 USD",
+      "source": "https://www.conviasa.aero/es/guiapasajero/equipajefacturado",
+      "quote": "Venezuela｜3 USD por Kg (No aplica para C-208)"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "VE"
+      ],
+      "title": "國際線超重費：國外出發",
+      "text": "由國外出發的國際線，超重每公斤 6 美元，只適用 A340 與 E190。",
+      "scope": "international",
+      "oneWay": true,
+      "fee": "每公斤 6 USD",
+      "source": "https://www.conviasa.aero/es/guiapasajero/equipajefacturado",
+      "quote": "Internacional｜6 USD por Kg (No aplica para C-208)"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸上限",
+      "text": "託運行李三邊合計不得超過 150 公分，最長邊不得超過 90 公分，比多數航空公司的 158 公分嚴格。託運只收行李箱，手提只收背包型軟袋，不符者可能被拒收。",
+      "maxLinearCm": 150,
+      "source": "https://www.conviasa.aero/es/guiapasajero/franquiciadeequipaje",
+      "quote": "El equipaje facturado no debe superar los 150 cm totales (largo + ancho + alto) ni 90 cm de longitud máxima."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "VE"
+      ],
+      "to": [
+        "VE"
+      ],
+      "title": "國內線加購行李",
+      "text": "國內線加購行李每公斤 1 美元，每件最重 23 公斤。",
+      "scope": "domestic",
+      "kg": 23,
+      "fee": "每公斤 1 USD",
+      "source": "https://www.conviasa.aero/es/guiapasajero/equipajefacturado",
+      "quote": "Pieza Adicional Nacional: 1 USD x Kg (Máx. 23 kg por pieza)."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購一件行李的費用",
+      "text": "加購一件行李，A340 收 150 美元，E190 收 100 美元。",
+      "scope": "international",
+      "fee": "A340 150 USD；E190 100 USD",
+      "source": "https://www.conviasa.aero/es/guiapasajero/equipajefacturado",
+      "quote": "Pieza Adicional: Airbus A-340 (150 USD) | Embraer E190 (100 USD)."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "衝浪板、非電動自行車與潛水裝備可當特殊行李託運。國內線每公斤 2 美元（C-208 為 3 美元）；國際線 A340 收 150 美元，E190 與 ATR-42 收 100 美元。",
+      "fee": "國內每公斤 2–3 USD；國際 100–150 USD",
+      "source": "https://www.conviasa.aero/es/guiapasajero/equipajepermitido",
+      "quote": "Deportivos y Musicales: Tablas surf, bicicletas (no eléctricas), buceo, instrumentos musicales grandes."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "大型樂器",
+      "text": "大型樂器以特殊行李收費。國內線每公斤 2 美元（C-208 為 3 美元）；國際線 A340 收 150 美元，E190 與 ATR-42 收 100 美元，C-208 不提供。",
+      "fee": "國內每公斤 2–3 USD；國際 100–150 USD",
+      "source": "https://www.conviasa.aero/es/guiapasajero/equipajepermitido",
+      "quote": "Internacional｜150 USD (A-340) / 100 USD (E-190, ATR-42)｜No Disponible"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動代步載具",
+      "text": "內含鋰電池的懸浮滑板、賽格威、電動獨輪車與電動自行車一律不得攜帶或託運。",
+      "source": "https://www.conviasa.aero/es/guiapasajero/equipajepermitido",
+      "quote": "Estrictamente prohibidos hoverboards, segways, airwheels y e-bikes."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輪椅電池",
+      "text": "輪椅鋰電池最高 300 Wh，須帶進客艙；防漏電池隔離後放貨艙；非防漏電池一律不收。",
+      "source": "https://www.conviasa.aero/es/guiapasajero/pasajerosespeciales",
+      "quote": "Baterías de Litio (Máx 300 Wh, en cabina). Baterías No Derramables (bodega, aisladas). Baterías Derramables estrictamente prohibidas."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "酒類",
+      "text": "酒精濃度 24%–70% 的酒，客艙最多 3 瓶 0.75 公升或一組免稅三瓶裝，託運最多 5 瓶並須妥善保護。",
+      "source": "https://www.conviasa.aero/es/guiapasajero/equipajepermitido",
+      "quote": "Cabina (máx 3 botellas 0,75L o tripack Duty Free). Bodega (máx 5 botellas protegidas)."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "無人機文件",
+      "text": "攜帶無人機進出或往返委內瑞拉各地，報到時須出示民航局（INAC）的入境聲明或登記證明，未備齊不得帶機登機；國際線立即轉機旅客免附。",
+      "source": "https://www.conviasa.aero/es/guiapasajero/transporte_drones",
+      "quote": "únicamente cuando el pasajero consigne de forma obligatoria los recaudos exigidos por el Instituto Nacional de Aeronáutica Civil (INAC)"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "E190、A340 可帶寵物：客艙 6 公斤以內，貨艙 32 公斤以內。ATR-42 每班客艙限 2 隻，C-208 只收 1 隻情緒支持動物，兩者都不收貨艙寵物。國內線 50 美元；國際線依重量 100–450 美元。短鼻犬貓不可進貨艙，比特犬禁運。",
+      "fee": "國內 50 USD；國際 100–450 USD",
+      "source": "https://www.conviasa.aero/es/guiapasajero/mascotas",
+      "quote": "Embraer E-190 / A-340｜Máx. 10 mascotas (Máx 6 kg)｜Máx. 10 mascotas (Máx 32 kg)"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電視與家電",
+      "text": "可託運 50 吋以內的電視與音響，不收冷氣機。",
+      "source": "https://www.conviasa.aero/es/guiapasajero/equipajepermitido",
+      "quote": "Se aceptan televisores hasta 50\" y sistemas de audio. Prohibidos los aires acondicionados."
+    }
+  ],
+  "gaps": [
+    "官網未說明手提以外能否另帶個人物品。",
+    "ATR-42 同頁矛盾：額度表寫託運 16 公斤加手提 5 公斤，限制表寫每人合計最多 10 公斤；額度採額度表。",
+    "C-208 額度表寫禁止超重，超重費頁卻列每公斤 3 美元（視艙位而定）。",
+    "官網未說明哪些國內航線由 ATR-42 或 C-208 執飛，也未說明 ATR-42 是否飛國際線。",
+    "哈瓦那航線的 Y、B、H 是訂位代碼，查不到對應票種名稱。",
+    "官網查不到嬰兒託運額度、嬰兒車、行動電源與會員加額規定。"
+  ]
+}

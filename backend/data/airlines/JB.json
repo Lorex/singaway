@@ -1,0 +1,183 @@
+{
+  "iata": "JB",
+  "name": "Helijet",
+  "nameEn": "Helijet",
+  "country": "CA",
+  "website": "https://helijet.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://helijet.com/scheduled-airline/travel-information/",
+    "https://helijet.com/wp-content/uploads/2026/10/Helijet-Schedule-Fall-Winter-effective-13OCT2026.pdf",
+    "https://helijet.com/wp-content/uploads/2019/06/Tariff-Domestic-Scheduled-Service_ii.pdf",
+    "https://helijet.com/scheduled-airline/air-cargo/"
+  ],
+  "notes": "加拿大卑詩省的定期直升機航空。官網對自動抓取回應 403，未繞過；本檔內容取自搜尋引擎對官網頁面與官方 PDF 的摘要，引文也來自摘要，尚未逐字核對原頁。額度以 2026-10-13 起適用的秋冬班表與官網旅遊資訊頁為準，所有票種相同。50 磅是兩件合計，不是每件上限，官網換算為 22.6 公斤，本檔記為 23 公斤。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "totalKg": 23,
+      "maxCm": [
+        63,
+        43,
+        25
+      ],
+      "source": "https://helijet.com/scheduled-airline/travel-information/",
+      "quote": "2 pieces per person totalling 50 lbs / 22.6 kgs"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "personalPieces": 0,
+      "source": "https://helijet.com/scheduled-airline/travel-information/",
+      "quote": "no cabin baggage is allowed"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "所有行李都要託運",
+      "text": "直升機客艙不能放行李，所有行李都必須託運。",
+      "source": "https://helijet.com/scheduled-airline/travel-information/",
+      "quote": "all baggage must be checked, nothing may be carried into the passenger cabin"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "單件尺寸上限",
+      "text": "S-76 直升機航班的每件行李不得超過 63 × 43 × 25 公分（25 × 17 × 10 英吋）。",
+      "source": "https://helijet.com/scheduled-airline/travel-information/",
+      "quote": "dimensions no greater 25″ x 17″ x 10″ / 63cm x 43cm x 25cm"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "超量或超大行李視空位承運",
+      "text": "超量或超大行李只在有空位時承運，可能改由較晚的航班運送，旅客再到航站領取。也可以提早把超大行李送到航站，有空位時會先運到目的地航站。",
+      "source": "https://helijet.com/scheduled-airline/travel-information/",
+      "quote": "accepted on a space available basis only"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "輔具優先運送",
+      "text": "依官方國內線運價規章，輪椅、助行器、拐杖、支架、溝通輔具與義肢列為優先行李，不適用一般行李的尺寸與重量限制，可行時放在客艙；機型設計放不下的輪椅除外。",
+      "source": "https://helijet.com/wp-content/uploads/2019/06/Tariff-Domestic-Scheduled-Service_ii.pdf",
+      "quote": "a wheelchair (except when aircraft design does not permit carriage of the mobility aid)"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "運動器材須妥善包裝",
+      "text": "滑雪板、單板、雪靴與高爾夫球具必須妥善包裝，Helijet 不提供包裝材料。形狀特殊或高價的物品，請先洽訂位人員。",
+      "source": "https://helijet.com/scheduled-airline/travel-information/",
+      "quote": "Helijet does not provide any sort of packing materials"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "不載運寵物與服務犬",
+      "text": "客艙和貨艙都不載運寵物，也不載運任何服務犬等協助動物。需要服務犬同行的旅客，請先洽訂位人員詢問其他交通方式。",
+      "source": "https://helijet.com/scheduled-airline/travel-information/",
+      "quote": "Helijet also does not carry Special Assistance Animals of any kind"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "須能自行上下直升機",
+      "text": "輪椅、助行器或拐杖可以用到機邊，但旅客必須能自行上下機，包括踏上兩級階梯並在長椅座位上移動。",
+      "source": "https://helijet.com/scheduled-airline/travel-information/",
+      "quote": "passengers must have the ability to embark/disembark the aircraft on their own"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "CA"
+      ],
+      "to": [
+        "CA"
+      ],
+      "title": "易損樂器須事先申請",
+      "text": "依官方國內線運價規章，不適合託運的精緻樂器須事先通知並經同意才能放在客艙，並要支付所占座位的票價。現行旅遊資訊頁寫明不收手提行李，訂位前請先確認。",
+      "source": "https://helijet.com/wp-content/uploads/2019/06/Tariff-Domestic-Scheduled-Service_ii.pdf",
+      "quote": "delicate musical instruments, which will only be accepted for transportation in the passenger cabin if advance notice is given"
+    }
+  ],
+  "gaps": [
+    "官網回應 403，無法開啟原頁逐字核對。",
+    "2019 年運價規章寫免費託運 1 件、上限 50 磅，與現行班表的 2 件合計 50 磅不同，採用較新的班表。",
+    "2024 年夏季班表寫超量行李不另收費，較新的班表已無此文字；運價規章提到可能收超件費，但查不到金額。",
+    "查不到旅客攜帶鋰電池或行動電源的規定，官網貨運頁的鋰電池規定只適用於貨運。",
+    "查不到單件超重上限、嬰兒車與安全座椅的規定。",
+    "服務犬規定互相矛盾：2019 年運價規章第 75 條接受經認證的服務動物，現行旅遊資訊頁與貨運頁寫明一律不載，採用現行網頁。",
+    "尺寸上限只寫明適用 S-76 機型，其他機型未查到。",
+    "輔具與樂器的依據是 2019 年上傳的運價規章，未能確認是否仍為最新版。"
+  ]
+}

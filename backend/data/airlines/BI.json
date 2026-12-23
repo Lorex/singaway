@@ -1,0 +1,398 @@
+{
+ "iata": "BI",
+ "name": "汶萊皇家航空",
+ "nameEn": "Royal Brunei Airlines",
+ "country": "BN",
+ "website": "https://www.flyroyalbrunei.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.flyroyalbrunei.com/taipei/en/information/checked-baggage/",
+  "https://www.flyroyalbrunei.com/taipei/en/information/cabin-baggage/",
+  "https://www.flyroyalbrunei.com/taipei/en/information/sports-equipment-and-special-baggage/",
+  "https://www.flyroyalbrunei.com/taipei/en/help-support/frequently-asked-questions/sports-equipment-and-special-baggage-faq/",
+  "https://www.flyroyalbrunei.com/taipei/en/help-support/frequently-asked-questions/baggage/",
+  "https://www.flyroyalbrunei.com/taipei/en/information/traveling-with-infants-children/",
+  "https://www.flyroyalbrunei.com/taipei/en/information/baggage-prohibition-restriction/",
+  "https://www.flyroyalbrunei.com/taipei/en/information/guide-to-dangerous-goods/",
+  "https://www.flyroyalbrunei.com/taipei/en/information/pre-purchased-extra-baggage-allowance/",
+  "https://www.flyroyalbrunei.com/taipei/en/help-support/frequently-asked-questions/pre-purchased-extra-baggage-allowance/",
+  "https://www.flyroyalbrunei.com/taipei/en/royal-skies/membership-tier/",
+  "https://www.flyroyalbrunei.com/taipei/en/legal/",
+  "https://www.flyroyalbrunei.com/vietnam/en/information/pre-purchased-extra-baggage-allowance/"
+ ],
+ "notes": "適用汶萊皇家航空自營航班，官網標示全航點同一額度。免費託運以每人總重計算，不限件數，但單件不得超過 32 公斤。只有經濟艙與商務艙，沒有國內線。聯程與代碼共享航班依機票所載。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RB Super Saver",
+    "RB Saver",
+    "RB Value",
+    "RB Flexi"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RB Super Saver"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 20,
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/checked-baggage/",
+   "quote": "All Destinations | 20kg | 25kg | 30kg | 30kg | 40kg | 40kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RB Saver"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 25,
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/checked-baggage/",
+   "quote": "All Destinations | 20kg | 25kg | 30kg | 30kg | 40kg | 40kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RB Value",
+    "RB Flexi"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 30,
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/checked-baggage/",
+   "quote": "All Destinations | 20kg | 25kg | 30kg | 30kg | 40kg | 40kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 40,
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/checked-baggage/",
+   "quote": "All Destinations | 20kg | 25kg | 30kg | 30kg | 40kg | 40kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    38,
+    20
+   ],
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/cabin-baggage/",
+   "quote": "1 Bag 55 x 38 x 20 cms (22 x 15 x 8 inches) Weight not to exceed 7kgs (15lbs). Plus duty free purchases in reasonable quantities."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "totalKg": 12,
+   "maxCm": [
+    55,
+    38,
+    20
+   ],
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/cabin-baggage/",
+   "quote": "Weight of each piece should not exceed 7kg (15lbs). Combined weight of both pieces should not exceed 12kg (26lbs)"
+  }
+ ],
+ "special": [
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "每件託運行李不得超過 32 公斤，超過須分裝。這是單件上限，和各票種的總重額度分開計算。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/checked-baggage/",
+   "quote": "a single piece of baggage may not weigh more than 32kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購加重",
+   "text": "起飛前 24 小時可線上預購 5 至 35 公斤，票務櫃檯可到起飛前 4 小時，比機場便宜。加購 10 公斤，汶萊飛台灣 177 美元、新加坡 62 美元、倫敦 265 美元。含免費額度每人最多 65 公斤。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/pre-purchased-extra-baggage-allowance/",
+   "quote": "Pre-purchasing is available online up to 24 hours before scheduled flight departure",
+   "fee": "10 公斤：汶萊飛台灣 USD 177、新加坡 USD 62、倫敦 USD 265"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場超重費",
+   "text": "報到時超過額度按公斤收費：汶萊飛台灣或東京每公斤 31 美元（台灣飛汶萊相同），新加坡 11 美元，倫敦 46 美元。其他航線可在官網試算。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/pre-purchased-extra-baggage-allowance/",
+   "quote": "Should your baggage(s) exceed the allotted allowance during check-in, excess baggage rates may apply.",
+   "fee": "USD 11–46／公斤（汶萊出發四條航線的查詢結果）"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒可託運 10 公斤。占位嬰兒與兒童的額度以機票所載為準。經濟艙另可帶一個 5 公斤以內、裝機上食品與用品的嬰兒包。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/traveling-with-infants-children/",
+   "quote": "Infant tickets without a seat have a checked baggage allowance of 10kgs.",
+   "kg": 10
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車",
+   "text": "嬰兒車在 55×35×25 公分、7 公斤以內可帶進客艙，須掛隨身行李牌，空間不保證。超過尺寸或重量的只能放貨艙。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/traveling-with-infants-children/",
+   "quote": "Strollers that exceed these dimensions or weigh more than 7 kg must be transported in the cargo compartment only."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材計入免費託運額度，須裝在硬殼箱或有襯墊的保護袋。Royal Skies 會員每人另有一套、12 公斤的運動器材優惠，限自營航班，不能與其他優惠合併或轉讓。風浪板不收託運，只能走貨運。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/sports-equipment-and-special-baggage/",
+   "quote": "Royal Skies members are entitled to an additional 12 kg sporting equipment waiver per guest"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材尺寸",
+   "text": "運動器材頁寫三邊總和不得超過 255 公分；常見問題則寫一般器材 158 公分，只有衝浪板可到 255 公分。攜帶大型器材前請先向航空公司確認。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/help-support/frequently-asked-questions/sports-equipment-and-special-baggage-faq/",
+   "quote": "Equipment packed must not exceeded a maximum size of 158 cm (62 inches). An exception is made for surfboards, where the packages must not exceed 255 cm (100 inches)."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器帶進客艙",
+   "text": "不適合放貨艙的易損樂器若超過隨身行李尺寸，須事先通知並取得書面同意才能帶進客艙，可能另外收費。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/legal/",
+   "quote": "delicate musical instruments) … will only be accepted for transportation in the cabin compartment if you have given us notice in advance"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源禁止託運，機上不可使用或充電，須裝夾鏈袋放在座椅前方口袋，不可放頭頂置物櫃。100Wh 以下可帶，超過 100Wh 至 160Wh 須先獲同意且最多 2 個，沒有標示容量的不能帶上機。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/baggage-prohibition-restriction/",
+   "quote": "All power banks must be switched off, removed from your hand luggage, and placed in a plastic zippered bag in the seat pocket."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "智慧行李箱與榴槤",
+   "text": "電池不可拆的智慧行李箱不能託運也不能帶上機；可拆的須拆下電池，放在座椅前方口袋。榴槤等氣味強烈的水果禁止託運與隨身攜帶。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/baggage-prohibition-restriction/",
+   "quote": "Smart luggage with non-removable lithium battery is not permitted for carriage on all RB flights as cabin or checked-in baggage."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Royal Skies 會員加額",
+   "text": "Royal Skies 銀卡會員可多託運 10 公斤，Elite Gold 會員可多託運 20 公斤，限汶萊皇家航空定期航班，不含代碼共享與聯程。不能與學生等其他加額併用，擇優適用。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/royal-skies/membership-tier/",
+   "quote": "Enjoy complimentary 10kgs extra baggage allowance … Enjoy complimentary 20kgs extra baggage allowance"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "留學生加額",
+   "text": "前往就學國家或返回母國的學生可多託運 15 公斤，限自營航班與航點。報到時須出示有效學生簽證與學生證，新生可用入學通知與入境許可文件代替。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/help-support/frequently-asked-questions/baggage/",
+   "quote": "Students travelling to the destination country of study as well as returning to their home country are given an additional 15kg of baggage allowance"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "行動不便旅客的可折疊輪椅或行動輔具可免費託運。電池驅動的輪椅須事先取得航空公司同意；鋰電池缺乏足夠保護設計的機型不能直接託運，請事先向航空公司確認處理方式。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/legal/",
+   "quote": "Passenger with disability may carry at no additional charges in the hold a fully collapsible wheelchair and/or mobility aid"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物與輔助犬",
+   "text": "寵物不能帶上機，也不能當託運行李，只能委託貨運代理以航空貨運運送。視障或聽障旅客的輔助犬可免費運送，不計入託運額度，但同樣不能進客艙，須放貨艙。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/legal/",
+   "quote": "Assistance dog(s) accompanying sight or hearing impaired passengers can be taken into the aircraft cargo free of charge in addition to the normal free baggage allowance. The animal is not permitted in the aircraft cabin."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "朝覲滲滲泉水",
+   "text": "參加朝覲（Hajj）返程的旅客可另外免費託運 5 公升滲滲泉水，須以塑膠妥善包裝。副朝（Umrah）旅客須在吉達機場購買並符合簽證條件。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/sports-equipment-and-special-baggage/",
+   "quote": "All guests returning from Hajj are allowed additional complimentary free baggage allowance of 5 litres of the Zamzam Holy Water"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "同行旅客合併額度",
+   "text": "搭同一航班且在同一筆訂位的親友，可以合併計算免費託運總重，但單件仍不得超過 32 公斤。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/checked-baggage/",
+   "quote": "If you’re travelling with family or friends on the same flight and booking, you can pool your total weight allowance."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "商務艙隨身行李限重",
+   "text": "商務艙可帶 2 件隨身行李：1 個公事包，加 1 個手提袋或折疊後厚度 20 公分以內的西裝袋。每件不得超過 7 公斤，兩件合計不得超過 12 公斤。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/cabin-baggage/",
+   "quote": "Weight of each piece should not exceed 7kg (15lbs). Combined weight of both pieces should not exceed 12kg (26lbs)"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "部分國家的禁帶物品",
+   "text": "自印度出發或經印度轉機禁帶衛星電話、GPS 裝置、電子菸與打火機；自杜拜出發或轉機禁帶呼叫器與對講機，隨身或託運都會被沒收。前往南韓不可攜帶電池不可拆的無線電捲棒。",
+   "source": "https://www.flyroyalbrunei.com/taipei/en/information/baggage-prohibition-restriction/",
+   "quote": "Satellite Phones, GPS devices, e-Cigarettes, and Lighters are banned on all flights departing from or transiting through India."
+  }
+ ],
+ "gaps": [
+  "舊資料把範圍限在汶萊往返特定國家；官網寫 All Destinations，已改為適用全部航點，包含杜拜與吉達。",
+  "商務艙分為 Business Saver 與 Business，官網兩者都列 40 公斤，因此合併成一條。",
+  "運動器材尺寸官方矛盾：說明頁寫 255 公分以內，常見問題寫 158 公分、僅衝浪板 255 公分。",
+  "100Wh 以下行動電源的數量官方矛盾：同一頁先寫每人 2 個，後寫最多 4 個，因此條文未列數量。",
+  "一般託運行李沒有公布單件尺寸上限。",
+  "機場超重費只查了汶萊出發至台灣、新加坡、東京、倫敦四條航線。"
+ ]
+}

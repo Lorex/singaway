@@ -1,0 +1,629 @@
+{
+ "iata": "GJ",
+ "name": "長龍航空",
+ "nameEn": "Loong Air",
+ "country": "CN",
+ "website": "https://www.loongair.cn",
+ "status": "active",
+ "sources": [
+  "https://www.loongair.cn/#/web/travel/info?code=0.1.1.2",
+  "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+  "https://www.loongair.cn/#/news/detail?id=4438977657224001",
+  "https://www.loongair.cn/#/news/detail?id=5193340433625601",
+  "https://www.loongair.cn/#/news/detail?id=5170009501005901"
+ ],
+ "notes": "依 2026-12-01 生效的旅客、行李運輸總條件與官網行李須知。國內線計重，國際及地區線計件，日韓線另有較高的經濟艙額度。官網的「超級經濟艙」對應豪華經濟艙，額度與經濟艙相同。隨身行李各艙等都是 1 件，商務艙沒有加額。官網說明國際額度如有特殊情況以現場為準。共掛航班依實際承運航空公司規定。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "持成人或儿童客票的公务舱旅客为40千克，超级经济舱旅客为20千克，经济舱旅客为20千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "乘坐涉及日本、韩国航线航班经济舱（含超级经济舱）的旅客，可免费托运两件行李，每件行李的重量不得超过23千克；公务舱的旅客，可免费托运两件行李，每件行李的重量不得超过32千克。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.1.2",
+   "quote": "2.非日韩航线（1）持成人或儿童票的经济舱（含超级经济舱）旅客可免费托运1件行李，行李重量不超过23千克。持成人或儿童票的公务舱旅客可免费托运2件行李，每件行李不超过32千克。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "持成人或儿童客票的公务舱旅客为40千克，超级经济舱旅客为20千克，经济舱旅客为20千克。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "乘坐涉及日本、韩国航线航班经济舱（含超级经济舱）的旅客，可免费托运两件行李，每件行李的重量不得超过23千克；公务舱的旅客，可免费托运两件行李，每件行李的重量不得超过32千克。"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.1.2",
+   "quote": "2.非日韩航线（1）持成人或儿童票的经济舱（含超级经济舱）旅客可免费托运1件行李，行李重量不超过23千克。持成人或儿童票的公务舱旅客可免费托运2件行李，每件行李不超过32千克。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 40,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "持成人或儿童客票的公务舱旅客为40千克，超级经济舱旅客为20千克，经济舱旅客为20千克。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "乘坐涉及日本、韩国航线航班经济舱（含超级经济舱）的旅客，可免费托运两件行李，每件行李的重量不得超过23千克；公务舱的旅客，可免费托运两件行李，每件行李的重量不得超过32千克。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.1.2",
+   "quote": "2.非日韩航线（1）持成人或儿童票的经济舱（含超级经济舱）旅客可免费托运1件行李，行李重量不超过23千克。持成人或儿童票的公务舱旅客可免费托运2件行李，每件行李不超过32千克。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "国内航班的旅客以每件5千克为限，每人可随身携带一件非托运行李，每件随身携带物品的体积不得超过20×40×55厘米"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "国际及中华人民共和国港澳台地区航班的旅客以每件10千克(如有特殊情况，具体以现场操作为准)为限，每人可随身携带一件非托运行李，每件非托运行李的体积不得超过20×40×55厘米"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "国内航班的旅客以每件5千克为限，每人可随身携带一件非托运行李，每件随身携带物品的体积不得超过20×40×55厘米"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "国际及中华人民共和国港澳台地区航班的旅客以每件10千克(如有特殊情况，具体以现场操作为准)为限，每人可随身携带一件非托运行李，每件非托运行李的体积不得超过20×40×55厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "国内航班的旅客以每件5千克为限，每人可随身携带一件非托运行李，每件随身携带物品的体积不得超过20×40×55厘米"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "国际及中华人民共和国港澳台地区航班的旅客以每件10千克(如有特殊情况，具体以现场操作为准)为限，每人可随身携带一件非托运行李，每件非托运行李的体积不得超过20×40×55厘米"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線嬰兒行李",
+   "text": "國內線嬰兒票沒有免費託運額度，但可免費託運 1 台全折疊輕便嬰兒車或嬰兒推車。以兒童票價購票的嬰兒，可享該艙等的免費額度。",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "国内运输持婴儿客票的旅客，无免费行李额，每个婴儿可免费托运一辆全折叠的轻便婴儿车或婴儿手推车。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線嬰兒行李",
+   "text": "國際及地區線嬰兒票不分艙等，可免費託運 1 件 10 公斤以內的行李，另可免費託運 1 台全折疊嬰兒車或推車。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "国际（地区）运输的婴儿客票（无论何种舱位）可免费托运一件行李，重量不得超过10千克，另可免费托运一辆全折叠的轻便婴儿车或婴儿手推车。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件重量與尺寸上限",
+   "text": "託運行李國內線每件最重 50 公斤，國際及地區線和與其聯運的國內段每件最重 32 公斤，長寬高不得超過 100×60×40 公分。超過者須改以貨物運送。",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "每件最大重量不得超过50千克。任何国际（地区）运输及与国际（地区）运输联运的国内运输，每件最大重量不得超过32千克。长、宽、高分别不得超过100厘米、60厘米、40厘米。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線超重費",
+   "text": "國內線超過免費額度的部分按公斤計費，費率為填開超重行李票當日適用的成人經濟艙單程最高直達票價的 1.5%。產品另有規定時依產品規定。",
+   "fee": "每公斤為經濟艙單程最高直達票價的 1.5%",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "国内运输旅客逾重行李费率以每公斤按逾重行李票填开当日所适用的成人经济舱单程最高直达运价的1.5%计算"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線超重費",
+   "text": "國際及地區線單件超過 23 公斤、未超過 32 公斤時收超重費。若同時超件，兩項費用要加總。",
+   "fee": "每件 CNY 1,000 或等值貨幣",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "超重行李：单件行李重量大于23KG且不超过32KG，收取1000元/件；……超重和超件费累加计收"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "JP",
+    "KR"
+   ],
+   "scope": "international",
+   "title": "日韓線超件費",
+   "text": "往返日本、韓國的航班，超出的第 1 件與第 2 件起費率不同。",
+   "fee": "第 1 件 CNY 1,000；第 2 件起每件 CNY 2,000",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "B 超件行李：超出的第1件收取1000元；超出的第2件起，收取2000元/件。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "except": [
+    "JP",
+    "KR"
+   ],
+   "title": "日韓以外國際線超件費",
+   "text": "日韓以外的國際及地區線，每多 1 件收取固定費用。",
+   "fee": "每件 CNY 1,000 或等值貨幣",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "2)非日韩航线逾重费收费标准：B 超件行李：收取1000元或等值货币/件"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線預購行李",
+   "text": "國際及地區線可在官網、App 或小程式預購行李，須在起飛 3 小時前購買，每個航段限購 1 單，價格以查詢結果為準。共掛航班不適用，嬰兒與無人陪伴兒童不能購買。",
+   "source": "https://www.loongair.cn/#/news/detail?id=5170009501005901",
+   "quote": "线上预付费行李服务可在航班起飞前3小时购买，3小时内按现场逾重收费。……一个航段仅支持购买一单行李产品，不支持重复购买。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線優惠行李票價",
+   "text": "部分國際及地區線航班另售「優惠行李」票價，比一般額度多 1 件 23 公斤。適用航線、日期與價格以訂票查詢結果為準。",
+   "source": "https://www.loongair.cn/#/news/detail?id=5193340433625601",
+   "quote": "以产品价格购买机票，即可享受长龙航空提供额外一件23KG行李额度的权益。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源只能隨身帶，不可託運，每人合計最多 2 個。100 至 160 Wh 須先經航空公司同意，超過 160 Wh 或標示不清者禁止。中國國內線不可帶沒有清楚 3C 標識或已召回的產品。機上全程不可使用或充電，也不要放進頭頂行李架。",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.1.2",
+   "quote": "充电宝（移动电源）仅限放入手提行李，禁止作为交运行李托运。所有充电宝每人合计不超过2个；飞行全程禁止使用充电宝为任何设备充电"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "高爾夫球具",
+   "text": "每人可享 1 套高爾夫球具優惠，含 1 個球袋與 1 雙球鞋。計重航線可按 6 公斤計算超重費（超過 15 公斤的部分另加），或併入免費額度計算，取較低者。計件航線算 1 件行李。",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.1.2",
+   "quote": "每套高尔夫器具在15千克以内按6千克计算行李重量。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "滑雪裝備",
+   "text": "每人可享 1 套滑雪裝備優惠，含 1 副雪板、1 對雪杖與 1 雙雪靴。計重航線可按 3 公斤計算超重費，或併入免費額度計算，取較低者。計件航線算 1 件行李。",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.1.2",
+   "quote": "每套滑雪器具按3千克计算行李重量；计件制（1）每套滑雪器具换算1件计件行李"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "自行車",
+   "text": "只接受單座運動自行車，須事先徵得同意，拆下踏板、轉正車把、放氣並裝箱。32 公斤以內可當行李託運，超過須走貨運。計重航線與其他行李合併計重，超重 6 至 15 公斤只按 6 公斤收費；計件航線在免費件數內不另收費。",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.1.2",
+   "quote": "长龙航空接受重量低于70磅（含）或32千克（含）的自行车作为行李运输，超过70磅或32千克的自行车必须作为货物运送。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "樂器",
+   "text": "20×40×55 公分以內的樂器可當隨身行李。更大但在 40×60×140 公分以內者可用硬盒託運或購票占座，國內線最重 50 公斤，國際線 32 公斤。計重航線託運可併入免費額度，計件航線則不計入免費額度，須另外付費。",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "对于实行计件制收费的航线，如中美航线，中加航线，作为行李托运，乐器不计入免费行李额，须单独收费"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "輪椅與輔具",
+   "text": "符合乘機條件的身心障礙旅客可免費託運 1 台自用輪椅，不計入行李額度。自備輪椅不可帶進客艙，可在櫃檯或登機門交運。電動輪椅須在一般報到截止前 2 小時交運。",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "具备乘机条件的残疾人乘机可免费托运一辆其自用的轮椅，不计入免费行李额。"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "國際聯程的國內段",
+   "text": "同一張國際或地區行程中的國內段，免費額度按相應國際段的規定計算。同行 2 人以上一起報到，額度可合併。",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.1.2",
+   "quote": "组成国际（地区）运输的国内航段，旅客适用的免费行李额，应当按相应国际（地区）航段的规定办理。"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "酒類",
+   "text": "國內線酒類不可隨身帶（安檢後購買的除外，但不可在機上飲用）。託運時酒精濃度 24% 以下不限量，24% 至 70% 每人最多 5 公升，超過 70% 禁止。須為原零售包裝，每瓶不超過 5 公升。",
+   "source": "https://www.loongair.cn/#/web/travel/info?code=0.1.3.1",
+   "quote": "24%<酒精的体积百分含量≤70%时，每位旅客托运数量不超过5L；酒精体积百分含量＞70%的酒精饮料禁止托运。"
+  }
+ ],
+ "gaps": [
+  "官網沒有列出會員等級的行李加額。",
+  "運輸總條件寫自備輪椅不可帶進客艙，行李須知卻把折疊輪椅列為可帶進客艙的輔具，已採較正式的運輸總條件。",
+  "特殊旅客頁寫嬰兒沒有免費額度，運輸總條件說明國際線嬰兒有 1 件 10 公斤，已採後者。",
+  "官網沒有公布票種名稱與額度的對照，艙等額度依條款視為全艙一致。部分套票、次卡的說明只有圖片，未逐一核對。",
+  "官網未公布國際預購行李的價格。"
+ ],
+ "checkedOn": "2026-12-23"
+}

@@ -1,0 +1,354 @@
+{
+ "iata": "WK",
+ "name": "雪絨花航空",
+ "nameEn": "Edelweiss Air",
+ "country": "CH",
+ "website": "https://www.flyedelweiss.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flightselects.com/airlines/edelweiss-air/",
+  "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+  "https://seatmaps.com/airlines/wk-edelweiss-air/",
+  "https://www.alternativeairlines.com/edelweiss-air",
+  "https://bagfacts.com/airlines/swiss/"
+ ],
+ "notes": "官網封鎖自動讀取，未能核對原文。託運與手提額度為第三方資料（FlightSelects，2026 年 11 月對照官網票價條件與行李頁），另有兩個第三方網站的經濟艙與商務艙數字相符。冬季與一般運動器材的規定取自漢莎集團的官方運價規則。以瑞航班號（LX8000 至 8999）購票時，適用瑞航規則。實際額度以機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "Economy (including Economy Saver and Economy Max) 1 × 23 kg."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "notes": "第三方資料指出官網兩處不一致：長程票價條件每件 32 公斤，行李頁每件 23 公斤。採較新的票價條件，打包前請看機票。",
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "2 bags — 32 kg each in the long-haul fare conditions, 23 kg each on the baggage page; check your ticket."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "Business 2 × 32 kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "Carry-on (Economy and Premium Economy) 1 bag up to 8 kg and 55 × 40 × 23 cm. Personal item ... up to 40 × 30 × 15 cm."
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "Carry-on (Economy and Premium Economy) 1 bag up to 8 kg and 55 × 40 × 23 cm. Personal item ... up to 40 × 30 × 15 cm."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "Carry-on (Business) 2 bags up to 8 kg each."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲嬰兒可託運 1 件 23 公斤，另可帶 1 個汽車座椅或 1 台嬰兒車（第三方資料）。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "Infants under 2: 1 × 23 kg plus a car seat or stroller."
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "兒童額度",
+   "text": "2 至 12 歲兒童的額度和成人相同，另可帶 1 個汽車座椅或 1 台嬰兒車（第三方資料）。",
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "Children 2–12: Same as adults, plus a car seat or stroller."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件重量上限",
+   "text": "單件超過 32 公斤不能當行李託運，須改走貨運（第三方資料）。",
+   "kg": 32,
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "158 cm per bag; bags over 32 kg go as cargo."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabins": [
+    "premium_economy"
+   ],
+   "title": "豪經每件重量說法不一",
+   "text": "豪華經濟艙可託運 2 件，但官網長程票價條件寫每件 32 公斤，行李頁寫 23 公斤。打包前先看機票上的額度，沒有把握就以 23 公斤為準（第三方資料）。",
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "2 bags — 32 kg each in the long-haul fare conditions, 23 kg each on the baggage page; check your ticket."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "單件尺寸上限",
+   "text": "每件託運行李三邊合計上限為 158 公分（第三方資料）。",
+   "maxLinearCm": 158,
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "Maximum size: 158 cm per bag"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "冬季運動裝備免費 1 件",
+   "text": "由雪絨花航空銷售並執飛的航班，所有航線都可在免費額度外再免費託運 1 件冬季運動裝備，例如滑雪板或雪板。集團規則註明 Economy Light 與 Economy Basic 票價不適用。",
+   "pieces": 1,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "One set of ski equipment is permitted free of charge for LX/WK marketed and operated flights worldwide. ... Does not apply for economy light or Economy Basic fares."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "一般運動器材",
+   "text": "高爾夫球具、自行車、潛水、釣魚、曲棍球裝備與 2 公尺以內的板類，在雪絨花航空的航班上免費託運，多數須先預訂，單件上限 32 公斤。長板、協力車等大型器材不適用集團費率表，費用須洽航空公司。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "category normal on WK flights is carried free of charge. Prices for bulk are not valid for WK flights"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "瑞航班號與雪絨花執飛",
+   "text": "持瑞航班號機票、實際由雪絨花航空執飛時，行李規則依機票上的航空公司。漢莎集團規則另載明，這類航班可免費託運 1 套 23 公斤以內的一般運動器材。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "One set of sports equipment category normal maximum weight 23 kg (50 lb) is permitted free of charge on LX codeshare flights operated by edelweiss air."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，只能放手提，機上不可充電或替其他裝置供電，也不可放頭頂置物櫃。100 至 160 Wh 須先取得航空公司同意（第三方資料）。",
+   "source": "https://flightselects.com/airlines/edelweiss-air/",
+   "quote": "Each passenger can carry up to two power banks, in cabin baggage only ... 100–160 Wh needs approval from the airline."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "寵物進客艙",
+   "text": "貓狗連籠 8 公斤以內可帶進客艙，籠子上限 55×40×23 公分，超過的可安排放貨艙（第三方資料）。",
+   "source": "https://seatmaps.com/airlines/wk-edelweiss-air/",
+   "quote": "the total weight of the animal and the carrier does not exceed 8 kg ... carriers may not exceed 55 cm x 40 cm x 23 cm"
+  },
+  {
+   "category": "route",
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "cabins": [
+    "business"
+   ],
+   "title": "從美國出發的手提件數",
+   "text": "依美國安檢規定，不論艙等，每人只能帶 1 件手提和 1 件個人物品通過安檢。商務艙的第 2 件手提要在安檢前託運（第三方資料）。",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Under TSA rules you can take only one carry-on bag and one personal item through security, whatever your class or status."
+  }
+ ],
+ "gaps": [
+  "官網 flyedelweiss.com 對自動讀取回應 403，未繞過；複核時搜尋額度也已用完，所有額度都沒能直接對照官網原文。",
+  "豪經每件 32 或 23 公斤，第三方指出官網兩頁不一致，依較新的票價條件採 32 公斤，需再核對。",
+  "第三方寫明最低的經濟艙票種也含 1 件 23 公斤，但它列出的票種表只涵蓋長程線。漢莎集團規則提到 Economy Light 與 Basic，未說明雪絨花航空短程線是否販售，若有販售，短程最低額度會是 0 件。",
+  "短程商務艙額度未見與長程不同的說明，依第三方資料視為一致。",
+  "超件、超重、超大費用、樂器與會員加額都沒有查到明確適用雪絨花航空的來源。"
+ ]
+}

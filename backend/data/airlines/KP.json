@@ -1,0 +1,289 @@
+{
+  "iata": "KP",
+  "name": "ASKY 航空",
+  "nameEn": "ASKY Airlines",
+  "country": "TG",
+  "website": "https://www.flyasky.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+    "https://www.flyasky.com/aa/fr/plan/essentials/luggage",
+    "https://www.flyasky.com/aa/en/plan/essentials/permitted-goods",
+    "https://www.flyasky.com/aa/en/plan/essentials/animals",
+    "https://www.flyasky.com/aa/en/explore/services/loyalty-program",
+    "https://www.flyasky.com/aa/en/corporate/media/news"
+  ],
+  "notes": "適用 ASKY（KP）自營航班，自 2022 年 9 月 1 日起全航網採計件制，同艙額度相同，官網未列票種差異。由衣索比亞航空等夥伴執飛的共用班號航班，請以實際執飛航空公司的規定為準。特殊物品費用以美元標示，機場可能改收當地貨幣。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "Economy class: two pieces of 23 kg each"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "Business class: two pieces of 32 kg each"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 7,
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "Carry on luggage … Economy class: 07 kg"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 10,
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "Carry on luggage … Business class: 10 kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超額行李費",
+      "text": "超過免費額度的行李，須在報到時到機場的 ASKY 櫃檯付費。官網的費率查詢工具目前無法使用，沒有公布固定費率。",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "Beyond your free baggage allowance, the extra baggage fee must be paid at the ASKY office at the airport during check-in time."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材處理費",
+      "text": "高爾夫球具、非電動自行車、釣具與網球用具可計入免費託運額度，但每項另收 100 美元處理費。",
+      "fee": "每項 USD 100",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "All special items listed below are considered as part of the baggage allowance … Golf Equipment 100; Bicycle (non-motorized) 100; Fishing Equipment 100; Tennis Equipment 100"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器（含盒）未超過手提行李尺寸時可帶上機。改為託運時收 100 美元處理費，也可為大型或易碎樂器加購座位。",
+      "fee": "託運 USD 100",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "Musical instruments shall be permitted to be carried in cabin as a carry-on baggage so long as the dimension of the instrument … do not exceed the carry-on dimension standard"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電視",
+      "text": "託運 32 至 54 吋電視收 90 美元，55 至 65 吋收 100 美元。往返約翰尼斯堡、魯安達或奈洛比各加 20 美元。超過 65 吋須以貨運託運。",
+      "fee": "USD 90–120",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "Any TV above 65 inches will be transported as cargo"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "易碎物品處理費",
+      "text": "託運畫作、雕塑、瓷器、玻璃或陶瓷，每項收 100 美元處理費，並須貼上易碎標籤。",
+      "fee": "每項 USD 100",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "Paintings or Sculptures 100; Chinaware / Glass / Ceramics 100"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用鋰電池",
+      "text": "行動電源每人最多 2 個，與備用鋰電池都只能隨身攜帶，不可託運，且須個別做好防短路保護。機上不可為行動電源充電，也不應拿來為其他裝置充電，並請放在隨手可及處，不要放進上方置物櫃。",
+      "pieces": 2,
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/permitted-goods",
+      "quote": "A passenger may carry no more than two (2) power banks."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "100 至 160 瓦時的鋰電池",
+      "text": "容量超過 100 瓦時但不超過 160 瓦時的備用鋰電池，每人最多 2 個，只能隨身攜帶，須個別做好防短路保護，並事先取得 ASKY 同意。",
+      "pieces": 2,
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/permitted-goods",
+      "quote": "Spare lithium ion batteries with a Watt-hour rating exceeding 100 Wh but not exceeding 160 Wh … Maximum of two spare batteries may be carried in carry-on baggage only."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動輪椅",
+      "text": "電動輪椅與電動輔具可以託運。使用密封式電池或鋰電池者，須事先取得 ASKY 同意。可折疊輔具的鋰離子電池須拆下，隨身帶上機。",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/permitted-goods",
+      "quote": "Battery-powered wheelchairs or other mobility devices with lithium batteries. Permitted: As checked baggage; Approval of ASKY"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "貓狗可帶進客艙，籠子不得超過 55 × 40 × 20 公分，連籠最重 7 公斤，收費 60 美元，不計入免費行李額度。訂位時須告知寵物種類與籠子尺寸，並至少在起飛前 48 小時洽詢運送條件。",
+      "kg": 7,
+      "fee": "USD 60",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "You must bring your pet in a box that does not exceed 55 x 40 x 20 cm and 7 kg (including the container)."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運寵物",
+      "text": "寵物連籠重 8 至 23 公斤，託運費 205 美元，24 至 32 公斤為 285 美元。超過 32 公斤須以貨運託運。行程含衣索比亞航空航班時，適用該公司的行李規則。",
+      "kg": 32,
+      "fee": "8–23 公斤 USD 205；24–32 公斤 USD 285",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "AVIH (in hold) 8 kg – 23 kg 205; 24 kg – 32 kg 285"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "ASKY Club 會員加額",
+      "text": "ASKY Club 銀卡會員可多託運 1 件 23 公斤，金卡 1 件 32 公斤，黑卡 1 件 32 公斤或 2 件 23 公斤。",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/luggage",
+      "quote": "Silver 1 PC of 23KG; Gold 1 PC of 32KG; Black 1 PC of 32KG or 2 PC of 23KG"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "酒類",
+      "text": "酒精濃度超過 24% 至 70% 的酒類，每人最多帶 5 公升，須為零售包裝。",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/permitted-goods",
+      "quote": "containing more than 24% but not more than 70% alcohol by volume, in receptacles not exceeding 5 L, with a total net quantity per person of 5 L"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "彈藥",
+      "text": "自用彈藥每人毛重最多 5 公斤，只能託運，須包裝牢固並事先取得 ASKY 同意。多人的額度不可合併成一件。",
+      "source": "https://www.flyasky.com/aa/en/plan/essentials/permitted-goods",
+      "quote": "in quantities not exceeding 5 kg gross weight per person for that person's own use. Allowances for more than one person must not be combined into one or more packages."
+    }
+  ],
+  "gaps": [
+    "官網未公布手提行李的件數與尺寸，也未說明能否另帶個人物品。",
+    "官網未公布託運行李的尺寸上限、超大與超重費，也沒有嬰兒行李規定。",
+    "超額行李費率查詢工具的後端已無法連線，查不到各航線費率。",
+    "會員計畫頁仍列舊制加額（銀卡 10、金卡 15、黑卡 20 公斤），與行李頁的計件制矛盾，採用行李頁。"
+  ]
+}

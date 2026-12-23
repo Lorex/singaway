@@ -1,0 +1,166 @@
+{
+ "iata": "DZ",
+ "name": "東海航空",
+ "nameEn": "Donghai Airlines",
+ "country": "CN",
+ "website": "https://www.donghaiair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://seatmaps.com/airlines/dz-donghai-airlines/",
+  "https://www.alternativeairlines.com/donghai-airlines",
+  "https://au.trip.com/flights/airline-dz/donghai-airlines/",
+  "https://en.wikipedia.org/wiki/Donghai_Airlines"
+ ],
+ "notes": "第三方資料。官網 donghaiair.com 與 donghaiair.cn 在查詢當天多次連線逾時，未能核對官方規定。託運額度取自兩個第三方網站一致的數字，其中一個寫明國際線與國內線相同，但都未標日期，也未區分票種，實際額度請以客票及購票頁面為準。營運狀態依訂票平台當日仍有深圳往返永珍等航班販售判斷。",
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 20,
+   "source": "https://www.alternativeairlines.com/donghai-airlines",
+   "quote": "The following baggage rules apply for both international and flights operated by Donghai Airlines. Economy Class ... 20kg of free checked baggage."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 30,
+   "source": "https://www.alternativeairlines.com/donghai-airlines",
+   "quote": "The following baggage rules apply for both international and flights operated by Donghai Airlines. Business Class ... 30kg free checked baggage allowance."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 40,
+   "source": "https://www.alternativeairlines.com/donghai-airlines",
+   "quote": "Passengers flying First Class on Donghai Airlines are allowed 40kg of free checked baggage."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.alternativeairlines.com/donghai-airlines",
+   "quote": "one piece of 5kg free carry-on baggage per passenger. Carry-on baggage must no exceed 20 x 40 x 55 cm."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒額度（第三方資料）",
+   "text": "第三方網站載明嬰兒一般可託運 10 公斤，另可免費託運 1 輛嬰兒車或 1 個搖籃，請向航空公司確認。",
+   "kg": 10,
+   "source": "https://seatmaps.com/airlines/dz-donghai-airlines/",
+   "quote": "Infant passengers are generally entitled to 10 kg of checked baggage and may check one stroller or bassinet free of charge."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運單件上限（第三方資料）",
+   "text": "訂票平台載明每件託運行李不得超過 32 公斤，三邊合計不得超過 158 公分，請向航空公司確認。",
+   "source": "https://www.alternativeairlines.com/donghai-airlines",
+   "quote": "No one piece of baggage can weigh more than 32kg and must fit within the overall dimensions of 158 cm."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具（第三方資料）",
+   "text": "第三方網站載明輪椅與行動輔具可免費運送。",
+   "source": "https://seatmaps.com/airlines/dz-donghai-airlines/",
+   "quote": "wheelchairs and mobility aids are carried free of charge"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源（第三方資料）",
+   "text": "第三方網站載明行動電源只能放在手提行李，不得託運。",
+   "source": "https://seatmaps.com/airlines/dz-donghai-airlines/",
+   "quote": "Power banks are allowed in carry-on baggage only."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "公務艙與頭等艙手提件數（第三方資料）",
+   "text": "手提每件上限為 5 公斤、20×40×55 公分，但件數說法不一：一個網站寫公務艙 2 件、頭等艙 1 件，另一個寫頭等艙 2 件、其餘 1 件，請向航空公司確認。",
+   "source": "https://www.alternativeairlines.com/donghai-airlines",
+   "quote": "Passengers flying Business Class on Donghai Airlines are entitled to two pieces of 5kg free carry-on baggage"
+  }
+ ],
+ "gaps": [
+  "官網多次連線逾時，沒有任何官方行李規定可核對。",
+  "Trip.com 稱經濟艙通常可帶 0 至 1 件，可能有不含託運行李的票種；各艙票種無法確認列全，因此未填 familySets。",
+  "公務艙與頭等艙的手提件數，兩個第三方來源互相矛盾（1 件或 2 件），未寫入 carry。",
+  "頭等艙額度有兩個第三方來源，但無法確認目前是否仍販售頭等艙。",
+  "國內線與國際線額度相同的說法只有一個第三方來源。",
+  "逾重費、超件費、運動器材、樂器與會員加額均查不到。"
+ ]
+}

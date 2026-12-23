@@ -1,0 +1,375 @@
+{
+ "iata": "RS",
+ "name": "首爾航空",
+ "nameEn": "Air Seoul",
+ "country": "KR",
+ "website": "https://flyairseoul.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flyairseoul.com/CW/en/destinations.do",
+  "https://flyairseoul.com/CW/ko/destinations.do",
+  "https://flyairseoul.com/CW/en/terms01_en.do",
+  "https://flyairseoul.com/CW/en/animal.do",
+  "https://flyairseoul.com/CW/en/terms06.do",
+  "https://flyairseoul.com/CW/en/pre_purchase_excess_baggage01.do",
+  "https://flyairseoul.com/CW/en/noticeList.do",
+  "https://flyairseoul.com/CW/zh/destinations.do",
+  "https://flyairseoul.com/CW/ja/destinations.do"
+ ],
+ "notes": "全經濟艙，額度依票價類別（一般／優惠／特惠）與航線區分，2023 年 11 月 1 日起適用。目前國際線飛日本、中國張家界、越南峴港與芽莊、關島，國內線飛金浦—濟州。日本出發的託運規定須經當地政府核准。官網公告仁川—關島 2026 年 12 月 25 日至 2027 年 1 月 4 日停飛。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Regular Fare",
+    "Discount Fare",
+    "Special Fare"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Regular Fare",
+    "Discount Fare",
+    "Regular/Discount Fare",
+    "정규운임",
+    "할인운임",
+    "一般票價",
+    "優惠票價",
+    "正規運賃",
+    "割引運賃"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 15,
+   "maxLinearCm": 203,
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "Regular/Discount Fare Adult/child: Weight: 15kg(33lbs) or less Size: 203cm or less"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Special Fare",
+    "특가운임",
+    "特惠票價",
+    "特別運賃"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "International flights, Special Fare, Adult/child: not provided"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Regular Fare",
+    "Discount Fare",
+    "Regular/Discount Fare",
+    "정규운임",
+    "할인운임",
+    "一般票價",
+    "優惠票價",
+    "Special Fare",
+    "특가운임",
+    "特惠票價",
+    "正規運賃",
+    "割引運賃",
+    "特別運賃"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxLinearCm": 203,
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "Domestic flights: Weight: 15kg(33lbs) or less Size: 203cm or less (length + width + height)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Regular Fare",
+    "Discount Fare",
+    "Regular/Discount Fare",
+    "정규운임",
+    "할인운임",
+    "一般票價",
+    "優惠票價",
+    "Special Fare",
+    "특가운임",
+    "特惠票價",
+    "正規運賃",
+    "割引運賃",
+    "特別運賃"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "GU"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 203,
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "Guam: Weight: 23kg(50lbs) or less Size: 203cm or less (length + width + height) Allow 2pc"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "1 piece of carry-on baggage and 1 piece of additional carry-on baggage are allowed in cabin. Also, the total weight should be under 10kg."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒託運額度",
+   "text": "搭國際線一般或優惠票價的嬰兒可託運 10 公斤，特惠票價不提供；關島線不分票價都有 1 件 10 公斤。國內線嬰兒沒有託運額度。",
+   "kg": 10,
+   "maxLinearCm": 203,
+   "scope": "international",
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "International flights, Regular/Discount Fare, Infant: Weight: 10kg(22lbs) or less"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車、搖籃與汽車座椅",
+   "text": "不論航線與票價，每名兒童或嬰兒可免費帶 1 件嬰兒用品，包含嬰兒車、搖籃或汽車座椅，三者擇一。",
+   "pieces": 1,
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "For children/infants, only one infant aid is allowed for free regardless of route or flight fare. (Infant aids : Stroller, Cradle, Carseat)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線加購託運行李",
+   "text": "特惠票價須先買首 15 公斤，之後線上每 5 公斤、機場每 1 公斤加購。線上最晚可在起飛前 4 小時購買；起飛前 48 小時以前買最便宜，48 小時內貴 5,000 韓元。",
+   "scope": "international",
+   "fee": "首 15 公斤線上／機場 KRW：日本 40,000／60,000；中國 50,000／75,000；東南亞 60,000／90,000",
+   "except": [
+    "GU"
+   ],
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "Special Fare can “additional 5KG(Pre-paid)/KG(Airport)” after buy a “FIRST 15KG”"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重費與單件上限",
+   "text": "超過免費額度時，機場按公斤收費，事先線上每 5 公斤計價。單件託運行李不得超過 30 公斤，超過須分裝。",
+   "scope": "international",
+   "kg": 30,
+   "fee": "KRW 線上每 5 公斤／機場每公斤：日本 40,000／12,000；中國 50,000／15,000；東南亞 60,000／18,000",
+   "except": [
+    "GU"
+   ],
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "The weight of one piece of checked baggage can not exceed 30 kg. If exceeded, it must be packed separately."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "GU"
+   ],
+   "title": "關島線超件費",
+   "text": "關島線以件數計算，超過 2 件後每多 1 件（23 公斤以內）收費。",
+   "fee": "每件 48 小時前 KRW 40,000、48 小時內 45,000、機場 50,000",
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "Seoul/Incheon – GUAM: KRW 40,000/23KG(1pc) USD 40"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "title": "國內線超重費",
+   "text": "國內線超過 15 公斤時，起飛前 48 小時以前線上加購每 5 公斤 8,000 韓元，機場每公斤 3,000 韓元。單件不得超過 30 公斤。",
+   "scope": "domestic",
+   "kg": 30,
+   "fee": "線上 KRW 8,000／5 公斤；機場 KRW 3,000／公斤",
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "Domestic flights: KRW 8,000 / 5KG; KRW 3,000 / KG"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "單件託運行李三邊合計不得超過 203 公分。運動器材可放寬到 277 公分，超過可能拒收。",
+   "maxLinearCm": 203,
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "One piece of checked baggage size cannot exceed 203cm (sum of three dimensions)"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機門才託運的手續費",
+   "text": "手提超過規定而在登機門改託運時，每件另收手續費，單件須在 23 公斤以內；超過免費額度的重量再加收超重費。輪椅與嬰兒車不收。",
+   "fee": "國內線 KRW 10,000／件；國際線 KRW 20,000／件",
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "Checking-in baggage at boarding gate will charge extra fee on each piece (separately from the amount of weight excess baggage charge)."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "滑雪板、衝浪板、風浪板、潛水裝備與自行車不論額度每件收 20,000 韓元，超重另計。高爾夫球具等其他器材可用免費額度，球桿必須託運並建議裝硬殼箱。",
+   "maxLinearCm": 277,
+   "fee": "KRW 20,000／JPY 2,000／CNY 140／USD 20 每件",
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "Ski, Snowboard, Surfboard, Windsurf, Diving Equipment, Bicycle: Base Fare KRW 20,000/item"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小提琴等三邊合計 115 公分以內的樂器可當手提行李。大提琴、吉他等大型樂器可加購座位帶上機，高度不得超過 155 公分。",
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "Musical instruments transported as carry-on baggage with the purchase of an additional seat may not exceed 155cm in height."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "100 瓦時以下的行動電源最多帶 2 個，替換電池最多 5 個，都只能手提；100–160 瓦時須先經同意，合計最多 2 個。機上禁止使用或充電行動電源，召回品不得攜帶。",
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "For flight safety, the use and charging of Spare Lithium Battery are strictly prohibited on board."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "無線美髮器與鋰電池代步車",
+   "text": "電池不可拆的無線捲髮器、直髮器，手提與託運都不行。平衡車、電動獨輪車等裝有鋰電池的代步工具也禁止攜帶。",
+   "source": "https://flyairseoul.com/CW/en/destinations.do",
+   "quote": "Wireless hair irons with non-removable batteries are not allowed in carry-on or checked baggage."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客可免費攜帶 1 台輪椅及必要輔具，不占託運額度。鋰電池輪椅須先取得同意；可拆電池要拆下手提，不可拆者可託運。",
+   "source": "https://flyairseoul.com/CW/en/terms01_en.do",
+   "quote": "Incapacitated passengers may carry free of charge one wheelchair and/or other assistive devices they are dependent upon."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物只能帶進客艙",
+   "text": "每名成人可帶 1 隻滿 8 週的狗、貓或鳥進客艙，連籠最重 9 公斤，籠子三邊合計須小於 115 公分。每班最多 6 隻，須先向訂位中心確認。",
+   "kg": 9,
+   "fee": "國內線 KRW 30,000；關島 90,000；日本、中國 100,000；東南亞 200,000",
+   "source": "https://flyairseoul.com/CW/en/animal.do",
+   "quote": "The total weight of the pet and its cage may not exceed 9kg."
+  }
+ ],
+ "gaps": [
+  "運送條款寫不占位嬰兒一律 10 公斤，行李頁則寫國內線與國際線特惠票不提供；採較新且較具體的行李頁。",
+  "官網範例仍用舊價（日本首 15 公斤 50,000 韓元），與價目表 60,000 韓元不同，採價目表。",
+  "個人物品沒有公布單獨的尺寸上限，也未公布會員加額。",
+  "關島線額度表寫特惠票價也有 2 件各 23 公斤，但加購價目表另列特惠票價「首 23 公斤」付費價格，兩處不一致；採額度表。"
+ ]
+}

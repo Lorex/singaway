@@ -1,0 +1,954 @@
+{
+ "iata": "MK",
+ "name": "模里西斯航空",
+ "nameEn": "Air Mauritius",
+ "country": "MU",
+ "website": "https://www.airmauritius.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+  "https://www.airmauritius.com/en/before-you-fly/baggage/carry-on-baggage",
+  "https://www.airmauritius.com/en/before-you-fly/baggage/additional-baggage",
+  "https://www.airmauritius.com/en/before-you-fly/baggage/special-baggage",
+  "https://www.airmauritius.com/en/before-you-fly/baggage/dangerous-goods",
+  "https://www.airmauritius.com/en/before-you-fly/baggage/dangerous-goods/carriage-of-power-banks-and-batteries",
+  "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage/extra-baggage-allowance-special-categories",
+  "https://www.airmauritius.com/en/before-you-fly/travel-information/assistance-and-health/travelling-with-children",
+  "https://www.airmauritius.com/en/before-you-fly/travel-information/assistance-and-health/travelling-with-pets"
+ ],
+ "notes": "適用模里西斯航空自營航線、2026/4/1 起開立的機票，更早開票者以機票所載為準。額度依整趟行程的起點與終點訂定，同一航線去回程出發地不同時件數可能不同；來回票的回程請以機票為準。涉及跨大西洋或其他航空公司的行程，可能改用他社規則。往返羅德里格斯島屬國內線，採計重制。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MU"
+   ],
+   "to": [
+    "RE",
+    "MG",
+    "FR"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Mauritius / Rodrigues origin, Economy Class: Reunion, Madagascar, France 1 piece/23 kg; South Africa, Australia, India, Kuala Lumpur, Switzerland, United Kingdom 2 pieces/ 23 kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MU"
+   ],
+   "to": [
+    "ZA",
+    "AU",
+    "IN",
+    "MY",
+    "CH",
+    "GB"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Mauritius / Rodrigues origin, Economy Class: Reunion, Madagascar, France 1 piece/23 kg; South Africa, Australia, India, Kuala Lumpur, Switzerland, United Kingdom 2 pieces/ 23 kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "RE"
+   ],
+   "to": [
+    "MU",
+    "MG",
+    "ZA",
+    "AU",
+    "IN",
+    "MY",
+    "FR",
+    "CH",
+    "GB"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Reunion origin, Economy Class: 1 piece/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MG"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "ZA",
+    "AU",
+    "FR",
+    "CH"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Madagascar origin, Economy Class: India, Kuala Lumpur, United Kingdom 2 pieces/23 kg; other destinations 1 piece/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MG"
+   ],
+   "to": [
+    "IN",
+    "MY",
+    "GB"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Madagascar origin, Economy Class: India, Kuala Lumpur, United Kingdom 2 pieces/23 kg; other destinations 1 piece/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "RE",
+    "MG",
+    "FR",
+    "CH",
+    "GB"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "South Africa origin, Economy Class: Mauritius/Rodrigues, Australia, India, Kuala Lumpur 2 pieces/23 kg; other destinations 1 piece/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "MU",
+    "AU",
+    "IN",
+    "MY"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "South Africa origin, Economy Class: Mauritius/Rodrigues, Australia, India, Kuala Lumpur 2 pieces/23 kg; other destinations 1 piece/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "FR",
+    "CH",
+    "GB",
+    "AU"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Mumbai/Delhi/Chennai: Mauritius/Rodrigues/Reunion/Cape Town/Johannesburg/Madagascar 2 pieces/23 kg each; France/Switzerland/UK, Australia 1 piece/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "ZA",
+    "MG"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Mumbai/Delhi/Chennai: Mauritius/Rodrigues/Reunion/Cape Town/Johannesburg/Madagascar 2 pieces/23 kg each; France/Switzerland/UK, Australia 1 piece/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MY"
+   ],
+   "to": [
+    "FR",
+    "CH",
+    "GB"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Kuala Lumpur: Mauritius/Rodrigues/Reunion/Cape Town/Johannesburg/Madagascar 2 pieces/23 kg each; France/Switzerland/UK 1 piece/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MY"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "ZA",
+    "MG"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Kuala Lumpur: Mauritius/Rodrigues/Reunion/Cape Town/Johannesburg/Madagascar 2 pieces/23 kg each; France/Switzerland/UK 1 piece/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "MG",
+    "IN",
+    "FR",
+    "CH",
+    "GB"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Australia: Mauritius/Rodrigues/Reunion/Madagascar/Mumbai/Delhi/Chennai/France/Switzerland/UK 1 piece/23 kg; Cape Town/Johannesburg 2 pieces/23 kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "ZA"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Australia: Mauritius/Rodrigues/Reunion/Madagascar/Mumbai/Delhi/Chennai/France/Switzerland/UK 1 piece/23 kg; Cape Town/Johannesburg 2 pieces/23 kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "MG",
+    "ZA",
+    "AU",
+    "IN",
+    "MY"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "France origin, Economy Class: 1 piece/23 kg to all listed destinations"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CH"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "MG",
+    "ZA",
+    "AU",
+    "IN",
+    "MY"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Switzerland, Economy Class: 1 piece/23 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "MG",
+    "ZA",
+    "AU",
+    "IN",
+    "MY"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "UK, Economy Class: 1 piece/23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MU"
+   ],
+   "to": [
+    "MG",
+    "FR",
+    "ZA",
+    "AU",
+    "IN",
+    "MY",
+    "CH",
+    "GB"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Business Class: 2 pieces/32 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "RE"
+   ],
+   "to": [
+    "MG",
+    "ZA",
+    "AU",
+    "IN",
+    "MY",
+    "FR",
+    "CH",
+    "GB"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Business Class: 2 pieces/32 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MG"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "ZA",
+    "AU",
+    "FR",
+    "CH",
+    "IN",
+    "MY",
+    "GB"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Business Class: 2 pieces/32 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "ZA"
+   ],
+   "to": [
+    "RE",
+    "MG",
+    "FR",
+    "CH",
+    "GB",
+    "MU",
+    "AU",
+    "IN",
+    "MY"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Business Class: 2 pieces/32 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "FR",
+    "CH",
+    "GB",
+    "AU",
+    "MU",
+    "RE",
+    "ZA",
+    "MG"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Business Class: 2 pieces/32 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MY"
+   ],
+   "to": [
+    "FR",
+    "CH",
+    "GB",
+    "MU",
+    "RE",
+    "ZA",
+    "MG"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Business Class: 2 pieces/32 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "AU"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "MG",
+    "IN",
+    "FR",
+    "CH",
+    "GB",
+    "ZA"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Business Class: 2 pieces/32 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "MG",
+    "ZA",
+    "AU",
+    "IN",
+    "MY"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Business Class: 2 pieces/32 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CH"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "MG",
+    "ZA",
+    "AU",
+    "IN",
+    "MY"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Business Class: 2 pieces/32 kg each"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "MU",
+    "RE",
+    "MG",
+    "ZA",
+    "AU",
+    "IN",
+    "MY"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Business Class: 2 pieces/32 kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MU"
+   ],
+   "to": [
+    "MU"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxLinearCm": 158,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Mauritius / Rodrigues: Rodrigues, Economy Class 15 kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "notes": "另可帶外套、筆電、相機等隨身物品，官網未訂件數與尺寸。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/carry-on-baggage",
+   "quote": "Economy Class: 1 piece of hand baggage weighing up to a maximum of 7 kgs."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "MU"
+   ],
+   "to": [
+    "MU"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxLinearCm": 115,
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/carry-on-baggage",
+   "quote": "Except for Rodrigues : 1 piece/ 5 kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "notes": "另可帶外套、筆電、相機等隨身物品，官網未訂件數與尺寸。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/carry-on-baggage",
+   "quote": "Business Class: 2 pieces of hand baggage weighing up to a maximum of 7 kgs each."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kg": 23,
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲嬰兒可託運 1 件 23 公斤行李，經濟艙與商務艙相同，但沒有手提行李額度。嬰兒床與嬰兒車可推到登機門再交運。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "Infants are allowed 1 piece/ 23 kg in both Economy and Business class ... Infants are not entitled for carry-on luggage."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "MU"
+   ],
+   "to": [
+    "MU"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kg": 5,
+   "title": "羅德里格斯航線嬰兒額度",
+   "text": "往返模里西斯本島與羅德里格斯島時，嬰兒託運額度為 1 件 5 公斤。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage",
+   "quote": "except on the Mauritius-Rodrigues leg or vice-versa, where the allowance is one piece of 5 kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "fee": "第 1 件 EUR 70–140，第 2 件起 EUR 110–260",
+   "title": "國際線超件費",
+   "text": "每多 1 件依航線收費：短程印度洋島嶼最低，往歐洲、澳洲與馬來西亞較高。機票已含 2 件以上時，加購直接適用第 2 件費率。經濟艙每件 23 公斤、商務艙每件 32 公斤以內。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/additional-baggage",
+   "quote": "If the free baggage entitlement is more than 1 piece, the rate will be as per 2nd and more additional bag."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "MU"
+   ],
+   "to": [
+    "MU"
+   ],
+   "scope": "domestic",
+   "fee": "每公斤 MUR 250",
+   "title": "羅德里格斯航線超重費",
+   "text": "往返羅德里格斯島採計重制，超出 15 公斤的部分按公斤計費，單件不得超過 23 公斤。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/additional-baggage",
+   "quote": "MUR 250 per kg. A maximum weight of 23 kg is allowed per bag."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "cabins": [
+    "economy"
+   ],
+   "fee": "南非與印度洋島嶼出發 EUR 65；英、法、瑞士、澳洲、印度、馬來西亞出發 EUR 100",
+   "title": "經濟艙超重行李",
+   "text": "經濟艙單件超過 23 公斤、未達 32 公斤時收超重費，依出發地計價。不適用往返羅德里格斯島的航班。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/additional-baggage",
+   "quote": "weighing more than 23 kg and less than 32 kg, in economy class for purchase at the counter",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "maxLinearCm": 300,
+   "fee": "EUR 325",
+   "title": "超大行李",
+   "text": "三邊總和超過 158 公分、未逾 300 公分的行李收超大費。往返南非上限為 200 公分。超過上限須改以貨運運送。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/additional-baggage",
+   "quote": "an oversized baggage charge of EUR 325 is to be applied on all routes"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "ATR 機型長度限制",
+   "text": "以 ATR 飛機執飛的航班，行李與運動器材的長度不可超過 180 公分。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/additional-baggage",
+   "quote": "On flights that are operated by ATR aircraft, the length of the baggage should not exceed 180 cm."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "每件單程：長程 EUR 110、短中程 EUR 75；超大器材 EUR 150",
+   "title": "運動器材",
+   "text": "衝浪板、高爾夫球具、自行車等可計入免費託運件數，超出件數才另收費。經濟艙每件 23 公斤、商務艙 32 公斤以內，三邊總和上限 300 公分，往返南非為 200 公分。模里西斯與歐洲之間屬長程。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/additional-baggage",
+   "quote": "Sport and other equipment are included in free baggage allowance"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "每件單程：長程 EUR 110、短中程 EUR 75",
+   "title": "樂器與影音器材",
+   "text": "樂器與影音器材比照運動器材，可計入免費託運件數，超出件數時依長程或短中程收費。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/additional-baggage",
+   "quote": "other equipment (bike, music, media, etc) EUR 110 / EUR 75"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人限帶 1 個 100Wh 以下的行動電源，只能手提。須放在前方座位底下或椅背袋，不可放上方置物櫃，機上不可使用，也不可充電。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/dangerous-goods",
+   "quote": "Only one power bank not exceeding 100 Wh is allowed per passenger and must not be used or charged on board. Storage in overhead compartment is strictly forbidden."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電子菸",
+   "text": "電子菸只能手提，不可託運。模里西斯境內禁止進口與使用電子菸。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/dangerous-goods",
+   "quote": "E-Cigarettes must be carried in hand luggage only. Note: The import and use of e-cigarettes are prohibited in Mauritius."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Kestrelflyer 會員加額",
+   "text": "銀卡與金卡會員搭乘往返模里西斯的直飛航班，可多託運 1 件 23 公斤。羅德里格斯航線改為銀卡加 5 公斤、金卡加 8 公斤。他社執飛的共掛班號航班不適用。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage/extra-baggage-allowance-special-categories",
+   "quote": "Gold 1 extra piece/23 kgs, Rodrigues Extra 8 kgs; Silver 1 extra piece/23 kgs, Rodrigues Extra 5 kgs"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kg": 23,
+   "title": "學生加額",
+   "text": "持學生票價機票並出示學生簽證與在學證明，可多託運 1 件 23 公斤。往返羅德里格斯島不適用。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage/extra-baggage-allowance-special-categories",
+   "quote": "All students travelling on student fares are entitled to one additional free piece of luggage of 23 kg maximum except for travel between Mauritius and Rodrigues."
+  },
+  {
+   "category": "worker",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kg": 23,
+   "title": "海員加額",
+   "text": "持海員票價機票的旅客可多託運 1 件 23 公斤，加額會寫在機票上。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/checked-baggage/extra-baggage-allowance-special-categories",
+   "quote": "Seamen travelling on seaman's fares will be entitled to one additional free piece of luggage of 23 kg maximum."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具",
+   "text": "折疊輪椅、拐杖與支架可免費攜帶，放在貨艙；客艙空間足夠時也可放客艙。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/baggage/carry-on-baggage",
+   "quote": "can carry on-board equipment such as collapsible wheelchairs, folding wheelchairs, a pair of crutches and/or braces free of charge"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物不能帶進客艙，只能放貨艙。從模里西斯出發時，可在訂位時申請以託運行李運送，並備妥證件；體型特殊的動物、爬蟲類與齧齒類只能走貨運。",
+   "source": "https://www.airmauritius.com/en/before-you-fly/travel-information/assistance-and-health/travelling-with-pets",
+   "quote": "With prior reservation and necessary documentation, your pets can travel comfortably from Mauritius as checked baggage."
+  }
+ ],
+ "gaps": [
+  "留尼旺出發往吉隆坡的經濟艙，桌面版表格寫 1 件 23 公斤，手機版寫 2 件 32 公斤；採較保守且與其他航線一致的 1 件。",
+  "往返模里西斯與留尼旺、羅德里格斯島的商務艙欄位為「-」，未列商務艙額度。",
+  "馬來西亞與澳洲、印度與馬來西亞之間沒有公布額度，未列入。",
+  "備用鋰電池數量，危險品頁寫 1 個 100Wh 以下，電池專頁寫 2 個 160Wh 以下或 1 個 300Wh 以下，兩頁不一致，未寫入規則。",
+  "官網說部分航點商務艙單件上限為 30 公斤，但沒有列出是哪些航點。",
+  "託運額度的引文由官網表格各列濃縮而成，不是逐字原句。",
+  "行李頁未依票種區分額度，未找到公開票種名稱。"
+ ]
+}

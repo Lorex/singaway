@@ -1,0 +1,295 @@
+{
+  "iata": "ZA",
+  "name": "天空吳哥航空",
+  "nameEn": "Sky Angkor Airlines",
+  "country": "KH",
+  "website": "https://www.skyangkorair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.skyangkorair.com/en/airport/baggage01.php",
+    "https://www.skyangkorair.com/en/airport/baggage02.php",
+    "https://www.skyangkorair.com/en/airport/baggage03.php",
+    "https://www.skyangkorair.com/en/airport/baggage04.php",
+    "https://www.skyangkorair.com/en/airport/baggage05.php",
+    "https://www.skyangkorair.com/en/airport/assistance02.php",
+    "https://www.skyangkorair.com/en/airport/assistance04.php",
+    "https://www.skyangkorair.com/en/airport/mileage01.php",
+    "https://www.skyangkorair.com/en/airport/faq.php",
+    "https://www.skyangkorair.com/en/policy/service.php",
+    "https://www.skyangkorair.com/en/booking/schedule.php",
+    "https://www.skyangkorair.com/en/booking/fare.php",
+    "https://skyangkorair.com/en/airport/notice.php?act=view&encData=aWR4PTEzNiZzdGFydD0wJg==",
+    "https://skyangkorair.com/en/airport/notice.php?act=view&encData=aWR4PTE1MiZzdGFydD0m",
+    "https://skyangkorair.com/en/airport/notice.php?act=view&encData=aWR4PTE2NSZzdGFydD0m"
+  ],
+  "notes": "定期航線以金邊往返首爾仁川為主，另有金邊往返長沙等中國航線，機型 A320，官網票價表只列經濟艙。官網沒有公布各航線與票種的免費託運額度，這裡採運送條款的 20 公斤基本額度，實際可能較高，請以電子機票為準。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "notes": "運送條款的基本額度；實際依票種與航線而異，以電子機票為準。",
+      "source": "https://www.skyangkorair.com/en/policy/service.php",
+      "quote": "It is available to transport checked baggage with free of charge, if the baggage per person is a maximum of 20 kilograms"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://www.skyangkorair.com/en/airport/baggage02.php",
+      "quote": "the total weight of the carry-on baggage and personal item must not exceed 7kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運額度依機票而定",
+      "text": "官網說明免費託運的件數與重量依行程與艙等而異，但沒有公布對照表。請以電子機票上的額度為準，或向購票處確認。",
+      "source": "https://www.skyangkorair.com/en/airport/baggage01.php",
+      "quote": "The count and weight for free baggage allowance vary according to your itinerary and cabin class."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒額度與嬰兒車",
+      "text": "不占位嬰兒可託運 1 件 10 公斤，另可免費攜帶摺疊嬰兒車、汽車座椅或搖籃其中 1 件。嬰兒車可用到登機門，三邊總和超過 115 公分須在登機門託運。",
+      "pieces": 1,
+      "kg": 10,
+      "source": "https://www.skyangkorair.com/en/airport/assistance02.php",
+      "quote": "One each of a foldable stroller or a car seat (or bassinet) ... 1 piece of baggage 10kg"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度",
+      "text": "購買兒童票的旅客，託運額度與成人相同，另可加託嬰兒車、汽車座椅或搖籃其中 1 件。",
+      "source": "https://www.skyangkorair.com/en/airport/baggage01.php",
+      "quote": "The checked-in baggage allowance for children or infants for whom a children’s fare has been paid is the same as the allowance for passengers who have paid an adult fare."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超件費",
+      "text": "超過免費件數時按件收費，每件最重 15 公斤。登機門才託運的行李也適用相同收費。",
+      "fee": "第 1 件 USD 100，第 2 件起每件 USD 150",
+      "source": "https://www.skyangkorair.com/en/airport/baggage04.php",
+      "quote": "In excess of the number of items allowed (Maximum 15kg) | Over 1pc 100USD From 2pc to 150USD"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費與單件上限",
+      "text": "超過免費重量時按公斤收費，單件最重 32 公斤，超過可能被拒收。件數、重量、尺寸同時超過時，各項費用會累加。",
+      "fee": "每公斤 USD 10",
+      "kg": 32,
+      "source": "https://www.skyangkorair.com/en/airport/baggage04.php",
+      "quote": "In excess of the weight of items allowed (Maximum 32kg) | 10USD (charged per kg)"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李費",
+      "text": "三邊總和超過 158 公分、不超過 203 公分的託運行李，按件加收超大費。",
+      "fee": "每件 USD 100",
+      "maxLinearCm": 203,
+      "source": "https://www.skyangkorair.com/en/airport/baggage04.php",
+      "quote": "In excess of the allowed size (158cm~203cm) | 100USD (charged per pc)"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "高爾夫球具",
+      "text": "球袋與一件一般行李的合計重量可算作 1 件免費託運行李，超過該票種的重量上限才收超重費。",
+      "source": "https://www.skyangkorair.com/en/airport/baggage03.php",
+      "quote": "For the sum of the weight of one golf bag and one regular suitcase will have the allowance for one piece of free checked-in baggage of a given ticket class applied."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "腳踏車與特殊行李",
+      "text": "特殊行李上限為 32 公斤、三邊總和 292 公分，並須簽署切結書。腳踏車要固定把手、拆下踏板並裝箱。裝有引擎的車輛不收。",
+      "kg": 32,
+      "maxLinearCm": 292,
+      "source": "https://www.skyangkorair.com/en/airport/baggage03.php",
+      "quote": "Special baggage should be of 32kg or less in weight, with the sum of the three sides being 292cm or less."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "三邊總和 115 公分內且符合手提額度的樂器可帶上機。更大的樂器須加購座位；選擇託運則占用託運額度，並須填寫切結書。",
+      "source": "https://www.skyangkorair.com/en/airport/baggage03.php",
+      "quote": "For large musical instruments with the sum of the three sides exceeding 115cm, an additional seat must be purchased for them to be brought into the cabin."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "行動不便旅客可免費託運 1 台輪椅或其他輔具，不占行李額度。電動輪椅因電池風險只能託運。",
+      "source": "https://www.skyangkorair.com/en/airport/baggage01.php",
+      "quote": "In the case of passengers with mobility issues, one wheelchair or other assisting device may be checked for free, in addition to the above regular baggage allowance."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "行動電源每人最多 2 個，超過 100 Wh 須先詢問航空公司，超過 160 Wh 禁止攜帶。只能隨身攜帶，不可託運或放進頭頂置物櫃，機上禁止使用與充電，並須用膠帶或塑膠袋防止短路。",
+      "source": "https://skyangkorair.com/en/airport/notice.php?act=view&encData=aWR4PTE1MiZzdGFydD0m",
+      "quote": "Max 2 units per person ... No Checked Baggage ... In-flight charging, usage, and storage in overhead bins are prohibited"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "召回的行動電源與電動載具",
+      "text": "被公告召回的行動電源（例如 PANTONE PBP-100）手提與託運都禁止。電動滑板車、平衡車、電動腳踏車等鋰電池載具，不論容量也都不收。",
+      "source": "https://skyangkorair.com/en/airport/notice.php?act=view&encData=aWR4PTE2NSZzdGFydD0m",
+      "quote": "We strictly prohibit both carry-on and checked luggage transportation of auxiliary battery (power bank) models subject to official recall orders"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "只收狗和貓，最晚起飛前 48 小時申請。帶進客艙連籠最重 7 公斤，每人 1 隻；託運連籠最重 45 公斤。費用另計，不占免費託運額度，短鼻犬不可託運。",
+      "fee": "單程：32 公斤內 USD 190，超過 32 至 45 公斤 USD 230",
+      "source": "https://www.skyangkorair.com/en/airport/assistance04.php",
+      "quote": "Fares for pets are charged separately from free check-in baggage. The fares are based on one-way trips."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員加額券",
+      "text": "SKY ANGKOR PLUS+ 金卡可得 2 張 5 公斤加額券，白金卡另有 2 張 10 公斤加額券。須在起飛前 24 小時向訂位中心申請，只適用公司自營定期航班。",
+      "source": "https://www.skyangkorair.com/en/airport/mileage01.php",
+      "quote": "Additional Baggage 5kg Coupon (2ea) ... Additional Baggage 10kg Coupon (2ea)"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "同行旅客合併額度",
+      "text": "同一訂位代號的團體票可合併計算託運重量。其他訂位不得超過個人額度，也不能合併件數。",
+      "source": "https://www.skyangkorair.com/en/airport/baggage01.php",
+      "quote": "For group tickets under the same PNR, the checked baggage weight may be combined."
+    }
+  ],
+  "gaps": [
+    "官網寫明託運額度依行程與艙等而異，卻沒有對照表，因此不填 familySets。",
+    "託運額度線索不一：運送條款為 20 公斤、三邊 203 公分；特殊行李頁舉例為 1 件 23 公斤；2025 年 11 月金邊—仁川活動為 1 件 30 公斤，活動已於 11 月 30 日結束。",
+    "尺寸採行李頁的 158 公分，不採運送條款的 203 公分。",
+    "手提重量矛盾：運送條款寫 10 公斤，行李頁與常見問題寫 7 公斤，採行李頁。",
+    "行動電源數量矛盾：2026 年 4 月公告為 2 個；限制物品頁與 9 月韓文公告允許 100 Wh 以下 5 個，採較嚴格者。",
+    "合併額度矛盾：常見問題寫同訂位代號可合併件數但不能合併重量，行李頁寫只有團體票可合併重量，採行李頁。",
+    "核對時網頁搜尋額度已用完，沒有找到第三方資料佐證金邊—仁川與金邊—長沙的實際額度。"
+  ]
+}

@@ -1,0 +1,338 @@
+{
+ "iata": "GT",
+ "name": "桂林航空",
+ "nameEn": "Air Guilin",
+ "country": "CN",
+ "website": "https://www.airguilin.com",
+ "status": "active",
+ "sources": [
+  "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+  "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadPassengerAndBaggageNew",
+  "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadSpecialBaggage",
+  "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggageAndDangerousGoods",
+  "https://www.airguilin.com/gtair/webfile/static_term/Air%20Guilin%20Flight%20Timetable2026.pdf?siteId=15"
+ ],
+ "notes": "依官網現行行李購買須知與 2026-07-01 生效的國內運輸總條件。2026-27 冬春航季時刻表只有中國國內航點，官網也只公布國內規則，因此只收國內線。只賣經濟艙，額度依訂位艙等分為 20、10、0 公斤，低價票多半不含託運。「超值經濟艙」是經濟艙內的產品，歸在經濟艙，隨身行李尺寸較大。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y",
+    "RBD B/H/K/L/M/X/G",
+    "RBD V/N/Q/A/U/T/Z"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "持经济舱Y舱客票的成人旅客……为20公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD B/H/K/L/M/X/G"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 10,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "持经济舱B/H/K/L/M/X/G舱客票的旅客，可免费托运行李10KG。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD V/N/Q/A/U/T/Z"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "持桂林航空经济舱V/N/Q/A/U/T/Z舱及其子舱位客票的旅客，均无免费托运行李额。"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "超值经济舱"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "桂林航空允许每位超值经济舱旅客免费携带一件手提行李进入客舱，长、宽、高三边分别不超过20厘米、40厘米、55厘米，包括滑轮和把手，其重量不超过7公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "普通经济舱",
+    "经济舱",
+    "RBD Y",
+    "RBD B/H/K/L/M/X/G",
+    "RBD V/N/Q/A/U/T/Z"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "personalPieces": 1,
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "每位普通经济舱旅客免费携带一件手提行李进入客舱，长、宽、高三边分别不超过20厘米、30厘米、40厘米，包括滑轮和把手，其重量不超过7公斤。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "嬰兒行李與推車",
+   "text": "嬰兒票沒有免費託運額度，但可免費託運 1 台折疊嬰兒推車。推車重量在 7 公斤以內、折疊後不超過 20×40×55 公分時，可以帶進客艙。",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "持婴儿票的旅客无免费行李额，可免费托运折叠式婴儿手推车一辆"
+  },
+  {
+   "category": "child",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "兒童行李額度",
+   "text": "按成人票價購票的兒童，額度與成人相同。按 Y 艙公布票價 50% 購買兒童票者有 20 公斤。",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "按成人票价购票的儿童，其免费行李额与成人免费行李额相同。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "單件重量與尺寸上限",
+   "text": "託運行李每件不可超過 50 公斤，長寬高不可超過 100×60×40 公分（含輪子與把手）。超過者須改以貨物運送。",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadPassengerAndBaggageNew",
+   "quote": "托运行李每件重量不能超过50公斤，长、宽、高三边分别不超过40厘米、60厘米、100厘米，包括滑轮和把手"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "預購超額行李",
+   "text": "可在官網、微信或客服中心預購，每次 5 公斤起，最多 40 公斤，須在起飛 90 分鐘前且尚未報到時購買。未使用可全額退款。",
+   "fee": "每公斤 CNY 10／14／17（800 公里內／800-1600／1600 公里以上）",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "航班计划起飞90分钟（不含）前且未办理值机手续"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "機場加購與登機門費用",
+   "text": "在報到櫃檯加購比預購貴。超規的隨身行李到登機門才處理時按件收費，而且可能無法同班運送。",
+   "fee": "櫃檯每公斤 CNY 15／20／25（依航距）；登機門每件 CNY 300",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggagePurchase",
+   "quote": "登机口按照300元/件进行收费"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "運動器材單件上限",
+   "text": "運動器材包裝後三邊和最多 203 公分，單件最重 50 公斤。超過須個別申請並經航空公司同意。",
+   "maxLinearCm": 203,
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadSpecialBaggage",
+   "quote": "国内航线的单件行李经包装后三边之和不得超过203厘米（含），单件重量不得超过50公斤。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "運動器材計費",
+   "text": "高爾夫、滑雪、潛水、釣具、自行車等與其他行李合併秤重，超出免費額度的部分收超額費。須用硬殼或專用包裝，並在起飛前 120 分鐘到機場辦理。除高爾夫球袋外，較長的器材須在購票時申請。",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadSpecialBaggage",
+   "quote": "长度大于一般托运行李的运动器械应在购票时申请（高尔夫球包除外）。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "自行車",
+   "text": "每人限託運 1 台單座、非電動自行車。須裝入保護袋、輪胎放氣、轉正車把、拆踏板並卸下車輪，重量與其他行李合併計算。",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadSpecialBaggage",
+   "quote": "每位旅客仅限运输一辆自行车。旅客托运行李和自行车重量合并计算"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "樂器",
+   "text": "樂器可託運並計入免費額度，須裝在硬盒內，運送途中的損壞不賠償。也可購票占座，每個座位最重 75 公斤，占座樂器不超過 145×50×30 公分。",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadPassengerAndBaggageNew",
+   "quote": "占用每一座位的行李重量不得超过75公斤……占座乐器长、宽、高三边分别不超过30厘米、50厘米、145厘米"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源只能隨身帶。100 Wh 以內每人最多 2 個，100 至 160 Wh 須先經航空公司同意，超過 160 Wh 禁止。須有清楚標示與 3C 標識。機上不可使用或充電，也不可放進頭頂行李架。",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggageAndDangerousGoods",
+   "quote": "额定能量≤100Wh的充电宝 否 2块/人；机上全程不得使用备用锂电池（含充电宝）为设备充电或供电"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "輪椅與輔具",
+   "text": "必須使用輪椅的旅客，可在免費額度外另免費託運 1 台輪椅。拐杖、手杖、義肢等可另外免費帶上機。",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadSpecialBaggage",
+   "quote": "对于必须依赖轮椅活动的乘客，桂林航空允许乘客在免费托运行李限额之外，再给予免费托运一张轮椅的关爱服务。"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "酒類",
+   "text": "酒類不可隨身帶，只能託運。酒精濃度 24% 以下不限量，24% 至 70% 每人最多 5 公升，超過 70% 禁止。須為原零售包裝，每瓶不超過 5 公升。",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadBaggageAndDangerousGoods",
+   "quote": "酒精浓度大于24％且小于等于70％的酒精饮料，每位旅客托运数量不超过5L"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "寵物",
+   "text": "因機型限制，寵物不可託運。特定條件下可自費辦理寵物客艙運輸，須先洽航空公司確認。導盲犬等輔助犬可隨旅客進客艙。",
+   "source": "https://www.airguilin.com/stdair/tcms?directoryName=head&fileName=HeadPassengerAndBaggageNew",
+   "quote": "在特定条件下，旅客自费为小动物办理客舱运输，不接受小动物作为托运行李运输。"
+  }
+ ],
+ "gaps": [
+  "官網沒有寫明「超值經濟艙」的免費託運額度，只說產品票依產品規定，因此該票種只列隨身行李。",
+  "官網只公布訂位艙等代碼，沒有票種名稱與額度的對照。",
+  "團體票與特價產品票的額度依個別產品規定，未公開。",
+  "官網沒有公布國際線行李規則，目前時刻表也沒有國際航點。",
+  "官網沒有列出會員行李加額。",
+  "特殊行李頁寫客艙只接受輔助犬，運輸總條件則允許特定條件下自費辦理寵物客艙運輸，已採較新的運輸總條件。",
+  "P、C、D、W、E、R、I、J、S 等產品艙位的託運額度依各產品規定，官網沒有公開，三段額度未涵蓋這些艙位。"
+ ],
+ "checkedOn": "2026-12-23"
+}

@@ -1,0 +1,319 @@
+{
+ "iata": "IS",
+ "name": "塞佩赫蘭航空",
+ "nameEn": "Sepehran Airlines",
+ "country": "IR",
+ "website": "https://flysepehran.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flysepehran.com/en/services/excess-baggage",
+  "https://flysepehran.com/fa/services/excess-baggage",
+  "https://flysepehran.com/en/legal/terms-and-conditions",
+  "https://flysepehran.com/fa/legal/terms-and-conditions",
+  "https://flysepehran.com/en/services/pet",
+  "https://flysepehran.com/en/services/wheelchair",
+  "https://en.wikipedia.org/wiki/Sepehran_Airlines",
+  "https://flysepehran.com/fa/destination/bgw",
+  "https://flysepehran.com/fa/destination/evn",
+  "https://flysepehran.com/fa/destination/tbs",
+  "https://flysepehran.com/fa/destination/ist",
+  "https://flysepehran.com/fa/club/tiers"
+ ],
+ "notes": "官網品牌名稱為 flysepehran。託運採計重制，國內線 20 公斤，國際線 25 或 30 公斤，最多 2 件。官網目的地頁寫明巴格達、葉里溫、提比里斯為 25 公斤，伊斯坦堡為 30 公斤；其他國際航線沒有逐線公布，以 25–30 公斤的範圍表示，並可能視需求提高，請以機票所載為準。官網的行李規則沒有區分艙等或票種。背包、筆電與手提包都算在 6 公斤隨身額度內。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "依航線 25 公斤",
+    "依航線 30 公斤"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "IR"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://flysepehran.com/en/services/excess-baggage",
+   "quote": "Domestic flights: up to 20 kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "BGW"
+   ],
+   "totalKg": 25,
+   "pieces": 2,
+   "source": "https://flysepehran.com/fa/destination/bgw",
+   "quote": "میزان بار مجاز پرواز بغداد با شرکت هواپیمایی سپهران تا ۲۵ کیلوگرم (چمدان) و تا ۶ کیلوگرم (بار دستی) است."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "EVN"
+   ],
+   "totalKg": 25,
+   "pieces": 2,
+   "source": "https://flysepehran.com/fa/destination/evn",
+   "quote": "بار مجاز پرواز ایروان 25 کیلوگرم به همراه 6 کیلوگرم بار دستی است."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "TBS"
+   ],
+   "totalKg": 25,
+   "pieces": 2,
+   "source": "https://flysepehran.com/fa/destination/tbs",
+   "quote": "درحال‌حاضر میزان بار مجاز در پروازهای تفلیس با هواپیمایی سپهران تا 25 کیلوگرم برای چمدان و تا 6 کیلوگرم برای حمل در داخل کابین هواپیماست."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "IR"
+   ],
+   "to": [
+    "IST"
+   ],
+   "totalKg": 30,
+   "pieces": 2,
+   "source": "https://flysepehran.com/fa/destination/ist",
+   "quote": "بار مجاز پرواز استانبول با فلای‌سپهران، شامل 30 کیلوگرم به همراه 6 کیلوگرم بار دستی می‌شود."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "依航線 25 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "rbd": true,
+   "totalKg": 25,
+   "pieces": 2,
+   "source": "https://flysepehran.com/en/services/excess-baggage",
+   "quote": "Some routes allow up to 25 kg, while others allow up to 30 kg, plus 6 kg of carry-on baggage."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "依航線 30 公斤"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "rbd": true,
+   "totalKg": 30,
+   "pieces": 2,
+   "source": "https://flysepehran.com/en/services/excess-baggage",
+   "quote": "Some routes allow up to 25 kg, while others allow up to 30 kg, plus 6 kg of carry-on baggage."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 6,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "totalIncludesPersonal": true,
+   "source": "https://flysepehran.com/en/legal/terms-and-conditions",
+   "quote": "The allowable cabin baggage weight for adults is 6 kilograms. The maximum dimensions for carry-on baggage are 55 x 40 x 20 centimeters."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李費",
+   "text": "超額行李按每公斤計費，費率依航線而定，國際線可能以美元或目的地貨幣收取。可在官網訂票時或訂票後加購，國內線線上購買比機場便宜。確切費率請看機票或致電 +98 21 49 116。",
+   "fee": "每公斤計費，依航線而定（官網未列金額）",
+   "source": "https://flysepehran.com/en/services/excess-baggage",
+   "quote": "Excess baggage fees are calculated per kilogram and can be paid either online or in person."
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線最多 2 件",
+   "text": "國際線託運行李最多 2 件，超過的件數即使總重未超也要另外付費。",
+   "source": "https://flysepehran.com/en/services/excess-baggage",
+   "quote": "On international flights, a maximum of 2 checked bags is allowed. Any additional pieces will be subject to extra charges."
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "部分國際線額度較高",
+   "text": "官網波斯文條款指出，部分國際航線會依需求提高託運與隨身額度，請以機票所載為準。",
+   "source": "https://flysepehran.com/fa/legal/terms-and-conditions",
+   "quote": "در برخی مسیرهای پروازی خارجی با توجه به میزان تقاضا، مقدار بار مجاز و بار دستی بیشتر است."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源與備用鋰電池只能隨身攜帶，不可託運，須有原包裝或保護套防止短路，飛行中不可充電。裝在設備上的電池 100 Wh 以內免申請；1 顆 300 Wh 以內或 2 顆低於 160 Wh 的電池須經航空公司同意。",
+   "source": "https://flysepehran.com/fa/legal/terms-and-conditions",
+   "quote": "باتری‌های یدکی لیتیومی و انواع پاوربانک به هیچ عنوان در بار تحویلی (Checked Baggage) مجاز نیستند و باید تنها در داخل کابین حمل شوند."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動滑板車等個人載具",
+   "text": "電動滑板車、懸浮滑板、部分電動自行車與大容量電池的無人機可能受限或禁止運送，出發前請先向航空公司確認。電子菸只能隨身，機上不可使用或充電。",
+   "source": "https://flysepehran.com/fa/legal/terms-and-conditions",
+   "quote": "سیگارهای الکترونیکی فقط در کابین قابل حمل هستند و قرار دادن آن‌ها در بار تحویلی ممنوع است."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材不可帶進客艙",
+   "text": "撞球桿、滑雪杖、高爾夫球桿、健身重量器材等運動用品不可帶進客艙。官網沒有公布託運的額外費用。",
+   "source": "https://flysepehran.com/fa/legal/terms-and-conditions",
+   "quote": "وسایل ورزشی مانند چوب بیلیارد، چوب اسکی، چوب گلف، وزنه‌های بدن‌سازی و موارد مشابه"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自備輪椅",
+   "text": "自備輪椅會包裝後放貨艙。乾式或濕式電池須固定，可拆式鋰電池須拆下另行包裝。機場輪椅服務建議在 48 小時前申請，國內線免費，國際線依航程收費。",
+   "source": "https://flysepehran.com/en/services/wheelchair",
+   "quote": "Your wheelchair will be safely packed and stored in the aircraft's cargo hold for the duration of the flight."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒最低搭乘年齡",
+   "text": "不接受出生未滿 10 天的嬰兒搭機。官網沒有公布嬰兒的託運行李額度。",
+   "source": "https://flysepehran.com/en/legal/terms-and-conditions",
+   "quote": "flysepehran does not accept infants under 10 days old for travel"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物只限部分國際線",
+   "text": "寵物不能進客艙，只在部分國際線以貨艙運送，且須另外付費預訂。只收狗、家貓與觀賞鳥，貓狗須滿 10 週，並使用硬殼籠。購票前請先致電 +98 21 49 116 確認航線。",
+   "source": "https://flysepehran.com/en/services/pet",
+   "quote": "Pet transportation service is currently only available on select international flysepehran routes."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "RedMiles 會員加額",
+   "text": "RedMiles 會員依等級有免費加額：Red Pro 國內線 5 公斤；Senator 國內線 10 公斤、國際線 5 公斤；Gold 國內線 15 公斤、國際線 10 公斤。",
+   "source": "https://flysepehran.com/fa/club/tiers",
+   "quote": "بهره‌مندی از 10 کیلوگرم اضافه‌بار رایگان در پرواز خارجی"
+  }
+ ],
+ "gaps": [
+  "官網只有巴格達、葉里溫、提比里斯與伊斯坦堡的目的地頁寫明額度；杜拜、科威特、納傑夫沒有寫，馬斯喀特只寫 25–30 公斤，因此其餘國際線記為範圍。",
+  "官網沒有公布單件重量上限（overweight）、託運尺寸與超大件規則（oversize）。",
+  "官網沒有公布嬰兒託運額度、樂器規則與超重費率。",
+  "官網規則未提到商務艙，維基百科列出的 737 機隊也沒有分艙，因此只收經濟艙。",
+  "波斯文條款表格將香水、液態藥品列為客艙禁品，但該表自稱僅供參考，因此未收入。"
+ ]
+}

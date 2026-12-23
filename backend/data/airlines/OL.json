@@ -1,0 +1,242 @@
+{
+  "iata": "OL",
+  "name": "薩摩亞航空",
+  "nameEn": "Samoa Airways",
+  "country": "WS",
+  "website": "https://samoaairways.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://samoaairways.com/",
+    "https://samoaairways.com/termsconditions-ui.php",
+    "https://samoaairways.com/excess-ui.php",
+    "https://samoaairways.com/help-ui.php",
+    "https://samoaairways.com/dangerousgoods-ui.php",
+    "https://samoaairways.com/change-ui.php",
+    "https://samoaairways.com/core-ui.php",
+    "https://www.talofaairways.com/passenger-information/terms-conditions-of-carriage/",
+    "https://en.wikipedia.org/wiki/Talofa_Airways"
+  ],
+  "notes": "OL 是薩摩亞航空，官網現有班表全為 OL 航班，以 Twin Otter 小飛機飛阿皮亞（APW、FGI）往帕果帕果，以及薩瓦伊島與馬努阿群島航線，只有單一艙等。Talofa Airways 是另一家公司，不使用 OL，其規則未收錄在此。官網頁尾標示 2025-03-03 更新，但部分頁面已含 2026 年 3 月起的機場費用公告。聯程含其他航空時，依實際承運航空的行李規定。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 158,
+      "source": "https://samoaairways.com/help-ui.php",
+      "quote": "Adult (12 years & over) – 1 Piece at 15 kgs … total linear dimensions (length + width + height) of 158cm (62″)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "source": "https://samoaairways.com/termsconditions-ui.php",
+      "quote": "INTERNATIONAL & DOMESTIC FLIGHTS BETWEEN OR WITHIN SAMOA AND AMERICAN SAMOA … Adult (12 years & over) | 1 Piece at 5 kgs"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒沒有託運額度",
+      "text": "未滿 2 歲嬰兒沒有免費託運行李額度，手提額度須洽航空公司；2 至 11 歲兒童與成人相同，可帶 5 公斤手提與 15 公斤託運各 1 件。",
+      "source": "https://samoaairways.com/termsconditions-ui.php",
+      "quote": "Infant (under 2 years) | NA"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "WS"
+      ],
+      "to": [
+        "AS"
+      ],
+      "scope": "all",
+      "title": "薩摩亞往帕果帕果超重費",
+      "text": "由法雷奧洛或法加利出發往帕果帕果，單件 16–23 公斤與 24–32 公斤各有超重費，於機場報到時支付，視班機載重而定。",
+      "oneWay": true,
+      "fee": "16–23 公斤 WST 40（USD 15.10）；24–32 公斤 WST 50（USD 18.86）",
+      "source": "https://samoaairways.com/excess-ui.php",
+      "quote": "FALEOLO/FAGALII to PAGO PAGO Excess Baggage 16-23kg WST $40 USD $15.10; 24-32kg WST $50 USD $18.86"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "AS"
+      ],
+      "to": [
+        "WS"
+      ],
+      "scope": "all",
+      "title": "帕果帕果往薩摩亞超重費",
+      "text": "由帕果帕果出發往法雷奧洛或法加利，單件 16–23 公斤與 24–32 公斤各有超重費，於機場報到時支付，視班機載重而定。",
+      "oneWay": true,
+      "fee": "16–23 公斤 USD 30；24–32 公斤 USD 50",
+      "source": "https://samoaairways.com/excess-ui.php",
+      "quote": "PAGO PAGO to FALEOLO/FAGALII Excess Baggage 16-23kg USD $30; 24-32kg USD $50"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "WS"
+      ],
+      "to": [
+        "AS"
+      ],
+      "scope": "all",
+      "title": "薩摩亞往帕果帕果加件費",
+      "text": "加件只能在出發當天於機場購買，限成人與兒童，依重量級距計價，並視班機剩餘載重受理；官網已取消預購行李。",
+      "oneWay": true,
+      "fee": "1–10 公斤 WST 80；11–23 公斤 WST 130；24–32 公斤 WST 150",
+      "source": "https://samoaairways.com/excess-ui.php",
+      "quote": "FALEOLO/FAGALII to PAGO PAGO Extra Piece 1-10kg WST $80; 11-23kg WST $130; 24-32kg WST $150"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "AS"
+      ],
+      "to": [
+        "WS"
+      ],
+      "scope": "all",
+      "title": "帕果帕果往薩摩亞加件費",
+      "text": "加件只能在出發當天於機場購買，限成人與兒童，依重量級距計價，並視班機剩餘載重受理；官網已取消預購行李。",
+      "oneWay": true,
+      "fee": "1–10 公斤 USD 50；11–23 公斤 USD 80；24–32 公斤 USD 100",
+      "source": "https://samoaairways.com/excess-ui.php",
+      "quote": "PAGO PAGO to FALEOLO/FAGALII Extra Piece 1-10kg USD $50; 11-23kg USD $80; 24-32kg USD $100"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "AS"
+      ],
+      "to": [
+        "AS"
+      ],
+      "scope": "domestic",
+      "title": "馬努阿群島航線超重與加件費",
+      "text": "帕果帕果往返菲蒂烏塔、奧富的航線，單件超重只列到 23 公斤；加件依重量級距計價，於機場支付。",
+      "fee": "超重 16–23 公斤 USD 25；加件 1–10 公斤 USD 40、11–23 公斤 USD 80",
+      "source": "https://samoaairways.com/excess-ui.php",
+      "quote": "PAGO PAGO to FITI/OFU & vice versa Excess Baggage 16-23kg USD $25; Extra Piece 1-10kg USD $40; 11-23kg USD $80"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "WS"
+      ],
+      "to": [
+        "WS"
+      ],
+      "scope": "domestic",
+      "title": "薩瓦伊島航線超重與加件費",
+      "text": "法雷奧洛或法加利往返毛塔的國內線，超重與加件依重量級距計價，於機場支付。",
+      "fee": "超重 16–23 公斤 WST 40、24–32 公斤 WST 50；加件 1–15 公斤 WST 50、16–23 公斤 WST 80、24–32 公斤 WST 120",
+      "source": "https://samoaairways.com/excess-ui.php",
+      "quote": "FALEOLO/FAGALII to MAOTA & vice versa Excess Baggage 16-23kg WST $40; 24-32kg WST $50; Extra Piece 1-15kg WST $50; 16-23kg WST $80; 24-32kg WST $120"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件三邊合計上限 158 公分",
+      "text": "託運行李三邊合計以 158 公分為限；超大行李的收運與費用由機場現場告知，官網沒有公布金額。",
+      "maxLinearCm": 158,
+      "source": "https://samoaairways.com/excess-ui.php",
+      "quote": "OVERSIZED BAGGAGE TO BE ADVISED AT THE AIRPORT"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "備用鋰電池最多 2 顆且限手提",
+      "text": "備用電池每人最多 2 顆，只能放手提行李，容量不得超過 160 Wh；電子裝置內的鋰離子電池不得超過 100 Wh。官網把行動電源（power tanks）列為電子裝置，沒有另訂規定。電動平衡車、滑板等小型鋰電池載具一律禁止。",
+      "source": "https://samoaairways.com/dangerousgoods-ui.php",
+      "quote": "Passengers are only permitted maximum of 2 spare batteries … it may only be carried in or as cabin baggage."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "紙箱須包膜，部分物品只能走貨運",
+      "text": "紙箱、保麗龍箱等無法密封的箱子須整個以塑膠膜包覆，否則不收；發電機、鏈鋸、零件等機具與床墊只能走貨運。火柴與打火機不得帶上機或託運。",
+      "source": "https://samoaairways.com/dangerousgoods-ui.php",
+      "quote": "Cardboard, polystyrene and other types of non-sealable boxes must be plastic wrapped in entirety, otherwise they will not be accepted."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "聯程與共用班號依承運航空規定",
+      "text": "行程含共用班號航班或其他航空公司的航段時，該段行李額度以實際承運航空公司的規定為準，訂位前請先查該公司官網。",
+      "source": "https://samoaairways.com/termsconditions-ui.php",
+      "quote": "If part of journey includes code share flights or flights on other airlines, operating carriers’ baggage allowance applies."
+    }
+  ],
+  "gaps": [
+    "手提行李尺寸官網未公布；運送條款提到不合規手提會在登機門收費，但沒有列出金額",
+    "官網常見問題寫託運每件最重 15 公斤，費用表卻列到 32 公斤，超重費以費用表為準",
+    "運動器材、樂器、嬰兒車與輪椅的免費收運規定，官網沒有說明",
+    "官網對電子裝置放入託運的寫法前後不一（危險品頁允許，運送條款列為不得託運）",
+    "行動電源沒有專屬規定，危險品頁把 power tanks 與手機、筆電並列為可手提或託運的電子裝置，搭機前宜向航空公司確認"
+  ]
+}

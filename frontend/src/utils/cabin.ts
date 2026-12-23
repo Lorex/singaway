@@ -7,11 +7,16 @@ export const cabins: Record<CabinClass, string> = {
   first: '頭等艙',
 };
 
-function cabinName(value?: string) {
-  const raw = value?.trim();
-  if (!raw) return 'N/A';
+/** The cabin of a flight, given in English or Chinese. */
+export function cabinOf(value = ''): CabinClass | undefined {
+  const raw = value.trim();
   const key = raw.toLowerCase().replace(/[\s-]+/g, '_').replace(/_class$/, '');
-  return Object.hasOwn(cabins, key) ? cabins[key as CabinClass] : raw;
+  return (Object.keys(cabins) as CabinClass[]).find((k) => k === key || cabins[k] === raw);
+}
+
+function cabinName(value?: string) {
+  const cabin = cabinOf(value);
+  return cabin ? cabins[cabin] : value?.trim() || 'N/A';
 }
 
 // A connecting flight can differ from the requested cabin, even on a single ticket.

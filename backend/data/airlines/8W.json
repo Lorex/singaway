@@ -1,0 +1,248 @@
+{
+ "iata": "8W",
+ "name": "Fly All Ways 航空",
+ "nameEn": "Fly All Ways",
+ "country": "SR",
+ "website": "https://flyallways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://flyallways.com/baggage/",
+  "https://flyallways.com/faq/",
+  "https://flyallways.com/restricted-items/",
+  "https://flyallways.com/special-care/",
+  "https://flyallways.com/conditions-of-carriage/",
+  "https://flyallways.com/flight-schedule-2/"
+ ],
+ "notes": "蘇利南業者，以 Fokker 70 等機型飛行帕拉馬里博往返喬治敦、京斯敦、聖多明哥與古巴的定期航線，另有包機。單一艙等，官網寫每位成人與兒童的額度相同，未依票種區分。官網稱實際額度依行程而定，以機票所載為準。英、荷、西、法、葡各語言入口都導向同一英文行李頁。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://flyallways.com/faq/",
+   "quote": "Each adult/child passenger has a free checked baggage allowance of twenty three kilos (23kgs) or fifty pounds (50lbs)."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "SR"
+   ],
+   "to": [
+    "CU"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://flyallways.com/baggage/",
+   "quote": "Our baggage policy for Paramaribo to Cuba allows you to check in one suitcase with a maximum weight of 30KG (66 lbs) free of charge"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "PBM"
+   ],
+   "to": [
+    "BEL"
+   ],
+   "pieces": 1,
+   "kgEach": 30,
+   "maxLinearCm": 158,
+   "source": "https://flyallways.com/baggage/",
+   "quote": "Our baggage policy for Paramaribo to Belem v.v. allows you to check in one suitcase of 30 KG (66 lbs) free of charge"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "source": "https://flyallways.com/baggage/",
+   "quote": "One (1) piece is allowed. Maximum weight of 8 KG (17 lbs). Maximum dimensions are 55 cm (21 in) x 35 cm (13 in) x 25 cm (9 in)"
+  }
+ ],
+ "special": [
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "隨身個人物品",
+   "text": "除 1 件 8 公斤手提行李外，還可帶手提包或皮夾、外套、雨傘或手杖、相機、望遠鏡、嬰兒包與機上閱讀物。",
+   "source": "https://flyallways.com/faq/",
+   "quote": "In addition to the carry-on luggage, a customer may also carry a handbag or pocketbook, overcoat or wrap, umbrella or walking stick, camera, binoculars, Infant bag and reading material"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車、提籃與安全座椅",
+   "text": "嬰兒車、嬰兒提籃與嬰兒安全座椅可免費託運，不占免費行李額度。安全座椅要帶進客艙，須以兒童票價加購座位並事先申請。",
+   "source": "https://flyallways.com/faq/",
+   "quote": "Bassinets, infant seats and strollers may be accepted as checked baggage at no extra charge, and are not considered part of the customer's free baggage allowance."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李",
+   "text": "託運行李一般每件上限 23 公斤（帕拉馬里博往古巴、往返貝倫為 30 公斤），超過須另外收費；常見問題頁另寫，超過 23 公斤的行李可能因機上空間限制而拒收。",
+   "source": "https://flyallways.com/baggage/",
+   "quote": "There will be additional charges if the checked-in baggage weight and dimension exceeds its maximum limit"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運尺寸上限",
+   "text": "託運行李三邊合計上限 158 公分，超過須另外收費，也可能因機上空間限制而拒收。",
+   "source": "https://flyallways.com/baggage/",
+   "quote": "Size Dimension: 158 cm. (62 in) (length + height + width)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超件與超額行李",
+   "text": "超過免費額度的行李依超額費率收費，費率須向航空公司查詢；未事先安排的超額行李可能改由後續班機運送。",
+   "source": "https://flyallways.com/faq/",
+   "quote": "All baggage over and above the free baggage allowance … will be charged for at the appropriate excess baggage rate."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板、風帆板與腳踏車",
+   "text": "衝浪板、風帆板與腳踏車不含在免費額度內，按超額行李收費且視空間收運。請在訂位時或起飛 48 小時前申請，核准後會以電子郵件通知。",
+   "source": "https://flyallways.com/faq/",
+   "quote": "Surfboards, Sailboards, Bicycles and Musical instruments are not included in passengers free baggage allowance and are accepted as excess baggage on a space available basis only."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器不含在免費額度內，有空間時按超額行李收運，須在出發前確認預訂。",
+   "source": "https://flyallways.com/baggage/",
+   "quote": "Musical instruments are not included in the passenger's free baggage allowance and are accepted as excess baggage if space is available"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池限隨身",
+   "text": "備用鋰電池只能放隨身行李，每顆須用原包裝，或以膠帶貼住接點並個別裝袋。平衡車、懸浮滑板與電動滑鞋等自平衡載具，手提與託運都禁止。",
+   "source": "https://flyallways.com/restricted-items/",
+   "quote": "Loose lithium batteries … may only be carried in hand baggage. Each spare battery must be packed in the original packaging."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "不載運槍枝彈藥",
+   "text": "狩獵或射擊用的槍枝與彈藥也不接受託運。",
+   "source": "https://flyallways.com/restricted-items/",
+   "quote": "Fly Allways do not transport firearms and ammunition for shooting and hunting purposes as check-in baggage"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "特別照護頁寫可帶犬貓，連籠上限 6 公斤，須聯絡當地代表預約；常見問題頁卻寫不載運寵物。訂票前請先向航空公司確認。",
+   "source": "https://flyallways.com/special-care/",
+   "quote": "We allow cats and dogs to travel with you provided that their weight (including their kennel) does not exceed 6 KG."
+  }
+ ],
+ "gaps": [
+  "託運尺寸官網互相矛盾：行李頁為三邊合計 158 公分，常見問題頁為 55×25×120 公分、合計 200 公分，採行李專頁的 158 公分。",
+  "30 公斤額度原文只寫「帕拉馬里博往古巴」，沒有像貝倫線註明來回，因此古巴回程依一般 23 公斤計。",
+  "超件、超重與超大費用沒有公布金額，行李頁指向的目的地頁也沒有。",
+  "不占位嬰兒的託運重量額度查無資料。",
+  "寵物規定互相矛盾：特別照護頁可載，常見問題頁不載。",
+  "官網提到 promo 與 basic 票價，但沒有列出各票種的行李差異。",
+  "官網只規定備用鋰電池，沒有單獨寫行動電源的容量或數量上限。",
+  "貝倫的 30 公斤額度仍列在行李頁，但目前公布的班表沒有貝倫航線。"
+ ]
+}

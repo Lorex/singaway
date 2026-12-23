@@ -1,0 +1,332 @@
+{
+  "iata": "9I",
+  "name": "印度聯盟航空",
+  "nameEn": "Alliance Air",
+  "country": "IN",
+  "website": "https://www.allianceair.in",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.allianceair.in/baggageinfo",
+    "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+    "https://plone.allianceair.in/allianceair/en/assets/unbundle-services-and-charges-sheet/alliance-air-domestic-unbundle-services-and-charges-01-12-2026.pdf",
+    "https://plone.allianceair.in/allianceair/en/assets/faqs/faqs-25-8-2025.pdf",
+    "https://plone.allianceair.in/allianceair/en/assets/restricted-baggage-policies/restricted-baggage-17-01-2025.pdf",
+    "https://plone.allianceair.in/allianceair/en/assets/conditions-of-carriage.pdf",
+    "https://www.allianceair.in/schedule",
+    "https://www.allianceair.in/our-fleet"
+  ],
+  "notes": "印度國營區域航空，以 ATR 72、ATR 42 與 Dornier 228 飛行，只有經濟艙。額度依航線與機型而定，Super Saver、Value、Flexible 三種票價家族的行李額度相同。規則取自 2026 年 8 月 19 日版行李政策與 2026 年 12 月 1 日生效的收費表。所有 Dornier 228 航班只有 10 公斤，但官網未列出哪些航線使用該機型，資料只能以特殊規則提醒。國際線額度依行李政策收錄，查核當日官網班表未見國際航班。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 15,
+      "maxCm": [
+        150,
+        80,
+        40
+      ],
+      "maxLinearCm": 270,
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "Alliance Air Domestic Flights (Except Kullu & Dornier Flights) 15Kgs / Per passenger."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "KUU"
+      ],
+      "to": [
+        "IN"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 10,
+      "maxCm": [
+        150,
+        80,
+        40
+      ],
+      "maxLinearCm": 270,
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "Alliance Air Domestic Flights All sectors to and from Kullu 10Kgs / Per passenger."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "maxCm": [
+        150,
+        80,
+        40
+      ],
+      "maxLinearCm": 270,
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "Alliance Air International Flights 20Kgs / Per passenger."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 5,
+      "maxCm": [
+        40,
+        30,
+        15
+      ],
+      "maxLinearCm": 85,
+      "personalPieces": 1,
+      "source": "https://plone.allianceair.in/allianceair/en/assets/faqs/faqs-25-8-2025.pdf",
+      "quote": "Each passenger is permitted to carry 1 piece not more than 5 kgs, plus Laptop or Ladies purse."
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "title": "Dornier 228 航班只有 10 公斤",
+      "text": "由 Dornier 228 小飛機執飛的航班，每人免費託運只有 10 公斤，而非一般國內線的 15 公斤。訂票時請留意機型。",
+      "kg": 10,
+      "scope": "domestic",
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "10Kgs / Per passenger. All Dornier flights"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒額度與嬰兒車",
+      "text": "不占位嬰兒沒有免費託運額度，但可另帶 1 件可折疊嬰兒車、手提嬰兒床或嬰兒安全座椅。常見問題另寫嬰兒可帶 5 公斤手提行李。",
+      "pieces": 1,
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "Infants will be entitled to 1 collapsible stroller/carrycot/infant car seat."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "機場超重費",
+      "text": "託運超過免費額度時，在機場櫃檯按公斤收費。手提行李超過 5 公斤、但不超過 10 公斤，也須付超重費。",
+      "fee": "國內線每公斤 INR 700；國際線每公斤 INR 750（斯里蘭卡出發 LKR 2,995.45）",
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "Excess Baggage Charges in INR (Domestic) INR 700/-Per kg (Inclusive of GST)"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件上限 32 公斤",
+      "text": "單件託運行李不得超過 32 公斤。",
+      "kg": 32,
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "Weight of no single piece of baggage as check in baggage can exceed 32 kg as per laid down regulations."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "尺寸上限與拒收",
+      "text": "託運行李每件不得超過高 80、長 40、寬 150 公分，合計 270 公分；因小型機空間有限，超過尺寸的行李可能在櫃檯被拒收。",
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "The Airline reserves the right to deny any oversize baggage at the check-in counter"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "title": "國內線預購加重",
+      "text": "國內線可在起飛前 4 小時預購加重，最多 30 公斤。往返庫盧的航線與阿格蒂飛科契不提供預購。",
+      "fee": "5 公斤 INR 3,150、10 公斤 INR 6,300、15 公斤 INR 9,450、20 公斤 INR 12,600、30 公斤 INR 18,900",
+      "scope": "domestic",
+      "except": [
+        "KUU"
+      ],
+      "source": "https://plone.allianceair.in/allianceair/en/assets/unbundle-services-and-charges-sheet/alliance-air-domestic-unbundle-services-and-charges-01-12-2026.pdf",
+      "quote": "Pre-purchase Excess Baggage up to 4 hrs prior to Domestic flight departure."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線預購加重",
+      "text": "國際線可預購加重，最多 20 公斤。",
+      "fee": "印度出發 5 公斤 INR 2,640、10 公斤 INR 5,280、15 公斤 INR 7,920、20 公斤 INR 10,560",
+      "scope": "international",
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "International Ex India (INR) 2640 5280 7920 10560"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材沒有優惠",
+      "text": "運動器材、高爾夫球具與釣具沒有特別優惠，一律依超重行李費率收費。",
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "No special discount permitted for Sporting Equipment, Golfing Equipment / Angling Kit."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器依超重費率",
+      "text": "樂器等設備依超重行李費率收費。易碎樂器若要帶進客艙，須事先告知並取得同意，可能另外收費。",
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "Sports/Music/Other Equipment’s will be charged as per Excess baggage charges."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源只能手提",
+      "text": "行動電源不可託運，只能放在手提行李。Samsung Galaxy Note 7，以及 2015 年 9 月至 2017 年 2 月售出、電池可能過熱的 MacBook Pro，手提和託運都不可攜帶。",
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "Power Banks cannot be carried in Checked Baggage but can be carried in Hand Baggage."
+    },
+    {
+      "category": "student",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "學生票加 10 公斤",
+      "text": "購買學生票並出示有效學生證，可多帶 10 公斤託運行李，往返庫盧的航線不適用。",
+      "kg": 10,
+      "except": [
+        "KUU"
+      ],
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "Students can carry additional baggage of 10kgs on student fare tickets with a valid student id card at the time of booking (not applicable on Kullu sectors)."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "可折疊輪椅與拐杖",
+      "text": "仰賴輔具的旅客，可在手提行李外另帶可折疊輪椅、一副拐杖或支架、手杖。禁限品清單另列個人代步裝置（PMA）與小型醫療氧氣瓶不可攜帶，有需要請先洽航空公司。",
+      "source": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf",
+      "quote": "A Collapsible wheelchair or pair of crutches or braces for passenger's use, if dependent on these."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "IN"
+      ],
+      "to": [
+        "IN"
+      ],
+      "title": "小型寵物可進客艙",
+      "text": "國內線可帶小型犬、貓或鳥進客艙，寵物上限 5 公斤、連同籠子 8 公斤，每班最多 2 隻，須備健康與狂犬病疫苗證明；不計入免費額度，貨艙不收。",
+      "fee": "該航線超重費率的兩倍",
+      "scope": "domestic",
+      "source": "https://plone.allianceair.in/allianceair/en/assets/faqs/faqs-25-8-2025.pdf",
+      "quote": "The weight of the pet including the container should not exceed 08kgs and weight of the pet 05kgs for carriage in the cabin."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "ATR 航班不收武器彈藥",
+      "text": "ATR 航班不提供武器與彈藥的運送，無人機與電子菸也不可放在手提或託運行李。",
+      "source": "https://plone.allianceair.in/allianceair/en/assets/restricted-baggage-policies/restricted-baggage-17-01-2025.pdf",
+      "quote": "There is no provision to carry weapons and ammunition on ATR aircraft"
+    }
+  ],
+  "gaps": [
+    "官網說 Dornier 228 航班託運為 10 公斤，但班表與票價表都沒標示哪些航線使用該機型，因此這些航線的 checked 仍顯示 15 公斤。",
+    "手提行李的寫法不一致：行李政策一處寫 5 公斤包含筆電或女用手提包，同頁又寫可另帶 1 件個人物品；常見問題也寫另計，採後者。",
+    "東北各邦出發的機場超重費，常見問題寫未稅每公斤 INR 666.66；行李政策與 2026 年 12 月收費表只列 INR 700。",
+    "國際線託運的件數上限未寫明；查核當日官網班表沒有國際航班，額度是否仍實際適用無法確認。"
+  ]
+}

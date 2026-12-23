@@ -1,0 +1,1120 @@
+{
+  "iata": "BS",
+  "name": "US-Bangla 航空",
+  "nameEn": "US-Bangla Airlines",
+  "country": "BD",
+  "website": "https://us-banglaairlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://us-banglaairlines.com/free-baggage-allowence",
+    "https://us-banglaairlines.com/terms-and-conditions",
+    "https://us-banglaairlines.com/purchase-extra-baggage",
+    "https://us-banglaairlines.com/prohibited-items",
+    "https://us-banglaairlines.com/special-assistance",
+    "https://us-banglaairlines.com/membership-benefits",
+    "https://us-banglaairlines.com/sky-star-faq"
+  ],
+  "notes": "額度依官網免費行李表，按城市、方向與艙等區分，官方聲明以機票所印為準。廣州回孟加拉，以及從阿聯、阿曼、卡達、沙烏地出發的經濟艙，另依訂位代碼區分；後四國出發的 S 艙不含託運。全程商務艙才適用商務額度，任一段為經濟艙就按經濟艙計算。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U",
+        "RBD N/V/X/T/O",
+        "RBD I/K/Q/E/S/L"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/I/K/Q/L",
+        "RBD O",
+        "RBD E",
+        "RBD S"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/O/I/K/Q/L",
+        "RBD E",
+        "RBD S"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 40,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Bangladesh To Kolkata 40 Kg (2 Pcs.); … To other Destinations 40 Kg (2 Pcs.)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV",
+        "SG",
+        "AE",
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "to": [
+        "BD"
+      ],
+      "totalKg": 50,
+      "pieces": 2,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Male/Singapore/AUH/DXB/SHJ/Muscat/Doha/Riyadh/Dammam To Bangladesh 50 Kg (2 Pcs.)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "JED",
+        "MED"
+      ],
+      "to": [
+        "BD"
+      ],
+      "totalKg": 60,
+      "pieces": 2,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Jeddah/Medina To Bangladesh 60 Kg (2 Pcs.)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "CN"
+      ],
+      "totalKg": 64,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Bangladesh To Guangzhou 64 Kg (2 Pcs.); Guangzhou To Bangladesh 64 Kg (2 Pcs.)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 30,
+      "pieces": 1,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Bangladesh To Chennai/Male/Bangkok/Kuala Lumpur/Singapore/Guangzhou 30 Kg (1 Pc.)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CCU"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 20,
+      "pieces": 1,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Bangladesh To Kolkata 20 Kg (1 Pc.); Kolkata To other Destinations 20 Kg (1 Pc.)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "CCU"
+      ],
+      "to": [
+        "BD"
+      ],
+      "totalKg": 25,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Kolkata To Bangladesh 25 Kg (1 Pc.)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MV",
+        "SG"
+      ],
+      "to": [
+        "BD"
+      ],
+      "totalKg": 40,
+      "pieces": 2,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Male To Bangladesh 40 Kg (2 Pcs.); Singapore To Bangladesh 40 Kg (2 Pcs.)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "BD"
+      ],
+      "totalKg": 35,
+      "pieces": 2,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Kuala Lumpur To Bangladesh 35 Kg (2 Pcs.)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U"
+      ],
+      "from": [
+        "CN"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 40,
+      "pieces": 2,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Guangzhou To Bangladesh: Y,A,B,H,M,R,U 40 Kg (2 Pcs.); N,V,X,T,O 35 Kg (2 Pcs.); I,K,Q,E,S,L 30 Kg (1 Pc.)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD N/V/X/T/O"
+      ],
+      "from": [
+        "CN"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 35,
+      "pieces": 2,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Guangzhou To Bangladesh: Y,A,B,H,M,R,U 40 Kg (2 Pcs.); N,V,X,T,O 35 Kg (2 Pcs.); I,K,Q,E,S,L 30 Kg (1 Pc.)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD I/K/Q/E/S/L"
+      ],
+      "from": [
+        "CN"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 30,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Guangzhou To Bangladesh: Y,A,B,H,M,R,U 40 Kg (2 Pcs.); N,V,X,T,O 35 Kg (2 Pcs.); I,K,Q,E,S,L 30 Kg (1 Pc.)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/I/K/Q/L",
+        "RBD O"
+      ],
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "AE"
+      ],
+      "rbd": true,
+      "totalKg": 30,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Bangladesh To AUH/DXB/SHJ 30 Kg (1 Pc.); E and S: As per fare policy",
+      "notes": "訂位代碼 E 與 S 依票價規定，官網未公布重量，請以機票所印為準。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/O/I/K/Q/L"
+      ],
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "rbd": true,
+      "totalKg": 30,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Bangladesh To Muscat/Doha/Jeddah/Medina/Riyadh/Dammam 30 Kg (1 Pc.); E and S: As per fare policy",
+      "notes": "訂位代碼 E 與 S 依票價規定，官網未公布重量，請以機票所印為準。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/I/K/Q/L"
+      ],
+      "from": [
+        "AE"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 40,
+      "pieces": 2,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "AUH/DXB/SHJ To Bangladesh 40 Kg (2 Pcs.); O 30 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD O"
+      ],
+      "from": [
+        "AE"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 30,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "AUH/DXB/SHJ To Bangladesh 40 Kg (2 Pcs.); O 30 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD E"
+      ],
+      "from": [
+        "AE"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 20,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "AUH/DXB/SHJ To Bangladesh 40 Kg (2 Pcs.); O 30 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD S"
+      ],
+      "from": [
+        "AE"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "pieces": 0,
+      "oneWay": true,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "AUH/DXB/SHJ To Bangladesh 40 Kg (2 Pcs.); O 30 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/I/K/Q/L",
+        "RBD O"
+      ],
+      "from": [
+        "AE"
+      ],
+      "to": [
+        "CCU"
+      ],
+      "rbd": true,
+      "totalKg": 20,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "AUH/DXB/SHJ To Kolkata 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD E"
+      ],
+      "from": [
+        "AE"
+      ],
+      "to": [
+        "CCU"
+      ],
+      "rbd": true,
+      "totalKg": 20,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "AUH/DXB/SHJ To Kolkata 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD S"
+      ],
+      "from": [
+        "AE"
+      ],
+      "to": [
+        "CCU"
+      ],
+      "rbd": true,
+      "pieces": 0,
+      "oneWay": true,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "AUH/DXB/SHJ To Kolkata 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/I/K/Q/L",
+        "RBD O"
+      ],
+      "from": [
+        "AE"
+      ],
+      "to": [
+        "*"
+      ],
+      "rbd": true,
+      "totalKg": 30,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "AUH/DXB/SHJ To other Destinations 30 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD E"
+      ],
+      "from": [
+        "AE"
+      ],
+      "to": [
+        "*"
+      ],
+      "rbd": true,
+      "totalKg": 20,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "AUH/DXB/SHJ To other Destinations 30 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD S"
+      ],
+      "from": [
+        "AE"
+      ],
+      "to": [
+        "*"
+      ],
+      "rbd": true,
+      "pieces": 0,
+      "oneWay": true,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "AUH/DXB/SHJ To other Destinations 30 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/O/I/K/Q/L"
+      ],
+      "from": [
+        "OM",
+        "QA"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 40,
+      "pieces": 2,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Muscat/Doha To Bangladesh 40 Kg (2 Pcs.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD E"
+      ],
+      "from": [
+        "OM",
+        "QA"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 20,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Muscat/Doha To Bangladesh 40 Kg (2 Pcs.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD S"
+      ],
+      "from": [
+        "OM",
+        "QA"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "pieces": 0,
+      "oneWay": true,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Muscat/Doha To Bangladesh 40 Kg (2 Pcs.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/O/I/K/Q/L"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 45,
+      "notes": "官網原文標示為 1 件，但另訂單件最重 30 公斤，請向航空公司確認件數。",
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Riyadh/Dammam To Bangladesh 45 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD E"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 20,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Riyadh/Dammam To Bangladesh 45 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD S"
+      ],
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "pieces": 0,
+      "oneWay": true,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Riyadh/Dammam To Bangladesh 45 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/O/I/K/Q/L"
+      ],
+      "from": [
+        "JED",
+        "MED"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 50,
+      "notes": "官網原文標示為 1 件，但另訂單件最重 30 公斤，請向航空公司確認件數。",
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Jeddah/Medina To Bangladesh 50 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD E"
+      ],
+      "from": [
+        "JED",
+        "MED"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "totalKg": 20,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Jeddah/Medina To Bangladesh 50 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD S"
+      ],
+      "from": [
+        "JED",
+        "MED"
+      ],
+      "to": [
+        "BD"
+      ],
+      "rbd": true,
+      "pieces": 0,
+      "oneWay": true,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Jeddah/Medina To Bangladesh 50 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/O/I/K/Q/L"
+      ],
+      "from": [
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "to": [
+        "CCU"
+      ],
+      "rbd": true,
+      "totalKg": 20,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Muscat/Doha/Jeddah/Medina/Riyadh/Dammam To Kolkata 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD E"
+      ],
+      "from": [
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "to": [
+        "CCU"
+      ],
+      "rbd": true,
+      "totalKg": 20,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Muscat/Doha/Jeddah/Medina/Riyadh/Dammam To Kolkata 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD S"
+      ],
+      "from": [
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "to": [
+        "CCU"
+      ],
+      "rbd": true,
+      "pieces": 0,
+      "oneWay": true,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Muscat/Doha/Jeddah/Medina/Riyadh/Dammam To Kolkata 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD Y/A/B/H/M/R/U/N/V/X/T/O/I/K/Q/L"
+      ],
+      "from": [
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "to": [
+        "*"
+      ],
+      "rbd": true,
+      "totalKg": 30,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Muscat/Doha/Jeddah/Medina/Riyadh/Dammam To other Destinations 30 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD E"
+      ],
+      "from": [
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "to": [
+        "*"
+      ],
+      "rbd": true,
+      "totalKg": 20,
+      "pieces": 1,
+      "oneWay": true,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Muscat/Doha/Jeddah/Medina/Riyadh/Dammam To other Destinations 30 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "RBD S"
+      ],
+      "from": [
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "to": [
+        "*"
+      ],
+      "rbd": true,
+      "pieces": 0,
+      "oneWay": true,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Muscat/Doha/Jeddah/Medina/Riyadh/Dammam To other Destinations 30 Kg (1 Pc.); E 20 Kg (1 Pc.); S Nil Bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "BD"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Domestic, Any Route BD - BD: Business Cabin 30 Kg (2 Pcs.); Economy Cabin 20 Kg (1 Pc.)",
+      "pieces": 1
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "BD"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Domestic, Any Route BD - BD: Business Cabin 30 Kg (2 Pcs.); Economy Cabin 20 Kg (1 Pc.)",
+      "pieces": 2
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 7,
+      "maxCm": [
+        35,
+        22,
+        15
+      ],
+      "maxLinearCm": 72,
+      "notes": "另可免費帶女用手提包、筆電與小型相機。737-800 可放寬到三邊和 115 公分，見機型限制。",
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Maximum 7 Kg, Baggage Dimension: 15 x 22 x 35 cm (6 x 8 x 14 in)",
+      "personalPieces": 1
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 7,
+      "maxCm": [
+        35,
+        22,
+        15
+      ],
+      "maxLinearCm": 72,
+      "notes": "另可免費帶女用手提包、筆電與小型相機。737-800 可放寬到三邊和 115 公分，見機型限制。",
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Maximum 7 Kg, Baggage Dimension: 15 x 22 x 35 cm (6 x 8 x 14 in)",
+      "personalPieces": 1
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提尺寸依機型不同",
+      "text": "波音 737-800 的手提行李三邊總和上限為 115 公分；Dash 8-Q400 與 ATR 72-600 只有 72 公分。三種機型都限重 7 公斤。",
+      "source": "https://us-banglaairlines.com/terms-and-conditions",
+      "quote": "Boeing 737-800 … 115 cm or 46 inches / Max weight 7 kgs; ATR 72-600 … 72 cm or 28 inches"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度與嬰兒車",
+      "text": "嬰兒可託運 10 公斤，經濟艙與商務艙相同，但沒有手提行李額度。嬰兒同行時，嬰兒車可在免費額度外放貨艙；嬰兒提籃可使用到登機前，途中食物可帶上機。",
+      "kg": 10,
+      "source": "https://us-banglaairlines.com/free-baggage-allowence",
+      "quote": "Infant: Economy : 10 Kg, Business : 10 Kg; Carry-On Baggage NIL"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "每件託運行李最重 30 公斤。免費額度較高時，請分裝成多件。",
+      "kg": 30,
+      "source": "https://us-banglaairlines.com/terms-and-conditions",
+      "quote": "Check-in-Bag All Fleets … 158 cm or 62 inches/ Max weight 30 kgs"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運尺寸上限",
+      "text": "每件託運行李的長、寬、高總和不得超過 158 公分（62 吋），適用所有機型。",
+      "maxLinearCm": 158,
+      "source": "https://us-banglaairlines.com/terms-and-conditions",
+      "quote": "The sum of all dimensions (L+B+H) must not exit 158 cm or 62 inches"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "孟加拉出發的國際線超額費",
+      "text": "從孟加拉出發的國際線，超出免費額度時按公斤收費，依目的地計價。",
+      "scope": "international",
+      "oneWay": true,
+      "fee": "每公斤 USD：加爾各答 5、廣州 6、馬利 10、曼谷 12、沙烏地 20，其他航點 15",
+      "source": "https://us-banglaairlines.com/purchase-extra-baggage",
+      "quote": "Bangladesh To Kolkata USD 05.00 … To Riyadh/Dammam USD 20.00"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "IN",
+        "MV",
+        "TH",
+        "MY",
+        "SG",
+        "CN",
+        "AE",
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "海外出發的超額費",
+      "text": "從海外航點出發時，超出免費額度按公斤收費，以當地貨幣計價。吉隆坡前 30 公斤每公斤 MYR 25，之後每公斤 MYR 35。",
+      "scope": "international",
+      "fee": "INR 350（加爾各答）／945（清奈）、THB 290、SGD 20、CNY 40、USD 10（馬利）、AED 50、OMR 6、QAR 50、SAR 45",
+      "source": "https://us-banglaairlines.com/purchase-extra-baggage",
+      "quote": "Kolkata INR 350; Chennai INR 945; Male USD 10; Bangkok THB 290; Singapore SGD 20; Guangzhou CNY 40",
+      "oneWay": true
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "BD"
+      ],
+      "to": [
+        "BD"
+      ],
+      "title": "國內線超額費",
+      "text": "孟加拉國內線所有航線，超出免費額度的部分一律按公斤收費。",
+      "scope": "domestic",
+      "fee": "每公斤 BDT 150",
+      "source": "https://us-banglaairlines.com/purchase-extra-baggage",
+      "quote": "All Domestic Route BDT 150"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "SA"
+      ],
+      "to": [
+        "BD"
+      ],
+      "title": "沙烏地出發預付超額行李",
+      "text": "從沙烏地飛往孟加拉可預購 1 件 23 公斤的超額行李，只能在沙烏地的市區售票處或機場櫃檯購買，購買後不退費，但可隨機票改期。",
+      "oneWay": true,
+      "pieces": 1,
+      "kg": 23,
+      "fee": "吉達、麥地那 SAR 300；利雅德、達曼 SAR 350",
+      "source": "https://us-banglaairlines.com/purchase-extra-baggage",
+      "quote": "From Jeddah/Medina To Bangladesh 01 Upto 23 Kg SAR 300.00; From Riyadh/Dammam SAR 350.00"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "轉機旅客額度",
+      "text": "同為本航空的國際轉國內行程，全程適用國際線額度。由其他航空國際線轉搭本航空國內線者，比國內線額度多 10 公斤。目前與其他航空沒有聯運協議，行李不保證能直掛。",
+      "source": "https://us-banglaairlines.com/purchase-extra-baggage",
+      "quote": "International connecting passenger (from other carrier) will get 10 Kg extra free baggage than regular domestic FBA."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與鋰電池",
+      "text": "行動電源與鋰電池不能託運，只能手提，行動電源容量上限為 20,000 mAh，機上不得使用或充電。電子煙也只能隨身攜帶。備用電池須逐顆絕緣包裝。",
+      "source": "https://us-banglaairlines.com/terms-and-conditions",
+      "quote": "Power banks and lithium batteries are prohibited in checked baggage. Allowed only in carry-on baggage (max 20000 mAh). Use and charging onboard are not permitted"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Sky Star 會員加額",
+      "text": "白金會員可多帶 5 公斤，鈦金會員可多帶 10 公斤，只適用本航空航班。銀卡與金卡沒有加額。",
+      "source": "https://us-banglaairlines.com/sky-star-faq",
+      "quote": "Titanium members are entitled to an additional 10 kg and Platinum members to an additional 5 kg"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物只能走國內線貨艙",
+      "text": "寵物不能進客艙，只能在國內線以貨艙運送，依貨運費率計價。須備妥籠具並保持清潔，另附疫苗接種證明，請先聯絡售票處或機場櫃檯。",
+      "source": "https://us-banglaairlines.com/special-assistance",
+      "quote": "You can carry your pet animal in our cargo hold only in the domestic sector."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與醫療電子設備",
+      "text": "依賴輪椅或拐杖的旅客可在免費額度外攜帶，使用到登機前再放貨艙。自動電擊器、呼吸器、霧化器與經認可的製氧機等含鋰電池設備，可手提也可託運。需要輪椅服務者可在訂位或報到時提出。",
+      "source": "https://us-banglaairlines.com/prohibited-items",
+      "quote": "Portable medical electronic devices - AED, CPAP, NEBULIZER, POC (US FAA Approval) … are acceptable as carry - on of checked baggage."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提禁帶物品",
+      "text": "刀剪、刮鬍刀片、指甲剪、尖銳工具、餐具、繩索、油漆、捲尺、球棒球拍、登山杖、玩具槍、注射針頭與魚肉類，都不能放手提行李。",
+      "source": "https://us-banglaairlines.com/prohibited-items",
+      "quote": "The following items must not be packed in your hand luggage."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝彈藥",
+      "text": "運送條款把槍枝、手槍、其他武器、彈藥與煙火列為不得放入行李的危險物品，手提與託運都不行。",
+      "source": "https://us-banglaairlines.com/terms-and-conditions",
+      "quote": "Explosives, munitions, fireworks, flares, firearms, handguns or any other weapons"
+    }
+  ],
+  "gaps": [
+    "孟加拉飛阿聯、阿曼、卡達、沙烏地的 E 與 S 艙，官網只寫「依票價規定」，沒有公布重量，因此這些航線的最低額度無法確認。",
+    "同頁國際線分頁另有概括表（經濟 20、商務 30 公斤），與下方分航線表不符，採較細的分航線表。",
+    "官網將吉達、麥地那 50 公斤與利雅德、達曼 45 公斤標為 1 件，與單件 30 公斤上限矛盾，因此未填件數。",
+    "託運尺寸兩頁不一：條款頁為三邊和 158 公分，行李頁為 40×60×100 公分，採較嚴的條款頁。",
+    "行李規則以訂位代碼區分，官網沒有公布對應的票種名稱。",
+    "官網未公布 A330 手提尺寸，也未說明運動器材與樂器。",
+    "電池規定兩頁詳略不同：禁限品頁以 100 Wh 與 160 Wh 分級，條款頁為 20,000 mAh 上限，採較嚴的條款頁。"
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "iata": "VB",
+  "name": "Viva Aerobus",
+  "nameEn": "Viva Aerobus",
+  "country": "MX",
+  "website": "https://www.vivaaerobus.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://content.vivaaerobus.com/Upload-VB/legal/Creacion-y-gestion-de-reservas-Viva-Aerobus-GDS-es.pdf",
+    "https://blog.vivaaerobus.com/medidas-equipaje-articulos/",
+    "https://blog.vivaaerobus.com/tips-para-equipaje-de-mano/",
+    "https://blog.vivaaerobus.com/que-llevar-en-avion/",
+    "https://blog.vivaaerobus.com/equipaje-documentado/",
+    "https://blog.vivaaerobus.com/viajar-con-bebes-avion/",
+    "https://blog.vivaaerobus.com/en/pets-tips-flying/"
+  ],
+  "notes": "墨西哥廉價航空，只有經濟艙。票種額度依 2026 年 4 月 5 日更新的官方旅行社訂位指南，該指南沒有區分國內線與國際線。Switch 分為 Switch Carry（含手提）與 Switch Check（含託運）；官方部落格 2025 年的文章稱含手提的方案為 Light、含手提加託運的方案為 Extra。尺寸與特殊行李規則取自官方部落格，官網行李政策頁無法讀取，出發前請再向航空公司確認。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Zero",
+        "Switch Carry",
+        "Switch Check",
+        "Smart"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Tarifa Zero",
+        "Light",
+        "Extra",
+        "Smart"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Zero",
+        "Tarifa Zero"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://content.vivaaerobus.com/Upload-VB/legal/Creacion-y-gestion-de-reservas-Viva-Aerobus-GDS-es.pdf",
+      "quote": "ZERO: 1 Articulo personal."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Switch Carry",
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://content.vivaaerobus.com/Upload-VB/legal/Creacion-y-gestion-de-reservas-Viva-Aerobus-GDS-es.pdf",
+      "quote": "SWITCH CARRY: 1 Articulo personal. 10 kg de maleta de mano."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Switch Check",
+        "Extra"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 15,
+      "maxLinearCm": 158,
+      "source": "https://content.vivaaerobus.com/Upload-VB/legal/Creacion-y-gestion-de-reservas-Viva-Aerobus-GDS-es.pdf",
+      "quote": "SWITCH CHECK: 1 Articulo personal. 15 kg de maleta documentada."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 25,
+      "maxLinearCm": 158,
+      "source": "https://content.vivaaerobus.com/Upload-VB/legal/Creacion-y-gestion-de-reservas-Viva-Aerobus-GDS-es.pdf",
+      "quote": "SMART: 1 Articulo personal. 2 maletas de mano (15 kg en total). 25 kg de equipaje documentado."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Zero",
+        "Tarifa Zero",
+        "Switch Check"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://content.vivaaerobus.com/Upload-VB/legal/Creacion-y-gestion-de-reservas-Viva-Aerobus-GDS-es.pdf",
+      "quote": "ZERO: 1 Articulo personal. SWITCH CHECK: 1 Articulo personal. 15 kg de maleta documentada."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Switch Carry",
+        "Light",
+        "Extra"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://blog.vivaaerobus.com/tips-para-equipaje-de-mano/",
+      "quote": "40 cm de largo, 25 cm de ancho y 55 cm de alto, incluyendo asas y ruedas … combos Light o Extra, en el que el peso máximo permitido son 10 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Smart"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 15,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        45,
+        35,
+        20
+      ],
+      "source": "https://content.vivaaerobus.com/Upload-VB/legal/Creacion-y-gestion-de-reservas-Viva-Aerobus-GDS-es.pdf",
+      "quote": "SMART: 2 maletas de mano (15 kg en total)"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "票價不含託運，或需要更多額度時，可以付費加購，件數依需求購買。任何加購行李每件最重 32 公斤。",
+      "source": "https://blog.vivaaerobus.com/medidas-equipaje-articulos/",
+      "quote": "Si necesitas algo adicional a lo que incluye tu combo recuerda que lo máximo a documentar son 32 kg y deberás pagarlo como extra."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "託運行李每件不得超過 32 公斤。超過票種所含的 15 或 25 公斤時，須另外付費。",
+      "kg": 32,
+      "source": "https://blog.vivaaerobus.com/equipaje-documentado/",
+      "quote": "No olvides que el equipaje documentado no debe exceder los 32 kilos y los 319 centímetros"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "尺寸上限",
+      "text": "一般託運行李的長寬高合計不得超過 158 公分，含輪子與把手。運動器材、樂器等特殊行李最多可到 319 公分，超過一般尺寸須另外付費。",
+      "maxLinearCm": 319,
+      "source": "https://blog.vivaaerobus.com/medidas-equipaje-articulos/",
+      "quote": "Las dimensiones permitidas son 158 cm de perímetro (largo + ancho + alto), contando ruedas y asas."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "運動器材須裝在硬殼箱內，每件不超過 32 公斤、長寬高合計 319 公分。若符合已購行李的重量與尺寸，不另收費；超過則以額外行李計費。漆彈器材、獨木舟與輕艇不接受。",
+      "kg": 32,
+      "maxLinearCm": 319,
+      "source": "https://blog.vivaaerobus.com/que-llevar-en-avion/",
+      "quote": "Los instrumentos musicales o artículos deportivos no podrán exceder los 32 kg. de peso y las medidas no deben ser superiores a 319 cm lineales."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "樂器依形狀、大小與重量，可當手提或託運，須裝在硬殼箱內，每件不超過 32 公斤、長寬高合計 319 公分。符合已購行李額度時不另收費。豎琴與鋼琴不接受。",
+      "kg": 32,
+      "maxLinearCm": 319,
+      "source": "https://blog.vivaaerobus.com/que-llevar-en-avion/",
+      "quote": "Los instrumentos musicales o artículos deportivos no podrán exceder los 32 kg. de peso y las medidas no deben ser superiores a 319 cm lineales."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車與嬰兒用品",
+      "text": "未滿 2 歲的嬰兒沒有自己的手提額度，媽媽包算大人的手提行李，但可帶一台不含配件的嬰兒車。加購嬰兒套票（Paquete Bebé）可多帶媽媽包與嬰兒食品，並把嬰兒車推到機門口。",
+      "source": "https://blog.vivaaerobus.com/viajar-con-bebes-avion/",
+      "quote": "aunque los bebés no tienen derecho a equipaje de mano, pueden viajar con una carriola sin accesorios"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "鋰電池",
+      "text": "鋰電池只能裝在電子裝置內，未裝在裝置內的鋰電池不得放入託運行李。電動滑板（hoverboard）不論手提或託運都禁止。",
+      "source": "https://blog.vivaaerobus.com/medidas-equipaje-articulos/",
+      "quote": "Baterías de litio dentro de equipaje documentado que no formen parte de aparatos electrónicos; Patinetas eléctricas (hoverboards)"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "US"
+      ],
+      "title": "飛往美國的粉末限制",
+      "text": "飛往美國時，手提行李不得攜帶超過 350 公克的粉末產品。與嬰兒同行者所帶的奶粉、水與食物不受此限。",
+      "oneWay": true,
+      "source": "https://blog.vivaaerobus.com/medidas-equipaje-articulos/",
+      "quote": "Cuando viajes a Estados Unidos, existe una restricción adicional para no llevar productos en polvo mayores a 350 g en tu maleta de mano"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "MX"
+      ],
+      "to": [
+        "MX"
+      ],
+      "title": "槍枝與彈藥",
+      "text": "墨西哥國內線可託運槍枝與彈藥，每人最多 5 支槍與 5 公斤彈藥，每班機合計最多 10 支槍與 25 公斤彈藥。須備妥許可文件，並提早 3 小時到機場受檢。",
+      "scope": "domestic",
+      "source": "https://blog.vivaaerobus.com/que-llevar-en-avion/",
+      "quote": "Puedes transportar armas de fuego y municiones … como equipaje documentado en los vuelos nacionales; Máximo permitido por pasajero: Armas 5, Municiones 5 kg"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "貓狗可進客艙或放貨艙。客艙寵物籠上限為 44 × 35 × 21 公分，貨艙寵物籠長寬高合計上限為 319 公分。報到時須在機場櫃檯登記並出示獸醫文件。",
+      "source": "https://blog.vivaaerobus.com/en/pets-tips-flying/",
+      "quote": "with a maximum limit of 319 linear cm in the baggage compartment and in the cabin, 44 cm long, 35 cm wide, and 21 cm high."
+    }
+  ],
+  "gaps": [
+    "官網行李政策、票種與收費頁都要執行程式才會顯示內容，直接連線又被拒絕，因此未能核對最新網頁版規則。",
+    "官網直售的票種名稱是否仍有 Light 與 Extra 無法確認。訂位指南列 Zero、Switch Check、Switch Carry、Smart，部落格則列 Light、Extra、Smart。",
+    "Extra 含手提 10 公斤加託運 15 公斤，Switch Check 只含託運 15 公斤，兩者手提額度不同，故分開記錄。",
+    "加購、超重、超大與登機門收費金額都查不到官方數字。",
+    "查不到行動電源的件數與瓦時上限，也查不到機上使用規定。",
+    "寵物、嬰兒與特殊行李規則來自 2022 至 2025 年更新的官方部落格，可能不是最新版本。寵物籠重量上限與費用未列。",
+    "第三方資料寫手提尺寸為 56 × 41 × 25 公分、個人物品 46 × 36 × 20 公分，屬英吋換算誤差，採官方公分數。",
+    "舊資料只有墨西哥國內線的 Smart 票，並以總重記錄；官方部落格寫明第一件託運 25 公斤，故改為 1 件 25 公斤並補上其他票種與國際線。",
+    "Smart 的手提合計 15 公斤依 2026 年訂位指南。官方部落格另有「選擇加重才到 15 公斤」的說法，2025 年 4 月的行李文章則寫手提上限 10 公斤，採較新的指南。"
+  ]
+}

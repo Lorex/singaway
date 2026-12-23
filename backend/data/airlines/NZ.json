@@ -1,0 +1,657 @@
+{
+  "iata": "NZ",
+  "name": "紐西蘭航空",
+  "nameEn": "Air New Zealand",
+  "country": "NZ",
+  "website": "https://www.airnewzealand.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+    "https://www.airnewzealand.com/checked-in-baggage",
+    "https://www.airnewzealand.com/carry-on-baggage",
+    "https://www.airnewzealand.com/en-nz/travel-info/experience/short-haul",
+    "https://www.airnewzealand.com/en-nz/travel-info/experience/domestic",
+    "https://www.airnewzealand.com/domestic-fares",
+    "https://www.airnewzealand.com/excess-baggage-fees",
+    "https://www.airnewzealand.com/prepaid-extra-bags",
+    "https://www.airnewzealand.com/oversized-items",
+    "https://www.airnewzealand.com/travelling-with-lithium-batteries",
+    "https://www.airnewzealand.com/special-assistance-flying-with-children-infants",
+    "https://www.airnewzealand.com/travelling-with-pets",
+    "https://www.airnewzealand.com/en-nz/book/fare-rules/booking-classes",
+    "https://www.airnewzealand.com/optional-fees"
+  ],
+  "notes": "適用紐西蘭航空自營航班，全面計件，每件 23 公斤。seat 票種（不含託運）只賣紐西蘭國內線，以及紐西蘭、澳洲與太平洋島嶼間的短程線，且不含伯斯與大溪地。長程線經濟艙一般含 1 件；紐澳往返上海、新加坡、台北，與澳洲往返美加（紐約除外）含 2 件。國際行程中的紐西蘭國內段適用國際額度。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "seat",
+        "theworks",
+        "worksflexi"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "seat",
+        "seat+bag",
+        "flexichange",
+        "flexirefund"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "International | Economy | 1 bag*"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "seat",
+        "Seat only"
+      ],
+      "from": [
+        "NZ",
+        "AU",
+        "FJ",
+        "NC",
+        "NU",
+        "CK",
+        "WS",
+        "TO",
+        "NF"
+      ],
+      "to": [
+        "AU",
+        "FJ",
+        "NC",
+        "NU",
+        "CK",
+        "WS",
+        "TO",
+        "NF"
+      ],
+      "except": [
+        "PER"
+      ],
+      "pieces": 0,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "Seat-only fares include carry-on baggage only."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "theworks",
+        "The Works",
+        "worksflexi",
+        "Works Flexi",
+        "economyflexi"
+      ],
+      "from": [
+        "NZ",
+        "AU",
+        "FJ",
+        "NC",
+        "NU",
+        "CK",
+        "WS",
+        "TO",
+        "NF"
+      ],
+      "to": [
+        "AU",
+        "FJ",
+        "NC",
+        "NU",
+        "CK",
+        "WS",
+        "TO",
+        "NF"
+      ],
+      "except": [
+        "PER"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "International | theworks | 1 bag; International | worksflexi | 1 bag"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "PER",
+        "PF"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/experience/short-haul",
+      "quote": "The Seat fare option is not available to be booked on flights between New Zealand and Perth or Tahiti."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "NZ",
+        "AU"
+      ],
+      "to": [
+        "PVG",
+        "SG",
+        "TW"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "*Some international Economy routes include two checked bags on flights between either New Zealand or Australia to/from Shanghai, Singapore or Taipei"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "US",
+        "CA"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "Australia to/from Canada or the USA (excluding New York), and Australia to/from Honolulu"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "JFK",
+        "EWR",
+        "LGA"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/checked-in-baggage",
+      "quote": "Economy fares to New York from Australia are allowed one checked bag."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "seat"
+      ],
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/experience/domestic",
+      "quote": "Perfect for travelling light - take 1 carry-on bag (7kg)."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "seat+bag"
+      ],
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/experience/domestic",
+      "quote": "Take more than carry-on - get 1 checked bag (23kg)."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "flexichange"
+      ],
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/domestic-fares",
+      "quote": "flexichange: One carry-on bag up to 7kg; One checked-in bag up to 23kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "flexirefund"
+      ],
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/domestic-fares",
+      "quote": "flexirefund: Two checked-in bags up to 23kg each"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "International | Premium Economy | 2 bags"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 3,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "International | Business Premier™ | 3 bags; International | Business Premier Luxe™ | 3 bags"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalCm": [
+        35,
+        30,
+        15
+      ],
+      "notes": "Q300 機型厚度上限為 22 公分",
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "Economy gets: 1 carry-on bag (7kg), plus 1 small personal item."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalCm": [
+        35,
+        30,
+        15
+      ],
+      "notes": "兩件合計 14 公斤，單件至多 10 公斤",
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "2 carry-on bags with a combined weight of up to 14kg (1 bag must not exceed 10kgs); 1 small personal item"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "maxLinearCm": 118,
+      "personalPieces": 1,
+      "personalCm": [
+        35,
+        30,
+        15
+      ],
+      "notes": "兩件合計 14 公斤，單件至多 10 公斤",
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "2 carry-on bags with a combined weight of up to 14kg (1 bag must not exceed 10kgs); 1 small personal item"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒不含一般託運",
+      "text": "未滿 2 歲嬰兒沒有託運額度，但可帶 1 件手提行李。同行大人可另外免費託運 2 件嬰兒用品，例如推車、可攜嬰兒床或汽車安全座椅，買 seat 票種也適用。",
+      "pieces": 0,
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "adults travelling with an infant are permitted to check in two infant related items (free of charge)"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童與推車",
+      "text": "兒童額度與成人相同，另可免費託運 2 件兒童用品。可折疊單人推車收合後在 55×40×23 公分、7 公斤以內，可帶上國際線與國內噴射機航班；螺旋槳機（NZ5000–5999）必須託運。",
+      "pieces": 2,
+      "source": "https://www.airnewzealand.com/special-assistance-flying-with-children-infants",
+      "quote": "strollers must not exceed our carry-on baggage dimensions of 55cm x 40cm x 23cm (21 x 16 x 9 inches) or weigh more than 7kg"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過 23 公斤要付費",
+      "text": "託運單件超過 23 公斤、未達 32 公斤，艙位許可時可在機場付超重費。超過 32 公斤不收，須改走貨運。",
+      "kg": 32,
+      "fee": "紐西蘭出發：國內 NZD 40；澳洲與太平洋島嶼 NZD 80（伯斯除外）；其他 NZD 120。台北出發 TWD 2,000",
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "Overweight (over 23kgs but under 32kgs) and oversize fee: Domestic New Zealand NZD $40; To Australia and Pacific Islands NZD $80; To Rest of the World NZD $120"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超過 158 公分要付費",
+      "text": "三邊合計超過 158 公分須付超大費，費率與超重費相同，並視貨艙空間收運。任一邊超過 1 公尺時，建議先聯絡航空公司確認。",
+      "maxLinearCm": 158,
+      "fee": "台北出發 TWD 2,000；紐西蘭出發 NZD 40–120",
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "A checked bag exceeds the maximum size limit of 158 cm (length + width + depth). Taipei: oversize fee TWD $2,000"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購與超件費",
+      "text": "每人託運最多 3 件（含免費件數）。國際線起飛前 90 分鐘、國內線 30 分鐘前可線上預購，較機場便宜，但只限全程由紐航開票與執飛。機場超件費依出發地計。",
+      "fee": "每件：紐國內 NZD 60；紐至澳洲與太平洋島嶼 NZD 115；紐至其他 NZD 195；台北出發 TWD 3,500；美國出發 USD 140",
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/baggage",
+      "quote": "To Rest of the World | NZD $195"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "NZ",
+        "AU",
+        "FJ",
+        "NC",
+        "NU",
+        "CK",
+        "WS",
+        "TO",
+        "NF"
+      ],
+      "to": [
+        "AU",
+        "FJ",
+        "NC",
+        "NU",
+        "CK",
+        "WS",
+        "TO",
+        "NF"
+      ],
+      "title": "seat 票種加購第一件",
+      "text": "短程線 seat 票種可在國際線起飛前 90 分鐘以前，線上加購第一件 23 公斤託運。會員買 seat 票種沒有免費行李加額。",
+      "source": "https://www.airnewzealand.com/en-nz/travel-info/experience/short-haul",
+      "quote": "add your first checked bag for NZD$30 or AUD$30 up to 90 minutes before an international flight",
+      "scope": "international",
+      "except": [
+        "PER"
+      ],
+      "cabins": [
+        "economy"
+      ],
+      "families": [
+        "seat",
+        "Seat only"
+      ],
+      "fee": "NZD 30 或 AUD 30"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "長度 2 公尺以內、23 公斤以內的器材算一件一般行李，超過就付超額費。上限 32 公斤，噴射機長度上限 2.5 公尺，紐國內支線機為 1.8×0.8×1.2 公尺。單車須裝袋或裝箱並計為一件，電動單車不收。",
+      "source": "https://www.airnewzealand.com/oversized-items",
+      "quote": "Sporting items less than 2m (78.7\") long and weighing up to 23kg (50lb) count as a standard bag."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "長度 1 公尺以內、未滿 7 公斤的樂器可當手提行李。託運樂器含包裝超過 1 公尺會收超大處理費。大提琴可加購座位帶進客艙，迪吉里杜管必須託運。",
+      "source": "https://www.airnewzealand.com/oversized-items",
+      "quote": "Small musical instruments up to one metre long and weighing less than 7 kg can be carried as a standard carry-on bag"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源最多 2 個",
+      "text": "每人最多 20 顆備用電池，其中行動電源至多 2 個且各不超過 100Wh，只能手提。行動電源須放座位下、椅袋或隨身，不可放頭頂置物櫃，也不可用機上電源充電，滑行與起降時不可替裝置供電。",
+      "source": "https://www.airnewzealand.com/travelling-with-lithium-batteries",
+      "quote": "You can pack up to 20 spare batteries. This includes no more 2 power banks not exceeding 100Wh. They must be in your carry-on bags."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不收電動車與部分智慧行李箱",
+      "text": "電動滑板車、平衡車、電動單車等鋰電池代步工具一律不收，輪椅除外。智慧行李箱的電池若無法拆除且超過 2.7Wh，也不能託運。",
+      "source": "https://www.airnewzealand.com/travelling-with-lithium-batteries",
+      "quote": "We do not allow any lithium battery-powered vehicles on our aircraft."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與輔具",
+      "text": "個人輪椅加上另一張椅子（例如洗澡椅或運動輪椅）可免費託運，再多的輔具可能要付超額費。",
+      "pieces": 2,
+      "source": "https://www.airnewzealand.com/oversized-items",
+      "quote": "Your personal wheelchair and one other chair (e.g. shower/sports) will be carried in the cargo compartment at no extra charge."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員加額",
+      "text": "Koru 金卡、白金卡、黑卡，星空聯盟金卡與 Koru Club 會員，可多託運 1 件 23 公斤，但免費總件數至多 3 件，seat 票種不適用。Koru 金卡以上與星空聯盟金卡另可手提 2 件、合計 14 公斤。",
+      "pieces": 1,
+      "kg": 23,
+      "source": "https://www.airnewzealand.com/optional-fees",
+      "quote": "1 additional piece per person, max 50lbs (max 3 pieces)"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "NZ"
+      ],
+      "to": [
+        "NZ"
+      ],
+      "title": "國內線可託運寵物",
+      "text": "貓、狗與小型籠鳥可在部分紐西蘭國內線託運，須使用合格運輸籠，連籠至多 60 公斤。除每次 NZD 120 寵物費外，還會占用一件託運額度。國際線寵物須走貨運。",
+      "source": "https://www.airnewzealand.com/travelling-with-pets",
+      "quote": "A flat fee of NZD $120 is applicable.",
+      "scope": "domestic",
+      "kg": 60,
+      "fee": "NZD 120"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "聯程行李規則",
+      "text": "同一張機票含多家航空公司時，依最重要承運人（MSC）的額度與超額費。分開開票的國際轉機要領出行李重新託運，各段額度分別計算。入境美國一律要領行李過海關。",
+      "source": "https://www.airnewzealand.com/checked-in-baggage",
+      "quote": "If you're travelling on a single ticket that includes more than one carrier, the allowance rules and any excess baggage charges of the most significant carrier (MSC) will apply."
+    }
+  ],
+  "gaps": [
+    "國內線 flexichange：新版行李頁寫 2 件，但國內線票種比較表、國內票種頁與舊版行李頁都寫 1 件，採 1 件。",
+    "台北、上海、新加坡經濟艙 2 件：舊版行李頁只寫紐西蘭（或澳洲）出發，台北更只寫紐西蘭出發；新版行李頁寫紐西蘭或澳洲往返雙向，採較新的版本。",
+    "太平洋島嶼之間、以及澳洲與島嶼間（經紐西蘭轉機）是否販售 seat 票種，官網只概括說短程票種適用於紐、澳與太平洋島嶼之間，採較保守的含 seat 版本。",
+    "短程線若票種只顯示 Economy，無法判斷是否為 seat，因此不把 Economy 當成含 1 件的票種名稱。",
+    "選填服務費頁仍寫商務艙 2 件、舊國內票種與較高的美國出發超件費，與 2026 年版行李頁不同，採行李頁的 3 件與金額。"
+  ]
+}

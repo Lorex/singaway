@@ -1,0 +1,335 @@
+{
+ "iata": "CE",
+ "name": "沙萊爾航空",
+ "nameEn": "Chalair",
+ "country": "FR",
+ "website": "https://www.chalair.fr",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.chalair.fr/bagages",
+  "https://en.chalair.fr/bagages",
+  "https://www.chalair.fr/faq/bagages",
+  "https://www.chalair.fr/uploads/chalair/Conditions%20tarifaires/Conditions%20tarifaires.pdf",
+  "https://www.chalair.fr/uploads/chalair/Conditions%20Ventes/CGV%202025.pdf",
+  "https://www.chalair.fr/uploads/chalair/Conditions%20transport/CGT_v7_fr-FR.pdf",
+  "https://www.chalair.fr/transport-des-animaux",
+  "https://www.chalair.fr/vols-en-partenariats-avec-les-compagnies-air-caraibes-air-france-french-bee",
+  "https://www.chalair.fr/assistance-passagers"
+ ],
+ "notes": "法國區域航空，只有經濟艙，各航線額度相同。票種分 Promo、Eco、Semi-Flex、Flex，後兩種含 1 件 23 公斤託運行李。額度依 2025 年 4 月版票價條件，費用依行李頁現行內容。本規則適用 Chalair 自售機票；以法國航空等合作夥伴名義購買的聯程票，請以機票所載額度為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Eco",
+    "Semi-Flex",
+    "Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.chalair.fr/uploads/chalair/Conditions%20tarifaires/Conditions%20tarifaires.pdf",
+   "quote": "Le tarif Promo inclus : Le vol ; 1 bagage cabine de dimensions max 55 cm X 35 cm X 25 cm … poids maximum = 10kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Eco"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.chalair.fr/uploads/chalair/Conditions%20tarifaires/Conditions%20tarifaires.pdf",
+   "quote": "Le tarif Eco inclus : Le vol ; 1 bagage cabine de dimensions max 55 cm X 35 cm X 25 cm … poids maximum = 10kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Semi-Flex",
+    "Semi-flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.chalair.fr/uploads/chalair/Conditions%20tarifaires/Conditions%20tarifaires.pdf",
+   "quote": "Le tarif Semi-Flex inclus : … 1 bagage en soute de dimensions max Longueur + Largeur + Hauteur = 158cm … poids maximum = 23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.chalair.fr/uploads/chalair/Conditions%20tarifaires/Conditions%20tarifaires.pdf",
+   "quote": "Le tarif Flex inclus : … 1 bagage en soute de dimensions max Longueur + Largeur + Hauteur = 158cm … poids maximum = 23kg"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 2,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://www.chalair.fr/bagages",
+   "quote": "Un sac par personne - Dimensions maximum 55 cm X 35 cm X 25 cm … poids maximum = 10kg ; Un accessoire type sac à main … 30 cm X 40 cm X 15 cm et poids maximum = 2kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Beech 1900 手提限重",
+   "text": "由 Beech 1900 執飛的航班，手提行李限重降為 6 公斤，其他機型為 10 公斤。",
+   "kg": 6,
+   "source": "https://en.chalair.fr/bagages",
+   "quote": "On flights operated by Beech 1900 aircraft, the weight of hand luggage is limited to 6 kg."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加購託運行李",
+   "text": "票價不含託運時，起飛前 3 小時以前可預購 1 件 23 公斤行李，機場購買較貴。第 2 件也可加購。",
+   "fee": "第 1 件預購 30 歐元、機場 40 歐元；第 2 件預購 50 歐元、機場 60 歐元",
+   "source": "https://www.chalair.fr/bagages",
+   "quote": "Si votre tarif n’inclut pas de bagage, vous pouvez en réserver un jusqu'à 3 heures avant le départ du vol au tarif de 30€. Si vous l'achetez à l’aéroport, il sera facturé 40€."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李超重",
+   "text": "單件超過 23 公斤須在機場付超重費，最重 32 公斤。",
+   "kg": 32,
+   "fee": "70 歐元，機場付款",
+   "source": "https://www.chalair.fr/bagages",
+   "quote": "Si le bagage dépasse les 23 kg (maximum 32 kg), un supplément de 70 € sera facturé (paiement à l’aéroport)."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李超大",
+   "text": "三邊合計 159 至 300 公分的行李須在機場付超大費，單邊最長 160 公分。",
+   "fee": "40 歐元，機場付款",
+   "source": "https://www.chalair.fr/bagages",
+   "quote": "Si la taille du bagage … est comprise entre 159 cm et 300 cm un supplément de 40 € sera facturé … La longueur maximale ne pourra toutefois pas dépasser 160cm."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰幼兒用品",
+   "text": "與未滿 4 歲幼兒同行，可免費託運 1 台 10 公斤以內的傘車，以及 1 張增高墊或汽車座椅。",
+   "source": "https://www.chalair.fr/bagages",
+   "quote": "Si vous voyagez avec un enfant de moins de 4 ans, vous pouvez transporter gratuitement une poussette canne d'un poids maximum de 10 kilos ainsi qu'un rehausseur ou siège auto."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫、潛水、滑雪與釣具",
+   "text": "高爾夫球袋、潛水、滑雪與釣魚器材只要符合託運的重量與尺寸，就算一般託運行李。",
+   "source": "https://www.chalair.fr/bagages",
+   "quote": "les sacs de golf, équipements de plongée ou de ski et matériel de pêche sont considérés comme des bagages standard dans la mesure où ils respectent le poids et les dimensions d'un bagage en soute"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板與風箏板",
+   "text": "衝浪板與風箏板名額有限，須事先向客服申請，板長不可超過 160 公分。",
+   "fee": "每航程 60 歐元",
+   "source": "https://www.chalair.fr/bagages",
+   "quote": "Surf/kite : Soumis à quota. Le supplément est de 60€ par trajet. La longueur de la planche ne doit pas dépasser pas 160cm"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "只有 ATR 機型可託運自行車，名額有限，最晚須在起飛前 48 小時向客服申請。電動自行車要先拆下電池，超過 160 Wh 的鋰電池禁止上機。",
+   "fee": "每航程 60 歐元",
+   "source": "https://www.chalair.fr/bagages",
+   "quote": "Sur nos avions de type ATR, vous pouvez voyager avec un vélo transporté en soute. Cette prestation est facturée 60€ par trajet et est soumise à quota."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器等不適合託運的物品，即使超過手提尺寸，航空公司也可能破例同意帶進客艙，但要到報到時才能確認。",
+   "source": "https://www.chalair.fr/uploads/chalair/Conditions%20Ventes/CGV%202025.pdf",
+   "quote": "accepter le Transport en cabine des objets ne remplissant pas les conditions susvisées, mais impropres au Transport en soute (par exemple, les instruments de musique)."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池",
+   "text": "超過 160 Wh 的鋰電池一律禁止上機。含鋰電池的物品未經航空公司同意不可託運，但可放在隨身行李。",
+   "source": "https://www.chalair.fr/uploads/chalair/Conditions%20transport/CGT_v7_fr-FR.pdf",
+   "quote": "Les Bagages en cabine quant à eux bénéficient d’une tolérance pour : … Les articles contenant des batteries à lithium"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "票價含託運時，行動不便旅客可改以 1 張折疊輪椅或 1 副枴杖，以及矯形輔具抵用託運行李額度，不必符合一般尺寸。其他情況請先向客服確認。",
+   "source": "https://www.chalair.fr/uploads/chalair/Conditions%20Ventes/CGV%202025.pdf",
+   "quote": "acceptés dans la franchise en lieu et place d'un bagage : … Pour un passager à mobilité réduite : 1 Fauteuil pliant roulant, ou 1 paire de béquilles, et/ou un appareil orthopédique."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "醫療用氧氣",
+   "text": "攜帶式製氧機可在機上使用，電池續航須達總行程時間的 1.5 倍。自備氧氣瓶高 65 公分、重 5 公斤以內可帶進客艙，但飛行中不可使用，也不可託運。最晚起飛前 48 小時告知航空公司。",
+   "source": "https://www.chalair.fr/assistance-passagers",
+   "quote": "La bouteille ne doit pas dépasser 65 cm de hauteur ; Son poids ne doit pas excéder 5 kg"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "每位旅客可帶 1 隻小型寵物進客艙，連同提袋不超過 8 公斤，提袋三邊合計不超過 115 公分，寵物須滿 15 週並完成疫苗。超過 8 公斤須走貨艙，最晚起飛前 48 小時申請，ATR 機型目前不收。",
+   "fee": "客艙每航程 50 歐元；貨艙每航程 100 歐元",
+   "source": "https://www.chalair.fr/transport-des-animaux",
+   "quote": "Le poids maximum de l’animal et de son sac est de 8 kg. Les dimensions du sac de transport ne peuvent excéder 115 cm."
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Travel Connect 自助轉機",
+   "text": "經 Travel Connect 購買的行程，轉機時要自行提領託運行李並重新報到，各段適用各家航空自己的行李規定。",
+   "source": "https://www.chalair.fr/vols-en-partenariats-avec-les-compagnies-air-caraibes-air-france-french-bee",
+   "quote": "vous devez récupérer vos bagages enregistrés avant votre vol suivant ; … chaque compagnie applique ses propres conditions de transport et de bagages"
+  }
+ ],
+ "gaps": [
+  "加購費用：2025 年 4 月票價條件 PDF 寫第 1 件 25 歐元、第 2 件 45 歐元，行李頁與 FAQ 寫 30 與 50 歐元，採網頁現行內容。",
+  "2025 年 4 月銷售條款另寫超重每公斤 5 歐元，與行李頁的 70 歐元不同，採行李頁。",
+  "Beech 1900 手提限 6 公斤只寫在英文行李頁；銷售條款另寫依機型為 6 至 10 公斤，兩者相符。",
+  "官網沒有行動電源件數與容量的專門規定，樂器也沒有尺寸與收費標準。",
+  "購買法國航空或加勒比航空等夥伴聯程票時的額度，官網未列。",
+  "輪椅與輔具在不含託運的票種是否收費，官網沒有寫明。"
+ ]
+}

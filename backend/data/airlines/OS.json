@@ -1,0 +1,770 @@
+{
+  "iata": "OS",
+  "name": "奧地利航空",
+  "nameEn": "Austrian Airlines",
+  "country": "AT",
+  "website": "https://www.austrian.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.austrian.com/xx/en/faq-baggage",
+    "https://www.austrian.com/xx/en/free-baggage",
+    "https://www.austrian.com/xx/en/economy-tariffs",
+    "https://www.austrian.com/us/en/business-tariffs",
+    "https://www.austrian.com/xx/en/premium-economy-tariffs.html",
+    "https://www.austrian.com/us/en/excess-baggage",
+    "https://newsroom.lufthansagroup.com/en/lufthansa-group-expands-fare-portfolio-more-options-on-short--and-medium-haul-routes/",
+    "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+    "https://bagfacts.com/airlines/austrian-airlines/"
+  ],
+  "notes": "歐洲區內含奧地利國內線，以及喬治亞、摩洛哥、突尼西亞，限單獨購票；若是洲際聯程的一段，適用洲際額度。官網擋自動讀取，額度取自搜尋引擎對官網頁面的摘要，再以漢莎集團公開的運價規則（2026/9/24 版）與第三方 bagfacts.com（2026-11-04 核對官網）核對。運價規則由漢莎發行，部分條款明列適用 OS，其餘條款以集團規則引用，已在各條標明。未列頭等艙：來源列有頭等艙 3 件 32 公斤，但未能確認奧航自營航班有此艙等。Economy Basic 自 2026/5/19 起在部分短中程航線販售。長程票種依航線而異，實際額度以機票為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Comfort",
+        "Comfort Plus",
+        "Comfort Green",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Light",
+        "Comfort",
+        "Comfort Green",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Light",
+        "Comfort",
+        "Comfort Plus",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Light",
+        "Comfort",
+        "Comfort Plus",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Comfort",
+        "Comfort Green",
+        "Flex",
+        "Flex Green"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.austrian.com/xx/en/faq-baggage",
+      "quote": "no free baggage allowance for Economy Light fare"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort",
+        "Economy Comfort",
+        "Comfort Plus",
+        "Economy Comfort Plus",
+        "Comfort Green",
+        "Economy Comfort Green",
+        "Flex",
+        "Economy Flex",
+        "Green",
+        "Economy Green"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "On long-haul flights, Economy Comfort, Comfort Plus, Comfort Green and Flex include one 23 kg bag."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Economy Basic",
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "to": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "Economy Basic (on European routes) and Economy Light include no checked bag."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Comfort",
+        "Economy Comfort",
+        "Comfort Green",
+        "Economy Comfort Green",
+        "Flex",
+        "Economy Flex"
+      ],
+      "from": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "to": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "Within Europe: Max number of free pieces: Business Flex (Green) 2, Business Comfort (Green) 1, Economy Flex/Comfort 1, Economy Light/Basic 0"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Light",
+        "Premium Economy Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.austrian.com/xx/en/premium-economy-tariffs.html",
+      "quote": "two free bags are included in the fare (except in Premium Economy Light fare)"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Comfort",
+        "Premium Economy Comfort",
+        "Comfort Plus",
+        "Premium Economy Comfort Plus",
+        "Flex",
+        "Premium Economy Flex",
+        "Comfort Green",
+        "Premium Economy Comfort Green",
+        "Green",
+        "Premium Economy Green"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.austrian.com/xx/en/premium-economy-tariffs.html",
+      "quote": "two free bags are included in the fare (except in Premium Economy Light fare)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Light",
+        "Business Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "Economy Light does not include a checked baggage, Premium Economy Light and Business Light include one piece of checked baggage only."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Comfort",
+        "Business Comfort",
+        "Comfort Plus",
+        "Business Comfort Plus",
+        "Flex",
+        "Business Flex",
+        "Comfort Green",
+        "Business Comfort Green",
+        "Green",
+        "Business Green"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "Intercontinental: Business Class 2 pieces, max weight of each free piece 32 kg, 158 CM"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Comfort",
+        "Business Comfort",
+        "Comfort Green",
+        "Business Comfort Green"
+      ],
+      "from": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "to": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "Within Europe: Max number of free pieces: Business Flex (Green) 2, Business Comfort (Green) 1, Economy Flex/Comfort 1, Economy Light/Basic 0"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Flex",
+        "Business Flex",
+        "Flex Green",
+        "Business Flex Green"
+      ],
+      "from": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "to": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "Within Europe: Max number of free pieces: Business Flex (Green) 2, Business Comfort (Green) 1, Economy Flex/Comfort 1, Economy Light/Basic 0"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "Economy allows one carry-on bag of up to 8 kg, plus one personal item."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Economy Basic"
+      ],
+      "from": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "to": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "When travelling on an Economy Basic fare within Europe, the fare includes one personal item (40x30x15CM) only."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light",
+        "Comfort",
+        "Economy Comfort",
+        "Comfort Green",
+        "Economy Comfort Green",
+        "Flex",
+        "Economy Flex"
+      ],
+      "from": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "to": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "Economy allows one carry-on bag of up to 8 kg, plus one personal item."
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "Max number of carry-on pieces First 2, Business 2, Premium Economy 1, Economy 1; max 8 kg; 55 X 40 X 23 CM"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "Business and First allow two carry-on bags."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 8,
+      "maxCm": [
+        55,
+        40,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        15
+      ],
+      "oneWay": true,
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "Flights from the US: Under TSA rules you can take only one carry-on bag and one personal item through security, whatever your class or status."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度與嬰兒車",
+      "text": "依漢莎集團運價規則，不占位嬰兒可託運 1 件 23 公斤，另可免費帶 1 台折疊嬰兒車、提籃或安全座椅。歐洲區內 Economy Light 與 Basic 沒有這件 23 公斤額度。",
+      "pieces": 1,
+      "kg": 23,
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "The free checked baggage allowance for an INF is one piece with a max weight of 23 kg ... plus one additional collapsible buggy or carrying basket or car seat."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重與單件上限",
+      "text": "經濟艙與豪華經濟艙每件 23 公斤，商務艙 32 公斤，超過要付費。單件超過 32 公斤，櫃檯不收，須改走貨運。",
+      "kg": 32,
+      "fee": "歐洲區內每件 50 歐元，又重又大 100 歐元；依集團運價規則，奧地利國內 45／80 歐元，長程洲際 150／300 歐元",
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "A bag of 24–32 kg or over 158 cm (up to 292 cm) is excess baggage and costs extra. Bags over 32 kg aren’t accepted at check-in."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊合計超過 158 公分算超大，要付費，上限 292 公分。",
+      "maxLinearCm": 292,
+      "fee": "歐洲區內 50 歐元，又重又大 100 歐元；依集團運價規則，長程洲際 150／300 歐元",
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "A bag of 24–32 kg or over 158 cm (up to 292 cm) is excess baggage and costs extra."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "to": [
+        "@EUROPE",
+        "GE",
+        "MA",
+        "TN"
+      ],
+      "title": "歐洲區內加購與超件費",
+      "text": "額外行李可線上加購，比機場便宜，另可能加收票務服務費。",
+      "fee": "每件線上 65–80 歐元、機場 90 歐元",
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "Second: EUR 65–80 online within Europe, EUR 90 at check-in. ... A ticket service fee may be added to excess baggage charges."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Basic 與 Light 第一件",
+      "text": "Economy Basic 與 Light 不含託運，可另購第一件 23 公斤，線上比機場便宜。Basic 的手提也只能線上加購。",
+      "families": [
+        "Basic",
+        "Economy Basic",
+        "Light",
+        "Economy Light"
+      ],
+      "fee": "歐洲區內線上 35–50 歐元、機場 65 歐元；奧地利國內線上 20–35 歐元；長程 60 歐元起",
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "On Economy Basic and Light fares the first bag costs less: EUR 35–50 online or EUR 65 at check-in within Europe, EUR 20–35 online within Austria."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滑雪裝備另加 1 套",
+      "text": "可在免費額度外再免費託運 1 套滑雪或雪板裝備，往返美國、墨西哥、中美洲的行程除外。Economy Light 與 Basic 不適用。",
+      "except": [
+        "US",
+        "MX",
+        "@CENTRAL_AMERICA"
+      ],
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "One set of ski equipment is permitted free of charge for LH/OS/SN/VL flights except for journeys from/to the USA, Mexico & Central America."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "其他運動器材",
+      "text": "依漢莎集團運價規則，高爾夫、自行車、潛水等器材在件數與重量內可算進免費額度，超出時按件收費，多數須先預訂。電動自行車不收，單件上限 32 公斤。",
+      "kg": 32,
+      "fee": "一般類：歐洲區內 80 歐元、歐洲至長程洲際 250 歐元",
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "sporting equipment is included in the free baggage allowance (FBA) if the respective limitations (with respect to number and weight) are not exceeded."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "依漢莎集團運價規則，不適合託運的樂器須事先取得同意才能帶進客艙，也可加買座位，每個座位上限 75 公斤。超過 32 公斤的大型樂器須先確認，上限長 200 公分、寬 75 公分、52 公斤。",
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "Heavy/large musical instruments generally not included in the FBA. ... Length max 200, Width max 75; Max weight (kg) 52"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "第三方資料（2026-11-04 核對官網）：每人最多 2 個行動電源，單個 100 Wh 以內，100 至 160 Wh 須事先取得同意。機上禁止使用，也不可放在頭頂置物櫃。",
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "Power banks: 2 per person, up to 100 Wh (160 Wh with approval); can’t be used in flight; not in the overhead bin."
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "會員加額",
+      "text": "依漢莎集團運價規則，HON Circle、Senator 與星空聯盟金卡會員各艙多 1 件，Frequent Traveller 只在經濟艙多 1 件。Economy Light 與 Basic 不適用，但高階會員搭洲際 Light 可在機場免費託運 1 件。",
+      "pieces": 1,
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "HON/SEN/Star GOLD travelling on a light tariff ticket on intercontinental routes can check in one bag free of charge only at the airport."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輔具",
+      "text": "依漢莎集團運價規則，需要輔具的旅客可免費攜帶 2 台輪椅或其他行動輔具，拐杖與支架也免費。輪椅須事先申請。",
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "Incapacitated passengers may carry two wheelchairs or other mobility devices they are dependent on free of charge"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "客艙可帶小型貓狗，籠子 55×40×23 公分以內，連籠 8 公斤以內，每人 1 籠，另外收費。",
+      "fee": "歐洲區內單程 80 歐元",
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "Pets in the cabin: In the cabin, EUR 80 within Europe, each way, carrier up to 55 × 40 × 23 cm, 8 kg with the carrier."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "多家航空聯程",
+      "text": "行程包含多家航空公司時，適用飛最主要航段那家的行李規則。機票或收據上寫的額度優先，有些行程會以總重表示。",
+      "source": "https://www.austrian.com/xx/en/faq-baggage",
+      "quote": "baggage rules that apply are those of the airline that flies the most significant leg of the journey"
+    },
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客滿或小型機的手提",
+      "text": "班機客滿時，航空公司可能事先寄信請旅客免費託運手提。小型機客滿時，較大的手提可能改放貨艙，下機時在機邊領回。",
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "On fully booked flights with smaller aircraft, larger bags may be checked and handed back at the aircraft steps."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "except": [
+        "JP"
+      ],
+      "title": "洲際線超件費",
+      "text": "依漢莎集團運價規則，超件費按距離分級，線上購買比機場便宜。往返美加墨的第二件另有較低的定價。日本航線費率不同。",
+      "fee": "每件線上：短程洲際 120–140 歐元、中程與美加東岸 160–180 歐元、長程與美加西岸 200–220 歐元；美加墨第二件 110 歐元",
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "Purchase via airlines' websites ... Second piece EUR 110; Extra piece: EUR 160-180 (medium intercontinental / East Coast), EUR 200-220 (long intercontinental / West Coast)"
+    },
+    {
+      "category": "route",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "title": "日本航線可能有 2 件",
+      "text": "漢莎集團運價規則給往返日本的經濟艙 2 件 23 公斤，Comfort 票種仍為 1 件，Light 不含託運。這份規則由漢莎發行，奧航官網無法核對是否相同，請以機票為準。",
+      "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+      "quote": "to/from Japan (pt 3,4): 2, 23 kg, 158 CM; pt 4 - In Economy Comfort fare, only 1x23kg is included."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提超規費用",
+      "text": "帶到登機門的行李都算手提，不論託運額度多少。不符合件數、尺寸或重量規定的，會改放貨艙並收費，只能刷信用卡。",
+      "fee": "60–110 歐元，依航線而定",
+      "source": "https://bagfacts.com/airlines/austrian-airlines/",
+      "quote": "Bags that break the rules go in the hold for EUR 60 to EUR 110, by route, paid by credit card only."
+    }
+  ],
+  "gaps": [
+    "奧航官網對自動讀取回應拒絕存取，未繞過，也未能逐頁核對原文。faq-baggage、free-baggage、票種頁與超件費頁的 quote 取自搜尋引擎摘要。",
+    "長程商務艙各票種件數與歐洲區內票種表，引用漢莎發行的集團運價規則，奧航頁面摘要只確認「商務艙 2 件 32 公斤、Business Light 1 件、Business Flex 有第二件」。",
+    "往返日本：漢莎運價規則給 Comfort 以外的經濟艙票種 2 件，奧航是否相同未能核實，因此未另列，日本航線以 1 件計。美加往返非洲、中東與印度的漢莎例外也同樣未列。",
+    "搜尋摘要顯示 Economy 票種頁把長程 Light 列在「含免費行李」標題下，與 FAQ「Economy Light 無免費託運」不同，採 FAQ。",
+    "短中程與長程的分界依漢莎運價規則的歐洲國家表，以色列、約旦、埃及、伊朗等適用洲際額度，奧航自己的定義未能核實。",
+    "豪經與商務艙的 Comfort Plus、Comfort Green、Flex 名稱沿用集團票種，未逐艙核實；來源明說只有 Light 額度較低，所以不影響額度範圍。集團新聞稿說短中程商務艙有三種票價，運價規則列出 Comfort、Comfort Green 與 Flex。",
+    "複核時奧航官網仍拒絕存取，搜尋額度也已用完，官網摘要引文無法重開核對；運價規則 PDF 與第三方頁面已重新核對。",
+    "洲際線超重、超大、超件費採漢莎發行的集團運價規則，未能與奧航官網逐項核對。"
+  ]
+}

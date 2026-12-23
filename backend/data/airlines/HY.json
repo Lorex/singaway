@@ -1,0 +1,1106 @@
+{
+ "iata": "HY",
+ "name": "烏茲別克航空",
+ "nameEn": "Uzbekistan Airways",
+ "country": "UZ",
+ "website": "https://www.uzairways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+  "https://www.uzairways.com/en/press-center/news/uzbekistan-airways-hand-baggage-regulations",
+  "https://www.uzairways.com/en/extra-baggage",
+  "https://www.uzairways.com/en/special-category-baggage",
+  "https://www.uzairways.com/en/restrictions-baggage",
+  "https://www.uzairways.com/en/carriage-special-equipment",
+  "https://www.uzairways.com/en/travelling-pets",
+  "https://www.uzairways.com/en/fare-rules-uzbekistan-airways",
+  "https://www.uzairways.com/en/fare-rules-low-cost-flights"
+ ],
+ "notes": "依官網現行額度表。往返伊斯坦堡、安卡拉、杜拜、塔什干—吉達採計重制，其他航線採計件制，實際額度以目的地城市為準。主線與 Express 航班規則不同，Express 的 Comfort 只有 1 件 23 公斤。各票種都含手提行李；Lite 不含託運。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite",
+    "Smart",
+    "Comfort"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Pro",
+    "Elite"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "Elite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Other routes | Adult and children | 2PC (x32 kg) | 1PC (x32 kg) | 1PC (x32 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Pro"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Other routes | Adult and children | 2PC (x32 kg) | 1PC (x32 kg) | 1PC (x32 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Other routes | Adult and children | 2PC (x32 kg) | 1PC (x32 kg) | 1PC (x32 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Other routes | Adult and children | 2PC (x32 kg) | 1PC (x32 kg) | 1PC (x32 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Other routes | Adult and children | 2PC (x32 kg) | 1PC (x32 kg) | 1PC (x32 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Elite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "UZ"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Direct internal routes | Adult and children | 2PC (x32 kg) | 1PC (x32 kg) | 1PC (x32 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Pro"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "UZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Direct internal routes | Adult and children | 2PC (x32 kg) | 1PC (x32 kg) | 1PC (x32 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "UZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Direct internal routes | Adult and children | 2PC (x32 kg) | 1PC (x32 kg) | 1PC (x32 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "UZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Direct internal routes | Adult and children | 2PC (x32 kg) | 1PC (x32 kg) | 1PC (x32 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "UZ"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Direct internal routes | Adult and children | 2PC (x32 kg) | 1PC (x32 kg) | 1PC (x32 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Elite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "JFK",
+    "ICN",
+    "GOI",
+    "GOX",
+    "DEL",
+    "BOM"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – New-York / Seoul / Goa / Delhi / Mumbai – Uzbekistan | 2PC (x32 kg) | 1PC (x32 kg) | 2PC (x23 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Pro"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "JFK",
+    "ICN",
+    "GOI",
+    "GOX",
+    "DEL",
+    "BOM"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – New-York / Seoul / Goa / Delhi / Mumbai – Uzbekistan | 2PC (x32 kg) | 1PC (x32 kg) | 2PC (x23 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "JFK",
+    "ICN",
+    "GOI",
+    "GOX",
+    "DEL",
+    "BOM"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – New-York / Seoul / Goa / Delhi / Mumbai – Uzbekistan | 2PC (x32 kg) | 1PC (x32 kg) | 2PC (x23 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "JFK",
+    "ICN",
+    "GOI",
+    "GOX",
+    "DEL",
+    "BOM"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – New-York / Seoul / Goa / Delhi / Mumbai – Uzbekistan | 2PC (x32 kg) | 1PC (x32 kg) | 2PC (x23 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "JFK",
+    "ICN",
+    "GOI",
+    "GOX",
+    "DEL",
+    "BOM"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – New-York / Seoul / Goa / Delhi / Mumbai – Uzbekistan | 2PC (x32 kg) | 1PC (x32 kg) | 2PC (x23 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Elite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "PEK",
+    "PKX",
+    "SZX",
+    "HGH",
+    "CAN"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Beijing / Shenzhen / Hangzhou / Guangzhou - Uzbekistan | 2PC (x32 kg) | 1PC (x32 kg) | 2PC (x32 kg) | 1PC (x32kg) | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Pro"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "PEK",
+    "PKX",
+    "SZX",
+    "HGH",
+    "CAN"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Beijing / Shenzhen / Hangzhou / Guangzhou - Uzbekistan | 2PC (x32 kg) | 1PC (x32 kg) | 2PC (x32 kg) | 1PC (x32kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "PEK",
+    "PKX",
+    "SZX",
+    "HGH",
+    "CAN"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Beijing / Shenzhen / Hangzhou / Guangzhou - Uzbekistan | 2PC (x32 kg) | 1PC (x32 kg) | 2PC (x32 kg) | 1PC (x32kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "PEK",
+    "PKX",
+    "SZX",
+    "HGH",
+    "CAN"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Beijing / Shenzhen / Hangzhou / Guangzhou - Uzbekistan | 2PC (x32 kg) | 1PC (x32 kg) | 2PC (x32 kg) | 1PC (x32kg) | -"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "PEK",
+    "PKX",
+    "SZX",
+    "HGH",
+    "CAN"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Beijing / Shenzhen / Hangzhou / Guangzhou - Uzbekistan | 2PC (x32 kg) | 1PC (x32 kg) | 2PC (x32 kg) | 1PC (x32kg) | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Elite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "scope": "international",
+   "totalKg": 50,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Istanbul – Uzbekistan | Adult and children | 50 kg | 45 kg | 40 kg | 35 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Pro"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "scope": "international",
+   "totalKg": 45,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Istanbul – Uzbekistan | Adult and children | 50 kg | 45 kg | 40 kg | 35 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Istanbul – Uzbekistan | Adult and children | 50 kg | 45 kg | 40 kg | 35 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "scope": "international",
+   "totalKg": 35,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Istanbul – Uzbekistan | Adult and children | 50 kg | 45 kg | 40 kg | 35 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Istanbul – Uzbekistan | Adult and children | 50 kg | 45 kg | 40 kg | 35 kg | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Elite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "ESB"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Ankara – Uzbekistan | Adult and children | 40 kg | 35 kg | 30 kg | 20 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Pro"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "ESB"
+   ],
+   "scope": "international",
+   "totalKg": 35,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Ankara – Uzbekistan | Adult and children | 40 kg | 35 kg | 30 kg | 20 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "ESB"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Ankara – Uzbekistan | Adult and children | 40 kg | 35 kg | 30 kg | 20 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "ESB"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Ankara – Uzbekistan | Adult and children | 40 kg | 35 kg | 30 kg | 20 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "ESB"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Ankara – Uzbekistan | Adult and children | 40 kg | 35 kg | 30 kg | 20 kg | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Elite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "DXB",
+    "DWC"
+   ],
+   "scope": "international",
+   "totalKg": 45,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Dubai – Uzbekistan | Adult and children | 45 kg | 40 kg | 35 kg | 30 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Pro"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "DXB",
+    "DWC"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Dubai – Uzbekistan | Adult and children | 45 kg | 40 kg | 35 kg | 30 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "DXB",
+    "DWC"
+   ],
+   "scope": "international",
+   "totalKg": 35,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Dubai – Uzbekistan | Adult and children | 45 kg | 40 kg | 35 kg | 30 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "DXB",
+    "DWC"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Dubai – Uzbekistan | Adult and children | 45 kg | 40 kg | 35 kg | 30 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite"
+   ],
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "DXB",
+    "DWC"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Uzbekistan – Dubai – Uzbekistan | Adult and children | 45 kg | 40 kg | 35 kg | 30 kg | -"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Elite"
+   ],
+   "from": [
+    "TAS"
+   ],
+   "to": [
+    "JED"
+   ],
+   "scope": "international",
+   "totalKg": 35,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Tashkent – Jeddah – Tashkent | Adult and children | 35 kg | 30 kg | 25 kg | 20 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Pro"
+   ],
+   "from": [
+    "TAS"
+   ],
+   "to": [
+    "JED"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Tashkent – Jeddah – Tashkent | Adult and children | 35 kg | 30 kg | 25 kg | 20 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort"
+   ],
+   "from": [
+    "TAS"
+   ],
+   "to": [
+    "JED"
+   ],
+   "scope": "international",
+   "totalKg": 25,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Tashkent – Jeddah – Tashkent | Adult and children | 35 kg | 30 kg | 25 kg | 20 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart"
+   ],
+   "from": [
+    "TAS"
+   ],
+   "to": [
+    "JED"
+   ],
+   "scope": "international",
+   "totalKg": 20,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Tashkent – Jeddah – Tashkent | Adult and children | 35 kg | 30 kg | 25 kg | 20 kg | -",
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 32 公斤。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Lite"
+   ],
+   "from": [
+    "TAS"
+   ],
+   "to": [
+    "JED"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Tashkent – Jeddah – Tashkent | Adult and children | 35 kg | 30 kg | 25 kg | 20 kg | -"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "個人物品三邊合計上限 92 公分，須放在前方座位下。",
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Main routes | Adult and children | 2PC (x10 kg) | 1PC (x10 kg) | 1PC (x8 kg) | 1PC (x8 kg) | 1PC (x8 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Pro"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "個人物品三邊合計上限 92 公分，須放在前方座位下。",
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Main routes | Adult and children | 2PC (x10 kg) | 1PC (x10 kg) | 1PC (x8 kg) | 1PC (x8 kg) | 1PC (x8 kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Elite"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "個人物品三邊合計上限 92 公分，須放在前方座位下。",
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Main routes | Adult and children | 2PC (x10 kg) | 1PC (x10 kg) | 1PC (x8 kg) | 1PC (x8 kg) | 1PC (x8 kg)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位的 2 歲以下嬰兒，搭配有託運額度的票種時，計件航線可託運 1 件 10 公斤（三邊合計 115 公分以內），伊斯坦堡、安卡拉、杜拜、吉達等計重航線為 10 公斤。Lite 票種與 Express 航班沒有嬰兒託運額度。",
+   "kg": 10,
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "Infant | 1PC (x10 kg) | 1PC (x10 kg) | 1PC (x10 kg) | 1PC (x10 kg) | -"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒推車與搖籃",
+   "text": "與 5 歲以下兒童同行時，除手提行李外，可再帶一個嬰兒搖籃或折疊推車上機，尺寸上限 55×40×23 公分（合計 118 公分）。",
+   "maxLinearCm": 118,
+   "source": "https://www.uzairways.com/en/press-center/news/uzbekistan-airways-hand-baggage-regulations",
+   "quote": "A baby travel cradle or a folding stroller, with total dimensions not exceeding 118 cm (55 × 40 × 23 cm)"
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Uzbekistan Airways Express 航班額度",
+   "text": "廉價航班 Uzbekistan Airways Express 只有經濟艙。Smart 與 Comfort 都是託運 1 件 23 公斤，Lite 不含託運；手提 1 件 8 公斤。Comfort 的額度比主線航班少。",
+   "cabins": [
+    "economy"
+   ],
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "On all directions | Adult and Child | - | - | 1PC (x23 kg) | 1PC (x23 kg) | -"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "轉機少於 24 小時的聯程",
+   "text": "全程由烏茲別克航空承運、轉機時間少於 24 小時的聯程航線，統一採計件制：Elite 2 件 32 公斤、Pro 與 Comfort 1 件 32 公斤、Smart 1 件 23 公斤、Lite 不含託運。",
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "On all through routes with a connection time of less than 24 hours"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "與其他航空公司聯運",
+   "text": "適用聯運協議的可退票票價，商務艙 2 件 32 公斤、經濟艙 1 件 32 公斤、嬰兒 1 件 10 公斤；不可退票的票價不含免費託運。",
+   "source": "https://www.uzairways.com/en/free-baggage-allowance-class-service",
+   "quote": "On Interline agreements | For refundable fares | Business class 2PC (x32 kg) | Economy class 1PC (x32 kg)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超件費",
+   "text": "計件航線每多 1 件收一個費率，依航線而定；國內線每件 10 歐元，國際線約 25 至 150 歐元，例如韓國 120 歐元、日本與歐洲 100 歐元。在官網預付可享 9 折，且須有剩餘載量才收。",
+   "fee": "國內線 10 EUR；國際線每件 25–150 EUR，紐約出發 200 USD",
+   "source": "https://www.uzairways.com/en/extra-baggage",
+   "quote": "Uzbekistan – Southeast Asia (except Kuala-Lumpur) / Japan / Europe / and back | 100 | EUR"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "UZ"
+   ],
+   "to": [
+    "IST",
+    "ESB",
+    "DXB",
+    "DWC",
+    "SHJ",
+    "JED"
+   ],
+   "title": "計重航線超重費",
+   "text": "往返伊斯坦堡、安卡拉、杜拜、沙迦、吉達的航線按公斤收費：烏茲別克出發每公斤 5 至 6 歐元，回程以美元、阿聯迪拉姆或沙烏地里亞爾計價。",
+   "fee": "每公斤 5–6 EUR；伊斯坦堡回程 6 USD、杜拜回程 30 AED、吉達回程 38 SAR",
+   "source": "https://www.uzairways.com/en/extra-baggage",
+   "quote": "From Uzbekistan to Istanbul | 6 EUR | 40.00 EUR | From Istanbul to Uzbekistan | 6 USD | 45.00 USD"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超重與 32 公斤上限",
+   "text": "官網明列單件超過 32 公斤不收。計件航線免費額度為 23 公斤的經濟艙行李，單件 24 至 32 公斤加收 0.5 個費率。同一頁的費率表另列 33 至 45 公斤的收費，與上限說明矛盾，超過 32 公斤請先向航空公司確認。",
+   "fee": "24–32 公斤每件 0.5 個該航線超件費率",
+   "source": "https://www.uzairways.com/en/extra-baggage",
+   "quote": "Baggage items weighing more than 32 kg are not accepted for carriage.",
+   "kg": 32
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件超大費",
+   "text": "三邊合計 159 至 203 公分每件加收 0.5 個費率，204 至 270 公分加收 1 個費率；超過 270 公分只能走貨運。計重航線則按件收固定費用。",
+   "maxLinearCm": 270,
+   "fee": "0.5–1 個費率；計重航線每件 40 EUR（回程 45 USD、170 AED 或 170 SAR）",
+   "source": "https://www.uzairways.com/en/extra-baggage",
+   "quote": "from 159 cm or 116 cm (for luggage of a child under 2 years old who does not occupy a separate seat) to 203 cm in the sum of three dimensions (Up to 203 cm)"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "單車、滑雪、高爾夫、衝浪、潛水等器材不計入免費額度，須另外付費。不論實際尺寸都以 158 公分計算，每套上限 32 公斤。電動或汽油單車不能託運。",
+   "kg": 32,
+   "fee": "15 公斤內 0.5 個費率、23 公斤內 1 個、32 公斤內 1.5 個",
+   "source": "https://www.uzairways.com/en/special-category-baggage",
+   "quote": "Sports equipment is not included in the free baggage allowance and is paid at the rates set for such equipment."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "長度不超過 100 公分的小型樂器 1 件，託運時不論實際尺寸都以三邊合計 158 公分的行李計算。易碎或貴重物品可事先徵得航空公司同意，另購座位帶上機。",
+   "source": "https://www.uzairways.com/en/carriage-special-equipment",
+   "quote": "1 small portable musical instrument not exceeding 100 cm in length"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶 2 個，須隨身攜帶並放在前方座位下，不能放上方置物櫃，機上不能充電，也不能拿來為其他裝置充電。100 至 160 Wh 須經航空公司同意，超過 160 Wh 不收。",
+   "source": "https://www.uzairways.com/en/restrictions-baggage",
+   "quote": "Each passenger can take no more than 2 (two) portable chargers on board the aircraft"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客自用的輪椅或輔具可免費攜帶 1 件，不占行李額度。折疊輪椅在客艙有空間時可帶上機；電動輪椅須事先取得航空公司同意並託運。",
+   "source": "https://www.uzairways.com/en/press-center/news/uzbekistan-airways-hand-baggage-regulations",
+   "quote": "If space is unavailable, the wheelchair will be accepted as registered baggage free of charge"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "UzAirPlus 會員加額",
+   "text": "UzAirPlus 銀卡會員可多帶 1 件 23 公斤託運行李，金卡會員可多帶 1 件 32 公斤。",
+   "source": "https://www.uzairways.com/en/extra-baggage",
+   "quote": "For the level SILVER- 1/23; For the level GOLD - 1/32"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "須在起飛前至少 36 小時申請並獲確認。貓、狗、鳥連籠 8 公斤內、三邊合計 115 公分內可進客艙，超過則進貨艙，上限 50 公斤。寵物不計入免費額度。飛往美國的航班不收狗，飛往阿聯的航班寵物只能走貨運。",
+   "fee": "客艙 1 個費率；貨艙 1–2 個費率",
+   "source": "https://www.uzairways.com/en/travelling-pets",
+   "quote": "must be made no later than 36 (thirty-six) hours before the scheduled flight departure"
+  }
+ ],
+ "gaps": [
+  "Express 航班的 Comfort 為 1 件 23 公斤，與主線 1 件 32 公斤不同，checked 以主線為準，無法依航班區分。",
+  "舊資料把杜拜列為計件制（阿聯全境），現行額度表為計重制，已改正；中國、印度、紐約、首爾的 Comfort/Smart 額度也已補上。",
+  "額度表沒有單列沙迦，但超重費表把沙迦列為計重航線；目前依「Other routes」套用計件額度，沙迦實際額度待確認。",
+  "手提行李公告（2026-05-15）說多件手提合計視為一件，額度表則寫 Elite 可帶 2 件各 10 公斤；採用額度表。",
+  "伊斯坦堡 A4P（A4PAX，4 至 9 人同行）促銷票另有額度：去程 35 公斤、回程 40 公斤；該促銷只在 12 月 12、13 日販售，未列入票種。",
+  "超件費表與特殊行李表的費率說明有部分文字重複或不一致，費用以付款當日報價為準。",
+  "單件上限矛盾：額度頁與超件費頁都寫超過 32 公斤不收，超件費表卻列出 33 至 45 公斤的收費，特殊器材頁則寫超過 32 公斤只能走貨運；採 32 公斤。",
+  "額度表的吉達只寫塔什干出發，超重費表另把納曼干—吉達列為計重航線；納曼干出發的額度未公布，目前套用「Other routes」。",
+  "禁限物品頁仍寫手提尺寸 56×45×25 公分，2026-05-15 公告為 55×35×25 公分；採較新的公告。"
+ ]
+}

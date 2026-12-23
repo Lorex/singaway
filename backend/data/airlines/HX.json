@@ -1,0 +1,486 @@
+{
+ "iata": "HX",
+ "name": "香港航空",
+ "nameEn": "Hong Kong Airlines",
+ "country": "HK",
+ "website": "https://www.hongkongairlines.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+  "https://content.hongkongairlines.com/zh_TW/fly-with-us/baggage/checkedbaggage",
+  "https://content.hongkongairlines.com/en_US/fly-with-us/baggage/checkedbaggage",
+  "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/handcarry",
+  "https://content.hongkongairlines.com/en_HK/valueadd/Fare_Options",
+  "https://content.hongkongairlines.com/en_HK/valueadd/PEB",
+  "https://content.hongkongairlines.com/en_HK/valueadd/cabin-baggage",
+  "https://content.hongkongairlines.com/static/pdf/Tariff_EN.pdf",
+  "https://www.hongkongairlines.com/webfile/static/pdf/EN_General_Conditions_of_Carriage_(Passenger_and_Baggage)20250716.pdf?language_id=1",
+  "https://www.stheadline.com/travel/3451018"
+ ],
+ "notes": "適用香港航空實際營運的航班，不含由其他航空公司營運的共掛航班。香港往返各區及各區之間採同一張額度表，只有經濟艙與商務艙。Basic（經濟飛）只在香港、第一區、第二區往返澳洲、加拿大、美國的航線販售並含 1 件。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "FlexiPlus",
+    "Main",
+    "Value"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "FlexiPlus",
+    "Main",
+    "Value",
+    "Basic"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Standard Economy Class",
+    "標準經濟客艙",
+    "FlexiPlus",
+    "FlexiPlus Economy Class",
+    "超級自在飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "Standard Economy Class … FlexiPlus … 2 piece(s) with 23kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main",
+    "Main Economy Class",
+    "精選經濟飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "Main … 2 piece(s) with 23kg each",
+   "notes": "官網票價選項頁仍寫香港、第一區、第二區之間為 1 件，請以機票所示額度為準。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "超值飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "Value … 1 piece(s) with 23kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Standard Economy Class",
+    "標準經濟客艙",
+    "FlexiPlus",
+    "FlexiPlus Economy Class",
+    "超級自在飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "AU",
+    "CA",
+    "US"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "Standard Economy Class … FlexiPlus … 2 piece(s) with 23kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Main",
+    "Main Economy Class",
+    "精選經濟飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "AU",
+    "CA",
+    "US"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "Main … 2 piece(s) with 23kg each"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Value",
+    "超值飛",
+    "Basic",
+    "Basic Economy Class",
+    "經濟飛"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "AU",
+    "CA",
+    "US"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://content.hongkongairlines.com/en_HK/valueadd/Fare_Options",
+   "quote": "Value / Basic (Between Hong Kong /Zone 1/ Zone 2 and Zone 4/ Zone 5) … Checked baggage 1 pc (23 kg each)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "Business | Standard Business Class / Business Plus / Business Select / Business Saver | 2 piece(s) with 32kg each"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 7,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/handcarry",
+   "quote": "1 pieces + 1 small item - Total weight allowance : 7kg / 15lbs … 56cm x 36cm x 23cm (including wheels and handles)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "totalKg": 15,
+   "totalIncludesPersonal": true,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/handcarry",
+   "quote": "1 pieces + 1 small item - Total weight allowance : 15kg / 33lbs … 56cm x 36cm x 23cm (including wheels and handles)"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒可託運 1 件行李，經濟艙 23 公斤、商務艙 32 公斤，三邊總和不超過 115 公分。占位嬰兒的額度與成人相同。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "Infant without seat: 1 piece(s) with 23kg each (Economy) / 32kg each (Business); should not be over … 115cm/45in",
+   "pieces": 1
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒用品與嬰兒車上機",
+   "text": "帶嬰兒的旅客可另帶嬰兒護理用品、機上用的食物與尿布，以及一張經核准的兒童座椅。機上空間足夠時，可帶一台可摺疊嬰兒車，須符合手提行李的尺寸與重量限制。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/handcarry",
+   "quote": "One umbrella-shaped foldable Baby stroller or any type of foldable Baby stroller, that is not exceed the standard cabin baggage size and weight limitation"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件上限與超重費",
+   "text": "單件託運行李最重 32 公斤，超過須分裝。單件超過免費額度的重量、在 32 公斤以內時加收超重費，費用依航區而定。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "The maximum weight and dimensions of any single piece of checked baggage should not be over 32kg (70lb) and 203cm / 80in",
+   "kg": 32,
+   "fee": "每件：香港往返第一區（中國大陸、台灣、日韓、東南亞等）HKD 550／USD 70、澳洲 HKD 1,140／USD 145、美加 HKD 1,300／USD 165"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李費",
+   "text": "三邊總和超過 158 公分、在 203 公分以內的託運行李，每件加收超大費，可與超重費、超件費累計。超過 203 公分不收運。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "USD220/AUD308/CAD301/HKD1730 will be collected for each baggage between 158cm/62in and 203cm/80in",
+   "fee": "每件 HKD 1,730／USD 220／CAD 301／AUD 308"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場超件費",
+   "text": "超過免費件數的行李在機場按件收費，費用依航區而定。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "4. Extra Piece Charges (total weight and dimensions within standard checked baggage allowance)",
+   "fee": "每件：香港往返第一區 HKD 870／USD 110、馬爾地夫 HKD 1,140／USD 145、澳洲 HKD 1,300／USD 165、美加 HKD 1,730／USD 220"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "網路預購加件",
+   "text": "起飛 4 小時前可在官網、App 或網路報到時預購加件，經濟艙每件 23 公斤、商務艙每件 32 公斤。每人每航段含免費額度最多託運 5 件。",
+   "source": "https://content.hongkongairlines.com/en_HK/valueadd/PEB",
+   "quote": "You may purchase prepaid excess baggage up to 4 hours before your flight to enjoy a discount.",
+   "fee": "每件：香港往返第一區 HKD 780／USD 99、澳洲 HKD 1,170／USD 149、美加 HKD 1,560／USD 198（2026 年 5 月 11 日起購買）"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "登機門手提超量",
+   "text": "在登機門被查出手提行李超大、超重或超件時須改託運並付費，不能用剩餘的免費託運額度抵扣。每人最多 2 件，每件不超過 15 公斤。免稅品也計入手提額度。",
+   "pieces": 2,
+   "kg": 15,
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/handcarry",
+   "quote": "This fee does not count towards your free checked baggage allowance. Each passenger may check in a maximum of two pieces of carry-on baggage at the boarding gate, with a maximum weight of 15 kg (33 lbs) per piece."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車、衝浪板與風浪板",
+   "text": "自行車、衝浪板與風浪板須在起飛 48 小時前預先告知，每件 23 公斤內收取處理費，超重另計。自行車須放氣並裝入硬殼箱，衝浪板每袋最多兩塊。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "Bicycles: USD 80 / CAD 112 / AUD 130 per piece (up to 23kg) … Surfboards / Windsurfing equipment: USD 100 / CAD 140 / AUD 160 per piece (up to 23kg)",
+   "fee": "自行車每件 USD 80／CAD 112／AUD 130；衝浪板、風浪板每件 USD 100／CAD 140／AUD 160"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫、滑雪、潛水等器材",
+   "text": "高爾夫、滑雪、滑水、潛水、釣魚、射箭、保齡球和曲棍球裝備可算 1 件託運行李，計入免費額度。須預先告知，潛水與滑雪裝備須在起飛 48 小時前告知，潛水氣瓶須完全洩壓。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "The following types of sports equipment can be checked as one ‘piece’ of baggage and included in your checked baggage allowance."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器加購座位",
+   "text": "大型樂器可加購座位帶進客艙，含硬殼箱不超過 136×48×44 公分、32 公斤。須在起飛 72 小時前致電客服預訂，不能在網路訂位，只限指定航線。",
+   "source": "https://content.hongkongairlines.com/en_HK/valueadd/cabin-baggage",
+   "quote": "Musical instruments … Maximum dimensions: 136 cm (height) × 48 cm (width) × 44 cm (depth) … Maximum weight (including case): 32 kg / 70 lb",
+   "kg": 32
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源和備用鋰電池只能手提，不能託運。每人最多 2 個行動電源，每個不超過 100Wh，須放在前方座位下方或椅背袋，不可放上方置物櫃，機上不可用它充電，也不可為它充電。備用鋰電池 100Wh 以下最多 20 顆，100 至 160Wh 最多 2 顆。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/handcarry",
+   "quote": "Each passenger to carry on board a maximum of two Lithium Battery Power banks and not exceeding 100Wh for each."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動代步工具與智慧行李箱",
+   "text": "平衡車、電動滑板車等鋰電池代步工具禁止手提和託運。智慧行李箱與可騎乘行李箱的電池無法拆卸就不能載運，拆下的電池須隨身帶進客艙。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/handcarry",
+   "quote": "Smart luggage with non-removable lithium batteries shall not be accepted as checked baggage or carry-on baggage."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "旅客自用的輪椅等行動輔具可免費載運，不計入行李額度。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "Mobility Aids like wheelchair that are carried by the passenger can be accepted without charge as in addition to the baggage allowance."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "金鵬俱樂部會員加額",
+   "text": "金鵬俱樂部銀卡、金卡與白金卡會員，在所購票種的額度之外可多託運 1 件。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "Passenger allow to carry extra 1 piece on top of standard checked baggage allowance",
+   "pieces": 1
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "多家航空公司聯程",
+   "text": "聯程票涉及兩家以上航空公司時，全程託運額度依最重要承運人（通常是飛長程段的航空公司）的規定。中途停留時，各段依各家自己的規定。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "the Most Significant Carrier (MSC) i.e. the carrier providing the long haul journey or longest mileage will dominate the free checked baggage allowance for the entire journey."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貓狗託運與隨行",
+   "text": "香港出發的航班只收家貓與家犬，可放貨艙，飛東京成田、大阪關西、名古屋可帶進客艙。須在起飛 7 天前向客服確認，短鼻品種不收，按超額行李收費，不適用免費額度。香港往澳洲不提供，飛往香港的寵物只能以貨運運送。",
+   "source": "https://content.hongkongairlines.com/en_HK/fly-with-us/baggage/checkedbaggage",
+   "quote": "accepts domestic cats and dogs check as cargo hold of the aircraft, or travel as cabin baggage who passenger travel to Tokyo Narita, Osaka Kansai, Nagoya"
+  }
+ ],
+ "gaps": [
+  "Main（精選經濟飛）短程件數，官網互相矛盾。託運行李頁寫各區都是 2 件，票價選項頁與美國站舊版託運頁寫香港、第一區、第二區之間 1 件。託運行李頁已納入尼泊爾與新商務票種，判斷較新，採用 2 件，並在該規則加註。",
+  "Basic 條款仍寫短程不含託運行李，但同頁表格把 Basic 限定在澳洲、美加航線。媒體報導（第三方資料，星島頭條）2025 年 4 月 30 日起已取消 0 公斤票種，因此短程沒有列 0 件。",
+  "官網沒有寫登機門改託運的現行費用，2026 年 4 月的美加運價規則列每件 HKD 500／USD 90／CAD 90。",
+  "商務艙手提：官網為 1 件加 1 個小件、合計 15 公斤。2026 年 4 月的運價規則寫 2 件、每件 7 公斤，採用官網。",
+  "美加航線的超大、超重與超件費，運價規則（超大 USD 200、超件 USD 200）與託運行李頁（皆 USD 220）不同，採用託運行李頁。",
+  "尼泊爾在免費額度表屬第一區，在超額費表屬第二區，因此尼泊爾的超額費以航空公司報價為準。",
+  "舊資料漏列北馬利安納群島、尼泊爾、區間航線以及 Value、Business Plus、Business Select、Business Saver，已補上。"
+ ]
+}

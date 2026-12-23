@@ -1,0 +1,329 @@
+{
+  "iata": "EO",
+  "name": "伊卡爾航空",
+  "nameEn": "Ikar Airlines",
+  "country": "RU",
+  "website": "https://ikar.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://ikar.aero/ru/extra-baggage",
+    "https://ikar.aero/ru/baggage/baggage",
+    "https://ikar.aero/ru/baggage/sport-equipment",
+    "https://ikar.aero/ru/baggage/dangerous-baggage",
+    "https://ikar.aero/ru/baggage/animals",
+    "https://ikar.aero/ru/families-and-children",
+    "https://pegasfly.com/page/fares-new",
+    "https://en.wikipedia.org/wiki/Ikar_(airline)",
+    "https://centreforaviation.com/news/nordwind-and-ikar-to-add-500-flights-in-dec-2026jan-2027-1379363"
+  ],
+  "notes": "2015 至 2022 年以 Pegas Fly 品牌營運，2022 年改回 Ikar，代碼仍為 EO。兼營定期航班與 Pegas Touristik 旅遊包機。以下為定期航班規則，包機額度不同，見特殊規則。官網從本機連線逾時，內容取自網際網路檔案館 2025 年 5 至 12 月的官網存檔與搜尋引擎的官網摘要，不是今日即時頁面。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Optimum",
+        "Premium"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Optimum",
+        "Premium"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Лайт",
+        "Лайт Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://ikar.aero/ru/extra-baggage",
+      "quote": "Тариф «Лайт» Экономический класс: Регистрируемый багаж - Платно"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimum",
+        "Оптимум",
+        "Оптимум Эконом",
+        "Premium",
+        "Премиум",
+        "Премиум Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://ikar.aero/ru/baggage/baggage",
+      "quote": "Оптимум Эконом, Премиум Эконом: 1 место до 20 кг, не более 203 см"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Optimum",
+        "Оптимум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "source": "https://ikar.aero/ru/extra-baggage",
+      "quote": "Тариф «Оптимум» Бизнес класс: Регистрируемый багаж 1 место до 30 кг"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Premium",
+        "Премиум"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "source": "https://ikar.aero/ru/extra-baggage",
+      "quote": "Тариф «Премиум» Бизнес класс: Регистрируемый багаж 2 места по 30 кг"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Лайт",
+        "Лайт Эконом",
+        "Optimum",
+        "Оптимум",
+        "Оптимум Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://ikar.aero/ru/baggage/baggage",
+      "quote": "Лайт Эконом, Оптимум Эконом: 1 место до 10 кг, габариты: 40х30х20см"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium",
+        "Премиум",
+        "Премиум Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "source": "https://ikar.aero/ru/baggage/baggage",
+      "quote": "Премиум Эконом: 1 место до 10 кг, габариты: 55х40х20см"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "source": "https://ikar.aero/ru/extra-baggage",
+      "quote": "Бизнес класс: Ручная кладь 1 место до 10 кг 55x40x20см"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與嬰兒車",
+      "text": "未滿 2 歲不占位的嬰兒可託運 1 件 10 公斤（三邊和 203 公分內），沒有手提額度。嬰兒車可額外免費託運。",
+      "pieces": 1,
+      "kg": 10,
+      "maxLinearCm": 203,
+      "source": "https://ikar.aero/ru/baggage/baggage",
+      "quote": "багаж - 1 место весом не более 10 кг и суммой трех измерений не более 203 см, ручная кладь - не предоставляется"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "包機行李額度",
+      "text": "包機經濟艙可託運 1 件 10 公斤，商務艙 1 件 30 公斤。兩者手提都是 1 件 10 公斤，尺寸限 40×30×20 公分。",
+      "source": "https://ikar.aero/ru/extra-baggage",
+      "quote": "Чартерные рейсы: Экономический класс Регистрируемый багаж 1 место до 10 кг; Бизнес класс 1 место до 30 кг"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李",
+      "text": "單件超過 30 公斤、不超過 50 公斤屬於超重行李，不適用免費額度，須另外付費。超過 50 公斤要改走貨運。",
+      "kg": 50,
+      "source": "https://ikar.aero/ru/baggage/baggage",
+      "quote": "массой одного места более 30 кг, но менее 50 кг, такой багаж считается тяжеловесным"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊和超過 203 公分屬於超大行李，不適用免費額度，按行李價目另外付費。",
+      "maxLinearCm": 203,
+      "source": "https://ikar.aero/ru/baggage/baggage",
+      "quote": "габариты которых в упакованном виде превышают 203 см"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "可在訂票時、訂票後或網路報到時加購，官網最多加購 3 件。價格依航線分區並定期更新，須向客服查詢。",
+      "source": "https://ikar.aero/ru/extra-baggage",
+      "quote": "устанавливается ограничение по количеству мест сверх нормы – не более 3х"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "高爾夫、曲棍球、潛水、衝浪、釣具與自行車等計入免費託運額度，超過件數或重量時付費，高爾夫等器材每套限 20 公斤。Lite 票沒有免費器材額度。",
+      "source": "https://ikar.aero/ru/baggage/sport-equipment",
+      "quote": "входят в норму бесплатного провоза багажа, предусмотренную тарифом"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "冬季雪具優惠",
+      "text": "每年 11 月 1 日至 5 月 10 日，除經濟 Lite 票外，可額外免費託運 1 套雪具，限 20 公斤。往返越南、泰國、古巴、多明尼加、約旦、塔吉克、烏茲別克、牙買加的航線不適用。",
+      "pieces": 1,
+      "kg": 20,
+      "source": "https://ikar.aero/ru/baggage/sport-equipment",
+      "quote": "С 01 ноября по 10 мая (исключение: тариф «ЛАЙТ» экономического класса)"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "行動電源只能放手提，每人最多 2 個，每個不超過 100 瓦時。不得在機上充電，起降與滑行時不得替其他裝置供電，也不得放在座位上方的行李櫃。",
+      "source": "https://ikar.aero/ru/baggage/dangerous-baggage",
+      "quote": "Перевозка зарядных устройств (Power Bank) в зарегистрированном багаже запрещена"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物須事先取得同意並另外付費，重量不計入免費託運額度。進客艙時連籠不超過 8 公斤、60×35×20 公分，每位旅客限 1 籠。導盲犬不受額度限制。",
+      "source": "https://ikar.aero/ru/baggage/animals",
+      "quote": "Максимальный вес животного вместе с переноской — 8 кг, максимальные габариты переноски 60×35×20 см"
+    }
+  ],
+  "gaps": [
+    "官網 ikar.aero 與 pegasfly.com 從本機都連線逾時，無法核對今日頁面，規則取自 2025 年存檔與搜尋摘要。",
+    "官網有英文票名 Lite、Optimum、Premium，但只見於舊網域 pegasfly.com 的票價頁。",
+    "官網說明個別航線與票種可能有例外，未列出清單。",
+    "加購行李在 2025 年 10 月的存檔有分區價目，但官網註明價格會定期更新，無法確認現行金額，因此不列。",
+    "官網提到背包也須在報到時過磅，但查不到手提以外可另帶的個人物品額度。",
+    "樂器只在舊網站 pegasfly.com 查到未標日期的規定，無法確認是否現行，因此不列。",
+    "寵物與行動電源頁沒有存檔，內容依搜尋引擎對官網頁面的摘要，未能逐字核對。"
+  ]
+}

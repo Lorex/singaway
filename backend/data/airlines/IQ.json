@@ -1,0 +1,425 @@
+{
+  "iata": "IQ",
+  "name": "哈薩克越捷航空",
+  "nameEn": "Vietjet Qazaqstan",
+  "country": "KZ",
+  "website": "https://vietjetqazaqstan.kz",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://vietjetqazaqstan.kz/en/baggage-service",
+    "https://vietjetqazaqstan.kz/en/fare-rules",
+    "https://vietjetqazaqstan.kz/en/addon-service",
+    "https://media.vietjetqazaqstan.kz/vjq-media/terms-and-conditions/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B8_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_en_20260227_8c022a2b704547c19efc71aaa0eb4f24.pdf",
+    "https://www.flyqazaq.com/"
+  ],
+  "notes": "法人為 QAZAQ AIR JSC，以 Vietjet Qazaqstan 商標營運，原 Qazaq Air 官網已導向新站。行李規則與越捷（VJ）不同，不能互相套用。Subsidized 是哈薩克政府補貼航線的票種，本資料視為國內線適用。SkyBoss 依母公司越捷的分類放在經濟艙。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco",
+        "Deluxe",
+        "SkyBoss"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco",
+        "Deluxe",
+        "SkyBoss",
+        "Subsidized"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://vietjetqazaqstan.kz/en/fare-rules",
+      "quote": "Baggage … Eco: Only for additional fee"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deluxe"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://vietjetqazaqstan.kz/en/fare-rules",
+      "quote": "1 piece up to 23 kg (≤158 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SkyBoss"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "notes": "另含 1 件運動器材。",
+      "source": "https://vietjetqazaqstan.kz/en/baggage-service",
+      "quote": "2 pieces weighing up to 23 kg with a total of three dimensions not exceeding 158 cm each + additionally 1 sports equipment"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco"
+      ],
+      "from": [
+        "KZ"
+      ],
+      "to": [
+        "KZ"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://vietjetqazaqstan.kz/en/fare-rules",
+      "quote": "Baggage … Eco: Only for additional fee"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Deluxe"
+      ],
+      "from": [
+        "KZ"
+      ],
+      "to": [
+        "KZ"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://vietjetqazaqstan.kz/en/fare-rules",
+      "quote": "1 piece up to 23 kg (≤158 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SkyBoss"
+      ],
+      "from": [
+        "KZ"
+      ],
+      "to": [
+        "KZ"
+      ],
+      "scope": "domestic",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "notes": "另含 1 件運動器材。",
+      "source": "https://vietjetqazaqstan.kz/en/baggage-service",
+      "quote": "2 pieces weighing up to 23 kg with a total of three dimensions not exceeding 158 cm each + additionally 1 sports equipment"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Subsidized"
+      ],
+      "from": [
+        "KZ"
+      ],
+      "to": [
+        "KZ"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "source": "https://vietjetqazaqstan.kz/en/baggage-service",
+      "quote": "20 kg with a total of three dimensions not exceeding 158 cm"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Eco",
+        "Deluxe",
+        "Subsidized"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "source": "https://vietjetqazaqstan.kz/en/fare-rules",
+      "quote": "1 piece up to 7 kg (56×36×23 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "SkyBoss"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "source": "https://vietjetqazaqstan.kz/en/fare-rules",
+      "quote": "1 piece up to 10 kg (56×36×23 cm)"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒與嬰兒車",
+      "text": "未滿 2 歲且不占位的嬰兒沒有免費託運與手提行李額度，但同一訂位的旅客可免費託運一台 10 公斤以內的嬰兒車。",
+      "pieces": 0,
+      "source": "https://media.vietjetqazaqstan.kz/vjq-media/terms-and-conditions/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B8_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_en_20260227_8c022a2b704547c19efc71aaa0eb4f24.pdf",
+      "quote": "A passenger traveling with a child under 2 years old in one booking can carry a baby carriage weighing up to 10 kg as luggage for free."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "KZ"
+      ],
+      "to": [
+        "KZ"
+      ],
+      "title": "加購託運：國內直飛",
+      "text": "每人最多加購 4 件。三邊合計 158 公分以內，10 公斤 6,000 堅戈、23 公斤 8,000 堅戈；215 公分以內，10 公斤 7,000 堅戈、23 公斤 9,000 堅戈。",
+      "scope": "domestic",
+      "fee": "KZT 6,000–9,000／件",
+      "source": "https://vietjetqazaqstan.kz/en/baggage-service",
+      "quote": "The maximum allowed quantity of additional baggage per passenger is 4 pieces."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運：國際直飛",
+      "text": "每人最多加購 4 件。三邊合計 158 公分以內，10 公斤 15,000 堅戈、23 公斤 18,000 堅戈；215 公分以內，10 公斤 17,000 堅戈、23 公斤 21,000 堅戈。",
+      "scope": "international",
+      "fee": "KZT 15,000–21,000／件",
+      "source": "https://vietjetqazaqstan.kz/en/baggage-service",
+      "quote": "1 piece up to 23 kg (not exceeding 158 cm in total of three dimensions) 18,000 tenge"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購手提行李",
+      "text": "直飛航班加購一件 10 公斤以內的手提行李為 10,000 堅戈；把原有額度由 7 公斤提高到 10 公斤為 5,000 堅戈。",
+      "fee": "KZT 5,000 或 10,000",
+      "source": "https://vietjetqazaqstan.kz/en/baggage-service",
+      "quote": "Increase of carry-on baggage allowance from 7 kg to 10 kg 5,000 KZT"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李",
+      "text": "單件超過 25 公斤即屬超重行李，不適用免費額度，須付費；單件超過 32 公斤不收運。",
+      "kg": 32,
+      "source": "https://media.vietjetqazaqstan.kz/vjq-media/terms-and-conditions/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B8_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_en_20260227_8c022a2b704547c19efc71aaa0eb4f24.pdf",
+      "quote": "Heavy baggage is baggage, the weight of one piece of which exceeds 25 kg, but not more than 32 kg, baggage exceeding 32 kg is not allowed for transportation."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "單件三邊合計超過 158 公分即屬超大行李，須事先取得航空公司同意並付費，最大不得超過 215 公分。",
+      "source": "https://media.vietjetqazaqstan.kz/vjq-media/terms-and-conditions/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B8_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_en_20260227_8c022a2b704547c19efc71aaa0eb4f24.pdf",
+      "quote": "the dimensions of one place of which in the sum of three dimensions exceed 158 cm, while the maximum dimensions should not exceed 215cm."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "高爾夫、自行車、潛水、衝浪板、釣具、滑雪、曲棍球等器材，國內直飛每套 12,000 堅戈，轉機聯程 15,000 堅戈，須在起飛 24 小時前申請。高爾夫球袋限 15 公斤，雪具與衝浪板限長 170 公分。SkyBoss 含 1 件。",
+      "fee": "國內直飛 KZT 12,000；轉機聯程 KZT 15,000",
+      "source": "https://vietjetqazaqstan.kz/en/addon-service",
+      "quote": "The inquiry on transportation of sports equipment is made in 24 hours before departure."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "10 公斤以內、120×50×30 公分以內的樂器可預約作為手提行李；超過 10 至 75 公斤、同尺寸以內者須加購座位放置。服務費 8,000 堅戈起。",
+      "fee": "KZT 8,000 起",
+      "source": "https://vietjetqazaqstan.kz/en/addon-service",
+      "quote": "The weight of the instrument must not exceed 10 kg, and the dimensions must not be more than 120 x 50 x 30 cm."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "只能手提，100 Wh 以內免申請，備用電池每人最多 20 顆，須個別防短路。超過 100 至 160 Wh 須事先取得同意，最多 2 顆。機上不得使用行動電源充電或為其充電。",
+      "source": "https://media.vietjetqazaqstan.kz/vjq-media/terms-and-conditions/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B8_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_en_20260227_8c022a2b704547c19efc71aaa0eb4f24.pdf",
+      "quote": "Spare batteries should only be carried in the cabin in hand luggage."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "智慧行李箱",
+      "text": "內建鋰電池且無法拆卸的智慧行李箱，手提與託運都不收。",
+      "source": "https://media.vietjetqazaqstan.kz/vjq-media/terms-and-conditions/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B8_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_en_20260227_8c022a2b704547c19efc71aaa0eb4f24.pdf",
+      "quote": "in which the lithium battery is non-removable, is not allowed to be carried on all airline flights as hand luggage or checked baggage."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與拐杖",
+      "text": "行動不便或生病旅客的藥品、輪椅與拐杖可免費運送，不計入免費行李額度。",
+      "source": "https://media.vietjetqazaqstan.kz/vjq-media/terms-and-conditions/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B8_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_en_20260227_8c022a2b704547c19efc71aaa0eb4f24.pdf",
+      "quote": "medicines, wheelchairs, and crutches are transported free of charge and are not included in the free baggage allowance."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物",
+      "text": "寵物只能進客艙，連籠 5 公斤、29×43×26 公分以內；在機場加購鄰座時放寬為 8 公斤、50×35×30 公分。國內直飛 15,000 堅戈，國際直飛 18,000 堅戈，須事先申請。每班最多 2 隻。",
+      "fee": "國內 KZT 15,000；國際 KZT 18,000",
+      "source": "https://vietjetqazaqstan.kz/en/addon-service",
+      "quote": "The weight with the bag should not exceed 5 kg , the dimensions of the cage should not exceed 29x43x26 cm ."
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "可額外隨身攜帶的物品",
+      "text": "除手提行李外，可免費攜帶女用手提包、文件夾或公事包、外套、雨傘、機上閱讀刊物、嬰兒食品與嬰兒提籃。",
+      "source": "https://media.vietjetqazaqstan.kz/vjq-media/terms-and-conditions/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B8_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_en_20260227_8c022a2b704547c19efc71aaa0eb4f24.pdf",
+      "quote": "passengers can carry the following items free of charge during boarding, disembarkation or in flight … A lady's handbag; A folder for papers; Coat or raincoat; Umbrella"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "電動代步工具",
+      "text": "平衡車、賽格威、電動獨輪車等以鋰電池驅動的小型代步工具，手提與託運都不收；拆下電池並符合鋰電池規定時才可能收運。",
+      "source": "https://media.vietjetqazaqstan.kz/vjq-media/terms-and-conditions/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8_%D0%BF%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2_%D0%B8_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%B0_en_20260227_8c022a2b704547c19efc71aaa0eb4f24.pdf",
+      "quote": "small vehicles for personal transportation (monowheels, segways/mini-segways, hoverboards, gyroscuters) powered by lithium batteries is prohibited"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "槍枝彈藥",
+      "text": "槍枝彈藥只能託運，須事先申請並持有主管機關核發的許可，國內線收費 15,000 堅戈。彈藥每人限 5 公斤。",
+      "fee": "國內線 KZT 15,000",
+      "source": "https://vietjetqazaqstan.kz/en/addon-service",
+      "quote": "Firearms and ammunition WEAP 15 000 KZT … The preliminary inquiry is required."
+    }
+  ],
+  "gaps": [
+    "運送條款（2025-10-17 核定）另列 PROMO（不含託運）與 LOYALTY（1 件 23 公斤）票種，現行票價規則頁沒有，視為目前未公開販售，未列入 familySets。",
+    "Subsidized 適用哪些航線，官網未列清單；依補貼航線性質視為國內線。",
+    "官網只列國內線的運動器材價格，國際線費用未公布。",
+    "運送條款列超重起點為 25 公斤，但行李頁未列 23 至 32 公斤的加購價格。",
+    "寵物隻數說法不一：附加服務頁寫一籠可放同胎 2 隻，運送條款寫限 1 隻。",
+    "免費個人物品未公布件數與尺寸，因此只寫在特殊規則。"
+  ]
+}

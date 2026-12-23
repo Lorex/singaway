@@ -1,0 +1,1605 @@
+{
+ "iata": "AC",
+ "name": "加拿大航空",
+ "nameEn": "Air Canada",
+ "country": "CA",
+ "website": "https://www.aircanada.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+  "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/ac_domestic_tariff_en.pdf",
+  "https://www.aircanada.com/jp/en/ado/home/book/travel-news-and-updates/baggage-fee-changes.html",
+  "https://www.aircanada.com/ca/en/aco/home/legal/products-and-services.html",
+  "https://www.aircanada.com/ca/en/aco/home/plan/baggage/checked.html",
+  "https://www.aircanada.com/ca/en/aco/home/plan/baggage/carry-on.html",
+  "https://www.aircanada.com/ca/en/aco/home/plan/baggage/special-items.html",
+  "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/travelling-with-children.html",
+  "https://www.aircanada.com/ca/en/aco/home/book/travel-news-and-updates/baggage-limit-kingston-jamaica.html",
+  "https://www.aircanada.com/ca/en/aco/home/book/fare-options-and-fees/to-international-destinations.html",
+  "https://www.aircanada.com/content/dam/aircanada/portal/data/faregrid/v2/faregrid_canada_en.json",
+  "https://www.aircanada.com/content/dam/aircanada/portal/data/faregrid/v2/faregrid_usa_en.json",
+  "https://www.aircanada.com/content/dam/aircanada/portal/data/faregrid/v2/faregrid_sun_en.json",
+  "https://www.aircanada.com/content/dam/aircanada/portal/data/faregrid/v2/faregrid_international_en.json",
+  "https://princeoftravel.com/news/air-canada-business-class-basic-premium-economy-basic-north-america/",
+  "https://princeoftravel.com/news/air-canada-launches-premium-economy-basic-and-business-class-basic-fares/"
+ ],
+ "notes": "適用加拿大航空、Air Canada Rouge 與 Air Canada Express 營運航班，按 2026 年 12 月 1 日版國際運價規則及國內運價規則整理，件數為現在新購一般機票的額度。聯程票可能改用其他航空公司的規則。Aeroplan 標準兌換票的長程線第一件也要付費，未另列票種。實際額度以行程收據為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Standard",
+    "Flex",
+    "Comfort",
+    "Latitude"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Economy Basic",
+    "Premium Economy Standard",
+    "Premium Economy Latitude"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Class Basic",
+    "Business Class Standard",
+    "Business Class Latitude"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Economy Standard",
+    "Premium Economy Latitude"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Class Standard",
+    "Business Class Latitude"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "International International January 3, 2025 75 100 Free 100 Free 100 Free Free Free Free May 14, 2026 90 120 Free 120 Free 120 Free Free Free Free",
+   "notes": "2026-05-14 起出票；跨洋、南美與第三地航線"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "International International January 3, 2025 75 100 Free 100 Free 100 Free Free Free Free May 14, 2026 90 120 Free 120 Free 120 Free Free Free Free",
+   "notes": "2026-05-14 起出票；跨洋、南美與第三地航線"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "International International January 3, 2025 75 100 Free 100 Free 100 Free Free Free Free May 14, 2026 90 120 Free 120 Free 120 Free Free Free Free",
+   "notes": "2026-05-14 起出票；跨洋、南美與第三地航線"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙",
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/ac_domestic_tariff_en.pdf",
+   "quote": "Basic $45 $60 Standard $45 $60 Flex Free $60 comfort Free Free Latitude Free Free",
+   "notes": "2026-04-13 起出票"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/ac_domestic_tariff_en.pdf",
+   "quote": "Basic $45 $60 Standard $45 $60 Flex Free $60 comfort Free Free Latitude Free Free",
+   "notes": "2026-04-13 起出票"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/ac_domestic_tariff_en.pdf",
+   "quote": "Basic $45 $60 Standard $45 $60 Flex Free $60 comfort Free Free Latitude Free Free",
+   "notes": "2026-04-13 起出票"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙",
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "US",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada Mexico / Caribbean / Central America January 3, 2025 35 50 35 50 Free 50 Free Free Free Free April 13, 2026 45 60 45 60 Free 60 Free Free Free Free",
+   "notes": "2026-04-13 起出票；含夏威夷、波多黎各與美屬維京群島"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "US",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada Mexico / Caribbean / Central America January 3, 2025 35 50 35 50 Free 50 Free Free Free Free April 13, 2026 45 60 45 60 Free 60 Free Free Free Free",
+   "notes": "2026-04-13 起出票；含夏威夷、波多黎各與美屬維京群島"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "US",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada Mexico / Caribbean / Central America January 3, 2025 35 50 35 50 Free 50 Free Free Free Free April 13, 2026 45 60 45 60 Free 60 Free Free Free Free",
+   "notes": "2026-04-13 起出票；含夏威夷、波多黎各與美屬維京群島"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "KR"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada/USA Korea February 18, 2026 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "KR"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada/USA Korea February 18, 2026 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "KR"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada/USA Korea February 18, 2026 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "PH"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada/USA Philippines January 21, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "PH"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada/USA Philippines January 21, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "PH"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada/USA Philippines January 21, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada India June 5, 2025 75 100 Free 100 Free Free Free Free Free Free",
+   "notes": "美國－印度不適用，彈性票種仍為 1 件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada India June 5, 2025 75 100 Free 100 Free Free Free Free Free Free",
+   "notes": "美國－印度不適用，彈性票種仍為 1 件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada India June 5, 2025 75 100 Free 100 Free Free Free Free Free Free",
+   "notes": "美國－印度不適用，彈性票種仍為 1 件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Europe India August 13, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Europe India August 13, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "IN"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Europe India August 13, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "BD",
+    "IR",
+    "JO",
+    "MU",
+    "PK",
+    "LK",
+    "TR"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada Algeria/Bangladesh/Iran/Jordan/ January 21, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "BD",
+    "IR",
+    "JO",
+    "MU",
+    "PK",
+    "LK",
+    "TR"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada Algeria/Bangladesh/Iran/Jordan/ January 21, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "BD",
+    "IR",
+    "JO",
+    "MU",
+    "PK",
+    "LK",
+    "TR"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada Algeria/Bangladesh/Iran/Jordan/ January 21, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "AE",
+    "OM"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada United Arab Emirates/Oman November 24, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "AE",
+    "OM"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada United Arab Emirates/Oman November 24, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "AE",
+    "OM"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada United Arab Emirates/Oman November 24, 2025 75 100 Free 100 Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada / US Algeria/Morocco/Tunisia July 3, 2025 75 100 Free Free Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "DZ",
+    "MA",
+    "TN"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada / US Algeria/Morocco/Tunisia July 3, 2025 75 100 Free Free Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "GM",
+    "SL",
+    "LR",
+    "CI",
+    "GH",
+    "TG",
+    "BJ",
+    "CM",
+    "BF",
+    "RW",
+    "CD",
+    "AO",
+    "UG",
+    "BI"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada / US Senegal/The Gambia/Guinea/Sierra August 22, 2024 75 100 Free Free Free Free Free Free Free Free",
+   "notes": "西非、中非與東非部分國家"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "GM",
+    "SL",
+    "LR",
+    "CI",
+    "GH",
+    "TG",
+    "BJ",
+    "CM",
+    "BF",
+    "RW",
+    "CD",
+    "AO",
+    "UG",
+    "BI"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada / US Senegal/The Gambia/Guinea/Sierra August 22, 2024 75 100 Free Free Free Free Free Free Free Free",
+   "notes": "西非、中非與東非部分國家"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "KE"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada / US Nigeria/Kenya September 4, 2024 75 100 Free Free Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "KE"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada / US Nigeria/Kenya September 4, 2024 75 100 Free Free Free Free Free Free Free Free"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "SN",
+    "GN",
+    "NG"
+   ],
+   "pieces": 0,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada / US Nigeria/Kenya September 4, 2024 75 100 Free Free Free Free Free Free Free Free",
+   "notes": "美國出發往這三國自 2025-10-06 起改為標準、彈性各 1 件"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "SN",
+    "GN",
+    "NG"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Canada / US Nigeria/Kenya September 4, 2024 75 100 Free Free Free Free Free Free Free Free",
+   "notes": "美國出發往這三國自 2025-10-06 起改為標準、彈性各 1 件"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Economy Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/data/faregrid/v2/faregrid_sun_en.json",
+   "quote": "Checked baggage allowance (fees are per direction): 1 bag | 2 bags | 2 bags",
+   "notes": "2026-07-27 起出票的新票種；官網只在加拿大、美國與度假航線列出 1 件，跨大西洋線為第三方資料"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Economy Standard",
+    "Premium Economy Latitude",
+    "Premium Economy (lowest)",
+    "Premium Economy (flexible)",
+    "Premium Economy Lowest",
+    "Premium Economy Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Baggage Allowance: Premium Economy 2 bags, Premium Rouge 2 bags, Business 2 bags, Signature 2 bags"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Economy Standard",
+    "Premium Economy Latitude",
+    "Premium Economy (lowest)",
+    "Premium Economy (flexible)",
+    "Premium Economy Lowest",
+    "Premium Economy Flexible"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS",
+    "AE",
+    "IL",
+    "IR"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Baggage Allowance: Premium Economy 2 bags, Premium Rouge 2 bags, Business 2 bags, Signature 2 bags",
+   "notes": "第三方資料：這些航線未販售 Basic，所以最低就是 2 件"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Economy Basic"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/data/faregrid/v2/faregrid_canada_en.json",
+   "quote": "Checked baggage allowance (fees are per direction): 1 bag | 2 bags | 2 bags",
+   "notes": "2026-07-27 起出票的新票種；官網比較表列 1 件"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Economy Standard",
+    "Premium Economy Latitude",
+    "Premium Economy (lowest)",
+    "Premium Economy (flexible)",
+    "Premium Economy Lowest",
+    "Premium Economy Flexible"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/ac_domestic_tariff_en.pdf",
+   "quote": "Premium Free Free Economy Premium Rouge Free Free Business Free Free Signature Free Free"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Class Basic"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/data/faregrid/v2/faregrid_sun_en.json",
+   "quote": "Checked baggage allowance (fees are per direction): 1 bag | 2 bags | 2 bags",
+   "notes": "2026-07-27 起出票的新票種；官網只在加拿大、美國與度假航線列出 1 件，跨大西洋線為第三方資料"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Class Standard",
+    "Business Class Latitude",
+    "Business Class (lowest)",
+    "Business Class (flexible)",
+    "Business Class Lowest",
+    "Business Class Flexible",
+    "Air Canada Signature Class Standard",
+    "Air Canada Signature Class Latitude"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Baggage Allowance: Premium Economy 2 bags, Premium Rouge 2 bags, Business 2 bags, Signature 2 bags"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Class Standard",
+    "Business Class Latitude",
+    "Business Class (lowest)",
+    "Business Class (flexible)",
+    "Business Class Lowest",
+    "Business Class Flexible",
+    "Air Canada Signature Class Standard",
+    "Air Canada Signature Class Latitude"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS",
+    "AE",
+    "IL",
+    "IR"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Baggage Allowance: Premium Economy 2 bags, Premium Rouge 2 bags, Business 2 bags, Signature 2 bags",
+   "notes": "第三方資料：這些航線未販售 Basic，所以最低就是 2 件"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Class Basic"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/data/faregrid/v2/faregrid_canada_en.json",
+   "quote": "Checked baggage allowance (fees are per direction): 1 bag | 2 bags | 2 bags",
+   "notes": "2026-07-27 起出票的新票種；官網比較表列 1 件"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Class Standard",
+    "Business Class Latitude",
+    "Business Class (lowest)",
+    "Business Class (flexible)",
+    "Business Class Lowest",
+    "Business Class Flexible",
+    "Air Canada Signature Class Standard",
+    "Air Canada Signature Class Latitude"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/ac_domestic_tariff_en.pdf",
+   "quote": "Premium Free Free Economy Premium Rouge Free Free Business Free Free Signature Free Free"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/carry-on.html",
+   "quote": "Standard item Maximum dimensions (D x W x H): 23 x 40 x 55 cm/9 x 15.5 x 21.5 in Personal item Maximum dimensions (D x W x H): 33 x 43 x 16 cm/13 x 17 x 6 in",
+   "notes": "不限重量，但須能自行放上行李架"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/carry-on.html",
+   "quote": "Standard item Maximum dimensions (D x W x H): 23 x 40 x 55 cm/9 x 15.5 x 21.5 in Personal item Maximum dimensions (D x W x H): 33 x 43 x 16 cm/13 x 17 x 6 in",
+   "notes": "不限重量，但須能自行放上行李架"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/carry-on.html",
+   "quote": "Standard item Maximum dimensions (D x W x H): 23 x 40 x 55 cm/9 x 15.5 x 21.5 in Personal item Maximum dimensions (D x W x H): 33 x 43 x 16 cm/13 x 17 x 6 in",
+   "notes": "不限重量，但須能自行放上行李架"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/carry-on.html",
+   "quote": "If you’re travelling on a Basic fare, your ticket allows you to bring one (1) personal item on board when travelling: within Canada and to/from the U.S. (including Hawaii and Puerto Rico)",
+   "notes": "2025-01-03 起出票；只能帶個人物品"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "CA"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/carry-on.html",
+   "quote": "Standard item Maximum dimensions (D x W x H): 23 x 40 x 55 cm/9 x 15.5 x 21.5 in Personal item Maximum dimensions (D x W x H): 33 x 43 x 16 cm/13 x 17 x 6 in",
+   "notes": "不限重量，但須能自行放上行李架"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "基本經濟艙"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "US",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/carry-on.html",
+   "quote": "If you’re travelling on a Basic fare, your ticket allows you to bring one (1) personal item on board when travelling: within Canada and to/from the U.S. (including Hawaii and Puerto Rico)",
+   "notes": "2025-01-03 起出票；只能帶個人物品"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex",
+    "Comfort",
+    "Economy Comfort",
+    "Latitude",
+    "Economy Latitude"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "US",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    43,
+    33,
+    16
+   ],
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/carry-on.html",
+   "quote": "Standard item Maximum dimensions (D x W x H): 23 x 40 x 55 cm/9 x 15.5 x 21.5 in Personal item Maximum dimensions (D x W x H): 33 x 43 x 16 cm/13 x 17 x 6 in",
+   "notes": "不限重量，但須能自行放上行李架"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度與推車",
+   "text": "抱在腿上的嬰兒，託運額度與收費和同行成人的票種相同。另可免費託運 1 台嬰兒車和 1 張汽車安全座椅，遊戲圍欄可替代其中一項。",
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Lap-held infants are entitled to the same baggage allowance and will be assessed the same baggage fees as the accompanying adult passenger’s fare class."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件重量上限",
+   "text": "經濟艙與豪華經濟艙單件超過 23 公斤要付超重費，最重收到 32 公斤。超過 32 公斤不能當行李託運，須改走貨運。同一件同時超重又超大只收一次費用。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/legal/products-and-services.html",
+   "quote": "Bags weighing 50 to 70 lb (23 to 32 kg) are accepted as overweight.",
+   "kg": 32,
+   "fee": "每件單程 CA$100–120（含稅）"
+  },
+  {
+   "category": "overweight",
+   "cabins": [
+    "premium_economy"
+   ],
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "CA",
+    "US",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "title": "Premium Rouge 單件可到 32 公斤",
+   "text": "運價規則另訂 Air Canada Rouge 的 Premium Rouge 艙：加拿大國內、美國、墨西哥、中美洲與加勒比海航線，每件託運行李上限為 32 公斤；往返歐洲、亞洲與南美則為 23 公斤。一般豪華經濟艙仍是 23 公斤。",
+   "kg": 32,
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "On Premium Rouge the maximum weight per baggage remains at 70 LBS (32 KGS) for Transborder, Caribbean, Mexico and Central America"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李與尺寸上限",
+   "text": "三邊總和超過 158 公分要付超大費，最大收到 292 公分，單邊長度不得超過 203 公分。超過上限須改走貨運。",
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Any item over 292 cm (115) in linear dimensions and/or 203 cm (80 in) in length will not be accepted and must be sent via Air Canada Cargo.",
+   "maxLinearCm": 292,
+   "fee": "每件單程 CA$100–120（含稅）"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "CA",
+    "US",
+    "MX",
+    "@CENTRAL_AMERICA",
+    "@CARIBBEAN"
+   ],
+   "title": "北美與加勒比海航線行李費",
+   "text": "加拿大國內，以及往返美國、墨西哥、中美洲和加勒比海，基本與標準票種第一件 45 元、第二件 60 元；彈性票種第一件免費、第二件 60 元。",
+   "source": "https://www.aircanada.com/jp/en/ado/home/book/travel-news-and-updates/baggage-fee-changes.html",
+   "quote": "Economy Basic and Standard 1st bag: CA/US$45 2nd bag: CA/US$60 Economy Flex 1st bag: Free 2nd bag: CA/US$60",
+   "cabins": [
+    "economy"
+   ],
+   "fee": "CA/US$45、60，另加稅"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "@EUROPE",
+    "@NORTHEAST_ASIA",
+    "@SOUTHEAST_ASIA",
+    "@SOUTH_ASIA",
+    "@AUSTRALIA_NZ",
+    "@PACIFIC_ISLANDS",
+    "@MIDDLE_EAST",
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA",
+    "@SOUTH_AMERICA"
+   ],
+   "title": "長程國際線行李費",
+   "text": "加拿大或美國往返歐洲、亞洲、南太平洋、中東、非洲與南美，基本票種第一件 90 元、第二件 120 元；標準與彈性票種若只含 1 件，第二件 120 元。",
+   "source": "https://www.aircanada.com/jp/en/ado/home/book/travel-news-and-updates/baggage-fee-changes.html",
+   "quote": "Economy Basic: 1st bag: CA/US$90 2nd bag: CA/US$120 Economy Standard and Flex: 1st bag: free 2nd bag: CA/US$120",
+   "cabins": [
+    "economy"
+   ],
+   "fee": "CA/US$90、120，另加稅"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "第三件起的超件費",
+   "text": "超出票種件數上限的行李按件收費：加拿大國內與美加之間每件 100 加元，其他航線每件 225 加元。已付超件費的行李不再加收超重或超大費。",
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Additional baggage pieces outside the regular baggage allowance set out above are only subject to one excess baggage fee, even if the baggage is also overweight and/or oversize.",
+   "fee": "CA$100 或 225，另加稅"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪板與雪靴袋",
+   "text": "加拿大往返歐洲、中東或非洲，除基本票種外，可在託運額度外免費帶一套滑雪板或單板加一個雪靴袋。其他航線每袋計為 1 件託運行李，同行的雪靴袋不另計，也不收超大費。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/special-items.html",
+   "quote": "On those trips and at no extra charge*, you can bring your skis or snowboard, plus one boot bag containing ski/snowboard equipment"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "每台計為 1 件託運行李，另收處理費，上限 32 公斤、三邊總和 292 公分，不再收超重或超大費。須事先登記並裝入硬殼箱，不收電動自行車。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/special-items.html",
+   "quote": "Bicycles are subject to a fee of CA/US$50.00 - $60.00",
+   "kg": 32,
+   "maxLinearCm": 292,
+   "fee": "單程 CA/US$50–60（含稅）"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板、立槳與風箏板",
+   "text": "每塊板連同槳計為 1 件託運行李，另收處理費，須先登記。長度上限 292 公分、重量 32 公斤；CRJ900 與 Dash 8-400 客機長度上限 203 公分。限制託運件數期間不收。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/special-items.html",
+   "quote": "Boards and wave skis are subject to a fee of CA/US$100.00 - $120.00",
+   "kg": 32,
+   "fee": "單程 CA/US$100–120（含稅）"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "符合手提尺寸的樂器可帶上機並計入手提件數；吉他、小提琴等弦樂器稍微超出也可，但要放得進行李架。加購座位可享公布票價五折，限高 162.5 公分、36 公斤。託運時每件計為 1 件行李。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/special-items.html",
+   "quote": "you will receive a 50% discount on any published fare (including the lowest available fare) to accommodate it in the same cabin you are travelling in"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源每人最多 2 個，每個不超過 160 Wh，只能隨身攜帶。Anker A1647、A1681、A1689 三款禁止上機。筆電、相機等電子裝置最多 15 件，也只能手提。小型客機要把手提行李改放貨艙時，須先取出行動電源與備用電池。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/special-items.html",
+   "quote": "Each passenger may bring a maximum of 2 power banks in carry-on baggage only*."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動代步工具與智慧行李箱",
+   "text": "可騎乘的電動行李箱、懸浮滑板、電動滑板車和電動自行車一律不能手提或託運。智慧行李箱託運前必須拆下電池，電池拆不下來就不收。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/special-items.html",
+   "quote": "Small lithium battery-powered vehicles are not accepted in either checked baggage or carry-on baggage"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "Aeroplan 35K 以上會員可免費託運 3 件，每件 32 公斤；25K 會員 2 件，重量依艙等。星空聯盟金卡可在票種額度外多帶 1 件，經濟艙與豪華經濟艙 23 公斤，商務艙 32 公斤。",
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "Star Gold 1 additional bag 1 additional bag 1 additional bag (50 lb/62 in) (50 lb/62 in) (70 lb/62 in)"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "加拿大與美國軍人",
+   "text": "現役、退役與後備的加拿大和美國軍人，全程搭乘加航營運航班可免費託運最多 3 件，每件 32 公斤，須在機場出示軍人證件。眷屬與同行者不適用。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/checked.html",
+   "quote": "this includes up to three checked bags, each weighing up to 32 kg (70 lb), at no additional charge",
+   "pieces": 3,
+   "kg": 32
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "KIN"
+   ],
+   "title": "牙買加京斯敦限帶一件",
+   "text": "每年 9 月 1 日至隔年 1 月 15 日，往返牙買加京斯敦的所有旅客每人最多託運 1 件行李，不分票種與艙等。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/book/travel-news-and-updates/baggage-limit-kingston-jamaica.html",
+   "quote": "All customers travelling to and from Kingston, Jamaica (KIN) are limited to one checked bag per person for travel dates between September 1 and January 15 each year.",
+   "pieces": 1
+  },
+  {
+   "category": "route",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "CU"
+   ],
+   "title": "古巴最多兩件",
+   "text": "往返古巴的旅客不論票種或會員等級，最多只能託運 2 件行李，原本的行李費仍照收。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/checked.html",
+   "quote": "TRAVEL TO CUBA: Please note that you are allowed to check a maximum of two (2) bags, regardless of the fare type selected",
+   "pieces": 2
+  },
+  {
+   "category": "route",
+   "from": [
+    "CA",
+    "US"
+   ],
+   "to": [
+    "CTS"
+   ],
+   "title": "加美出發往北海道多一件",
+   "text": "2026 年 6 月 9 日起出票，從加拿大或美國出發、至少一段經溫哥華前往北海道，標準與彈性票種第二件免費。從北海道出發的行程，第二件仍收 120 元。",
+   "source": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf",
+   "quote": "2nd free bag on Standard and Flex fares only applies to itineraries with an initial departing point from Canada or the US.",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Standard",
+    "Economy Standard",
+    "Flex",
+    "Economy Flex"
+   ]
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "聯程票適用哪家規則",
+   "text": "起點或終點在加拿大、美國的行程，全程用第一段營運航空公司的行李規則。其他行程用第一個跨洲航段的營運航空公司規則。持基本票種轉乘長程國際線時，仍可帶 1 件手提行李。",
+   "source": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/checked.html",
+   "quote": "The airline operating your first flight segment determines which baggage rules apply to your entire trip."
+  }
+ ],
+ "gaps": [
+  "舊資料漏列多條航線例外：韓國、菲律賓、印度等線彈性票種應為 2 件，非洲多國標準票種也是 2 件，已依國際運價規則改正並補上加勒比海、墨西哥與中美洲。",
+  "官網票種比較頁仍顯示調漲前的行李費 CA$35／50，且收費總覽頁寫 Comfort 第二件要 50 元；運價規則與比較頁都列 Comfort 2 件免費，件數採運價規則，金額採 2026 年 4、5 月公告。",
+  "阿爾及利亞、摩洛哥、突尼西亞在運價規則表中出現兩次，標準票種分別為 1 件與 2 件，採較新的 2025 年 7 月版本（2 件）。",
+  "官網行李試算器需要逐一輸入行程，未逐線核對；京斯敦以外的季節性限件航線沒有完整公開清單。",
+  "豪經與商務艙 Basic 的 1 件額度，官網比較表只在加拿大、美國、度假航線列出。第三方指跨大西洋線也有販售且為 1 件，跨太平洋、阿聯、以色列、伊朗未販售，故亞太線只列 2 件；若日後開賣須更新。",
+  "印度航線是否販售豪經與商務艙 Basic 查無明確資料，保留 1 至 2 件的範圍。",
+  "國內與國際運價規則都寫 Premium Rouge 在北美與加勒比海線單件上限 32 公斤，但官網票種表已無此名稱，因此只寫在特殊規則，不列為現行票種。"
+ ]
+}

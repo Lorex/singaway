@@ -1,0 +1,238 @@
+{
+ "iata": "LK",
+ "name": "寮國天空航空",
+ "nameEn": "Lao Skyway",
+ "country": "LA",
+ "website": "https://www.laoskyway.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.laoskyway.com/terms&conditions",
+  "https://m.laoskyway.com/search-result",
+  "https://www.laoskyway.com/flight_schedule",
+  "https://www.laoskyway.com/about-us-FleetInfo"
+ ],
+ "notes": "只飛寮國國內線，全經濟艙，票種為 PROMOTION、LOVE、ROGER、BASE、FLEXI。一般航線（MA60 機型）採官網訂票系統的票價條款，查詢日為 2026-12-23。永珍－豐沙里（PCQ，LK202、LK203）使用 Cessna 208 小飛機，額度較低，依官網條款以航班號碼認定。沙耶武里（ZBY，Cessna 208）與車邦（Sepon，L410）也用小飛機，官網沒有明列額度，因此不納入本檔。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "LA"
+   ],
+   "to": [
+    "LA"
+   ],
+   "scope": "domestic",
+   "except": [
+    "ZBY"
+   ],
+   "totalKg": 20,
+   "pieces": 2,
+   "maxLinearCm": 158,
+   "notes": "單件不得超過 20 公斤。",
+   "source": "https://m.laoskyway.com/search-result",
+   "quote": "20 Kg baggage allowance, maximum 2 pieces. … Each checked bag should not exceed 20kg and a total dimension limit of 158cm."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "VTE"
+   ],
+   "to": [
+    "PCQ"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "source": "https://www.laoskyway.com/terms&conditions",
+   "quote": "LK 200, LK 201, LK 202 and LK 203. Free Baggage Allowance of less than 10kg is included per Passenger(Adult or Child) excluding infant"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "LA"
+   ],
+   "to": [
+    "LA"
+   ],
+   "scope": "domestic",
+   "except": [
+    "ZBY"
+   ],
+   "pieces": 1,
+   "totalKg": 6,
+   "maxCm": [
+    55,
+    35,
+    15
+   ],
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://m.laoskyway.com/search-result",
+   "quote": "Carry-on Baggage: Maximum dimensions of 55cm x 35cm x 15cm and Maximum weight: 6kg",
+   "notes": "2 件為手提行李與電腦包、手提包等小件，合計 6 公斤。尺寸取自訂票系統的票價條款。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "VTE"
+   ],
+   "to": [
+    "PCQ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 5,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://www.laoskyway.com/terms&conditions",
+   "quote": "For Passenger on Flight number: LK 200, LK 201, LK 202 and LK 203. The total weight of both pieces must not exceed 5kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "VTE"
+   ],
+   "to": [
+    "PCQ"
+   ],
+   "title": "豐沙里航線小飛機額度較低",
+   "text": "永珍往返豐沙里（PCQ）的 LK202、LK203 使用 Cessna 208 小飛機，每人免費託運 10 公斤，手提 2 件合計 5 公斤。",
+   "kg": 10,
+   "source": "https://www.laoskyway.com/terms&conditions",
+   "quote": "LK 200, LK 201, LK 202 and LK 203. Free Baggage Allowance of less than 10kg is included per Passenger"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李額度",
+   "text": "嬰兒的託運與手提行李合計最多 7 公斤。",
+   "kg": 7,
+   "source": "https://www.laoskyway.com/terms&conditions",
+   "quote": "Free Baggage Allowance per Passenger infant: Checked baggage and hand baggage total weight of both baggage must not exceed 7kg"
+  },
+  {
+   "category": "child",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "兒童與成人額度相同",
+   "text": "兒童旅客的免費託運額度與成人相同，嬰兒另計。",
+   "source": "https://www.laoskyway.com/terms&conditions",
+   "quote": "is included per Passenger(Adult or Child) excluding infant"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李費",
+   "text": "超出免費額度的行李每公斤收 12,000 基普，而且不保證同班機運送，須視該班機載重而定。",
+   "fee": "LAK 12,000／公斤",
+   "source": "https://www.laoskyway.com/terms&conditions",
+   "quote": "Excess baggage will be charged 12,000 LAK per Kilogram and will not be guaranteed to be transported on the same flight."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "PCQ",
+    "ZBY"
+   ],
+   "title": "單件重量上限 20 公斤",
+   "text": "每件託運行李不得超過 20 公斤。",
+   "kg": 20,
+   "source": "https://m.laoskyway.com/search-result",
+   "quote": "Each checked bag should not exceed 20kg and a total dimension limit of 158cm."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "except": [
+    "PCQ",
+    "ZBY"
+   ],
+   "title": "單件尺寸上限 158 公分",
+   "text": "每件託運行李三邊合計不得超過 158 公分。",
+   "source": "https://m.laoskyway.com/search-result",
+   "quote": "Each checked bag should not exceed 20kg and a total dimension limit of 158cm."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貴重與易碎物品不建議託運",
+   "text": "現金、珠寶、電腦、相機、有價證券與護照等物品不建議託運。放進託運行李時，旅客須自行承擔風險。",
+   "source": "https://www.laoskyway.com/terms&conditions",
+   "quote": "Passengers are strongly advised not to check-in such items as baggage. … at their own risk."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行李遺失與損壞賠償上限",
+   "text": "託運行李損壞的賠償上限為 120,000 基普；遺失時每公斤最多賠 80,000 基普，總額不超過 480,000 基普。",
+   "source": "https://www.laoskyway.com/terms&conditions",
+   "quote": "not more than 80,000 LAK per Kilogram of checked baggage and in any case not more than 480,000 LAK in total"
+  }
+ ],
+ "gaps": [
+  "PROMOTION、LOVE、ROGER 在本次核對的航班都已售完，只重新看到 BASE 與 FLEXI 的條款，兩者額度相同。條款頁的 20 公斤規定未區分票種，因此同艙視為一致。",
+  "條款頁以航班號碼列額度（LK206 至 LK265 等），沒有更新到現行所有班號，也沒有標示日期。永珍－桑怒 LK232、永珍－川壙 LK212 已用訂票系統核對為 20 公斤。",
+  "沙耶武里（ZBY，LK204，Cessna 208）與車邦（Sepon，LK222 至 LK229，L410，機場沒有 IATA 代碼）在官網沒有明列額度，也查不到可售班次。",
+  "超重費每公斤 12,000 基普出自未標示日期的條款頁，現行金額可能不同。",
+  "官網查不到行動電源、運動器材、樂器、輪椅與寵物的行李規定。"
+ ]
+}

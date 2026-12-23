@@ -1,0 +1,450 @@
+{
+ "iata": "XK",
+ "name": "Air Corsica",
+ "nameEn": "Air Corsica",
+ "country": "FR",
+ "website": "https://www.aircorsica.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+  "https://www.aircorsica.com/bagages/materiel-sportif-bagages-volumineux.html",
+  "https://www.aircorsica.com/transport-des-animaux.html",
+  "https://www.aircorsica.com/sites/default/files/inline-files/conditions-transport-batterie-piles-lithium.pdf",
+  "https://www.aircorsica.com/assistance-aux-voyageurs/voyage-en-famille.html",
+  "https://www.aircorsica.com/nos-destinations.html",
+  "https://www.aircorsica.com/tarif-resident-corse.html",
+  "https://www.aircorsica.com/flights/pricing-range"
+ ],
+ "notes": "科西嘉島的航空公司，全經濟艙，票種為 Light、Standard、Top。法國國內線與歐洲線額度大致相同，唯獨 Light 在科西嘉往返巴黎、馬賽、尼斯的航線含託運。與法航共掛班號的航班，行李依實際執飛公司的規則。手提重量上限因機型而異，本檔採較嚴的 ATR 72 標準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Standard",
+    "Top"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Low"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "billet de la gamme « Light » n’ont pas de bagage en soute inclus dans le prix du billet"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Med"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "Les passagers qui disposent d’un billet de la gamme « Standard » ont droit à un bagage en soute de 23kg inclus dans le prix du billet."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Top"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "Les passagers qui disposent d’un billet de la gamme « Top » ont droit à deux bagages en soute de 23kg chacun inclus dans le prix du billet."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Low"
+   ],
+   "from": [
+    "AJA",
+    "BIA",
+    "CLY",
+    "FSC"
+   ],
+   "to": [
+    "ORY",
+    "CDG",
+    "MRS",
+    "NCE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircorsica.com/flights/pricing-range",
+   "quote": "Marseille / Nice, Paris-Orly, Paris-CDG: LIGHT – Hold baggage of 23kg each: 1"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard",
+    "Med"
+   ],
+   "from": [
+    "AJA",
+    "BIA",
+    "CLY",
+    "FSC"
+   ],
+   "to": [
+    "ORY",
+    "CDG",
+    "MRS",
+    "NCE"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "Les passagers qui disposent d’un billet de la gamme « Standard » ont droit à un bagage en soute de 23kg inclus dans le prix du billet."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Top"
+   ],
+   "from": [
+    "AJA",
+    "BIA",
+    "CLY",
+    "FSC"
+   ],
+   "to": [
+    "ORY",
+    "CDG",
+    "MRS",
+    "NCE"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "Les passagers qui disposent d’un billet de la gamme « Top » ont droit à deux bagages en soute de 23kg chacun inclus dans le prix du billet."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 1,
+   "notes": "8 公斤為 ATR 72 的上限，A320 可到 12 公斤。個人物品如手提包、相機或小型筆電，須能放進前方座椅下。",
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "maximum de 8 kg sur les appareils de type ATR 72 et de 12 kg AIRBUS A320"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "ATR 72 手提限制",
+   "text": "搭乘 ATR 72 時手提最重 8 公斤，A320 為 12 公斤。ATR 72 客艙置物空間有限，手提行李可能在登機時收進貨艙，落地後在機邊交還。",
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "maximum de 8 kg sur les appareils de type ATR 72 et de 12 kg AIRBUS A320"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "Standard 與 Top 票種，未滿 2 歲不占位的嬰兒可免費託運 1 件 10 公斤行李，另加汽車座椅、傘車或可完全折疊的嬰兒車。Light 票種不含，但科西嘉往返馬賽、尼斯與巴黎奧利的公共服務航線除外。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "un enfant de moins de 2 ans qui n’a pas réservé de siège peut transporter gratuitement en soute un bagage de 10kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "FR"
+   ],
+   "to": [
+    "FR"
+   ],
+   "title": "法國國內線加購行李",
+   "text": "巴黎以外的法國國內線，第 1 件加購 30 歐元，第 2 件起每件 55 歐元。起飛前 24 小時內購買，每件多 10 歐元。",
+   "scope": "domestic",
+   "fee": "第 1 件 30 歐元，第 2 件起 55 歐元",
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "le premier bagage excédentaire est facturé 30€* (ou 40 € si achat effectué à moins de 24h du départ), le deuxième bagage 55€",
+   "except": [
+    "ORY",
+    "CDG"
+   ]
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "AJA",
+    "BIA",
+    "CLY",
+    "FSC"
+   ],
+   "to": [
+    "ORY",
+    "CDG"
+   ],
+   "title": "巴黎航線加購行李",
+   "text": "科西嘉往返巴黎的航線，每件加購 70 歐元，起飛前 24 小時內購買為 80 歐元。由法航執飛的航班須向法航購買。",
+   "fee": "每件 70 歐元，24 小時內 80 歐元",
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "le premier bagage excédentaire est facturé 70€ (ou 80 € si achat effectué à moins de 24h du départ)"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "歐洲線加購行李",
+   "text": "法國以外的歐洲航線，每件加購 55 歐元，起飛前 24 小時內購買為 65 歐元。",
+   "scope": "international",
+   "fee": "每件 55 歐元，24 小時內 65 歐元",
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "le premier bagage supplémentaire est facturé 55€ (ou 65 € si achat effectué à moins de 24h du départ)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "每件超過 23 公斤須付超重費，最重 32 公斤，再重只能走貨運。每人全部託運行李合計不得超過 200 公斤。",
+   "kg": 32,
+   "fee": "國內線 20 歐元，歐洲線 30 歐元；起飛前 24 小時內各加 10 歐元",
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "Chaque pièce de bagage en soute ne doit pas peser plus de 32 kg (70,5 lbs)."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分須付超大費。可收的最大尺寸依機型而定，ATR 72 為 190 公分，A320 為 323 公分。",
+   "fee": "國內線 20 歐元，歐洲線 55 歐元；起飛前 24 小時內各加 10 歐元",
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "varient de 190 cm (74 inches) sur ATR72 à 323 cm (127 inches) sur Airbus A320"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "非電動自行車不算在免費額度內，須在 48 小時前徵得同意並裝入硬箱，含包裝限 23 公斤，超重另收費，超過 32 公斤只能走貨運。電動自行車禁止託運。",
+   "kg": 23,
+   "fee": "每航段國內線 40 歐元，歐洲線 75 歐元",
+   "source": "https://www.aircorsica.com/bagages/materiel-sportif-bagages-volumineux.html",
+   "quote": "Les frais supplémentaires, pour le transport de votre vélo ou tandem, s’élèvent par tronçon à : Vols en France métropolitaine hors vols Paris: 40€"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫、滑雪與潛水裝備",
+   "text": "高爾夫、滑雪、雪板與潛水裝備（不含氣瓶）可當作 1 件一般託運行李，限 23 公斤，須在 48 小時前徵得同意，超出額度則付超件費。空的壓縮空氣瓶另外收費。滑雪裝備最長 300 公分。",
+   "kg": 23,
+   "source": "https://www.aircorsica.com/bagages/materiel-sportif-bagages-volumineux.html",
+   "quote": "Un équipement de golf, transporté uniquement en soute, est considéré comme un bagage standard inclus gratuitement dans le prix du billet.",
+   "fee": "空氣瓶每航段國內線 20 歐元，巴黎與歐洲線 40 歐元"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板不可上 ATR 72",
+   "text": "衝浪板、風箏衝浪板、風帆板與長板不能由 ATR 72 載運。A320 上可當作 1 件一般託運行李，限 23 公斤、300 公分，須在 48 小時前徵得同意。",
+   "kg": 23,
+   "source": "https://www.aircorsica.com/bagages/materiel-sportif-bagages-volumineux.html",
+   "quote": "Le transport de ces équipements est interdit sur nos ATR72."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器三邊合計 115 公分內可代替手提行李上機。託運須用硬盒，長度 100 公分、23 公斤內算 1 件行李。較大樂器可另購座位，限長 140 公分、46 公斤，須在 48 小時前申請。",
+   "source": "https://www.aircorsica.com/bagages/materiel-sportif-bagages-volumineux.html",
+   "quote": "Les dimensions totales ne doivent pas dépasser 115 cm (L+l+h)."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池只能隨身，不可託運。100 Wh 以下限個人使用數量，100 至 160 Wh 每人最多 2 個，超過 160 Wh 不得攜帶。電極須做好絕緣。",
+   "source": "https://www.aircorsica.com/sites/default/files/inline-files/conditions-transport-batterie-piles-lithium.pdf",
+   "quote": "Batteries supplémentaires de rechange (y compris les chargeurs externes de type Power Bank) : 2 par personne maximum"
+  },
+  {
+   "category": "member",
+   "from": [
+    "AJA",
+    "BIA",
+    "CLY",
+    "FSC"
+   ],
+   "to": [
+    "ORY",
+    "CDG"
+   ],
+   "title": "藍天飛行會員加額",
+   "text": "法荷航藍天飛行（Flying Blue）銀卡、金卡、白金卡會員，在科西嘉往返巴黎的航線可多免費託運 1 件 23 公斤行李。",
+   "pieces": 1,
+   "kg": 23,
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "bénéficient gratuitement d’une pièce de bagage supplémentaire de 23kg sur les vols entre Paris (Orly et Roissy-Charles De Gaulle) et la Corse"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "科西嘉居民與 PRIMA 票價",
+   "text": "科西嘉居民票價含 1 件 23 公斤託運，居民學生票價含 2 件。PRIMA 會員票價含 2 件 23 公斤。這些票價須具備資格才能購買。",
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "Les passagers qui disposent d’un billet au « Tarif Résident Corse » ont droit à un bagage en soute de 23kg inclus dans le prix du billet."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貓狗載運",
+   "text": "小型貓狗可付費進客艙，連袋最重 8 公斤，三邊合計 115 公分內，不可用硬籠，每人 1 隻。8 至 75 公斤走貨艙，名額有限，短鼻犬貓不收貨艙。訂位時就要告知。",
+   "kg": 8,
+   "source": "https://www.aircorsica.com/transport-des-animaux.html",
+   "quote": "dont les trois dimensions n’excèdent pas 115cm et d’un poids inférieur ou égal à 8 kg (contenant et animal inclus)",
+   "except": [
+    "GB"
+   ],
+   "fee": "客艙國內線 30、巴黎與歐洲線 40 歐元；貨艙國內線與歐洲線 40、巴黎 60 歐元；24 小時內各加 10 歐元"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "GB"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "英國航線不收寵物",
+   "text": "往返英國的航班，客艙與貨艙都不接受寵物，只有導盲犬可進客艙。",
+   "source": "https://www.aircorsica.com/transport-des-animaux.html",
+   "quote": "Le transport des animaux n’est pas autorisé en cabine comme en soute. Seuls les chiens guide d'aveugle seront acceptés en cabine."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動代步工具",
+   "text": "懸浮滑板、電動單輪車、平衡車等電動代步工具，手提與託運都禁止。",
+   "source": "https://www.aircorsica.com/bagages/bagages-cabine-soute.html",
+   "quote": "Moyens de locomotion auto-stabilisés électroniques comme les Hoverboards, les gyroroues, les gyropodes…"
+  }
+ ],
+ "gaps": [
+  "票價條件頁英文版把其他航線的票種寫成 Low、Med、Top，行李頁寫成 Light、Standard、Top，額度相同，本檔兩種名稱都收。",
+  "運動器材頁所列歐洲線超重費多為 55 歐元，行李頁為 30 歐元，本檔一般行李採行李頁金額。",
+  "嬰兒手提重量，行李頁為 8 或 12 公斤，家庭旅遊頁為 10 公斤，兩者不一致，未收錄。",
+  "鋰電池說明是 2015 年製作、2017 年修改的官方 PDF，未提到機上能否使用行動電源。",
+  "英文行李頁的超件與超重費仍是舊價，本檔採法文頁 2023 年 10 月 25 日起的價格。"
+ ]
+}

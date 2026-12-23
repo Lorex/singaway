@@ -1,0 +1,658 @@
+{
+  "iata": "G3",
+  "name": "高爾航空",
+  "nameEn": "GOL Linhas Aéreas",
+  "country": "BR",
+  "website": "https://www.voegol.com.br",
+  "status": "active",
+  "sources": [
+    "https://www.voegol.com.br/informacoes/tarifas",
+    "https://www.voegol.com.br/clientes-gol-dvn",
+    "https://www.voegol.com.br/cliente-gol-old",
+    "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+    "https://www.voegol.com.br/informacoes/bagagem/bagagem-de-m%C3%A3o",
+    "https://www.voegol.com.br/informacoes/bagagem/bagagem-diferenciada",
+    "https://www.voegol.com.br/informacoes/bagagem/excesso-de-peso",
+    "https://www.voegol.com.br/informacoes/bagagem/benef%C3%ADcios-smiles",
+    "https://www.voegol.com.br/informacoes/bagagem/viagem-por-parceiras",
+    "https://www.voegol.com.br/informacoes/bagagem/artigos-permitidos-restritos-e-proibidos",
+    "https://www.voegol.com.br/viagem-com-beb%C3%AAs-de-colo",
+    "https://www.voegol.com.br/dog-cat-cabine",
+    "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+    "https://www.voegol.com.br/informacoes/tarifas-premium-economy-antes-dezembro-2026",
+    "https://www.voegol.com.br/informacao-legal/taxa-de-servico-opcional/"
+  ],
+  "notes": "適用高爾自營航班。國內線賣 Light、Classic、Flex 與 Gol Premium，國際線另有 Basic 與 Business INSIGNIA。Gol Premium 在 2026 年 12 月前稱為 Premium Economy，額度相同。由合作航空執飛的航段改用該航空的規則。加購價同時列巴西里爾與美元，美元價適用巴西以外的銷售點。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Classic",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Light",
+        "Classic",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Gol Premium"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business INSIGNIA Classic",
+        "Business INSIGNIA Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light"
+      ],
+      "from": [
+        "BR"
+      ],
+      "to": [
+        "BR"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "Sem bagagem inclusa"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "BR"
+      ],
+      "to": [
+        "BR"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "1ª bagagem de 23 kg inclusa"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Gol Premium",
+        "Premium Economy"
+      ],
+      "from": [
+        "BR"
+      ],
+      "to": [
+        "BR"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "1ª bagagem de 23 kg inclusa"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "Sem bagagem inclusa"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "1ª bagagem de 23 kg inclusa"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Gol Premium",
+        "Premium Economy"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "1ª bagagem de 23 kg inclusa"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business INSIGNIA Classic",
+        "INSIGNIA Business Classic",
+        "Business INSIGNIA Flex",
+        "INSIGNIA Business Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxCm": [
+        80,
+        50,
+        28
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "1ª e 2ª bagagens de 32 kg inclusas"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "BR"
+      ],
+      "to": [
+        "BR"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 10,
+      "personalCm": [
+        43,
+        32,
+        22
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-de-m%C3%A3o",
+      "quote": "1 Mala pequena até 12 kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Gol Premium",
+        "Premium Economy"
+      ],
+      "from": [
+        "BR"
+      ],
+      "to": [
+        "BR"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 10,
+      "personalCm": [
+        43,
+        32,
+        22
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-de-m%C3%A3o",
+      "quote": "1 Mala pequena até 12 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Classic",
+        "Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 10,
+      "personalCm": [
+        43,
+        32,
+        22
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-de-m%C3%A3o",
+      "quote": "1 Mala pequena até 12 kg"
+    },
+    {
+      "cabin": "premium_economy",
+      "families": [
+        "Gol Premium",
+        "Premium Economy"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 10,
+      "personalCm": [
+        43,
+        32,
+        22
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-de-m%C3%A3o",
+      "quote": "1 Mala pequena até 12 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 10,
+      "personalCm": [
+        43,
+        32,
+        22
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-de-m%C3%A3o",
+      "quote": "A compra da franquia da mala pequena está disponível somente para a tarifa Basic."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business INSIGNIA Classic",
+        "INSIGNIA Business Classic",
+        "Business INSIGNIA Flex",
+        "INSIGNIA Business Flex"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        55,
+        35,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 10,
+      "personalCm": [
+        43,
+        32,
+        22
+      ],
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-de-m%C3%A3o",
+      "quote": "1 Mala pequena até 12 kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "BR"
+      ],
+      "to": [
+        "BR"
+      ],
+      "title": "國內線嬰兒用品",
+      "text": "帶不占位嬰兒搭國內線，可免費託運一台推車、一個嬰兒提籃或一張汽車安全座椅，三者擇一，推車可推到機門再託運。其他物品計入同行大人的額度。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "pode despachar uma cadeirinha de automóvel OU um carrinho … OU um bebê conforto por criança como franquia extra, sem cobranças",
+      "scope": "domestic"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線嬰兒用品",
+      "text": "帶不占位嬰兒搭國際線，可多帶一個 10 公斤以內的包包，並免費託運推車、嬰兒提籃或汽車安全座椅其中一件。完全可折疊的傘車在機上有空間時可帶進客艙。",
+      "source": "https://www.voegol.com.br/viagem-com-beb%C3%AAs-de-colo",
+      "quote": "01 bolsa ou mochila até 10kg",
+      "scope": "international"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "BR"
+      ],
+      "to": [
+        "BR"
+      ],
+      "title": "國內線加購託運行李",
+      "text": "每件 23 公斤以內。線上越早買越便宜，機場櫃檯最貴。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "No aeroporto R$ 300 | USD 80; R$ 330 | USD 100; R$ 390 | USD 125",
+      "scope": "domestic",
+      "kg": 23,
+      "fee": "第 1 件 R$175–300，第 2 件 R$220–330，第 3 至 5 件每件 R$250–390"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "BR"
+      ],
+      "to": [
+        "@SOUTH_AMERICA"
+      ],
+      "title": "南美線加購託運行李",
+      "text": "巴西往返南美其他國家，每件 23 公斤以內，價格依購買時間而定。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "América do Sul … No aeroporto R$ 730 | USD 160; R$ 870 | USD 190; R$ 1030 | USD 225",
+      "scope": "international",
+      "kg": 23,
+      "fee": "第 1 件 R$360–730，第 2 件 R$495–870，第 3 至 5 件每件 R$630–1,030"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "BR"
+      ],
+      "to": [
+        "US",
+        "@EUROPE",
+        "@CARIBBEAN"
+      ],
+      "scope": "international",
+      "title": "美國、歐洲與加勒比海線加購託運行李",
+      "text": "巴西往返美國、歐洲與加勒比海，每件 23 公斤以內，價格依購買時間而定，機場櫃檯最貴。第 2 件為加勒比海 R$495–960、美國 R$495–1,250、歐洲 R$585–1,350；第 3 至 5 件更貴，每件最高 R$1,380、R$1,500、R$1,750。",
+      "kg": 23,
+      "fee": "第 1 件：加勒比海 R$380–780，美國 R$380–900，歐洲 R$405–1,000",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-despachada",
+      "quote": "Estados Unidos … R$ 900 | USD 200; R$ 1250 | USD 275; R$ 1500 | USD 350"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Basic 加購登機箱",
+      "text": "國際線 Basic 只含一個可放座位下的包包，要帶 12 公斤以內的登機箱須加購，最晚起飛前 1 小時在線上購買。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-de-m%C3%A3o",
+      "quote": "América do Sul … R$ 415,00 USD 85; Estados Unidos … R$ 600,00 USD 120",
+      "cabins": [
+        "economy"
+      ],
+      "families": [
+        "Basic"
+      ],
+      "scope": "international",
+      "kg": 12,
+      "fee": "南美 USD 40–85，加勒比海 USD 45–110，美國與歐洲 USD 50–120"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "每人託運件數上限",
+      "text": "每位旅客最多託運 5 件，一般行李與特殊行李合併計算，其中特殊行李最多加購 3 件。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-diferenciada",
+      "quote": "O limite total de volumes para despachar permitidos por pessoa é de 5 peças",
+      "pieces": 5
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "BR"
+      ],
+      "to": [
+        "BR"
+      ],
+      "title": "國內線超重",
+      "text": "單件超過 23 公斤收固定超重費，單件上限 45 公斤。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/excesso-de-peso",
+      "quote": "Para viagens dentro do Brasil, o limite a ser despachado é de 45 kg",
+      "scope": "domestic",
+      "kg": 45,
+      "fee": "23–32 公斤 R$275／USD 70；33–45 公斤 R$350／USD 70"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線超重",
+      "text": "單件超過 23 公斤收固定超重費，單件上限 32 公斤，超過不收。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/excesso-de-peso",
+      "quote": "para viagens internacionais, o limite é de 32 kg",
+      "scope": "international",
+      "kg": 32,
+      "fee": "南美與加勒比海 R$720／USD 160，美國 R$720／USD 180，歐洲 R$855／USD 190"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大與特殊行李",
+      "text": "一般行李箱每件最大 80×50×28 公分。超過者以特殊行李計費，三邊合計上限 292 公分，再大只能改走貨運。票價內含的免費件數與會員優惠都不能抵用。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-diferenciada",
+      "quote": "A bagagem pode ter até 292 cm, considerando a soma dos lados A + B + C",
+      "maxLinearCm": 292,
+      "fee": "國內 R$250–390，南美 R$630–1,030，加勒比海 R$630–1,380，美國 R$855–1,500，歐洲 R$765–1,750"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "衝浪板、滑雪、高爾夫、潛水裝備與自行車等一律以特殊行李按件收費，每件 23 公斤以內，超過另收超重費。衝浪板每袋最多 3 片。自行車須包裝、放氣並拆踏板，不收電動自行車。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-diferenciada",
+      "quote": "As tarifas que incluem gratuitamente a bagagem despachada regular (mala de viagem) não garantem gratuidade no transporte de bagagens diferenciadas.",
+      "kg": 23
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "吉他可當手提行李帶進客艙。其他超過手提尺寸的樂器須裝硬殼箱，以特殊行李付費託運。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/bagagem-diferenciada",
+      "quote": "Guitarras e violões podem ser transportados na cabine como bagagem de mão."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源與備用電池只能隨身，合計最多 2 個，每個不超過 100Wh。須放在座位下或前方椅袋，機上不可使用，也不可充電。含鋰電池的電子產品也不能託運。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/artigos-permitidos-restritos-e-proibidos",
+      "quote": "É permitido o transporte de até 2 baterias extras por viajante, incluindo power banks e carregadores portáteis"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與電動輪椅電池",
+      "text": "輪椅等必要輔具可免費託運一件，第二件起超件費打 2 折。電動輪椅只能託運，備用鋰電池須隨身攜帶，限一顆 300Wh 以內，或兩顆各 160Wh 以內。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/artigos-permitidos-restritos-e-proibidos",
+      "quote": "Baterias adicionais (sobressalentes) devem respeitar o limite de uma até 300Wh ou duas de até 160Wh cada, transportadas somente a bordo"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Smiles 會員加額",
+      "text": "除 Basic 外，Smiles 銀卡可免費託運 1 件、金卡 2 件、鑽石卡與 Magno 3 件，每件 23 公斤；商務艙鑽石卡與 Magno 為 2 件 32 公斤加 1 件 23 公斤。部分 Smiles 信用卡也有優惠。會員、票種與信用卡的額度取最高者，不累加。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/benef%C3%ADcios-smiles",
+      "quote": "Para a tarifa Basic, os benefícios não são válidos."
+    },
+    {
+      "category": "connection",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "合作航空航段",
+      "text": "行程含合作航空執飛的航段時，採用該航空的行李額度，同一訂位中的高爾航段也一併適用，超過則按該航空規定收費。",
+      "source": "https://www.voegol.com.br/informacoes/bagagem/viagem-por-parceiras",
+      "quote": "Passageiros voando com parceiras aéreas da GOL terão honradas as franquias de bagagem das parceiras"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "滿 6 個月的貓狗連籠 12 公斤以內可付費帶進客艙，硬籠不超過 43×32×22 公分，須坐靠窗座位，往返美國的航班不提供。寵物籠算一件隨身行李，Basic 以外的票種須把登機箱或包包其中一件託運。",
+      "source": "https://www.voegol.com.br/dog-cat-cabine",
+      "quote": "Cães e gatos a partir dos seis (6) meses de idade e com peso máximo de 12 kg, incluindo a caixa de transporte",
+      "kg": 12,
+      "fee": "每航段：國內 R$250–350，南美 R$1,000–1,100，其他國際線 R$1,250–1,350"
+    }
+  ],
+  "gaps": [
+    "官網嵌入的國內線票價表仍有一版列出 Basic（不含託運、登機箱須加購），但手提行李頁寫明 Basic 不在國內線販售，採後者。",
+    "選購服務費頁仍列舊票種 Promo、Light、Plus、Max，並寫 Premium Economy 含 2 件、第一件加購 R$50，與現行票價表不符，未採用。",
+    "Business INSIGNIA 有一張表寫 2 件各 23 公斤，另兩張寫 2 件各 32 公斤，採較新的 32 公斤。",
+    "Business INSIGNIA 只用於雙走道客機，官網提到里約熱內盧往返紐約與里斯本，未確認是否有其他航線。",
+    "託運行李條款寫每名嬰兒可帶推車加提籃或安全座椅，同頁問答與嬰兒專頁都寫擇一，採較嚴的擇一。",
+    "備用電池另有舊文字寫最多 20 顆，採 2026 年 5 月 4 日起的新規定 2 個。",
+    "特殊行李頁有兩套價目，採與現行區域分法一致且較新的一套。",
+    "登機箱限重：2025 年 10 月 13 日以前開的票仍為 10 公斤。",
+    "官網「加勒比海」價格區是否含墨西哥與中美洲沒有明說，舊版價目表把三者合為一區，本檔只套用加勒比海。"
+  ],
+  "checkedOn": "2026-12-23"
+}

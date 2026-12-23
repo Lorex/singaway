@@ -2,9 +2,9 @@ import { Backpack, BaggageClaim, Luggage } from 'lucide-react';
 import { isPoor } from '../utils/flightServices';
 import type { QuoteGuide } from '../utils/baggageGuide';
 import {
+  cabinAllowance,
   compactBaggage,
   dimensions,
-  familyFloor,
   faresWithBags,
   referenceFields,
 } from '../utils/baggageGuide';
@@ -47,8 +47,8 @@ export function BaggageInfo({
       detail: hold !== '無' && details.size,
       terms: others
         ? [others, details.fee && '加購首件 ' + details.fee].filter(Boolean).join('。')
-        : checked.startsWith('至少含')
-        ? familyFloor(guide)?.detail
+        : checked.startsWith('依票種含')
+        ? cabinAllowance(guide)?.detail
         : checked
           ? (['另購', '依航段', 'N/A'].includes(hold) || checked.includes('、')) &&
             checked.replace('（參考）', '')

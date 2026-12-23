@@ -1,0 +1,262 @@
+{
+ "iata": "OF",
+ "name": "Overland Airways",
+ "nameEn": "Overland Airways",
+ "country": "NG",
+ "website": "https://www.overlandairways.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.overlandairways.com/Travel-Information/FAQ",
+  "https://www.overlandairways.com/Travel-Information/TravelTips",
+  "https://www.overlandairways.com/Travel-Information/Conditions-of-Carriage-of-Pets",
+  "https://www.overlandairways.com/Travel-Information/TermsandConditions",
+  "https://www.overlandairways.com/Travel-Information/SpecialRequirements",
+  "https://www.overlandairways.com/Travel-Information/WhereWeFly"
+ ],
+ "notes": "官網只說額度「依所購票種」而定：經濟艙 15 至 23 公斤，Premium Cabin 最高 30 公斤，沒有公布各票種名稱與對應重量，因此以 15、23 公斤兩端各記一條。Premium Cabin 為 E175 機型的前艙，歸為商務艙，30 公斤是官網所寫的上限（Up to 30kg）。官網未區分國內線與國際線。實際額度以機票記載為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy 15kg",
+    "Economy 23kg"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy 15kg"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "rbd": true,
+   "totalKg": 15,
+   "source": "https://www.overlandairways.com/Travel-Information/FAQ",
+   "quote": "Economy Class: 15kg - 23kg of checked luggage and one carry-on bag up to 6kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy 23kg"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "rbd": true,
+   "totalKg": 23,
+   "source": "https://www.overlandairways.com/Travel-Information/FAQ",
+   "quote": "Economy Class: 15kg - 23kg of checked luggage and one carry-on bag up to 6kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "totalKg": 30,
+   "source": "https://www.overlandairways.com/Travel-Information/FAQ",
+   "quote": "Premium Cabin: Up to 30kg of checked luggage and one carry-on bag up to 6kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 6,
+   "source": "https://www.overlandairways.com/Travel-Information/FAQ",
+   "quote": "Economy Class: 15kg - 23kg of checked luggage and one carry-on bag up to 6kg."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 6,
+   "source": "https://www.overlandairways.com/Travel-Information/FAQ",
+   "quote": "Premium Cabin: Up to 30kg of checked luggage and one carry-on bag up to 6kg."
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李費",
+   "text": "超過免費額度的行李按公斤計費，每公斤 2,150 奈拉，並視班機剩餘空間承運。",
+   "source": "https://www.overlandairways.com/Travel-Information/FAQ",
+   "quote": "N2‚150 (Two Thousand‚ One hundred and fifty Naira) flat rate is charged per kilogram(kg) on excess luggage",
+   "fee": "每公斤 NGN 2,150"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李須放得進座位下或置物櫃",
+   "text": "官網沒有公布手提行李的公分上限，但規定必須能放進前方座位下或機上置物櫃。放不下、過重或有安全疑慮時，須改為託運。",
+   "source": "https://www.overlandairways.com/Travel-Information/TermsandConditions",
+   "quote": "Unchecked Baggage which you carry onto the aircraft must fit under the seat in front of you or in an enclosed storage compartment in the cabin of the aircraft."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車與兒童安全座椅免費託運",
+   "text": "兒童安全座椅與嬰兒車可以免費託運。",
+   "source": "https://www.overlandairways.com/Travel-Information/FAQ",
+   "quote": "Yes‚ you can check in your child's car seat and stroller at no extra cost."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "行動電源只能放手提行李，每人最多 2 個，每個不得超過 100Wh。機上不可充電或用來為其他裝置充電，不可放在頭頂置物櫃，須隨時放在看得到、拿得到的地方。",
+   "source": "https://www.overlandairways.com/Travel-Information/TravelTips",
+   "quote": "Each passenger may carry a maximum of two (2) power banks Each unit must have a rating of no more than 100wh."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提行李禁止液體、噴霧與凝膠",
+   "text": "任何液體、噴霧和凝膠都不能放在手提行李，請改放託運行李，以免在安檢時被沒收。",
+   "source": "https://www.overlandairways.com/Travel-Information/TravelTips",
+   "quote": "Liquids‚ Aerosols and Gels of any type are not permitted in Carry-on Cabin Baggage."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍枝與彈藥",
+   "text": "只有狩獵或運動用槍枝彈藥可以申請託運，須事先取得航空公司與機長同意。槍枝必須退彈、上保險並妥善包裝，並備齊法定文件。",
+   "source": "https://www.overlandairways.com/Travel-Information/TermsandConditions",
+   "quote": "Firearms and ammunition for hunting and sporting purposes may be accepted only as Checked Baggage‚ subject to prior approval by us and by the Captain"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貴重與易碎物品不可託運",
+   "text": "現金、珠寶、電腦、個人電子用品、重要文件、鑰匙、途中需要的藥品，以及易碎或易腐物品都不能放在託運行李。",
+   "source": "https://www.overlandairways.com/Travel-Information/TermsandConditions",
+   "quote": "You must not include in Checked Baggage fragile or perishable items‚ valuable items"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動不便等特殊協助",
+   "text": "因行動不便或其他原因需要協助時，請在訂位時告知，最晚在起飛前 48 小時聯絡航空公司。",
+   "source": "https://www.overlandairways.com/Travel-Information/FAQ",
+   "quote": "Kindly contact us at least 48 hours prior to the departure of your flight to inform us of any special requirements"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "醫療與維生設備",
+   "text": "維生及其他醫療設備原則上不得帶上機，除非航空公司主管特准。獲准者須在起飛前至少 24 小時提交設備技術資料，只能使用乾式密封電池，並附醫師證明。機上不提供氧氣，也不接受擔架旅客。",
+   "source": "https://www.overlandairways.com/Travel-Information/SpecialRequirements",
+   "quote": "Carriage of Life Saving and other Medical Equipment on Board will not be permitted on Overland Airways flights except a special waiver or concession is granted"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "NG"
+   ],
+   "to": [
+    "NG"
+   ],
+   "title": "寵物（只限奈及利亞國內線）",
+   "text": "只收小型犬、貓和兔，每班機限 1 隻，須在起飛前至少 24 小時預訂並獲確認。寵物連同籠子不得超過 15 公斤，犬隻須戴口罩。未滿 4 週、體重不足 2 公斤、懷孕或 7 天內生產過的動物不收。",
+   "source": "https://www.overlandairways.com/Travel-Information/Conditions-of-Carriage-of-Pets",
+   "quote": "The weight of the animal together with its container shall not exceed 15kg (Pet + container)",
+   "scope": "domestic",
+   "kg": 15
+  }
+ ],
+ "gaps": [
+  "官網未公布經濟艙各票種名稱與 15 至 23 公斤的對應關係；線上查詢結果頁需通過 hCaptcha，未再查詢。",
+  "官網未公布手提行李尺寸。第三方平台 Alternative Airlines 稱三邊合計 114 公分，且 50 座以下機型只能帶個人物品，官網無此說明，未採用。",
+  "託運單件重量與尺寸上限、超大行李、運動器材、樂器及會員加額，官網都沒有說明。",
+  "官網航點頁仍列科托努、洛美、尼阿美等國際航點，FAQ 則只列國內航點，現況未能確認。"
+ ]
+}

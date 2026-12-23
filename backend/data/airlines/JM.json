@@ -1,0 +1,224 @@
+{
+ "iata": "JM",
+ "name": "Jambojet",
+ "nameEn": "Jambojet",
+ "country": "KE",
+ "website": "https://www.jambojet.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.jambojet.com/en-us/travel-info/baggage/baggage-allowance/",
+  "https://www.jambojet.com/en-us/plan-your-trip/fare-categories/",
+  "https://www.jambojet.com/en-us/travel-info/fees/",
+  "https://cdn.jambojet.com/media/1002/jambojet-terms-and-conditions.pdf",
+  "https://www.alternativeairlines.com/jambojet"
+ ],
+ "notes": "肯亞廉價航空，全經濟艙。公開票種為 Standard Fare（不含託運）與 Smart Fare（含 1 件託運）。官網主站阻擋自動讀取，行李額度、票種與費用取自搜尋引擎對官網頁面的摘要，未能逐字核對，出票前請再向官網確認；運送條款 PDF 為直接讀取。手提規格另以第三方訂票平台資料對照相符。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard Fare",
+    "Smart Fare"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Standard Fare",
+    "Standard"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.jambojet.com/en-us/plan-your-trip/fare-categories/"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Smart Fare",
+    "Smart"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.jambojet.com/en-us/plan-your-trip/fare-categories/"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "source": "https://www.jambojet.com/en-us/travel-info/baggage/baggage-allowance/"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預付加購託運行李",
+   "text": "Standard Fare 不含託運，須另外購買；Smart Fare 也可在 1 件額度外加購。每位旅客最多 2 件。預付價為 23 公斤以內 1,000 肯亞先令，24 至 32 公斤 2,500 肯亞先令。",
+   "fee": "KES 1,000（≤23 公斤）；KES 2,500（24–32 公斤）",
+   "source": "https://www.jambojet.com/en-us/travel-info/fees/",
+   "quote": "0 - 23Kgs | 1,000 Ksh; 24-32Kgs | 2,500 Ksh"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場現場託運費",
+   "text": "在機場才加購託運行李，費用高於預付價：23 公斤以內 2,000 肯亞先令，24 至 32 公斤 4,000 肯亞先令。",
+   "fee": "KES 2,000（≤23 公斤）；KES 4,000（24–32 公斤）",
+   "source": "https://www.jambojet.com/en-us/travel-info/fees/"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "機場超重費",
+   "text": "託運行李超重時，機場每公斤收取 400 肯亞先令。",
+   "fee": "每公斤 KES 400",
+   "source": "https://www.jambojet.com/en-us/travel-info/fees/"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件與合計重量上限",
+   "text": "託運行李單件不得超過 32 公斤，每位旅客最多 2 件、合計不超過 64 公斤。",
+   "kg": 32,
+   "source": "https://www.jambojet.com/en-us/travel-info/baggage/baggage-allowance/"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提超標改託運",
+   "text": "手提行李超過 10 公斤或 55×35×25 公分時，會改放貨艙，並依機場價格收費。",
+   "source": "https://www.jambojet.com/en-us/travel-info/baggage/baggage-allowance/"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒不適用託運額度",
+   "text": "Smart Fare 的 23 公斤託運額度不適用於嬰兒。嬰兒車規定未能取得，請先向航空公司確認。",
+   "source": "https://www.jambojet.com/en-us/plan-your-trip/fare-categories/"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "精緻樂器帶上客艙",
+   "text": "不適合放貨艙的精緻樂器若超過手提規格，須事先通知並取得同意才能帶上客艙，可能另外收費。",
+   "source": "https://cdn.jambojet.com/media/1002/jambojet-terms-and-conditions.pdf",
+   "quote": "(such as delicate musical instruments) ... will only be accepted for carriage in the cabin compartment if you have given us notice in advance"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "動物與導盲犬",
+   "text": "航空公司可拒絕載運動物。若同意載運，動物須裝籠並備妥健康與疫苗證明，連同籠子和食物按超額行李收費。身障旅客的導盲犬免費，不占行李額度。",
+   "source": "https://cdn.jambojet.com/media/1002/jambojet-terms-and-conditions.pdf",
+   "quote": "Guide dogs accompanying Passengers with disabilities will be carried free of charge in addition to the normal free baggage allowance"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貴重物品勿託運",
+   "text": "現金、珠寶、電腦、個人電子裝置、有價證券、商務文件與護照等證件不得放入託運行李，遺失或損壞時航空公司不負責。",
+   "source": "https://cdn.jambojet.com/media/1002/jambojet-terms-and-conditions.pdf",
+   "quote": "You must not include in Checked Baggage money, jewellery, precious metals, computers, personal electronic devices"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "槍械、彈藥與刀劍",
+   "text": "只接受狩獵或運動用槍械與彈藥，且須託運。槍械須退膛、上保險並妥善包裝。古董槍、刀劍等武器由航空公司決定是否接受託運，不得帶進客艙。",
+   "source": "https://cdn.jambojet.com/media/1002/jambojet-terms-and-conditions.pdf",
+   "quote": "Firearms and ammunition for hunting and sporting purposes may be accepted as Checked Baggage"
+  }
+ ],
+ "gaps": [
+  "官網主站回傳封鎖頁，核對時仍無法開啟。票種、額度與費用只有官網頁面的搜尋摘要佐證，須人工複核",
+  "Smart Fare 託運重量矛盾：官網舊頁面寫 15 或 20 公斤，此處採票種頁的 23 公斤",
+  "舊費率表為 0–20、21–26、27–32 公斤分級，另有頁面稱機場價為預付價兩倍；此處採費用頁的 23／32 公斤分級",
+  "單件 32 公斤、合計 64 公斤的上限來自搜尋摘要，摘要未標明出自哪一頁，來源網址為推定",
+  "查不到運動器材、嬰兒車、行動電源與託運尺寸上限",
+  "查不到個人物品是否可另外攜帶",
+  "運送條款 PDF 的檔案建立日期為 2019 年 4 月，未見更新版本"
+ ]
+}

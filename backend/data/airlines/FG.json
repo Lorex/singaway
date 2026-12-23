@@ -1,0 +1,216 @@
+{
+  "iata": "FG",
+  "name": "阿里亞納阿富汗航空",
+  "nameEn": "Ariana Afghan Airlines",
+  "country": "AF",
+  "website": "https://flyariana.af",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.alternativeairlines.com/ariana-afghan-airlines",
+    "https://en.wikipedia.org/wiki/Ariana_Afghan_Airlines",
+    "https://flyariana.af/",
+    "https://flyariana.af/terms-and-conditions",
+    "https://flyariana.af/check-in-rules"
+  ],
+  "notes": "本檔額度全部是第三方資料（訂票平台 Alternative Airlines），不是官網數字；官網現行頁面沒有公布額度，請以機票所載為準。官網條款第 9 條禁止以自動化工具蒐集內容，核對時未再存取官網，也未引用官網文字。國際線額度因航線而異，只有各艙最低與最高值，沒有逐航線數字。",
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AF"
+      ],
+      "to": [
+        "AF"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "notes": "第三方資料。",
+      "source": "https://www.alternativeairlines.com/ariana-afghan-airlines",
+      "quote": "20kg for Economy Class passengers on domestic flights."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AF"
+      ],
+      "to": [
+        "AF"
+      ],
+      "scope": "domestic",
+      "totalKg": 30,
+      "notes": "第三方資料。",
+      "source": "https://www.alternativeairlines.com/ariana-afghan-airlines",
+      "quote": "The checked baggage allowance for Ariana Afghan Airlines is 30kg for Business Class passengers on domestic flights"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "依航線最低額度"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 30,
+      "rbd": true,
+      "notes": "第三方資料。額度依航線而異，非依訂位代碼；以電子機票為準。",
+      "source": "https://www.alternativeairlines.com/ariana-afghan-airlines",
+      "quote": "Economy Class checked baggage allowances range from 30–50kg, depending on the route."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "依航線最高額度"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 50,
+      "rbd": true,
+      "notes": "第三方資料。額度依航線而異，非依訂位代碼；以電子機票為準。",
+      "source": "https://www.alternativeairlines.com/ariana-afghan-airlines",
+      "quote": "Economy Class checked baggage allowances range from 30–50kg, depending on the route."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "依航線最低額度"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 40,
+      "rbd": true,
+      "notes": "第三方資料。額度依航線而異，非依訂位代碼；以電子機票為準。",
+      "source": "https://www.alternativeairlines.com/ariana-afghan-airlines",
+      "quote": "Business Class checked baggage allowances range from 40–55kg, depending on the route."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "依航線最高額度"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "totalKg": 55,
+      "rbd": true,
+      "notes": "第三方資料。額度依航線而異，非依訂位代碼；以電子機票為準。",
+      "source": "https://www.alternativeairlines.com/ariana-afghan-airlines",
+      "quote": "Business Class checked baggage allowances range from 40–55kg, depending on the route."
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxLinearCm": 115,
+      "notes": "第三方資料。",
+      "source": "https://www.alternativeairlines.com/ariana-afghan-airlines",
+      "quote": "free carry-on baggage allowance of one piece per passenger … The maximum weight is 7kg."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxLinearCm": 115,
+      "notes": "第三方資料。",
+      "source": "https://www.alternativeairlines.com/ariana-afghan-airlines",
+      "quote": "free carry-on baggage allowance of one piece per passenger … The maximum weight is 7kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "國際線額度因航線而異",
+      "text": "第三方資料：國際線託運額度依航線不同，經濟艙 30 至 50 公斤，商務艙 40 至 55 公斤。實際額度請看電子機票。",
+      "scope": "international",
+      "source": "https://www.alternativeairlines.com/ariana-afghan-airlines",
+      "quote": "Economy Class checked baggage allowances range from 30–50kg, depending on the route."
+    }
+  ],
+  "gaps": [
+    "官網未公布各艙等額度。國際線逐航線額度查無，只有第三方提供的範圍，已用最低與最高兩筆表示，無法指出哪條航線適用哪個數字。",
+    "嬰兒、單件上限、超大、超件費、運動器材、樂器與行動電源規定均查無可引用的來源。",
+    "第三方頁面未標示更新日期，可能不是現行規定；familySets 只依該頁所述的範圍判定，未經官方確認。",
+    "官網條款禁止自動化蒐集，如需補齊，應由人工查閱或向航空公司詢問。",
+    "核對時網路搜尋額度已用完，未能用其他第三方來源交叉比對。"
+  ],
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "依航線最低額度",
+        "依航線最高額度"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "依航線最低額度",
+        "依航線最高額度"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "iata": "IN",
+  "name": "NAM Air",
+  "nameEn": "NAM Air",
+  "country": "ID",
+  "website": "https://www.flynamair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.flynamair.com/news/provisions-regarding-passenger-baggage-184",
+    "https://www.flynamair.com/news/nam-air-cabin-baggage-policy-177",
+    "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+    "https://www.detik.com/kalimantan/bisnis/d-8722493/diperpanjang-nam-air-cancel-penerbangan-di-pangkalan-bun-sampai-2-november"
+  ],
+  "notes": "三佛齊航空（SJ）集團的支線航空，只飛印尼國內線，2026 年 10 月仍有定期航班。額度依機型而定：波音 737 為 15 公斤，ATR 為 10 公斤；用表中兩個「票種」代表機型。官網有真人驗證，未能直接開啟，規則取自搜尋引擎顯示的官網公告（頁面約 2023 年，包裝規定標示 2025-11-10 起適用），請以機票所載為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Boeing 737",
+        "ATR"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Boeing 737"
+      ],
+      "rbd": true,
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "source": "https://www.flynamair.com/news/provisions-regarding-passenger-baggage-184",
+      "quote": "Checked · 15 Kg · Economy"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "ATR"
+      ],
+      "rbd": true,
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "penumpang Kelas Ekonomi pesawat jet dapat menikmati fasilitas gratis bagasi dengan berat maksimal 20 kilogram (kg), sementara penumpang pesawat ATR berat maksimal bagasinya adalah 10 kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "source": "https://www.flynamair.com/news/nam-air-cabin-baggage-policy-177",
+      "quote": "56 cm in length, 36 cm in width, 23 cm in depth, and a weight of 7 kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度與成人相同",
+      "text": "免費託運額度適用成人與兒童。說明取自 2021 年媒體引述的集團公告。",
+      "source": "https://travel.kompas.com/read/2021/08/12/131600727/ketentuan-bagasi-sriwijaya-air-tahun-2021-gratis-bagasi-20-kg",
+      "quote": "Fasilitas ini berlaku untuk seluruh penumpang, baik itu dewasa maupun anak-anak, dan untuk penerbangan domestik atau internasional."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費",
+      "text": "託運行李超過免費額度時，須在機場購買超重行李票，費率依航線而定。",
+      "source": "https://www.flynamair.com/news/provisions-regarding-passenger-baggage-184",
+      "quote": "passenger's checked baggage exceeds the applicable limits",
+      "fee": "依航線而定"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "布袋、紙箱、保麗龍箱單件上限",
+      "text": "以布袋、紙箱或保麗龍箱包裝的託運行李，每件最重 15 公斤。同一訂位代號的旅客不能合併計算限重。",
+      "kg": 15,
+      "source": "https://www.flynamair.com/news/provisions-regarding-passenger-baggage-184",
+      "quote": "Bags packed in sacks, cardboard boxes, or styrofoam are capped at 15 kg per piece"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "不收木棧板，貴重物品勿託運",
+      "text": "不收以木棧板包裝的行李。現金、珠寶與重要文件等貴重物品不可放在託運行李內，請隨身攜帶。",
+      "source": "https://www.flynamair.com/news/provisions-regarding-passenger-baggage-184",
+      "quote": "NAM Air does not accept wooden pallets or checked bags containing valuables such as cash, jewelry, or important documents"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "預購託運行李",
+      "text": "可預購託運行李，依重量級距收費。官網列有兩組費率，差別在超過 20 公斤的級距，適用條件不明，購買時以訂位系統顯示為準。",
+      "source": "https://www.flynamair.com/news/provisions-regarding-passenger-baggage-184",
+      "quote": "Weight 0 – 10Kg: 600.000 IDR (Include tax) and Weight 11- 20Kg: 700.000 IDR (Include tax)",
+      "fee": "10 公斤以內 600,000 印尼盾，11 至 20 公斤 700,000 印尼盾；超過 20 公斤，兩組費率分別為 900,000 與 1,500,000 印尼盾"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材不適用預購行李",
+      "text": "運動器材不能使用預購行李額度，須另外付費，攜帶前請先洽航空公司確認費用。",
+      "source": "https://www.flynamair.com/news/provisions-regarding-passenger-baggage-184",
+      "quote": "Sports equipment is excluded from prepaid baggage"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "隨身行李不符規定的處理",
+      "text": "隨身行李超過 7 公斤、超過尺寸、超過 1 件或沒有隨身行李牌，登機前會改為託運。時間不足時，行李可能不會與旅客同班機運送。",
+      "source": "https://www.flynamair.com/news/nam-air-cabin-baggage-policy-177",
+      "quote": "NAM Air reserves the right not to transport such baggage on the same flight as the passenger"
+    }
+  ],
+  "gaps": [
+    "官網出現真人驗證頁，未能直接開啟；規則取自搜尋引擎對官網公告的摘要，引文為摘要文字，可能與原文有細微出入。",
+    "集團 2020 至 2021 年的公告寫噴射機 20 公斤，與官網較新的 15 公斤不同，採較新者。ATR 的 10 公斤出自較舊的集團公告。",
+    "波音 737-500 有商務艙，額度查不到。",
+    "官網預購行李有兩組費率，超過 20 公斤的金額不同，搜尋結果沒有說明適用條件。",
+    "查不到嬰兒行李、一般行李箱的單件重量與尺寸上限、樂器、行動電源規定，也查不到運動器材與超重費的金額。"
+  ]
+}

@@ -1,0 +1,355 @@
+{
+ "iata": "KB",
+ "name": "不丹皇家航空",
+ "nameEn": "Drukair",
+ "country": "BT",
+ "website": "https://drukair.com.bt",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+  "https://drukair.com.bt/help-2/help-and-faqs/",
+  "https://drukair.com.bt/terms-and-conditions/conditions-of-carriage/",
+  "https://drukair.com.bt/terms-and-conditions/fare-sheet/",
+  "https://drukair.com.bt/terms-and-conditions/dangerous-goods/",
+  "https://drukair.com.bt/happinessmiles/discover/tiers-and-benefits/"
+ ],
+ "notes": "Drukair（Royal Bhutan Airlines）的額度只依艙等與國際／國內線區分，不分票種。託運採計重制，未限制件數，但每件不得超過 32 公斤。機隊含 A319、A320、ATR 與 PC-24，大型物品能否承運會受機型影響。2026 年 1 月 1 日起所有服務加收 5% 商品服務稅，頁面所列超重費率未說明是否含稅。",
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 40,
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "Checked baggage allowances on scheduled international flights are as follows: Business Class 40 kgs (88 pounds)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "Checked baggage allowances on scheduled international flights are as follows: Economy Class 30 kgs (66 pounds)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BT"
+   ],
+   "to": [
+    "BT"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "Checked baggage allowances on scheduled domestic flights are as follows: Business Class 30 kgs (66 pounds)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BT"
+   ],
+   "to": [
+    "BT"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "Checked baggage allowances on scheduled domestic flights are as follows: Economy Class 20 kgs (44 pounds)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "maxLinearCm": 100,
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "The maximum dimensions allowed for cabin baggage are 45 x 35 x 20 cm (17 x 13 x 8 inches). The weight limit for cabin baggage is 5 kg for Economy class and 7 kg for Business class."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "maxLinearCm": 100,
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "The maximum dimensions allowed for cabin baggage are 45 x 35 x 20 cm (17 x 13 x 8 inches). The weight limit for cabin baggage is 5 kg for Economy class and 7 kg for Business class."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李額度",
+   "text": "未占位嬰兒沒有免費行李額度，機上食用的嬰兒食品與嬰兒提籃可免費攜帶。購買座位的嬰兒享有與成人相同的託運額度。",
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "No seat occupied (IN90) are not entitled to any baggage allowance. Seat Occupied (IN50) are entitled to normal adult baggage allowance."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限",
+   "text": "不分艙等，每件託運行李都不得超過 32 公斤，超過請先分裝。",
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "checked baggage must not exceed 32kg per piece, regardless of travel class.",
+   "kg": 32
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李費（機場付費）",
+   "text": "超出免費額度按公斤收費，依航段與方向計價。帕羅飛曼谷每公斤 5 美元、新加坡 8 美元、德里 3 美元、杜拜 11 美元；回程曼谷 6 美元、新加坡 10 美元、德里 4 美元、杜拜 11 美元。",
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "Excess Baggage Rates at the Airport (Per Kg). Paro-Bangkok 5; Bangkok-Paro 6; Paro-Singapore 8; Singapore-Paro 10",
+   "fee": "每公斤 2 至 11 美元，依航段"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "預購額外行李",
+   "text": "起飛前至少 4 小時可在官網、App 或客服預購，費率通常比機場每公斤少 1 美元。每件仍以 32 公斤為限，來回要分開買；沒用完或未登機都不退費。",
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "Must be purchased at least 4 hours before departure.",
+   "fee": "每公斤 1 至 10 美元，依航段"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "高爾夫球具",
+   "text": "每人可託運 1 套球具，含 1 個球袋與 1 雙球鞋，只能託運、不能手提。重量計入託運額度，超出部分按超重行李收費。",
+   "source": "https://drukair.com.bt/terms-and-conditions/fare-sheet/",
+   "quote": "Included in the checked baggage allowance and any overweight resulting from such inclusion shall be assessed at the normal excess baggage rate",
+   "scope": "international"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "BT"
+   ],
+   "to": [
+    "BT"
+   ],
+   "scope": "domestic",
+   "title": "國內線運動器材",
+   "text": "不丹國內線條款規定，高爾夫、滑雪等運動器材不計入免費託運額度，須按超重行李計費。",
+   "source": "https://drukair.com.bt/terms-and-conditions/conditions-of-carriage/",
+   "quote": "Sports/Golf/Skiing equipment will not be treated as checked-in baggage, and excess rules will apply."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車",
+   "text": "自行車須可折疊、妥善包裝並將輪胎放氣，超出託運額度才收超重費。ATR 每班限 1 輛，尺寸 100×50×50 公分以內；A319 與 A320 每班限 3 輛，160×145×110 公分以內。",
+   "source": "https://drukair.com.bt/terms-and-conditions/fare-sheet/",
+   "quote": "Bicycle must be collapsible and suitably packed. The tire must be deflated."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器可託運或手提，超出額度按超重行李收費。託運包裝上限為 ATR 100×50×50 公分、A319 160×145×110 公分；手提須能放進關閉的行李櫃，尺寸約 34×19×15 公分以內。",
+   "source": "https://drukair.com.bt/terms-and-conditions/fare-sheet/",
+   "quote": "ATR = Maximum dimension 7.5 x 13.5 x 6 inches; A319 = Maximum dimension 7.5 x 13.5 x 6 inches."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "易碎或大型物品加購座位",
+   "text": "需要占用客艙座位的易碎或大型物品不使用免費額度，每件最重 50 公斤、每個座位最重 75 公斤。費用取超重行李費與加購座位費中較高者，座位以成人單程票價的 75% 計算。",
+   "source": "https://drukair.com.bt/terms-and-conditions/fare-sheet/",
+   "quote": "Max. Weight per item: 50kg. Max. Weight per seat occupied: 75kg.",
+   "kg": 50
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "鋰電池與行動電源",
+   "text": "鋰電池不得放入託運行李。常見問題頁把未安裝的備用鋰電池，包括行動電源，列為旅客行李禁止攜帶的物品，未說明能否手提，出發前請向航空公司確認。",
+   "source": "https://drukair.com.bt/help-2/help-and-faqs/",
+   "quote": "Loose or spare lithium-ion and lithium-metal batteries, including those used in cameras, laptops, and portable chargers."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "依賴輔具的旅客可在額度外免費攜帶完全折疊式輪椅、拐杖或義肢。手動與乾電池輪椅須可折疊且不超過 80 公斤，ATR 每班限 2 台、A319 與 A320 限 4 台，服務費依航站而定。",
+   "source": "https://drukair.com.bt/terms-and-conditions/fare-sheet/",
+   "quote": "Wheelchair must be collapsible. Wheelchair weight not over 80 kg."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物託運",
+   "text": "只收 8 週以上的貓狗，須在 24 小時前預約，全部重量按超重行李計費。含籠重量上限為 ATR 20 公斤、A319 與 A320 60 公斤。貨艙沒有通風與溫控，飼主須簽署切結書。",
+   "source": "https://drukair.com.bt/terms-and-conditions/fare-sheet/",
+   "quote": "Dogs and cats are the only types of pets accepted for travel on our flights."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "額度外可免費攜帶的小物",
+   "text": "手提包、外套或毯子、雨傘或手杖、小型相機或望遠鏡，以及適量機上讀物，可在免費額度外攜帶。公事包、化妝箱與大型相機則要秤重。",
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "The following Articles may be carried free of charge over and above the Free Baggage Allowance"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電視機",
+   "text": "電視機最大 65 吋，只要在免費託運額度內就不另收費，運送途中損壞航空公司不賠償。",
+   "source": "https://drukair.com.bt/experience/before-you-fly/baggage-allowance/",
+   "quote": "Drukair accepts carriage of Television up to 65 inches without charges, if within permissible baggage allowance."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "HappinesSMiles 會員加額",
+   "text": "金卡會員可多帶 10 公斤，白金卡會員可多帶 20 公斤託運行李。",
+   "source": "https://drukair.com.bt/happinessmiles/discover/tiers-and-benefits/",
+   "quote": "Gold: 10 KG Additional Baggage Allowance. Platinum: 20 KG additional Baggage Allowance."
+  }
+ ],
+ "gaps": [
+  "國內線商務艙：行李頁與常見問題頁為 30 公斤，運送條款第 19 條寫每位旅客 20 公斤且未分艙等，採較新的行李頁。",
+  "國內線手提：運送條款寫 5 公斤、50×45×20 公分，與行李頁的 45×35×20 公分不同，採行李頁。",
+  "高爾夫球具：票價規則頁列為計入託運額度，國內線運送條款則規定運動器材一律按超重計費。",
+  "行動電源能否手提、瓦時限制，以及一般託運行李的尺寸上限，官網沒有寫明。"
+ ],
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ]
+}

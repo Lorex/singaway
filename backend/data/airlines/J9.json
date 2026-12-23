@@ -1,0 +1,274 @@
+{
+  "iata": "J9",
+  "name": "半島航空",
+  "nameEn": "Jazeera Airways",
+  "country": "KW",
+  "website": "https://www.jazeeraairways.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.jazeeraairways.com/en-om/add-ons/baggage-allowance",
+    "https://jazeeraairways.com/en-kw/plan/flight-information/baggage-allowance",
+    "https://www.akbartravels.com/in/airlines/jazeera-airways",
+    "https://www.cleartrip.ae/flight-booking/jazeera-airways-airlines.html",
+    "https://www.alternativeairlines.com/jazeera-airways",
+    "https://en.wikipedia.org/wiki/Jazeera_Airways"
+  ],
+  "notes": "官網對自動讀取回傳 HTTP 403，核對時仍無法開啟。Value、Extra 與 Business 的託運額度來自搜尋引擎對官網行李頁的摘要，並與 Akbar Travels、Cleartrip 兩家訂票平台的票種表相符。Light 票、手提、尺寸與嬰兒規則為第三方資料。經濟艙票種為 Light、Value、Extra，商務艙只在部分航線提供。出發前請以官網或機票為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Value",
+        "Extra"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Light",
+        "Economy Light"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "pieces": 0,
+      "source": "https://www.akbartravels.com/in/airlines/jazeera-airways",
+      "quote": "Passengers who book the light economy fare have no complimentary checked baggage allowance."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 20,
+      "pieces": 1,
+      "maxLinearCm": 158,
+      "source": "https://www.jazeeraairways.com/en-om/add-ons/baggage-allowance",
+      "quote": "Value Total 20 KG (1 piece)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Extra",
+        "Economy Extra"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 30,
+      "pieces": 2,
+      "maxLinearCm": 158,
+      "source": "https://www.jazeeraairways.com/en-om/add-ons/baggage-allowance",
+      "quote": "Extra Total 30 KG (Up to 2 pieces)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "totalKg": 60,
+      "pieces": 3,
+      "maxLinearCm": 158,
+      "notes": "官網常見問題另寫 50 公斤、特定航線 60 公斤，可能是舊制，以機票為準。",
+      "source": "https://jazeeraairways.com/en-kw/plan/flight-information/baggage-allowance",
+      "quote": "60 KG / 3 pieces"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "notes": "第三方資料。",
+      "source": "https://www.akbartravels.com/in/airlines/jazeera-airways",
+      "quote": "One bag weighing up to 7 kg. The dimensions of all cabin baggage must not exceed 55x40x20 cm."
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "totalKg": 15,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "notes": "第三方資料。件數說法不一，有 1 件也有 2 件。",
+      "source": "https://www.akbartravels.com/in/airlines/jazeera-airways",
+      "quote": "One bag weighing up to 15 kg. The dimensions of all cabin baggage must not exceed 55x40x20 cm."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "同行嬰兒的手提加額",
+      "text": "搭乘經濟艙並帶嬰兒同行時，手提可多帶 10 公斤。嬰兒本身沒有託運額度，也沒有自己的手提額度。（第三方資料）",
+      "cabins": [
+        "economy"
+      ],
+      "kg": 10,
+      "source": "https://www.akbartravels.com/in/airlines/jazeera-airways",
+      "quote": "Passengers travelling with infants are entitled to an additional 10 kg bag allowance when flying in economy class"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運上限 32 公斤",
+      "text": "每件託運行李不得超過 32 公斤。（第三方資料）",
+      "kg": 32,
+      "source": "https://www.akbartravels.com/in/airlines/jazeera-airways",
+      "quote": "a single baggage cannot exceed the weight limit of 32 kg and dimensions of 158 cm"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件託運尺寸上限",
+      "text": "每件託運行李長、寬、高合計不得超過 158 公分。（第三方資料）",
+      "maxLinearCm": 158,
+      "source": "https://www.akbartravels.com/in/airlines/jazeera-airways",
+      "quote": "a single baggage cannot exceed the weight limit of 32 kg and dimensions of 158 cm"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "Light 票不含託運，需要時須另外付費加購。其他票種超過額度時，也可在報到櫃檯加購。費用依航線而定，查不到金額。（第三方資料）",
+      "source": "https://www.cleartrip.ae/flight-booking/jazeera-airways-airlines.html",
+      "quote": "Passengers can purchase checked-in baggage as required."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "生鮮食品包裝",
+      "text": "託運肉類、海鮮或其他食品時，須裝在密封的硬式保冰箱內才會收運。（第三方資料）",
+      "source": "https://www.akbartravels.com/in/airlines/jazeera-airways",
+      "quote": "it must be sealed in an igloo-type icebox to be considered check-in baggage"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "滲滲泉水",
+      "text": "每人可免費隨身攜帶 5 公升滲滲泉水。（第三方資料）",
+      "source": "https://www.cleartrip.ae/flight-booking/jazeera-airways-airlines.html",
+      "quote": "Passengers can carry 5L of Zamzam water as free carry-on baggage."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙只接受獵鷹與導盲犬",
+      "text": "獵鷹與導盲犬可以帶進客艙。另有平台寫不接受協助犬，攜帶前務必先向航空公司確認。（第三方資料）",
+      "source": "https://www.cleartrip.ae/flight-booking/jazeera-airways-airlines.html",
+      "quote": "The airline allows pet falcons and guide dogs to travel in the cabin."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自用輪椅",
+      "text": "旅客可視情況使用自己的輪椅或助行器，建議先向航空公司確認。是否計入行李額度，查不到說明。（第三方資料）",
+      "source": "https://www.alternativeairlines.com/jazeera-airways",
+      "quote": "is happy for you to use your own personal wheelchair or mobility aid where possible"
+    }
+  ],
+  "gaps": [
+    "官網各頁都回傳 HTTP 403，依規定未繞過。官網數字只來自前一輪的搜尋摘要，核對時無法重新看到原頁，只能以第三方佐證。",
+    "商務艙官網有兩種說法：行李頁為 60 公斤、3 件，常見問題為 50 公斤、特定航線 60 公斤。後者與經濟艙 30／40 公斤的舊說法出現在同一套資料，可能是舊制；兩家訂票平台都寫 60 公斤、3 件，因此採用行李頁。",
+    "手提限重、尺寸、嬰兒與單件上限只有第三方資料，手提是否可另帶個人物品也未能確認。",
+    "較舊的第三方頁寫經濟艙 30 公斤、特定航線 40 公斤，與現行 Light、Value、Extra 票種不符，未採用。",
+    "官網有一頁寫商務艙只在往返開羅的航班提供，無法確認現況，因此未限定航線。",
+    "查不到超重費金額、運動器材、樂器、行動電源與會員加額。核對時搜尋額度仍用完，未能再查官網摘要。",
+    "導盲犬能否進客艙，Cleartrip 寫可以，Alternative Airlines 寫客艙與貨艙都不接受協助動物，未能向官網查證。"
+  ]
+}

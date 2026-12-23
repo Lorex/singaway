@@ -1,0 +1,263 @@
+{
+ "iata": "BP",
+ "name": "波札那航空",
+ "nameEn": "Air Botswana",
+ "country": "BW",
+ "website": "https://airbotswana.co.bw",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://airbotswana.co.bw/ffam-conditions-oct-2026",
+  "https://airbotswana.co.bw/check-policy",
+  "https://airbotswana.co.bw/airport",
+  "https://airbotswana.co.bw/conditions-carriage",
+  "https://airbotswana.co.bw/sites/default/files/2025-01/CONDITIONS%20OF%20CARRIAGE.pdf",
+  "https://airbotswana.co.bw/tier-levels",
+  "https://airbotswana.co.bw/faqs",
+  "https://airbotswana.co.bw/fleet",
+  "https://umhambi.blogspot.com/2026/03/air-botswana-cuts-regional-routes-after.html"
+ ],
+ "notes": "適用波札那國內線與非洲區域國際線，依官網 2026 年 10 月票價條件表。四種票價都以經濟艙列出，未見商務艙規則。託運額度以公斤標示，官網沒有寫件數，也沒有寫單件重量上限。2026 年 3 月停飛德班、溫荷克與馬翁－開普敦（第三方資料），航班請以官網為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible",
+    "Semi Flexible",
+    "Bargain",
+    "Bargain Plus"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible"
+   ],
+   "from": [
+    "BW"
+   ],
+   "to": [
+    "BW"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "source": "https://airbotswana.co.bw/ffam-conditions-oct-2026",
+   "quote": "CHECKED BAGGAGE | 30kg Domestic, 30kg Regional"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Semi Flexible",
+    "Bargain",
+    "Bargain Plus"
+   ],
+   "from": [
+    "BW"
+   ],
+   "to": [
+    "BW"
+   ],
+   "scope": "domestic",
+   "totalKg": 23,
+   "source": "https://airbotswana.co.bw/ffam-conditions-oct-2026",
+   "quote": "23kg Domestic, 23kg Regional"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 30,
+   "source": "https://airbotswana.co.bw/ffam-conditions-oct-2026",
+   "quote": "CHECKED BAGGAGE | 30kg Domestic, 30kg Regional"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Semi Flexible",
+    "Bargain",
+    "Bargain Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 23,
+   "source": "https://airbotswana.co.bw/ffam-conditions-oct-2026",
+   "quote": "23kg Domestic, 23kg Regional"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxLinearCm": 115,
+   "source": "https://airbotswana.co.bw/check-policy",
+   "quote": "1 carry-on bag 7 kg max. Not exceeding 115cm (45in) total dimensions."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李",
+   "text": "不占位嬰兒有 5 公斤免費行李額度。2026 年 10 月票價條件表則寫每位嬰兒可帶 1 件 5 公斤隨身行李，兩者是否為同一額度，請向航空公司確認。",
+   "source": "https://airbotswana.co.bw/airport",
+   "quote": "Infants (Not occupying a seat): 5 kg free luggage allowance.",
+   "kg": 5
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重行李",
+   "text": "超過免費額度的託運行李須付超重費，官網沒有公布費率。未事先安排的超額行李可能改由後續航班運送。",
+   "source": "https://airbotswana.co.bw/sites/default/files/2025-01/CONDITIONS%20OF%20CARRIAGE.pdf",
+   "quote": "The Passenger shall pay a charge for the carriage of baggage in excess of the free baggage allowance"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Teemane Club 會員加額",
+   "text": "Teemane Club 銀卡可多託運 5 公斤，金卡 10 公斤，鑽石卡 15 公斤；藍卡沒有加額。",
+   "source": "https://airbotswana.co.bw/tier-levels",
+   "quote": "Excess Baggage Allowance | No | 5 kg | 10 kg | 15 kg"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器帶進客艙",
+   "text": "不適合放貨艙的易損樂器，須事先通知並取得航空公司同意才能帶進客艙，可能另外收費。",
+   "source": "https://airbotswana.co.bw/sites/default/files/2025-01/CONDITIONS%20OF%20CARRIAGE.pdf",
+   "quote": "will only be accepted for transportation in the cabin compartment if due notice has been given in advance and permission granted by Carrier"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物與服務犬",
+   "text": "只接受家貓與特定品種的狗，須事先取得同意。寵物連同籠子與食物不計入免費額度，全部按超重費率收費。導盲犬與服務犬免費，可帶進客艙。",
+   "source": "https://airbotswana.co.bw/sites/default/files/2025-01/CONDITIONS%20OF%20CARRIAGE.pdf",
+   "quote": "the animal, together with its container and food carried, shall not be included in the free baggage allowance of the Passenger, but rather, will constitute excess baggage"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "狩獵槍枝與彈藥",
+   "text": "運動用獵槍須在出發至少 24 小時前取得警方與航空公司許可，並放在可上鎖的堅固箱內。每人最多 2 支，每班機最多 4 支，彈藥每人不得超過 5 公斤。",
+   "source": "https://airbotswana.co.bw/conditions-carriage",
+   "quote": "Air Botswana will only allow two firearms per passenger and a maximum of four firearms per flight."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "紙箱與不收的物品",
+   "text": "紙箱只收個人用品。引擎、發電機、冷凍魚、雜誌與電腦等不屬於個人用品的物件須走貨運；骨灰也只能走貨運，不能託運或隨身攜帶。",
+   "source": "https://airbotswana.co.bw/conditions-carriage",
+   "quote": "Only personal effects in boxes are accepted for check-in"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "尖銳物品與液體",
+   "text": "刀具、剪刀等尖銳物品須放託運行李，放在隨身行李會被機場安檢沒收。隨身液體、噴霧與凝膠不得超過 100 毫升。",
+   "source": "https://airbotswana.co.bw/conditions-carriage",
+   "quote": "LAGS must not exceed 100ml"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "同行旅客合併額度",
+   "text": "兩人以上同行，搭同一航班前往同一目的地並一起報到時，航空公司可同意合併計算免費託運額度。",
+   "source": "https://airbotswana.co.bw/sites/default/files/2025-01/CONDITIONS%20OF%20CARRIAGE.pdf",
+   "quote": "they may be permitted to total free baggage allowance equal to the combination of their individual free baggage allowances"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "危險物品",
+   "text": "壓縮氣體、腐蝕性物質、濕電池、煙火彈藥、易燃液體與固體（含火柴、打火機燃料）、漂白粉、殺蟲劑、磁性物質，以及裝有警報裝置的公事包，都不能放進行李。",
+   "source": "https://airbotswana.co.bw/airport",
+   "quote": "dangerous articles must not be carried in passengers’ baggage. These include: Compressed Gases: Butane, oxygen, liquid nitrogen, aqualung cylinders."
+  }
+ ],
+ "gaps": [
+  "舊資料只有波札那－南非；官網表格同時列 Domestic 與 Regional，已補上國內線並擴大到所有區域國際線。",
+  "報到頁（2025 年 4 月）與機場頁（2024 年 5 月）一律寫 23 公斤，與 2026 年 10 月票價條件表的 Flexible 30 公斤不同，採較新的表。",
+  "官網未公布超重費率、單件重量上限、託運尺寸上限與件數。",
+  "官網未提供高爾夫球具、自行車等一般運動器材，以及鋰電池與行動電源的規則。",
+  "第三方網站提到商務艙（Premier）30 公斤，官網查無此票種，因此未收錄商務艙。",
+  "嬰兒的 5 公斤額度，機場頁列為免費行李，票價條件表列為隨身行李，兩者是否為同一額度不明。"
+ ]
+}

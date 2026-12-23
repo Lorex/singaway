@@ -1,0 +1,751 @@
+{
+ "iata": "NS",
+ "name": "河北航空",
+ "nameEn": "Hebei Airlines",
+ "country": "CN",
+ "website": "https://www.hbhk.com.cn",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+  "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=10769",
+  "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=9807",
+  "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=10809",
+  "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11649",
+  "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=9308",
+  "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=10766",
+  "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11685"
+ ],
+ "notes": "採今天售票適用的運輸總條件（2026-10-20 至 12-23）。12-24 起的新版已比對，行李條文相同。樂享經濟艙座位間距較大，國際線額度與商務艙相同，歸在豪華經濟艙。國內團隊票（G 艙）為 10 公斤，未列入散客票種。國內線共享航班的 R/U/Z/T 艙，以及通程與中轉航班，都按 20 公斤計算。國際線的共享航班依共享協議。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/B/M/L/K/N/Q/V",
+    "RBD E/X/S",
+    "RBD R/U/Z/T"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/B/M/L/K/N/Q/V",
+    "RBD E/X/S",
+    "RBD R/U/Z",
+    "RBD T"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "持商务舱(J/C/D/I/O舱)/乐享经济舱(W/P舱)的旅客为30千克"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "持商务舱(J/C/D/I/O舱)/乐享经济舱(W/P舱)的旅客为30千克"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/B/M/L/K/N/Q/V"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "持经济舱4折(不含)以上至经济舱全票价(Y/H/B/M/L/K/N/Q/V舱)的旅客为20千克"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD E/X/S"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "持优免及产品舱位(E/X/S舱)的旅客为20千克"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD R/U/Z/T"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "持经济舱4折(含)以下及特价产品(R/U/Z/T舱)旅客无免费行李额"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/B/M/L/K/N/Q/V"
+   ],
+   "from": [
+    "SJW"
+   ],
+   "to": [
+    "CAN",
+    "SZX",
+    "SHA",
+    "PVG"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=10769",
+   "quote": "Y/H/B/M/L/K/N/Q/V 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD E/X/S"
+   ],
+   "from": [
+    "SJW"
+   ],
+   "to": [
+    "CAN",
+    "SZX",
+    "SHA",
+    "PVG"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=10769",
+   "quote": "E/X/S 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD R/U/Z"
+   ],
+   "from": [
+    "SJW"
+   ],
+   "to": [
+    "CAN",
+    "SZX",
+    "SHA",
+    "PVG"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=10769",
+   "quote": "R/U/Z/T 0KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD T"
+   ],
+   "from": [
+    "SJW"
+   ],
+   "to": [
+    "CAN",
+    "SZX",
+    "SHA",
+    "PVG"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=10769",
+   "quote": "石家庄至广州、深圳、上海虹桥、上海浦东往返航线T舱按照经济舱20KG免费托运行李额政策执行"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@EUROPE",
+    "KR",
+    "@SOUTHEAST_ASIA",
+    "HK",
+    "MO",
+    "TW"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "区域一 中国-欧洲、韩国、东南亚及内地到港澳台之间航线 商务舱/乐享经济舱 2 32千克（70磅）158厘米（62英寸）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@EUROPE",
+    "KR",
+    "@SOUTHEAST_ASIA",
+    "HK",
+    "MO",
+    "TW"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "区域一 中国-欧洲、韩国、东南亚及内地到港澳台之间航线 商务舱/乐享经济舱 2 32千克（70磅）158厘米（62英寸）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@EUROPE",
+    "KR",
+    "@SOUTHEAST_ASIA",
+    "HK",
+    "MO",
+    "TW"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "区域一 中国-欧洲、韩国、东南亚及内地到港澳台之间航线 经济舱 1 23千克（50磅）"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "AU",
+    "CA",
+    "US",
+    "JP"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "区域二 中国-澳洲、加拿大、美国、日本之间航线 商务舱/乐享经济舱 2 32千克（70磅）158厘米（62英寸）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "AU",
+    "CA",
+    "US",
+    "JP"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "区域二 中国-澳洲、加拿大、美国、日本之间航线 商务舱/乐享经济舱 2 32千克（70磅）158厘米（62英寸）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "AU",
+    "CA",
+    "US",
+    "JP"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "区域二 中国-澳洲、加拿大、美国、日本之间航线 经济舱 2 23千克（50磅）"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "国内航班：商务舱旅客每人可以携带2件行李物品……长、宽、高三边分别不得超过55厘米、40厘米、20厘米，重量不超过5千克"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "国内航班：经济舱/乐享经济舱旅客每人只能携带1件行李物品……重量不超过5千克"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "国内航班：经济舱/乐享经济舱旅客每人只能携带1件行李物品……重量不超过5千克"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxLinearCm": 115,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "国际/地区航班： 商务舱/乐享经济舱旅客每人可以携带2件行李物品……三边之和不超过115厘米(45英寸)，重量不超过5千克（11磅）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 2,
+   "kgEach": 5,
+   "maxLinearCm": 115,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "国际/地区航班： 商务舱/乐享经济舱旅客每人可以携带2件行李物品……三边之和不超过115厘米(45英寸)，重量不超过5千克（11磅）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 5,
+   "maxLinearCm": 115,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "国际/地区航班：经济舱旅客每人只能携带1件行李物品。且每件行李物品的三边之和不超过115厘米(45英寸)，重量不超过5千克（11磅）"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際與港澳台線嬰兒",
+   "text": "不占位嬰兒可免費託運 1 件 10 公斤、三邊合計 115 公分的行李，另可免費運送一輛嬰兒車、一個搖籃或一張兒童安全座椅。",
+   "pieces": 1,
+   "kg": 10,
+   "maxLinearCm": 115,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "不占座婴儿 1 10千克（22磅） 115厘米（45英寸） 另可免费运输一辆婴儿车或者摇篮，或一个儿童安全座椅"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線嬰兒",
+   "text": "不占位嬰兒沒有免費託運額度，但可免費運送一輛嬰兒車、一個搖籃或一張兒童安全座椅。符合手提尺寸的折疊嬰兒車可帶進客艙，其餘須託運。",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "婴儿旅客无免费托运行李额，但允许免费运输一辆婴儿车或者摇篮，或一个儿童安全座椅"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線逾重費",
+   "text": "R/U/Z/T 艙在櫃檯按航距每公斤收費。其他艙位每公斤按當日經濟艙全票價的 1.5% 計算。R/U/Z/T 艙可線上預購 5 至 30 公斤，非石家莊出發的預購價較低。",
+   "fee": "R/U/Z/T 艙每公斤 CNY 15（799 公里內）／19（800–1,599 公里）／24（1,600 公里以上）",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=10769",
+   "quote": "R/U/Z/T舱及其子舱位 0-799公里 15/公斤 800-1599公里 19/公斤 1600公里以上 24/公斤；其他舱位 每公斤按……经济舱全票价的1.5%"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際與港澳台線超件費",
+   "text": "每件 23 公斤、三邊合計 158 公分以內。中國大陸往返日韓等東北亞，第一件 CNY 1,200、第二件起每件 CNY 2,000。往返港澳台、東南亞與南亞，第一件 CNY 800、第二件起每件 CNY 1,500。",
+   "fee": "第一件 CNY 800–1,200；第二件起 CNY 1,500–2,000",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=9807",
+   "quote": "中国大陆与东北亚 超1件 1200/件 超2件及以上 2000/件；中国港澳台地区/东南亚/南亚 超1件 800/件 超2件及以上 1500/件"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際與港澳台線超重",
+   "text": "單件 23 至 32 公斤加收 CNY 1,000，32 至 45 公斤加收 CNY 3,000 且須事先取得同意，超過 45 公斤不收。超件、超重與超尺寸費用累加。",
+   "fee": "每件 CNY 1,000–3,000",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=9807",
+   "quote": "超重 23-32kg（含） 1000/件；32-45kg（含） 3000/件；单件超过45千克或三边之和大于300厘米的托运行李不予托运"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際與港澳台線超尺寸",
+   "text": "三邊合計 159 至 300 公分每件加收 CNY 1,000。超過 203 公分須事先取得同意，超過 300 公分不收。",
+   "fee": "每件 CNY 1,000",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "超尺寸 159CM-300CM（超过203CM需提前确认） 1000/件"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線單件上限",
+   "text": "託運行李每件不得超過 50 公斤、100 × 60 × 40 公分，超過者須事先取得同意。",
+   "kg": 50,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "旅客托运行李的重量每件不能超过50千克，体积不能超过40×60×100厘米"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國內線運動器材",
+   "text": "高爾夫、滑雪或釣魚用具計入免費額度，但額度會增加 10 公斤。自行車直接計入額度。衝浪板不計入額度，按 5 或 8 公斤收逾重費。其他器材包裝後超過 100 × 60 × 40 公分時，也不計入額度。",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "计入旅客免费行李额，旅客免费托运行李额在一般标准上额外增加10KG"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "國際線運動器材",
+   "text": "每位成人可另外免費託運一套 23 公斤以內的高爾夫球具或釣具（三邊合計 158 公分），或滑雪用具（203 公分），不占免費額度。自行車計入額度。衝浪板不計入額度，按件收費。",
+   "kg": 23,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "每位成人旅客可免费托运一套总重量不超过23公斤、三边之和不超过158厘米（62英寸）的高尔夫球具，该用具不占用旅客免费行李额"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "連同琴箱三邊合計 115 公分、5 公斤以內可帶上機。超過時可購買占位行李，每個座位以 75 公斤、100 × 60 × 40 公分為限。託運時計入免費額度，並須使用防震抗壓的琴箱。",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "长、宽、高三边之和不超过115厘米且重量不超过5公斤的小型乐器（包括乐器箱）可作为非托运行李带入客舱"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "只能隨身攜帶，每人最多 2 個。100 至 160 Wh 須經核准，且不得在飛行途中為行動電源充電。中國境內航班禁止攜帶沒有 3C 標示、標示不清或已被召回的行動電源。",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=10809",
+   "quote": "禁止旅客携带没有3C标识、3C标识不清晰、已被召回型号或批次的充电宝乘坐境内航班；旅客最多携带2个充电宝"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅",
+   "text": "身心障礙旅客的折疊輪椅可帶進客艙。電動輪椅須託運，並在起飛 2 小時前交運。",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "电动轮椅应托运，且在航班起飞前2小时交运……残疾旅客携带的作为助残设备的折叠轮椅可作为非托运行李带入客舱"
+  },
+  {
+   "category": "student",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "留學生、勞務、海員與移民加額",
+   "text": "國際與港澳台線可多託運 1 件，經濟艙每件 23 公斤，商務艙與樂享經濟艙每件 32 公斤。須在購票時申請並附證明，不能與會員加額併用。",
+   "pieces": 1,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "留学生、劳务、海员、移民旅客的免费托运行李额在一般标准上额外增加1件，重量不超过32千克（搭乘商务舱/乐享经济舱）或23千克（搭乘经济舱）"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "title": "白鷺會員加額",
+   "text": "白鷺黑鑽、白金、金、銀卡會員搭國際與港澳台線可多託運 1 件，經濟艙每件 23 公斤，商務艙與樂享經濟艙每件 32 公斤。",
+   "pieces": 1,
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "白鹭黑钻、白金、金、银卡会员……额外增加1件，重量不超过32千克（搭乘商务舱/乐享经济舱）或23千克（搭乘经济舱）"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "寵物進客艙",
+   "text": "石家莊、北京大興、烏魯木齊、銀川、重慶、貴陽、杭州、珠海、大連出發的國內直達航班，經濟艙可帶 1 隻犬或貓，每班最多 2 隻，須在起飛 24 小時前預約。",
+   "fee": "每航段每隻 CNY 1,399",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11649",
+   "quote": "每个航班最多带入2只宠物，每名旅客最多可将1只宠物带入客舱……运输服务费1399元/航段/只"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國際聯程的國內航段",
+   "text": "國際行程中的國內航段，適用相應國際航段的免費額度。同行旅客搭同一航班前往同一地點，並同時同地辦理託運時，免費額度可以合併計算。",
+   "source": "https://www.hbhk.com.cn/zuul/file-manager/infoNotice/content?channel=web&topicid=11189",
+   "quote": "组成国际运输的国内航段，旅客适用的免费行李额，应当按相应国际航段的规定办理"
+  }
+ ],
+ "gaps": [
+  "國際線免費額度表只列歐洲、韓國、東南亞、港澳台、澳洲、加拿大、美國與日本，南亞等其他地區沒有列出，因此未收錄。",
+  "會員在國內線的加額，運輸總條件沒有列出數字。",
+  "官網未提供票種英文名稱。國內經濟艙以訂位艙等區分額度，無法對應到公開的票種名稱。"
+ ]
+}

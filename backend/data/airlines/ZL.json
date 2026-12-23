@@ -1,0 +1,503 @@
+{
+  "iata": "ZL",
+  "name": "澳洲區域快線航空",
+  "nameEn": "Rex (Regional Express)",
+  "country": "AU",
+  "website": "https://www.rex.com.au",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.rex.com.au/FlightInfo/BaggageAllowance.aspx",
+    "https://www.rex.com.au/FlightInfo/img/Baggage_allowance_table_new.jpg",
+    "https://www.rex.com.au/FlightInfo/COC.aspx",
+    "https://www.rex.com.au/specials/fare_rules.aspx",
+    "https://www.rex.com.au/specials/img/FARE_RULES_TABLE.jpg",
+    "https://www.rex.com.au/specials/img/FLYER_FARE_RULES_TABLE_260903.jpg",
+    "https://www.rex.com.au/rexflyer/RexFlyerFlightRewardFareConditions.aspx",
+    "https://www.rex.com.au/rexflyer/RexFlyerMembershipTierBenefits.aspx",
+    "https://www.rex.com.au/Feedback/FAQ.aspx",
+    "https://www.rex.com.au/FlightInfo/SRC.aspx",
+    "https://www.rex.com.au/FlightInfo/PBandBatteries.aspx",
+    "https://www.rex.com.au/FlightInfo/DangerousGoods.aspx",
+    "https://www.rex.com.au/FlightInfo/SafeHandBaggage.aspx",
+    "https://www.rex.com.au/Products_Promo/WA-resident-fare-scheme.aspx",
+    "https://www.rex.com.au/FlightInfo/FeesAndCharges.aspx"
+  ],
+  "notes": "僅經營澳洲國內區域航線，以 Saab 340 渦槳客機飛行，全機經濟艙。託運採計重制，限制的是合計重量，官網未訂免費件數；公開票種除 Flex 為 23 公斤外，其餘皆為 15 公斤。Resident 票只賣給符合資格的西澳偏鄉居民，限伯斯往返Albany、Esperance、Carnarvon 與 Monkey Mia。Economy Ultimate、Getaway、Anytime 為會員點數獎勵票，官網目前暫停兌換。費用為澳幣，含 GST（另註明者除外）。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Community",
+        "Promo",
+        "Saver",
+        "Flex"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Community",
+        "Resident",
+        "Promo",
+        "Saver",
+        "Flex"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Community",
+        "Community Fare",
+        "Promo",
+        "Saver",
+        "Economy Saver"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "maxLinearCm": 140,
+      "source": "https://www.rex.com.au/FlightInfo/COC.aspx",
+      "quote": "Each Passenger occupying a paid seat is entitled to a free checked baggage allowance of 15 kg for Community, Promo and Saver fares and 23kg for Flex fares."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex",
+        "Economy Flex"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "maxLinearCm": 140,
+      "source": "https://www.rex.com.au/FlightInfo/COC.aspx",
+      "quote": "Each Passenger occupying a paid seat is entitled to a free checked baggage allowance of 15 kg for Community, Promo and Saver fares and 23kg for Flex fares."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Ultimate",
+        "Ultimate",
+        "Economy Getaway",
+        "Getaway"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "maxLinearCm": 140,
+      "source": "https://www.rex.com.au/specials/img/FLYER_FARE_RULES_TABLE_260903.jpg",
+      "quote": "Checked Baggage: Ultimate / Getaway 15kg; Anytime 23kg",
+      "notes": "會員點數獎勵票，目前暫停兌換。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Anytime",
+        "Anytime"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "maxLinearCm": 140,
+      "source": "https://www.rex.com.au/specials/img/FLYER_FARE_RULES_TABLE_260903.jpg",
+      "quote": "Checked Baggage: Ultimate / Getaway 15kg; Anytime 23kg",
+      "notes": "會員點數獎勵票，目前暫停兌換。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Community",
+        "Community Fare",
+        "Promo",
+        "Saver",
+        "Economy Saver"
+      ],
+      "from": [
+        "PER"
+      ],
+      "to": [
+        "ALH",
+        "EPR",
+        "CVQ",
+        "MJK"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "maxLinearCm": 140,
+      "source": "https://www.rex.com.au/FlightInfo/COC.aspx",
+      "quote": "Each Passenger occupying a paid seat is entitled to a free checked baggage allowance of 15 kg for Community, Promo and Saver fares and 23kg for Flex fares."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Resident",
+        "Resident Fare",
+        "Resident (Regional WA only)",
+        "Resident (Regional - WA only)"
+      ],
+      "from": [
+        "PER"
+      ],
+      "to": [
+        "ALH",
+        "EPR",
+        "CVQ",
+        "MJK"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "maxLinearCm": 140,
+      "source": "https://www.rex.com.au/specials/img/FARE_RULES_TABLE.jpg",
+      "quote": "Checked Baggage: Community / Resident (Regional WA only) / Promo / Saver 15kg; Flex 23kg",
+      "notes": "只賣給符合資格的西澳偏鄉居民，適用伯斯往返Albany、Esperance、Carnarvon 與 Monkey Mia。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flex",
+        "Economy Flex"
+      ],
+      "from": [
+        "PER"
+      ],
+      "to": [
+        "ALH",
+        "EPR",
+        "CVQ",
+        "MJK"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "maxLinearCm": 140,
+      "source": "https://www.rex.com.au/FlightInfo/COC.aspx",
+      "quote": "Each Passenger occupying a paid seat is entitled to a free checked baggage allowance of 15 kg for Community, Promo and Saver fares and 23kg for Flex fares."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Ultimate",
+        "Ultimate",
+        "Economy Getaway",
+        "Getaway"
+      ],
+      "from": [
+        "PER"
+      ],
+      "to": [
+        "ALH",
+        "EPR",
+        "CVQ",
+        "MJK"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "maxLinearCm": 140,
+      "source": "https://www.rex.com.au/specials/img/FLYER_FARE_RULES_TABLE_260903.jpg",
+      "quote": "Checked Baggage: Ultimate / Getaway 15kg; Anytime 23kg",
+      "notes": "會員點數獎勵票，目前暫停兌換。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Anytime",
+        "Anytime"
+      ],
+      "from": [
+        "PER"
+      ],
+      "to": [
+        "ALH",
+        "EPR",
+        "CVQ",
+        "MJK"
+      ],
+      "scope": "domestic",
+      "totalKg": 23,
+      "maxLinearCm": 140,
+      "source": "https://www.rex.com.au/specials/img/FLYER_FARE_RULES_TABLE_260903.jpg",
+      "quote": "Checked Baggage: Ultimate / Getaway 15kg; Anytime 23kg",
+      "notes": "會員點數獎勵票，目前暫停兌換。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        48,
+        34,
+        23
+      ],
+      "maxLinearCm": 105,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "source": "https://www.rex.com.au/FlightInfo/img/Baggage_allowance_table_new.jpg",
+      "quote": "7kg total. One small piece and one personal item. Carry-on baggage on regional sector is subject to linear dimensions not exceeding 105cm."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "不占位嬰兒的行李額度",
+      "text": "未滿 2 歲、不占位的嬰兒可託運 2 件，兩件合計不得超過 10 公斤，嬰兒車、攜帶式嬰兒床、提籃與汽座都算在內。占位嬰兒的額度與所購票種相同。嬰兒車可免費使用到登機前，須在報到截止前請櫃檯掛上行李牌。",
+      "pieces": 2,
+      "source": "https://www.rex.com.au/FlightInfo/BaggageAllowance.aspx",
+      "quote": "the infant is entitled to a baggage allowance of 2 pieces up to 10kg ... The total combined weight of the two pieces must not exceed 10kg."
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "超重費與預購行李",
+      "text": "託運總重超過票種額度時，機場每公斤收 9.90 澳幣。訂票時或透過客服可預購加購行李，每 5 公斤 30 澳幣，不可退費。超額行李視載運空間運送，不保證同班機抵達。",
+      "fee": "機場 AUD 9.90／公斤；預購 AUD 30／5 公斤",
+      "source": "https://www.rex.com.au/FlightInfo/BaggageAllowance.aspx",
+      "quote": "Additional Baggage can be purchased in 5kg bundles at $30 per 5kg."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "單件 32 公斤、總重 100 公斤上限",
+      "text": "單件行李超過 32 公斤不能當行李託運，須改走空運貨物。全部行李合計超過 100 公斤也不收，須到貨運站依貨運費率辦理。",
+      "kg": 32,
+      "source": "https://www.rex.com.au/FlightInfo/COC.aspx",
+      "quote": "any single item of baggage which exceeds 32kg in weight cannot be accepted as passenger baggage"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "超大行李費與長度上限",
+      "text": "託運行李每件長、寬、高合計超過 140 公分，每件加收 16.50 澳幣，長度不得超過 2 公尺。若同時超過重量額度，還要另付超重費。",
+      "maxLinearCm": 140,
+      "fee": "AUD 16.50／件",
+      "source": "https://www.rex.com.au/FlightInfo/BaggageAllowance.aspx",
+      "quote": "A charge of $16.50 (incl. GST) per piece will be charged if size exceeds the permitted linear dimension limits (h + w + d = 140cm)."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "高爾夫球具、滑雪板、衝浪板與自行車",
+      "text": "高爾夫球具、滑雪板、衝浪板與自行車都計入託運重量，超過額度才收超重費。滑雪板不受三邊總和限制；衝浪板最長 2 公尺；自行車每人限 1 輛，建議裝箱，未裝箱須轉正把手並拆下踏板與前輪。",
+      "source": "https://www.rex.com.au/FlightInfo/BaggageAllowance.aspx",
+      "quote": "Snow skis are exempt from the linear restriction, however excess baggage charges will apply if the total baggage including snow skis exceeds the passenger's checked baggage allowance."
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "吉他與大提琴須加購座位",
+      "text": "吉他與大提琴可帶進客艙，但要加購一個座位，並在起飛 48 小時前向客服訂位，樂器重量不得超過 20 公斤；替樂器購買 Flex 票時，行李頁寫明可到 25 公斤。小提琴等小型樂器須符合手提行李的尺寸限制。",
+      "fee": "加購座位票價，另收客服服務費 AUD 33",
+      "source": "https://www.rex.com.au/FlightInfo/BaggageAllowance.aspx",
+      "quote": "provided the instrument does not exceed the weight limit of 20kg (25kg if you purchase a Rex Flex fare for the instrument)"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "行動電源全程禁用，每人最多 2 個",
+      "text": "自 2025 年 12 月 15 日起機上全程不得使用行動電源。行動電源與備用電池只能手提、不可託運，每人最多 2 個行動電源及 20 顆備用電池，單顆不得超過 160Wh；100 至 160Wh 的備用鋰電池最多 2 顆，須經航空公司同意並於報到時申報。須放在前方座位下或椅背袋，不可放上方行李櫃。",
+      "source": "https://www.rex.com.au/FlightInfo/DangerousGoods.aspx",
+      "quote": "Each passenger can carry no more than 20 spare batteries and two power banks (under 160Wh) in total, power banks exceeding 160Wh are not permitted."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "智慧行李箱電池須可拆",
+      "text": "託運內建行動電源的行李箱前，必須先拆下行動電源並隨身攜帶。電池無法拆卸的行李箱不能託運。",
+      "source": "https://www.rex.com.au/FlightInfo/PBandBatteries.aspx",
+      "quote": "Baggage without removable built-in batteries are not permitted to be checked in for any Rex service."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "輪椅與輔具不計入額度",
+      "text": "旅客賴以行動的輪椅、枴杖與義肢不計入託運額度。輪椅不得超過 120 公斤，尺寸須在寬 85、高 130、長 115 公分內，超過者須能拆解到每件都符合限制。須在起飛 48 小時前通知，並告知輪椅重量。",
+      "source": "https://www.rex.com.au/FlightInfo/SRC.aspx",
+      "quote": "Saab 340: Width – 85 cm; Height – 130 cm; Length – 115 cm"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "電動輪椅的鋰電池限制",
+      "text": "鋰電池輪椅若只有 1 顆電池，不得超過 300Wh；若有 2 顆，每顆不得超過 160Wh。可另帶 1 顆 300Wh 以下或 2 顆各 160Wh 以下的備用電池，備用電池須手提並保護端子。",
+      "source": "https://www.rex.com.au/FlightInfo/SRC.aspx",
+      "quote": "we can only carry your wheelchair if it has one battery with a power rating of no more than 300 Watt Hours (300Wh) or if the wheelchair is powered by two batteries they each must not exceed 160 Watt Hours (160Wh)"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "24 小時內銜接國際線可託運 23 公斤",
+      "text": "Rex 航班前後 24 小時內銜接國際航班或國際郵輪的旅客，在櫃檯出示國際機票或行程單，託運額度可提高為 23 公斤。",
+      "kg": 23,
+      "source": "https://www.rex.com.au/Feedback/FAQ.aspx",
+      "quote": "confirms international air or international cruise connections within 24hours, Rex will permit checked baggage allowance of 23kg per passenger"
+    },
+    {
+      "category": "connection",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "Rex 航段互轉採較高額度",
+      "text": "在同一筆訂位內轉乘多段 Rex 航班，若各段託運額度不同，全程適用較高的一段。",
+      "source": "https://www.rex.com.au/FlightInfo/BaggageAllowance.aspx",
+      "quote": "passengers connecting between Rex services are entitled to the higher of the two checked baggage allowances, providing all flights are in the same reservation"
+    },
+    {
+      "category": "member",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "Diamond 會員託運 23 公斤",
+      "text": "Rex Flyer 的 Diamond 會員不論票種，都可託運 23 公斤。Opal、Sapphire 與 Emerald 會員沒有加額，依票種為 15 或 23 公斤。以搭機當日的會籍為準。",
+      "kg": 23,
+      "source": "https://www.rex.com.au/rexflyer/RexFlyerMembershipTierBenefits.aspx",
+      "quote": "Diamond members receive the following checked baggage allowance on Rex operated services."
+    },
+    {
+      "category": "pet",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "寵物只能以超重行李託運",
+      "text": "寵物不含在免費額度內，連同籠子每公斤收 9.90 澳幣，籠子不得超過高 85、寬 77、長 131 公分。特殊需求頁寫明只有新南威爾斯與維多利亞航網受理；阿得雷德、紐卡索、湯斯維爾、伯斯、布里斯本與凱恩斯機場不收。寵物超過 30 公斤須走貨運，短吻犬一律不收。輔助動物另有規定。",
+      "fee": "AUD 9.90／公斤",
+      "source": "https://www.rex.com.au/FlightInfo/SRC.aspx",
+      "quote": "All container must not exceed these dimensions: 85cm (H) x 77 cm (W) x 131cm (L). Animals will be accepted as excess baggage only and charged at the current excess baggage rate per kilogram."
+    },
+    {
+      "category": "other",
+      "from": [
+        "AU"
+      ],
+      "to": [
+        "AU"
+      ],
+      "scope": "domestic",
+      "title": "Safe Hand Baggage 登機口寄放服務",
+      "text": "付費後可把託運額度內的行李帶到登機門，登機時交給機組，下機時在機旁取回，不能帶進客艙。內容物須符合手提行李的安檢限制，重量仍計入託運額度。輪椅、嬰兒車與登機前需要的醫療設備免收。",
+      "fee": "AUD 50，另加 GST",
+      "source": "https://www.rex.com.au/FlightInfo/SafeHandBaggage.aspx",
+      "quote": "A fee of $50.00 + GST applies for Safe Hand Baggage, which can be purchased at check-in counter in airport."
+    }
+  ],
+  "gaps": [
+    "官網沒有寫免費託運的件數上限，只限制合計重量，因此未填 pieces。",
+    "樂器重量矛盾：行李頁寫 20 公斤（購買 Flex 為 25 公斤），特殊需求頁只寫 20 公斤。",
+    "額度表與票種規則表在官網是圖片，相關 quote 是依圖片轉寫的文字。",
+    "個人物品沒有單獨的尺寸或重量，只知與手提合計 7 公斤。",
+    "寵物範圍不一致：特殊需求頁寫只有新南威爾斯與維多利亞航網收寵物，運送條款只排除五座機場，行李頁再多列紐卡索；30 公斤上限只見於常見問題頁。",
+    "輪椅規定不一致：運送條款只寫完全可折疊的輪椅可額外攜帶，行李頁與特殊需求頁則包含電動輪椅；採行李頁與特殊需求頁。",
+    "官網選單的「Interline and Through Checked Baggage」頁面實際只有最短轉機時間，查不到與其他航空公司聯程時的行李規則。",
+    "網頁搜尋額度用完，未能搜尋是否有已公布但尚未生效的行李變更；開過的官網頁面沒有看到。"
+  ]
+}

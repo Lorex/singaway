@@ -1,0 +1,312 @@
+{
+ "iata": "OC",
+ "name": "Oriental Air Bridge",
+ "nameEn": "Oriental Air Bridge",
+ "country": "JP",
+ "website": "https://www.orc-air.co.jp",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.orc-air.co.jp/fare/",
+  "https://www.orc-air.co.jp/service/baggage/",
+  "https://www.orc-air.co.jp/transport/",
+  "https://www.orc-air.co.jp/faq/",
+  "https://www.orc-air.co.jp/service/baggage-restricted/",
+  "https://www.orc-air.co.jp/en/service/baggage/",
+  "https://www.orc-air.co.jp/en/fare/",
+  "https://www.orc-air.co.jp/service/help/"
+ ],
+ "notes": "通稱 ORC，全機經濟艙，只飛日本國內線（長崎離島、福岡與中部航線）。使用 ATR 42-600 與 DHC-8-400 螺旋槳機，隨身行李尺寸較小。五種公開票價都是 2 件、每件 23 公斤。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "FLEX",
+    "ORC Sale",
+    "Youth21",
+    "Senior65",
+    "Islander Discount"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "FLEX",
+    "フレックス",
+    "ORC Sale",
+    "ORCセール",
+    "Youth21",
+    "ユース21",
+    "Senior65",
+    "シニア65",
+    "Islander Discount",
+    "島民割引"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.orc-air.co.jp/fare/",
+   "quote": "無料手荷物許容量 23kg/2個"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    45,
+    35,
+    20
+   ],
+   "maxLinearCm": 100,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "notes": "運送約款規定隨身行李與個人物品合計不得超過 10 公斤。個人物品可帶多件，但全部要能收在三邊合計 100 公分以內。",
+   "source": "https://www.orc-air.co.jp/service/baggage/",
+   "quote": "サイズ 3辺の和が100cm以内（45x35x20cm以内） 重量 10kgまで 個数 お一人様1個まで"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "嬰兒車與安全座椅",
+   "text": "嬰幼兒自用的折疊嬰兒車、攜帶式嬰兒籃與安全座椅免費託運，不占行李額度。",
+   "scope": "domestic",
+   "source": "https://www.orc-air.co.jp/transport/",
+   "quote": "幼児及び小児旅客が自身で使用する折りたたみ式ベビーカー、携帯用ゆりかご及びチャイルドシート"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "不占位嬰兒的行李",
+   "text": "未滿 2 歲、不占位的嬰兒沒有自己的託運額度，行李併入同行大人的額度計算。",
+   "scope": "domestic",
+   "source": "https://www.orc-air.co.jp/transport/",
+   "quote": "座席を使用しない幼児については、前項に規定する無料手荷物許容量の適用は受けず、当該幼児の手荷物は同伴する旅客の手荷物とみなします。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "輪椅",
+   "text": "本人使用的輪椅免費託運，不占行李額度。貨艙大小依機型不同，請先告知尺寸，電動輪椅要事先詢問。裝有氣壓彈簧的輪椅，須貼有「危險物除外品」標籤才收。",
+   "scope": "domestic",
+   "source": "https://www.orc-air.co.jp/transport/",
+   "quote": "身体障がい旅客を補助するために、当該旅客が自身で使用する車椅子等"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "各機型可託運的最長邊",
+   "text": "可託運行李的最長邊依機型不同：DHC-8-400 約 180 公分，ATR 42-600 約 210 公分。即使在範圍內，貨艙放不下時也可能不收。",
+   "scope": "domestic",
+   "source": "https://www.orc-air.co.jp/service/baggage/",
+   "quote": "DHC-8-400(Q84) 180cm以内 ATR42-600(42R) 210cm以内"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超件費",
+   "text": "超過免費件數時，每件收 5,500 日圓。",
+   "scope": "domestic",
+   "fee": "每件 JPY 5,500",
+   "source": "https://www.orc-air.co.jp/service/baggage/",
+   "quote": "サイズ超過（158cm超～292cm以下）料金および個数超過料金は、それぞれ5,500円となります。"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "NGS",
+    "FUK"
+   ],
+   "to": [
+    "IKI",
+    "FUJ",
+    "TSJ"
+   ],
+   "title": "長崎與福岡離島線超重費",
+   "text": "單件超過 23 至 32 公斤收 500 日圓，超過 32 至 45 公斤收 4,400 日圓。超過 45 公斤不收。適用長崎出發與福岡往返五島福江、對馬的航線。",
+   "scope": "domestic",
+   "kg": 45,
+   "fee": "JPY 500（32 公斤內）／JPY 4,400（45 公斤內）",
+   "source": "https://www.orc-air.co.jp/service/baggage/",
+   "quote": "超過重量料金は、23kgから32kgまで500円"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "FUK",
+    "NGO"
+   ],
+   "to": [
+    "KMI",
+    "KMQ",
+    "NGO",
+    "AXT"
+   ],
+   "title": "福岡與中部幹線超重費",
+   "text": "福岡往返宮崎、小松、中部，以及中部往返宮崎、秋田：單件超過 23 至 32 公斤收 1,100 日圓，超過 32 至 45 公斤收 5,500 日圓。超過 45 公斤不收。",
+   "scope": "domestic",
+   "kg": 45,
+   "fee": "JPY 1,100（32 公斤內）／JPY 5,500（45 公斤內）",
+   "source": "https://www.orc-air.co.jp/service/baggage/",
+   "quote": "23kgから32kgまで500円（福岡－宮崎線、福岡－小松線、福岡-中部線、中部－宮崎線、中部－秋田線は1,100円）"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分時，每件收 5,500 日圓，最大 292 公分。超過 203 公分要事先詢問，貨艙空間不足可能不收。",
+   "scope": "domestic",
+   "maxLinearCm": 292,
+   "fee": "每件 JPY 5,500",
+   "source": "https://www.orc-air.co.jp/service/baggage/",
+   "quote": "3辺（縦・横・高さ）の合計が292cmを超える手荷物、または1個あたり45kgを超える手荷物はお預かりできません。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "運動器材",
+   "text": "滑雪板、衝浪板、高爾夫球袋、釣具、潛水器材等，只在貨艙放得下時才收。放不下時要自行安排宅配。",
+   "scope": "domestic",
+   "source": "https://www.orc-air.co.jp/service/baggage/",
+   "quote": "スキー板・サーフボード・ゴルフバッグ・釣り道具・ダイビング機材などは航空機の貨物室に搭載可能な場合に限りお預かりいたします。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "自行車",
+   "text": "自行車三邊合計須在 203 公分以內，要用套子等包裝好，託運時須簽同意書。貨艙空間不足可能不收。",
+   "scope": "domestic",
+   "maxLinearCm": 203,
+   "source": "https://www.orc-air.co.jp/faq/",
+   "quote": "タテ×ヨコ×高さの3辺の和が203cm以内のものに限らせていただきます。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "易碎樂器",
+   "text": "不適合放貨艙的易碎樂器，事先聯絡並經航空公司同意後，可付費帶進客艙。",
+   "scope": "domestic",
+   "source": "https://www.orc-air.co.jp/transport/",
+   "quote": "貨物室での運送が適当でない物（壊れやすい楽器など）については、事前に連絡がなされ、会社が承認している場合に限り、客室内での運送を引き受けます。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "行動電源（2026 年底前）",
+   "text": "行動電源與備用鋰電池每個 160 Wh 以下，只能隨身攜帶，不可託運。每個要分別做好防短路保護。",
+   "scope": "domestic",
+   "source": "https://www.orc-air.co.jp/service/baggage-restricted/",
+   "quote": "変更前（2026年12月31日ご搭乗分まで）：160Wh以下"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "行動電源上限降為 100 Wh",
+   "text": "2027 年 1 月 1 日起，可帶上機的行動電源上限從 160 Wh 降為 100 Wh。",
+   "scope": "domestic",
+   "effectiveFrom": "2027-01-01",
+   "source": "https://www.orc-air.co.jp/service/baggage-restricted/",
+   "quote": "変更後（2027年1月1日ご搭乗分から）：100Wh以下"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "寵物",
+   "text": "小鳥、小型犬與貓可付費託運，訂位時要先告知。短鼻犬種 5 月到 10 月不收。",
+   "scope": "domestic",
+   "fee": "JPY 4,400；福岡－宮崎／小松／中部、中部－宮崎／秋田 JPY 6,600",
+   "source": "https://www.orc-air.co.jp/service/baggage/",
+   "quote": "4,400円（福岡－宮崎線、福岡－小松線、福岡-中部線、中部－宮崎線、中部－秋田線は6,600円）"
+  }
+ ],
+ "gaps": [
+  "英文票價頁寫 32 kg／2 件，和日文票價頁、日文與英文行李頁的 23 公斤矛盾。超過 23 公斤就要收費，因此採 23 公斤。",
+  "運送約款仍寫免費 20 公斤、單件 32 公斤與 203 公分上限，但註明會社規則另有規定者除外。採行李頁與票價頁的現行規則。",
+  "同時超重又超大時，運送約款寫只收較高的一項，行李頁沒有說明。",
+  "自行車限 203 公分，出自常見問題，比行李頁的一般上限 292 公分嚴格。",
+  "行動電源的個數上限，官網表格沒有寫明。",
+  "樂器帶進客艙的費用、旅行社套裝票價的件數，官網沒有列出。"
+ ]
+}

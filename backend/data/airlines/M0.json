@@ -1,0 +1,196 @@
+{
+ "iata": "M0",
+ "name": "蒙古航空 Aero Mongolia",
+ "nameEn": "Aero Mongolia",
+ "country": "MN",
+ "website": "https://www.aeromongolia.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.aeromongolia.com/en",
+  "https://www.aeromongolia.com/en/conditions-of-carriage",
+  "https://www.aeromongolia.com/en/baggage-dgr"
+ ],
+ "notes": "額度取自官網訂位流程的「Compare Fare」票價比較視窗（2025-10-28 更新）。官網訂位系統把 Premium 票種標為 PREMIUM ECO，因此列為豪華經濟艙，查到的航班沒有另售商務艙。Premium 的第 2 件在訂位系統中標示為促銷贈送，日後可能調整。本檔只適用國際線，國內線額度查不到。實際額度以訂位確認單為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Lite",
+    "Economy Basic",
+    "Economy Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Lite",
+    "Premium Basic",
+    "Premium Flex"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Economy Lite",
+    "Economy Basic",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "source": "https://www.aeromongolia.com/en",
+   "quote": "Economy Basic: Baggage up to 23 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Premium Lite",
+    "Premium Basic",
+    "Premium Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "source": "https://www.aeromongolia.com/en",
+   "quote": "Premium Flex: Baggage up to 23 kg (2pcs)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 8,
+   "notes": "官網只寫總重 8 公斤，沒有寫件數與尺寸。",
+   "source": "https://www.aeromongolia.com/en",
+   "quote": "Carry-on baggage 8 kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "totalKg": 8,
+   "notes": "官網只寫總重 8 公斤，沒有寫件數與尺寸。",
+   "source": "https://www.aeromongolia.com/en",
+   "quote": "Carry-on baggage 8 kg"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超額行李",
+   "text": "超過免費額度的行李要在機場另外付費，官網沒有公布費率，建議先洽航空公司客服。",
+   "source": "https://www.aeromongolia.com/en",
+   "quote": "Excess baggage is subject to additional charges at the airport."
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "手提超重或超大改託運",
+   "text": "手提行李超過尺寸或重量上限時必須改為託運，報到和安檢時可能會秤重檢查。",
+   "source": "https://www.aeromongolia.com/en/conditions-of-carriage",
+   "quote": "Carry-on baggage that exceeds the size and/or weight allowance must be hold-checked."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池與電子菸",
+   "text": "備用鋰電池和電子菸只能放手提行李，不可託運。",
+   "source": "https://www.aeromongolia.com/en/conditions-of-carriage",
+   "quote": "e-cigarettes, spare lithium batteries, etc. only allowed in hand/carry-on luggage"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "防身噴霧與電擊器",
+   "text": "防狼噴霧、胡椒噴霧等刺激性噴霧，以及含危險物品的電擊器，都不能隨身攜帶、手提或託運。",
+   "source": "https://www.aeromongolia.com/en/conditions-of-carriage",
+   "quote": "Disabling devices such as mace, pepper spray, etc. containing an irritant or incapacitating substance are forbidden on the person, in checked and carry-on baggage."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "彈藥",
+   "text": "自用彈藥須事先取得航空公司同意，只能託運，並須妥善包裝。每人總重不超過 5 公斤，不可與他人合併包裝。",
+   "kg": 5,
+   "source": "https://www.aeromongolia.com/en/conditions-of-carriage",
+   "quote": "in quantities not exceeding 5 kg (11 lb) gross weight per person for that person's own use"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "導盲犬與協助犬",
+   "text": "導盲犬可以進客艙，須繫牽繩或裝籠，並使用合適的胸背帶。不可安排在緊急出口旁，每架飛機最多 1 隻。",
+   "source": "https://www.aeromongolia.com/en/conditions-of-carriage",
+   "quote": "No more than one dog may be carried on Company aircraft."
+  }
+ ],
+ "gaps": [
+  "官網運送條款第 10 條另寫每人行李 20 公斤，與票價比較視窗的 23 公斤不符。訂位流程的內容較新（2025-10-28 更新），因此採用後者。",
+  "日文版訂位內容仍留有舊額度（32、23、15 公斤，手提 5 公斤），最後更新是 2024 年，未採用。",
+  "Economy Lite、Premium Lite、Premium Basic 的額度來自官網公開內容，實際查詢當天只有 Economy Basic、Economy Flex、Premium Flex 在售。",
+  "訂位平台若把 Premium 票種標成商務艙，本檔不會對應到，官網沒有商務艙額度可查。",
+  "查不到託運與手提的尺寸上限、單件超重費、超大行李、嬰兒額度、運動器材、樂器及行動電源瓦時限制。",
+  "寵物規定不明確：運送條款一處寫不收活體動物，另一處又說明寵物的牽繩與籠具要求。",
+  "官網航點清單有一條國內航線（烏蘭巴托－Khanbumbat），但沒有寫國內線額度，因此沒有列入。",
+  "Premium 的 2 件 23 公斤，訂位系統拆成 1 件標準額度加 1 件「PROMOTION FREE BAG 23KG」，官網沒有寫促銷截止日。"
+ ]
+}

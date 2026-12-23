@@ -1,0 +1,702 @@
+{
+ "iata": "KN",
+ "name": "中國聯合航空",
+ "nameEn": "China United Airlines",
+ "country": "CN",
+ "website": "https://www.flycua.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+  "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+  "https://info.flycua.com/jcms/publish/newb2c/gnlkxz/index.html",
+  "https://info.flycua.com/jcms/publish/newb2c/gjlkxz/index.html",
+  "https://info.flycua.com/jcms/publish/newb2c/gnysztj/index.html",
+  "https://info.flycua.com/jcms/publish/newb2c/cxcpxz/index.html",
+  "https://info.flycua.com/jcms/publish/newb2c/airlineroute/index.html"
+ ],
+ "notes": "適用中聯航（KN）實際承運的航班，共掛航班不適用。國內線依 2026-02-06 起銷售適用的第十版行李規則，採計重制。國際線依 2024-03-05 起的方案，採計件制，只公布東北亞（日、韓、朝鮮、蒙古、俄羅斯）與東南亞航線。官網目前的航線表只列國內航班。經濟艙的 P、U、A 等產品艙依各產品規則，可能沒有免費託運，請以機票標示為準。",
+ "familySets": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/B/M/E/H/K/L/N/R/S/V/D/T/I/Z/G/Q/X",
+    "随机飞3.0"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/B/M/E/H/K/L/N/R/S/V/D",
+    "RBD T/I/Z"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "托运行李 J/C 30KG 不小于5×15×20CM且不超过40×60×100CM（頁面圖片表格）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "托运行李 W/Y/B/M/E/H/K/L/N/R/S/V/D/T/I/Z/G/Q/X 20KG（頁面圖片表格）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/B/M/E/H/K/L/N/R/S/V/D/T/I/Z/G/Q/X"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "rbd": true,
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "托运行李 W/Y/B/M/E/H/K/L/N/R/S/V/D/T/I/Z/G/Q/X 20KG；P/U/A 按产品规则执行（頁面圖片表格）"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "随机飞3.0",
+    "单次即开随机飞"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://info.flycua.com/jcms/publish/newb2c/cxcpxz/index.html",
+   "quote": "出票日期在2026年2月6日之后的客票，无免费托运行李，不含餐食"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "KP",
+    "MN",
+    "RU"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "maxLinearCm": 200,
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "公务舱J/C舱客票含2件托运行李权益…重量不超过23千克"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@SOUTHEAST_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "maxLinearCm": 200,
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "公务舱J/C舱客票含2件托运行李权益…重量不超过23千克"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "KP",
+    "MN",
+    "RU"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "maxLinearCm": 200,
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "超级经济舱W/O舱客票含2件托运行李权益…重量不超过23千克"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@SOUTHEAST_ASIA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "maxLinearCm": 200,
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "超级经济舱W/O舱客票含2件托运行李权益…重量不超过23千克"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/B/M/E/H/K/L"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "KP",
+    "MN",
+    "RU"
+   ],
+   "rbd": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "maxLinearCm": 200,
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "经济舱Y/B/M/E/H/K/L舱客票含2件托运行李权益"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD N/R/S/V/D/T/I/Z"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "JP",
+    "KR",
+    "KP",
+    "MN",
+    "RU"
+   ],
+   "rbd": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "maxLinearCm": 200,
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "经济舱N/R/S/V/D/T/I/Z客票含1件托运行李权益"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/B/M/E/H/K/L/N/R/S/V/D"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@SOUTHEAST_ASIA"
+   ],
+   "rbd": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "maxLinearCm": 200,
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "经济舱Y/B/M/E/H/K/L/N/R/S/V/D/舱客票含1件托运行李权益"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD T/I/Z"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "@SOUTHEAST_ASIA"
+   ],
+   "rbd": true,
+   "pieces": 0,
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "经济舱T/I/Z舱含0件托运行李权益"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    35,
+    32,
+    18
+   ],
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "公务舱 J/C 2件 8KG 20×40×55CM（頁面圖片表格）"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    35,
+    32,
+    18
+   ],
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "超经舱、经济舱 1件 8KG 20×40×55CM（頁面圖片表格）；还可免费携带1件可放置在前排座椅下方的随身物品"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    35,
+    32,
+    18
+   ],
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "超经舱、经济舱 1件 8KG 20×40×55CM（頁面圖片表格）；还可免费携带1件可放置在前排座椅下方的随身物品"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "全部舱位客票含1件非托运行李权益，体积不超过20×40×55厘米，重量不超过10千克"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "全部舱位客票含1件非托运行李权益，体积不超过20×40×55厘米，重量不超过10千克"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "全部舱位客票含1件非托运行李权益，体积不超过20×40×55厘米，重量不超过10千克"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線嬰兒行李",
+   "text": "嬰兒票沒有免費手提與託運額度，但可免費託運 1 輛折疊式或輕便嬰兒推車。占位嬰兒與購買成人折扣票的兒童，依所購艙位的額度。",
+   "scope": "domestic",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "婴儿无免费托运行李额，但可免费托运折叠式或轻便婴儿手推车一辆"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒行李",
+   "text": "不占位嬰兒可免費託運 1 件行李，三邊合計不超過 115 公分、重量不超過 10 公斤，另可免費託運 1 輛嬰兒推車。嬰兒沒有手提額度。",
+   "pieces": 1,
+   "kg": 10,
+   "scope": "international",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "持不占座婴儿客票的旅客可免费托运1件行李，三边总和不超过115厘米，且重量不超过10千克"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線逾重費",
+   "text": "超過免費額度的部分，每公斤按當日經濟艙單程最高直達公布票價的 1.5% 計算。也可在起飛前 180 分鐘以前上網加購，每人最多 20 公斤，價格以購買頁面為準。",
+   "fee": "經濟艙公布票價 1.5% 每公斤",
+   "scope": "domestic",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "每千克按当日所适用的成人旅客经济舱单程最高直达公布票价的1.5%计算"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超重費",
+   "text": "國際線每件超過 23 公斤、不超過 32 公斤的行李，中國機場櫃檯每件收 200 元。與超件費分開累加，單件不得超過 32 公斤。",
+   "fee": "CNY 200 每件",
+   "scope": "international",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "逾重行李，每件收费200元人民币（国内港）…单件行李重量不得超过32千克"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超件費",
+   "text": "國際線超出免費件數的行李，中國機場櫃檯每件收 500 元，在官方線上管道購買打 7 折。每人連同免費額度最多託運 4 件。",
+   "fee": "CNY 500 每件",
+   "scope": "international",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "逾件行李，每件收费500元人民币（国内港）…线上直销渠道购买逾件行李，收费标准按照柜台价格7折优惠"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件行李上限",
+   "text": "國內線託運行李每件不得超過 50 公斤、40×60×100 公分，也不得小於 5×15×20 公分。國際線每件不得超過 32 公斤，尺寸上限相同。超過須按特殊行李辦理或事先徵得同意。",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "单件重量不能超过50千克且体积不小于5×15×20厘米，不超过40×60×100厘米"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內線運動器材",
+   "text": "自行車、保齡球、潛水用具等可計入免費額度，超出按逾重計費。高爾夫球具可改按每套 6 公斤計費，滑雪用具每套 3 公斤，釣具每套 4 公斤，兩種算法取低者。高爾夫與釣具超過 15 公斤的部分另計。衝浪板依長度按 5 或 8 公斤計費。",
+   "scope": "domestic",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "高尔夫球用具 特别运价：按6千克/套计收逾重行李费…二者比较取其低者计收（頁面圖片表格）"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線特殊行李費",
+   "text": "國際線的自行車、高爾夫、滑雪、釣具、衝浪等用具以及樂器，中國機場每件收 1000 元。每件三邊合計不超過 203 公分、重量不超過 32 公斤，超過須事先徵得同意。",
+   "fee": "CNY 1000 每件",
+   "scope": "international",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gjxlysfa/index.html",
+   "quote": "特殊行李收费单件1000元人民币（国内港）…长宽高三边总和不超过203厘米，且重量不超过32千克"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器與占位行李",
+   "text": "託運樂器須放在硬殼或防壓容器，並簽免責行李牌。想帶上機可另購占位行李票，須在起飛 72 小時前致電客服。每座不超過 75 公斤、40×60×100 公分，國內線樂器可到 40×60×140 公分。占位行李沒有免費額度。",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "占用每一座位的行李重量不得超过75千克…乐器占座行李运输尺寸体积不得超过40×60×140厘米"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源與備用鋰電池不可託運。每人最多帶 2 個行動電源，不可放在頭頂行李架，全程須關閉且不得充電或供電。",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gnysztj/index.html",
+   "quote": "每位旅客最多可携带两个充电宝，不得将充电宝放置在行李架中"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池容量限制",
+   "text": "100Wh 以下的備用電池每人最多 20 顆。超過 100Wh 但不超過 160Wh 的須經批准，每人最多 2 顆。超過 160Wh 或無法得知容量的行動電源不可攜帶。",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gnlkxz/index.html",
+   "quote": "严禁携带额定能量超过160Wh的充电宝；严禁携带未标明额定能量…的充电宝"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "境內航班行動電源須有 3C 標示",
+   "text": "搭乘中國境內航班（不含港澳台航班），沒有 3C 標示、標示不清或已被召回的行動電源都不能攜帶。",
+   "scope": "domestic",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gnysztj/index.html",
+   "quote": "禁止旅客携带没有3C标识、3C标识不清晰、已被召回型号或者批次的充电宝乘坐境内航班"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "身心障礙旅客的輔助設備（包括輪椅）不計入免費額度，可另外免費運送。",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "残疾旅客辅助设备（包括但不限于轮椅）不计入免费行李额，可以额外免费运输"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物進客艙",
+   "text": "貓狗可付費帶進客艙，須事先申請並備妥動物檢疫證明。寵物、籠子與食物不計入免費額度。",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/gnysztj/index.html",
+   "quote": "小动物及其容器和携带的食物的重量，不计入旅客的免费行李额，只能作为付费服务运输"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "國內中轉行李直掛",
+   "text": "同一張機票上兩段都是 KN、且同一天起飛的國內中轉，可在起點一次託運到終點，視機場保障能力而定。兩段機票的免費額度不同時分段計算，逾重費按全程計算。",
+   "scope": "domestic",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/xlysgz/index.html",
+   "quote": "适用于KN+KN航段且仅限同一票本下连续行程的客票，两航段计划起飞时间均在同一自然日"
+  },
+  {
+   "category": "other",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "title": "隨機飛等產品票可能沒有託運",
+   "text": "「隨機飛 3.0」與「單次即開隨機飛」沒有免費託運額度，只能帶 1 件 8 公斤手提行李與 1 件隨身物品。「隨機飛 3.0（行李無憂版）」與機票次卡含 20 公斤託運。購買前請看產品說明。",
+   "scope": "domestic",
+   "source": "https://info.flycua.com/jcms/publish/newb2c/cxcpxz/index.html",
+   "quote": "出票日期在2026年2月6日之后的客票，无免费托运行李，不含餐食"
+  }
+ ],
+ "gaps": [
+  "國內經濟艙 P、U、A 艙依產品規則。已查到的產品票為 0 或 20 公斤，因此以 0 至 20 公斤列為完整範圍，P 艙與 A 艙中轉產品的數字查不到。",
+  "國際經濟艙 P、G、Q、U、A、X 艙依產品規則，沒有數字。東南亞航線已有 0 件的艙位，範圍列為 0 至 1 件。東北亞航線查不到最低額度，未列為完整票種組合。",
+  "國際行李方案只公布東北亞與東南亞航線，港澳台與其他地區查不到託運額度。",
+  "東南亞航線的 N、R 艙在正文寫含 1 件，附表漏列這兩個艙位，本資料依正文與國際旅客須知採 1 件。",
+  "國內「中轉聯程產品」須知仍寫手提 10 公斤，與 2026-02-06 起的第十版行李規則（8 公斤）不同，採較新的行李規則。",
+  "國際線是否可另帶個人物品，官網沒有說明。官網也沒有寫國內行李表各艙位的票種名稱。"
+ ]
+}

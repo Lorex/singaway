@@ -1,0 +1,379 @@
+{
+  "iata": "N4",
+  "name": "北風航空",
+  "nameEn": "Nordwind Airlines",
+  "country": "RU",
+  "website": "https://nordwindairlines.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://nordwindairlines.ru/ru/baggage/baggage",
+    "https://nordwindairlines.ru/ru/tariffs",
+    "https://nordwindairlines.ru/ru/extra-baggage",
+    "https://nordwindairlines.ru/ru/club/rules",
+    "https://nordwindairlines.ru/ru/families-and-children",
+    "https://nordwindairlines.ru/ru/baggage/sport-equipment",
+    "https://nordwindairlines.ru/ru/baggage/dangerous-baggage",
+    "https://en.wikipedia.org/wiki/Nordwind_Airlines",
+    "https://www.aviasales.ru/airlines/nordwind-airlines"
+  ],
+  "notes": "官網多次連線逾時，兩輪核對都無法開啟。規則取自搜尋引擎對官網頁面的摘要，部分 quote 為摘要文字並已標示，準確度低於其他航空公司。商務艙票種對應為推定。公司也營運旅遊包機，額度可能不同。出發前請以機票為準。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Optimum",
+        "Premium"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Лайт",
+        "Лайт Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://nordwindairlines.ru/ru/extra-baggage",
+      "quote": "搜尋摘要：Лайт: багаж платный, норма для него не включена"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimum",
+        "Оптимум",
+        "Оптимум Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://nordwindairlines.ru/ru/baggage/baggage",
+      "quote": "搜尋摘要：Оптимум Эконом: 1 место до 20 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium",
+        "Премиум",
+        "Премиум Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://nordwindairlines.ru/ru/extra-baggage",
+      "quote": "搜尋摘要：Премиум: в разделе платного багажа 1 место до 20 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Лайт",
+        "Лайт Эконом"
+      ],
+      "from": [
+        "RU"
+      ],
+      "to": [
+        "CU",
+        "VE"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://nordwindairlines.ru/ru/extra-baggage",
+      "quote": "搜尋摘要：Лайт: багаж платный, норма для него не включена",
+      "notes": "依一般額度填入，官網摘要未提到此航線有例外。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Optimum",
+        "Оптимум",
+        "Оптимум Эконом"
+      ],
+      "from": [
+        "RU"
+      ],
+      "to": [
+        "CU",
+        "VE"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxLinearCm": 203,
+      "source": "https://nordwindairlines.ru/ru/baggage/baggage",
+      "quote": "搜尋摘要：Оптимум: между РФ и Кубой/Венесуэлой - 1 место до 10 кг"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium",
+        "Премиум",
+        "Премиум Эконом"
+      ],
+      "from": [
+        "RU"
+      ],
+      "to": [
+        "CU",
+        "VE"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 203,
+      "source": "https://nordwindairlines.ru/ru/extra-baggage",
+      "quote": "搜尋摘要：Премиум: в разделе платного багажа 1 место до 20 кг",
+      "notes": "依一般額度填入，官網摘要未提到此航線有例外。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Optimum",
+        "Оптимум",
+        "Оптимум Бизнес"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "source": "https://nordwindairlines.ru/ru/baggage/baggage",
+      "quote": "搜尋摘要：для бизнес-класса в таблице значится 1 место до 30 кг"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Premium",
+        "Премиум",
+        "Премиум Бизнес"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 30,
+      "maxLinearCm": 203,
+      "source": "https://nordwindairlines.ru/ru/tariffs",
+      "quote": "搜尋摘要：для «Премиум» багаж — 2 места по 30 кг",
+      "notes": "票價頁未標艙等，依件數與重量推定為商務艙。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Lite",
+        "Лайт",
+        "Лайт Эконом",
+        "Optimum",
+        "Оптимум",
+        "Оптимум Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://nordwindairlines.ru/ru/baggage/baggage",
+      "quote": "搜尋摘要：Лайт Эконом: 40х30х20 см; Оптимум: 1 место до 10 кг, габариты 40х30х20 см"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium",
+        "Премиум",
+        "Премиум Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        20
+      ],
+      "source": "https://nordwindairlines.ru/ru/baggage/baggage",
+      "quote": "搜尋摘要：Премиум Эконом: 1 место до 10 кг, 55х40х20 см"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "未滿 2 歲不占位的嬰兒可託運 1 件 10 公斤（三邊和 203 公分內），沒有手提額度。",
+      "source": "https://nordwindairlines.ru/ru/families-and-children",
+      "quote": "багаж - 1 место весом не более 10 кг и суммой трех измерений не более 203 см, ручная кладь - не предоставляется",
+      "pieces": 1,
+      "kg": 10,
+      "maxLinearCm": 203
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車",
+      "text": "嬰兒車可在額度外免費託運，包括傘車。可推到登機門使用，登機前必須交給工作人員放進貨艙，不能帶進客艙。",
+      "source": "https://nordwindairlines.ru/ru/families-and-children",
+      "quote": "Коляска перевозится в багажном отделении воздушного судна в качестве зарегистрированного багажа сверх установленной нормы бесплатно"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重行李",
+      "text": "單件超過 30 公斤、不超過 50 公斤屬於超重行李。",
+      "source": "https://nordwindairlines.ru/ru/baggage/baggage",
+      "quote": "Тяжеловесным багажом считаются вещи пассажира, вес которых более 30, но не более 50 килограмм",
+      "kg": 50
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "冰球、高爾夫、釣魚、潛水、衝浪器材與自行車全年可抵用票種的免費託運額度，滑雪裝備在 5 月 11 日至 10 月 31 日適用，每套 20 公斤內。田徑撐竿按超大行李計費。",
+      "source": "https://nordwindairlines.ru/ru/baggage/sport-equipment",
+      "quote": "Лыжное и сноубордическое оборудование (в период с 11 мая по 31 октября), хоккейное оборудование ... входят в норму бесплатного провоза багажа",
+      "kg": 20
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "行動電源只能放手提，不能託運，單個不得超過 100 Wh，並須做好防短路保護。",
+      "source": "https://nordwindairlines.ru/ru/baggage/dangerous-baggage",
+      "quote": "Мощность литий-ионной батареи (Power Bank) в ватт-часах не должна превышать 100 Вт/ч"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "託運行李尺寸上限",
+      "text": "託運行李的長寬高總和超過 203 公分就屬於超大行李。",
+      "source": "https://nordwindairlines.ru/ru/baggage/baggage",
+      "quote": "Если габариты багажа превышают 203 сантиметра по сумме трех измерений, он считается негабаритным",
+      "maxLinearCm": 203
+    },
+    {
+      "category": "route",
+      "from": [
+        "RU"
+      ],
+      "to": [
+        "CU",
+        "VE"
+      ],
+      "title": "古巴與委內瑞拉航線",
+      "text": "往來俄羅斯與古巴、委內瑞拉時，經濟艙 Optimum 票的免費託運只有 1 件 10 公斤，比其他航線的 20 公斤少。",
+      "source": "https://nordwindairlines.ru/ru/baggage/baggage",
+      "quote": "搜尋摘要：Оптимум: между РФ и Кубой/Венесуэлой - 1 место до 10 кг",
+      "cabins": [
+        "economy"
+      ],
+      "families": [
+        "Optimum",
+        "Оптимум"
+      ],
+      "pieces": 1,
+      "kg": 10
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "手提超規",
+      "text": "手提行李的重量或尺寸超過票種上限，就不算在免費額度內，須另外付費。",
+      "source": "https://nordwindairlines.ru/ru/baggage/baggage",
+      "quote": "搜尋摘要：ручная кладь, превышающая норму по массе или размерам, не входит в бесплатную норму"
+    }
+  ],
+  "gaps": [
+    "官網（nordwindairlines.ru，含英文版與 .com）全部連線逾時，核對時搜尋額度也已用盡，因此所有數字都未能再次核對原文，只有整理時的三次官網搜尋摘要可依據。",
+    "票價頁只寫 Optimum 1 件 30 公斤、Premium 2 件 30 公斤，未標艙等。因經濟艙兩者都是 20 公斤，且行李頁商務艙表格有 30 公斤，推定為商務艙額度，所以未填商務艙 familySets。",
+    "票價頁的 Premium 手提為 2 件各 10 公斤，與行李頁 1 件不同，可能是商務艙。商務艙手提因此留空。",
+    "會員規則頁寫 Premium 手提 40×30×20 公分，與行李頁的 55×40×20 公分不同，採行李頁。",
+    "古巴、委內瑞拉航線是否販售 Lite 與 Premium 未查到，暫用一般額度。",
+    "加購與超重費率、冬季（11 月 1 日至 5 月 10 日）滑雪裝備、樂器、寵物與包機額度均未能讀到內容。票種英文名未在英文版核對。",
+    "營運狀態依 Aviasales 仍在販售近日俄羅斯國內班次確認（第三方資料）；古巴與委內瑞拉航線目前是否營運未能確認。"
+  ]
+}

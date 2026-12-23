@@ -1,0 +1,1176 @@
+{
+ "iata": "LX",
+ "name": "瑞士國際航空",
+ "nameEn": "Swiss International Air Lines",
+ "country": "CH",
+ "website": "https://www.swiss.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+  "https://www.swiss.com/xx/en/customer-support/faq/baggage.html",
+  "https://www.swiss.com/gb/en/customer-support/faq/fare-concept-europe.html",
+  "https://www.swiss.com/xx/en/fly/on-board/travel-classes/swiss-premium-economy",
+  "https://www.swiss.com/us/en/fly/on-board/swiss-business",
+  "https://newsroom.lufthansagroup.com/en/lufthansa-group-expands-fare-portfolio-more-options-on-short--and-medium-haul-routes/",
+  "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+  "https://bagfacts.com/airlines/swiss/",
+  "https://flightselects.com/airlines/swiss/"
+ ],
+ "notes": "瑞航官網封鎖自動讀取，官網引文取自搜尋引擎摘要，已用漢莎集團運價規則（2026/9/24 版）與兩個 2026 年 11 月核對官網的第三方網站交叉比對。該運價規則由漢莎發行，部分條款明列適用瑞航。歐洲區內額度限單獨購票，洲際聯程的歐洲段適用洲際額度。Economy Basic 自 2026/5/19 起在部分歐洲航線販售。實際額度以機票為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Light",
+    "Comfort",
+    "Comfort Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Comfort",
+    "Comfort Plus",
+    "Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Comfort",
+    "Comfort Plus",
+    "Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Comfort",
+    "Comfort Plus",
+    "Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Comfort",
+    "Comfort Green",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "no baggage is included in the Economy Light fare"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Green",
+    "Economy Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "Economy Comfort, Comfort Plus, Comfort Green and Flex fares include one item of baggage"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Within Europe, Economy Comfort, Comfort Green and Flex include one 23 kg bag. Economy Basic and Light include none."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Within Europe, Economy Comfort, Comfort Green and Flex include one 23 kg bag. Economy Basic and Light include none."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "no baggage is included in the Economy Light fare"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "From or to Japan: 1 x 23 kg (in Economy Comfort fare, otherwise 2 x 23 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Green",
+    "Economy Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "From or to Japan: 1 x 23 kg (in Economy Comfort fare, otherwise 2 x 23 kg)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "AO",
+    "BJ",
+    "BF",
+    "BI",
+    "CM",
+    "CV",
+    "CF",
+    "TD",
+    "CG",
+    "CD",
+    "CI",
+    "DJ",
+    "ER",
+    "ET",
+    "GQ",
+    "GA",
+    "GM",
+    "GH",
+    "GN",
+    "GW",
+    "KE",
+    "LR",
+    "ML",
+    "MR",
+    "NE",
+    "NG",
+    "RW",
+    "ST",
+    "SN",
+    "SL",
+    "SO",
+    "SS",
+    "SD",
+    "TG",
+    "TZ",
+    "UG"
+   ],
+   "pieces": 0,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "no baggage is included in the Economy Light fare"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Green",
+    "Economy Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "AO",
+    "BJ",
+    "BF",
+    "BI",
+    "CM",
+    "CV",
+    "CF",
+    "TD",
+    "CG",
+    "CD",
+    "CI",
+    "DJ",
+    "ER",
+    "ET",
+    "GQ",
+    "GA",
+    "GM",
+    "GH",
+    "GN",
+    "GW",
+    "KE",
+    "LR",
+    "ML",
+    "MR",
+    "NE",
+    "NG",
+    "RW",
+    "ST",
+    "SN",
+    "SL",
+    "SO",
+    "SS",
+    "SD",
+    "TG",
+    "TZ",
+    "UG"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Travel between west, east, central Africa and US/CA/MX 2x23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "AF",
+    "BH",
+    "IR",
+    "KW",
+    "OM",
+    "PK",
+    "QA",
+    "SA",
+    "SY",
+    "TR",
+    "AE",
+    "YE"
+   ],
+   "pieces": 0,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "no baggage is included in the Economy Light fare"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Green",
+    "Economy Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "US",
+    "CA",
+    "MX"
+   ],
+   "to": [
+    "AF",
+    "BH",
+    "IR",
+    "KW",
+    "OM",
+    "PK",
+    "QA",
+    "SA",
+    "SY",
+    "TR",
+    "AE",
+    "YE"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Travel between US/CA/MX and Afghanistan, Bahrain, Iran, Kuwait, Oman, Pakistan, Qatar, Saudi Arabia, Syria, Arab Republic, Turkey, U.A.E. and Yemen 2x23 kg."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "CA"
+   ],
+   "oneWay": true,
+   "pieces": 0,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "no baggage is included in the Economy Light fare"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "CA"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "From India to Canada 2x23kg (in Economy Comfort Plus, Comfort Green and Flex Fares)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Green",
+    "Economy Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "IN"
+   ],
+   "to": [
+    "CA"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "From India to Canada 2x23kg (in Economy Comfort Plus, Comfort Green and Flex Fares)"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "oneWay": true,
+   "pieces": 0,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "no baggage is included in the Economy Light fare"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Green",
+    "Economy Green"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "From Canada to India (in Economy Comfort Plus and Flex Fares) 2x23kg"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Comfort Plus",
+    "Economy Comfort Plus",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "CA"
+   ],
+   "to": [
+    "IN"
+   ],
+   "oneWay": true,
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "From Canada to India (in Economy Comfort Plus and Flex Fares) 2x23kg"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Light",
+    "Premium Economy Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.swiss.com/xx/en/fly/on-board/travel-classes/swiss-premium-economy",
+   "quote": "Premium Economy Light fare only allows one piece of checked baggage (1x23kg)"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "Comfort",
+    "Premium Economy Comfort",
+    "Comfort Plus",
+    "Premium Economy Comfort Plus",
+    "Comfort Green",
+    "Premium Economy Comfort Green",
+    "Green",
+    "Premium Economy Green",
+    "Flex",
+    "Premium Economy Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.swiss.com/xx/en/customer-support/faq/baggage.html",
+   "quote": "Premium Economy 2 x 23 kg"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Light",
+    "Business Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "Only one piece of baggage is included in the Business Light fare"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Comfort",
+    "Business Comfort",
+    "Comfort Plus",
+    "Business Comfort Plus",
+    "Comfort Green",
+    "Business Comfort Green",
+    "Green",
+    "Business Green",
+    "Flex",
+    "Business Flex"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.swiss.com/us/en/fly/on-board/swiss-business",
+   "quote": "two pieces of checked luggage (2 × 32kg)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Comfort",
+    "Business Comfort",
+    "Comfort Green",
+    "Business Comfort Green"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Within Europe: Business Flex (Green) 2 x 32 kg; Business Comfort (Green) 1 x 32 kg; Economy Flex/Comfort 1 x 23 kg; Economy Light/Basic 0"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Flex",
+    "Business Flex",
+    "Flex Green",
+    "Business Flex Green"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Within Europe: Business Flex (Green) 2 x 32 kg; Business Comfort (Green) 1 x 32 kg; Economy Flex/Comfort 1 x 23 kg; Economy Light/Basic 0"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 32,
+   "maxLinearCm": 158,
+   "source": "https://www.swiss.com/us/en/prepare/baggage/checked-baggage",
+   "quote": "First: Three 32 kg bags (96 kg total)"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第三方資料，2026/11/4 核對瑞航官網；與漢莎集團運價規則（2026/9/24 版）一致。",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Economy allows one carry-on bag of up to 8 kg, plus one personal item. Carry-on baggage 55 × 40 × 23 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Basic",
+    "Economy Basic"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 0,
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "手提可在網路加購，機場不賣。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "When travelling on an Economy Basic fare within Europe, the fare includes one personal item (40x30x15CM) only."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Economy Light",
+    "Comfort",
+    "Economy Comfort",
+    "Comfort Green",
+    "Economy Comfort Green",
+    "Flex",
+    "Economy Flex"
+   ],
+   "from": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "to": [
+    "@EUROPE",
+    "GE",
+    "MA",
+    "TN"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第三方資料，2026/11/4 核對瑞航官網；與漢莎集團運價規則（2026/9/24 版）一致。",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Economy allows one carry-on bag of up to 8 kg, plus one personal item. Carry-on baggage 55 × 40 × 23 cm"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第三方資料，2026/11/4 核對瑞航官網；與漢莎集團運價規則（2026/9/24 版）一致。",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Economy allows one carry-on bag of up to 8 kg, plus one personal item. Carry-on baggage 55 × 40 × 23 cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第三方資料，2026/11/4 核對瑞航官網；與漢莎集團運價規則（2026/9/24 版）一致。",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Business and First allow two carry-on bags."
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第三方資料。第二件手提須在安檢前託運。",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Under TSA rules you can take only one carry-on bag and one personal item through security, whatever your class or status."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第三方資料，2026/11/4 核對瑞航官網；與漢莎集團運價規則（2026/9/24 版）一致。",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Business and First allow two carry-on bags."
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "US"
+   ],
+   "to": [
+    "*"
+   ],
+   "oneWay": true,
+   "pieces": 1,
+   "kgEach": 8,
+   "maxCm": [
+    55,
+    40,
+    23
+   ],
+   "personalPieces": 1,
+   "personalCm": [
+    40,
+    30,
+    15
+   ],
+   "notes": "第三方資料。第二件手提須在安檢前託運。",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Under TSA rules you can take only one carry-on bag and one personal item through security, whatever your class or status."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kg": 23,
+   "title": "嬰兒託運額度",
+   "text": "不占位嬰兒可託運 1 件 23 公斤，各艙等相同，另可帶 1 台折疊嬰兒車、提籃或安全座椅。Economy Light 與 Economy Basic 不含這件行李。有座位的嬰兒與兒童額度和成人相同。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "The free checked baggage allowance for an INF is one piece with a max weight of 23 kg ... except for economy light and Economy Basic ... plus one additional collapsible buggy"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "kg": 32,
+   "fee": "每件：歐洲區內 CHF 60／EUR 50；歐洲與長程洲際 CHF 170／EUR 150",
+   "title": "超重與單件上限",
+   "text": "經濟艙與豪華經濟艙單件 24 至 32 公斤須付超重費。各艙單件超過 32 公斤都不收，須改走貨運。所列為機場付費價格，其他航線依距離分級。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Baggage weight exceeding 32 kg per piece ... must be checked as air cargo; Heavy: 24-32kg"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "maxLinearCm": 292,
+   "fee": "每件：歐洲區內 CHF 60，又重又大 CHF 115；歐洲與長程洲際 CHF 170／345",
+   "title": "超大行李",
+   "text": "三邊總和超過 158 公分算超大行李，須另外付費，上限 292 公分（上限為第三方資料）。同時超重又超大時費用較高。所列為機場付費價格。",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "over 158 cm (up to 292 cm) is excess baggage and costs extra"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "cabins": [
+    "economy"
+   ],
+   "fee": "網路 CHF 75–90／EUR 65–80，報到時 CHF 100／EUR 90",
+   "title": "歐洲線加購第 2 件",
+   "text": "歐洲區內經濟艙的第 2 件託運行李按件、按航段計費，網路加購比報到時便宜。透過客服中心訂購，每件另加 CHF 5 或 EUR 5。",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Second: CHF 75–90 / EUR 65–80 online within Europe, CHF 100 / EUR 90 at check-in"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "@EUROPE"
+   ],
+   "to": [
+    "@EUROPE"
+   ],
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Basic",
+    "Economy Basic",
+    "Light",
+    "Economy Light"
+   ],
+   "fee": "網路 CHF 40–55／EUR 35–50，報到時 CHF 70／EUR 65",
+   "title": "Basic 與 Light 的第 1 件",
+   "text": "歐洲線 Economy Basic 與 Economy Light 不含託運，第 1 件加購價較低。瑞士國內線網路加購為 CHF 25–40。（第三方資料）",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "CHF 40–55 / EUR 35–50 online or CHF 70 / EUR 65 at check-in within Europe, CHF 25–40 online within Switzerland"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "fee": "歐洲與長程洲際：網路 CHF 230–250／EUR 200–220，機場 CHF 295／EUR 260",
+   "title": "洲際線超件費",
+   "text": "超件費依航線分級，網路加購比機場便宜。歐洲與美加之間的第 2 件較便宜，網路 CHF 120、機場 CHF 130。往返日本另計，每件 CHF 180。費率取自漢莎集團運價規則。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "For long intercontinental flights ... Extra piece: 230-250 CHF (online), 295 CHF (airport); To/from Japan Extra piece CHF 180, EUR 150, USD 200"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材沒有超出免費託運額度時不另收費。歐洲線 Economy Basic 與各航線 Economy Light 不含託運，運動器材須付費。",
+   "source": "https://www.swiss.com/xx/en/customer-support/faq/baggage.html",
+   "quote": "sports equipment travels free if you stay within your checked baggage allowance and are not on an Economy Basic fare for short- and medium-haul flights or an Economy Light fare"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "滑雪裝備另加 1 套",
+   "text": "瑞航銷售並執飛的航班，各艙等除免費託運額度外可再免費帶 1 套滑雪或單板裝備，全球航線適用。Economy Light 與 Economy Basic 不適用。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "One set of ski equipment is permitted free of charge for LX/WK marketed and operated flights worldwide."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "小型樂器可當手提，其他樂器計入託運額度。不適合託運的樂器須事先取得同意才能帶進客艙。超過 32 公斤的大型樂器須先確認，上限長 200 公分、寬 75 公分、52 公斤，另外收費。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Heavy/large musical instruments generally not included in the FBA ... Length max 200, Width max 75, 52 kg"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源",
+   "text": "每人最多帶 2 個行動電源，只能手提，不可託運。每個 100Wh 以內，100 至 160Wh 須經瑞航同意。機上不可使用，也不可放上方置物櫃。（第三方資料）",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Power banks: 2 per person, up to 100 Wh (160 Wh with approval); can’t be used in flight; not in the overhead bin."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員加額",
+   "text": "HON Circle、Senator 與星空聯盟金卡會員可多託運 1 件，重量依艙等。Frequent Traveller 只在經濟艙多 1 件。Economy Light 與 Basic 不適用，但上述高階會員持洲際 Light 可在機場免費託運 1 件。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "HON/SEN/Star GOLD travelling on a light tariff ticket on intercontinental routes can check in one bag free of charge only at the airport."
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具",
+   "text": "行動不便旅客可免費攜帶 2 台輪椅或其他行動輔具。拐杖、支架與小型洗腎設備也免費，輪椅與洗腎設備須事先申請。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "Incapacitated passengers may carry two wheelchairs or other mobility devices they are dependent on free of charge"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "CHF 60–110／EUR 60–110／USD 75–125",
+   "title": "手提超規費用",
+   "text": "手提行李超出尺寸、重量或件數時改放貨艙，依航線收費，只收信用卡或簽帳金融卡。（第三方資料）",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "Bags that break the rules go in the hold for CHF 60–110 (EUR 60–110, USD 75–125), by route"
+  },
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "客滿或小型機的手提",
+   "text": "航班客滿且機型較小時，較大的手提可能改放貨艙，下機時在機邊取回。（第三方資料）",
+   "source": "https://bagfacts.com/airlines/swiss/",
+   "quote": "On full flights with smaller aircraft, larger bags may be checked and handed back at the aircraft stairs."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "fee": "客艙單程：歐洲區內 CHF 90–110／EUR 80–100；歐洲與長程洲際 CHF 140–160／EUR 125–145",
+   "title": "寵物",
+   "text": "客艙只收貓狗，每人 1 個提袋，上限 55 × 40 × 23 公分，連袋不得超過 8 公斤。較大的貓狗可託運。寵物都不算在免費額度內，須另外付費。",
+   "source": "https://www.lufthansa.com/content/dam/lh/documents/pdf-americas/ca/historical-t-c/24Sep2026.pdf",
+   "quote": "PETC ... Only cats or dogs permitted; 55 X 40 X 23, 8 (18 lbs); prepaid within Europe CHF 90, EUR 80"
+  }
+ ],
+ "gaps": [
+  "瑞航官網回應 403，未繞過；官網引文取自先前的搜尋摘要，複核時無法重開原頁，可能與原文略有出入。",
+  "美加墨往返非洲與中東、印度與加拿大之間的 2 件例外，搜尋摘要只列出部分國家與方向，其餘依漢莎發行的集團運價規則補齊，瑞航是否完全相同未能核對原頁。",
+  "「歐洲區內」的國家範圍採漢莎集團運價規則（含喬治亞、摩洛哥、突尼西亞、土耳其），瑞航官網的定義未確認。",
+  "洲際線超件、超重、超大與寵物費用採集團運價規則。其中歐洲區內金額與第三方核對瑞航官網的數字相同，洲際線金額未能與瑞航官網核對。",
+  "Economy Light 在日本、非洲與中東等例外航線是否販售未確認，已依「Light 不含託運」列為 0 件。",
+  "學生票價加額只有間接摘要，複核時找不到原文，已刪除。",
+  "集團新聞稿說短中程商務艙有三種票價，運價規則列出 Comfort、Comfort Green 與 Flex。"
+ ]
+}

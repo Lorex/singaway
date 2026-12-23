@@ -1,0 +1,378 @@
+{
+ "iata": "BX",
+ "name": "釜山航空",
+ "nameEn": "Air Busan",
+ "country": "KR",
+ "website": "https://www.airbusan.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://en.airbusan.com/content/common/service/baggage/free",
+  "https://m.airbusan.com/mc/common/service/baggage/free",
+  "https://www.airbusan.com/content/common/service/baggage/free",
+  "https://www.airbusan.com/content/common/service/baggage/excess",
+  "https://www.airbusan.com/content/common/service/baggage/special",
+  "https://en.airbusan.com/web/individual/booking/international",
+  "https://men.airbusan.com/mc/common/service/bundleInfo",
+  "https://story.airbusan.com/content/assets/download/pdf/%5B%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0%5D%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80(%EC%98%81%EB%AC%B8)_2022.pdf",
+  "https://story.airbusan.com/content/assets/download/pdf/%EA%B5%AD%EB%AC%B801NOV24.docx.pdf"
+ ],
+ "notes": "只有經濟艙。英文票種 Super Special 對應韓文「특가」，沒有免費託運；Special 對應「실속」，Regular 對應「일반」，兩者額度相同。官網行李頁拒絕自動存取，票種額度取自搜尋引擎對官網頁面的摘要，並以官方運送條款 PDF（國際線 2022 年版、國內線 2024 年 11 月版）核對 15 公斤標準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Special Fare",
+    "Special Fare",
+    "Regular Fare"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Special Fare",
+    "Super Special",
+    "Promotion Ticket",
+    "Event",
+    "특가",
+    "이벤트"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "notes": "依搜尋引擎對官網頁面的摘要，原頁擋自動存取。",
+   "source": "https://www.airbusan.com/content/common/service/baggage/free",
+   "quote": "특가/이벤트 항공권: 해당 없음"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Special Fare",
+    "Special",
+    "실속",
+    "Regular Fare",
+    "Regular",
+    "일반"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "totalKg": 15,
+   "maxLinearCm": 203,
+   "notes": "依搜尋引擎對官網頁面的摘要，原頁擋自動存取。",
+   "source": "https://www.airbusan.com/content/common/service/baggage/free",
+   "quote": "실속/일반 항공권(미주 외 노선): 성인/소아 15kg, 최대 크기 203cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Special Fare",
+    "Super Special",
+    "Promotion Ticket",
+    "Event",
+    "특가",
+    "이벤트"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "GU",
+    "MP"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "notes": "依搜尋引擎對官網頁面的摘要，原頁擋自動存取。",
+   "source": "https://www.airbusan.com/content/common/service/baggage/free",
+   "quote": "특가/이벤트 항공권: 해당 없음"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Special Fare",
+    "Special",
+    "실속",
+    "Regular Fare",
+    "Regular",
+    "일반"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "US",
+    "GU",
+    "MP"
+   ],
+   "scope": "international",
+   "pieces": 1,
+   "kgEach": 23,
+   "notes": "依搜尋引擎對官網頁面的摘要，原頁擋自動存取。採 2026 年訂票畫面的 1 件；官網行李頁摘要另有關島 2 件、塞班 1 件的說法，見 gaps。158 公分取自 2022 年國際線運送條款。",
+   "source": "https://en.airbusan.com/web/individual/booking/international",
+   "quote": "괌 노선: 1개, 23kg",
+   "maxLinearCm": 158
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Super Special Fare",
+    "Super Special",
+    "Promotion Ticket",
+    "Event",
+    "특가",
+    "이벤트"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "notes": "依搜尋引擎對官網頁面的摘要，原頁擋自動存取。",
+   "source": "https://m.airbusan.com/mc/common/service/baggage/free",
+   "quote": "특가/이벤트 항공권: 해당 없음"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Special Fare",
+    "Special",
+    "실속",
+    "Regular Fare",
+    "Regular",
+    "일반"
+   ],
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "scope": "domestic",
+   "totalKg": 15,
+   "maxLinearCm": 203,
+   "notes": "依搜尋引擎對官網頁面的摘要，原頁擋自動存取。",
+   "source": "https://m.airbusan.com/mc/common/service/baggage/free",
+   "quote": "실속/일반 항공권: 15 kg 이내, 최대 크기 203 cm"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "notes": "另可帶 1 個手提包或公事包。依搜尋引擎對官網頁面的摘要，原頁擋自動存取。",
+   "source": "https://en.airbusan.com/content/common/service/baggage/free",
+   "quote": "A bag under 115cm total (width, height and depth combined) and under 10kg is allowed as free carry-on."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線嬰兒額度",
+   "text": "國際線不占位嬰兒可託運 10 公斤，另可免費帶 1 件可完全折疊的嬰兒車、嬰兒提籃或汽車安全座椅，客艙有空間時可帶上機。",
+   "scope": "international",
+   "kg": 10,
+   "source": "https://story.airbusan.com/content/assets/download/pdf/%5B%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0%5D%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80(%EC%98%81%EB%AC%B8)_2022.pdf",
+   "quote": "Infants not entitled to a seat shall be allowed 10 kilograms"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "title": "國內線嬰兒額度",
+   "text": "國內線不占位嬰兒沒有託運重量額度，但可免費託運 1 件可完全折疊的嬰兒車、提籃或汽車安全座椅。",
+   "scope": "domestic",
+   "pieces": 1,
+   "source": "https://story.airbusan.com/content/assets/download/pdf/%EA%B5%AD%EB%AC%B801NOV24.docx.pdf",
+   "quote": "단 완전히 접을 수 있는 유모차, 유아 운반용 요람 또는 자동차용 유아좌석 1 개에 한하여"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "KR"
+   ],
+   "to": [
+    "KR"
+   ],
+   "title": "國內線超重費",
+   "text": "國內線託運超過免費額度，每公斤加收 3,000 韓元，濟州航線每公斤 2,000 韓元。可在出發 2 天前上網預購，價格較低。",
+   "scope": "domestic",
+   "fee": "每公斤 3,000 韓元；濟州航線 2,000 韓元",
+   "source": "https://www.airbusan.com/content/common/service/baggage/excess",
+   "quote": "국내선 초과 수하물 요금은 KRW 3,000 /kg이며, 제주 노선은 KRW 2,000 /kg"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線加購套餐",
+   "text": "Super Special 票可加購 SMART 或 SMART UP 套餐，內含 15 公斤託運。Special 與 Regular 票可加購 SMART PLUS，內含 23 公斤託運。",
+   "scope": "international",
+   "source": "https://men.airbusan.com/mc/common/service/bundleInfo",
+   "quote": "Super Special buyers can add a checked bag through the SMART or SMART UP bundles, which include a 15kg checked bag."
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "GU"
+   ],
+   "title": "關島航線超件與超重費",
+   "text": "關島航線託運行李每件上限 23 公斤。超過件數，或單件超過 23 公斤、在 32 公斤以內，每項各收 50,000 韓元。出發 2 天前可在官網預購，每件 23 公斤 35,000 韓元。",
+   "scope": "international",
+   "kg": 32,
+   "fee": "每項 50,000 韓元；預購每件 35,000 韓元",
+   "source": "https://www.airbusan.com/content/common/service/baggage/excess",
+   "quote": "미주(괌) 노선 개수 초과, 무게 초과(23~32kg) 각 1건당 50,000원"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "託運行李三邊合計上限 203 公分。超過這個尺寸、經同意運送的行李，要另付特殊行李費。",
+   "maxLinearCm": 203,
+   "source": "https://story.airbusan.com/content/assets/download/pdf/%EA%B5%AD%EB%AC%B801NOV24.docx.pdf",
+   "quote": "삼면의 합이 203cm 를 초과하는 수하물에 대해서는 항공사가",
+   "except": [
+    "US",
+    "GU",
+    "MP"
+   ]
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材",
+   "text": "運動器材與高爾夫球具要另付特殊行李費，國內線 10,000 韓元。重量超過免費額度時，還要再付超重費。國際線費用請向航空公司確認。",
+   "fee": "國內線 10,000 韓元",
+   "source": "https://www.airbusan.com/content/common/service/baggage/special",
+   "quote": "스포츠·골프 장비는 별도 특수수하물 요금(국내선 10,000원)이 붙고"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器帶上機",
+   "text": "不適合放貨艙的精細樂器，須事先告知並取得釜山航空同意才能帶進客艙，可能另外收費。",
+   "scope": "international",
+   "source": "https://story.airbusan.com/content/assets/download/pdf/%5B%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0%5D%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80(%EC%98%81%EB%AC%B8)_2022.pdf",
+   "quote": "the like) will only be accepted for transportation in the cabin compartment if due notice has been given"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "國際線行動不便的旅客除免費託運額度外，可再免費攜帶 1 台輪椅及其他必要輔具。",
+   "scope": "international",
+   "source": "https://story.airbusan.com/content/assets/download/pdf/%5B%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0%5D%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80(%EC%98%81%EB%AC%B8)_2022.pdf",
+   "quote": "passengers may carry free of charge one wheelchair and/or other assistive devices they are dependent"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "同行旅客合併計重",
+   "text": "國際線同行旅客搭同一班機前往相同目的地，並同時同地託運時，可要求合併計算免費額度。往返美國的航線不適用。",
+   "scope": "international",
+   "except": [
+    "US",
+    "GU",
+    "MP"
+   ],
+   "source": "https://story.airbusan.com/content/assets/download/pdf/%5B%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0%5D%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80(%EC%98%81%EB%AC%B8)_2022.pdf",
+   "quote": "passengers shall be permitted, upon request, a total free baggage allowance equal to the combination of"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物同行",
+   "text": "寵物須裝在專用籠內託帶，國際線須事先取得同意。寵物連籠不計入免費行李額度，依超重行李標準收費；導盲犬與助聽犬免費。",
+   "source": "https://story.airbusan.com/content/assets/download/pdf/%5B%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0%5D%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80(%EC%98%81%EB%AC%B8)_2022.pdf",
+   "quote": "in the free baggage allowance of the passenger but constitute excess baggage"
+  }
+ ],
+ "gaps": [
+  "airbusan.com 行李頁（韓、英、台灣、手機版）都擋自動存取，票種額度與費用只能從搜尋引擎對官網頁面的摘要取得，quote 是摘要文字，不是原頁逐字。",
+  "關島航線件數官方來源互相矛盾：2026 年訂票畫面為 1 件 23 公斤，行李頁摘要為關島 2 件、塞班 1 件，2022 年國際線運送條款為 2 件。採較新且較保守的 1 件，實際以訂票畫面為準。",
+  "手提尺寸：官網頁面為 55x40x20 公分，2022 年國際線運送條款為 55x40x23 公分，採官網頁面。",
+  "國內線預購價官網兩處不同（每 5 公斤 8,000 或 10,000 韓元），未採用。",
+  "查不到行動電源與鋰電池規則、關島以外航線的單件重量上限、國際線超重費與國際線運動器材費。",
+  "舊資料寫個人物品三邊合計須小於 60 公分，無法重新核實，未寫入。"
+ ]
+}

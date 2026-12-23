@@ -1,0 +1,142 @@
+{
+ "iata": "S1",
+ "name": "Saurya Airlines",
+ "nameEn": "Saurya Airlines",
+ "country": "NP",
+ "website": "https://www.sauryaairlines.com",
+ "status": "unknown",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.sauryaairlines.com/policy.jsp",
+  "https://www.sauryaairlines.com/terms.jsp",
+  "https://www.sauryaairlines.com/condition.jsp",
+  "https://www.sauryaairlines.com/flightStatus.jsp",
+  "https://www.ch-aviation.com/news/163719-nepals-saurya-airlines-approved-to-restart-ops",
+  "https://en.wikipedia.org/wiki/Saurya_Airlines"
+ ],
+ "notes": "是否已恢復載客無法確認。2024 年 7 月 24 日墜機後停飛。第三方資料：ch-aviation 於 2026 年 2 月 12 日報導已獲准復飛，但查不到實際復飛的消息。12 月 23 日在官網查加德滿都往比拉特納加與巴德拉普的航班動態，均無資料。以下規則取自官網仍在架上的票價政策，內容停留在疫情期間，搭乘前請向航空公司確認。官網列出 Normal 至 Sugar 六種票種，額度不分票種。只飛尼泊爾國內線，單一經濟艙。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "KTM"
+   ],
+   "to": [
+    "BDP",
+    "BWA",
+    "BIR",
+    "DHI",
+    "PKR"
+   ],
+   "scope": "domestic",
+   "oneWay": true,
+   "totalKg": 20,
+   "source": "https://www.sauryaairlines.com/policy.jsp",
+   "quote": "Maximum baggage weight Inbound to KTM from other destinations is 15 kg per passenger and outbound (KTM-) to other destinations is 20kg per passenger."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BDP",
+    "BWA",
+    "BIR",
+    "DHI",
+    "PKR"
+   ],
+   "to": [
+    "KTM"
+   ],
+   "scope": "domestic",
+   "oneWay": true,
+   "totalKg": 15,
+   "source": "https://www.sauryaairlines.com/policy.jsp",
+   "quote": "Maximum baggage weight Inbound to KTM from other destinations is 15 kg per passenger and outbound (KTM-) to other destinations is 20kg per passenger."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "notes": "疫情期間的規定：不收一般手提行李，只能帶 1 台筆電加女用手提包，或 1 個 5 公斤的手提包。",
+   "source": "https://www.sauryaairlines.com/policy.jsp",
+   "quote": "Hand Carry baggage is not allowed in the current situation due to pandemics, only 1 laptop and ladies purse or 5kg handbag."
+  }
+ ],
+ "special": [
+  {
+   "category": "route",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "往返加德滿都的額度不同",
+   "text": "從加德滿都出發每人可託運 20 公斤，飛往加德滿都每人 15 公斤，去回程額度不同。",
+   "source": "https://www.sauryaairlines.com/policy.jsp",
+   "quote": "Maximum baggage weight Inbound to KTM from other destinations is 15 kg per passenger and outbound (KTM-) to other destinations is 20kg per passenger."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "託運額度與費用",
+   "text": "託運額度與費用由航空公司訂定，可能變動。官網未公布超重費率。",
+   "source": "https://www.sauryaairlines.com/terms.jsp",
+   "quote": "Checked baggage allowance and fees are determined by Saurya Airlines and are subject to change."
+  },
+  {
+   "category": "other",
+   "from": [
+    "NP"
+   ],
+   "to": [
+    "NP"
+   ],
+   "scope": "domestic",
+   "title": "行李遺失或損壞",
+   "text": "行李遺失或損壞時，離開機場前就要向航空公司申報。託運行李的賠償上限為每公斤 20 美元等值當地貨幣。",
+   "source": "https://www.sauryaairlines.com/condition.jsp",
+   "quote": "Registered baggage shall be limited to amount equivalent to US$20 per KG, in local currency."
+  }
+ ],
+ "gaps": [
+  "無法確認目前是否有定期客運航班。",
+  "官網票價政策仍寫疫情期間的手提限制，是否現行不明。",
+  "查不到超重費率，以及託運行李的單件重量與尺寸上限。",
+  "查不到嬰兒、運動器材、樂器、行動電源與寵物規定。",
+  "查不到手提行李尺寸。",
+  "第三方資料（維基百科）只把巴德拉普與比拉特納加列為現有航點，波卡拉、拜拉哈瓦與丹加迪已停飛，但官網訂票選單仍列出，因此保留。"
+ ]
+}

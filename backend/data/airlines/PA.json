@@ -1,0 +1,248 @@
+{
+  "iata": "PA",
+  "name": "airblue",
+  "nameEn": "airblue",
+  "country": "PK",
+  "website": "https://www.airblue.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.airblue.com/corp/terms",
+    "https://www.airblue.com/flightinfo/ticketterms",
+    "https://www.airblue.com/corp/health",
+    "https://www.airblue.com/bluemiles",
+    "https://baggagepolicies.com/airblue-baggage-policy/",
+    "https://en.wikipedia.org/wiki/Airblue"
+  ],
+  "notes": "airblue 全機隊只有經濟艙（第三方資料），分 Value、Flexi、Xtra 三種票種。官網沒有把國內線與國際線的額度分開。官網有瀏覽器驗證，無法直接開啟，內容取自搜尋引擎呈現的官網文字，並與第三方行李整理網站比對，票種額度與尺寸上限一致。訂票前請再看機票上的額度。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Flexi",
+        "Xtra"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Value",
+        "Economy Value"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.airblue.com/corp/terms",
+      "quote": "Economy Value: NO Free Checked Baggage Allowance"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Flexi",
+        "Economy Flexi"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 20,
+      "maxLinearCm": 137,
+      "source": "https://www.airblue.com/corp/terms",
+      "quote": "Economy Flexi: 20kg (1 checked bag) for Adult and Child passengers.",
+      "notes": "官網寫明適用成人與兒童。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Xtra",
+        "Economy Xtra"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 30,
+      "maxLinearCm": 137,
+      "source": "https://www.airblue.com/corp/terms",
+      "quote": "Economy Xtra: 30kg (1 checked bags) for Adult and Child passengers.",
+      "notes": "官網寫明適用成人與兒童。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 7,
+      "maxCm": [
+        56,
+        38,
+        20
+      ],
+      "maxLinearCm": 115,
+      "source": "https://www.airblue.com/corp/terms",
+      "quote": "LIMIT: 1 Carry-On bag per guest / SIZE LIMIT: 22in x 15in x 8in (L+W+H=45 inches) / WEIGHT LIMIT: Max weight 7 kg / 15 lb"
+    }
+  ],
+  "special": [
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "每件託運行李最重 30 公斤，超過請先分裝。這是單件上限，免費額度仍以票種為準。",
+      "kg": 30,
+      "source": "https://www.airblue.com/corp/terms",
+      "quote": "WEIGHT LIMIT: Max weight per bag: 30 kg"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件尺寸上限",
+      "text": "每件託運行李的長、寬、高合計不得超過 54 吋（約 137 公分）。",
+      "maxLinearCm": 137,
+      "source": "https://www.airblue.com/corp/terms",
+      "quote": "BAG SIZE LIMIT: Max size per bag: L+H+W = 54 inches"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "PK"
+      ],
+      "to": [
+        "PK"
+      ],
+      "title": "國內線超重費",
+      "text": "巴基斯坦國內線超出免費額度的行李，每公斤收 250 巴基斯坦盧比。",
+      "scope": "domestic",
+      "fee": "每公斤 PKR 250",
+      "source": "https://www.airblue.com/corp/health"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "PK"
+      ],
+      "to": [
+        "AE",
+        "RUH",
+        "DMM"
+      ],
+      "title": "阿聯、利雅德、達曼航線超重費",
+      "text": "從巴基斯坦飛阿聯、利雅德或達曼，每公斤收 2,000 巴基斯坦盧比。從阿聯出發每公斤 60 阿聯迪拉姆，從利雅德或達曼出發每公斤 55 沙烏地里亞爾。",
+      "fee": "每公斤 PKR 2,000／AED 60／SAR 55",
+      "source": "https://www.airblue.com/corp/health",
+      "quote": "From UAE AED 60/- per kg [...] From RUH & DMM SAR 55/- per kg"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "PK"
+      ],
+      "to": [
+        "GYD"
+      ],
+      "title": "巴庫航線超重費",
+      "text": "從巴基斯坦飛巴庫，每公斤收 2,300 巴基斯坦盧比；從巴庫出發每公斤收 14 亞塞拜然馬納特。",
+      "fee": "每公斤 PKR 2,300／AZN 14",
+      "source": "https://www.airblue.com/corp/health"
+    },
+    {
+      "category": "route",
+      "from": [
+        "PK"
+      ],
+      "to": [
+        "JED"
+      ],
+      "title": "吉達航線的超重行李",
+      "text": "官網只註明吉達航班「No excess baggage charged」，沒有說明是免收費還是不受理超重行李。行李可能超重時，請先向航空公司確認。",
+      "source": "https://www.airblue.com/corp/health",
+      "quote": "Note: No excess baggage charged on Jeddah flights"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車",
+      "text": "與嬰兒或未滿 5 歲兒童同行，可免費攜帶 1 台嬰兒車。",
+      "pieces": 1,
+      "source": "https://www.airblue.com/corp/health",
+      "quote": "One (01) baby stroller is permitted free of charge when travelling with an infant or a child under 5 years of age."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "板球球棒",
+      "text": "每位旅客可帶 1 支板球球棒，依重量按超重行李費率收費，不含在免費額度內。",
+      "pieces": 1,
+      "source": "https://www.airblue.com/corp/health",
+      "quote": "One (01) cricket bat per passenger is permitted and will be charged according to the applicable excess baggage weight."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "每人最多可帶 2 個行動電源上機，機上須放在前方座椅的置物袋。",
+      "pieces": 2,
+      "source": "https://www.airblue.com/corp/health",
+      "quote": "A maximum of two (02) power banks are permitted onboard and must be kept in the seat pocket in front of the passenger."
+    }
+  ],
+  "gaps": [
+    "官網有瀏覽器驗證（HTTP 403），原頁未能開啟；數字以搜尋引擎多次呈現的官網文字互相比對，未逐字核對原頁。",
+    "Travel Info 頁在 Value 票種上方有「Bon Voyage」字樣，無法確認是頁面標題還是另一種票種。",
+    "超重費率出自官網 Health and Travel Guidelines 頁，該頁沒有日期；第三方網站所列費率較低（國內線每公斤 PKR 170），未採用。",
+    "有訂票平台寫 Xtra 為 2 件各 20 公斤，與官網的 1 件 30 公斤不同，採官網。",
+    "查無嬰兒託運額度、超大行李費、樂器，以及板球球棒以外運動器材的規則。",
+    "吉達航班超重行李的註記語意不明，Travel Info 頁又寫 Value 不可託運，能否加購未明。"
+  ]
+}

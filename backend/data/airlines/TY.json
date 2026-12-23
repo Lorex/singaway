@@ -1,0 +1,353 @@
+{
+  "iata": "TY",
+  "name": "新喀里多尼亞航空",
+  "nameEn": "Air Calédonie",
+  "country": "NC",
+  "website": "https://www.air-caledonie.nc",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.air-caledonie.nc/planifier/tarifs/classes-et-conditions-tarifaires/",
+    "https://www.air-caledonie.nc/planifier/tarifs/ultra-light/",
+    "https://www.air-caledonie.nc/planifier/tarifs/le-pass/",
+    "https://www.air-caledonie.nc/voyager/bagages/bagages-cabine/",
+    "https://www.air-caledonie.nc/wp-content/uploads/2025/11/dimensions-sac-cabine.jpg",
+    "https://www.air-caledonie.nc/voyager/bagages/bagages-de-soute/",
+    "https://www.air-caledonie.nc/wp-content/uploads/2025/11/dimensions-valise-soute.jpg",
+    "https://www.air-caledonie.nc/planifier/options-a-la-carte/forfaits-bagages/",
+    "https://www.air-caledonie.nc/voyager/bagages/bagages-speciaux/",
+    "https://www.air-caledonie.nc/voyager/faq/",
+    "https://www.air-caledonie.nc/reserver-gerer/conditions-generales/",
+    "https://www.air-caledonie.nc/wp-content/uploads/2026/09/1790027097096-9e9b7377-cc3c-471c-bb18-497ec952833b_1.jpg",
+    "https://www.air-caledonie.nc/"
+  ],
+  "notes": "以 ATR 72-600 飛新喀里多尼亞國內線，另有往萬那杜維拉港的國際線，只有單一艙等。國內線額度依票種分為 23 公斤、12 公斤與無託運三種；國際線公布票種皆為 23 公斤，促銷票依個別優惠條件。行李尺寸取自官網圖示。與國際線的 Aircalin（SB）是不同公司。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Daytrip",
+        "YFLEX",
+        "Standard",
+        "Loisir",
+        "Super Loisir",
+        "Ultra Light",
+        "Promo",
+        "Le Pass"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Daytrip",
+        "WDT",
+        "YDT",
+        "Plein Tarif",
+        "WFLEX",
+        "YFLEX"
+      ],
+      "from": [
+        "NC"
+      ],
+      "to": [
+        "NC"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        70,
+        50,
+        30
+      ],
+      "source": "https://www.air-caledonie.nc/planifier/tarifs/classes-et-conditions-tarifaires/",
+      "quote": "liaisons domestiques … WDT / YDT / WFLEX / YFLEX : Adulte 23kg Enfant 23kg Bébé 5kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Standard",
+        "STD",
+        "Loisir",
+        "Super Loisir",
+        "Promo"
+      ],
+      "from": [
+        "NC"
+      ],
+      "to": [
+        "NC"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        70,
+        50,
+        30
+      ],
+      "source": "https://www.air-caledonie.nc/planifier/tarifs/classes-et-conditions-tarifaires/",
+      "quote": "liaisons domestiques … STD / Loisir / Super Loisir / Promo : Adulte 12kg Enfant 12kg Bébé 5kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Le Pass"
+      ],
+      "from": [
+        "NC"
+      ],
+      "to": [
+        "NC"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 12,
+      "maxCm": [
+        70,
+        50,
+        30
+      ],
+      "source": "https://www.air-caledonie.nc/planifier/tarifs/le-pass/",
+      "quote": "Franchise bagage 1 pièce 12 kg adulte – 12 kg enfant – 5 kg bébé"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Ultra Light"
+      ],
+      "from": [
+        "NC"
+      ],
+      "to": [
+        "NC"
+      ],
+      "scope": "domestic",
+      "pieces": 0,
+      "source": "https://www.air-caledonie.nc/planifier/tarifs/ultra-light/",
+      "quote": "il autorise 5 kg de bagage en cabine mais ne permet pas l’enregistrement de bagage de soute"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Plein Tarif",
+        "YFLEX",
+        "Standard",
+        "STD",
+        "Loisir",
+        "Super Loisir"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxCm": [
+        70,
+        50,
+        30
+      ],
+      "source": "https://www.air-caledonie.nc/planifier/tarifs/classes-et-conditions-tarifaires/",
+      "quote": "liaisons internationales … YFLEX / STD / Loisir / Super Loisir : Adulte 23kg Enfant 23kg Bébé 5kg"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 5,
+      "maxCm": [
+        45,
+        35,
+        20
+      ],
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "source": "https://www.air-caledonie.nc/voyager/faq/",
+      "quote": "Un seul bagage cabine … poids 5kg, dimensions 45 X 35 X 20 (cm). Un accessoire supplémentaire est autorisé … si le cumul avec le bagage cabine ne dépasse pas 5 kg."
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "嬰兒可託運 5 公斤",
+      "text": "未滿 2 歲嬰兒有 5 公斤託運額度。嬰兒車與汽車座椅都算一般託運行李，重量計入所購機票的額度；汽車座椅不能帶進客艙。嬰兒車可在報到時要求使用到登機前。",
+      "kg": 5,
+      "source": "https://www.air-caledonie.nc/voyager/bagages/bagages-speciaux/",
+      "quote": "Les bébés (jusqu’à 23 mois révolus) ont une franchise bagage de 5kg. Les accessoires de puériculture comme les poussettes sont considérés comme des bagages"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "超量行李須在起飛前 4 小時加購",
+      "text": "報到櫃檯不販售超量行李。要多帶行李，須在起飛前 4 小時以前透過官網帳戶、電話或營業處加購行李方案。也可改用貨運寄送，官網註明此服務目前只適用國內線。",
+      "source": "https://www.air-caledonie.nc/voyager/bagages/bagages-de-soute/",
+      "quote": "A ce jour, l’achat d’excédents bagages au comptoir d’enregistrement n’est pas possible. … disponible jusqu’à 4 heures avant le départ"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "單件最重 23 公斤",
+      "text": "每件託運行李最重 23 公斤。報到時超出票種額度的部分，須在起飛前 45 分鐘以前改交貨運櫃檯，以貨運計費，行李可能搭後續班機抵達。",
+      "kg": 23,
+      "source": "https://www.air-caledonie.nc/voyager/faq/",
+      "quote": "Le poids maximal autorisé pour un bagage est de 23 kg."
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "託運尺寸上限 70×50×30 公分",
+      "text": "託運行李最大為 70×50×30 公分。行李須關妥，使用硬殼或半硬殼，外露背帶的軟袋與購物袋不收。電視、螢幕與輪胎只能走貨運。",
+      "maxLinearCm": 150,
+      "source": "https://www.air-caledonie.nc/wp-content/uploads/2025/11/dimensions-valise-soute.jpg",
+      "quote": "70 CM × 50 CM × 30 CM, 23 KG"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "衝浪板、潛水與釣具",
+      "text": "衝浪板、風箏衝浪板等長度 1.8 公尺以內可託運，視貨艙空間受理。潛水氣瓶須清空，釣竿須裝硬盒，魚槍箭頭須包覆。",
+      "source": "https://www.air-caledonie.nc/voyager/bagages/bagages-speciaux/",
+      "quote": "Planches de surf, kitesurf, bodyboard, etc, d’une longueur maximale de 1,80 m seront acceptées en soute sous réserve d’espace disponible."
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "自行車與電動載具",
+      "text": "自行車建議拆下車輪並轉正把手，航空公司另有貨運費率。電動自行車、電動滑板車與平衡車一律禁運，託運和貨運都不收。",
+      "source": "https://www.air-caledonie.nc/voyager/bagages/bagages-speciaux/",
+      "quote": "Les bicyclettes & vélos à assistance électrique (e-bike, trottinette, overboard VAE…) sont interdit au transport sur nos lignes"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "樂器一律託運",
+      "text": "所有樂器都必須託運，烏克麗麗、小提琴等小型樂器也不能帶進客艙，建議使用硬盒。超過託運尺寸上限的樂器須走貨運。",
+      "source": "https://www.air-caledonie.nc/voyager/bagages/bagages-speciaux/",
+      "quote": "Les instruments de musique doivent être enregistrés en soute. Même ceux de petite taille (ukulélé, violon, etc.) ne sont pas autorisés en cabine."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "行動電源最多 2 個且限手提",
+      "text": "行動電源每人最多 2 個，只能隨身或放手提，須個別防護，機上禁止使用與充電；100 至 160 Wh 須先取得航空公司同意，超過 160 Wh 禁止。其他備用電池 100 Wh 以下最多 20 顆，100 至 160 Wh 最多 2 顆。",
+      "source": "https://www.air-caledonie.nc/wp-content/uploads/2026/09/1790027097096-9e9b7377-cc3c-471c-bb18-497ec952833b_1.jpg",
+      "quote": "Power bank : Inférieur ou égale à 100 Wh ; De 100 Wh à 160 Wh : accord compagnie ; Max 2 batteries"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "輪椅或助行器免費託運",
+      "text": "輪椅或助行器 1 件可在行李額度之外免費託運，視機上空間與危險品規定受理。機上使用的攜帶式製氧機須放在前方座位下，不得超過 22×58×38 公分。",
+      "pieces": 1,
+      "source": "https://www.air-caledonie.nc/reserver-gerer/conditions-generales/",
+      "quote": "La Compagnie transporte gratuitement en soute en sus de la franchise bagages, un équipement de mobilité (fauteuil roulant ou déambulateur)"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "活體動物運送暫停",
+      "text": "因營運移往通圖塔機場，活體動物運送服務目前暫停，恢復時間未公布。暫停前也只收犬貓，且一律走貨運。",
+      "source": "https://www.air-caledonie.nc/voyager/bagages/bagages-speciaux/",
+      "quote": "Le service de transport d’animaux vivants est actuellement suspendu dans le cadre du transfert des opérations d’Air Calédonie vers l’aéroport de La Tontouta."
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "title": "獵槍與彈藥只能託運",
+      "text": "獵槍或運動槍枝須未上膛才能託運；彈藥須牢固包裝，每人以毛重 5 公斤為限，不得帶進客艙。會爆炸的魚槍箭頭禁止運送。",
+      "source": "https://www.air-caledonie.nc/voyager/bagages/bagages-speciaux/",
+      "quote": "Les munitions peuvent également être transportées solidement emballées dans les bagages, dans la limite de 5kg de poids brut par passager."
+    }
+  ],
+  "gaps": [
+    "國際線 Promo 票的託運額度寫「依優惠條件」，官網沒有數字，因此國際線票種未列全；其餘四種國際線票種都是 23 公斤",
+    "加購行李方案的價格只在訂位流程顯示，官網頁面沒有金額",
+    "官網常見問題在骨灰罈一題寫手提尺寸 55×35×25 公分，與手提行李頁的 45×35×20 公分不一致，採後者",
+    "官網說帶樂器或衝浪板以託運尺寸或 1.8 公尺為限，未說明長型運動器材是否占用一般額度",
+    "託運尺寸官網不一致：行李頁圖示與樂器說明為 70×50×30 公分，常見問題寫 60×180×120 公分，採前者"
+  ]
+}

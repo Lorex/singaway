@@ -1,0 +1,823 @@
+{
+ "iata": "DV",
+ "name": "SCAT 航空",
+ "nameEn": "SCAT Airlines",
+ "country": "KZ",
+ "website": "https://www.scat.kz",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+  "https://www.scat.kz/ru/luggage-and-hand-luggage/luggage/",
+  "https://www.scat.kz/en/rates/",
+  "https://www.scat.kz/ru/rates/",
+  "https://www.scat.kz/en/luggage-and-hand-luggage/cabin-baggage/",
+  "https://www.scat.kz/zh/luggage-and-hand-luggage/carriage-of-strollers/",
+  "https://www.scat.kz/en/news/new-rules-for-carrying-power-banks-and-lithium-batteries-on-scat-airlines-flights/",
+  "https://www.scat.kz/en/faq/luggage-and-hand-luggage/",
+  "https://www.scat.kz/ru/faq/luggage-and-hand-luggage/can-I-use-my-own-wheelchair-when-boarding-the-plane/",
+  "https://www.scat.kz/kk/luggage-and-hand-luggage/musical-instruments/",
+  "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf"
+ ],
+ "notes": "適用 SCAT 自營航班。scat.kz 網頁顯示驗證頁，未能開啟，相關數字取自搜尋引擎對官網頁面的摘要，部分 quote 是轉述。官方運送條件 PDF 可開啟，票種額度、商務艙、補貼航班、超重超大、運動器材與樂器已據此核對。伊斯坦堡與烏魯木齊依票種另有件數表，表中只列件數，每件 23 公斤沿用票種的一般定義。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Optimum",
+    "Flex"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Optimum",
+    "Flex",
+    "Subsidized"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Optimum",
+    "Business Flexible",
+    "Subsidized"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 0,
+   "source": "https://www.scat.kz/ru/luggage-and-hand-luggage/luggage/",
+   "quote": "Light — Багаж не включён докупается отдельно"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Optimum"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/ru/luggage-and-hand-luggage/luggage/",
+   "quote": "Optimum — 1 место 23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/ru/luggage-and-hand-luggage/luggage/",
+   "quote": "Flex — 2 места по 23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.scat.kz/ru/luggage-and-hand-luggage/luggage/",
+   "quote": "Light — Багаж не включён докупается отдельно"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Optimum"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/ru/luggage-and-hand-luggage/luggage/",
+   "quote": "Optimum — 1 место 23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/ru/luggage-and-hand-luggage/luggage/",
+   "quote": "Flex — 2 места по 23 кг"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Subsidized",
+    "Субсидированный"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "On the subsidized routes … 30 kg of check-in baggage + 10 kg of unchecked baggage (carry-on luggage) on business class ticket; 20 kg of check-in baggage + 5 kg of unchecked baggage (carry-on luggage) with an economy class ticket",
+   "maxLinearCm": 158
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible",
+    "Optimum"
+   ],
+   "from": [
+    "SCO"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "Aktau – Istanbul – Aktau: Flexible 2, Optimum 2, Light 1"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "SCO"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "Aktau – Istanbul – Aktau: Flexible 2, Optimum 2, Light 1"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible"
+   ],
+   "from": [
+    "CIT"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "Shymkent – Istanbul – Shymkent: Flexible 2, Optimum 1, Light 1"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Optimum",
+    "Light"
+   ],
+   "from": [
+    "CIT"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "Shymkent – Istanbul – Shymkent: Flexible 2, Optimum 1, Light 1"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible"
+   ],
+   "from": [
+    "AKX"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "Aktobe – Istanbul – Aktobe: Flexible 2, Optimum 1, Light 1"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Optimum",
+    "Light"
+   ],
+   "from": [
+    "AKX"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "Aktobe – Istanbul – Aktobe: Flexible 2, Optimum 1, Light 1"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible",
+    "Optimum",
+    "Light"
+   ],
+   "from": [
+    "ALA",
+    "NQZ",
+    "GUW",
+    "UKK"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "Almaty / Astana / Atyrau / Ust-Kamenogorsk – Istanbul: Flexible 2, Optimum 2, Light 2"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Flex",
+    "Flexible"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "URC"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "Shymkent – Urumqi – Shymkent, Transit through Shymkent: Flexible 2, Optimum 1, Light 1"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Optimum",
+    "Light"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "URC"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "Shymkent – Urumqi – Shymkent, Transit through Shymkent: Flexible 2, Optimum 1, Light 1"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "Business class, includes: Free carriage of baggage (2 pieces of luggage up to 23 kg each with dimensions in the sum of three dimensions not exceeding 158 cm each)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Optimum",
+    "Optimum",
+    "Business Flexible",
+    "Business Flex",
+    "Flexible",
+    "Flex"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "Business class, includes: Free carriage of baggage (2 pieces of luggage up to 23 kg each with dimensions in the sum of three dimensions not exceeding 158 cm each)"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Subsidized",
+    "Субсидированный"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxLinearCm": 158,
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "On the subsidized routes … 30 kg of check-in baggage + 10 kg of unchecked baggage (carry-on luggage) on business class ticket; 20 kg of check-in baggage + 5 kg of unchecked baggage (carry-on luggage) with an economy class ticket"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "官網現行頁列 10 公斤，運送條件 PDF 仍寫 5 公斤，請以機票為準。另可帶 1 件隨身物品，5 公斤以內、三邊合計 80 公分以內。",
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/cabin-baggage/",
+   "quote": "Light, Optimum and Flex: one carry-on piece of 10 kg, maximum size 55x40x25 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Optimum",
+    "Flex",
+    "Flexible"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "另可帶 1 件隨身物品，5 公斤以內、三邊合計 80 公分以內。",
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/cabin-baggage/",
+   "quote": "Light, Optimum and Flex: one carry-on piece of 10 kg, maximum size 55x40x25 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Light"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "官網現行頁列 10 公斤，運送條件 PDF 仍寫 5 公斤，請以機票為準。另可帶 1 件隨身物品，5 公斤以內、三邊合計 80 公分以內。",
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/cabin-baggage/",
+   "quote": "Light, Optimum and Flex: one carry-on piece of 10 kg, maximum size 55x40x25 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Optimum",
+    "Flex",
+    "Flexible"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "另可帶 1 件隨身物品，5 公斤以內、三邊合計 80 公分以內。",
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/cabin-baggage/",
+   "quote": "Light, Optimum and Flex: one carry-on piece of 10 kg, maximum size 55x40x25 cm"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Subsidized",
+    "Субсидированный"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 5,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "另可帶 1 件隨身物品，5 公斤以內、三邊合計 80 公分以內。",
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "On the subsidized routes … 30 kg of check-in baggage + 10 kg of unchecked baggage (carry-on luggage) on business class ticket; 20 kg of check-in baggage + 5 kg of unchecked baggage (carry-on luggage) with an economy class ticket"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 2,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "另可帶 1 件隨身物品，5 公斤以內、三邊合計 80 公分以內。",
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "for business class passengers-free transportation of hand luggage 2 places up to 10kg each with dimensions of 55x40x25cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Business Optimum",
+    "Optimum",
+    "Business Flexible",
+    "Business Flex",
+    "Flexible",
+    "Flex"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "另可帶 1 件隨身物品，5 公斤以內、三邊合計 80 公分以內。",
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "for business class passengers-free transportation of hand luggage 2 places up to 10kg each with dimensions of 55x40x25cm"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "Subsidized",
+    "Субсидированный"
+   ],
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "scope": "domestic",
+   "totalKg": 10,
+   "personalPieces": 1,
+   "personalKg": 5,
+   "notes": "另可帶 1 件隨身物品，5 公斤以內、三邊合計 80 公分以內。",
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "On the subsidized routes … 30 kg of check-in baggage + 10 kg of unchecked baggage (carry-on luggage) on business class ticket; 20 kg of check-in baggage + 5 kg of unchecked baggage (carry-on luggage) with an economy class ticket"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "未占位嬰兒沒有託運額度",
+   "text": "未滿 2 歲且未購買座位的孩童，沒有免費託運行李額度。",
+   "pieces": 0,
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "The free baggage allowance for children under 2 years of age traveling without a seat … is 0 pieces 0 kg."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒車免費攜帶",
+   "text": "折疊後不超過 55×40×25 公分且 10 公斤以內的嬰兒車，可在手提額度外免費帶上機。超過者可免費託運，不占行李額度，但三邊合計逾 158 公分或重量逾 23 公斤時要收超額費。未帶嬰幼兒同行的嬰兒車依付費行李計算。",
+   "source": "https://www.scat.kz/zh/luggage-and-hand-luggage/carriage-of-strollers/",
+   "quote": "If the folded stroller exceeds carry-on dimensions, it can be carried in the hold as checked baggage beyond the allowance at no charge"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "title": "國內線加購託運行李",
+   "text": "哈薩克國內線加購行李按件計費，價格依重量與三邊合計尺寸分三級。",
+   "scope": "domestic",
+   "fee": "23 公斤／158 公分 7,000 KZT；32 公斤／158 公分 10,000 KZT；32 公斤／215 公分 12,000 KZT",
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "1 piece 32kg Height + Width + Depth 158cm 1 and subsequent pieces of checked baggage | 10 000 ₸ | 40 $"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線加購託運行李",
+   "text": "國際線加購行李按件計費。這組價格不適用往返伊斯坦堡，首爾等部分航線也另有費率，請以訂票頁顯示為準。",
+   "scope": "international",
+   "except": [
+    "IST",
+    "SAW",
+    "KR"
+   ],
+   "fee": "23 公斤／158 公分 30 USD；32 公斤／158 公分 40 USD；32 公斤／215 公分 45 USD",
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "1 piece 32kg Height + Width + Depth 158cm 1 and subsequent pieces of checked baggage | 10 000 ₸ | 40 $"
+  },
+  {
+   "category": "route",
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "IST",
+    "SAW"
+   ],
+   "title": "伊斯坦堡航線加購費較高",
+   "text": "往返伊斯坦堡的航班不適用一般加購價，加購託運行李的費率較高，請以訂票頁顯示為準。",
+   "fee": "每件 70 USD",
+   "source": "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/",
+   "quote": "Does not apply to flights to/from Istanbul（官網另列伊斯坦堡費率 70 USD，摘要轉述）"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件重量上限 32 公斤",
+   "text": "託運行李單件上限為 32 公斤。超過 32 公斤、50 公斤以內的行李須事先取得航空公司同意，且不能算在免費額度內，要另外付費。",
+   "kg": 32,
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "Overweight baggage is baggage, the weight of a single piece exceeding 32 kg, with a maximum weight not exceeding 50 kg."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "單件尺寸上限",
+   "text": "免費託運行李的三邊合計上限為 158 公分。超過 158 公分、215 公分以內屬於超大行李，須事先取得航空公司同意並另外付費。",
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "Oversized baggage … sum of the three dimensions exceed 158cm, while the maximum dimensions may not exceed 215cm.",
+   "maxLinearCm": 215
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用鋰電池",
+   "text": "行動電源與備用鋰電池只能手提，每人最多 2 個行動電源，須做好防短路保護，機上不得使用或充電。100 Wh 以下免申請，超過 100 Wh 至 160 Wh 須事先取得航空公司同意，超過 160 Wh 禁止攜帶。",
+   "source": "https://www.scat.kz/en/news/new-rules-for-carrying-power-banks-and-lithium-batteries-on-scat-airlines-flights/",
+   "quote": "no more than two power banks per passenger is permitted"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材不含在免費額度內",
+   "text": "自行車、滑雪用具、高爾夫球具、潛水與釣魚用具都不含在免費託運額度內，須事先取得航空公司同意，並依超額行李費率付費。自行車要裝入厚袋或紙箱。",
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "The transportation of skiing gear, water skis, skating equipment and golfing kit is not included in the free baggage allowance."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "攜帶樂器須事先取得航空公司同意。三邊合計 120 公分以內的樂器可代替手提行李帶上機。更大但不超過 30×40×90 公分、75 公斤的，須加購座位。其餘放貨艙，依一般託運規則計算。",
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "One musical instrument with dimensions not exceeding 120 cm in three dimensions may be carried as one piece of carry-on luggage"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "個人輪椅託運",
+   "text": "旅客自用的輪椅與電動輪椅可免費放入貨艙，不占行李額度。官網問答寫明往返伊斯坦堡的航班要付費。",
+   "fee": "往返伊斯坦堡 29 USD，其他航線免費",
+   "source": "https://www.scat.kz/ru/faq/luggage-and-hand-luggage/can-I-use-my-own-wheelchair-when-boarding-the-plane/",
+   "quote": "Your own wheelchair can be checked into the cargo hold of the aircraft for free … except flights to/from Istanbul ($29)"
+  },
+  {
+   "category": "route",
+   "from": [
+    "KZ"
+   ],
+   "to": [
+    "KZ"
+   ],
+   "title": "政府補貼航班額度較低",
+   "text": "政府補貼航班依重量計算。經濟艙可託運 20 公斤、手提 5 公斤；商務艙可託運 30 公斤、手提 10 公斤。託運行李三邊合計不得超過 158 公分。",
+   "scope": "domestic",
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "On the subsidized routes … 30 kg of check-in baggage + 10 kg of unchecked baggage (carry-on luggage) on business class ticket; 20 kg of check-in baggage + 5 kg of unchecked baggage (carry-on luggage) with an economy class ticket"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物須事先申請",
+   "text": "寵物須事先取得航空公司同意，不含在免費額度內，要按專屬費率付費。放在貨艙時每籠限一隻，連籠不得超過 50 公斤。",
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "The weight of the animal together with the container shall not exceed 50 kg.",
+   "kg": 50
+  },
+  {
+   "category": "connection",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "轉機行李",
+   "text": "全程由 SCAT 承運時，託運額度適用到目的地，或到第一個停留超過 24 小時的地點。各航段分開購票時，依每張機票的額度計算。",
+   "source": "https://www.scat.kz/static/uploads/articles/documents/PVP_NEW_EN.pdf",
+   "quote": "valid for the entire itinerary … to the first stopover point on the itinerary for more than 24 hours, provided that all flights are operated by the Airline"
+  }
+ ],
+ "gaps": [
+  "scat.kz 網頁回傳機器人驗證頁，未繞過。伊斯坦堡與烏魯木齊件數表、加購費、行動電源、輪椅費用只有搜尋摘要可佐證，建議人工開頁複核。",
+  "伊斯坦堡件數表有兩個版本：英文頁列 7 個城市；俄文版型頁（layout/baggage-inside-reg.html）只列 4 個，阿克套為 2／2／2、希姆肯特為 1／2／2。兩頁都沒有日期，本檔採城市較全的英文頁。",
+  "伊斯坦堡表未列的其他哈薩克城市查不到專屬額度，會套用一般國際規則。",
+  "費率頁按訂位艙等列出多張國際線表，同一批艙等分別是 2 件、1 件或沒有託運額度，查不到各表適用的航線。範圍與三個票種的 0 至 2 件相符，本檔以票種為準。",
+  "商務艙國際線有一次搜尋摘要稱 C/D/J 為 1 件 23 公斤，另一次查詢未找到。運送條件 PDF 不分航線都是 2 件，本檔採 2 件。伊斯坦堡與烏魯木齊的商務艙額度沒有另外列出。",
+  "Light 手提行李：現行網頁摘要為 10 公斤，運送條件 PDF（英文 2023 年、俄文 2024 年 2 月修訂）為 5 公斤，採現行網頁並在規則中註明。手提深度也有 20 與 25 公分兩種寫法。",
+  "查不到首爾航線的加購費率、伊斯坦堡 70 USD 對應的重量級距，以及運動器材與寵物的現行金額。",
+  "舊資料只限哈薩克往返 7 國，本檔補上國內線、伊斯坦堡、烏魯木齊、補貼航班與商務艙託運額度。"
+ ]
+}

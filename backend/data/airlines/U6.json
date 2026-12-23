@@ -1,0 +1,505 @@
+{
+  "iata": "U6",
+  "name": "烏拉爾航空",
+  "nameEn": "Ural Airlines",
+  "country": "RU",
+  "website": "https://www.uralairlines.ru",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.uralairlines.ru/tariffs/",
+    "https://www.uralairlines.ru/baggage_detail/reg-baggage/",
+    "https://www.uralairlines.ru/en/baggage_detail/reg-baggage/",
+    "https://www.uralairlines.ru/baggage_detail/hand-luggage/",
+    "https://www.uralairlines.ru/baggage_detail/sverkhnormativnyy-bagazh/",
+    "https://www.uralairlines.ru/baggage_detail/deti-i-bagazh/",
+    "https://www.uralairlines.ru/baggage_detail/detskaya-kolyaska/",
+    "https://www.uralairlines.ru/baggage_detail/sportivnyy-inventar/",
+    "https://www.uralairlines.ru/rules/perevozka-muzykalnykh-instrumentov/",
+    "https://www.uralairlines.ru/rules/opasnye-veshchestva-i-predmety/trebovaniya-k-opasnym-gruzam-perevozimym-passazhirami-ili-chlenami-ekipazha/",
+    "https://www.uralairlines.ru/wings_rules/",
+    "https://www.uralairlines.ru/rules/zhivotnye/",
+    "https://www.uralairlines.ru/baggage_detail/bagagge-tour-operator/"
+  ],
+  "notes": "額度依票種而定，國內與國際線相同，但各市場販售的票種不同：Economy Boost 只列在俄羅斯國內與國際線票價表，獨立國協各表沒有；塔吉克票價表沒有 Promo。Premium Economy 是經濟艙票種，不是獨立客艙。Subsidized 為俄羅斯國內補助票。旅行社包機與共掛班機另有規則，共掛班機依實際承運航空。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "Economy",
+        "Economy Boost",
+        "Premium Economy",
+        "Subsidized"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "Economy",
+        "Economy Boost",
+        "Premium Economy"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "Economy",
+        "Premium Economy"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy",
+        "Premium Economy"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Promo",
+        "Промо"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "source": "https://www.uralairlines.ru/baggage_detail/reg-baggage/",
+      "quote": "Промо: Провоз багажа: Платно"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy",
+        "Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.uralairlines.ru/baggage_detail/reg-baggage/",
+      "quote": "Эконом: Провоз багажа: 23 кг. Не более 203 см в сумме 3-х измерений и не более 100 см любой из сторон",
+      "notes": "每件任一邊不超過 100 公分。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Boost",
+        "Эконом-Буст"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.uralairlines.ru/baggage_detail/reg-baggage/",
+      "quote": "Эконом-Буст: Провоз багажа: 23 кг, 32 кг на обратный перелёт",
+      "except": [
+        "AZ",
+        "AM",
+        "BY",
+        "KZ",
+        "KG",
+        "MD",
+        "TJ",
+        "TM",
+        "UZ"
+      ],
+      "notes": "來回票的回程為 1 件 32 公斤，此處列去程額度。每件任一邊不超過 100 公分。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium Economy",
+        "Премиум-Эконом",
+        "Премиум - Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.uralairlines.ru/baggage_detail/reg-baggage/",
+      "quote": "Премиум-Эконом: 2 х 23 кг. 2 единицы багажа. Каждая не более 203 см в сумме 3-х измерений",
+      "notes": "每件任一邊不超過 100 公分。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Subsidized",
+        "Субсидированный"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.uralairlines.ru/baggage_detail/reg-baggage/",
+      "quote": "Субсидированный: Провоз багажа: 23 кг",
+      "notes": "每件任一邊不超過 100 公分。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy",
+        "Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "TJ"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.uralairlines.ru/tariffs/",
+      "quote": "Таджикистан — Эконом: 23 кг. Норма бесплатного провоза багажа",
+      "notes": "每件任一邊不超過 100 公分。"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium Economy",
+        "Премиум-Эконом",
+        "Премиум - Эконом"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "TJ"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 203,
+      "source": "https://www.uralairlines.ru/tariffs/",
+      "quote": "Таджикистан — Премиум - Эконом: 2х23 кг. Норма бесплатного провоза багажа",
+      "notes": "每件任一邊不超過 100 公分。"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 203,
+      "source": "https://www.uralairlines.ru/baggage_detail/reg-baggage/",
+      "quote": "Бизнес лайт / Бизнес: Провоз багажа: 2 х 32 кг",
+      "notes": "每件任一邊不超過 100 公分。"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "notes": "另可帶三邊和 80 公分、5 公斤內的背包，或女用手提包、公事包其中一件。",
+      "source": "https://www.uralairlines.ru/baggage_detail/hand-luggage/",
+      "quote": "Промо / Эконом / Эконом-Буст / Премиум-Эконом: 1 место до 10 кг, не более 55 х 40 х 25 см"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 15,
+      "maxCm": [
+        55,
+        40,
+        25
+      ],
+      "personalPieces": 1,
+      "personalKg": 5,
+      "notes": "另可帶三邊和 80 公分、5 公斤內的背包，或女用手提包、公事包其中一件。",
+      "source": "https://www.uralairlines.ru/baggage_detail/hand-luggage/",
+      "quote": "Бизнес / Бизнес лайт: 2 места общим весом до 15 кг, не более 55 х 40 х 25 см"
+    }
+  ],
+  "special": [
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李額度",
+      "text": "未滿 2 歲不占位的嬰兒可帶 10 公斤手提。Promo 以外的票種另含 1 件 10 公斤託運；Promo 票沒有免費託運。",
+      "source": "https://www.uralairlines.ru/baggage_detail/deti-i-bagazh/",
+      "quote": "Ручная кладь: 10 кг независимо от класса; Промо – по тарифам сверхнормативного багажа; Эконом – 1 место до 10 кг",
+      "pieces": 1,
+      "kg": 10
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒車",
+      "text": "帶小孩的旅客可在額度外免費託運 1 台嬰兒車，不限尺寸與重量。可折疊且在 55×40×25 公分內者可帶上機。",
+      "source": "https://www.uralairlines.ru/baggage_detail/detskaya-kolyaska/",
+      "quote": "Коляска перевозится бесплатно к установленной норме провоза багажа для пассажиров с детьми",
+      "pieces": 1
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Economy Boost 回程額度",
+      "text": "Economy Boost 票去程託運 1 件 23 公斤，回程提高為 1 件 32 公斤。嬰兒額度不會跟著提高。",
+      "source": "https://www.uralairlines.ru/baggage_detail/reg-baggage/",
+      "quote": "Эконом-Буст: 23 кг; 32 кг на обратный перелёт",
+      "cabins": [
+        "economy"
+      ],
+      "families": [
+        "Economy Boost",
+        "Эконом-Буст"
+      ],
+      "kg": 32
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "合併託運行李",
+      "text": "同行旅客目的地與航班相同時可合併託運額度，但合併後單件不得超過 30 公斤與三邊和 203 公分，超過要付費。手提與託運不能合併，須一起到櫃檯辦理。",
+      "source": "https://www.uralairlines.ru/baggage_detail/reg-baggage/",
+      "quote": "В случае если вес одного места объединенного багажа превышает 30 кг и/или размер превышает 203 см, то провоз такого места багажа подлежит оплате",
+      "kg": 30,
+      "maxLinearCm": 203
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "俄羅斯出發加購 1 件 10 公斤 2,500 盧布起，1 件 23 公斤 3,500 盧布起；愈接近起飛或件數愈多愈貴。土耳其、阿聯、印度出發分別為 35 與 45 美元起。費用按航段計。",
+      "source": "https://www.uralairlines.ru/baggage_detail/sverkhnormativnyy-bagazh/",
+      "quote": "весом до 23 кг ... При покупке билета 1 место от 3500 ₽",
+      "fee": "10 公斤 RUB 2,500 起；23 公斤 RUB 3,500 起"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件超過 23 公斤",
+      "text": "單件 23 至 32 公斤須付超重費，俄羅斯出發 2,500 盧布起，土耳其、阿聯、印度出發 30 美元起。32 至 50 公斤只有俄羅斯國內線收，15,000 盧布起；國際線超過 32 公斤只能走貨運。超過 50 公斤一律走貨運。",
+      "source": "https://www.uralairlines.ru/baggage_detail/sverkhnormativnyy-bagazh/",
+      "quote": "Перевозка багажа более 32кг. за пределы Российской Федерации доступна только в качестве груза",
+      "fee": "23–32 公斤 RUB 2,500 起／USD 30 起；32–50 公斤 RUB 15,000 起"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "託運行李三邊和上限 203 公分，且任一邊不超過 100 公分。超過任一項就要在出發機場付超大費，俄羅斯出發 15,000 盧布起，土耳其、阿聯、印度出發 120 美元起，中國出發 900 人民幣起。",
+      "source": "https://www.uralairlines.ru/baggage_detail/sverkhnormativnyy-bagazh/",
+      "quote": "Габариты: свыше 203 см в сумме или более 100 см по одной из сторон ... от 15000 ₽",
+      "maxLinearCm": 203,
+      "fee": "RUB 15,000 起／USD 120 起／CNY 900 起"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材",
+      "text": "Promo 以外的票種，運動器材可抵用免費託運額度，每套 23 公斤內。滑雪、滑雪板與衝浪板三邊和可到 350 公分、單邊 220 公分；自行車限 203 公分。Promo 票須付費，俄羅斯出發 4,000 盧布。",
+      "source": "https://www.uralairlines.ru/baggage_detail/sportivnyy-inventar/",
+      "quote": "Спортивное оборудование входит в норму бесплатного провоза багажа, по всем тарифным группам, кроме тарифной группы Промо",
+      "kg": 23,
+      "fee": "Promo 票：俄羅斯出發 RUB 4,000"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "沒帶其他手提行李時，5 公斤內的樂器可免費帶上機，吉他三邊和限 135 公分。超過就改為託運，或加購座位放置（80 公斤、120×75×45 公分內）。",
+      "source": "https://www.uralairlines.ru/rules/perevozka-muzykalnykh-instrumentov/",
+      "quote": "Вес не превышает 5кг. Для перевозки гитар установлены габариты, которые в сумме трех измерений не превышают 135см"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源與備用電池",
+      "text": "行動電源每人最多 2 個，每個不超過 100 Wh，只能手提。機上不能替它充電，也不能用它替其他裝置充電。100 至 160 Wh 的備用鋰電池最多 2 顆，同樣只能手提。",
+      "source": "https://www.uralairlines.ru/rules/opasnye-veshchestva-i-predmety/trebovaniya-k-opasnym-gruzam-perevozimym-passazhirami-ili-chlenami-ekipazha/",
+      "quote": "К перевозке допускается максимум два внешних аккумулятора только в ручной клади"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Крылья 金卡會員加額",
+      "text": "Крылья（Wings）金卡會員可在機票額度外多託運 1 件 23 公斤，不適用運動器材與特殊行李，須在起飛 3 小時前通知航空公司。",
+      "source": "https://www.uralairlines.ru/wings_rules/",
+      "quote": "Дополнительно к норме провоза, предусмотренной авиабилетом, разрешается провоз 1 места багажа весом до 23кг",
+      "pieces": 1,
+      "kg": 23
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "登機門手提超規費",
+      "text": "在登機門被查到手提超過 10 公斤或 55×40×25 公分，每航段收費：俄羅斯出發 5,000 盧布，塔吉克與吉爾吉斯出發 50 美元，土耳其、阿聯、亞塞拜然、亞美尼亞、烏茲別克出發 65 美元，中國出發 460 人民幣。",
+      "source": "https://www.uralairlines.ru/baggage_detail/hand-luggage/",
+      "quote": "Ручная кладь вес и/или габариты которой превышают установленные размеры, выявленная при выходе на посадку 5 000 ₽",
+      "fee": "RUB 5,000／USD 50 或 65／CNY 460"
+    },
+    {
+      "category": "route",
+      "from": [
+        "RU"
+      ],
+      "to": [
+        "EG",
+        "TR"
+      ],
+      "title": "Fun & Sun 旅行社包機",
+      "text": "搭 Fun & Sun Travel 往埃及、土耳其的團體包機，只含 1 件 10 公斤託運與 1 件 10 公斤手提，額度比定期航班少。",
+      "source": "https://www.uralairlines.ru/baggage_detail/bagagge-tour-operator/",
+      "quote": "Регистрируемый багаж - 1 место весом до 10 кг и габаритами не более 203 см",
+      "pieces": 1,
+      "kg": 10
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "寵物進客艙",
+      "text": "寵物須事先申請並付費。軟式提籠 45×35×25 公分、連籠 8 公斤內可放座位下；硬式提籠 55×45×40 公分、15 公斤內須加購座位。德里航線不收客艙寵物。",
+      "source": "https://www.uralairlines.ru/rules/zhivotnye/",
+      "quote": "размер клетки /переноски не должен превышать параметров 45x35x25 см. Общий вес вместе с клеткой до 8 кг",
+      "fee": "國內線 RUB 5,000；起飛前 24 小時內 RUB 7,000"
+    }
+  ],
+  "gaps": [
+    "官網英文版 Subsidized 票的手提尺寸仍寫 55×40×20 公分，俄文版為 55×40×25 公分（2026 年 2 月 1 日起），採俄文版。",
+    "官網沒有逐國列出獨立國協票價表適用的國家，Economy Boost 的排除範圍以獨立國協成員國推定。",
+    "官網未說明 Economy Boost 單程票是否適用 32 公斤。"
+  ]
+}

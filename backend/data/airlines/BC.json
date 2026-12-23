@@ -1,0 +1,281 @@
+{
+ "iata": "BC",
+ "name": "天馬航空",
+ "nameEn": "Skymark Airlines",
+ "country": "JP",
+ "website": "https://www.skymark.co.jp",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1739.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1667.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1621.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1666.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1583.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1593.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1582.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1581.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1591.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1594.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1662.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1558.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1669.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1600.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1628.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1451.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1604.html",
+  "https://help.skymark.co.jp/fa/answers/web/knowledge1618.html"
+ ],
+ "notes": "適用天馬航空日本國內線。全機單一經濟艙，各票種的託運與隨身規則相同；最前排 Forward Seat 只是付費選位，沒有另列行李額度。免費託運以總重計算，不限件數。官網主站封鎖自動讀取，規則主要取自官方說明中心。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    120,
+    60,
+    50
+   ],
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1739.html",
+   "quote": "サイズ 50cm×60cm×120cm以内（※） 個数 個数制限なし 重量 お一人様20kgまで無料"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "totalKg": 10,
+   "maxCm": [
+    55,
+    40,
+    25
+   ],
+   "maxLinearCm": 115,
+   "personalPieces": 1,
+   "totalIncludesPersonal": true,
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1666.html",
+   "quote": "機内にお持ち込みいただける手荷物は、ハンドバッグなどの「身の回り品」を含めて合計2個、総重量10kgまでです。"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超重費（按航段計）",
+   "text": "託運總重超過 20 公斤至 30 公斤收 2,000 日圓；超過 30 公斤後，每增加 10 公斤再加 1,000 日圓，總重上限 100 公斤。轉機時每一航段分別收費。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1667.html",
+   "quote": "20kgを超え30kgまで 2,000円の超過手荷物料金を申し受けます",
+   "fee": "20–30 公斤 JPY 2,000；之後每 10 公斤加 JPY 1,000（每航段）"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "單件與總重上限",
+   "text": "每件託運行李不得超過 32 公斤，每人總重不得超過 100 公斤，超過就無法託運。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1667.html",
+   "quote": "1個あたりの重量は32kgまで、かつ総重量が100kgまで"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "超大行李",
+   "text": "超過 50×60×120 公分的行李，三邊總和在 230 公分以內仍可託運；滑雪板、衝浪板等長型物品最長 280 公分。尺寸不另收費，但可能因貨艙空間或當天運航狀況受限。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1667.html",
+   "quote": "50cm×60cm×120cmを超える場合は3辺の合計が230cm以内であれば受託可能です。"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "嬰兒車與嬰幼兒用品",
+   "text": "嬰兒車原則上不能帶進客艙，可免費託運，重量不計入 20 公斤額度；機場也可借用推到登機口的嬰兒車，數量有限。旅途所需的幼兒用品包、攜帶式搖籃與兒童安全座椅不計入隨身行李件數。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1583.html",
+   "quote": "他の手荷物との総重量には含まず、無料にてお預けいただけます。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "輪椅託運與限制",
+   "text": "旅客自用輪椅（含電動）不能推進客艙，須託運。尺寸以高 80、寬 100 公分、重量 80 公斤以內為準，每班機可收數量有限，須事先向訂位中心告知型式與電池種類，並於起飛前約 60 分鐘到機場。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1593.html",
+   "quote": "サイズ：高さ80cm×幅100cm以内 重量：80kg以内"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "滑雪板、衝浪板與高爾夫球具",
+   "text": "運動器材比照一般託運行李計入 20 公斤額度，超過按超重收費。滑雪板、衝浪板與釣竿最長 280 公分，每件最重 32 公斤，須自行妥善包裝。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1582.html",
+   "quote": "サーフボードやスキー板などの長尺物は280cm以内とさせていただいております。"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "自行車",
+   "text": "自行車計入 20 公斤額度，須自行包裝，三邊總和 230 公分以內可託運，超過須先洽訂位中心。電動自行車的電池超過 160Wh 不能託運。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1581.html",
+   "quote": "3辺の合計が230cm以内であれば受託可能です"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "樂器",
+   "text": "樂器在 55×40×25 公分、10 公斤以內可帶上機，超過須託運，或加購一個座位放置。官方備有數量有限的樂器箱，主要供吉他類託運使用。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1591.html",
+   "quote": "機内持ち込み手荷物サイズ（55ｃｍ×40ｃｍ×25ｃｍ以内で10ｋｇ以下）内の大きさの楽器に限ります。"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "行動電源（2026 年 12 月 31 日前）",
+   "text": "行動電源不能託運，只能隨身攜帶。160Wh 以下每人最多 2 個，超過 160Wh 禁止攜帶。飛行中不可替行動電源充電，也不可用它替其他裝置充電，且不可放在頭頂置物櫃。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1662.html",
+   "quote": "160Wh以下 持込可能 2個まで … 160Whを超えるもの 持込不可"
+  },
+  {
+   "category": "upcoming",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "2027 年起行動電源限制收緊",
+   "text": "2027 年 1 月 1 日起，只能攜帶 100Wh 以下的行動電源，每人最多 2 個，僅能隨身攜帶。超過 100Wh 不論隨身或託運都禁止。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1662.html",
+   "quote": "2027年1月1日から 100Wh以下 持込可能 2個まで 100Whを超えるもの 持込不可",
+   "effectiveFrom": "2027-01-01"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "智慧行李箱",
+   "text": "鋰電池可拆的智慧行李箱可以託運，但電池要拆下隨身攜帶。電池不可拆的不能託運也不能帶上機，僅鋰含量 0.3 公克或 2.7Wh 以下者除外。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1669.html",
+   "quote": "お預けの際は、電池を取り外し、取り外したリチウム電池は機内へお持込ください。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "寵物託運",
+   "text": "狗、貓、小鳥與兔子等小動物可付費託運，每籠每航段計費。寵物加籠子最重 32 公斤，籠子限 51×69×48 公分以內，不收巴哥、鬥牛犬等短吻犬。導盲犬等輔助犬可免費帶進客艙。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1600.html",
+   "quote": "鹿児島⇔奄美大島 線、那覇⇔宮古（下地島）線：5,000円 ・その他路線：7,000円",
+   "fee": "每籠每航段：鹿兒島－奄美大島、那霸－宮古（下地島）JPY 5,000，其他航線 JPY 7,000"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "轉乘他航的行李直掛",
+   "text": "轉乘 JAL 集團、ANA、AIRDO、星悅、Solaseed Air、FDA、ORC、天草航空與 IBEX 的國內線，行李可直掛到最終目的地。轉乘其他航空公司或國際線，須在轉機機場領出後重新託運。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1628.html",
+   "quote": "上記の対象航空会社以外の航空会社（国際線を含む）とは手荷物連帯運送のサービスがありません。"
+  },
+  {
+   "category": "other",
+   "from": [
+    "JP"
+   ],
+   "to": [
+    "JP"
+   ],
+   "title": "多人同行合併計重",
+   "text": "多人同行時，免費託運額度以 20 公斤乘以人數合併計算，但單件仍不得超過 32 公斤。",
+   "source": "https://help.skymark.co.jp/fa/answers/web/knowledge1621.html",
+   "quote": "複数名でご利用の場合は「20kg × 人数分」までのお手荷物を無料でお預かりいたします。"
+  }
+ ],
+ "gaps": [
+  "官網主站 www.skymark.co.jp 對自動讀取回應 403，規則改用官方說明中心 help.skymark.co.jp 逐條核實。輪椅是否免費且不計入總重，說明中心沒有寫明，因此條文未列。",
+  "行動電源目前的數量限制官方說法不一：知識庫 1662 寫 2026 年 12 月 31 日前未滿 100Wh 不限個數，知識庫 1558 寫 2026 年 4 月 24 日起每人合計 2 個（160Wh 以下）。此處採較嚴格的 2 個。",
+  "官方未列出不占位嬰兒是否另有託運額度，也沒有會員加額制度的說明。",
+  "未找到目前有定期國際線的官方行李規則，因此只列日本國內線。"
+ ]
+}

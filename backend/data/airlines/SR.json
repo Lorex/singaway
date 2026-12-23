@@ -1,0 +1,299 @@
+{
+ "iata": "SR",
+ "name": "Sundair",
+ "nameEn": "Sundair",
+ "country": "DE",
+ "website": "https://www.sundair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.sundair.com/infos-luggage/#/luggage",
+  "https://www.sundair.com/infos-additional-services/#/additional-services",
+  "https://www.sundair.com/infos-fare-conditions/#/fare-conditions",
+  "https://www.sundair.com/infos-dangerous-goods/#/dangerous-goods",
+  "https://www.sundair.com/infos-pet-transport/#/pet-transport",
+  "https://www.sundair.com/infos-prm/#/prm",
+  "https://www.sundair.com/booking/"
+ ],
+ "notes": "德國度假航空，從柏林、德勒斯登、不來梅飛地中海、紅海與加那利群島，並有往返貝魯特、大馬士革、阿勒坡的定期航班。官網只列一種經濟艙票種（Eco Sund），所有旅客託運額度相同。加購服務須在起飛 48 小時前於官網登記，機場辦理較貴，且視貨艙空間決定是否受理。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 20,
+   "source": "https://www.sundair.com/infos-luggage/#/luggage",
+   "quote": "Das Freigepäck für Erwachsene und Kinder bis 12 Jahre umfasst ein aufzugebendes Gepäckstück bis maximal 20 kg."
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 6,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.sundair.com/infos-luggage/#/luggage",
+   "quote": "Auf jedem Flug dürfen Sie ein Handgepäckstück mit maximal 6kg mit in die Kabine nehmen. Es darf die Abmessungen 55cm x 40cm x 20cm nicht überschreiten."
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒託運額度",
+   "text": "未滿 2 歲嬰兒可託運 1 件，最重 20 公斤。嬰兒車、嬰兒床或汽車座椅算在這 20 公斤內，不必事先登記。",
+   "pieces": 1,
+   "kg": 20,
+   "source": "https://www.sundair.com/infos-luggage/#/luggage",
+   "quote": "Das Freigepäck für Kleinkinder bis 2 Jahre umfasst ein aufzugebendes Gepäckstück bis maximal 20 kg.",
+   "except": [
+    "LB",
+    "SY"
+   ]
+  },
+  {
+   "category": "infant",
+   "from": [
+    "LB",
+    "SY"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "黎巴嫩與敘利亞航線的嬰兒額度",
+   "text": "往返貝魯特、大馬士革與阿勒坡的航班，未滿 2 歲嬰兒可託運 1 件 10 公斤行李，另可免費託運嬰兒車或汽車座椅 1 件，不必登記。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://www.sundair.com/infos-luggage/#/luggage",
+   "quote": "10 kg für ein Gepäckstück je Kleinkind (bis zum vollendeten 2. Lebensjahr)"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費按公斤計",
+   "text": "超出免費額度的重量按公斤收費，每航段計算，付費後不退。建議超過 5 公斤時先在官網登記。",
+   "fee": "線上每公斤 10 歐元，機場報到櫃檯每公斤 15 歐元",
+   "source": "https://www.sundair.com/infos-additional-services/#/additional-services",
+   "quote": "Übergepäck Anmeldung ab 5 kg empfohlen. Gebühren für Übergepäck sind nicht erstattungsfähig."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "自行車與高爾夫球具",
+   "text": "自行車或高爾夫球具須事先登記，每人 1 件，最重 20 公斤，超過部分按超重費計算。高爾夫袋只能裝高爾夫用品。電動自行車與電動球車不予載運。",
+   "fee": "每航段線上 80 歐元，機場 130 歐元",
+   "kg": 20,
+   "source": "https://www.sundair.com/infos-additional-services/#/additional-services",
+   "quote": "Fahrrad anmeldepflichtig; maximal ein (1) Gepäckstück; maximal 20 kg; ab 21. kg Übergepäckrate"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "潛水裝備",
+   "text": "潛水裝備須事先登記並單獨打包，每人 1 件，最重 30 公斤，超過部分按超重費計算。潛水燈屬危險品，須另外登記。",
+   "fee": "每航段線上 80 歐元，機場 130 歐元",
+   "kg": 30,
+   "source": "https://www.sundair.com/infos-additional-services/#/additional-services",
+   "quote": "Tauchgepäck anmeldepflichtig maximal ein (1) Gepäckstück; maximal 30 kg; ab 31. kg Übergepäckrate"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "衝浪板、獨木舟與滑翔翼",
+   "text": "衝浪板、風箏衝浪板、獨木舟、滑翔翼與飛行傘須事先登記，每人 1 件，最重 30 公斤，超過部分按超重費計算。",
+   "fee": "每航段線上 80 歐元，機場 150 歐元",
+   "kg": 30,
+   "source": "https://www.sundair.com/infos-additional-services/#/additional-services",
+   "quote": "Surf/Wave/Kiteboard anmeldepflichtig maximal ein (1) Gepäckstück; maximal 30 kg"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "立式划槳板（SUP）",
+   "text": "立式划槳板（SUP）須事先登記，每人 1 件，最重 15 公斤。",
+   "fee": "每航段線上 60 歐元，機場 130 歐元",
+   "kg": 15,
+   "source": "https://www.sundair.com/infos-additional-services/#/additional-services",
+   "quote": "SUP / Waveboards anmeldepflichtig maximal ein (1) Gepäckstück; maximal 15 kg"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "其他運動用品",
+   "text": "網球拍、曲棍球桿等未列入收費表的運動用品，可算在免費託運額度內，超出部分付超重費。",
+   "source": "https://www.sundair.com/infos-additional-services/#/additional-services",
+   "quote": "Hier nicht aufgeführtes Sportgepäck (wie Tennisschläger, Hockeyschläger, etc.) wird im Rahmen des Freigepäcks befördert."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池",
+   "text": "備用鋰電池每人最多 2 顆，單顆不超過 160 Wh，其中 100 至 160 Wh 須事先取得航空公司同意。",
+   "source": "https://www.sundair.com/infos-dangerous-goods/#/dangerous-goods",
+   "quote": "Es dürfen höchstens zwei einzelne Lithium-Batterien oder Akkumulatoren mit einer Wattstundenleistung bis 160Wh als Ersatzzellen"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源限隨身攜帶",
+   "text": "行動電源只能放在手提行李帶進客艙，不可託運。",
+   "source": "https://www.sundair.com/dist/build.js",
+   "quote": "Nur im Handgepäck und in der Passagierkabine erlaubt: Powerbanks"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電動代步工具",
+   "text": "以鋰電池驅動的懸浮滑板、平衡車、行李代步車與電動自行車，託運與手提都禁止。電動輪椅不在此限，但須事先登記。",
+   "source": "https://www.sundair.com/infos-dangerous-goods/#/dangerous-goods",
+   "quote": "Die Beförderung von elektronischen Fortbewegungsmitteln, die mit Lithium-Batterien betrieben werden, ist sowohl in aufgegebenem Gepäck, als auch im Handgepäck an Bord von Flugzeugen untersagt"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與行動輔具",
+   "text": "有需要的旅客事先登記後，可另外攜帶輪椅 1 台（登機門交運）、助行器或支架 1 副，以及導盲犬。輔助需求最晚於起飛 48 小時前通知。",
+   "source": "https://www.sundair.com/infos-luggage/#/luggage",
+   "quote": "Außerdem können nach vorheriger Anmeldung folgende Gegenstände mitgenommen werden: ein Rollstuhl (am Gate abzugeben)"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "貓狗載運",
+   "text": "只收貓狗，須在 48 小時前預訂。客艙限連箱 6 公斤、55×40×20 公分以內，每人 1 隻；更重者走貨艙。",
+   "fee": "客艙線上 70、機場 120 歐元；貨艙 20 公斤內線上 100、機場 150 歐元，21 公斤起線上 160、機場 210 歐元",
+   "source": "https://www.sundair.com/infos-pet-transport/#/pet-transport",
+   "quote": "Maximales Gesamtgewicht von Tier + Behälter: 6 kg.",
+   "except": [
+    "LB",
+    "SY"
+   ]
+  },
+  {
+   "category": "pet",
+   "from": [
+    "LB",
+    "SY"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "黎巴嫩與敘利亞不收寵物",
+   "text": "往返黎巴嫩與敘利亞的航班，客艙與貨艙都不接受寵物。",
+   "source": "https://www.sundair.com/infos-pet-transport/#/pet-transport",
+   "quote": "auf folgenden Flügen keine Tiere (weder in der Kabine noch im Frachtraum) befördert werden: Libanon, Syrien"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動行李須開箱查驗",
+   "text": "所有運動器材報到時都須打開受檢。未事先登記者可直接帶到機場，由報到櫃檯依貨艙空間決定是否收運，並改收較高的機場費率。",
+   "source": "https://www.sundair.com/infos-additional-services/#/additional-services",
+   "quote": "Sportgepäck muss am Check-in geöffnet werden."
+  }
+ ],
+ "gaps": [
+  "官網未公布一般託運行李的尺寸上限與單件最高重量。",
+  "官網沒有加購整件行李的價格，只有每公斤超重費。",
+  "官網沒有樂器託運或上機的規定。",
+  "官網未說明手提行李之外能否另帶個人物品。",
+  "行李說明頁標示的更新日為 2021 年 1 月 27 日，但內容已納入 2026 年開航的大馬士革航線。",
+  "行動電源限隨身的說明取自官網程式檔內的危險品圖示，一般說明頁沒有寫出，也查不到數量與容量上限。"
+ ]
+}

@@ -1,0 +1,641 @@
+{
+  "iata": "MH",
+  "name": "馬來西亞航空",
+  "nameEn": "Malaysia Airlines",
+  "country": "MY",
+  "website": "https://www.malaysiaairlines.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+    "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/cabin-baggage.html",
+    "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/extra-baggage.html",
+    "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/special-baggage.html",
+    "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/additional-restrictions.html",
+    "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/smart-baggage.html",
+    "https://www.malaysiaairlines.com/content/dam/mh/my/en/plan-trip/cabin-classes/hff/faq/v2/External_FAQ%20_Economy_HFF_enhancement_Finalised_20250324.pdf",
+    "https://www.askmh.malaysiaairlines.com/faq/s/article/What-are-the-choices-of-fare-brand",
+    "https://www.askmh.malaysiaairlines.com/faq/s/article/Are-Enrich-and-oneworld-members-entitled-for-the-extra-baggage-allowances",
+    "https://www.askmh.malaysiaairlines.com/faq/s/article/Are-there-Excess-Baggage-charges-for-sport-equipment-including-bicycle-bowling-surf-board-golf-etc",
+    "https://www.askmh.malaysiaairlines.com/faq/s/article/How-much-is-my-free-baggage-allowance"
+  ],
+  "notes": "適用馬來西亞航空自營航班，國內與國際線同一張計重表。馬來西亞與日本之間的經濟艙，以及往返吉達、麥地那的航線另訂額度，後者也適用於 AMAL 朝聖航班。往返美洲與非洲的行程採計件制。Business Suite 對應頭等艙。團體票與政府公務票不列入免費額度，另寫在特殊規則。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Value",
+        "Economy Basic",
+        "Economy Flex"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Basic",
+        "Business Flex"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "Business Suite"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Value",
+        "Value",
+        "Economy Lite"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "except": [
+        "JED",
+        "MED"
+      ],
+      "totalKg": 20,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤，件數不限。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "Economy Fare Brand: Value — FBA (kg) 20"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Basic",
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "except": [
+        "JED",
+        "MED"
+      ],
+      "totalKg": 25,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤，件數不限。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "Economy Fare Brand: Basic — FBA (kg) 25"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Flex",
+        "Flex",
+        "Economy Shuttle",
+        "Shuttle"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "except": [
+        "JED",
+        "MED"
+      ],
+      "totalKg": 35,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤，件數不限。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "Economy Fare Brand: Flex/Shuttle — FBA (kg) 35"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Economy Value",
+        "Value",
+        "Economy Lite",
+        "Economy Basic",
+        "Basic",
+        "Economy Flex",
+        "Flex",
+        "Economy Shuttle",
+        "Shuttle"
+      ],
+      "from": [
+        "MY"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "international",
+      "totalKg": 35,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤，件數不限。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "Malaysia to Japan, and Japan to Malaysia: Economy Value / Basic / Flex — FBA (kg) 35"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "JED",
+        "MED"
+      ],
+      "scope": "international",
+      "except": [
+        "@US_CANADA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "totalKg": 30,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤，件數不限。",
+      "source": "https://www.askmh.malaysiaairlines.com/faq/s/article/How-much-is-my-free-baggage-allowance",
+      "quote": "C. For Jeddah, Madinah and AMAL operated flights — FBA (in KG): Economy Class 30; Business Class 40"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "@US_CANADA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "INTERNATIONAL Economy Ticketed Free Baggage Allowance (FBA) 2 pcs OR max 23kg/pc"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Basic",
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "except": [
+        "JED",
+        "MED"
+      ],
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤，件數不限。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "Business Fare Brand: Basic — FBA (kg) 40"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "Business Flex",
+        "Flex",
+        "Business Shuttle",
+        "Shuttle"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "except": [
+        "JED",
+        "MED"
+      ],
+      "totalKg": 50,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤，件數不限。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "Business Fare Brand: Flex/Shuttle — FBA (kg) 50"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "JED",
+        "MED"
+      ],
+      "scope": "international",
+      "except": [
+        "@US_CANADA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "totalKg": 40,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤，件數不限。",
+      "source": "https://www.askmh.malaysiaairlines.com/faq/s/article/How-much-is-my-free-baggage-allowance",
+      "quote": "C. For Jeddah, Madinah and AMAL operated flights — FBA (in KG): Economy Class 30; Business Class 40"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "@US_CANADA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "scope": "international",
+      "pieces": 2,
+      "kgEach": 32,
+      "maxLinearCm": 158,
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "INTERNATIONAL Business Ticketed Free Baggage Allowance (FBA) 2 pcs OR max 32kg/pc"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "Business Suite"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "except": [
+        "JED",
+        "MED",
+        "@US_CANADA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "totalKg": 55,
+      "maxLinearCm": 158,
+      "notes": "單件不得超過 32 公斤，件數不限。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "Business Suite Fare Brand: All — FBA (kg) 55"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalCm": [
+        36,
+        25,
+        25
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/cabin-baggage.html",
+      "quote": "Economy Class: Passengers are allowed one (1) piece of cabin baggage not exceeding 7kg (15 lbs). ... one (1) personal item, provided the total weight remains within the 7kg limit"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalCm": [
+        36,
+        25,
+        25
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "每件不得超過 7 公斤。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/cabin-baggage.html",
+      "quote": "Business Suite / Business Class: Passengers are allowed two (2) pieces of cabin baggage with a combined weight not exceeding 14kg (31 lbs). Each piece should not exceed 7kg"
+    },
+    {
+      "cabin": "first",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "totalKg": 14,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalCm": [
+        36,
+        25,
+        25
+      ],
+      "totalIncludesPersonal": true,
+      "notes": "每件不得超過 7 公斤。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/cabin-baggage.html",
+      "quote": "Business Suite / Business Class: Passengers are allowed two (2) pieces of cabin baggage with a combined weight not exceeding 14kg (31 lbs). Each piece should not exceed 7kg"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "計重制超重費",
+      "text": "超出免費額度的部分按每公斤收費，費率依起訖地分區計算到最終目的地。官網建議提前在行程管理或客服中心加購。加購額度只適用於馬航執飛航班，不適用於共掛與聯程航班，也不退費。",
+      "fee": "馬來西亞往返每公斤：國內 USD 15；台灣、港中、東南亞 USD 19；日韓南亞 USD 18；紐澳 USD 30；歐洲 USD 36。台灣轉機往紐澳 USD 49、歐洲 USD 55",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/extra-baggage.html",
+      "quote": "Zone 1 Malaysia 15; Zone 2 ... Singapore, Taiwan, Thailand, Vietnam 19; Zone 3 ... Japan 18; Zone 4 Australia & New Zealand 30; Zone 5 United Kingdom & Europe 36"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "@US_CANADA",
+        "MX",
+        "@CENTRAL_AMERICA",
+        "@CARIBBEAN",
+        "@SOUTH_AMERICA",
+        "@NORTH_AFRICA",
+        "@SUB_SAHARAN_AFRICA"
+      ],
+      "title": "計件制超件費",
+      "text": "往返美洲與非洲的行程按件收費。經濟艙每件上限 23 公斤，超過 23 至 32 公斤另加超重費；商務艙每件上限 32 公斤。",
+      "fee": "超件每件 USD 280；經濟艙超重至 32 公斤每件 USD 83",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/extra-baggage.html",
+      "quote": "North America, South America & Africa | Economy | 23 | 280 | 83; Business | 32 | 280 | N/A"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限 32 公斤",
+      "text": "不論艙等與票種，每件託運行李不得超過 32 公斤，超過者視為特大行李，可能加收費用或改走貨運。",
+      "kg": 32,
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "The maximum single item weight for checked baggage with MH is 32 kg (70 lbs)"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超大行李",
+      "text": "三邊總和 158 至 204 公分屬超大行李，可能加收費用；超過 204 公分不收，須改由 MASKargo 貨運。",
+      "maxLinearCm": 204,
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "A bag is considered oversized if its linear dimensions are between 158cm-204cm or 62in-80in. It may be subject to a surcharge."
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒行李與嬰兒用品",
+      "text": "嬰兒票在各艙等與票種都有 10 公斤行李額度。嬰兒推車、安全座椅、嬰兒座椅與遊戲床可免費運送。",
+      "kg": 10,
+      "source": "https://www.askmh.malaysiaairlines.com/faq/s/article/How-much-is-my-free-baggage-allowance",
+      "quote": "Infant with Economy Value is entitled to 10 kg FBA and a standard of 10 kg for other purchased fare brands on all Cabins"
+    },
+    {
+      "category": "child",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "兒童額度",
+      "text": "兒童的行李額度與成人相同。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "Baggage allowances for children are the same as for adults."
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "輪椅與醫療輔具",
+      "text": "輪椅、助行器等個人醫療器材免費運送，所有票種都適用。需要輪椅、拐杖或矯形輔具的旅客，還可多帶一件免費隨身物品。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "we’d be happy to transport any personal medical equipment such as wheelchairs and walking aids; or infant care equipment ... at no additional cost"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材計入託運額度",
+      "text": "高爾夫球具、單車、衝浪板、滑雪用具等都算在免費託運額度內，合計超過額度才收超重費。器材須妥善包裝。",
+      "source": "https://www.askmh.malaysiaairlines.com/faq/s/article/Are-there-Excess-Baggage-charges-for-sport-equipment-including-bicycle-bowling-surf-board-golf-etc",
+      "quote": "all sports equipment will be included as part of the Free Baggage Allowance (FBA)"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "樂器",
+      "text": "長笛、小提琴等小型樂器可當手提行李。大提琴、吉他等大型易損樂器可加購座位帶上機；長號、低音提琴等較耐用者建議託運。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/special-baggage.html",
+      "quote": "Large, delicate instruments like cellos, pianos, guitars or accordions may be carried in the cabin - taking up an additional purchased seat."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源",
+      "text": "行動電源只能隨身攜帶，每人最多 2 個，不可託運，也不可放進頭頂置物櫃。機上全程禁止使用或充電。100 至 160 Wh 須先經航空公司同意，超過 160 Wh 禁止。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/additional-restrictions.html",
+      "quote": "Each passenger may carry a maximum of two (2) power banks. The charging or use of power banks is strictly prohibited throughout the flight."
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "智慧行李箱與電動騎乘行李箱",
+      "text": "電池不可拆卸的智慧行李箱手提和託運都不收。電池可拆且低於 160 Wh 者可以攜帶，託運時須先拆下電池隨身帶上機。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/smart-baggage.html",
+      "quote": "Smart Baggage or Smart Ridable Baggage with non-removable battery | FORBIDDEN"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "自熱食品與海鮮",
+      "text": "自熱火鍋、自熱飯等附加熱包的食品，手提和託運都禁止。生鮮或冷凍海鮮不可託運，只能包裝妥當後隨身攜帶。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/additional-restrictions.html",
+      "quote": "any form of self-heating meals or ready-to-eat meals carried in checked or cabin baggage by passengers or crew are now prohibited on all Malaysia Airlines flights"
+    },
+    {
+      "category": "member",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "Enrich 與寰宇一家會員加額",
+      "text": "經濟艙計重行程中，Enrich 銀卡多 10 公斤，金卡多 15 至 18 公斤，白金卡額度加倍並可另帶 15 公斤高爾夫球具。寰宇一家藍寶石多 15 公斤，綠寶石多 20 公斤。僅限託運行李。",
+      "cabins": [
+        "economy"
+      ],
+      "source": "https://www.askmh.malaysiaairlines.com/faq/s/article/Are-Enrich-and-oneworld-members-entitled-for-the-extra-baggage-allowances",
+      "quote": "Silver 20kg +10kg = 30kg; Gold 20kg + 15kg = 35kg; Emerald 20kg + 20kg = 40kg; Sapphire 20kg + 15kg = 35kg"
+    },
+    {
+      "category": "other",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "團體票與政府公務票",
+      "text": "經濟艙團體票的託運額度為國內線 20 公斤、國際線 30 公斤。使用馬來西亞政府公務憑證（GOM warrant）開立的機票，所有航線都是 40 公斤。",
+      "source": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/checked-baggage.html",
+      "quote": "Group — DOM: 20, INT: 30; Passengers who are ticketed on a Government (GOM) warrant are eligible for 40kg Free Baggage Allowance on all routes"
+    }
+  ],
+  "gaps": [
+    "託運頁只說吉達、麥地那與 AMAL 航班不適用計重表，額度取自官方問答頁（2025 年 8 月）。該頁沒有列 Business Suite，這些航線的頭等艙留空。",
+    "官網計件表沒有列 Business Suite 的額度，美洲與非洲行程的頭等艙留空。",
+    "嬰兒額度的說法不一致：官方問答寫各票種都有 10 公斤額度，託運頁則說 1 只 115 公分內的行李箱加折疊推車、合計 10 公斤、作為隨身物品。採問答頁的額度。",
+    "2021 年版運送條款寫經濟艙單件 23 公斤、國內線 20 公斤，與 2026 年 6 月更新的託運頁不同，採託運頁。",
+    "銀卡加額在 2025 年問答為 5 公斤，2026 年 5 月更新的說明為 10 公斤，採較新者。",
+    "計重制的超大行李費用官網只說可能加收，沒有公布金額。",
+    "查不到學生與海員的加額規定。",
+    "舊資料的額度經核實相符，已補上國內線、其他航線、吉達與麥地那、計件制與 Business Suite。"
+  ]
+}

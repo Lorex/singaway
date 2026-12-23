@@ -1,0 +1,518 @@
+{
+ "iata": "Y8",
+ "name": "金鵬航空",
+ "nameEn": "Suparna Airlines",
+ "country": "CN",
+ "website": "https://www.yzr.com.cn",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.yzr.com.cn/micro/main/help/6a3cbe1e6b11412f5dcebe24",
+  "https://www.yzr.com.cn/micro/main/help/6a3cc0f2177c4a2f51f920c4",
+  "https://www.yzr.com.cn/micro/main/help/6a3cc15a177c4a2f51f92931",
+  "https://www.yzr.com.cn/micro/main/help/63ddfb23bdef321bc9ba83d1",
+  "https://www.yzr.com.cn/micro/main/help/63ddfc4473bb4e1be12fca5b",
+  "https://www.yzr.com.cn/micro/main/news/69cb6d2c130d874a77fba7aa",
+  "https://www.yzr.com.cn/micro/main/help/63d9ff0c6345b43cbd1e4165",
+  "https://www.yzr.com.cn/micro/main/news/6ab0cd72b321b2474a75535e",
+  "https://www.yzr.com.cn/micro/main/news/6625bef7840a685ae12e5415"
+ ],
+ "notes": "只收中國國內線規則，依官網現行行李須知與 2026-12-05 起施行的國內運輸總條件。官網只有中文票種名稱。悅享經濟是經濟艙內的產品，歸在經濟艙。代碼共享航班的行李依實際承運方標準，包機依包機協議。",
+ "familySets": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济",
+    "商旅优享",
+    "特惠行李",
+    "特惠机票",
+    "RBD Y/H/K/L/M/X",
+    "RBD V/N/A/U/T",
+    "RBD O"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 30,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cbe1e6b11412f5dcebe24",
+   "quote": "公务舱 C/D/Z/I/J 30KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济",
+    "悦享经济舱"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cbe1e6b11412f5dcebe24",
+   "quote": "悦享经济舱 W 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "商旅优享"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.yzr.com.cn/micro/main/news/69cb6d2c130d874a77fba7aa",
+   "quote": "商旅优享 W 1.20KG免费托运行李额度。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "特惠行李"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.yzr.com.cn/micro/main/news/69cb6d2c130d874a77fba7aa",
+   "quote": "特惠行李 E 1.20KG免费托运行李额度。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "特惠机票",
+    "特惠机票（实名秒杀）"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.yzr.com.cn/micro/main/news/69cb6d2c130d874a77fba7aa",
+   "quote": "特惠机票（实名秒杀） S 20KG免费托运行李额度。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD Y/H/K/L/M/X"
+   ],
+   "rbd": true,
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cbe1e6b11412f5dcebe24",
+   "quote": "经济舱5折（含）以上票价舱位 Y/H/K/L/M/X 20KG"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD V/N/A/U/T"
+   ],
+   "rbd": true,
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 0,
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cbe1e6b11412f5dcebe24",
+   "quote": "经济舱5折（不含）以下票价舱位 V/N/A/U/T 0"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "RBD O"
+   ],
+   "rbd": true,
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "totalKg": 20,
+   "maxCm": [
+    100,
+    60,
+    40
+   ],
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cbe1e6b11412f5dcebe24",
+   "quote": "免优票舱位（经济舱） O 20KG"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 2,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cc0f2177c4a2f51f920c4",
+   "quote": "公务舱 2件 每件不超过7KG 长、宽、高分别不超过55cm、40cm、20cm",
+   "personalPieces": 1,
+   "notes": "個人物品指機上自用的手提袋等隨身小物，依運輸總條件第 63 條可另外攜帶。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "悦享经济",
+    "悦享经济舱",
+    "商旅优享"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    55,
+    40,
+    20
+   ],
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cc0f2177c4a2f51f920c4",
+   "quote": "悦享经济舱(W舱) 1件 每件不超过7KG 长、宽、高分别不超过55cm、40cm、20cm",
+   "personalPieces": 1,
+   "notes": "個人物品指機上自用的手提袋等隨身小物，依運輸總條件第 63 條可另外攜帶。"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "普通经济舱",
+    "经济舱",
+    "特惠行李",
+    "特惠机票",
+    "特惠机票（实名秒杀）",
+    "智选经济",
+    "临近航班",
+    "RBD Y/H/K/L/M/X",
+    "RBD V/N/A/U/T",
+    "RBD O"
+   ],
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 7,
+   "maxCm": [
+    40,
+    30,
+    20
+   ],
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cc0f2177c4a2f51f920c4",
+   "quote": "普通经济舱 1件 每件不超过7KG 长、宽、高分别不超过40cm、30cm、20cm",
+   "personalPieces": 1,
+   "notes": "個人物品指機上自用的手提袋等隨身小物，依運輸總條件第 63 條可另外攜帶。"
+  }
+ ],
+ "special": [
+  {
+   "category": "infant",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "嬰兒車與搖籃",
+   "text": "嬰兒票沒有免費行李額，但可免費託運 1 台折疊嬰兒車或搖籃。折疊後不超過 55×40×20 公分且 7 公斤以內者，可以帶進客艙。",
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cbe1e6b11412f5dcebe24",
+   "quote": "无免费行李额，但可免费托运一辆折叠式婴儿车或摇篮"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "單件重量上限",
+   "text": "託運行李每件最重 50 公斤，超過者須事先取得航空公司同意。",
+   "source": "https://www.yzr.com.cn/micro/main/help/63d9ff0c6345b43cbd1e4165",
+   "quote": "托运行李每件重量不能超过50千克"
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "單件尺寸上限",
+   "text": "託運行李每件不得超過 100×60×40 公分，超過者須事先取得同意，否則不收。尺寸不含輪子、把手與拉桿。",
+   "source": "https://www.yzr.com.cn/micro/main/help/63d9ff0c6345b43cbd1e4165",
+   "quote": "小于或等于100cm、60cm、40cm。超过上述规定的行李，应事先征得金鹏航空的同意才能托运。"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "超限行李費",
+   "text": "超過免費額度的行李在機場櫃檯按公斤計費。線上預購以 5 公斤為一級，最多 25 公斤，須在報到前購買。",
+   "fee": "櫃檯每公斤 CNY 15（未滿 800 公里）／20（800 至未滿 1,600 公里）／25（1,600 公里以上）；線上每 5 公斤，上海浦東出發 CNY 70／90／115，其他機場出發 CNY 60／80／100",
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cc15a177c4a2f51f92931",
+   "quote": "0-800公里（不含） 15元/公斤 70元/5公斤 60元/5公斤"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "登機口超限手提行李",
+   "text": "登機口發現手提行李超限時按件收費，只在時間與安全條件允許時辦理。若客艙仍有空間，付費後可帶 1 件 7 公斤、55×40×20 公分以內的行李上機。",
+   "fee": "每件 CNY 240",
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cc15a177c4a2f51f92931",
+   "quote": "一口价：240元/件"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "運動器材",
+   "text": "高爾夫球具、滑雪用具、衝浪板、潛水裝備與球類器材可以託運，重量與一般行李合併計算，超過免費額度的部分收超限費。衝浪板三邊和不得超過 203 公分。自行車須事先取得同意，且不得超過 32 公斤。",
+   "source": "https://www.yzr.com.cn/micro/main/help/63ddfb23bdef321bc9ba83d1",
+   "quote": "旅客行李和高尔夫装备重量合并计算，超出免费行李额的部分按照逾重行李收费。"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "樂器",
+   "text": "不超過 55×40×20 公分的樂器可作手提行李。較大但在 100×60×40 公分、50 公斤以內者可託運，並計入免費行李額。超過者走貨運，或買占座行李票，大型樂器占座上限為 145×50×30 公分。",
+   "source": "https://www.yzr.com.cn/micro/main/help/63ddfb23bdef321bc9ba83d1",
+   "quote": "对于单件体积不超过20×40×55厘米的乐器，旅客可以作为手提行李带入客舱，并计入免费行李额。"
+  },
+  {
+   "category": "other",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "可另外攜帶的隨身物品",
+   "text": "手提行李之外，還可免費攜帶機上自用的物品，例如 1 件大衣、1 把雨傘、1 台筆記型電腦、1 台小型相機，以及 1 個一般旅行用的手提袋。",
+   "source": "https://www.yzr.com.cn/micro/main/help/63d9ff0c6345b43cbd1e4165",
+   "quote": "除了免费手提行李以外，每位旅客不用另外费用，可以携带下列限于自己照管……的私人物品"
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "行動電源與備用電池",
+   "text": "行動電源與備用鋰電池禁止託運，行動電源每人最多 2 個，機上不得使用。超過 100 Wh 須經批准且最多 2 個，超過 160 Wh 禁止攜帶。中國境內航班禁帶沒有 3C 標示、標示不清或已召回的行動電源。",
+   "source": "https://www.yzr.com.cn/micro/main/help/63d9ff0c6345b43cbd1e4165",
+   "quote": "每人最多可携带两个充电宝，对于超100Wh但不超过160Wh的需经运营人批准。"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "輪椅與輔具",
+   "text": "必須依賴輪椅的旅客，可在免費行李額之外再免費託運 1 台輪椅。折疊輪椅、手杖、義肢等必要輔具免費運送。",
+   "source": "https://www.yzr.com.cn/micro/main/help/63ddfb23bdef321bc9ba83d1",
+   "quote": "金鹏航空允许乘客在免费托运行李限额之外，再给予免费托运一张轮椅的关爱服务。"
+  },
+  {
+   "category": "member",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "會員加額",
+   "text": "金鵬俱樂部白金卡與金卡會員多 30 公斤託運額度，銀卡多 20 公斤。多重身分只取最高標準，不能疊加。",
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cbe1e6b11412f5dcebe24",
+   "quote": "白金卡、金卡会员可享受额外30KG免费托运行李额，银卡会员可享受额外20KG免费托运行李额。"
+  },
+  {
+   "category": "connection",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "國際聯程的國內段",
+   "text": "構成國際聯程客票的國內段，免費行李額按適用的國際航線計算。分開購票但國內、國際段都由金鵬航空承運，且在國內轉機 24 小時內者，國內段也按國際段標準。",
+   "source": "https://www.yzr.com.cn/micro/main/help/6a3cbe1e6b11412f5dcebe24",
+   "quote": "构成国际运输联程客票的国内航段，每位旅客的免费行李额按适用的国际航线免费行李额计算。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "寵物託運",
+   "text": "每人最多託運 1 隻狗或貓，含籠不超過 32 公斤，每班最多 4 隻，須在起飛前 24 小時申請。費用另計，不占免費行李額。",
+   "fee": "依航距與重量每隻 CNY 358 至 1,058",
+   "source": "https://www.yzr.com.cn/micro/main/news/6ab0cd72b321b2474a75535e",
+   "quote": "宠物托运单独计费，不计算在免费行李额内。"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "寵物進客艙",
+   "text": "指定機場出發的國內線經濟艙可申請帶狗貓進客艙，每人最多 2 隻，其中最多 1 隻不占座。不占座寵物箱上限 35×28×22 公分，占座寵物另須購買座位票。",
+   "fee": "每隻每航段 CNY 1,399",
+   "source": "https://www.yzr.com.cn/micro/main/news/6625bef7840a685ae12e5415",
+   "quote": "1399元人民币/航段/每只宠物。"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "CN"
+   ],
+   "to": [
+    "CN"
+   ],
+   "scope": "domestic",
+   "title": "酒類",
+   "text": "酒類不能隨身攜帶，須以零售包裝託運。酒精濃度超過 24% 至 70% 者，每個容器與每人總量都不得超過 5 公升；超過 70% 不收。",
+   "source": "https://www.yzr.com.cn/micro/main/help/63ddfb23bdef321bc9ba83d1",
+   "quote": "每位旅客托运净数量不超过5升"
+  }
+ ],
+ "gaps": [
+  "官網旅客須知與運輸總條件只涵蓋國內線，查不到國際及地區線客運的行李額度。",
+  "「智選經濟」（Q）與「臨近航班」（P）現行託運額度只寫「以預訂頁面展示為準」，沒有固定數字，未列入 checked。R/F/G/B 艙也只寫依產品規定。familySets 只含有公布額度的票種，最低已是 0 公斤。",
+  "官網沒有公布英文票種名稱。",
+  "優享積分、學生專享、青年特惠等產品依所訂艙位的額度，不另列。",
+  "運輸總條件規定手提行李標準若另有產品或航線政策，依該政策，官網沒有列出是哪些航線。"
+ ]
+}

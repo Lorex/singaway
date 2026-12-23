@@ -1,0 +1,287 @@
+{
+  "iata": "QG",
+  "name": "連城航空",
+  "nameEn": "Citilink",
+  "country": "ID",
+  "website": "https://www.citilink.co.id",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://www.citilink.co.id/fees",
+    "https://www.citilink.co.id/baggage-info",
+    "https://www.citilink.co.id/linksport",
+    "https://www.citilink.co.id/faq/bagasi",
+    "https://www.citilink.co.id/benefit-internasional",
+    "https://www.citilink.co.id/archive-group/ketentuan-international/dili",
+    "https://travel.kompas.com/read/2026/03/06/050000627/tidak-jadi-turun-bagasi-penumpang-citilink-kembali-jadi-15-kilogram",
+    "https://www.detik.com/jatim/wisata/d-8712653/aturan-terbaru-bagasi-pesawat-terbang-untuk-garuda-citilink-dan-lion-air",
+    "https://travel.detik.com/travel-news/d-8022810/aturan-bagasi-pesawat-terbaru-bawaan-aman-liburan-nyaman",
+    "https://www.idntimes.com/travel/tips/citilink-batal-batasi-bagasi-gratis-penumpang-kembali-15-kg-c1c2-01-cccnm-1nktwr",
+    "https://travel.kompas.com/read/2022/02/08/092212027/aturan-bagasi-pesawat-citilink-2022-cek-tarif-kelebihan-bagasi-per-kg"
+  ],
+  "notes": "鷹航集團的低成本航空，只有經濟艙。官網封鎖直接讀取，額度採印尼媒體引述公司聲明與官網的報導（第三方資料）。國內線額度依機型而定：空中巴士 A320 為 15 公斤，ATR 72 為 10 公斤；用表中兩個「票種」代表機型。國際線除帝力與莫士比港外，票價不含託運；此規定引自 2025 年 7 月報導，購票前請核對票價明細。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Airbus A320",
+        "ATR 72-600"
+      ]
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Airbus A320"
+      ],
+      "rbd": true,
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 15,
+      "source": "https://travel.kompas.com/read/2026/03/06/050000627/tidak-jadi-turun-bagasi-penumpang-citilink-kembali-jadi-15-kilogram",
+      "quote": "kini Citilink kembali menetapkan fasilitas bagasi tercatat sebesar 15 kilogram untuk pembelian tiket penerbangan rute domestik dengan armada A320"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "ATR 72-600"
+      ],
+      "rbd": true,
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "scope": "domestic",
+      "totalKg": 10,
+      "source": "https://travel.kompas.com/read/2026/03/06/050000627/tidak-jadi-turun-bagasi-penumpang-citilink-kembali-jadi-15-kilogram",
+      "quote": "penerbangan Citilink rute domestik yang menggunakan armada ATR 72-600 tetap mendapatkan fasilitas bagasi tercatat sebesar 10 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://travel.detik.com/travel-news/d-8022810/aturan-bagasi-pesawat-terbaru-bawaan-aman-liburan-nyaman",
+      "quote": "7 kg bagasi kabin untuk rute internasional (kecuali untuk rute penerbangan DIL & POM, jatah bagasi gratis 20 kg dan 7 kg bagasi kabin)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "DIL"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "source": "https://travel.detik.com/travel-news/d-8022810/aturan-bagasi-pesawat-terbaru-bawaan-aman-liburan-nyaman",
+      "quote": "7 kg bagasi kabin untuk rute internasional (kecuali untuk rute penerbangan DIL & POM, jatah bagasi gratis 20 kg dan 7 kg bagasi kabin)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "POM"
+      ],
+      "scope": "international",
+      "totalKg": 20,
+      "source": "https://travel.detik.com/travel-news/d-8022810/aturan-bagasi-pesawat-terbaru-bawaan-aman-liburan-nyaman",
+      "quote": "7 kg bagasi kabin untuk rute internasional (kecuali untuk rute penerbangan DIL & POM, jatah bagasi gratis 20 kg dan 7 kg bagasi kabin)"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "totalKg": 7,
+      "maxCm": [
+        56,
+        36,
+        23
+      ],
+      "personalPieces": 1,
+      "personalCm": [
+        40,
+        30,
+        10
+      ],
+      "totalIncludesPersonal": true,
+      "source": "https://www.idntimes.com/travel/tips/citilink-batal-batasi-bagasi-gratis-penumpang-kembali-15-kg-c1c2-01-cccnm-1nktwr",
+      "quote": "satu bagasi kabin utama dan satu barang pribadi, seperti tas laptop atau tas jinjing, dengan total berat gabungan maksimal 7 kilogram"
+    }
+  ],
+  "special": [
+    {
+      "category": "aircraft",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "ATR 客機的隨身尺寸較小",
+      "text": "搭乘 ATR 72 螺旋槳客機時，隨身行李尺寸上限為 41×34×17 公分，限重同樣是 7 公斤。",
+      "source": "https://www.idntimes.com/travel/tips/citilink-batal-batasi-bagasi-gratis-penumpang-kembali-15-kg-c1c2-01-cccnm-1nktwr",
+      "quote": "pesawat ATR 72-600 maksimal 41 cm x 34 cm x 17 cm"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "隨身行李超限按件收費",
+      "text": "登機前會檢查隨身行李，超過規定的行李須按件加收費用。金額取自 2026 年 3 月媒體報導。",
+      "source": "https://www.idntimes.com/travel/tips/citilink-batal-batasi-bagasi-gratis-penumpang-kembali-15-kg-c1c2-01-cccnm-1nktwr",
+      "quote": "penumpang dikenakan biaya tambahan sebesar Rp350 ribu per buah",
+      "fee": "每件 350,000 印尼盾"
+    },
+    {
+      "category": "member",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "ID"
+      ],
+      "title": "LinkMiles 會員國內線加 5 公斤",
+      "text": "LinkMiles 會員登入官網或應用程式購買國內線 A320 航班機票，託運額度為 20 公斤（15 公斤加 5 公斤）。透過其他管道購票不適用。",
+      "source": "https://www.detik.com/jatim/wisata/d-8712653/aturan-terbaru-bagasi-pesawat-terbang-untuk-garuda-citilink-dan-lion-air",
+      "quote": "Bagasi anggota LinkMiles yang memenuhi syarat: total 20 kg, terdiri dari jatah reguler 15 kg dan tambahan 5 kg.",
+      "kg": 20
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒沒有託運額度",
+      "text": "不占位嬰兒沒有免費託運行李額度。",
+      "source": "https://www.citilink.co.id/fees",
+      "quote": "Tidak ada bagasi gratis untuk infant"
+    },
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "帝力與莫士比港航線含 20 公斤",
+      "text": "國際線票價一般只含 7 公斤隨身行李，但帝力（DIL）與莫士比港（POM）航線含 20 公斤託運行李。",
+      "source": "https://travel.detik.com/travel-news/d-8022810/aturan-bagasi-pesawat-terbaru-bawaan-aman-liburan-nyaman",
+      "quote": "7 kg bagasi kabin untuk rute internasional (kecuali untuk rute penerbangan DIL & POM, jatah bagasi gratis 20 kg dan 7 kg bagasi kabin)",
+      "kg": 20
+    },
+    {
+      "category": "route",
+      "from": [
+        "ID"
+      ],
+      "to": [
+        "SIN",
+        "KUL"
+      ],
+      "title": "新加坡與吉隆坡航線活動",
+      "text": "官網活動頁曾寫往返新加坡與吉隆坡的航班享 15 公斤免費行李，與費用頁的國際線規定不同，活動期限不明。購票前請確認票價明細是否包含託運。",
+      "source": "https://www.citilink.co.id/benefit-internasional",
+      "quote": "gratis bagasi sebesar 15 kg"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "超重費",
+      "text": "超過免費額度的託運行李按公斤收費，費率依航線而定；國際線以印尼盾按當日匯率換算。說明取自 2022 年媒體引述官網內容。",
+      "source": "https://travel.kompas.com/read/2022/02/08/092212027/aturan-bagasi-pesawat-citilink-2022-cek-tarif-kelebihan-bagasi-per-kg",
+      "quote": "Citilink Indonesia akan mengenakan tarif tambahan untuk kelebihan bagasi (extra baggage) per kilogram. Tarif kelebihan bagasi bergantung dari rute penerbangan.",
+      "fee": "每公斤計價，依航線而定"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "行動電源只能隨身",
+      "text": "行動電源須放在隨身行李，不可託運。官網要求旅客事先確認行動電源的電池容量，並在出發前告知工作人員。查不到官網的容量與數量上限，出發前請向航空公司確認。",
+      "source": "https://www.idntimes.com/travel/tips/citilink-batal-batasi-bagasi-gratis-penumpang-kembali-15-kg-c1c2-01-cccnm-1nktwr",
+      "quote": "penumpang diizinkan membawa powerbank, tetapi wajib disimpan di tas kabin"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "運動器材與 LinkSport 會員",
+      "text": "運動器材不能帶進客艙，須託運並依種類收費。LinkSport 會員可免費託運 1 件、最重 20 公斤的自行車、高爾夫、潛水、衝浪或滑翔翼器材，國內線與國際線都適用。",
+      "kg": 20,
+      "source": "https://www.citilink.co.id/linksport",
+      "quote": "setiap anggota mendapatkan bebas biaya satu bagasi maksimal 20 kg untuk sepeda, peralatan golf, diving, surfing, dan gantole, berlaku pada penerbangan domestik dan internasional"
+    }
+  ],
+  "gaps": [
+    "官網直接開啟時一律回應封鎖頁，未能讀到原始頁面；官網條目的引文出自搜尋引擎摘要，可能與原文有細微出入。",
+    "官網費用頁的搜尋摘要把 A320 國內線寫成 20 公斤，應是會員合計數；採 2026 年 3 月公司聲明與 2026 年 10 月報導的 15 公斤。",
+    "國際線說法矛盾：費用頁與 2025 年 7 月媒體引述寫不含託運，常見問題頁與 2021 年報導寫 10 公斤，活動頁寫新加坡與吉隆坡 15 公斤。採費用頁內容。",
+    "季節性吉達航線的額度查不到。",
+    "查不到單件重量上限、樂器、寵物、預購行李的現行金額，以及運動器材的收費金額。",
+    "隨身行李改託運的費用有兩種說法：官網搜尋摘要為 250,000 印尼盾，2026 年 3 月媒體報導為 350,000 印尼盾。",
+    "新加坡與吉隆坡活動、LinkSport 會員、行動電源申報等內容只有搜尋引擎顯示的官網文字，無法直接開啟核對。"
+  ]
+}

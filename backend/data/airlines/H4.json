@@ -1,0 +1,439 @@
+{
+  "iata": "H4",
+  "name": "HiSky",
+  "nameEn": "HiSky Europe",
+  "country": "RO",
+  "website": "https://hisky.aero",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://hisky.aero/termeni-si-conditii",
+    "https://hisky.aero/new-help",
+    "https://hisky.aero/en/intrebari-frecvente",
+    "https://hisky.aero/JFK-economy",
+    "https://hisky.aero/en/termeni-si-conditii",
+    "https://www.alternativeairlines.com/hisky",
+    "https://en.wikipedia.org/wiki/HiSky",
+    "https://hisky.aero/lp-business"
+  ],
+  "notes": "H4 為羅馬尼亞的 HiSky Europe，同集團摩爾多瓦公司代碼為 H7，兩者共用官網。官網封鎖自動讀取，內容依搜尋引擎擷取的官網條款、說明頁、紐約線與商務艙頁面整理，未能逐頁核對原文，票種組合另以第三方資料（alternativeairlines.com）比對。官網各頁的票種額度互有出入，本表採較低者，購票前請再看訂位頁所載額度。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Classic",
+        "Premium",
+        "Premium Plus"
+      ]
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "except": [
+        "US"
+      ],
+      "pieces": 0,
+      "source": "https://hisky.aero/new-help",
+      "quote": "BASIC - Bagaj de mână gratuit 90 cm (40×30×20)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "except": [
+        "US"
+      ],
+      "pieces": 0,
+      "notes": "官網另一段寫 Classic 含 23 公斤託運，此處採較低額度。",
+      "source": "https://hisky.aero/new-help",
+      "quote": "Classic: Bagaj de mână de max. 8 kg, Troler de mână max. 10 kg"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium",
+        "Premium Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "except": [
+        "US"
+      ],
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://hisky.aero/termeni-si-conditii",
+      "quote": "1 (un) bagaj mare de mână gratuit de maxim 10 kg/115cm 1 (un) bagaj de cală (Checked bag) gratuit de maxim 23 kg/158cm."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://hisky.aero/JFK-economy",
+      "quote": "Bagaje incluse în clasa Economy: Basic – Bagaj de mână de max. 8 kg（搜尋摘要）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 0,
+      "source": "https://hisky.aero/JFK-economy",
+      "quote": "Classic – Bagaj de mână de max. 8 kg, Troler de mână max. 10 kg（搜尋摘要）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Premium",
+        "Premium Plus"
+      ],
+      "from": [
+        "US"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 23,
+      "maxLinearCm": 158,
+      "source": "https://hisky.aero/JFK-economy",
+      "quote": "Premium – Bagaj de mână de max. 8 kg, Bagaj de cală max 23 kg（搜尋摘要）"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 2,
+      "kgEach": 32,
+      "notes": "官網商務艙頁的搜尋摘要，未能開啟原頁核對。",
+      "source": "https://hisky.aero/lp-business",
+      "quote": "Business includes two checked bags of up to 32 kg（搜尋摘要）"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Premium"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 0,
+      "personalPieces": 1,
+      "personalKg": 8,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://hisky.aero/termeni-si-conditii",
+      "quote": "Pasagerul are dreptul la un singur bagaj de mână mic, care nu poate depăși 8 kg și dimensiunile 40X30X20 cm."
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Classic",
+        "Premium Plus"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        50,
+        40,
+        25
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 8,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://hisky.aero/new-help",
+      "quote": "Bagaj mare de mână până la 10 kg (115 cm)"
+    },
+    {
+      "cabin": "business",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "all",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        50,
+        40,
+        25
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 8,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://hisky.aero/new-help",
+      "quote": "Bagaj mare de mână până la 10 kg (115 cm)"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Classic",
+        "Premium",
+        "Premium Plus"
+      ],
+      "from": [
+        "RO"
+      ],
+      "to": [
+        "RO"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        50,
+        40,
+        25
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 8,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://hisky.aero/en/intrebari-frecvente",
+      "quote": "10 kg large cabin bag free on domestic flights within Romania, Chisinau–Bucharest–Chisinau and Bucharest–New York–Bucharest（搜尋摘要）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Classic",
+        "Premium",
+        "Premium Plus"
+      ],
+      "from": [
+        "RMO"
+      ],
+      "to": [
+        "OTP"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        50,
+        40,
+        25
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 8,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://hisky.aero/en/intrebari-frecvente",
+      "quote": "10 kg large cabin bag free on domestic flights within Romania, Chisinau–Bucharest–Chisinau and Bucharest–New York–Bucharest（搜尋摘要）"
+    },
+    {
+      "cabin": "economy",
+      "families": [
+        "Basic",
+        "Classic",
+        "Premium",
+        "Premium Plus"
+      ],
+      "from": [
+        "JFK",
+        "ORD"
+      ],
+      "to": [
+        "*"
+      ],
+      "scope": "international",
+      "pieces": 1,
+      "kgEach": 10,
+      "maxCm": [
+        50,
+        40,
+        25
+      ],
+      "maxLinearCm": 115,
+      "personalPieces": 1,
+      "personalKg": 8,
+      "personalCm": [
+        40,
+        30,
+        20
+      ],
+      "source": "https://hisky.aero/en/intrebari-frecvente",
+      "quote": "10 kg allowance applies to flights to and from New York and Chicago（搜尋摘要）"
+    }
+  ],
+  "special": [
+    {
+      "category": "route",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "部分航線免費加帶 10 公斤手提",
+      "text": "羅馬尼亞國內線、基希涅夫－布加勒斯特線，以及往返紐約與芝加哥的航班，所有旅客除 8 公斤小包外，還可免費帶 1 件 10 公斤、三邊合計 115 公分以內的手提行李。",
+      "kg": 10,
+      "maxLinearCm": 115,
+      "source": "https://hisky.aero/en/intrebari-frecvente",
+      "quote": "10 kg large cabin bag free on domestic flights within Romania, Chisinau–Bucharest–Chisinau and Bucharest–New York–Bucharest; 10 kg allowance applies to flights to and from New York and Chicago（搜尋摘要）"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "嬰兒託運額度",
+      "text": "2 歲以下嬰兒可免費託運 1 件 10 公斤、三邊合計 115 公分以內的行李。",
+      "pieces": 1,
+      "kg": 10,
+      "maxLinearCm": 115,
+      "source": "https://hisky.aero/new-help",
+      "quote": "Children up to 2 years old get one free checked bag of 10 kg (115 cm)（搜尋摘要）"
+    },
+    {
+      "category": "extra_piece",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "加購託運行李",
+      "text": "不含託運的票種可加購 23 公斤（中型）或 32 公斤（大型）行李。首件加購只能搭配 Basic 或 Classic 票種，價格比之後加購的件數低。官網所列價格可能是舊資料，以訂位頁為準。",
+      "fee": "23 公斤約 30 歐元、32 公斤約 50 歐元（舊價）。紐約線加件 100 或 150 歐元，官網兩種語言版本不同",
+      "source": "https://hisky.aero/new-help",
+      "quote": "Plata pentru prima unitate de bagaj de cală poate fi efectuată doar în combinație cu un tarif „Basic” sau “Classic”."
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "單件重量上限",
+      "text": "託運行李依購買的規格分為每件 23 公斤或 32 公斤，兩人以上同行也不能合併計算重量。",
+      "kg": 32,
+      "source": "https://hisky.aero/new-help",
+      "quote": "maximum checked bag weight is 23 kg per piece (medium) or 32 kg per piece (large); weight cannot be combined between passengers（搜尋摘要）"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "*"
+      ],
+      "to": [
+        "*"
+      ],
+      "title": "客艙寵物",
+      "text": "客艙寵物連同提籠不得超過 8 公斤。",
+      "kg": 8,
+      "source": "https://hisky.aero/new-help",
+      "quote": "Greutatea totală a animalului împreună cu containerul nu trebuie să depășească 8 kg."
+    }
+  ],
+  "gaps": [
+    "hisky.aero 對自動讀取回應 403，只能依搜尋引擎擷取的官網內容核對，搜尋額度有限，無法逐條比對原文。",
+    "官網對 Classic 的寫法矛盾，條款與紐約線頁只有 10 公斤登機箱，說明頁另一處含 1 件 23 公斤託運。採較低者。",
+    "英文說明頁另列一組額度：Basic 含 10 公斤登機箱、Classic 含 1 件 23 公斤、Premium 含 2 件 32 公斤，適用航線不明，未採用。",
+    "商務艙 2 件 32 公斤只有搜尋摘要佐證，沒有查到各航線是否不同。",
+    "超大行李、運動器材、樂器與行動電源規定未能查到。",
+    "芝加哥線可免費帶 10 公斤手提的內容來自官網頁面的搜尋摘要，未能確認是哪一頁。"
+  ]
+}

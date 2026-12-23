@@ -1,0 +1,269 @@
+{
+  "iata": "BV",
+  "name": "Toki Air",
+  "nameEn": "Toki Air",
+  "country": "JP",
+  "website": "https://tokiair.com",
+  "status": "active",
+  "checkedOn": "2026-12-23",
+  "sources": [
+    "https://tokiair.com/baggage/checked/",
+    "https://tokiair.com/baggage/cabin/",
+    "https://tokiair.com/baggage/mobilebattery/",
+    "https://tokiair.com/baggage/restricted/",
+    "https://tokiair.com/conditions-of-carriage/",
+    "https://faq.tokiair.com/portal/ja/kb/articles/bg-007",
+    "https://faq.tokiair.com/portal/ja/kb/articles/bg-009",
+    "https://faq.tokiair.com/portal/ja/kb/articles/bg-010",
+    "https://faq.tokiair.com/portal/ja/kb/articles/bg-014",
+    "https://faq.tokiair.com/portal/ja/kb/articles/bg-022",
+    "https://faq.tokiair.com/portal/ja/kb/articles/bg-024",
+    "https://tokiair.com/news/7479/",
+    "https://tokiair.com/news/7459/",
+    "https://faq.tokiair.com/portal/ja/kb/articles/bg-005",
+    "https://faq.tokiair.com/portal/ja/kb/articles/bg-018",
+    "https://faq.tokiair.com/portal/ja/kb/articles/bg-026",
+    "https://faq.tokiair.com/portal/ja/kb/articles/bg-027"
+  ],
+  "notes": "日文名トキエア，只飛日本國內線（新潟往返札幌丘珠、名古屋中部、神戶），全機單一經濟艙，各票種額度相同。公司於 2026 年 12 月 15 日聲請民事再生，12 月 23 日獲法院裁定開始程序，官方表示航班照常營運；出發前請留意營運公告。",
+  "familySets": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "totalKg": 20,
+      "maxCm": [
+        120,
+        60,
+        50
+      ],
+      "notes": "不限件數，單件最重 32 公斤。",
+      "source": "https://tokiair.com/baggage/checked/",
+      "quote": "大きさ：50cm×60cm×120cm以内（お荷物1つ当たり） 重量：20kg以内（お一人様当たり） 個数：制限なし"
+    }
+  ],
+  "carry": [
+    {
+      "cabin": "economy",
+      "families": [
+        "*"
+      ],
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "pieces": 1,
+      "totalKg": 10,
+      "maxCm": [
+        45,
+        35,
+        20
+      ],
+      "maxLinearCm": 100,
+      "personalPieces": 1,
+      "totalIncludesPersonal": true,
+      "source": "https://tokiair.com/baggage/cabin/",
+      "quote": "合計重量10kg以内で身の回り品に加え… 45cm×35cm×20cm 3辺の合計が100cm以内 1名につき手荷物1個"
+    }
+  ],
+  "special": [
+    {
+      "category": "extra_piece",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "超重託運費",
+      "text": "託運行李合計超過 20 公斤可付費加重，每人合計最多 45 公斤。費用在報到櫃檯支付，只收 VISA、Mastercard 或 JCB 信用卡。",
+      "fee": "超出 1–10 公斤 JPY 2,500；11–20 公斤 JPY 3,500；21–25 公斤 JPY 4,500",
+      "source": "https://faq.tokiair.com/portal/ja/kb/articles/bg-009",
+      "quote": "1kg～10kg: ¥2,500 11kg～20kg: ¥3,500 21kg～25kg :¥4,500"
+    },
+    {
+      "category": "overweight",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "單件 32 公斤、合計 45 公斤上限",
+      "text": "託運行李單件不可超過 32 公斤，每人合計不可超過 45 公斤。超過 32 公斤的行李須分裝成多件。",
+      "kg": 32,
+      "source": "https://tokiair.com/baggage/checked/",
+      "quote": "合計で重量45kg以内。ただし１個あたり32kg以内までです。"
+    },
+    {
+      "category": "oversize",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "超大與長型行李",
+      "text": "一般託運行李每件須在 50×60×120 公分以內。運動用品等長型行李最長邊 210 公分、三邊合計 230 公分以內可收。超過規定尺寸時，可能因貨艙空間不足而拒收，須自行改用宅配。",
+      "maxLinearCm": 230,
+      "source": "https://faq.tokiair.com/portal/ja/kb/articles/bg-007",
+      "quote": "スポーツ用品等の長尺物は、最長辺210cm、かつ3辺合計230cm以内まででございましたら、お預入れが可能です。"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "運動器材",
+      "text": "滑雪板、衝浪板等長型器材最長可收 210 公分。運動用品等易損物品若在運送中受損，官方不負賠償責任，請自行妥善包裝。",
+      "source": "https://tokiair.com/baggage/checked/",
+      "quote": "スキー板やサーフボードなどの長尺物は、210cmまでお預かりいたします。"
+    },
+    {
+      "category": "sports",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "腳踏車",
+      "text": "折疊式腳踏車須裝入軟袋後託運。非折疊式腳踏車三邊合計須在 230 公分以內，並先用軟袋或紙箱包好。託運時要簽免責同意書，請先將輪胎放掉部分空氣。",
+      "maxLinearCm": 230,
+      "source": "https://faq.tokiair.com/portal/ja/kb/articles/bg-005",
+      "quote": "折りたたみ式ではない自転車：3辺の合計が230cm以内であればお預けいただけます。"
+    },
+    {
+      "category": "instrument",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "樂器",
+      "text": "官網沒有樂器專用額度，託運或手提都依一般行李的尺寸與重量規定。樂器屬易損物品，託運途中若受損，官方不負賠償責任。",
+      "source": "https://tokiair.com/baggage/checked/",
+      "quote": "楽器・ガラス製品・カメラ・パソコン等の電子機器・精密機器・スポーツ用品などの壊れやすいものは、万一損傷が生じてもその責任を負いかねます"
+    },
+    {
+      "category": "infant",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "嬰兒行李與嬰兒車",
+      "text": "未滿 3 歲且不占位的嬰幼兒沒有免費行李額度。同行嬰幼兒使用的折疊式嬰兒車、手提嬰兒床與兒童安全座椅可免費託運，不計入 20 公斤。嬰兒車不可帶上機；要在座位上使用的安全座椅與嬰幼兒用品袋可另外帶上機。",
+      "source": "https://tokiair.com/conditions-of-carriage/",
+      "quote": "座席を使用しない幼児については、本条第１項に規定する無料手荷物許容量の適用はありません"
+    },
+    {
+      "category": "mobility",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "輪椅與輔具",
+      "text": "旅客本人使用的輪椅（含電動）可免費託運，不計入總重，但不可帶上機。輪椅須在高 80 公分、寬 100 公分、80 公斤以內；40 公斤以上的電動輪椅請先聯絡客服。拐杖等輔具可另外帶上機。",
+      "source": "https://tokiair.com/baggage/checked/",
+      "quote": "40kg以上の電動車いすはトキサポートにお問い合わせください。サイズ 高さ80cm×幅100cm 重量 80kgまで"
+    },
+    {
+      "category": "battery",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "行動電源與備用電池",
+      "text": "行動電源不可託運，每人最多帶 2 個上機，須防短路並放在手邊，機上不可用來充電。備用鋰電池同樣只能帶上機。官網對 2026 年底前的容量上限寫法不一，有 160Wh 也有 100Wh，建議只帶 100Wh 以下。",
+      "source": "https://tokiair.com/baggage/mobilebattery/",
+      "quote": "持込みできるモバイルバッテリーは100Wh以下のものに限ります。…お一人様2個までです。"
+    },
+    {
+      "category": "upcoming",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "行動電源上限降為 100Wh",
+      "text": "2027 年 1 月 1 日起，從日本國內機場出發的航班一律只能攜帶 100Wh 以下的行動電源，超過者不可帶上機，也不可託運。",
+      "effectiveFrom": "2027-01-01",
+      "source": "https://tokiair.com/baggage/restricted/",
+      "quote": "2026年12月31日まで 160Wh以下 ↓ 2027年1月1日から 100Wh以下"
+    },
+    {
+      "category": "pet",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "寵物",
+      "text": "寵物不可帶上機，也不可託運。身障旅客隨行的導盲犬、介助犬與聽導犬不在此限，可一同進入客艙。",
+      "source": "https://faq.tokiair.com/portal/ja/kb/articles/bg-024",
+      "quote": "生き物、動物（ペット）につきましては、機内お持込み・お預入れのいずれも承っておりません。"
+    },
+    {
+      "category": "restricted",
+      "from": [
+        "JP"
+      ],
+      "to": [
+        "JP"
+      ],
+      "scope": "domestic",
+      "title": "酒類",
+      "text": "酒精濃度 24% 以下不限量。超過 24% 至 70% 每人最多 5 公升，須為市售原裝容器，可帶上機或託運。超過 70% 一律不可攜帶。",
+      "source": "https://faq.tokiair.com/portal/ja/kb/articles/bg-018",
+      "quote": "【アルコール度数が24%を超え70%以下】1人あたり5リットルまで機内持ち込み・お預けともに可能"
+    }
+  ],
+  "gaps": [
+    "行動電源現行上限矛盾：制限品頁首公告與 FAQ 寫 2026 年底前為 160Wh，行動電源專頁與制限品條列寫 100Wh。",
+    "長型行李的規定有出入：運送條款規定超過 50×60×120 公分不收，官網託運頁與 FAQ 則接受最長邊 210 公分的運動用品。本檔採官網託運頁與 FAQ。",
+    "官網沒有樂器專用的尺寸或收費規定。",
+    "官網未列出隨身個人物品的單獨尺寸，只說須能放進前方座位下。"
+  ]
+}

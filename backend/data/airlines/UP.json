@@ -1,0 +1,303 @@
+{
+ "iata": "UP",
+ "name": "巴哈馬航空",
+ "nameEn": "Bahamasair",
+ "country": "BS",
+ "website": "https://www.bahamasair.com",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+  "https://www.bahamasair.com/baggage-information/carry-on-allowance",
+  "https://www.bahamasair.com/baggage-information/baggage-allowance-domestic-international",
+  "https://www.bahamasair.com/special-assistance/pets-service-animals",
+  "https://www.bahamasair.com/special-assistance/passenger-with-disability",
+  "https://www.bahamasair.com/baggage-information/restricted-items",
+  "https://www.bahamasair.com/general-information/restriction-on-hoverboards",
+  "https://www.bahamasair.com/frequent-flyer-program",
+  "https://book.bahamasair.com/ibe/availability"
+ ],
+ "notes": "巴哈馬國籍航空，官方訂位系統只顯示經濟艙。國內線含 1 件託運，國際線（含古巴）不含託運。票種分 NON-REFUNDABLE 與 REFUNDABLE，兩者行李額度相同，已在訂位系統核對拿索往返邁阿密、自由港與哈瓦那的票種內容。國內線費用另加 10% 增值稅。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "international",
+   "pieces": 0,
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "INTERNATIONAL BAGGAGE SERVICES RATES (except CUBA) … First bag = $35.00; CUBA BAGGAGE SERVICES RATES … First bag = $35.00"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "BS"
+   ],
+   "to": [
+    "BS"
+   ],
+   "scope": "domestic",
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "Each piece is restricted to a weight of 50 lbs (23kgs) and a total circumference not exceeding 62 inches. First bag = FREE"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 9,
+   "maxCm": [
+    56,
+    36,
+    23
+   ],
+   "personalPieces": 1,
+   "source": "https://www.bahamasair.com/baggage-information/carry-on-allowance",
+   "quote": "a maximum of 22″ x 14″ x 9″ and weight of 20 lbs"
+  }
+ ],
+ "special": [
+  {
+   "category": "extra_piece",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線託運行李費",
+   "text": "國際線（含古巴）每件都要付費：第 1 件 35 美元、第 2 件 55 美元、第 3 件 95 美元、第 4 件起每件 125 美元。每件上限 23 公斤、三邊總和 62 吋（158 公分）。",
+   "scope": "international",
+   "fee": "USD 35／55／95／125",
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "First bag = $35.00 Second bag = $55.00 Third bag = $95.00 Fourth and Plus bags =$125.00"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "BS"
+   ],
+   "to": [
+    "BS"
+   ],
+   "title": "國內線超件費",
+   "text": "巴哈馬國內線第 1 件免費，第 2 件 55 元、第 3 件 95 元、第 4 件起每件 125 元，另加 10% 增值稅。",
+   "fee": "$55／95／125 + VAT",
+   "scope": "domestic",
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "Second bag = $55.00 + VAT; Third bag = $95.00 + VAT; Fourth and Plus bags = $125.00 +VAT"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重費與單件上限",
+   "text": "超過 23 公斤、32 公斤以內的行李，除該件本身的費用外再加 50 美元；超過 32 公斤不收。",
+   "fee": "該件費用 + USD 50（國內線另加 VAT）",
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "Bags weighing more than 70lbs (32kgs) will not be accepted."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "國際線超大行李費",
+   "text": "國際線三邊總和超過 62 吋（158 公分）的行李，除該件費用外再加 150 美元；同時超重與超大則加 175 美元。",
+   "scope": "international",
+   "fee": "該件費用 + USD 150；同時超重 + USD 175",
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "Greater than 62” = Piece Price + $150.00; Greater than 50lbs and 62” = Piece Price + $175.00"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "電視託運費",
+   "text": "電視依螢幕尺寸收費並算一件託運：32 吋以下 50 美元、33–45 吋 75 美元、46–54 吋 100 美元、55 吋 125 美元，56 吋以上不收。古巴線為 100、125、150、180 美元。國內線另加增值稅。",
+   "fee": "USD 50–125；古巴線 USD 100–180",
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "Televisions will be subject to the following charges and are counted as an allowable checked piece"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "腳踏車",
+   "text": "腳踏車託運每輛 125 美元，須裝硬殼箱；沒有硬殼箱時，要把把手轉側固定、拆下踏板，並以泡棉或紙箱包好。",
+   "fee": "USD 125",
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "BICYCLE : $125.00"
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "其他運動器材",
+   "text": "衝浪板（6 呎以內）、風浪板、風箏板、高爾夫球具、釣具、不含氣瓶的潛水裝備等都按一般託運行李計件收費，須妥善包裝，超過 32 公斤不收。",
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "Fishing Gear, Golf Clubs, Oars, Scuba Gear (without tanks), Skateboard, Tennis Rackets, Tent/Sleeping Bag: Treated as a checked bag."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "射擊器材與彈藥",
+   "text": "射擊器材按一般託運行李計件，須裝在可上鎖的硬殼箱，軟袋不收，超過 32 公斤不收。彈藥上限 5 公斤，報到時須出示有效槍枝執照。",
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "Ammunition must not exceed 11lbs (5kgs), and a current firearm license must be presented at check-in."
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "小型樂器",
+   "text": "小型樂器符合手提行李的重量與尺寸，且不違反安檢規定時，可帶進客艙。",
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "SMALL INSTRUMENTS: May be carried providing security regulations are not violated and the instrument(s) meet carry-on weight and size requirements."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "備用鋰電池與懸浮滑板",
+   "text": "備用鋰電池不可放在託運行李。以鋰電池驅動的懸浮滑板（hoverboard）一律不收。",
+   "source": "https://www.bahamasair.com/baggage-information/restricted-items",
+   "quote": "Spear lithium batteries are not allowed in checked baggage."
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "保麗龍箱與生鮮食品",
+   "text": "海鮮、肉類等生鮮必須冷凍，並裝在堅固的硬殼保冷箱；裝有生鮮的保麗龍箱與收納箱不收。軟式保冷袋不可裝肉類、海鮮、冰塊或會漏的液體。",
+   "source": "https://www.bahamasair.com/baggage-information/baggage-rates-baggage-claim-form-pdf",
+   "quote": "STYROFOAM COOLERS AND STORAGE BINS: NOT ACCEPTED WITH PERISHABLES."
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒用品",
+   "text": "嬰兒提籃與飛行途中所需的嬰兒食品可另外帶進客艙，不占手提行李件數。",
+   "source": "https://www.bahamasair.com/baggage-information/carry-on-allowance",
+   "quote": "over and above this allowance, the passenger may carry certain items... Infant’s food for consumption in flight; Infant’s carrying basket"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輔具",
+   "text": "輪椅等輔具不計入手提與託運的免費件數。無法摺疊的輪椅或代步車以託運收運，可在登機門交運，抵達登機門取回，免費。",
+   "source": "https://www.bahamasair.com/special-assistance/passenger-with-disability",
+   "quote": "Assistive devices approved for cabin transport do not count towards the combined number of checked and carry-on baggage"
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "貓狗可帶進客艙或託運，每航段 75 美元，古巴線不收。客艙每班最多 2 隻，須訂位時告知；每人限 1 個提籠，連籠不超過 20 磅（9 公斤），尺寸 18×11×11 吋以內，並占用手提額度。託運須用硬殼籠。",
+   "fee": "USD 75／航段（國內線另加 VAT）",
+   "source": "https://www.bahamasair.com/special-assistance/pets-service-animals",
+   "quote": "The cabin pet carrier is included in the maximum number of carry-on items allowed and the fee is $75 one way."
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "會員首件免費",
+   "text": "飛行常客計畫金級會員在非旺季第 1 件託運免費，白金級全年第 1 件免費。",
+   "source": "https://www.bahamasair.com/frequent-flyer-program",
+   "quote": "Gold: First bag free during non- peak season; Platinum: First bag free all year"
+  }
+ ],
+ "gaps": [
+  "手提尺寸有兩種寫法：手提行李頁為 22×14×9 吋、20 磅；行李額度頁建議 22×13×10 吋、三邊總和 45 吋。採手提行李頁。",
+  "官網沒有嬰兒託運件數、嬰兒推車與行動電源容量或數量的規定。",
+  "國內線只列超重費，沒有列超大行李費。",
+  "會員方案沒有定義旺季與非旺季的日期。"
+ ]
+}

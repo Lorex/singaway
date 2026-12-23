@@ -1,0 +1,858 @@
+{
+ "iata": "AH",
+ "name": "阿爾及利亞航空",
+ "nameEn": "Air Algérie",
+ "country": "DZ",
+ "website": "https://airalgerie.dz",
+ "status": "active",
+ "checkedOn": "2026-12-23",
+ "sources": [
+  "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+  "https://airalgerie.dz/planifier-et-reserver/service-speciaux/la-gamme-tarifaire/",
+  "https://airalgerie.dz/tarif-light/",
+  "https://airalgerie.dz/planifier-et-reserver/bagage/bagages-en-soute/",
+  "https://airalgerie.dz/planifier-et-reserver/bagage/franchise-et-excedents/",
+  "https://airalgerie.dz/planifier-et-reserver/bagage/bagage-a-main/",
+  "https://airalgerie.dz/wp-content/uploads/2026/09/piece-supplementaire-fr-.pdf",
+  "https://airalgerie.dz/wp-content/uploads/2023/10/Taxation-pour-les-Bagages-Surdimensionnes.pdf",
+  "https://airalgerie.dz/planifier-et-reserver/bagage/bagages-speciaux/",
+  "https://airalgerie.dz/planifier-et-reserver/bagage/articles-interdits/",
+  "https://airalgerie.dz/planifier-et-reserver/bagage/fauteuils-roulants-et-materiel-dassistance/",
+  "https://airalgerie.dz/planifier-et-reserver/bagage/animaux-de-compagnie/",
+  "https://airalgerie.dz/air-algerie-plus/avantages-membre/",
+  "https://airalgerie.dz/wp-content/uploads/2026/08/cgt29062026.pdf",
+  "https://airalgerie.dz/conditions-generales-de-vente-de-service/"
+ ],
+ "notes": "託運件數以官網 2026 年 9 月版額度表為主；阿聯、沙烏地阿拉伯、約旦、瑞士及國際線頭等艙取自官網票種頁。經阿爾及爾轉往第三國的聯程票適用較高額度，寫成不含阿爾及利亞起訖的規則。每件重量依官網說明採 23 公斤。豪華經濟艙對應額度表的 Eco Premium。實際額度以機票上標示的件數為準。",
+ "familySets": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Promo",
+    "Smart",
+    "Budget",
+    "Flex",
+    "Flex Plus"
+   ]
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Smart",
+    "Budget",
+    "Flex",
+    "Flex Plus"
+   ]
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ]
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "cabin": "economy",
+   "families": [
+    "Light",
+    "Light Trip",
+    "Tarif Light"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "FR",
+    "IT",
+    "BE",
+    "AT",
+    "PT",
+    "ES",
+    "DE",
+    "NL",
+    "GB",
+    "CH"
+   ],
+   "pieces": 0,
+   "source": "https://airalgerie.dz/tarif-light/",
+   "quote": "Choisissez le tarif sans bagage et économisez sur vos déplacements."
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Smart",
+    "Budget",
+    "Flex",
+    "Flex Plus"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "FR",
+    "IT",
+    "BE",
+    "AT",
+    "PT",
+    "ES",
+    "DE",
+    "NL",
+    "GB",
+    "CH",
+    "HU",
+    "RU",
+    "TN",
+    "SN",
+    "ML",
+    "BF",
+    "NE",
+    "MR",
+    "CI",
+    "CM",
+    "AO",
+    "TD",
+    "GA"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+   "quote": "Franchise bagage : Paris(CDG/ORY)… AFFAIRES, ECO PREMIUM 2 Pièces ; ECONOMIQUE 1 pièce"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Smart",
+    "Budget",
+    "Flex",
+    "Flex Plus"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "CA",
+    "AE",
+    "QA",
+    "EG",
+    "JO",
+    "CN",
+    "ZA",
+    "TR",
+    "SA",
+    "LB",
+    "ET",
+    "MY"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+   "quote": "Caire, Beyrouth, Doha : AFFAIRES 3 pièces ; ECO PREMIUM 3 pièces ; ECONOMIQUE 2 Pièces"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Smart",
+    "Budget",
+    "Flex",
+    "Flex Plus"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "DZ"
+   ],
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+   "quote": "6ème Liberté (vols en continuation de/vers l'international via Alger) : AFFAIRES 3 pièces ; ECONOMIQUE 2 Pièces"
+  },
+  {
+   "cabin": "economy",
+   "families": [
+    "Promo",
+    "Smart",
+    "Budget",
+    "Flex",
+    "Flex Plus"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "DZ"
+   ],
+   "pieces": 1,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "domestic",
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+   "quote": "Réseau Domestique (National) : ECONOMIQUE 1 Pièce ; PREMIERE 2 pièces ; ATR ECONOMIQUE 1 pièce"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "FR",
+    "IT",
+    "BE",
+    "AT",
+    "PT",
+    "ES",
+    "DE",
+    "NL",
+    "GB",
+    "HU",
+    "RU",
+    "TN"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+   "quote": "Franchise bagage : Paris(CDG/ORY)… AFFAIRES, ECO PREMIUM 2 Pièces ; ECONOMIQUE 1 pièce"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "EG",
+    "LB",
+    "QA",
+    "CA"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+   "quote": "Caire, Beyrouth, Doha : AFFAIRES 3 pièces ; ECO PREMIUM 3 pièces ; ECONOMIQUE 2 Pièces"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "FR",
+    "IT",
+    "BE",
+    "AT",
+    "PT",
+    "ES",
+    "DE",
+    "NL",
+    "GB",
+    "CH",
+    "HU",
+    "RU",
+    "TN",
+    "SN",
+    "ML",
+    "BF",
+    "NE",
+    "MR",
+    "CI",
+    "CM",
+    "AO",
+    "TD",
+    "GA"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+   "quote": "Franchise bagage : Paris(CDG/ORY)… AFFAIRES, ECO PREMIUM 2 Pièces ; ECONOMIQUE 1 pièce"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "CA",
+    "AE",
+    "QA",
+    "EG",
+    "JO",
+    "CN",
+    "ZA",
+    "TR",
+    "SA",
+    "LB",
+    "ET",
+    "MY"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+   "quote": "Caire, Beyrouth, Doha : AFFAIRES 3 pièces ; ECO PREMIUM 3 pièces ; ECONOMIQUE 2 Pièces"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "DZ"
+   ],
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+   "quote": "6ème Liberté (vols en continuation de/vers l'international via Alger) : AFFAIRES 3 pièces ; ECONOMIQUE 2 Pièces"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "DZ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "domestic",
+   "source": "https://airalgerie.dz/planifier-et-reserver/service-speciaux/la-gamme-tarifaire/",
+   "quote": "Réseau Intérieur Algérien, France… : ÉCONOMIQUE 01 pièces de 23 KG ; AFFAIRE 02 pièces de 23 KG ; PREMIERE 02 pièces de 23 KG"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "FR",
+    "ES",
+    "BE",
+    "DE",
+    "IT",
+    "AT",
+    "CH",
+    "PT",
+    "GB",
+    "TN",
+    "RU",
+    "SN",
+    "ML",
+    "BF",
+    "NE",
+    "MR",
+    "CI",
+    "CM"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://airalgerie.dz/planifier-et-reserver/service-speciaux/la-gamme-tarifaire/",
+   "quote": "Réseau Intérieur Algérien, France… : ÉCONOMIQUE 01 pièces de 23 KG ; AFFAIRE 02 pièces de 23 KG ; PREMIERE 02 pièces de 23 KG"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "CA",
+    "AE",
+    "QA",
+    "EG",
+    "JO",
+    "CN",
+    "ZA",
+    "TR",
+    "SA"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "source": "https://airalgerie.dz/planifier-et-reserver/service-speciaux/la-gamme-tarifaire/",
+   "quote": "Canada, E.A.U., Qatar… Arabie Saoudite… : ÉCONOMIQUE 02 pièces de 23 KG ; AFFAIRE 03 pièces de 23 KG ; PREMIERE 03 pièces de 23 KG"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "@NORTH_AFRICA",
+    "@SUB_SAHARAN_AFRICA"
+   ],
+   "to": [
+    "*"
+   ],
+   "pieces": 3,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "except": [
+    "DZ"
+   ],
+   "source": "https://airalgerie.dz/planifier-et-reserver/service-speciaux/la-gamme-tarifaire/",
+   "quote": "Vols avec continuation DE/VERS l’Afrique via Alger : PREMIERE 03 pièces de 23 KG"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "DZ"
+   ],
+   "pieces": 2,
+   "kgEach": 23,
+   "maxLinearCm": 158,
+   "scope": "domestic",
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/franchise-bagage-fr.pdf",
+   "quote": "Réseau Domestique (National) : ECONOMIQUE 1 Pièce ; PREMIERE 2 pièces ; ATR ECONOMIQUE 1 pièce"
+  }
+ ],
+ "carry": [
+  {
+   "cabin": "economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 0,
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/bagage-a-main/",
+   "quote": "un seul bagage en cabine d’un poids maximum de 10 KG sur tous nos vols et 5 Kg sur les vols opérés en ATR"
+  },
+  {
+   "cabin": "premium_economy",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 0,
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/bagage-a-main/",
+   "quote": "un seul bagage en cabine d’un poids maximum de 10 KG sur tous nos vols et 5 Kg sur les vols opérés en ATR"
+  },
+  {
+   "cabin": "business",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 0,
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/bagage-a-main/",
+   "quote": "un seul bagage en cabine d’un poids maximum de 10 KG sur tous nos vols et 5 Kg sur les vols opérés en ATR"
+  },
+  {
+   "cabin": "first",
+   "families": [
+    "*"
+   ],
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "scope": "all",
+   "pieces": 1,
+   "kgEach": 10,
+   "maxCm": [
+    55,
+    35,
+    25
+   ],
+   "personalPieces": 0,
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/bagage-a-main/",
+   "quote": "un seul bagage en cabine d’un poids maximum de 10 KG sur tous nos vols et 5 Kg sur les vols opérés en ATR"
+  }
+ ],
+ "special": [
+  {
+   "category": "aircraft",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "ATR 航班手提限 5 公斤",
+   "text": "由 ATR 螺旋槳機執飛的航班，手提行李限 1 件 5 公斤，尺寸上限 40 × 30 × 20 公分。超過規格會改為託運。",
+   "kg": 5,
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/bagage-a-main/",
+   "quote": "30 cm de hauteur, 40 cm de largeur et 20 cm d’épaisseur"
+  },
+  {
+   "category": "other",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "個人物品須放進手提行李",
+   "text": "筆電、手提包或相機都必須放進唯一一件手提行李內，不能另外多帶一件。",
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/bagage-a-main/",
+   "quote": "veillez à ce que ces objets rentrent dans l’unique bagage cabine autorisé"
+  },
+  {
+   "category": "other",
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "FR",
+    "IT",
+    "BE",
+    "AT",
+    "PT",
+    "ES",
+    "DE",
+    "NL",
+    "GB",
+    "CH"
+   ],
+   "title": "Light 票價不含託運行李",
+   "text": "往返法國、義大利、比利時、奧地利、葡萄牙、西班牙、德國、荷蘭、英國與瑞士的 Light 票價不含託運行李，可在購票時或購票後加購 1 件。",
+   "cabins": [
+    "economy"
+   ],
+   "families": [
+    "Light"
+   ],
+   "fee": "歐元區出發 EUR 80；英國出發 GBP 70；瑞士出發 CHF 80；阿爾及利亞出發 DZD 12000（官網未列飛往法國的金額）",
+   "source": "https://airalgerie.dz/tarif-light/",
+   "quote": "Une (01) pièce autorisée | FRANCE / ITALIE / … – ALGERIE | 80 €"
+  },
+  {
+   "category": "infant",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "嬰兒行李",
+   "text": "未滿 2 歲、不占位的嬰兒可託運 1 件 10 公斤行李，另可免費託運嬰兒車、嬰兒提籃或汽車安全座椅，但不能加購額外行李。占位的嬰兒與兒童，額度與成人相同。",
+   "pieces": 1,
+   "kg": 10,
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/bagages-speciaux/",
+   "quote": "La franchise Bagage pour un bébé « moins de 2 ans »… est de 10 Kg en plus d’une poussette pliante ou couffin."
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "FR"
+   ],
+   "title": "法國航線加購託運行李",
+   "text": "法國與阿爾及利亞之間可加購額外行李，每件 23 公斤。起飛前 24 小時以上購買較便宜，之後或在機場購買較貴。",
+   "fee": "法國出發第 1 件 EUR 40／80，第 2 件 EUR 75／150；阿爾及利亞出發第 1 件 DZD 6000／12000",
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/piece-supplementaire-fr-.pdf",
+   "quote": "France : 1ère pièce FR-DZ 40 EUR (plus de 24 heures) / 80 EUR"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "IT",
+    "BE",
+    "AT",
+    "PT",
+    "ES",
+    "DE",
+    "NL"
+   ],
+   "title": "歐元區航線加購託運行李",
+   "text": "義大利、比利時、奧地利、葡萄牙、西班牙、德國、荷蘭航線可加購額外行李。起飛前 24 小時以上購買較便宜，之後或在機場購買較貴。",
+   "fee": "歐洲出發第 1 件 EUR 60／80，第 2 件 EUR 110／150；阿爾及利亞出發第 1 件 DZD 9000／12000",
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/piece-supplementaire-fr-.pdf",
+   "quote": "Italie / Belgique / Autriche… : 1ère pièce EU-DZ 60 EUR / 80 EUR ; 2ème pièce 110 EUR / 150 EUR"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "GB",
+    "CH",
+    "TN",
+    "RU",
+    "TR",
+    "EG",
+    "LB",
+    "JO",
+    "SA",
+    "QA",
+    "CA",
+    "CN",
+    "MY",
+    "ZA",
+    "ET",
+    "SN",
+    "ML",
+    "BF",
+    "NE",
+    "MR",
+    "CI",
+    "CM",
+    "AO",
+    "TD",
+    "GA"
+   ],
+   "title": "其他國際線加購託運行李",
+   "text": "其他國際線也可加購額外行李，費用依航線而定。起飛前 24 小時以上購買較便宜，之後或在機場購買較貴。廣州航線只能加購 1 件；B737-600 與包租客機執飛的國際線，也只接受 1 件額外行李。",
+   "fee": "飛往阿爾及利亞第 1 件：英國 GBP 60／70；瑞士 CHF 60／80；土耳其 USD 110／125；加拿大 CAD 200／250；沙烏地阿拉伯 SAR 450／680",
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/piece-supplementaire-fr-.pdf",
+   "quote": "Royaume-Uni 1ère pièce UK-DZ 60 GBP / 70 GBP ; Canada CA-DZ 200 CAD / 250 CAD ; Guangzhou 1 seule pièce autorisée"
+  },
+  {
+   "category": "extra_piece",
+   "from": [
+    "DZ"
+   ],
+   "to": [
+    "DZ"
+   ],
+   "title": "國內線超件費",
+   "text": "國內線可加購行李，南北區之間較貴，同區內較便宜。ATR 航班最多加購 2 件，其他機型最多 4 件。",
+   "scope": "domestic",
+   "fee": "跨南北區每件 DZD 3000；同區每件 DZD 1000",
+   "source": "https://airalgerie.dz/wp-content/uploads/2026/09/piece-supplementaire-fr-.pdf",
+   "quote": "Zone nord-> Zone sud 3 000 DA ; Zone nord-> Zone nord 1 000 DA"
+  },
+  {
+   "category": "overweight",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超重與單件上限",
+   "text": "託運行李超過 23 公斤、未滿 32 公斤須付超重費。超過 32 公斤不受理報到，只能以貨運寄送。",
+   "kg": 32,
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/franchise-et-excedents/",
+   "quote": "Les bagages de plus de 32 kg ne seront pas acceptés à l’enregistrement et seront obligatoirement transportés par fret."
+  },
+  {
+   "category": "oversize",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "超大行李",
+   "text": "三邊合計超過 158 公分、未達 203 公分的行李，須付固定費用，且貨艙放得下才能託運。",
+   "maxLinearCm": 203,
+   "fee": "阿爾及利亞出發 DZD 12000；飛往阿爾及利亞 EUR 80",
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/franchise-et-excedents/",
+   "quote": "Le passager devra s’acquitter d’un tarif forfaitaire de 12000 DZD / 80 euros."
+  },
+  {
+   "category": "sports",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "運動器材與自行車",
+   "text": "運動器材每件不得超過 23 公斤，三邊合計不得超過 158 公分。自行車須妥善包裝，把手轉成與車架平行、拆下踏板，並降低胎壓。",
+   "kg": 23,
+   "maxLinearCm": 158,
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/bagages-speciaux/",
+   "quote": "ÉQUIPEMENTS DE SPORT… Largeur + longueur + Hauteur ≤ 158 cm Poids ≤ 23 kg"
+  },
+  {
+   "category": "instrument",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "樂器",
+   "text": "樂器須裝在硬殼箱內，重量不超過 23 公斤，三邊合計不超過 158 公分。大型樂器可帶進客艙，但要事先另訂一個座位。",
+   "kg": 23,
+   "maxLinearCm": 158,
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/bagages-speciaux/",
+   "quote": "Les grands instruments peuvent être emportés en cabine pour être transportés sur un siège."
+  },
+  {
+   "category": "battery",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "託運行李內的電池",
+   "text": "託運行李內若有電池須妥善包裝，含電池的設備必須關機並包好。電子菸禁止放入託運行李，也不能在機上使用。",
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/bagages-en-soute/",
+   "quote": "tout équipement doté de telles batteries doit être en position éteinte et bien emballé"
+  },
+  {
+   "category": "restricted",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "食用油不可託運",
+   "text": "食用油列在託運行李禁止品項中。帶進客艙的液體則須裝在 100 毫升以下容器，並放入 1 公升透明夾鏈袋。",
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/articles-interdits/",
+   "quote": "ARTICLES INTERDITS EN SOUTE… Huile alimentaire"
+  },
+  {
+   "category": "mobility",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "輪椅與輔具",
+   "text": "行動不便旅客可免費攜帶 1 台輪椅或必要的輔具，建議在櫃檯開放時（起飛前 3 小時）就到場辦理。",
+   "fee": "免費",
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/fauteuils-roulants-et-materiel-dassistance/",
+   "quote": "peuvent transporter gratuitement un fauteuil roulant et/ou un autre dispositif de réhabilitation"
+  },
+  {
+   "category": "member",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "Air Algérie Plus 會員加額",
+   "text": "Chelia 會員搭國際線可多帶 1 件託運行李，經濟艙 23 公斤、商務艙 32 公斤，但不含伊斯坦堡與經阿爾及爾轉國際線的航班。Tahat 會員國際線與國內線都適用。Light 票價不適用。",
+   "source": "https://airalgerie.dz/air-algerie-plus/avantages-membre/",
+   "quote": "Cette offre ne s’applique pas aux billets au tarif sans bagage (Light) en classe M."
+  },
+  {
+   "category": "pet",
+   "from": [
+    "*"
+   ],
+   "to": [
+    "*"
+   ],
+   "title": "寵物",
+   "text": "寵物不含在免費行李額度內，須事先申請。客艙寵物連同提籠限 6 公斤；貨艙寵物上限 32 公斤，超過須走貨運。往返英國的航班不可放貨艙，只能走貨運。",
+   "fee": "國內線客艙 DZD 1500、貨艙 DZD 3000；法國與歐洲（俄羅斯、土耳其除外）客艙 EUR 50、貨艙 EUR 100；其他國際線客艙 EUR 120、貨艙 EUR 150",
+   "source": "https://airalgerie.dz/planifier-et-reserver/bagage/animaux-de-compagnie/",
+   "quote": "PETC Animal en cabine jusqu’à 06 kg… AVIH Animal en soute jusqu’à 23kg"
+  }
+ ],
+ "gaps": [
+  "超過 23 公斤、未滿 32 公斤的超重費金額，官網只說要付費，沒有查到公開費率。",
+  "官網沒有行動電源的容量與件數規定。",
+  "Eco Premium 只出現在額度表，官網沒有說明它是獨立客艙還是經濟艙票種；瑞士、土耳其、中國、非洲等航線沒有列出 Eco Premium 額度。",
+  "加拿大運送條款 PDF 的行李條文為 2007 年版（手提 7 公斤、託運 32 公斤），與現行額度表不符，未採用。",
+  "恩將納與杜阿拉之間的航段沒有另外公布免費額度，目前會套用經阿爾及爾轉機的規則。",
+  "官網 2026 年 9 月額度表的國際線只列商務、Eco Premium 與經濟艙；國際線頭等艙額度取自票種頁，匈牙利、荷蘭、黎巴嫩、衣索比亞、馬來西亞、安哥拉、查德、加彭沒有頭等艙資料。",
+  "阿聯與約旦只出現在票種頁，2026 年 9 月額度表未列杜拜與安曼。",
+  "經阿爾及爾轉機的頭等艙額度，官網只寫往返非洲的聯程；經濟與商務艙則適用所有國際聯程。"
+ ]
+}
