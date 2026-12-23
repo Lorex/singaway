@@ -13,7 +13,8 @@ import {
   X,
 } from 'lucide-react';
 import { fetchProviderStatus } from './api/client';
-import { SearchForm, cabins, tripNames, type SearchFormValues } from './components/SearchForm';
+import { SearchForm, tripNames, type SearchFormValues } from './components/SearchForm';
+import { cabins } from './utils/cabin';
 import { restoreSearch } from './utils/journey';
 import { Results } from './components/Results';
 import type { ProviderId } from './types/flight';

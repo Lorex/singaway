@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import type { CabinClass, MultiCityLeg, TripType } from '../types/flight';
 import { addDaysToDate, addDaysToIso } from '../utils/format';
+import { cabins } from '../utils/cabin';
 import { AirportInput } from './AirportInput';
 import { DepartureSlots } from './DepartureSlots';
 import type { TimeSlot } from '../utils/format';
@@ -32,12 +33,6 @@ export interface SearchFormValues {
   slots?: TimeSlot[];
 }
 
-export const cabins = {
-  economy: '經濟艙',
-  premium_economy: '豪華經濟艙',
-  business: '商務艙',
-  first: '頭等艙',
-};
 export const tripNames = { round_trip: '來回', one_way: '單程', multi_city: '多航段' };
 
 interface Props {

@@ -1,14 +1,14 @@
 import { formatOperation } from '../utils/operations';
 import { Fragment, useEffect } from 'react';
-import { ArrowRight, Calculator, Clock3, Luggage, Plane } from 'lucide-react';
+import { ArrowRight, Calculator, Clock3, Luggage, Plane, TicketsPlane } from 'lucide-react';
 import { baggageSummary } from '../utils/baggage';
+import { cabinSummary } from '../utils/cabin';
 import { flightServices, terminalLabel } from '../utils/flightServices';
 import { serviceIcons } from './FlightAmenities';
 import type { FlightOffer } from '../types/flight';
 import {
   extractTime,
   formatDurationCompact,
-  formatPrice,
   getDayOffset,
   shortAirlineName,
 } from '../utils/format';
@@ -107,59 +107,19 @@ function AirportStop({ offer, index }: { offer: FlightOffer; index: number }) {
 }
 
 function Baggage({ offer }: { offer: FlightOffer }) {
-  const { quotes, loading, error, direction, preview, oneWay } = useBookingQuotes(offer, true);
-  const { carry, checked, fares } = baggageSummary(offer, quotes, direction);
-  const notes = [
-    carry,
-    loading ? '查詢中…' : error ? '票規查詢失敗' : checked === '' ? '託運資料未提供' : '',
-    preview && quotes && '單程參考',
-  ].filter(Boolean);
+  const { quotes, loading, error, direction } = useBookingQuotes(offer, true);
+  const { carry, checked } = baggageSummary(offer, quotes, direction);
+  const status = loading ? '查詢中…' : error ? '票規查詢失敗' : '託運資料未提供';
   return (
     <div className="route-baggage" aria-live="polite">
       <Luggage size={16} aria-hidden="true" />
       <strong>行李</strong>
       <div className="bag-rules">
-        {notes.join(' · ')}
-        {checked && (
-          <b>
-            {notes.length > 0 && ' · '}
-            {checked}
-          </b>
-        )}
-        {fares.length > 0 && (
-          <table className="bag-fares" aria-label="各票價方案的行李規定">
-            <thead>
-              <tr>
-                <th scope="col">方案</th>
-                <th scope="col">{oneWay ? '單程票價' : '全程票價'}</th>
-                <th scope="col">{carry === null ? '行李規定' : '託運行李'}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {fares.map((fare, i) => (
-                <tr key={i}>
-                  <th scope="row">{fare.title}</th>
-                  <td>{formatPrice(fare.price, offer.currency)}</td>
-                  <td>
-                    {carry === null && <span>{fare.carry || '隨身行李資料未提供'}</span>}
-                    {checked === null && (
-                      <span
-                        className={
-                          /另付|加購|另計/.test(fare.checked)
-                            ? 'bag-paid'
-                            : /免費|^(已)?含/.test(fare.checked)
-                              ? 'bag-included'
-                              : ''
-                        }
-                      >
-                        {fare.checked || '託運資料未提供'}
-                      </span>
-                    )}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        {carry && <span>{carry}</span>}
+        {checked ? (
+          <b className={/另付|加購|另計/.test(checked) ? 'bag-paid' : undefined}>{checked}</b>
+        ) : (
+          <span>{status}</span>
         )}
       </div>
     </div>
@@ -196,6 +156,10 @@ function FlightServices({ offer, formula }: { offer: FlightOffer; formula: strin
           </span>
         )}
       </div>
+      <span>
+        <TicketsPlane size={16} aria-hidden="true" />
+        {cabinSummary(segments)}
+      </span>
       {plane && (
         <span>
           <Plane size={16} aria-hidden="true" />

@@ -49,7 +49,6 @@ it('distinguishes missing checked baggage data from explicit exclusions and fee 
   assert.deepEqual(policy(['1 free carry-on']), {
     carry: '含 1 件隨身行李',
     checked: '',
-    fares: [],
   });
   assert.equal(policy(['Carry-on only']).checked, '不含託運行李');
   assert.equal(policy(['No checked bags']).checked, '不含託運行李');
@@ -57,58 +56,61 @@ it('distinguishes missing checked baggage data from explicit exclusions and fee 
   assert.equal(policy(['1st checked bag free']).checked, '第 1 件託運免費');
 });
 
-it('deduplicates rules without showing seller names or borrowing allowances from another ticket', () => {
-  const options = ['1 free checked bag', '1 free checked bag', 'No checked bags'].map(
-    (rule, i) => ({
-      bookWith: 'Agent ' + i,
-      currency: 'TWD',
-      price: 100,
-      isAirline: false,
-      separateTickets: false,
-      bookingUrl: null,
-      postData: null,
-      baggagePrices: [rule],
-    }),
+const base = {
+  bookWith: 'Seller',
+  currency: 'TWD',
+  isAirline: false,
+  separateTickets: false,
+  bookingUrl: null,
+  postData: null,
+};
+
+it('shows the cheapest BR 184 offer without borrowing the route or another seller’s allowance', () => {
+  const options = [
+    { ...base, price: null, baggagePrices: ['2 free checked bags'] },
+    { ...base, price: 16004, baggagePrices: ['1 free carry-on', '1st checked bag free'] },
+    { ...base, price: 15682, baggagePrices: ['1 free carry-on'] },
+    { ...base, price: 15682, optionTitle: 'Plus', baggagePrices: ['2 free checked bags'] },
+  ];
+  const data = baggageSummary(
+    { ...offer, extensions: ['2 free checked bags'] },
+    { ...quotes, options },
+    'departing',
   );
-  const data = baggageSummary(offer, { ...quotes, options }, 'returning');
-  assert.equal(data.checked, null);
-  assert.equal(data.fares[0].checked, '含 1 件免費託運行李');
-  assert.equal(data.fares[2].checked, '不含託運行李');
-  assert.doesNotMatch(JSON.stringify(data), /Agent/);
-  const same = baggageSummary(offer, { ...quotes, options: options.slice(0, 2) }, 'returning');
-  assert.equal(same.fares.length, 0);
-  assert.equal(same.checked, '含 1 件免費託運行李');
+  assert.deepEqual(data, { carry: '含 1 件隨身行李', checked: '' });
 });
 
-it('ties a 20 kg add-on and an included 23 kg bag to their own fares', () => {
-  const base = {
-    bookWith: 'Seller',
-    currency: 'TWD',
-    isAirline: false,
-    separateTickets: false,
-    bookingUrl: null,
-    postData: null,
-  };
+it('shows only the cheapest add-on even if another ticket includes baggage', () => {
   const options = [
-    {
-      ...base,
-      optionTitle: '輕量票',
-      price: 11000,
-      baggagePrices: ['第 1 件託運行李（20 kg）：1200'],
-    },
-    {
-      ...base,
-      optionTitle: '標準票',
-      price: 11600,
-      baggagePrices: ['依票價含 1 件託運行李（23 kg）'],
-    },
-    { ...base, price: 12000, baggagePrices: [] },
+    { ...base, price: 11600, baggagePrices: ['依票價含 1 件託運行李（23 kg）'] },
+    { ...base, price: 11000, optionTitle: 'Basic', baggagePrices: ['第 1 件託運行李（20 kg）：1200'] },
   ];
-  const data = baggageSummary(offer, { ...quotes, options, baggagePolicies: undefined });
-  assert.equal(data.checked, null);
-  assert.equal(data.fares[0].checked, '第 1 件託運行李（20 kg） 另付 TWD 1,200');
-  assert.equal(data.fares[1].title, '標準票');
-  assert.equal(data.fares[1].price, 11600);
-  assert.equal(data.fares[1].checked, '已含 1 件託運行李（23 kg）');
-  assert.equal(data.fares[2].checked, '');
+  assert.deepEqual(baggageSummary(offer, { ...quotes, options }), {
+    carry: '',
+    checked: '第 1 件託運行李（20 kg） 另付 TWD 1,200',
+  });
+});
+
+it('chooses by total price before reading a split ticket in the requested direction', () => {
+  const options = [
+    { ...base, price: 12500, baggagePrices: ['No checked bags'] },
+    {
+      ...base,
+      price: 12000,
+      separateTickets: true,
+      baggagePrices: [],
+      tickets: {
+        departing: { ...base, price: 7000, baggagePrices: ['2 free checked bags'] },
+        returning: { ...base, price: 5000, optionTitle: 'Plus', baggagePrices: ['1st checked bag free'] },
+      },
+    },
+  ];
+  assert.equal(
+    baggageSummary(offer, { ...quotes, options }, 'departing').checked,
+    '含 2 件免費託運行李',
+  );
+  assert.deepEqual(baggageSummary(offer, { ...quotes, options }, 'returning'), {
+    carry: '',
+    checked: '第 1 件託運免費',
+  });
 });

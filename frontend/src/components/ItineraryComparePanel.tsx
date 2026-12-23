@@ -58,7 +58,7 @@ export function ItineraryComparePanel({ base, finalOffer, insights, split }: Pro
           focused={focused}
           adults={base.adults}
           insights={quotes?.priceInsights ?? insights}
-          baggage={quotes?.baggagePolicies}
+          baggage={options.length ? undefined : quotes?.baggagePolicies}
           oneWay={base.tripType === 'one_way'}
           fallbackUrl={fallbackUrl}
           direction={split?.tickets[split.index].label}

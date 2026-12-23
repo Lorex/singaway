@@ -1110,58 +1110,14 @@ p.error {
 }
 .bag-rules {
   min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 3px 12px;
   overflow-wrap: anywhere;
 }
-.bag-fares {
-  margin-top: 5px;
-  border-collapse: collapse;
-  text-align: left;
-  font-variant-numeric: tabular-nums;
-}
-.bag-fares th,
-.bag-fares td {
-  padding: 4px 16px 4px 0;
-  border-bottom: 1px solid var(--line);
-  vertical-align: top;
-  font-weight: 500;
-}
-.bag-fares :is(th,td):nth-child(2) {
-  text-align: right;
-  white-space: nowrap;
-}
-.bag-fares :is(th,td):last-child {
-  padding-right: 0;
-}
-.bag-fares tbody th {
-  min-width: 4.5em;
-  max-width: 14em;
-}
-.bag-fares tbody th,
-.bag-fares tbody td:nth-child(2) {
-  color: var(--ink);
-}
-.bag-fares td span {
-  display: block;
-}
-.bag-included {
-  color: var(--teal);
-  font-weight: 600;
-}
-.bag-paid {
+.route-baggage .bag-paid {
   color: #954509;
-}
-@container (max-width: 460px) {
-  .route-baggage:has(.bag-fares) {
-    flex-wrap: wrap;
-  }
-  .route-baggage:has(.bag-fares) .bag-rules {
-    flex-basis: 100%;
-  }
-  .bag-fares th,
-  .bag-fares td {
-    padding-right: 8px;
-    font-size: 12px;
-  }
 }
 .route-baggage strong {
   color: var(--ink);

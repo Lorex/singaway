@@ -103,6 +103,7 @@ describe('parseSerpApiSearchResponse', () => {
     const best = result.offers[0];
     assert.equal(best.isBest, true);
     assert.equal(best.segments[0].originTerminal, '2');
+    assert.equal(best.segments[0].travelClass, 'Economy');
     assert.equal(best.segments[0].destinationTerminal, undefined);
     assert.equal(best.stops, 0);
     assert.equal(best.price, 12450);
@@ -114,6 +115,7 @@ describe('parseSerpApiSearchResponse', () => {
     });
 
     const other = result.offers[1];
+    assert.equal(other.segments[0].travelClass, undefined);
     assert.equal(other.isBest, false);
     assert.equal(other.stops, 1);
     assert.equal(other.layovers.length, 1);

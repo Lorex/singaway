@@ -1,4 +1,4 @@
-import type { BookingOptionsResponse, FlightOffer } from '../types/flight';
+import type { BookingOption, BookingOptionsResponse, FlightOffer } from '../types/flight';
 import { fareTerms } from './fareTerms';
 import { serviceText } from './flightServices';
 
@@ -67,29 +67,24 @@ export function baggageSummary(
 ) {
   const { currency } = offer;
   const terms = (baggagePrices: string[] = []) => fareTerms({ currency, baggagePrices });
+  // Compare the full itinerary price, then read just this leg of the winning ticket.
+  // A route-level allowance can contradict an individual seller's terms.
+  const lowest = quotes?.options.reduce<BookingOption | undefined>((best, option) => {
+    if (option.price === null || option.currency !== currency) return best;
+    return option.price < (best?.price ?? Infinity) ? option : best;
+  }, undefined);
+  if (lowest) {
+    const ticket = lowest.tickets ? direction && lowest.tickets[direction] : lowest;
+    const rule = ticket ? fareTerms(ticket) : terms();
+    const checked = baggageText(rule.checked, currency);
+    const carry = baggageText(rule.carry, currency);
+    return { checked, carry: carry === checked ? '' : carry };
+  }
+
   const policy = commonTerms(currency, quotes?.baggagePolicies, direction);
   const search = terms(offer.extensions);
   const segments = offer.segments.map((s) => terms(s.extensions));
-  const rows = (quotes?.options ?? []).flatMap((option, index) => {
-    const ticket = option.tickets ? direction && option.tickets[direction] : option;
-    if (!ticket) return [];
-    const rule = fareTerms(ticket);
-    const checked = baggageText(rule.checked || policy.checked, currency);
-    const carry = baggageText(rule.carry || policy.carry, currency);
-    return [
-      {
-        title: ticket.optionTitle || '方案 ' + (index + 1),
-        price: option.price,
-        checked,
-        carry: carry === checked ? '' : carry,
-      },
-    ];
-  });
-
   function describe(kind: 'checked' | 'carry') {
-    const rules = new Set(rows.map((row) => row[kind]));
-    if (rules.size > 1) return null;
-    if (rows[0]?.[kind]) return rows[0][kind];
     if (policy[kind]) return baggageText(policy[kind], currency);
     const parts = segments.map((s) => baggageText(s[kind], currency));
     if (parts.some(Boolean)) {
@@ -100,13 +95,7 @@ export function baggageSummary(
     }
     return baggageText(search[kind], currency);
   }
-  // null means the rule belongs in the fare rows, '' means no data was supplied.
   const checked = describe('checked');
   const carry = describe('carry');
-  const varied = checked === null || carry === null;
-  return {
-    checked,
-    carry: carry !== null && carry === checked ? '' : carry,
-    fares: varied ? rows : [],
-  };
+  return { checked, carry: carry === checked ? '' : carry };
 }
