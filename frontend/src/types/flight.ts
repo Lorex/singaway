@@ -11,6 +11,7 @@ export interface MultiCityLeg {
 
 export interface Airport {
   code: string;
+  icao: string;
   cityZh: string;
   cityEn: string;
   nameZh: string;

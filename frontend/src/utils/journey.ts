@@ -1,6 +1,7 @@
 import type { MultiCityLeg, TripType } from '../types/flight';
 import type { SearchFormValues } from '../components/SearchForm';
 import { addDaysToDate, getDayOffset, type TimeSlot } from './format';
+import type { MapLeg } from './worldMap';
 
 export const periods: Record<TimeSlot, string> = {
   all: '不限時段',
@@ -79,6 +80,22 @@ export function editLeg(v: SearchFormValues, index: number, leg: MultiCityLeg): 
     outboundDate: date,
     returnDate: date > v.returnDate ? date : v.returnDate,
   };
+}
+
+/** Take over a route drawn on the map. Several legs that end up as one are a one-way ticket. */
+export function applyRoute(
+  v: SearchFormValues,
+  legs: MapLeg[],
+  chosen: TripType = v.tripType,
+): SearchFormValues {
+  const next = switchTrip(v, chosen === 'multi_city' && legs.length === 1 ? 'one_way' : chosen);
+  if (next.tripType !== 'multi_city') return { ...next, ...legs[0] };
+  let last = '';
+  const multiLegs = legs.map(({ origin, destination }, i) => {
+    last = next.multiLegs[i]?.date ?? addDaysToDate(last, 3);
+    return { origin, destination, date: last };
+  });
+  return { ...next, multiLegs, slots: next.slots?.slice(0, legs.length) };
 }
 
 export function restoreSearch(raw: string | null, defaults: SearchFormValues, today: string) {

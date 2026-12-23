@@ -45,6 +45,22 @@ export async function fetchAirports(query: string): Promise<Airport[]> {
   return data.airports;
 }
 
+export interface AirportPosition {
+  code: string;
+  lat: number;
+  lon: number;
+  countryZh: string;
+  /** 3 for large airports, 1 for small ones. */
+  size: number;
+}
+
+/** Every airport with its position, the best known first. */
+export async function fetchAirportPositions(signal: AbortSignal): Promise<AirportPosition[]> {
+  const res = await fetch('/api/v1/airports/map', { signal });
+  if (!res.ok) throw new Error(await parseErrorMessage(res));
+  return ((await res.json()) as { airports: AirportPosition[] }).airports;
+}
+
 export async function searchFlights(payload: FlightSearchRequest): Promise<FlightSearchResponse> {
   const res = await fetch('/api/v1/flights/search', {
     method: 'POST',

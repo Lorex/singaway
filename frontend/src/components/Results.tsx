@@ -22,7 +22,7 @@ import type { CabinClass, FlightOffer, ProviderId } from '../types/flight';
 import { changeCabin, planSearch, ticketTotal } from '../utils/flightPlan';
 import { useFlightStars } from './useFlightStars';
 import { useFlightBoard } from './useFlightBoard';
-import { formatDateShortWithWeekday, getCityNameZh } from '../utils/format';
+import { formatDateShortWithWeekday, getAirportNameZh } from '../utils/format';
 import { tripNames, type SearchFormValues } from './SearchForm';
 import { cabins } from '../utils/cabin';
 import { FlightOperations } from './FlightOperations';
@@ -78,7 +78,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
     () => planSearch(initial, provider),
     [initial, provider],
   );
-  const { columns: results, selected, select } = useFlightBoard(requests, split);
+  const { columns: results, selected, select, refresh } = useFlightBoard(requests, split);
   const listed = useMemo(
     () => (provider === 'serpapi' ? results.flatMap((r) => r.data?.offers ?? []) : []),
     [provider, ...results.map((r) => r.data)],
@@ -231,6 +231,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
           onClose={() => setEditing(null)}
           onSave={(next) => {
             setEditing(null);
+            refresh();
             onUpdate(next);
           }}
         />
@@ -240,7 +241,10 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
           <div className="planner">
             <div className="leg-board" ref={board} aria-label="各航段航班">
               {columns.map(({ label, selectedOffer: offer, ...leg }, i) => {
-                const { data, enabled, error, retry, key } = results[i];
+                const { data, at, enabled, error, retry, key } = results[i];
+                // Several legs are searched as one ticket, so one leg can leave all of them empty.
+                const noTicket = tripType === 'multi_city' && !i && data?.offers.length === 0;
+                const stuck = results.slice(0, i).findIndex((r) => r.data?.offers.length === 0);
                 const active = index === i;
                 const prev = columns[i - 1];
                 return (
@@ -284,7 +288,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                       </div>
                       <div className="leg-route">
                         <h2>
-                          {getCityNameZh(leg.origin)} → {getCityNameZh(leg.destination)}{' '}
+                          {getAirportNameZh(leg.origin)} → {getAirportNameZh(leg.destination)}{' '}
                           <Pencil size={13} aria-hidden="true" />
                         </h2>
                         {tripType === 'round_trip' && (
@@ -313,7 +317,21 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                     >
                       {data ? (
                         <div className="empty">
-                          <p>{data.meta.notice ?? '找不到符合條件的航班'}</p>
+                          {noTicket ? (
+                            <>
+                              <p>找不到能一次買齊這 {legs.length} 段的機票</p>
+                              <small>
+                                {'各段分開可能仍有航班。請調整其中一段的日期或機場，或改用單程逐段查詢。'}
+                              </small>
+                            </>
+                          ) : (
+                            <p>{data.meta.notice ?? '找不到符合條件的航班'}</p>
+                          )}
+                          {at && !data.offers.length && (
+                            <small>
+                              {at.toLocaleTimeString('zh-TW', { hour12: false })} 查詢完成
+                            </small>
+                          )}
                           <button className="text-action" onClick={onEdit}>
                             修改搜尋條件
                           </button>
@@ -321,7 +339,11 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                       ) : !enabled ? (
                         <div className="waiting">
                           <Plane size={23} />
-                          <p>選好{prev.label}後，自動載入航班</p>
+                          <p>
+                            {stuck < 0
+                              ? `選好${prev.label}後，自動載入航班`
+                              : '前面的航段沒有結果，調整行程後會重新查詢'}
+                          </p>
                         </div>
                       ) : error ? (
                         <div className="empty">

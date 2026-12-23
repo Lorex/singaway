@@ -7,7 +7,7 @@ import { flightBoard, refreshTerminals } from '../providers/aviationstack.js';
 import { terminalStore } from '../terminals.js';
 import { config } from '../config.js';
 import { TtlCache } from '../cache/ttlCache.js';
-import { searchAirports } from '../data/airports.js';
+import { airportPositions, searchAirports } from '../data/airports.js';
 import { fetchMockBookingOptions, searchMockFlights } from '../providers/mock.js';
 import { fetchSerpApiBookingOptions, searchSerpApiFlights } from '../providers/serpapi.js';
 import {
@@ -230,8 +230,12 @@ flightsRouter.get('/providers/status', (_req: Request, res: Response) => {
 
 flightsRouter.get('/airports', (req: Request, res: Response) => {
   const q = typeof req.query.q === 'string' ? req.query.q : '';
-  const results = searchAirports(q, 10);
+  const results = searchAirports(q, 20);
   res.json({ airports: results });
+});
+
+flightsRouter.get('/airports/map', (_req: Request, res: Response) => {
+  res.json({ airports: airportPositions });
 });
 
 const terminalSchema = z.object({

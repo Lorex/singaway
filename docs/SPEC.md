@@ -23,7 +23,8 @@
 | --- | --- | --- |
 | GET | `/health` | 檢查服務狀態 |
 | GET | `/providers/status` | 取得預設來源、可用來源及快取統計 |
-| GET | `/airports?q=福岡` | 從本機機場資料查詢最多 10 筆建議 |
+| GET | `/airports?q=福岡` | 從本機資料查詢最多 20 筆建議，比對方式見[機場資料](#機場資料) |
+| GET | `/airports/map` | 回傳所有機場的 `code`、`lat`、`lon`、`countryZh`、`size`，供世界地圖使用 |
 | POST | `/flights/search` | 查詢指定航段的航班與價格 |
 | PUT | `/flights/star` | 設定或取消目前瀏覽器的星號航班 |
 | POST | `/flights/operations` | 按班號、機場和日期查航班。可傳當地出發時間 `departureTime` 與銷售班號 `marketedAs` 反查，回傳 `codeshares`。詳見 [AviationStack 串接](aviationstack.md) |
@@ -31,6 +32,29 @@
 | POST | `/flights/booking-options` | 使用訂票權杖或指定班次查詢平台、方案、票規與訂票連結 |
 
 前端在載入或開啟搜尋設定時檢查 `/providers/status`。連線失敗時自動重試兩次，仍無法連線時提供手動重試。設定狀態只表示後端是否有金鑰，未驗證供應商額度。
+
+### 機場資料
+
+[airports.json](../backend/data/airports.json) 收錄 4,134 座有定期航班的機場，每列依序為 IATA、ICAO、國家代碼、中英文城市、中英文機場名、規模（3 為大型）、緯度、經度、中文短名和選填的其他名稱。其中 4,002 座有 ICAO 代碼。
+
+| 內容 | 來源 |
+| --- | --- |
+| 營運中的機場、代碼、座標、英文名稱 | [OurAirports](https://ourairports.com/data/)，公共領域 |
+| 中文機場名 | [台灣民航資訊網](https://aircargoinfo.com/airport.php)，未收錄者用 [Wikidata](https://www.wikidata.org/) |
+| 中文城市名 | 人工整理的台灣慣用名稱，其次為台灣民航資訊網與 Wikidata |
+| 中文國名 | [外交部各國中英文名稱對照表](https://www.mofa.gov.tw/News_Content.aspx?n=491&s=85015)，未列出的地區使用 Node.js 內建的 zh-TW 名稱 |
+| 世界地圖輪廓 | [Natural Earth](https://www.naturalearthdata.com/) 1:10m，公共領域，經簡化 |
+
+- 台灣民航資訊網的資料約停在 2024 年初，仍列出已關閉的機場，部分 ICAO 代碼有誤。因此只採用中文名稱，不用它判斷機場是否營運。SJU、GJA、TCB 三筆對應到其他機場，已排除。
+- 羽田機場的標準名稱為「東京國際機場」，另加註「羽田」以便辨認。約 1,100 座小型機場沒有中文機場名，顯示英文。
+- [搜尋](../backend/src/data/airports.ts)忽略大小寫、重音、全形與標點，並把「臺」視為「台」。依序比對完整代碼、完整城市名、名稱開頭、國家與部分文字。符合程度相同時，常用機場在前。
+- 同一城市的機場在搜尋結果中相鄰，前端據此分組。輸入完整代碼時，只保留代碼、城市或名稱完整相符的結果與同城市機場。
+- 欄位、搜尋結果與行程顯示中文短名，例如「上海浦東機場」。短名取自標準名稱，較長或未含城市名者由人工縮短，且不得重複。首頁推薦目的地仍顯示城市名。
+- 前端的 [airportNames.json](../frontend/src/data/airportNames.json) 是同一份資料的城市名與短名，以 `|` 分隔。短名為「城市名＋機場」時省略。更新時兩個檔案須一起產生，測試會檢查是否一致。
+- [regions.ts](../frontend/src/data/regions.ts) 是各地區的常用機場，分為主要與其他兩組，由人工挑選。清單與世界地圖共用這份分組。
+- [WorldMap.tsx](../frontend/src/components/WorldMap.tsx) 使用 [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/)，需要瀏覽器支援 WebGL。開啟地圖時才載入，不連線到外部圖磚或字型。底圖與機場圖層定義在 [mapStyle.ts](../frontend/src/components/mapStyle.ts)，陸地輪廓為 [worldMap.json](../frontend/src/data/worldMap.json)（TopoJSON）。機場依主要、常用、規模分層，放大後逐層出現。
+- 航線畫在地圖上方的 SVG，隨地圖的 `move` 事件更新。[worldMap.ts](../frontend/src/utils/worldMap.ts) 以大圓航線加上少量弧度計算路徑，同一對機場的去回程分在兩側。
+- 地圖點選規則在 [routeDraft.ts](../frontend/src/utils/routeDraft.ts)。完成後由 [journey.ts](../frontend/src/utils/journey.ts) 的 `applyRoute()` 套用：沿用原有日期並切換行程類型，多航段新增的航段為前一段加 3 天，只有一段時改為單程。
 
 ### 搜尋範例
 
@@ -74,7 +98,7 @@
 
 1. 同艙來回或多航段從 `legIndex: 0` 開始。後續請求保留原行程，遞增索引並帶入前段的 `departureToken`。改選前段時清除後續選擇。各欄顯示供應商對整趟行程的參考價，以最後選定的報價為準，不能加總各欄。
 2. 來回混艙將去程保存在 `cabinClass`，回程另存於前端的 `returnCabinClass`。兩個方向各送一筆 `one_way`，回程反轉起訖並使用回程日期。兩邊獨立選班、比價及訂票，互不傳遞權杖。改全程艙等或兩段改回相同艙等後，恢復來回查詢。多航段使用同一艙等。
-3. 更改人數或艙等後等待 150 毫秒合併連續操作。畫面依完整請求區分結果，同一個請求共用進行中的查詢。原查詢用報價 ID 識別選擇，重新報價後比對每個班次的航班號、起訖機場與當地起降日期時間，找不到相符班次就留待重選。重新查詢時重設價格上限。
+3. 更改人數或艙等後等待 150 毫秒合併連續操作。畫面依完整請求區分結果，同一個請求共用進行中的查詢。原查詢用報價 ID 識別選擇，重新報價後比對每個班次的航班號、起訖機場與當地起降日期時間，找不到相符班次就留待重選。重新查詢時重設價格上限。套用航線與日期的變更時清除前端保留的結果，條件相同也會再次查詢，後端快取期限內的回應仍可沿用。
 4. 訂票方案傳入對應搜尋條件和 `bookingToken`。同艙行程使用末段的權杖，混艙則各用自己的單程權杖。[報價元件](../frontend/src/components/BookingQuotes.tsx)讓航班詳情與右側比價共用請求。後端快取鍵包含來源、航線與日期、行程類型、人數、艙等、幣別和相關權杖或指定班次。
 5. 展開其他航班時，依它在搜尋結果中的欄位判斷方向。有自己的權杖就直接使用，只有已選航段才共用末段權杖。未取得權杖時，[查詢規劃](../frontend/src/utils/bookingPlan.ts)改傳 `selectedFlights`，後端將其轉為 [SerpApi 的 selected_flights_json](https://serpapi.com/google-flights-api)。每段提供 `flight_number`、`departure_id`、`arrival_id` 與當地出發日 `date`，轉機的機場及日期必須連續或順延。指定班次與權杖互斥。
 6. 來回有相符的另一程時送出 `outbound` 與 `return`。另一程未選或多城市尚無權杖時，詳情可以單獨查該段的 `outbound`。單程預覽不參與全程比價。展開新的班次可能增加 SerpApi 用量。
@@ -186,9 +210,12 @@ npm run test:frontend
 | [serpapi.test.ts](../backend/src/providers/serpapi.test.ts) | 官方欄位的解析，包含碳排放與實際執飛航空公司 |
 | [aviationstack.test.ts](../backend/src/providers/aviationstack.test.ts) | 班表查詢、日期與航線比對、共掛反查 |
 | [terminals.test.ts](../backend/src/terminals.test.ts) | 航廈儲存、同航線推定、過期與查詢次數 |
+| [airports.test.ts](../backend/src/data/airports.test.ts) | 中英文、IATA 與 ICAO 搜尋、排序、同城市分組及資料一致性 |
+| [airports.test.ts](../frontend/src/utils/airports.test.ts) | 機場短名、城市分組、文字標示、地區清單與航線路徑 |
+| [routeDraft.test.ts](../frontend/src/utils/routeDraft.test.ts) | 地圖點選規則、單段修改與票種判斷 |
 | [baggagePolicy.test.ts](../backend/src/baggagePolicy.test.ts) | 行李資料匯入與航線比對 |
 | [flightStars.test.ts](../backend/src/flightStars.test.ts) | 星號儲存與排序 |
-| [前端測試](../frontend/src/utils) | 行李判讀、票規、機上服務、航廈順序、時間檢查與查詢規劃 |
+| [前端測試](../frontend/src/utils) | 行李判讀、票規、機上服務、航廈順序、日曆區間、時間檢查與查詢規劃 |
 
 離線測試不呼叫供應商，也不消耗額度。航廈另可用真實金鑰搜尋一條航線，確認清單兩端都有航廈。
 

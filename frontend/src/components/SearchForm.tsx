@@ -1,9 +1,10 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import {
   ArrowLeftRight,
   ArrowRight,
   Armchair,
   ChevronDown,
+  Map as MapIcon,
   Plus,
   Route,
   Search,
@@ -13,10 +14,14 @@ import {
 import type { CabinClass, MultiCityLeg, TripType } from '../types/flight';
 import { addDaysToDate, addDaysToIso } from '../utils/format';
 import { cabins } from '../utils/cabin';
+import { applyRoute } from '../utils/journey';
+import type { Focus, RouteEnd } from '../utils/routeDraft';
 import { AirportInput } from './AirportInput';
 import { DepartureSlots } from './DepartureSlots';
 import type { TimeSlot } from '../utils/format';
 import { Dates } from './Dates';
+
+const WorldMap = lazy(() => import('./WorldMap'));
 
 export interface SearchFormValues {
   origin: string;
@@ -47,6 +52,12 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
   const multi = tripType === 'multi_city';
   const legs = multi ? multiLegs : [{ origin, destination, date: outboundDate }];
   const today = addDaysToIso(0);
+  const [map, setMap] = useState<Focus>();
+  // From the first leg of several, the whole trip is drawn. From a later leg, only that leg.
+  const openMap = (leg: number, end: RouteEnd) => {
+    if (multi) setMap(leg ? { kind: 'leg', leg } : { kind: 'trip' });
+    else setMap(end === 'origin' ? { kind: 'trip' } : { kind: 'end', leg, end });
+  };
   const change = (patch: Partial<SearchFormValues>) => {
     setError('');
     onChange(patch);
@@ -113,29 +124,35 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
       }}
     >
       <div className="search-options">
-        <div className="trip-tabs" role="group" aria-label="行程類型">
-          {(
-            [
-              ['round_trip', ArrowLeftRight],
-              ['one_way', ArrowRight],
-              ['multi_city', Route],
-            ] as const
-          ).map(([type, Icon]) => (
-            <button
-              type="button"
-              key={type}
-              aria-pressed={tripType === type}
-              onClick={() =>
-                change({
-                  tripType: type,
-                  returnCabinClass: type === 'round_trip' ? values.returnCabinClass : undefined,
-                })
-              }
-            >
-              <Icon size={17} />
-              {tripNames[type]}
-            </button>
-          ))}
+        <div className="trip-row">
+          <div className="trip-tabs" role="group" aria-label="行程類型">
+            {(
+              [
+                ['round_trip', ArrowLeftRight],
+                ['one_way', ArrowRight],
+                ['multi_city', Route],
+              ] as const
+            ).map(([type, Icon]) => (
+              <button
+                type="button"
+                key={type}
+                aria-pressed={tripType === type}
+                onClick={() =>
+                  change({
+                    tripType: type,
+                    returnCabinClass: type === 'round_trip' ? values.returnCabinClass : undefined,
+                  })
+                }
+              >
+                <Icon size={17} />
+                {tripNames[type]}
+              </button>
+            ))}
+          </div>
+          <button type="button" className="map-button" onClick={() => setMap({ kind: 'trip' })}>
+            <MapIcon size={17} aria-hidden="true" />
+            點地圖
+          </button>
         </div>
         <div className="preferences">
           <label className="choice">
@@ -194,6 +211,7 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
                 id={'origin-' + i}
                 code={leg.origin}
                 onSelect={(origin) => update(i, { origin })}
+                onOpenMap={() => openMap(i, 'origin')}
               />
               <button
                 type="button"
@@ -208,6 +226,7 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
                 destination
                 code={leg.destination}
                 onSelect={(destination) => update(i, { destination })}
+                onOpenMap={() => openMap(i, 'destination')}
               />
             </div>
             <Dates
@@ -258,6 +277,17 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
         <p className="error" role="alert">
           {error}
         </p>
+      )}
+      {map && (
+        <Suspense fallback={null}>
+          <WorldMap
+            legs={legs}
+            tripType={tripType}
+            start={map}
+            onApply={(route, type) => change(applyRoute(values, route, type))}
+            onClose={() => setMap(undefined)}
+          />
+        </Suspense>
       )}
     </form>
   );

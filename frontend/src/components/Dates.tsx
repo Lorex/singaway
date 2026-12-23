@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { CalendarDays, ChevronLeft, ChevronRight, X } from 'lucide-react';
-import { addDaysToDate, addDaysToIso, formatDateShortWithWeekday } from '../utils/format';
+import { monthDays, monthStart, openingMonth, tripDays, tripRange } from '../utils/calendar';
+import { addDaysToIso, formatDateShortWithWeekday } from '../utils/format';
 
 interface Props {
   date: string;
@@ -9,21 +10,25 @@ interface Props {
   onSelect: (date: string, returning: boolean) => void;
 }
 
-function monthStart(date: string, offset = 0) {
-  const day = new Date(date);
-  return new Date(Date.UTC(day.getUTCFullYear(), day.getUTCMonth() + offset, 1))
-    .toISOString()
-    .slice(0, 10);
-}
+/** Room for two months side by side. */
+const wideScreen = matchMedia('(min-width: 760px)');
+const watchScreen = (update: () => void) => {
+  wideScreen.addEventListener('change', update);
+  return () => wideScreen.removeEventListener('change', update);
+};
 
 export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
   const [part, setPart] = useState<0 | 1 | null>(null);
   const [month, setMonth] = useState(monthStart(date));
+  const [hover, setHover] = useState<string>();
+  const [fromLeft, setFromLeft] = useState(false);
+  const months = useSyncExternalStore(watchScreen, () => wideScreen.matches) ? 2 : 1;
   const container = useRef<HTMLDivElement>(null);
   const returning = part === 1;
   const earliest = returning ? date : min;
   const values = end ? [date, end] : [date];
   const labels = end ? ['去程日期', '回程日期'] : ['出發日期'];
+  const { from, to } = tripRange(date, end, returning, hover);
 
   useEffect(() => {
     if (part === null) return;
@@ -35,12 +40,18 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
     return () => document.removeEventListener('pointerdown', outside);
   }, [part, month]);
 
+  function open(next: 0 | 1) {
+    setHover(undefined);
+    setMonth(openingMonth(values[next], date, months));
+    // The calendar lines up with the right edge of the field unless it would leave the screen.
+    setFromLeft(container.current!.getBoundingClientRect().right < 690);
+    setPart(part === next ? null : next);
+  }
+
   function choose(day: string) {
     onSelect(day, returning);
-    if (!returning && end) {
-      setMonth(monthStart(day));
-      setPart(1);
-    } else setPart(null);
+    setHover(undefined);
+    setPart(!returning && end ? 1 : null);
   }
 
   return (
@@ -60,10 +71,7 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
           type="button"
           className="field"
           aria-expanded={part === i}
-          onClick={() => {
-            setPart(part === i ? null : i === 0 ? 0 : 1);
-            setMonth(monthStart(day));
-          }}
+          onClick={() => open(i === 0 ? 0 : 1)}
         >
           <span className="field-label">
             <CalendarDays size={17} />
@@ -76,9 +84,13 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
         </button>
       ))}
       {part !== null && (
-        <section className="popover calendar" aria-label="日期選擇">
+        <section
+          className={'popover calendar' + (fromLeft ? ' from-left' : '')}
+          aria-label="日期選擇"
+        >
           <div className="calendar-heading">
             <strong aria-live="polite">選擇{labels[part]}</strong>
+            {end && <span>共 {tripDays(from, to)} 天</span>}
             <button
               type="button"
               className="icon"
@@ -88,7 +100,7 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
               <X size={18} />
             </button>
           </div>
-          <div className="calendar-nav">
+          <div className="calendar-months" onPointerLeave={() => setHover(undefined)}>
             <button
               type="button"
               className="icon"
@@ -98,9 +110,6 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
             >
               <ChevronLeft size={18} />
             </button>
-            <strong>
-              {month.slice(0, 4)} 年 {Number(month.slice(5, 7))} 月
-            </strong>
             <button
               type="button"
               className="icon"
@@ -109,33 +118,44 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
             >
               <ChevronRight size={18} />
             </button>
-          </div>
-          <div className="calendar-grid">
-            {Array.from('日一二三四五六', (d) => (
-              <span key={d}>{d}</span>
+            {Array.from({ length: months }, (_, i) => monthStart(month, i)).map((shown) => (
+              <div key={shown} role="group" aria-labelledby={'month-' + shown}>
+                <strong id={'month-' + shown}>
+                  {shown.slice(0, 4)} 年 {Number(shown.slice(5, 7))} 月
+                </strong>
+                <div className="calendar-grid">
+                  {Array.from('日一二三四五六', (d) => (
+                    <span key={d}>{d}</span>
+                  ))}
+                  {Array.from({ length: new Date(shown).getUTCDay() }, (_, i) => (
+                    <span key={i} />
+                  ))}
+                  {monthDays(shown).map((day, i) => (
+                    <button
+                      type="button"
+                      key={day}
+                      aria-label={day}
+                      aria-pressed={values.includes(day)}
+                      disabled={day < earliest}
+                      className={[
+                        day >= from && day <= to && 'within',
+                        day === from && 'first',
+                        day === to && 'last',
+                      ]
+                        .filter(Boolean)
+                        .join(' ')}
+                      onPointerEnter={(e) => {
+                        if (e.pointerType === 'mouse') setHover(day);
+                      }}
+                      onFocus={() => setHover(day)}
+                      onClick={() => choose(day)}
+                    >
+                      {i + 1}
+                    </button>
+                  ))}
+                </div>
+              </div>
             ))}
-            {Array.from({ length: new Date(month).getUTCDay() }, (_, i) => (
-              <span key={i} />
-            ))}
-            {Array.from(
-              { length: new Date(Date.parse(monthStart(month, 1)) - 86400000).getUTCDate() },
-              (_, i) => {
-                const day = addDaysToDate(month, i);
-                return (
-                  <button
-                    type="button"
-                    key={day}
-                    aria-label={day}
-                    aria-pressed={values.includes(day)}
-                    disabled={day < earliest}
-                    className={end && day > date && day < end ? 'within' : ''}
-                    onClick={() => choose(day)}
-                  >
-                    {i + 1}
-                  </button>
-                );
-              },
-            )}
           </div>
         </section>
       )}

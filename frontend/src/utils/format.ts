@@ -1,65 +1,23 @@
+import airportNames from '../data/airportNames.json';
+
 type DeparturePeriod = 'morning' | 'afternoon' | 'evening' | 'redeye';
 export type TimeSlot = DeparturePeriod | 'all' | 'prefer_redeye' | 'exclude_evening' | 'exclude_morning';
 
-export const CITY_NAMES_ZH: Record<string, string> = {
-  TPE: '台北',
-  TSA: '台北松山',
-  KHH: '高雄',
-  RMQ: '台中',
-  NRT: '東京',
-  HND: '東京羽田',
-  KIX: '大阪',
-  FUK: '福岡',
-  CTS: '札幌',
-  OKA: '沖繩',
-  NGO: '名古屋',
-  SDJ: '仙台',
-  ICN: '首爾',
-  GMP: '首爾金浦',
-  PUS: '釜山',
-  CJU: '濟州',
-  HKG: '香港',
-  MFM: '澳門',
-  PVG: '上海',
-  PEK: '北京',
-  CAN: '廣州',
-  SIN: '新加坡',
-  BKK: '曼谷',
-  DMK: '曼谷廊曼',
-  CNX: '清邁',
-  KUL: '吉隆坡',
-  SGN: '胡志明市',
-  HAN: '河內',
-  DAD: '峴港',
-  MNL: '馬尼拉',
-  DPS: '峇里島',
-  CGK: '雅加達',
-  LAX: '洛杉磯',
-  SFO: '舊金山',
-  SEA: '西雅圖',
-  JFK: '紐約',
-  ORD: '芝加哥',
-  YVR: '溫哥華',
-  YYZ: '多倫多',
-  LHR: '倫敦',
-  CDG: '巴黎',
-  FRA: '法蘭克福',
-  AMS: '阿姆斯特丹',
-  FCO: '羅馬',
-  ZRH: '蘇黎世',
-  VIE: '維也納',
-  BCN: '巴塞隆納',
-  SYD: '雪梨',
-  MEL: '墨爾本',
-  BNE: '布里斯本',
-  AKL: '奧克蘭',
-  DXB: '杜拜',
-  IST: '伊斯坦堡',
-};
+/** City and short airport name. The airport is left out where it is the city followed by 機場. */
+const names: Record<string, string> = airportNames;
 
+/** The place itself, for destinations and for choosing every airport of a city. */
 export function getCityNameZh(code: string): string {
   const upper = code.trim().toUpperCase();
-  return CITY_NAMES_ZH[upper] ?? upper;
+  return names[upper]?.split('|')[0] ?? upper;
+}
+
+/** One airport, so that 上海浦東機場 and 上海虹橋機場 are never both shown as 上海. */
+export function getAirportNameZh(code: string): string {
+  const upper = code.trim().toUpperCase();
+  if (!names[upper]) return upper;
+  const [city, airport] = names[upper].split('|');
+  return airport ?? city + '機場';
 }
 
 export function formatPrice(price: number | null, currency: string): string {

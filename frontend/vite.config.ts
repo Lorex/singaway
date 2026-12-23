@@ -3,6 +3,8 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
+  // The map engine is one large file, loaded only when the map opens.
+  build: { chunkSizeWarningLimit: 2000 },
   server: {
     port: 5173,
     proxy: {

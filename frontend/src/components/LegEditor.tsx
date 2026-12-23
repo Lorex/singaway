@@ -1,10 +1,13 @@
-import { useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { ArrowLeftRight, X } from 'lucide-react';
 import { AirportInput } from './AirportInput';
 import type { SearchFormValues } from './SearchForm';
 import type { MultiCityLeg } from '../types/flight';
 import { addDaysToIso } from '../utils/format';
 import { editLeg } from '../utils/journey';
+import type { RouteEnd } from '../utils/routeDraft';
+
+const WorldMap = lazy(() => import('./WorldMap'));
 
 interface Props {
   values: SearchFormValues;
@@ -32,6 +35,12 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
     el.showModal();
     return () => el.close();
   }, []);
+  const [map, setMap] = useState<RouteEnd>();
+  const roundTrip = values.tripType === 'round_trip';
+  // The map shows a round trip from the way out, so the way back is turned around for it.
+  const returning = roundTrip && index === 1;
+  const turn = <T,>(route: { origin: T; destination: T }) =>
+    returning ? { origin: route.destination, destination: route.origin } : route;
   const invalid = leg.origin === leg.destination;
   return (
     <dialog
@@ -60,6 +69,7 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
             id="edit-origin"
             code={leg.origin}
             onSelect={(origin) => change({ ...leg, origin })}
+            onOpenMap={() => setMap(returning ? 'destination' : 'origin')}
           />
           <button
             type="button"
@@ -74,6 +84,7 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
             destination
             code={leg.destination}
             onSelect={(destination) => change({ ...leg, destination })}
+            onOpenMap={() => setMap(returning ? 'origin' : 'destination')}
           />
         </div>
         <label className="leg-date">
@@ -115,6 +126,18 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
           </button>
         </footer>
       </form>
+      {map && (
+        <Suspense fallback={null}>
+          <WorldMap
+            legs={multi ? Object.assign(legs.slice(), { [index]: leg }) : [turn(leg)]}
+            tripType={values.tripType}
+            start={{ kind: 'end', leg: multi ? index : 0, end: map }}
+            only={multi ? index : 0}
+            onApply={(route) => change({ ...leg, ...turn(route[multi ? index : 0]) })}
+            onClose={() => setMap(undefined)}
+          />
+        </Suspense>
+      )}
     </dialog>
   );
 }

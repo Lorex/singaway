@@ -11,7 +11,7 @@ import {
   extractTime,
   formatDateShortWithWeekday,
   formatDuration,
-  getCityNameZh,
+  getAirportNameZh,
   getDayOffset,
   shortAirlineName,
 } from '../utils/format';
@@ -44,7 +44,7 @@ function TimelinePoint({
   arrival?: boolean;
 }) {
   const code = arrival ? segment.destinationCode : segment.originCode;
-  const city = getCityNameZh(code);
+  const airport = getAirportNameZh(code);
   const terminal = useOperations().terminal(segment, arrival);
   const dateTime = arrival ? segment.arrivalTime : segment.departureTime;
   const [date, time] = formatShortDateTime(dateTime).split(' ');
@@ -54,7 +54,7 @@ function TimelinePoint({
         className="timeline-place"
         title={arrival ? segment.destinationName : segment.originName}
       >
-        {city !== code && <strong>{city}</strong>}
+        {airport !== code && <strong>{airport}</strong>}
         <span>
           {code}
           {terminal && ' ' + terminalLabel(terminal.terminal)}
@@ -231,8 +231,8 @@ export function ItineraryTimeline({ columns, activeLegIndex, onSelectLegToEdit }
             >
               <span className="summary-number">{i + 1}</span>
               <strong>
-                {getCityNameZh(first?.originCode || origin)} →{' '}
-                {getCityNameZh(last?.destinationCode || destination)}
+                {getAirportNameZh(first?.originCode || origin)} →{' '}
+                {getAirportNameZh(last?.destinationCode || destination)}
               </strong>
               <span className="summary-date">
                 {formatDateShortWithWeekday(

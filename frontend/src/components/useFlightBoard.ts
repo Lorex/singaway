@@ -6,6 +6,8 @@ import { flightIdentity } from '../utils/flightPlan';
 interface Result {
   data?: FlightSearchResponse;
   error?: string;
+  /** When the answer arrived. */
+  at: Date;
 }
 
 interface Choice {
@@ -42,6 +44,7 @@ export function useFlightBoard(requests: FlightSearchRequest[], split: boolean) 
     return {
       key,
       data,
+      at: result?.at,
       offer,
       enabled,
       error: missingToken ? '這班航班無法接續查詢，請改選前一段航班。' : result?.error,
@@ -65,11 +68,14 @@ export function useFlightBoard(requests: FlightSearchRequest[], split: boolean) 
         if (running.current.has(key)) continue;
         running.current.add(key);
         searchFlights(JSON.parse(key))
-          .then((data) => setResults((prev) => ({ ...prev, [key]: { data } })))
+          .then((data) => setResults((prev) => ({ ...prev, [key]: { data, at: new Date() } })))
           .catch((err) =>
             setResults((prev) => ({
               ...prev,
-              [key]: { error: err instanceof Error ? err.message : '航班查詢失敗' },
+              [key]: {
+                error: err instanceof Error ? err.message : '航班查詢失敗',
+                at: new Date(),
+              },
             })),
           )
           .finally(() => running.current.delete(key));
@@ -84,5 +90,7 @@ export function useFlightBoard(requests: FlightSearchRequest[], split: boolean) 
     next[i] = { key: columns[i].key, id: offer.id, identity: flightIdentity(offer) };
     setChoices(next);
   }
-  return { columns, selected, select };
+  /** Search every leg again, even when the trip is one that was looked up before. */
+  const refresh = () => setResults({});
+  return { columns, selected, select, refresh };
 }

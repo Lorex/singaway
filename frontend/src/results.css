@@ -569,6 +569,18 @@ p.error {
   background: white;
   border-radius: 14px;
 }
+.empty small {
+  display: block;
+  margin: 8px auto 0;
+  max-width: 34em;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.empty small + .text-action,
+.empty p + .text-action {
+  margin-top: 10px;
+}
 .empty svg,
 .dk-dock-loading svg {
   vertical-align: middle;
@@ -2073,8 +2085,8 @@ p.error {
   font-size: 13px;
   color: var(--muted);
 }
-.leg-editor .airports {
-  max-height: min(36vh, 240px);
+.leg-editor .airport-panel {
+  max-height: min(46vh, 340px);
 }
 .leg-date {
   font-size: 15px;
