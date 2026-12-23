@@ -152,5 +152,19 @@ export function terminalLabel(value?: string) {
     .trim()
     .replace(/^Terminal\s*/i, '')
     .replace(/^第?\s*(\d+)\s*航[站廈]$/, '$1');
+  // The airport has no terminal numbers, so the airport code says it all.
+  if (/^(?:M|MAIN)$/i.test(label)) return '';
   return /^\d+[a-z]?$/i.test(label) ? 'T' + label : label;
+}
+
+const terminalNames: Record<string, string> = {
+  '': '此機場的班表未標示航廈編號',
+  'N/A': '航廈尚無資料',
+  '…': '航廈查詢中',
+  I: '國際線航廈',
+  D: '國內線航廈',
+};
+/** The tooltip for a label that a card shows. */
+export function terminalName(label: string) {
+  return terminalNames[label] ?? '航廈 ' + label;
 }

@@ -15,11 +15,11 @@ const wait = (seconds: number, signal: AbortSignal) =>
 /** The most flights the server accepts in one request. */
 const perRequest = 300;
 
-/**
- * Fill in the terminals of every listed flight, one route at a time. A list with many routes shows
- * the stored terminals only, because each route would cost a schedule request.
- */
-export function useTerminals(offers: FlightOffer[], storedOnly: boolean) {
+/** Routes looked up at the same time. */
+const parallel = 4;
+
+/** Fill in the terminals of every listed flight: the stored ones first, then route by route. */
+export function useTerminals(offers: FlightOffer[]) {
   const [known, setKnown] = useState<Record<string, KnownTerminals>>({});
   const [pending, setPending] = useState<ReadonlySet<string>>(new Set());
   const listed = useMemo(() => listedSegments(offers), [offers]);
@@ -44,7 +44,7 @@ export function useTerminals(offers: FlightOffer[], storedOnly: boolean) {
       const found = new Map<string, KnownTerminals | null>();
       for (let i = 0; i < all.length; i += perRequest)
         for (const entry of (await load(all.slice(i, i + perRequest), false)).found) found.set(...entry);
-      if (storedOnly || signal.aborted) return;
+      if (signal.aborted) return;
       const routes = new Map<string, [string, FlightSegment][]>();
       for (const entry of all) {
         if (found.get(entry[0])?.fresh) continue;
@@ -53,7 +53,11 @@ export function useTerminals(offers: FlightOffer[], storedOnly: boolean) {
       }
       const left = new Set([...routes.values()].flatMap((r) => r.map(([id]) => id)));
       setPending(new Set(left));
-      for (const route of routes.values()) {
+      const queue = [...routes.values()];
+      let failed = false;
+      async function next(): Promise<void> {
+        const route = queue.shift();
+        if (!route || failed) return;
         let result = await load(route, true);
         if (result.retryAfter && result.retryAfter <= 60 && !signal.aborted) {
           await wait(result.retryAfter + 1, signal);
@@ -62,9 +66,14 @@ export function useTerminals(offers: FlightOffer[], storedOnly: boolean) {
         if (signal.aborted) return;
         for (const [id] of route) left.delete(id);
         // The server only reports failures that apply to the remaining routes as well.
-        if (result.error) break;
+        if (result.error) {
+          failed = true;
+          return;
+        }
         setPending(new Set(left));
+        return next();
       }
+      await Promise.all(Array.from({ length: parallel }, next));
     }
     run()
       .catch(() => {})
@@ -73,6 +82,6 @@ export function useTerminals(offers: FlightOffer[], storedOnly: boolean) {
       });
     return () => request.abort();
     // The signature covers the flights; a new array with the same flights needs no request.
-  }, [signature, storedOnly]);
+  }, [signature]);
   return { known, pending };
 }

@@ -23,6 +23,7 @@
 | --- | --- | --- |
 | GET | `/health` | 檢查服務狀態 |
 | GET | `/providers/status` | 取得預設來源、可用來源及快取統計 |
+| GET | `/providers/quota` | 取得已設定金鑰的供應商剩餘額度，格式為 `quotas[]` 的 `id`、`label`、`remaining`、`total` 與 `renews`。供應商沒有回應時省略數字 |
 | GET | `/airports?q=福岡` | 從本機資料查詢最多 20 筆建議，比對方式見[機場資料](#機場資料) |
 | GET | `/airports/map` | 回傳所有機場的 `code`、`lat`、`lon`、`countryZh`、`size`，供世界地圖使用 |
 | POST | `/flights/search` | 查詢指定航段的航班與價格 |
@@ -32,7 +33,9 @@
 | GET | `/baggage/special?carrier=CI&origin=TPE&destination=SGN&cabin=economy` | 取得航空公司在該航線與艙等的特殊行李規則。未收錄時回傳 404 |
 | POST | `/flights/booking-options` | 使用訂票權杖或指定班次查詢平台、方案、票規與訂票連結 |
 
-前端在載入或開啟搜尋設定時檢查 `/providers/status`。連線失敗時自動重試兩次，仍無法連線時提供手動重試。設定狀態只表示後端是否有金鑰，未驗證供應商額度。
+前端在載入或開啟搜尋設定時檢查 `/providers/status`。連線失敗時自動重試兩次，仍無法連線時提供手動重試。設定狀態只表示後端是否有金鑰。
+
+額度由 [quota.ts](../backend/src/quota.ts) 讀取。SerpApi 使用不計費的[帳戶 API](https://serpapi.com/account-api)，只回傳次數與更新日期。AviationStack 的每次回應都帶有 `x-quota-limit` 和 `x-quota-remaining`，後端記住最後一次的值，剛啟動時多查 1 次取得。頁首的[進度條](../frontend/src/components/QuotaMeter.tsx)每分鐘及滑鼠移入時更新。
 
 ### 機場資料
 
@@ -80,7 +83,7 @@
 - `splitSearch()` 切分機場較多的一端。熱門機場（[regions.ts](../frontend/src/data/regions.ts) 的 `main`）每批 5 座，其他每批 10 座。航線不超過 40 條且機場不超過 10 座時，一次查完。
 - 同時最多 6 個查詢，結果陸續合併。失敗的批次可單獨重試。
 - 在清單上方點選一座機場時，另外完整查詢該機場，把整區查詢漏掉的航班補進清單。該區只有 3 座以下機場時略過。
-- 一次查多座機場時，清單只讀取已儲存的航廈，不逐條航線查詢班表，以免耗盡 AviationStack 額度。選定或展開的航班仍會查詢。
+- 清單上所有航班都會[查詢航廈](aviationstack.md#航廈查詢)。第一次查一整區約需 100 次 AviationStack 額度，14 天內重查同一區不再重複查詢。
 
 #### 不同機場進出
 
@@ -161,7 +164,7 @@
 - 將 `price` 視為查詢人數的總報價。[FarePrice](../frontend/src/components/FarePrice.tsx) 預設顯示總價。多人時在詳情中顯示總價除以人數的算式，右側金額在懸停或鍵盤聚焦時顯示算式。金額顯示到整數，四捨五入時使用 ≈。單人查詢只顯示一個金額。排序與價格篩選使用總報價。
 - 混艙合計使用兩筆同幣別單程原始報價相加，再計算每人均價。任一報價缺失或幣別不同時合計為 N/A。平台自行提供的分開開票方案，依 `tickets.departing` 與 `tickets.returning` 逐張呈現。選位、加購行李等費用另列。
 - 使用回傳的機場、機型、椅距、`extensions`、行李政策與方案票規。缺少比較表欄位時顯示 N/A。碳排放欄位保留於資料層。詳見[機上服務對照](flight-services.md)與[訂票方案文件](https://serpapi.com/google-flights-booking-options)。
-- 航班列表、詳情和旅程時間線共用 `resolveTerminal`。依序採用同日同班的航班動態、資料庫中同日同班的航廈、其他日期的同班航廈、同航司同航線一致的航廈，最後才是[機場與航司的常用航廈](aviationstack.md#資料可信度)。空白和 `N/A` 等占位文字會略過。清單上的班次透過 `/flights/terminals` 按航線批次查詢，收合時也會顯示航廈。登機門與動態仍在選擇或展開後才查。
+- 航班列表、詳情和旅程時間線共用 `resolveTerminal`。依序採用同日同班的航班動態、資料庫中同日同班的航廈、其他日期的同班航廈，最後才是[由同機場其他班次補上的航廈](aviationstack.md#航廈查詢)。資料全部來自 AviationStack，沒有人工維護的對照表。空白和 `N/A` 等占位文字會略過。清單上的班次透過 `/flights/terminals` 按航線批次查詢，收合時也會顯示航廈。登機門與動態仍在選擇或展開後才查。
 - 艙等由 `cabinSummary` 依各班次 `flights[].travel_class` 產生。航班詳情在每段各自標示。行李提示與直飛的機上服務提示顯示整段摘要，同艙合併，不同艙或部分缺漏時按班號列出。缺值顯示 N/A，不以搜尋條件補值。訂位代碼與票價基礎碼的限制詳見[艙等與票規](fare-rules.md)。
 - 航班詳情只取同幣別且有報價的最低價方案，同價時取第一筆。先依整組票價選擇方案，再依方向讀取分開開票的 `departing` 或 `returning`。行李列只顯示隨身和託運條件，含行李加購費。票價與方案名稱保留在比價區。
 - 各平台讀取自己的 `baggage_prices` 和 `extensions`。分開開票時各自讀取去回票，額度不同或有一程缺資料時分列。手提和託運分別比較，僅同類單位可直接比較的數值差異標為橘色，未知與票種間的範圍不視為確定差異。沒有可用報價時，詳情才依序讀取方向、全程共用規定和班次資訊。收合的航班卡片不顯示行李。旅程時間線只讀已取得的報價，滑過班次時不另發查詢。
@@ -286,7 +289,8 @@ npm run test:frontend
 | --- | --- |
 | [serpapi.test.ts](../backend/src/providers/serpapi.test.ts) | 官方欄位的解析，包含碳排放與實際執飛航空公司 |
 | [aviationstack.test.ts](../backend/src/providers/aviationstack.test.ts) | 班表查詢、日期與航線比對、共掛反查 |
-| [terminals.test.ts](../backend/src/terminals.test.ts) | 航廈儲存、同航線推定、過期與查詢次數 |
+| [terminals.test.ts](../backend/src/terminals.test.ts) | 航廈儲存、同航線與同機場補值、過期與查詢次數 |
+| [quota.test.ts](../backend/src/quota.test.ts) | 剩餘額度的解析，且不外傳帳戶資料 |
 | [airports.test.ts](../backend/src/data/airports.test.ts) | 中英文、IATA 與 ICAO 搜尋、排序、同城市分組及資料一致性 |
 | [airports.test.ts](../frontend/src/utils/airports.test.ts) | 機場短名、城市分組、文字標示、地區清單與航線路徑 |
 | [routeDraft.test.ts](../frontend/src/utils/routeDraft.test.ts) | 地圖點選規則、單段修改與票種判斷 |

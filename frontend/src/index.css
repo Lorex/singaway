@@ -173,6 +173,63 @@ small {
   height: 22px;
   border-left: 1px solid var(--line);
 }
+.quota {
+  position: relative;
+}
+.quota > button {
+  display: grid;
+  gap: 5px;
+  align-content: center;
+  grid-template-columns: 100%;
+  width: 44px;
+  padding: 0;
+  height: 42px;
+}
+.quota-bar {
+  display: block;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--line);
+  overflow: hidden;
+}
+.quota-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--teal);
+}
+.quota-bar.low i {
+  background: #b3261e;
+}
+.quota-details {
+  display: none;
+  top: calc(100% + 7px);
+  right: 0;
+  width: 250px;
+  padding: 16px 18px;
+  font-size: 14px;
+}
+.quota:hover .quota-details,
+.quota:focus-within .quota-details {
+  display: grid;
+  gap: 14px;
+}
+.quota-details h2 {
+  font-size: 15px;
+}
+.quota-details div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 6px;
+}
+.quota-details .quota-bar,
+.quota-details small {
+  grid-column: 1 / -1;
+}
+.quota-details small {
+  color: var(--muted);
+}
 .tools {
   top: calc(100% + 7px);
   right: 0;

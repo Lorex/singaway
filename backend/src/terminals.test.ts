@@ -85,33 +85,82 @@ it('keeps the numbered terminal when another record only says international', (t
   assert.equal(find('CI783'), 'I');
 });
 
-it('asks once per route, then once per airline for flights that are still unknown', async () => {
+it('applies what an airport shows to flights that were never looked up', () => {
+  const store = openTerminals(':memory:');
+  const live = (flight: string, from: string, to: string, terminals: [string | null, string | null], operating?: string) => ({
+    flight_date: date,
+    departure: { iata: from, terminal: terminals[0] },
+    arrival: { iata: to, terminal: terminals[1] },
+    flight: { iata: flight, codeshared: operating ? { flight_iata: operating } : null },
+  });
+  const learn = (rows: ReturnType<typeof live>[]) =>
+    store.remember(rows.flatMap((r) => parseBoard([r], r.departure.iata, date)));
+  const find = (flightNumber: string, origin: string, destination: string) => {
+    const { from, to, sameFlight } = store.find({ origin, destination, date, flightNumber }) ?? {};
+    return { from, to, sameFlight };
+  };
+  learn([
+    ...['ICN', 'PUS', 'HKG', 'BKK', 'NRT'].map((to, i) => live('CI10' + i, 'KHH', to, ['I', null])),
+    ...['MFM', 'TPE', 'SIN', 'BKK', 'KHH', 'ICN'].map((from, i) => live('RF20' + i, from, 'CJJ', [null, null])),
+    ...['TPE', 'KHH', 'HAN', 'BKK', 'SIN'].map((from, i) => live('KE30' + i, from, 'ICN', [null, '2'])),
+    ...['HKG', 'MNL', 'HAN', 'BKK'].map((from, i) => live('TW40' + i, from, 'ICN', [null, '1'])),
+    // The marketing number of another airline must not count for that airline.
+    ...['FRA', 'MUC', 'VIE'].map((from, i) => live('TW90' + i, from, 'ICN', [null, '2'], 'KE95' + i)),
+  ]);
+  // One international building, and an airport without numbers.
+  assert.deepEqual(find('IT666', 'KHH', 'CJJ'), { from: 'I', to: 'M', sameFlight: false });
+  // Airlines are divided over the terminals of an airport.
+  assert.equal(find('KE777', 'KHH', 'ICN').to, '2');
+  assert.equal(find('TW777', 'KHH', 'ICN').to, '1');
+  assert.equal(find('XX777', 'KHH', 'ICN').to, undefined);
+  // The answer for the flight itself comes first, except where it cannot be right.
+  learn([live('KE777', 'KHH', 'ICN', ['D', '1'])]);
+  assert.deepEqual(find('KE777', 'KHH', 'ICN'), { from: 'I', to: '1', sameFlight: true });
+  assert.equal(store.correct('KHH', 'OKA', 'from', 'D'), 'I');
+  assert.equal(store.correct('ICN', 'OKA', 'to', 'T2'), '2');
+  store.close();
+});
+
+it('asks for the route, then the airport, then the airline schedule, and not twice', async (t) => {
+  const store = openTerminals(':memory:');
+  t.after(() => store.close());
   const flight = (flightNumber: string, destination = 'SGN') => ({
     origin: 'TPE',
     destination,
     date: '2099-01-15',
     flightNumber,
   });
-  const flights = [flight('CI781'), flight('BR391'), flight('VJ843'), flight('VJ845'), flight('CX451', 'HKG')];
+  const flights = [flight('CI781'), flight('VJ843'), flight('VJ845'), flight('CX451', 'HKG')];
   const calls: string[] = [];
   const run = (result: (kind: string) => object) => {
     calls.length = 0;
-    return refreshTerminals(
-      flights,
-      'key',
-      (q) => q.flightNumber.startsWith('VJ'),
-      async (q, _key, _today, url) => {
-        const kind = url ? 'route ' + q.destination : 'airline ' + q.flightNumber.slice(0, 2);
-        calls.push(kind);
-        return result(kind) as never;
-      },
-    );
+    return refreshTerminals(flights, 'key', store, async (q, _key, _today, url) => {
+      const [from, to] = ['dep_iata', 'arr_iata'].map((name) => url?.searchParams.get(name) ?? '');
+      const kind = url ? from + '>' + to : 'airline ' + q.flightNumber.slice(0, 2);
+      calls.push(kind);
+      return result(kind) as never;
+    });
   };
-  assert.equal(await run(() => ({ flights: [] })), undefined);
-  assert.deepEqual(calls, ['route SGN', 'route HKG', 'airline VJ']);
-  // One failed connection must not leave the other routes empty.
-  assert.equal(await run(() => ({ error: '航班資料連線失敗' })), undefined);
-  assert.equal(calls.length, 3);
+  // A failure that also applies to other routes stops the lookup. Others leave the rest running.
   assert.ok(await run(() => ({ error: '航班動態額度已用完' })));
-  assert.equal(calls.length, 1);
+  assert.ok(calls.length <= 2);
+  assert.equal(await run(() => ({ error: '航班資料連線失敗' })), undefined);
+  assert.equal(calls.length, 8);
+
+  const answer = (kind: string) => {
+    if (kind === 'TPE>SGN') store.remember(parseBoard([row('CI781', 'SGN', '1', '2')], 'TPE', date));
+    return { flights: [] };
+  };
+  assert.equal(await run(answer), undefined);
+  assert.deepEqual(calls, [
+    'TPE>SGN',
+    'TPE>HKG',
+    'TPE>',
+    '>SGN',
+    '>HKG',
+    'airline VJ',
+    'airline CX',
+  ]);
+  assert.equal(await run(answer), undefined);
+  assert.deepEqual(calls, []);
 });

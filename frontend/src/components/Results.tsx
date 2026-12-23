@@ -279,7 +279,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
         />
       )}
       <BookingQuotes requests={requests} selected={selected} results={results}>
-        <FlightOperations selected={selected} listed={listed} manyRoutes={wide}>
+        <FlightOperations selected={selected} listed={listed}>
           <div className="planner">
             <div className="leg-board" ref={board} aria-label="各航段航班">
               {columns.map(({ label, selectedOffer: offer, ...leg }, i) => {

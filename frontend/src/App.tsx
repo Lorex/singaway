@@ -16,6 +16,7 @@ import { fetchProviderStatus } from './api/client';
 import { SearchForm, tripNames, type SearchFormValues } from './components/SearchForm';
 import { cabins } from './utils/cabin';
 import { restoreSearch } from './utils/journey';
+import { QuotaMeter } from './components/QuotaMeter';
 import { Results } from './components/Results';
 import type { ProviderId } from './types/flight';
 import { addDaysToDate, addDaysToIso, getCityNameZh } from './utils/format';
@@ -223,6 +224,7 @@ export function App() {
                 )}
               </button>
             ))}
+            <QuotaMeter />
             {menu && (
               <section className="popover tools">
                 <header>

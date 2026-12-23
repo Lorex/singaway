@@ -109,94 +109,6 @@ export function formatOperation(op: Operation) {
     .join(' · ');
 }
 
-// Only apply airport guidance to known airlines. An unknown designator may be
-// a marketing number for a flight operated from another terminal.
-const kansai: Record<string, string> = {
-  MM: '2',
-  '7C': '2',
-  '9C': '2',
-  AK: '1',
-  D7: '1',
-  GK: '1',
-  VZ: '1',
-  IT: '1',
-  CI: '1',
-  JX: '1',
-  BR: '1',
-  JL: '1',
-  NH: '1',
-  CX: '1',
-  TR: '1',
-  SQ: '1',
-  KE: '1',
-  OZ: '1',
-};
-const japanRoutes = new Set([
-  'KIX',
-  'NRT',
-  'FUK',
-  'OKA',
-  'CTS',
-  'SDJ',
-  'KMJ',
-  'NGO',
-  'HKD',
-  'UKB',
-  'SHI',
-]);
-const jetstar: Record<string, string> = { TPE: '1', NRT: '3', HKG: '1', NGO: '1' };
-const narita: Record<string, [string, string]> = {
-  CI: ['2', 'cal'],
-  BR: ['1', 'eva'],
-  MM: ['1', 'apj'],
-  TR: ['1', 'tgw'],
-  JX: ['2', 'sjx'],
-  IT: ['2', 'ttw'],
-  JL: ['2', 'jal'],
-  NH: ['1', 'ana'],
-  CX: ['2', 'cpa'],
-};
-export function terminalReference(s: FlightSegment, arrival: boolean) {
-  const airport = arrival ? s.destinationCode : s.originCode;
-  const carrier = s.flightNumber.trim().slice(0, 2).toUpperCase();
-  if (airport === 'KIX' && kansai[carrier]) {
-    return {
-      terminal: kansai[carrier],
-      url: 'https://www.kansai-airport.or.jp/en/flight/airlines',
-    };
-  }
-  if (carrier === 'GK' && jetstar[airport])
-    return {
-      terminal: jetstar[airport],
-      url: 'https://www.jetstar.com/jp/en/help/airports-and-terminals',
-    };
-  if (airport === 'NRT' && narita[carrier]) {
-    const [terminal, id] = narita[carrier];
-    return { terminal, url: 'https://www.narita-airport.jp/en/flight/airline-search/' + id + '/' };
-  }
-  if (airport === 'TPE') {
-    const otherAirport = arrival ? s.originCode : s.destinationCode;
-    if (japanRoutes.has(otherAirport)) {
-      if (carrier === 'JX')
-        return {
-          terminal: '1',
-          url: 'https://www.starlux-airlines.com/zh-TW/check-in-fly/travel-information/airport-and-transportation',
-        };
-      if (carrier === 'CI')
-        return {
-          terminal: '2',
-          url: 'https://www.china-airlines.com/us/zh/prepare-for-the-fly/information/airport-and-vip-lounge.html',
-        };
-    }
-    const terminal = ['LJ', 'MM', 'TR', 'IT', 'CX', 'AK', 'VZ'].includes(carrier)
-      ? '1'
-      : ['BR', 'JL', 'SQ'].includes(carrier)
-        ? '2'
-        : undefined;
-    if (terminal) return { terminal, url: 'https://web.taoyuan-airport.com/airlines' };
-  }
-}
-
 function knownTerminal(value?: string) {
   const terminal = value?.trim();
   return terminal && !/^(?:N\/?A|unknown|null|[-—])$/i.test(terminal) ? terminal : undefined;
@@ -225,7 +137,7 @@ export function resolveTerminal(
   arrival: boolean,
   board?: { flights: Operation[]; reference?: { date: string; from?: string; to?: string } },
   stored?: KnownTerminals,
-): { terminal: string; url?: string; date?: string } | undefined {
+): { terminal: string; usual?: boolean } | undefined {
   const op = board && matchFlight(board.flights, s);
   const value =
     knownTerminal(arrival ? op?.arrival.terminal : op?.departure.terminal) ??
@@ -237,8 +149,6 @@ export function resolveTerminal(
   const recent = board?.reference;
   const other = knownTerminal(arrival ? recent?.to : recent?.from);
   if (other && recent)
-    return { terminal: other, url: 'https://aviationstack.com/', date: recent.date };
-  if (scheduled && stored)
-    return { terminal: scheduled, url: 'https://aviationstack.com/', date: stored.date };
-  return terminalReference(s, arrival);
+    return { terminal: other, usual: true };
+  if (scheduled) return { terminal: scheduled, usual: true };
 }

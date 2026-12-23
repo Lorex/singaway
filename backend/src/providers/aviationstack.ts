@@ -1,5 +1,6 @@
 import { codeshareStore, flightCode, type FlightQuery } from '../codeshares.js';
 import { TtlCache } from '../cache/ttlCache.js';
+import { noteQuota, noteQuotaUsedUp } from '../quota.js';
 import { terminalStore } from '../terminals.js';
 
 type Fields = Record<string, unknown>;
@@ -224,7 +225,48 @@ export async function resolveCodeshares(
   return { flights, codeshares, fetchedAt };
 }
 
+/** Fill in blank terminals and correct records that name the wrong one, such as a domestic terminal. */
+function withTerminals<T extends Awaited<ReturnType<typeof readBoard>>>(result: T, q: FlightQuery): T {
+  try {
+    const store = terminalStore();
+    const known = store.find(q);
+    const from = (value?: string) =>
+      store.correct(q.origin, q.destination, 'from', value) ?? known?.from;
+    const to = (value?: string) => store.correct(q.destination, q.origin, 'to', value) ?? known?.to;
+    return {
+      ...result,
+      ...('flights' in result &&
+        result.flights && {
+          flights: result.flights.map((f) =>
+            f.departure.iata === q.origin && f.arrival.iata === q.destination
+              ? {
+                  ...f,
+                  departure: { ...f.departure, terminal: from(f.departure.terminal) },
+                  arrival: { ...f.arrival, terminal: to(f.arrival.terminal) },
+                }
+              : f,
+          ),
+        }),
+      ...('reference' in result &&
+        result.reference && {
+          reference: {
+            ...result.reference,
+            from: from(result.reference.from),
+            to: to(result.reference.to),
+          },
+        }),
+    };
+  } catch {
+    console.warn('[SingAway] 航廈資料無法讀取');
+    return result;
+  }
+}
+
 export async function flightBoard(q: FlightQuery, key: string) {
+  return withTerminals(await readBoard(q, key), q);
+}
+
+async function readBoard(q: FlightQuery, key: string) {
   const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Taipei' });
   let cache;
   try {
@@ -256,36 +298,82 @@ export function routeUrl(q: Pick<FlightQuery, 'origin' | 'destination'>) {
   return url;
 }
 
+/** Recent departures or arrivals of a whole airport, to learn which terminal each airline uses. */
+export function airportUrl(side: 'dep' | 'arr', code: string) {
+  const url = new URL('https://api.aviationstack.com/v1/flights');
+  url.searchParams.set(side + '_iata', code);
+  url.searchParams.set('limit', '100');
+  return url;
+}
+
 const groupBy = (flights: FlightQuery[], id: (q: FlightQuery) => string) => {
   const groups = new Map<string, FlightQuery[]>();
   for (const q of flights) groups.set(id(q), [...(groups.get(id(q)) ?? []), q]);
-  return [...groups.values()];
+  return groups;
 };
 
+/** Run tasks a few at a time, and stop when one returns a result. */
+async function firstOf<T, R>(items: T[], task: (item: T) => Promise<R | undefined>) {
+  const queue = [...items];
+  let found: R | undefined;
+  await Promise.all(
+    Array.from({ length: 4 }, async () => {
+      while (queue.length && !found) found = (await task(queue.shift()!)) ?? found;
+    }),
+  );
+  return found;
+}
+
 /**
- * Look up the routes of these flights, then the dated schedule for flights that have not
- * operated recently. Terminals are stored on arrival. Returns a failure only when it also
+ * Look up the routes of these flights, then the airports and the dated schedule for flights whose
+ * terminals are still unknown. Terminals are stored on arrival, and an answer without terminals is
+ * remembered too, so that the next list does not ask again. Returns a failure only when it also
  * applies to the next route, such as a rate limit or an exhausted quota.
  */
 export async function refreshTerminals(
   flights: FlightQuery[],
   key: string,
-  missing: (q: FlightQuery) => boolean,
+  store: Pick<ReturnType<typeof terminalStore>, 'find' | 'due' | 'asked'>,
   query = queryFlights,
 ) {
   const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Taipei' });
   const blocks = (r: Result) =>
     'error' in r && [noKey, noQuota, badKey].includes(r.error);
-  for (const [q] of groupBy(flights, (f) => f.origin + f.destination)) {
-    const result = await query({ ...q, date: today }, key, today, routeUrl(q));
-    if ('error' in result && (blocks(result) || result.retryAfter)) return result;
+  const ask = (days: number) => async ([id, q, url]: [string, FlightQuery, URL]) => {
+    if (!store.due(id, days)) return;
+    const result = await query({ ...q, date: today }, key, today, url);
+    if ('flights' in result) store.asked(id);
+    else if (blocks(result) || result.retryAfter) return result;
+  };
+  const missing = () => flights.flatMap((q) => {
+    const found = store.find(q);
+    return found?.from && found.to ? [] : [{ q, found }];
+  });
+
+  const routes = [...groupBy(flights, (q) => q.origin + ' ' + q.destination)];
+  let failure = await firstOf(
+    routes.map(([id, [q]]): [string, FlightQuery, URL] => [id, q, routeUrl(q)]),
+    ask(1),
+  );
+  if (failure) return failure;
+
+  const airports = new Map<string, [string, FlightQuery, URL]>();
+  for (const { q, found } of missing()) {
+    if (!found?.from) airports.set('dep ' + q.origin, ['dep ' + q.origin, q, airportUrl('dep', q.origin)]);
+    if (!found?.to)
+      airports.set('arr ' + q.destination, ['arr ' + q.destination, q, airportUrl('arr', q.destination)]);
   }
-  const left = flights.filter((q) => q.date > today && missing(q));
-  for (const [q] of groupBy(left, (f) => [f.origin, f.date, f.flightNumber.slice(0, 2)].join())) {
+  failure = await firstOf([...airports.values()], ask(7));
+  if (failure) return failure;
+
+  const left = missing().map(({ q }) => q).filter((q) => q.date > today);
+  for (const [id, [q]] of groupBy(left, (f) => [f.origin, f.date, f.flightNumber.slice(0, 2)].join(' '))) {
+    if (!store.due(id, 1)) continue;
     const result = await query(q, key, today);
     if ('error' in result && blocks(result)) return result;
     // Future schedules need a paid plan and have their own rate limit. Leave the rest unanswered.
     if ('error' in result && (result.retryAfter || result.error === noPlan)) return;
+    if ('flights' in result || result.error === noSchedule) store.asked(id);
   }
 }
 
@@ -323,10 +411,12 @@ async function queryFlights(
   async function request(): Promise<Result> {
     try {
       const res = await fetch(url, { signal: AbortSignal.timeout(15000), redirect: 'error' });
+      noteQuota(res.headers);
       const body = object(await res.json());
       const reason = object(body.error).code;
       if (reason === 'usage_limit_reached') {
         exhaustedUntil = Date.now() + 15 * 60 * 1000;
+        noteQuotaUsedUp();
         return { error: noQuota };
       }
       if (res.status === 429) {

@@ -5,6 +5,7 @@ import { Router, type Request, type Response } from 'express';
 import { z } from 'zod';
 import { flightBoard, refreshTerminals } from '../providers/aviationstack.js';
 import { terminalStore } from '../terminals.js';
+import { quotas } from '../quota.js';
 import { config } from '../config.js';
 import { openStoredCache } from '../cache/storedCache.js';
 import { airportPositions, searchAirports } from '../data/airports.js';
@@ -227,6 +228,10 @@ flightsRouter.get('/providers/status', (_req: Request, res: Response) => {
   });
 });
 
+flightsRouter.get('/providers/quota', async (_req, res) => {
+  res.json({ quotas: await quotas() });
+});
+
 flightsRouter.get('/airports', (req: Request, res: Response) => {
   const q = typeof req.query.q === 'string' ? req.query.q : '';
   const results = searchAirports(q, 20);
@@ -287,10 +292,7 @@ flightsRouter.post('/flights/terminals', async (req, res) => {
   try {
     const store = terminalStore();
     const stale = refresh ? flights.filter((q) => !store.find(q)?.fresh) : [];
-    const failure = await refreshTerminals(stale, config.aviationStackKey, (q) => {
-      const found = store.find(q);
-      return !found?.from || !found.to;
-    });
+    const failure = await refreshTerminals(stale, config.aviationStackKey, store);
     res.json({
       terminals: flights.map((q) => store.find(q) ?? null),
       ...failure,

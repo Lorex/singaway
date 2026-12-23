@@ -3,7 +3,7 @@ import { fareFormula } from './FarePrice';
 import { useRef, useState } from 'react';
 import { MoonStar, Star, Check, ChevronDown, ChevronUp } from 'lucide-react';
 import { FlightAmenities } from './FlightAmenities';
-import { terminalLabel } from '../utils/flightServices';
+import { terminalLabel, terminalName } from '../utils/flightServices';
 import { FlightDetails } from './FlightDetails';
 import { evaluateLegGap } from '../utils/timelineValidation';
 import type { FlightOffer } from '../types/flight';
@@ -146,11 +146,11 @@ export function FlightCard({
         <div className="flight-endpoint">
           <strong>{depTime}</strong>
           <small
-            title={(firstSeg?.originName || '') + ' · 出發航廈 ' + originTerminal}
+            title={(firstSeg?.originName || '') + ' · 出發' + terminalName(originTerminal)}
           >
             {named?.origin && firstSeg && <b>{shortAirport(firstSeg.originCode)}</b>}
             {firstSeg?.originCode}
-            <span aria-label="出發航廈" title={from?.url && '常用航廈，請以當日公告為準'}>
+            <span aria-label="出發航廈" title={from?.usual ? '常用航廈，請以當日公告為準' : undefined}>
               {originTerminal}
             </span>
           </small>
@@ -167,12 +167,12 @@ export function FlightCard({
           </strong>
           <small
             title={
-              (lastSeg?.destinationName || '') + ' · 抵達航廈 ' + destinationTerminal
+              (lastSeg?.destinationName || '') + ' · 抵達' + terminalName(destinationTerminal)
             }
           >
             {named?.destination && lastSeg && <b>{shortAirport(lastSeg.destinationCode)}</b>}
             {lastSeg?.destinationCode}
-            <span aria-label="抵達航廈" title={to?.url && '常用航廈，請以當日公告為準'}>
+            <span aria-label="抵達航廈" title={to?.usual ? '常用航廈，請以當日公告為準' : undefined}>
               {destinationTerminal}
             </span>
           </small>

@@ -7,6 +7,7 @@ import {
   servicesByFlight,
   serviceText,
   terminalLabel,
+  terminalName,
 } from './flightServices';
 
 it('distinguishes streaming on a personal device from on-demand video and live TV', () => {
@@ -75,6 +76,10 @@ it('shows terminals only from supplied values', () => {
   assert.equal(terminalLabel('T2'), 'T2');
   assert.equal(terminalLabel('I'), 'I');
   assert.equal(terminalLabel(undefined), 'N/A');
+  // An airport without terminal numbers is not missing data.
+  assert.equal(terminalLabel('M'), '');
+  assert.equal(terminalName(terminalLabel('I')), '國際線航廈');
+  assert.equal(terminalName(terminalLabel('2')), '航廈 T2');
 });
 
 it('marks only below-average conditions', () => {

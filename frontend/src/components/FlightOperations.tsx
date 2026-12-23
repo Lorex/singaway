@@ -39,15 +39,12 @@ export function FlightOperations({
   children,
   selected,
   listed,
-  manyRoutes,
 }: {
   children: ReactNode;
   selected: (FlightOffer | undefined)[];
   listed: FlightOffer[];
-  /** The list covers a whole area, with too many routes to look up each. */
-  manyRoutes: boolean;
 }) {
-  const { known, pending } = useTerminals(listed, manyRoutes);
+  const { known, pending } = useTerminals(listed);
   const [boards, setBoards] = useState<Boards>({});
   const [opened, setOpened] = useState<FlightOffer[]>([]);
   const [waiting, setWaiting] = useState(0);

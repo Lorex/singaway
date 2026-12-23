@@ -13,6 +13,7 @@ import type {
 
 import { normalizeFlight, type KnownTerminals } from '../utils/operations';
 import { extractDate } from '../utils/format';
+import type { Quota } from '../utils/quota';
 
 async function parseErrorMessage(res: Response): Promise<string> {
   try {
@@ -35,6 +36,12 @@ export async function fetchProviderStatus(signal?: AbortSignal): Promise<Provide
     throw new Error(await parseErrorMessage(res));
   }
   return (await res.json()) as ProviderStatusResponse;
+}
+
+export async function fetchQuotas(): Promise<Quota[]> {
+  const res = await fetch('/api/v1/providers/quota', { cache: 'no-store' });
+  if (!res.ok) throw new Error(await parseErrorMessage(res));
+  return ((await res.json()) as { quotas: Quota[] }).quotas;
 }
 
 export async function fetchAirports(query: string): Promise<Airport[]> {
