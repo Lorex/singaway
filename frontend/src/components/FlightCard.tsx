@@ -80,11 +80,13 @@ export function FlightCard({
     evaluateLegGap(previous, offer, previousDestination, fallbackOrigin);
   const firstSeg = offer.segments[0];
   const lastSeg = offer.segments[offer.segments.length - 1];
-  const { terminal } = useOperations();
+  const { terminal, terminalPending } = useOperations();
   const from = firstSeg && terminal(firstSeg);
   const to = lastSeg && terminal(lastSeg, true);
-  const originTerminal = from?.terminal;
-  const destinationTerminal = to?.terminal;
+  const label = (entry: typeof from, seg?: typeof firstSeg) =>
+    !entry && seg && terminalPending(seg) ? '…' : terminalLabel(entry?.terminal);
+  const originTerminal = label(from, firstSeg);
+  const destinationTerminal = label(to, lastSeg);
   const depTime = firstSeg ? extractTime(firstSeg.departureTime) : '--:--';
   const arrTime = lastSeg ? extractTime(lastSeg.arrivalTime) : '--:--';
   const dayOffset =
@@ -111,7 +113,7 @@ export function FlightCard({
           <div className="carrier-title">
             <span className="dk-airline-name" title={offer.airlines.join(' / ')}>
               {offer.segments.some((s) => getDepartureTimeSlot(s.departureTime) === 'redeye') && (
-                <span className="red-eye" title="紅眼班機 · 凌晨 00–06 起飛">
+                <span className="red-eye" title="紅眼班機 · 凌晨 00:00–05:59 起飛">
                   <MoonStar role="img" aria-label="紅眼班機" size={15} />
                 </span>
               )}
@@ -140,11 +142,11 @@ export function FlightCard({
         <div className="flight-endpoint">
           <strong>{depTime}</strong>
           <small
-            title={(firstSeg?.originName || '') + ' · 出發航廈 ' + terminalLabel(originTerminal)}
+            title={(firstSeg?.originName || '') + ' · 出發航廈 ' + originTerminal}
           >
             {firstSeg?.originCode}
             <span aria-label="出發航廈" title={from?.url && '常用航廈，請以當日公告為準'}>
-              {terminalLabel(originTerminal)}
+              {originTerminal}
             </span>
           </small>
         </div>
@@ -160,12 +162,12 @@ export function FlightCard({
           </strong>
           <small
             title={
-              (lastSeg?.destinationName || '') + ' · 抵達航廈 ' + terminalLabel(destinationTerminal)
+              (lastSeg?.destinationName || '') + ' · 抵達航廈 ' + destinationTerminal
             }
           >
             {lastSeg?.destinationCode}
             <span aria-label="抵達航廈" title={to?.url && '常用航廈，請以當日公告為準'}>
-              {terminalLabel(destinationTerminal)}
+              {destinationTerminal}
             </span>
           </small>
         </div>

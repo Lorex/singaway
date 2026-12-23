@@ -1,3 +1,8 @@
+import { BaggageInfo } from './BaggageInfo';
+import { HoverInfo } from './HoverInfo';
+import { useBookingQuotes } from './BookingQuotes';
+import { baggageSummary } from '../utils/baggage';
+import { cabinSummary } from '../utils/cabin';
 import { Fragment, useState } from 'react';
 import { AlertTriangle, CalendarDays, ChevronDown, ChevronUp, Clock3 } from 'lucide-react';
 import type { FlightOffer, FlightSegment, Layover, MultiCityLeg } from '../types/flight';
@@ -59,6 +64,47 @@ function TimelinePoint({
         {date} <b>{time}</b>
       </time>
     </span>
+  );
+}
+
+function TimelineFlight({
+  offer,
+  segment,
+  label,
+  onSelect,
+}: {
+  offer: FlightOffer;
+  segment: FlightSegment;
+  label: string;
+  onSelect: () => void;
+}) {
+  // Reuse the selected quote only. Hovering must never initiate a paid request.
+  const { quotes, direction } = useBookingQuotes(offer, false, true);
+  const bags = baggageSummary(offer, quotes, direction);
+  const title = [label, segment.flightNumber, cabinSummary([segment])].filter(Boolean).join(' · ');
+  return (
+    <HoverInfo
+      className="summary-segment"
+      buttonClassName="summary summary-segment"
+      tipClassName="route-baggage-tip"
+      label={[
+        label,
+        segment.originCode + ' → ' + segment.destinationCode,
+        segment.flightNumber,
+        '切換航班',
+      ].join(' ')}
+      onActivate={onSelect}
+      content={<BaggageInfo title={title} {...bags} />}
+    >
+      <TimelinePoint segment={segment} />
+      <span className="timeline-link timeline-flight">
+        <span>
+          {shortAirlineName(segment.airline)} {segment.flightNumber}
+        </span>
+        <span>{formatDuration(segment.durationMinutes)}</span>
+      </span>
+      <TimelinePoint segment={segment} arrival />
+    </HoverInfo>
   );
 }
 
@@ -212,26 +258,12 @@ export function ItineraryTimeline({ columns, activeLegIndex, onSelectLegToEdit }
                     change={offer.segments[j - 1].destinationCode !== segment.originCode}
                   />
                 )}
-                <button
-                  className="summary summary-segment"
-                  title={[
-                    label,
-                    segment.originCode + ' → ' + segment.destinationCode,
-                    segment.airplane,
-                  ]
-                    .filter(Boolean)
-                    .join(' · ')}
-                  onClick={() => onSelectLegToEdit(i)}
-                >
-                  <TimelinePoint segment={segment} />
-                  <span className="timeline-link timeline-flight">
-                    <span>
-                      {shortAirlineName(segment.airline)} {segment.flightNumber}
-                    </span>
-                    <span>{formatDuration(segment.durationMinutes)}</span>
-                  </span>
-                  <TimelinePoint segment={segment} arrival />
-                </button>
+                <TimelineFlight
+                  label={label}
+                  offer={offer}
+                  segment={segment}
+                  onSelect={() => onSelectLegToEdit(i)}
+                />
               </Fragment>
             ))}
           </Fragment>

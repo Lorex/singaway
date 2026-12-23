@@ -1,9 +1,20 @@
-import { formatOperation } from '../utils/operations';
+import { formatFlightNumber, formatOperation } from '../utils/operations';
 import { Fragment, useEffect } from 'react';
-import { ArrowRight, Calculator, Clock3, Luggage, Plane, TicketsPlane } from 'lucide-react';
+import {
+  ArrowRight,
+  BaggageClaim,
+  Calculator,
+  Clock3,
+  Luggage,
+  Plane,
+  TicketsPlane,
+} from 'lucide-react';
+import { HoverInfo } from './HoverInfo';
+import { compactBaggage } from '../utils/baggageGuide';
+import { BaggageInfo } from './BaggageInfo';
 import { baggageSummary } from '../utils/baggage';
 import { cabinSummary } from '../utils/cabin';
-import { flightServices, terminalLabel } from '../utils/flightServices';
+import { isPoor, servicesByFlight, terminalLabel } from '../utils/flightServices';
 import { serviceIcons } from './FlightAmenities';
 import type { FlightOffer } from '../types/flight';
 import {
@@ -108,21 +119,37 @@ function AirportStop({ offer, index }: { offer: FlightOffer; index: number }) {
 
 function Baggage({ offer }: { offer: FlightOffer }) {
   const { quotes, loading, error, direction } = useBookingQuotes(offer, true);
-  const { carry, checked } = baggageSummary(offer, quotes, direction);
-  const status = loading ? '查詢中…' : error ? '票規查詢失敗' : '託運資料未提供';
+  const { carry, checked, guide } = baggageSummary(offer, quotes, direction);
+  const { hand, hold, reference } = compactBaggage(carry, checked, guide);
+  const status = loading ? '查詢中…' : error ? '票規查詢失敗' : 'N/A';
+  const checkedLabel = checked ? hold : status;
   return (
-    <div className="route-baggage" aria-live="polite">
-      <Luggage size={16} aria-hidden="true" />
-      <strong>行李</strong>
-      <div className="bag-rules">
-        {carry && <span>{carry}</span>}
-        {checked ? (
-          <b className={/另付|加購|另計/.test(checked) ? 'bag-paid' : undefined}>{checked}</b>
-        ) : (
-          <span>{status}</span>
-        )}
-      </div>
-    </div>
+    <HoverInfo
+      className="route-baggage"
+      label={'手提 ' + hand + '，託運 ' + checkedLabel}
+      content={
+        <BaggageInfo
+          title={[
+            offer.airlines.map(shortAirlineName).join(' / '),
+            cabinSummary(offer.segments),
+          ].join(' ')}
+          carry={carry}
+          checked={checked}
+          guide={guide}
+          status={status}
+        />
+      }
+    >
+      <span>
+        <Luggage size={16} aria-hidden="true" />
+        手提 <b className={isPoor(hand) ? 'is-poor' : undefined}>{hand}</b>
+      </span>
+      <span>
+        <BaggageClaim size={16} aria-hidden="true" />
+        託運 <b className={isPoor(checkedLabel) ? 'is-poor' : undefined}>{checkedLabel}</b>
+      </span>
+      {reference && <small>參考</small>}
+    </HoverInfo>
   );
 }
 
@@ -134,17 +161,19 @@ function FlightServices({ offer, formula }: { offer: FlightOffer; formula: strin
     inspect(offer, true);
     return () => inspect(offer, false);
   }, [offer, inspect]);
-  const operations = segments.flatMap((s) => {
-    const op = lookup(s);
-    const info = op && formatOperation(op);
-    return info ? [s.flightNumber + ' · ' + info] : [];
-  });
-  const features = flightServices(offer);
-  const aircraft = segments.map((s) => lookup(s)?.aircraft || s.airplane);
-  const samePlane = aircraft.every((a) => a === aircraft[0]);
-  const plane = samePlane
-    ? aircraft[0]
-    : segments.map((s, i) => [s.flightNumber, aircraft[i] || 'N/A'].join(' ')).join(' · ');
+  const { flights, shared } = servicesByFlight(offer);
+  const connecting = segments.length > 1;
+  const features = (items: typeof shared) =>
+    items.map(({ text, kinds }) => {
+      if (isBaggageRule(text)) return null;
+      const Icon = serviceIcons[kinds[0]];
+      return (
+        <span key={text} className={isPoor(text) ? 'is-poor' : undefined}>
+          {Icon && <Icon size={16} aria-hidden="true" />}
+          {text}
+        </span>
+      );
+    });
   return (
     <div className="route-services">
       <div className="route-fare-row">
@@ -156,35 +185,69 @@ function FlightServices({ offer, formula }: { offer: FlightOffer; formula: strin
           </span>
         )}
       </div>
-      <span>
-        <TicketsPlane size={16} aria-hidden="true" />
-        {cabinSummary(segments)}
-      </span>
-      {plane && (
-        <span>
-          <Plane size={16} aria-hidden="true" />
-          {plane}
-        </span>
-      )}
-      {features.map(({ text, flights, kinds }) => {
-        if (isBaggageRule(text)) return null;
-        const Icon = serviceIcons[kinds[0]];
+      {segments.map((s, i) => {
+        const op = lookup(s);
+        const plane = op?.aircraft || s.airplane;
+        const info = op && formatOperation(op);
         return (
-          <span key={text}>
-            {Icon && <Icon size={16} aria-hidden="true" />}
-            {flights && flights + ' · '}
-            {text}
-          </span>
+          <div className="leg-services" key={i}>
+            {connecting && <b className="leg-tag">第 {i + 1} 段</b>}
+            <div>
+              <span>
+                <TicketsPlane size={16} aria-hidden="true" />
+                {cabinSummary([s])}
+              </span>
+              {plane && (
+                <span>
+                  <Plane size={16} aria-hidden="true" />
+                  {plane}
+                </span>
+              )}
+              {features(flights[i])}
+              {info && <span>{info}</span>}
+            </div>
+          </div>
         );
       })}
-      {operations.length > 0 && (
-        <div className="operation-lines">
-          {operations.map((info, i) => (
-            <span key={i}>{info}</span>
-          ))}
+      {features(shared).some(Boolean) && (
+        <div className="leg-services">
+          {connecting && <b className="leg-tag">全程</b>}
+          <div>{features(shared)}</div>
         </div>
       )}
     </div>
+  );
+}
+
+function OtherNumbers({ label, numbers }: { label: string; numbers: string[] }) {
+  if (!numbers.length) return null;
+  return (
+    <small>
+      {numbers.map((number, i) => (
+        <span key={number}>
+          {i === 0 && label + ' '}
+          {formatFlightNumber(number)}
+        </span>
+      ))}
+    </small>
+  );
+}
+
+function FlightNumbers({
+  segment,
+  showAirline,
+}: {
+  segment: FlightOffer['segments'][number];
+  showAirline: boolean;
+}) {
+  const { codeshares, marketing } = useOperations().numbers(segment);
+  return (
+    <span className="route-numbers">
+      {showAirline && <span>{shortAirlineName(segment.airline)} </span>}
+      <b>{segment.flightNumber}</b>
+      <OtherNumbers label="共掛" numbers={codeshares} />
+      <OtherNumbers label="銷售" numbers={marketing} />
+    </span>
   );
 }
 
@@ -201,10 +264,7 @@ export function FlightDetails({ offer, formula }: { offer: FlightOffer; formula:
         {segments.map((seg, i) => (
           <Fragment key={i}>
             <li className="route-flight">
-              <span>
-                {offer.airlines.length > 1 && <span>{shortAirlineName(seg.airline)} </span>}
-                {seg.flightNumber}
-              </span>
+              <FlightNumbers segment={seg} showAirline={offer.airlines.length > 1} />
               <span className="route-track" aria-hidden="true">
                 <Plane size={17} />
               </span>

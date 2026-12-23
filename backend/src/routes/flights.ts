@@ -1,14 +1,17 @@
 import { randomUUID } from 'node:crypto';
+import { openBaggagePolicy } from '../baggagePolicy.js';
 import { openFlightStars, rankStarredFlights, starKeyPattern } from '../flightStars.js';
 import { Router, type Request, type Response } from 'express';
 import { z } from 'zod';
-import { flightBoard } from '../providers/aviationstack.js';
+import { flightBoard, refreshTerminals } from '../providers/aviationstack.js';
+import { terminalStore } from '../terminals.js';
 import { config } from '../config.js';
 import { TtlCache } from '../cache/ttlCache.js';
 import { searchAirports } from '../data/airports.js';
 import { fetchMockBookingOptions, searchMockFlights } from '../providers/mock.js';
 import { fetchSerpApiBookingOptions, searchSerpApiFlights } from '../providers/serpapi.js';
 import {
+  type CabinClass,
   type BookingOptionsResponse,
   type FlightSearchResponse,
   ProviderError,
@@ -18,6 +21,7 @@ export const flightsRouter = Router();
 
 const searchCache = new TtlCache<FlightSearchResponse>(config.cacheTtlSeconds);
 const bookingCache = new TtlCache<BookingOptionsResponse>(config.cacheTtlSeconds);
+let policies: ReturnType<typeof openBaggagePolicy> | undefined;
 
 const dateRegex = /^\d{4}-\d{2}-\d{2}$/;
 const airportRegex = /^[A-Za-z]{3}$/;
@@ -230,9 +234,51 @@ flightsRouter.get('/airports', (req: Request, res: Response) => {
   res.json({ airports: results });
 });
 
+const terminalSchema = z.object({
+  flights: z
+    .array(
+      z.object({
+        origin: z.string().regex(/^[A-Z]{3}$/),
+        destination: z.string().regex(/^[A-Z]{3}$/),
+        date: z.string().regex(dateRegex),
+        flightNumber: z.string().regex(/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/),
+      }),
+    )
+    .min(1)
+    .max(300),
+  refresh: z.boolean().default(false),
+});
+
+// Terminals of a whole result list. Without refresh this only reads stored schedules.
+flightsRouter.post('/flights/terminals', async (req, res) => {
+  const input = terminalSchema.safeParse(req.body);
+  if (!input.success) {
+    res.status(400).json({ error: '請提供起訖機場、日期及航班號' });
+    return;
+  }
+  const { flights, refresh } = input.data;
+  try {
+    const store = terminalStore();
+    const stale = refresh ? flights.filter((q) => !store.find(q)?.fresh) : [];
+    const failure = await refreshTerminals(stale, config.aviationStackKey, (q) => {
+      const found = store.find(q);
+      return !found?.from || !found.to;
+    });
+    res.json({
+      terminals: flights.map((q) => store.find(q) ?? null),
+      ...failure,
+    });
+  } catch {
+    res.status(503).json({ error: '航廈資料暫時無法讀取' });
+  }
+});
+
 flightsRouter.post('/flights/operations', async (req, res) => {
+  const number = z.string().trim().toUpperCase().regex(/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/);
   const input = multiCityLegSchema.extend({
-    flightNumber: z.string().trim().toUpperCase().regex(/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/),
+    flightNumber: number,
+    departureTime: z.string().regex(/^(?:[01]\d|2[0-3]):[0-5]\d$/).optional(),
+    marketedAs: z.array(number).max(8).optional(),
   }).safeParse(req.body);
   if (!input.success) {
     res.status(400).json({ error: '請提供起訖機場、日期及航班號' });
@@ -241,6 +287,7 @@ flightsRouter.post('/flights/operations', async (req, res) => {
   const { origin, destination, date, flightNumber } = input.data;
   const result = await flightBoard({
     origin: origin.toUpperCase(), destination: destination.toUpperCase(), date, flightNumber,
+    departureTime: input.data.departureTime, marketedAs: input.data.marketedAs,
   }, config.aviationStackKey);
   if ('error' in result) {
     res.status(result.retryAfter ? 429 : 503).json(result);
@@ -283,7 +330,13 @@ flightsRouter.put('/flights/star', (req, res) => {
   }
 });
 
-function sendSearch(req: Request, res: Response, data: FlightSearchResponse, cached: boolean) {
+function sendSearch(
+  req: Request,
+  res: Response,
+  data: FlightSearchResponse,
+  cached: boolean,
+  cabin: CabinClass,
+) {
   const profile = starProfile(req);
   let saved = new Set<string>();
   let starError = false;
@@ -294,10 +347,20 @@ function sendSearch(req: Request, res: Response, data: FlightSearchResponse, cac
       starError = true;
     }
   }
+  const offers = rankStarredFlights(data.offers, saved);
+  if (data.meta.provider === 'serpapi') {
+    try {
+      const store = (policies ??= openBaggagePolicy());
+      for (const offer of offers) offer.baggageGuide = store.lookup(offer, cabin);
+    } catch {
+      // A missing or unreadable local reference must not prevent live searches.
+      console.warn('[SingAway] 行李對照表無法讀取，僅顯示供應商資料');
+    }
+  }
   res.set('Cache-Control', 'private, no-store').json({
     ...data,
     meta: { ...data.meta, cached, starError },
-    offers: rankStarredFlights(data.offers, saved),
+    offers,
   });
 }
 
@@ -355,7 +418,7 @@ flightsRouter.post('/flights/search', async (req: Request, res: Response) => {
 
   const cached = searchCache.get(cacheKey);
   if (cached) {
-    sendSearch(req, res, cached, true);
+    sendSearch(req, res, cached, true, params.cabinClass);
     return;
   }
 
@@ -366,7 +429,7 @@ flightsRouter.post('/flights/search', async (req: Request, res: Response) => {
         : searchMockFlights(params);
 
     searchCache.set(cacheKey, result);
-    sendSearch(req, res, result, false);
+    sendSearch(req, res, result, false, params.cabinClass);
   } catch (err) {
     if (err instanceof ProviderError) {
       res.status(err.statusCode).json({ error: err.message, code: err.code });

@@ -1,4 +1,12 @@
-import type { BookingOption, BookingOptionsResponse, FlightOffer } from '../types/flight';
+import type {
+  BaggageGuide,
+  BookingOption,
+  BookingOptionsResponse,
+  BookingTicket,
+  FlightOffer,
+  TripType,
+} from '../types/flight';
+import { checkedAllowance, compactBaggage, eligibleGuide, referenceFields } from './baggageGuide';
 import { fareTerms } from './fareTerms';
 import { serviceText } from './flightServices';
 
@@ -20,6 +28,9 @@ export function baggageText(value: string, currency: string) {
 }
 
 type Direction = 'departing' | 'returning';
+export type BaggageGuides = Partial<Record<Direction, BaggageGuide>> & {
+  multi?: (BaggageGuide | undefined)[];
+};
 type Policy = BookingOptionsResponse['baggagePolicies'];
 type Terms = ReturnType<typeof fareTerms>;
 
@@ -34,34 +45,112 @@ export function comparisonBaggage(
   currency: string,
   policy: Policy,
   side?: Direction,
+  guides?: BaggageGuides,
+  quote?: BookingTicket,
 ) {
-  function forLeg(direction: Direction) {
+  function forLeg(candidate?: BaggageGuide, direction?: Direction) {
     const common = commonTerms(currency, policy, direction);
-    const checked = ticket.checked ? ticket : common;
+    const guide = eligibleGuide(candidate, quote);
+    const checked = checkedAllowance(ticket.checked ? ticket : common, guide, quote);
+    const reference = referenceFields(guide);
     return {
+      ...reference,
+      fee: checked.checked ? '' : reference.fee,
       carry: baggageText(ticket.carry || common.carry, currency),
-      checked: baggageText(checked.checked, currency),
+      checked: baggageText(checked.checked, currency).replace(
+        /^(?:最低票種)?不含(?:免費)?託運行李(?=$|（參考）$)/,
+        '無',
+      ),
       weight: checked.weight,
       bagFee: checked.bagFee,
     };
   }
-  const departing = forLeg('departing');
-  const returning = forLeg('returning');
-  function field(key: keyof typeof departing) {
-    if (side === 'departing' || departing[key] === returning[key]) return departing[key];
-    if (side === 'returning') return returning[key];
-    return '去程 ' + (departing[key] || 'N/A') + ' ／ 回程 ' + (returning[key] || 'N/A');
+  const multi = guides?.multi;
+  const parts =
+    multi?.length && !side
+      ? multi.map((guide, i) => ({ label: '第 ' + (i + 1) + ' 段', value: forLeg(guide) }))
+      : (side ? [side] : (['departing', 'returning'] as const)).map((dir: Direction) => ({
+          label: dir === 'departing' ? '去程' : '回程',
+          value: forLeg(
+            multi?.length === 2 ? multi[dir === 'departing' ? 0 : 1] : guides?.[dir],
+            dir,
+          ),
+        }));
+  function field(key: keyof ReturnType<typeof forLeg>) {
+    const first = parts[0].value[key];
+    if (parts.every((part) => part.value[key] === first)) return first;
+    return parts.map(({ label, value }) => label + ' ' + (value[key] || 'N/A')).join(' ／ ');
   }
   return {
     隨身行李: field('carry'),
     託運行李: field('checked'),
     託運限重: field('weight'),
     託運費: field('bagFee'),
+    隨身行李參考: field('cabin'),
+    個人物品參考: field('personal'),
+    託運尺寸參考: field('size'),
+    首件費用參考: field('fee'),
   };
 }
 
+function ticketBaggage(ticket?: BookingTicket, candidate?: BaggageGuide) {
+  if (!ticket) return { checked: '', carry: '' };
+  const terms = fareTerms(ticket);
+  const guide = eligibleGuide(candidate, ticket);
+  const allowance = checkedAllowance(terms, guide, ticket);
+  const checked = baggageText(allowance.checked, ticket.currency);
+  const carry = baggageText(terms.carry, ticket.currency);
+  return { checked, carry: carry === checked ? '' : carry, ...(guide && { guide }) };
+}
+
+// Compare like units only. A missing weight or a lower bound isn't a confirmed discrepancy.
+export function allowanceDiffers(values: string[]) {
+  const known = values.filter((v) => !v.startsWith('至少'));
+  const counts = known.map((v) => v.match(/^(\d+) (?:件|×)/)?.[1]).filter(Boolean);
+  const weights = known.filter((v) => v.includes('kg'));
+  const perPiece = weights.filter((v) => v.includes('×'));
+  const totals = weights.filter((v) => !v.includes('×')).map((v) => v.split('共 ').at(-1));
+  return [counts, perPiece, totals].some((group) => new Set(group).size > 1);
+}
+
+export function vendorBaggage(option: BookingOption, trip: TripType, guides: BaggageGuides = {}) {
+  function leg(label: string, ticket?: BookingTicket, candidate?: BaggageGuide) {
+    const { carry, checked, guide } = ticketBaggage(ticket, candidate);
+    return {
+      ...compactBaggage(carry, checked, guide),
+      label,
+      details: [{ label, carry, checked, guide }],
+    };
+  }
+  const multi = trip === 'multi_city';
+  if (trip === 'one_way' && !option.tickets) return [leg('單程', option, guides.departing)];
+  const labels = multi ? ['第 1 段', '第 2 段'] : ['去程', '回程'];
+  const legs =
+    multi && guides.multi?.length && !option.tickets
+      ? guides.multi.map((guide, i) => leg('第 ' + (i + 1) + ' 段', option, guide))
+      : (['departing', 'returning'] as const).map((dir, i) =>
+          leg(
+            labels[i],
+            option.tickets ? option.tickets[dir] : option,
+            guides.multi?.length === 2 ? guides.multi[i] : guides[dir],
+          ),
+        );
+  const [first] = legs;
+  if (legs.every((item) => item.hand === first.hand && item.hold === first.hold)) {
+    return [
+      {
+        ...first,
+        label: multi ? '全程' : '來回',
+        reference: legs.some((item) => item.reference),
+        details: legs.flatMap((item) => item.details),
+      },
+    ];
+  }
+  return legs;
+}
+
 export function baggageSummary(
-  offer: Pick<FlightOffer, 'currency' | 'extensions' | 'segments'>,
+  offer: Pick<FlightOffer, 'currency' | 'extensions' | 'segments' | 'baggageGuide'>,
   quotes?: BookingOptionsResponse,
   direction?: Direction,
 ) {
@@ -75,27 +164,30 @@ export function baggageSummary(
   }, undefined);
   if (lowest) {
     const ticket = lowest.tickets ? direction && lowest.tickets[direction] : lowest;
-    const rule = ticket ? fareTerms(ticket) : terms();
-    const checked = baggageText(rule.checked, currency);
-    const carry = baggageText(rule.carry, currency);
-    return { checked, carry: carry === checked ? '' : carry };
+    return ticketBaggage(ticket, offer.baggageGuide);
   }
 
   const policy = commonTerms(currency, quotes?.baggagePolicies, direction);
   const search = terms(offer.extensions);
   const segments = offer.segments.map((s) => terms(s.extensions));
   function describe(kind: 'checked' | 'carry') {
-    if (policy[kind]) return baggageText(policy[kind], currency);
-    const parts = segments.map((s) => baggageText(s[kind], currency));
+    const label = (rule: Terms) =>
+      baggageText(
+        kind === 'carry' ? rule.carry : checkedAllowance(rule, offer.baggageGuide).checked,
+        currency,
+      );
+    if (policy[kind]) return label(policy);
+    const parts = segments.map((segment) => (segment[kind] ? label(segment) : ''));
     if (parts.some(Boolean)) {
       if (new Set(parts).size === 1) return parts[0];
       return parts
-        .map((part, i) => offer.segments[i].flightNumber + ' ' + (part || '未提供'))
+        .map((part, i) => '第 ' + (i + 1) + ' 段 ' + (part || '未提供'))
         .join(' ／ ');
     }
-    return baggageText(search[kind], currency);
+    return label(search);
   }
   const checked = describe('checked');
   const carry = describe('carry');
-  return { checked, carry: carry === checked ? '' : carry };
+  const guide = eligibleGuide(offer.baggageGuide);
+  return { checked, carry: carry === checked ? '' : carry, ...(guide && { guide }) };
 }

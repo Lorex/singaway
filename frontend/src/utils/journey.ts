@@ -3,14 +3,14 @@ import type { SearchFormValues } from '../components/SearchForm';
 import { addDaysToDate, getDayOffset, type TimeSlot } from './format';
 
 export const periods: Record<TimeSlot, string> = {
-  all: '全天出發',
-  morning: '早上 06–12',
-  afternoon: '下午 12–18',
-  evening: '晚上 18–24',
-  redeye: '凌晨 00–06',
-  prefer_redeye: '盡量紅眼',
-  exclude_evening: '排除 18–24',
-  exclude_morning: '排除 06–12',
+  all: '不限時段',
+  redeye: '凌晨 00:00–05:59',
+  morning: '早上 06:00–11:59',
+  afternoon: '下午 12:00–17:59',
+  evening: '晚上 18:00–23:59',
+  prefer_redeye: '紅眼優先',
+  exclude_morning: '避開早班 06:00–11:59',
+  exclude_evening: '避開晚班 18:00–23:59',
 };
 export const presets: Record<string, TimeSlot[]> = {
   午去午回: ['afternoon', 'afternoon'],

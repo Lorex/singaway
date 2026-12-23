@@ -79,6 +79,10 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
     [initial, provider],
   );
   const { columns: results, selected, select } = useFlightBoard(requests, split);
+  const listed = useMemo(
+    () => (provider === 'serpapi' ? results.flatMap((r) => r.data?.offers ?? []) : []),
+    [provider, ...results.map((r) => r.data)],
+  );
   const stars = useFlightStars();
   const starError =
     stars.error || (results.some((r) => r.data?.meta.starError) && '暫時無法讀取星號航班');
@@ -231,8 +235,8 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
           }}
         />
       )}
-      <FlightOperations selected={selected}>
-        <BookingQuotes requests={requests} selected={selected} results={results}>
+      <BookingQuotes requests={requests} selected={selected} results={results}>
+        <FlightOperations selected={selected} listed={listed}>
           <div className="planner">
             <div className="leg-board" ref={board} aria-label="各航段航班">
               {columns.map(({ label, selectedOffer: offer, ...leg }, i) => {
@@ -386,8 +390,8 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
               )}
             </aside>
           </div>
-        </BookingQuotes>
-      </FlightOperations>
+        </FlightOperations>
+      </BookingQuotes>
     </main>
   );
 }

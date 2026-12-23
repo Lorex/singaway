@@ -1,0 +1,72 @@
+[
+  {
+    "iata": "AI",
+    "name": "印度航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html"
+    ],
+    "notes": "印度國內自營直飛。官網另限制經濟艙未滿 25 kg 最多一件，25 kg 以上最多兩件。",
+    "rules": [
+      {"cabin":"economy","families":["Basic","Value"],"from":["IN"],"to":["IN"],"pieces":1,"kgEach":15},
+      {"cabin":"economy","families":["Classic"],"from":["IN"],"to":["IN"],"pieces":1,"kgEach":20},
+      {"cabin":"economy","families":["Flex"],"from":["IN"],"to":["IN"],"totalKg":25},
+      {"cabin":"business","families":["Value"],"from":["IN"],"to":["IN"],"totalKg":30},
+      {"cabin":"business","families":["Flex"],"from":["IN"],"to":["IN"],"totalKg":40}
+    ]
+  },
+  {
+    "iata": "6E",
+    "name": "IndiGo",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.goindigo.in/add-on-services/lite-fare.html"
+    ],
+    "notes": "僅列印度國內 Lite 的手提行李票種。",
+    "rules": [
+      {"cabin":"economy","families":["Lite","IndiGo Lite"],"from":["IN"],"to":["IN"],"pieces":0}
+    ]
+  },
+  {
+    "iata": "QP",
+    "name": "Akasa Air",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.akasaair.com/quick-links/baggage"
+    ],
+    "notes": "印度國內一般成人，學生等額外優惠不列入。",
+    "rules": [
+      {"cabin":"economy","families":["Saver","Flexi"],"from":["IN"],"to":["IN"],"pieces":1,"kgEach":15}
+    ]
+  },
+  {
+    "iata": "SG",
+    "name": "SpiceJet",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://corporate.spicejet.com/Baggage.aspx"
+    ],
+    "notes": "國內一般託運與手提限定票有差別，未核定票種。",
+    "rules": []
+  },
+  {
+    "iata": "UL",
+    "name": "斯里蘭卡航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.srilankan.com/en_uk/corporate/faq-details?type=15"
+    ],
+    "notes": "旅遊業者通路可能另訂額度，依票面確認。",
+    "rules": []
+  },
+  {
+    "iata": "PK",
+    "name": "巴基斯坦國際航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.piac.com.pk/facilities/baggage-guide"
+    ],
+    "notes": "官網要求另核對票面件數與限重。",
+    "rules": []
+  }
+]

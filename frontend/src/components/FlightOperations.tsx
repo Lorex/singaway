@@ -1,3 +1,5 @@
+import { useMarketingFlights } from './BookingQuotes';
+import { useTerminals } from './useTerminals';
 import {
   createContext,
   useCallback,
@@ -8,44 +10,67 @@ import {
   type ReactNode,
 } from 'react';
 import type { FlightOffer, FlightSegment } from '../types/flight';
-import { terminalReference, matchFlight, routeKey, type Operation } from '../utils/operations';
+import {
+  resolveTerminal,
+  matchFlight,
+  routeKey,
+  type KnownTerminals,
+  type Operation,
+} from '../utils/operations';
 
 type Board = {
   reference?: { date: string; from?: string; to?: string };
   flights: Operation[];
+  codeshares?: string[];
+  checked?: string;
   error?: string;
   retryAfter?: number;
 };
 type Boards = Record<string, Board>;
 const Context = createContext<{
   boards: Boards;
+  marketing: Record<string, string[]>;
+  known: Record<string, KnownTerminals>;
+  pending: ReadonlySet<string>;
   inspect: (o: FlightOffer, open: boolean) => void;
-}>({ boards: {}, inspect: () => {} });
+}>({ boards: {}, marketing: {}, known: {}, pending: new Set(), inspect: () => {} });
 
 export function FlightOperations({
   children,
   selected,
+  listed,
 }: {
   children: ReactNode;
   selected: (FlightOffer | undefined)[];
+  listed: FlightOffer[];
 }) {
+  const { known, pending } = useTerminals(listed);
   const [boards, setBoards] = useState<Boards>({});
   const [opened, setOpened] = useState<FlightOffer[]>([]);
   const [waiting, setWaiting] = useState(0);
-  const detailed = [...opened, ...selected].flatMap((o) =>
-    o?.provider === 'serpapi' ? o.segments : [],
+  const offers = [...opened, ...selected].filter(
+    (o): o is FlightOffer => o?.provider === 'serpapi',
   );
-  const wanted = detailed.find(
-    (s) =>
-      /^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(s.flightNumber.replace(/\s/g, '').toUpperCase()) &&
-      s.departureTime &&
-      (!boards[routeKey(s)] || (!waiting && boards[routeKey(s)].retryAfter)),
-  );
+  const marketing = useMarketingFlights(offers);
+  const signature = (id: string) => marketing[id]?.join(',') ?? '';
+  const wanted = offers
+    .flatMap((o) => o.segments)
+    .find((s) => {
+      const id = routeKey(s);
+      const board = boards[id];
+      return (
+        /^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(s.flightNumber.replace(/\s/g, '').toUpperCase()) &&
+        s.departureTime &&
+        (!board ||
+          (!waiting && (board.retryAfter || (signature(id) && board.checked !== signature(id)))))
+      );
+    });
   const key = wanted && routeKey(wanted);
+  const checked = key ? signature(key) : '';
   const attempts = useRef(new Map<string, number>());
   useEffect(() => {
     if (!key) return;
-    const [origin, destination, date, flightNumber] = key.split('/');
+    const [origin, destination, date, flightNumber, departureTime] = key.split('/');
     const abort = new AbortController();
     const timer = setTimeout(async () => {
       try {
@@ -53,9 +78,16 @@ export function FlightOperations({
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           signal: abort.signal,
-          body: JSON.stringify({ origin, destination, date, flightNumber }),
+          body: JSON.stringify({
+            origin,
+            destination,
+            date,
+            flightNumber,
+            departureTime,
+            marketedAs: checked ? checked.split(',') : [],
+          }),
         });
-        const data: Board = await response.json();
+        const data: Board = { ...(await response.json()), checked };
         if (abort.signal.aborted) return;
         if (data.retryAfter && (attempts.current.get(key) ?? 0) < 2) {
           attempts.current.set(key, (attempts.current.get(key) ?? 0) + 1);
@@ -63,7 +95,7 @@ export function FlightOperations({
           setWaiting(data.retryAfter);
           return;
         }
-        if (data.reference && !response.ok) {
+        if ((data.reference || data.codeshares?.length) && !response.ok) {
           setBoards((old) => ({ ...old, [key]: { ...data, flights: [], retryAfter: undefined } }));
           return;
         }
@@ -78,6 +110,8 @@ export function FlightOperations({
           setBoards((old) => ({
             ...old,
             [key]: {
+              ...old[key],
+              checked,
               flights: old[key]?.flights ?? [],
               error: err instanceof Error ? err.message : '航班資料無法取得',
             },
@@ -88,7 +122,7 @@ export function FlightOperations({
       clearTimeout(timer);
       abort.abort();
     };
-  }, [key, waiting]);
+  }, [key, waiting, checked]);
   useEffect(() => {
     if (!waiting) return;
     const timer = setTimeout(() => setWaiting(0), (waiting + 1) * 1000);
@@ -97,26 +131,26 @@ export function FlightOperations({
   const inspect = useCallback((o: FlightOffer, open: boolean) => {
     setOpened((old) => (open ? [o, ...old.filter((a) => a !== o)] : old.filter((a) => a !== o)));
   }, []);
-  return <Context.Provider value={{ boards, inspect }}>{children}</Context.Provider>;
+  return <Context.Provider value={{ boards, marketing, known, pending, inspect }}>{children}</Context.Provider>;
 }
 
 export function useOperations() {
-  const { boards, inspect } = useContext(Context);
+  const { boards, marketing, known, pending, inspect } = useContext(Context);
   return {
     inspect,
-    terminal(
-      s: FlightSegment,
-      arrival = false,
-    ): { terminal: string; url?: string; date?: string } | undefined {
-      const original = arrival ? s.destinationTerminal : s.originTerminal;
-      const op = matchFlight(boards[routeKey(s)]?.flights ?? [], s);
-      const value = original || (arrival ? op?.arrival.terminal : op?.departure.terminal);
-      if (value) return { terminal: value, url: undefined };
-      const recent = boards[routeKey(s)]?.reference;
-      const other = arrival ? recent?.to : recent?.from;
-      if (other && recent)
-        return { terminal: other, url: 'https://aviationstack.com/', date: recent.date };
-      return terminalReference(s, arrival);
+    terminal(s: FlightSegment, arrival = false) {
+      return resolveTerminal(s, arrival, boards[routeKey(s)], known[routeKey(s)]);
+    },
+    terminalPending: (s: FlightSegment) => pending.has(routeKey(s)),
+    numbers(s: FlightSegment) {
+      const id = routeKey(s);
+      const board = boards[id];
+      const codeshares =
+        board?.codeshares ?? matchFlight(board?.flights ?? [], s)?.codeshares ?? [];
+      return {
+        codeshares,
+        marketing: (marketing[id] ?? []).filter((n) => !codeshares.includes(n)),
+      };
     },
     lookup(s: FlightSegment) {
       const board = boards[routeKey(s)];

@@ -25,15 +25,12 @@ const TRAVEL_CLASS_MAP: Record<CabinClass, string> = {
 };
 
 interface RawAirport {
-  terminal?: string | number;
   id?: string;
   name?: string;
   time?: string;
 }
 
 interface RawFlightSegment {
-  departure_terminal?: string | number;
-  arrival_terminal?: string | number;
   departure_airport?: RawAirport;
   arrival_airport?: RawAirport;
   duration?: number;
@@ -44,6 +41,7 @@ interface RawFlightSegment {
   flight_number?: string;
   legroom?: string;
   extensions?: string[];
+  plane_and_crew_by?: string;
 }
 
 interface RawLayover {
@@ -55,7 +53,7 @@ interface RawLayover {
 
 interface RawCarbonEmissions {
   this_flight?: number;
-  typical_for_route?: number;
+  typical_for_this_route?: number;
   difference_percent?: number;
 }
 
@@ -131,14 +129,14 @@ function normalizeCarbon(raw?: RawCarbonEmissions): CarbonEmissions | null {
   if (
     !raw ||
     typeof raw.this_flight !== 'number' ||
-    typeof raw.typical_for_route !== 'number'
+    typeof raw.typical_for_this_route !== 'number'
   ) {
     return null;
   }
 
   return {
     thisFlightKg: Math.round(raw.this_flight / 1000),
-    typicalKg: Math.round(raw.typical_for_route / 1000),
+    typicalKg: Math.round(raw.typical_for_this_route / 1000),
     differencePercent:
       typeof raw.difference_percent === 'number' ? raw.difference_percent : 0,
   };
@@ -196,16 +194,15 @@ function normalizeFlightItem(
   const segments: FlightSegment[] = (item.flights ?? []).map((seg) => ({
     airline: seg.airline ?? '未知航空',
     airlineLogo: seg.airline_logo,
+    operatedBy: seg.plane_and_crew_by,
     flightNumber: seg.flight_number ?? '',
     airplane: seg.airplane,
     travelClass: seg.travel_class,
     originCode: seg.departure_airport?.id ?? fallbackOrigin,
     originName: seg.departure_airport?.name ?? '',
-    originTerminal: (seg.departure_airport?.terminal ?? seg.departure_terminal)?.toString(),
     departureTime: seg.departure_airport?.time ?? '',
     destinationCode: seg.arrival_airport?.id ?? fallbackDestination,
     destinationName: seg.arrival_airport?.name ?? '',
-    destinationTerminal: (seg.arrival_airport?.terminal ?? seg.arrival_terminal)?.toString(),
     arrivalTime: seg.arrival_airport?.time ?? '',
     durationMinutes: typeof seg.duration === 'number' ? seg.duration : 0,
     legroom: seg.legroom,

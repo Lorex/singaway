@@ -77,6 +77,15 @@ export function fareTerms(
   });
   for (const text of clauses) {
     if (!text || /碳排|二氧化碳|排放量|溫室氣體|CO[2₂]|emission|carbon/i.test(text)) continue;
+    if (
+      /^(?:no (?:free )?(?:bags|baggage)(?: included)?|personal item only|不含行李|無免費行李|僅含個人物品)$/i.test(
+        text,
+      )
+    ) {
+      buckets.carry.push(/personal|個人物品/i.test(text) ? '僅含個人物品' : '不含免費手提行李');
+      buckets.checked.push('不含免費託運行李');
+      continue;
+    }
     if (/^(?:carry[- ]on only|僅含隨身行李)$/i.test(text)) {
       buckets.carry.push('含隨身行李');
       buckets.checked.push('不含託運行李');

@@ -1,6 +1,13 @@
 import assert from 'node:assert/strict';
 import { it } from 'node:test';
-import { flightServices, serviceKinds, serviceText, terminalLabel } from './flightServices';
+import {
+  flightServices,
+  isPoor,
+  serviceKinds,
+  servicesByFlight,
+  serviceText,
+  terminalLabel,
+} from './flightServices';
 
 it('distinguishes streaming on a personal device from on-demand video and live TV', () => {
   for (const [raw, label, kind] of [
@@ -39,9 +46,40 @@ it('shares common features and labels the flights that have a different service'
   );
 });
 
+it('lists the full services of each flight in the same order, without repeating shared ones', () => {
+  const { flights, shared } = servicesByFlight({
+    extensions: ['Free Wi-Fi', 'Meal provided', 'Checked baggage for a fee'],
+    segments: [
+      { flightNumber: 'A 1', extensions: ['Free Wi-Fi', 'In-seat USB outlet'], legroom: '31 in' },
+      { flightNumber: 'B 2', extensions: ['On-demand video', 'Free Wi-Fi', 'In-seat USB outlet'] },
+      { flightNumber: 'C 3', extensions: [] },
+    ],
+    layovers: [],
+  });
+  assert.deepEqual(
+    flights.map((items) => items.map((item) => item.text)),
+    [
+      ['椅距 31 英吋', '座椅 USB 插座', '免費 Wi-Fi'],
+      ['座椅 USB 插座', '免費 Wi-Fi', '隨選影音'],
+      [],
+    ],
+  );
+  assert.deepEqual(
+    shared.map((item) => item.text),
+    ['提供餐點'],
+  );
+});
+
 it('shows terminals only from supplied values', () => {
   assert.equal(terminalLabel('Terminal 1'), 'T1');
   assert.equal(terminalLabel('T2'), 'T2');
   assert.equal(terminalLabel('I'), 'I');
   assert.equal(terminalLabel(undefined), 'N/A');
+});
+
+it('marks only below-average conditions', () => {
+  for (const text of ['椅距 74 公分（較窄）', '無', '無（參考）', '另購', '不供餐', '不可退票'])
+    assert.equal(isPoor(text), true, text);
+  for (const text of ['椅距 79 公分（一般）', '付費 Wi-Fi', 'N/A', '1 × 23 kg', '免費選位', '無憂飛'])
+    assert.equal(isPoor(text), false, text);
 });

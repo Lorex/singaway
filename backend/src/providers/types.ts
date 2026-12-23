@@ -48,6 +48,8 @@ export interface BookingOptionsParams {
 export interface FlightSegment {
   airline: string;
   airlineLogo?: string;
+  /** Airline that provides the plane and the crew, when it is not the marketing airline. */
+  operatedBy?: string;
   flightNumber: string;
   airplane?: string;
   travelClass?: string;
@@ -77,7 +79,33 @@ export interface CarbonEmissions {
   differencePercent: number;
 }
 
+export interface BaggageGuide {
+  flightNumbers?: string[];
+  verifiedFamilies?: string[];
+  carrier: string;
+  cabin: CabinClass;
+  directOnly: boolean;
+  rules: { family: string; pieces: number | null; kgEach: number | null; totalKg: number | null }[];
+  standardKg?: number;
+  carryPieces?: number;
+  carryKgEach?: number;
+  carryTotalKg?: number;
+  carryCm?: number[];
+  carryLinearCm?: number;
+  carryIncluded?: 'yes' | 'extra' | 'varies';
+  personalKg?: number;
+  personalPieces?: number;
+  personalItem?: number[] | 'allowed' | 'none' | 'shared';
+  checkedCm?: number[];
+  linearCm?: number;
+  firstBag?: string;
+  secondBag?: string;
+  feeConditions?: string;
+  notes?: string;
+}
+
 export interface FlightOffer {
+  baggageGuide?: BaggageGuide;
   id: string;
   provider: ProviderId;
   isBest: boolean;

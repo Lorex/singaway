@@ -5,7 +5,7 @@ import type { SearchFormValues } from './SearchForm';
 
 const presetHints: Record<string, string> = {
   盡量紅眼: '凌晨起飛的班機排在前面，保留其他班機',
-  只要紅眼: '只顯示當地凌晨 00–06 起飛的班機',
+  只要紅眼: '只顯示當地凌晨 00:00–05:59 起飛的班機',
   不要鳥時段: '去程排除 18:00–23:59 起飛，回程排除 06:00–11:59 起飛',
 };
 
@@ -46,7 +46,7 @@ export function DepartureSlots({
             >
               {Object.entries(periods).map(([k, n]) => (
                 <option value={k} key={k}>
-                  {k === 'all' ? '不限時段' : n}
+                  {n}
                 </option>
               ))}
             </select>

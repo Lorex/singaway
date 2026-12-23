@@ -1,0 +1,485 @@
+[
+  {
+    "iata": "BR",
+    "name": "長榮航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.evaair.com/zh-tw/plan-and-book/fare-family/introducing-fare-family/"
+    ],
+    "notes": "限台灣往返列明的亞洲短程或歐美、紐澳長程。基本經濟艙按航程分區，競標升等、聯營及會員加贈行李另計。",
+    "rules": [
+      {"cabin":"economy","families":["Discount","輕省"],"from":["TW"],"to":["JP","KR","HK","MO","CN","TH","VN","PH","MY","SG","ID","KH","US","CA","GB","FR","DE","NL","AT","IT","AU","NZ"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Basic","基本"],"from":["TW"],"to":["JP","KR","HK","MO","CN","TH","VN","PH","MY","SG","ID","KH"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Basic","基本"],"from":["TW"],"to":["US","CA","GB","FR","DE","NL","AT","IT","AU","NZ"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["Standard","經典","Up","尊寵"],"from":["TW"],"to":["JP","KR","HK","MO","CN","TH","VN","PH","MY","SG","ID","KH","US","CA","GB","FR","DE","NL","AT","IT","AU","NZ"],"pieces":2,"kgEach":23},
+      {"cabin":"premium_economy","families":["*"],"from":["TW"],"to":["JP","KR","HK","MO","CN","TH","VN","PH","MY","SG","ID","KH","US","CA","GB","FR","DE","NL","AT","IT","AU","NZ"],"pieces":2,"kgEach":23},
+      {"cabin":"business","families":["*"],"from":["TW"],"to":["JP","KR","HK","MO","CN","TH","VN","PH","MY","SG","ID","KH","US","CA","GB","FR","DE","NL","AT","IT","AU","NZ"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "CI",
+    "name": "中華航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/baggage/checked-baggage"
+    ],
+    "notes": "華航自營航線。經濟艙按票價產品及航程區分，紐澳跨海航線另列。豪華經濟艙每件限重 28 公斤。",
+    "rules": [
+      {"cabin":"economy","families":["Discount","特惠"],"from":["TW"],"to":["JP","KR","HK","MO","CN","TH","VN","PH","MY","SG","ID","KH","US","CA","GB","FR","DE","NL","AT","IT","AU","NZ"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Basic","基本"],"from":["TW"],"to":["JP","KR","HK","MO","CN","TH","VN","PH","MY","SG","ID","KH"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Basic","基本"],"from":["TW"],"to":["US","CA","GB","FR","DE","NL","AT","IT","AU","NZ"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["Standard","標準","Flex","靈活"],"from":["TW"],"to":["JP","KR","HK","MO","CN","TH","VN","PH","MY","SG","ID","KH","US","CA","GB","FR","DE","NL","AT","IT","AU","NZ"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["Discount","特惠","Basic","基本"],"from":["AU"],"to":["NZ"],"pieces":0},
+      {"cabin":"economy","families":["Standard","標準","Flex","靈活"],"from":["AU"],"to":["NZ"],"pieces":1,"kgEach":23},
+      {"cabin":"premium_economy","families":["*"],"from":["TW"],"to":["JP","KR","HK","MO","CN","TH","VN","PH","MY","SG","ID","KH","US","CA","GB","FR","DE","NL","AT","IT","AU","NZ"],"pieces":2,"kgEach":28},
+      {"cabin":"business","families":["*"],"from":["TW"],"to":["JP","KR","HK","MO","CN","TH","VN","PH","MY","SG","ID","KH","US","CA","GB","FR","DE","NL","AT","IT","AU","NZ"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "JX",
+    "name": "星宇航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.starlux-airlines.com/en-AU/booking/product/fare-product",
+      "https://www.starlux-airlines.com/en-AU/booking/product/fare-product/by-piece-short-haul-route",
+      "https://www.starlux-airlines.com/en-AU/booking/product/fare-product/by-piece-hkg-mfm"
+    ],
+    "notes": "限台灣往返所列亞洲航點及美法航線，未納入港澳及混艙、停留行程。超值經濟艙短程與長程件數不同。",
+    "rules": [
+      {"cabin":"economy","families":["Limited","限量"],"from":["TW"],"to":["JP","KR","TH","VN","PH","MY","SG","ID","US","FR"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Saving","超值"],"from":["TW"],"to":["JP","KR","TH","VN","PH","MY","SG","ID"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Saving","超值"],"from":["TW"],"to":["US","FR"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["Basic","基本","Full","全額"],"from":["TW"],"to":["JP","KR","TH","VN","PH","MY","SG","ID","US","FR"],"pieces":2,"kgEach":23},
+      {"cabin":"premium_economy","families":["Saving","超值","Basic","基本","Full","全額"],"from":["TW"],"to":["JP","KR","TH","VN","PH","MY","SG","ID","US","FR"],"pieces":2,"kgEach":23},
+      {"cabin":"business","families":["Saving","超值","Basic","基本","Full","全額"],"from":["TW"],"to":["JP","KR","TH","VN","PH","MY","SG","ID","US","FR"],"pieces":2,"kgEach":32},
+      {"cabin":"first","families":["Full","全額"],"from":["TW"],"to":["JP","KR","TH","VN","PH","MY","SG","ID","US","FR"],"pieces":3,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "IT",
+    "name": "台灣虎航",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://static.tigerairtw.com/www/events/newservice_EN/index.html",
+      "https://static.tigerairtw.com/www/events/TTWprice_zh-tw/index.html"
+    ],
+    "notes": "限一般票價組合。tigersmart 和 tigerpro 含每航段 20 公斤託運額度，加購額度另計。",
+    "rules": [
+      {"cabin":"economy","families":["tigerlight"],"from":["TW"],"to":["JP","KR","MO","TH","VN","PH"],"pieces":0},
+      {"cabin":"economy","families":["tigersmart","tigerpro"],"from":["TW"],"to":["JP","KR","MO","TH","VN","PH"],"totalKg":20}
+    ]
+  },
+  {
+    "iata": "B7",
+    "name": "立榮航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.uniair.com.tw/rwd/CMS/service/luggage_information/"
+    ],
+    "notes": "僅台灣國內線經濟艙，國際轉接及會員額外額度另計。",
+    "rules": [
+      {"cabin":"economy","families":["*"],"from":["TW"],"to":["TW"],"totalKg":10}
+    ]
+  },
+  {
+    "iata": "AE",
+    "name": "華信航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.mandarin-airlines.com/content/%E6%A9%9F%E5%A0%B4%E6%9C%8D%E5%8B%99-2016100012-30"
+    ],
+    "notes": "僅台灣國內線經濟艙，轉接國際航班有特別規定。",
+    "rules": [
+      {"cabin":"economy","families":["*"],"from":["TW"],"to":["TW"],"totalKg":10}
+    ]
+  },
+  {
+    "iata": "CX",
+    "name": "國泰航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.cathaypacific.com/cx/zh_TW/book-a-trip/book-flights/new-economy-fares.html",
+      "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf"
+    ],
+    "notes": "限香港往返所列航點，排除紐西蘭特殊規定、團體票、聯營行程及會員額外額度。",
+    "rules": [
+      {"cabin":"economy","families":["Light","輕便"],"from":["HK"],"to":["TW","CN","JP","KR","TH","VN","MY","SG","PH","ID","KH","IN","AU","US","CA","GB","FR","IT","DE","AT","CH","NL","ES","AE"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Essential","標準","Flex","彈性"],"from":["HK"],"to":["TW","CN","JP","KR","TH","VN","MY","SG","PH","ID","KH","IN","AU","US","CA","GB","FR","IT","DE","AT","CH","NL","ES","AE"],"pieces":2,"kgEach":23},
+      {"cabin":"premium_economy","families":["*"],"from":["HK"],"to":["TW","CN","JP","KR","TH","VN","MY","SG","PH","ID","KH","IN","AU","US","CA","GB","FR","IT","DE","AT","CH","NL","ES","AE"],"pieces":2,"kgEach":23},
+      {"cabin":"business","families":["*"],"from":["HK"],"to":["TW","CN","JP","KR","TH","VN","MY","SG","PH","ID","KH","IN","AU","US","CA","GB","FR","IT","DE","AT","CH","NL","ES","AE"],"pieces":2,"kgEach":32},
+      {"cabin":"first","families":["*"],"from":["HK"],"to":["TW","CN","JP","KR","TH","VN","MY","SG","PH","ID","KH","IN","AU","US","CA","GB","FR","IT","DE","AT","CH","NL","ES","AE"],"pieces":3,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "UO",
+    "name": "香港快運航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.hkexpress.com/en-hk/plan-your-trip/fare-categories",
+      "https://www.hkexpress.com/zh-tw/plan-your-trip/fare-categories"
+    ],
+    "notes": "隨心飛與無憂飛皆限一件，不能把單件限重當作多件共用總額。",
+    "rules": [
+      {"cabin":"economy","families":["Ultra Lite","輕便飛","Lite","經濟飛"],"from":["HK"],"to":["TW","JP","KR","CN","TH","VN","PH","MY"],"pieces":0},
+      {"cabin":"economy","families":["Essential","隨心飛"],"from":["HK"],"to":["TW","JP","KR","CN","TH","VN","PH","MY"],"pieces":1,"kgEach":20},
+      {"cabin":"economy","families":["Max","無憂飛"],"from":["HK"],"to":["TW","JP","KR","CN","TH","VN","PH","MY"],"pieces":1,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "HX",
+    "name": "香港航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://content.hongkongairlines.com/en_US/fly-with-us/baggage/checkedbaggage",
+      "https://content.hongkongairlines.com/en_HK/valueadd/Fare_Options"
+    ],
+    "notes": "限香港往返區域 1、2、4、5，適用 2025 年 4 月 30 日起開立且同年 5 月 7 日起出發之一般票。Main 件數依區域而異。",
+    "rules": [
+      {"cabin":"economy","families":["Main","Main Economy Class"],"from":["HK"],"to":["CN","TW","JP","KR","VN","TH","ID","PW","LA","SG","MY","MV"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Main","Main Economy Class"],"from":["HK"],"to":["AU","CA","US"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["Basic","Basic Economy Class"],"from":["HK"],"to":["AU","CA","US"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Standard","Standard Economy Class","FlexiPlus","FlexiPlus Economy Class"],"from":["HK"],"to":["CN","TW","JP","KR","VN","TH","ID","PW","LA","SG","MY","MV","AU","CA","US"],"pieces":2,"kgEach":23},
+      {"cabin":"business","families":["Standard","Standard Business Class"],"from":["HK"],"to":["CN","TW","JP","KR","VN","TH","ID","PW","LA","SG","MY","MV","AU","CA","US"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "NX",
+    "name": "澳門航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.airmacau.com.mo/index.tw.html"
+    ],
+    "notes": "官網公開頁面未能確認各票價產品的託運額度，保留待查。",
+    "rules": []
+  },
+  {
+    "iata": "CA",
+    "name": "中國國際航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://webresource.airchina.com.cn/airchinacms/upload/materials/file/2026/01/08/5f23700d7850a4cbb7b31addb53e98f376432008.pdf"
+    ],
+    "notes": "依 2026 年 1 月 9 日自營航班計件制普通行李表，限中國大陸往返所列地區的直飛行程。跨國中轉、特殊身分類別另計。",
+    "rules": [
+      {"cabin":"economy","families":["无忧经济舱","無憂經濟艙","甄选经济舱","甄選經濟艙"],"from":["CN"],"to":["JP","HK","AU","NZ","US","CA","TW","MO","KR","SG","TH","VN","PH","ID","MY"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["悦选经济舱","悅選經濟艙"],"from":["CN"],"to":["JP","HK","AU","NZ","US","CA"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["悦选经济舱","悅選經濟艙"],"from":["CN"],"to":["TW","MO","KR","SG","TH","VN","PH","ID","MY"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["标准经济舱","標準經濟艙"],"from":["CN"],"to":["JP","HK","AU","NZ","US","CA","TW","MO","KR","SG","TH","VN","PH","ID","MY"],"pieces":1,"kgEach":23},
+      {"cabin":"business","families":["*"],"from":["CN"],"to":["JP","HK","AU","NZ","US","CA","TW","MO","KR","SG","TH","VN","PH","ID","MY"],"pieces":2,"kgEach":32},
+      {"cabin":"first","families":["*"],"from":["CN"],"to":["JP","HK","AU","NZ","US","CA","TW","MO","KR","SG","TH","VN","PH","ID","MY"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "MU",
+    "name": "中國東方航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://global.ceair.com/global/static/Announcement/BaggageService/checkinluggage02/CheckedBaggage002/index.html",
+      "https://global.ceair.com/global/en_static/Announcement/BaggageService/"
+    ],
+    "notes": "中國大陸國內線按總重計算。國際與港澳台航線限中國大陸直飛，按票種和地區對照，泰國另列。",
+    "rules": [
+      {"cabin":"economy","families":["*"],"from":["CN"],"to":["CN"],"totalKg":20},
+      {"cabin":"premium_economy","families":["*"],"from":["CN"],"to":["CN"],"totalKg":20},
+      {"cabin":"business","families":["*"],"from":["CN"],"to":["CN"],"totalKg":30},
+      {"cabin":"first","families":["*"],"from":["CN"],"to":["CN"],"totalKg":40},
+      {"cabin":"economy","families":["灵活经济舱","靈活經濟艙","Flexible Economy"],"from":["CN"],"to":["JP","AU","NZ","US","CA","SG","AE","TW","HK","MO","KR","MY","VN","PH","ID","TH"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["灵活经济舱","靈活經濟艙","Flexible Economy"],"from":["CN"],"to":["FR","DE","IT","GB","ES","NL","CH","AT"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["标准经济舱","標準經濟艙","Standard Economy"],"from":["CN"],"to":["JP","AU","NZ","US","CA","SG","AE"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["标准经济舱","標準經濟艙","Standard Economy"],"from":["CN"],"to":["TW","HK","MO","KR","MY","VN","PH","ID","FR","DE","IT","GB","ES","NL","CH","AT","TH"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["基础经济舱","基礎經濟艙","Basic Economy"],"from":["CN"],"to":["JP","AU","NZ","US","CA","SG","AE","TH"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["基础经济舱","基礎經濟艙","Basic Economy"],"from":["CN"],"to":["TW","HK","MO","KR","MY","VN","PH","ID","FR","DE","IT","GB","ES","NL","CH","AT"],"pieces":0},
+      {"cabin":"premium_economy","families":["*"],"from":["CN"],"to":["JP","AU","NZ","US","CA","SG","AE","TW","HK","MO","KR","MY","VN","PH","ID","FR","DE","IT","GB","ES","NL","CH","AT","TH"],"pieces":2,"kgEach":23},
+      {"cabin":"business","families":["*"],"from":["CN"],"to":["JP","AU","NZ","US","CA","SG","AE","TW","HK","MO","KR","MY","VN","PH","ID","FR","DE","IT","GB","ES","NL","CH","AT","TH"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "CZ",
+    "name": "中國南方航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.csair.com/cn/tourguide/booking/orders/order/lvkexuzhi/guoji/19slh3kppd5p4.shtml",
+      "https://csair.com/sg/en/tourguide/luggage_service/checked_luggage/free_checked/"
+    ],
+    "notes": "中國大陸直飛所列航點。精省比優惠少一件，基礎不含免費託運。土耳其航線的優享、靈活及優惠經濟艙限重與其他歐洲航線不同。",
+    "rules": [
+      {"cabin":"economy","families":["优享经济舱","優享經濟艙","灵活经济舱","靈活經濟艙","优惠经济舱","優惠經濟艙","Economy Full Flex","Economy Flex","Economy Standard"],"from":["CN"],"to":["JP","SG","AU","NZ","US","CA","AE"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["优享经济舱","優享經濟艙","灵活经济舱","靈活經濟艙","优惠经济舱","優惠經濟艙","Economy Full Flex","Economy Flex","Economy Standard"],"from":["CN"],"to":["TW","HK","MO","KR","MY","TH","VN","PH","ID","FR","DE","IT","GB","ES","NL","CH","AT"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["优享经济舱","優享經濟艙","灵活经济舱","靈活經濟艙","优惠经济舱","優惠經濟艙","Economy Full Flex","Economy Flex","Economy Standard"],"from":["CN"],"to":["TR"],"pieces":1,"kgEach":32},
+      {"cabin":"economy","families":["精省经济舱","精省經濟艙","Economy Saver"],"from":["CN"],"to":["JP","SG","AU","NZ","US","CA","AE"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["精省经济舱","精省經濟艙","Economy Saver"],"from":["CN"],"to":["TW","HK","MO","KR","MY","TH","VN","PH","ID","FR","DE","IT","GB","ES","NL","CH","AT","TR"],"pieces":0},
+      {"cabin":"economy","families":["基础经济舱","基礎經濟艙","Economy Light"],"from":["CN"],"to":["JP","SG","AU","NZ","US","CA","AE","TW","HK","MO","KR","MY","TH","VN","PH","ID","FR","DE","IT","GB","ES","NL","CH","AT","TR"],"pieces":0},
+      {"cabin":"business","families":["*"],"from":["CN"],"to":["JP","SG","AU","NZ","US","CA","AE","TW","HK","MO","KR","MY","TH","VN","PH","ID","FR","DE","IT","GB","ES","NL","CH","AT","TR"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "MF",
+    "name": "廈門航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.xiamenair.com/en-jp/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-en-jp%2Fchannels%2F10516.json"
+    ],
+    "notes": "限中國大陸往返所列國際與港澳台航點的一般旅客。Comfort 為一件 25 公斤，Standard 為一件 23 公斤。",
+    "rules": [
+      {"cabin":"economy","families":["Economy Flex"],"from":["CN"],"to":["TW","HK","MO","JP","KR","MY","SG","TH","PH","ID","VN","AU","US","CA","NL","FR"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["Economy Comfort"],"from":["CN"],"to":["TW","HK","MO","JP","KR","MY","SG","TH","PH","ID","VN","AU","US","CA","NL","FR"],"pieces":1,"kgEach":25},
+      {"cabin":"economy","families":["Economy Standard"],"from":["CN"],"to":["TW","HK","MO","JP","KR","MY","SG","TH","PH","ID","VN","AU","US","CA","NL","FR"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Economy Light"],"from":["CN"],"to":["TW","HK","MO","JP","KR","MY","SG","TH","PH","ID","VN","AU","US","CA","NL","FR"],"pieces":0},
+      {"cabin":"business","families":["*"],"from":["CN"],"to":["TW","HK","MO","JP","KR","MY","SG","TH","PH","ID","VN","AU","US","CA","NL","FR"],"pieces":2,"kgEach":32},
+      {"cabin":"first","families":["*"],"from":["CN"],"to":["TW","HK","MO","JP","KR","MY","SG","TH","PH","ID","VN","AU","US","CA","NL","FR"],"pieces":3,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "HU",
+    "name": "海南航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CN&LANGUAGE=IT&PAGE=TYXL&SITE=CBHZCBHZ"
+    ],
+    "notes": "只依國際品牌運價表列出直飛航線。日本線的 Light Economy 仍含一件行李，與港澳台和部分東南亞航線不同。",
+    "rules": [
+      {"cabin":"economy","families":["Light Economy"],"from":["CN"],"to":["TW","MO","HK","TH","MY","ID"],"pieces":0},
+      {"cabin":"economy","families":["Basic Economy","Standard Economy"],"from":["CN"],"to":["TW","MO","HK","TH","MY","ID"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Flexible Economy"],"from":["CN"],"to":["TW","MO","HK","TH","MY","ID"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["Light Economy"],"from":["CN"],"to":["JP"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Basic Economy","Standard Economy","Flexible Economy"],"from":["CN"],"to":["JP"],"pieces":2,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "ZH",
+    "name": "深圳航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://mobile.shenzhenair.com/file/baggagerules_cn.html"
+    ],
+    "notes": "限深航班號且自營之直飛行程，特價經濟艙比標準少一件。日本、卡達與其他亞洲地區不可混用。",
+    "rules": [
+      {"cabin":"economy","families":["无忧经济舱","無憂經濟艙","甄选经济舱","甄選經濟艙"],"from":["CN"],"to":["TW","MO","HK","TH","SG","ID","BN","KH","VN","MY","PH","KR","LA"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["悦选经济舱","悅選經濟艙","标准经济舱","標準經濟艙"],"from":["CN"],"to":["TW","MO","HK","TH","SG","ID","BN","KH","VN","MY","PH","KR","LA"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["特价经济舱","特價經濟艙"],"from":["CN"],"to":["TW","MO","HK","TH","SG","ID","BN","KH","VN","MY","PH","KR","LA","GB","ES"],"pieces":0},
+      {"cabin":"economy","families":["无忧经济舱","無憂經濟艙","甄选经济舱","甄選經濟艙","悦选经济舱","悅選經濟艙","标准经济舱","標準經濟艙"],"from":["CN"],"to":["JP","QA"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["特价经济舱","特價經濟艙"],"from":["CN"],"to":["JP","QA"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["无忧经济舱","無憂經濟艙","甄选经济舱","甄選經濟艙","悦选经济舱","悅選經濟艙","标准经济舱","標準經濟艙"],"from":["CN"],"to":["GB","ES"],"pieces":1,"kgEach":23},
+      {"cabin":"business","families":["*"],"from":["CN"],"to":["TW","MO","HK","TH","SG","ID","BN","KH","VN","MY","PH","KR","LA","JP","QA","GB","ES"],"pieces":2,"kgEach":32},
+      {"cabin":"economy","families":["*"],"from":["CN"],"to":["CN"],"totalKg":20},
+      {"cabin":"business","families":["*"],"from":["CN"],"to":["CN"],"totalKg":30}
+    ]
+  },
+  {
+    "iata": "3U",
+    "name": "四川航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.sichuanair.com/affiche/702.html",
+      "https://serviceapp.sichuanair.com/views/staticinfo/static4fe7724a41f14a779a63107e1b537fde.html"
+    ],
+    "notes": "依 2024 年 4 月 2 日起國際及地區航線公告。限定自營直飛，聯程或混艙需按整張票另查。",
+    "rules": [
+      {"cabin":"economy","families":["增值经济舱","增值經濟艙"],"from":["CN"],"to":["HK","MO","TW","JP","KR","SG","MY","VN","TH","ID","AE","TR","AU"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["标准经济舱","標準經濟艙"],"from":["CN"],"to":["HK","MO","TW","JP","KR","SG","MY","VN","TH","ID","AE","TR","AU"],"pieces":1,"kgEach":23},
+      {"cabin":"business","families":["*"],"from":["CN"],"to":["HK","MO","TW","JP","KR","SG","MY","VN","TH","ID","AE","TR","AU"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "SC",
+    "name": "山東航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.sda.cn/uploads/2/BaggageService.pdf",
+      "https://www.sda.cn/baggageServe/free/2907.html"
+    ],
+    "notes": "中國大陸國內線按總重計算，國際與港澳台自營直飛按件。日本為獨立的區域規則。",
+    "rules": [
+      {"cabin":"economy","families":["*"],"from":["CN"],"to":["CN"],"totalKg":20},
+      {"cabin":"business","families":["*"],"from":["CN"],"to":["CN"],"totalKg":30},
+      {"cabin":"premium_economy","families":["*"],"from":["CN"],"to":["CN"],"totalKg":20},
+      {"cabin":"economy","families":["*"],"from":["CN"],"to":["JP"],"pieces":2,"kgEach":23},
+      {"cabin":"economy","families":["*"],"from":["CN"],"to":["TW","HK","MO","KR","TH","VN","ID","SG","MY"],"pieces":1,"kgEach":23},
+      {"cabin":"business","families":["*"],"from":["CN"],"to":["TW","HK","MO","KR","TH","VN","ID","SG","MY","JP"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "9C",
+    "name": "春秋航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.ch.com/News/462b2ba6e3544d45bca897321b1aa4cb.html",
+      "https://flights.ch.com/baggage-rule"
+    ],
+    "notes": "限 9C 實際承運且 2026 年 3 月 29 日起開票。優選飛有含行李及不含行李兩種，未明示時不套用。",
+    "rules": [
+      {"cabin":"economy","families":["超惠飞","超惠飛"],"from":["CN"],"to":["CN","HK","MO","TW","JP","KR","TH","SG","MY","VN"],"pieces":0},
+      {"cabin":"economy","families":["尊享飞","尊享飛","尊享飞PLUS","尊享飛PLUS","商务经济座","商務經濟座"],"from":["CN"],"to":["CN","HK","MO","TW","JP","KR","TH","SG","MY","VN"],"totalKg":20}
+    ]
+  },
+  {
+    "iata": "HO",
+    "name": "吉祥航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.juneyaoair.com/flight-readiness/baggage/baggage-free",
+      "https://global.juneyaoair.com/checkedBaggage"
+    ],
+    "notes": "部分特價與低碳票種的託運權益不同，官網一般規定未能確認現行各票種的完整對照。",
+    "rules": []
+  },
+  {
+    "iata": "FU",
+    "name": "福州航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.fuzhou-air.cn/fecms.pub.bucket.fu/FUYZ0416.pdf#page=56"
+    ],
+    "notes": "經濟艙有 R 艙及其他特殊產品例外，尚無足夠資料由票價名稱判別。",
+    "rules": []
+  },
+  {
+    "iata": "GS",
+    "name": "天津航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.tianjin-air.com/dotCms/webfile/upload/2026/03-30/17-08-2704471598432509.pdf"
+    ],
+    "notes": "一般經濟艙依訂位代碼分為 20 公斤或不含託運，僅靠艙等無法判定。",
+    "rules": []
+  },
+  {
+    "iata": "DA",
+    "name": "德安航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.dailyair.com.tw/dailyair/page/Downloads/20260304%20%20%E5%9C%8B%E5%85%A7%E7%B7%9A%E8%88%AA%E7%A9%BA%E4%B9%98%E5%AE%A2%E9%81%8B%E9%80%81%E5%AE%9A%E5%9E%8B%E5%8C%96%E5%A5%91%E7%B4%84.pdf#page=10"
+    ],
+    "notes": "限台灣國內線一般付費成人旅客，依國內線航空乘客運送定型化契約。",
+    "rules": [
+      {"cabin":"economy","families":["*"],"from":["TW"],"to":["TW"],"totalKg":10}
+    ]
+  },
+  {
+    "iata": "BI",
+    "name": "汶萊皇家航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.flyroyalbrunei.com/taipei/en/information/checked-baggage/"
+    ],
+    "notes": "按旅客託運總重計算。單件不超過 32 公斤，商務艙 40 公斤為總額。",
+    "rules": [
+      {"cabin":"economy","families":["RB Super Saver"],"from":["BN"],"to":["TW","HK","CN","JP","KR","TH","SG","MY","AU","GB","PH","ID","VN"],"totalKg":20},
+      {"cabin":"economy","families":["RB Saver"],"from":["BN"],"to":["TW","HK","CN","JP","KR","TH","SG","MY","AU","GB","PH","ID","VN"],"totalKg":25},
+      {"cabin":"economy","families":["RB Value","RB Flexi"],"from":["BN"],"to":["TW","HK","CN","JP","KR","TH","SG","MY","AU","GB","PH","ID","VN"],"totalKg":30},
+      {"cabin":"business","families":["*"],"from":["BN"],"to":["TW","HK","CN","JP","KR","TH","SG","MY","AU","GB","PH","ID","VN"],"totalKg":40}
+    ]
+  },
+  {
+    "iata": "OM",
+    "name": "蒙古航空 MIAT",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://miat.com/en/856/checked-baggage",
+      "https://miat.com/en/1263/baggage-charge"
+    ],
+    "notes": "限蒙古往返所列地區的主要自營國際直飛，排除跨航司聯程、共掛及國內線。",
+    "rules": [
+      {"cabin":"economy","families":["*"],"from":["MN"],"to":["DE","RU","CN","KR","HK","JP"],"pieces":1,"kgEach":23},
+      {"cabin":"business","families":["*"],"from":["MN"],"to":["DE","RU","CN","KR","HK","JP"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "HY",
+    "name": "烏茲別克航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.uzairways.com/en/free-baggage-allowance-class-service"
+    ],
+    "notes": "限所列直飛，排除土耳其及沙烏地阿拉伯等城市例外。經濟艙 Comfort 依目的地與 Express 航班而異，暫不套用。",
+    "rules": [
+      {"cabin":"economy","families":["Lite"],"from":["UZ"],"to":["UZ","DE","GB","FR","IT","JP","KR","KZ","TJ","KG","US","CN","RU","AE","IN"],"pieces":0},
+      {"cabin":"economy","families":["Smart"],"from":["UZ"],"to":["UZ","DE","GB","FR","IT","JP","KR","KZ","TJ","KG","US","CN","RU","AE","IN"],"pieces":1,"kgEach":23},
+      {"cabin":"business","families":["Pro"],"from":["UZ"],"to":["UZ","DE","GB","FR","IT","JP","KR","KZ","TJ","KG","US","CN","RU","AE","IN"],"pieces":1,"kgEach":32},
+      {"cabin":"business","families":["Elite"],"from":["UZ"],"to":["UZ","DE","GB","FR","IT","JP","KR","KZ","TJ","KG","US","CN","RU","AE","IN"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "DV",
+    "name": "SCAT 航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.scat.kz/en/luggage-and-hand-luggage/luggage/"
+    ],
+    "notes": "限哈薩克往返所列國家的直飛，排除伊斯坦堡、烏魯木齊與補貼航班。",
+    "rules": [
+      {"cabin":"economy","families":["Light"],"from":["KZ"],"to":["KR","GE","AE","UZ","RU","CZ","DE"],"pieces":0},
+      {"cabin":"economy","families":["Optimum"],"from":["KZ"],"to":["KR","GE","AE","UZ","RU","CZ","DE"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Flex"],"from":["KZ"],"to":["KR","GE","AE","UZ","RU","CZ","DE"],"pieces":2,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "FS",
+    "name": "FlyArystan",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.flyarystan.com/en/fare-bundles",
+      "https://www.go.flyarystan.com/tpost/bnxfcyf7p1-rules-for-the-transportation-of-checked"
+    ],
+    "notes": "限國際線一般套票，排除阿拉木圖與阿斯塔納間的國內特別組合。",
+    "rules": [
+      {"cabin":"economy","families":["Standard"],"from":["KZ"],"to":["GE","AZ","UZ","KG","TR","AE","IN"],"pieces":0},
+      {"cabin":"economy","families":["Comfort"],"from":["KZ"],"to":["GE","AZ","UZ","KG","TR","AE","IN"],"totalKg":20},
+      {"cabin":"economy","families":["Comfort Plus"],"from":["KZ"],"to":["GE","AZ","UZ","KG","TR","AE","IN"],"totalKg":32}
+    ]
+  },
+  {
+    "iata": "KC",
+    "name": "阿斯塔納航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://ir.airastana.com/en/about-us/company-news/air-astana-introduces-new-baggage-policy/"
+    ],
+    "notes": "官網公告按票價有一件或兩件之別，尚無足夠資料確認目前票價產品的對照名稱。",
+    "rules": []
+  },
+  {
+    "iata": "T5",
+    "name": "土庫曼航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://turkmenistanairlines.tm/en/information/show/information%20about%20hand%20baggage%20on%20international%20flights"
+    ],
+    "notes": "僅採國際線專頁公告的計件額度，未將遺失行李說明中的平均重量套用於此。",
+    "rules": [
+      {"cabin":"economy","families":["*"],"from":["TM"],"to":["TR","GB","DE","TH","CN","IN","AE","RU"],"pieces":1,"kgEach":23},
+      {"cabin":"premium_economy","families":["*"],"from":["TM"],"to":["TR","GB","DE","TH","CN","IN","AE","RU"],"pieces":2,"kgEach":23},
+      {"cabin":"business","families":["*"],"from":["TM"],"to":["TR","GB","DE","TH","CN","IN","AE","RU"],"pieces":2,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "SZ",
+    "name": "索蒙航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://somonair.com/en/baggage?data=9&destination=23"
+    ],
+    "notes": "官網逐城市公布，僅列杜尚別與塔什干間的國際直飛。",
+    "rules": [
+      {"cabin":"economy","families":["*"],"from":["TJ"],"to":["UZ"],"totalKg":20},
+      {"cabin":"business","families":["*"],"from":["TJ"],"to":["UZ"],"totalKg":30}
+    ]
+  },
+  {
+    "iata": "HB",
+    "name": "大灣區航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://greaterbay-airlines.com/tw/en_TW/book/flying-with-us/fare-options.html",
+      "https://greaterbay-airlines.com/tw/zh_TW/book/flying-with-us/fare-options.html"
+    ],
+    "notes": "特選飛、自在飛及鍾意飛均為兩件共用總重，另有單件上限 32 公斤。好想飛含一件，優惠飛需另購。",
+    "rules": [
+      {"cabin":"premium_economy","families":["Premium Go","特選飛"],"from":["HK"],"to":["TW","JP","CN","TH","KR"],"pieces":2,"totalKg":40},
+      {"cabin":"economy","families":["Flex Go","自在飛"],"from":["HK"],"to":["TW","JP","CN","TH","KR"],"pieces":2,"totalKg":40},
+      {"cabin":"economy","families":["Value Go","鍾意飛"],"from":["HK"],"to":["TW","JP","CN","TH","KR"],"pieces":2,"totalKg":30},
+      {"cabin":"economy","families":["Go Go","好想飛"],"from":["HK"],"to":["TW","JP","CN","TH","KR"],"pieces":1,"kgEach":20},
+      {"cabin":"economy","families":["Go Go Promo","優惠飛"],"from":["HK"],"to":["TW","JP","CN","TH","KR"],"pieces":0}
+    ]
+  }
+]

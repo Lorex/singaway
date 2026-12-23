@@ -1,0 +1,81 @@
+import { Backpack, BaggageClaim, Luggage } from 'lucide-react';
+import { isPoor } from '../utils/flightServices';
+import type { QuoteGuide } from '../utils/baggageGuide';
+import {
+  compactBaggage,
+  dimensions,
+  familyFloor,
+  faresWithBags,
+  referenceFields,
+} from '../utils/baggageGuide';
+
+export function BaggageInfo({
+  title,
+  carry,
+  checked,
+  guide,
+  status = 'N/A',
+}: {
+  title: string;
+  carry: string;
+  checked: string;
+  guide?: QuoteGuide;
+  status?: string;
+}) {
+  const details = referenceFields(guide);
+  const { hand, hold, reference } = compactBaggage(carry, checked, guide);
+  const checkedLabel = checked ? hold : status;
+  const others = faresWithBags(checked, guide);
+  const rows = [
+    {
+      icon: Backpack,
+      title: '個人物品',
+      value: details.personalAllowance || (carry === '僅含個人物品' ? '已含' : 'N/A'),
+      detail: details.personalSize,
+    },
+    {
+      icon: Luggage,
+      title: '手提行李',
+      value: hand,
+      detail: dimensions(guide?.carryCm, guide?.carryLinearCm),
+      terms: (hand === '另購' || hand === 'N/A' || carry.includes('、')) && carry,
+    },
+    {
+      icon: BaggageClaim,
+      title: '託運行李',
+      value: checkedLabel,
+      detail: hold !== '無' && details.size,
+      terms: others
+        ? [others, details.fee && '加購首件 ' + details.fee].filter(Boolean).join('。')
+        : checked.startsWith('至少含')
+        ? familyFloor(guide)?.detail
+        : checked
+          ? (['另購', '依航段', 'N/A'].includes(hold) || checked.includes('、')) &&
+            checked.replace('（參考）', '')
+          : [details.fee && '首件 ' + details.fee, guide?.secondBag && '第二件 ' + guide.secondBag]
+              .filter(Boolean)
+              .join(' · '),
+    },
+  ];
+  return (
+    <section className="bag-info">
+      <strong>
+        {title}
+        {reference && <small>參考</small>}
+      </strong>
+      {rows.map(({ icon: Icon, title, value, detail, terms }) => (
+        <div className="bag-rule" key={title}>
+          <Icon size={15} aria-hidden="true" />
+          <span>{title}</span>
+          <b className={isPoor(value) ? 'is-poor' : undefined}>{value}</b>
+          {detail && <small>{detail}</small>}
+          {terms && <small>{terms}</small>}
+        </div>
+      ))}
+      {guide?.marketingMismatch && (
+        <p>平台銷售班號不同，以上參考額度以實際票面為準。</p>
+      )}
+      {guide?.notes && <p>{guide.notes}</p>}
+    </section>
+  );
+}

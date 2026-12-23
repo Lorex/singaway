@@ -63,7 +63,8 @@ if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 
 ## 本機儲存
 
-- 第一次儲存星號時，後端會自動建立 `backend/data/singaway.sqlite`。執行後端的使用者需有該目錄的寫入權限。此檔案及 SQLite 暫存檔已排除於 Git 之外。
+- `npm run install:all` 會在安裝後端時建立 `backend/data/singaway.sqlite`，並從專案內的 JSON 匯入行李對照表。這一步不需要外部 API 金鑰。安裝與執行時，使用者都需要該目錄的寫入權限。SQLite 檔案與暫存檔已排除於 Git 之外。
+- 更新行李資料後，可在根目錄執行 `npm --prefix backend run seed:baggage`。開發及正式啟動後端前也會檢查資料版本，更新時保留星號收藏。
 - 星號依瀏覽器 Cookie 區分。重新啟動後端仍會保留資料，換瀏覽器或清除 Cookie 後則無法讀取原本的星號。搜尋偏好、搜尋紀錄和目的地收藏另存在該瀏覽器。
 - 備份 SQLite 前先停止後端，再複製資料庫檔案。還原時也要使用原本的瀏覽器 Cookie 才能對應到原有收藏。
 

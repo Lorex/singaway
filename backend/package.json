@@ -4,6 +4,10 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "seed:baggage": "node scripts/seed-baggage.mjs",
+    "postinstall": "npm run seed:baggage",
+    "predev": "npm run seed:baggage",
+    "prestart": "npm run seed:baggage",
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
     "start": "node dist/index.js",

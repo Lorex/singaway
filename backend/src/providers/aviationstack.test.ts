@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { it } from 'node:test';
-import { parseBoard } from './aviationstack.js';
+import { openCodeshares } from '../codeshares.js';
+import { parseBoard, resolveCodeshares } from './aviationstack.js';
 
 it('reads future departure boards and codeshares, skipping other airports and dates', () => {
   const row = {
@@ -95,4 +96,95 @@ it('narrows a carrier schedule by market, date and codeshare and never copies an
   assert.equal(matchingFlights(rows, { ...q, date: '2027-01-06' }).length, 0);
   assert.deepEqual(recentTerminals([row], q), { date: q.date, from: '2', to: 'I' });
   assert.equal(recentTerminals([row], { ...q, flightNumber: 'CI128' }), undefined);
+});
+
+const oka = {
+  origin: 'OKA',
+  destination: 'TPE',
+  date: '2027-01-11',
+  flightNumber: 'CI121',
+  departureTime: '11:55',
+};
+const today = '2026-12-23';
+function departure(iataNumber: string, shared?: string, time = '11:55') {
+  return {
+    departure: { iataCode: 'OKA', scheduledTime: oka.date + ' ' + time + ':00', gate: '42' },
+    arrival: { iataCode: 'TPE' },
+    flight: { iataNumber },
+    codeshared: shared ? { flight: { iataNumber: shared } } : null,
+  };
+}
+function board(...rows: unknown[]) {
+  return { flights: parseBoard(rows, oka.origin, oka.date), fetchedAt: new Date().toISOString() };
+}
+
+it('checks a sales number against the partner schedule and indexes only explicit pairs both ways', async (t) => {
+  const cache = openCodeshares(':memory:');
+  t.after(() => cache.close());
+  const calls: string[] = [];
+  const result = await resolveCodeshares(
+    { ...oka, marketedAs: ['JL 5133', 'jl5133', 'CI0121'] },
+    today,
+    async ({ flightNumber }) => {
+      calls.push(flightNumber);
+      return flightNumber === 'CI121'
+        ? board(departure('CI121'))
+        : board(departure('JL5133', 'CI121'), departure('JL5135', 'CI123', '20:25'));
+    },
+    cache,
+  );
+  assert.deepEqual(calls, ['CI121', 'JL5133']);
+  assert.deepEqual(result.codeshares, ['JL5133']);
+  assert.equal(result.flights?.[0].flightNumber, 'CI121');
+  assert.deepEqual(cache.get(oka), ['JL5133']);
+  assert.deepEqual(cache.get({ ...oka, flightNumber: 'JL5133' }), ['CI121']);
+  assert.deepEqual(cache.get({ ...oka, date: '2027-01-12' }), []);
+  assert.deepEqual(cache.get({ ...oka, destination: 'KHH' }), []);
+  assert.deepEqual(cache.get({ ...oka, departureTime: '12:10' }), []);
+  assert.deepEqual(cache.get({ ...oka, flightNumber: 'CI123', departureTime: '20:25' }), [
+    'JL5135',
+  ]);
+  const again = await resolveCodeshares(oka, today, async () => board(departure('CI121')), cache);
+  assert.deepEqual(again.codeshares, ['JL5133']);
+});
+
+it('queries a declared partner once and keeps the primary flight if the reverse lookup fails', async () => {
+  const calls: string[] = [];
+  const result = await resolveCodeshares(
+    { ...oka, flightNumber: 'JL5133' },
+    today,
+    async ({ flightNumber }) => {
+      calls.push(flightNumber);
+      if (flightNumber === 'CI121') return { error: '航班資料查詢限流', retryAfter: 60 };
+      return board(departure('JL5133', 'CI121'));
+    },
+  );
+  assert.deepEqual(calls, ['JL5133', 'CI121']);
+  assert.deepEqual(result.codeshares, ['CI121']);
+  assert.equal(result.flights?.[0].departure.gate, '42');
+});
+
+it('rejects links based solely on a marketed number, departure time or another service', async () => {
+  const result = await resolveCodeshares(
+    { ...oka, marketedAs: ['JL5133'] },
+    today,
+    async ({ flightNumber }) =>
+      flightNumber === 'CI121'
+        ? board(departure('CI121'))
+        : board(
+            departure('JL5133'),
+            departure('JL5133', 'CI121', '20:25'),
+            departure('JL5133', 'CI123'),
+          ),
+  );
+  assert.deepEqual(result.codeshares, []);
+});
+
+it('deduplicates multiple future and live aliases and ignores the primary number', () => {
+  const [row] = board({
+    ...departure('CI121'),
+    codeshared: [{ flight: { iataNumber: 'JL5133' } }, { flight: { iataNumber: 'CI0121' } }],
+    flight: { iata: 'CI121', codeshared: [{ flight_iata: 'jl 5133' }, { flight_iata: 'MH5597' }] },
+  }).flights;
+  assert.deepEqual(row.codeshares, ['JL5133', 'MH5597']);
 });

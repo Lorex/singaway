@@ -26,7 +26,8 @@
 | GET | `/airports?q=福岡` | 從本機機場資料查詢最多 10 筆建議 |
 | POST | `/flights/search` | 查詢指定航段的航班與價格 |
 | PUT | `/flights/star` | 設定或取消目前瀏覽器的星號航班 |
-| POST | `/flights/operations` | 依指定班號、機場和日期補充航班資料，詳見 [AviationStack 串接](aviationstack.md) |
+| POST | `/flights/operations` | 按班號、機場和日期查航班。可傳當地出發時間 `departureTime` 與銷售班號 `marketedAs` 反查，回傳 `codeshares`。詳見 [AviationStack 串接](aviationstack.md) |
+| POST | `/flights/terminals` | 查清單上各班次的航廈。傳入 `flights`（1 至 300 筆的 `origin`、`destination`、`date`、`flightNumber`）與 `refresh`，依序回傳 `terminals`。詳見[航廈查詢](aviationstack.md#航廈查詢) |
 | POST | `/flights/booking-options` | 使用訂票權杖或指定班次查詢平台、方案、票規與訂票連結 |
 
 前端在載入或開啟搜尋設定時檢查 `/providers/status`。連線失敗時自動重試兩次，仍無法連線時提供手動重試。設定狀態只表示後端是否有金鑰，未驗證供應商額度。
@@ -82,10 +83,18 @@
 
 - 將 `price` 視為查詢人數的總報價。[FarePrice](../frontend/src/components/FarePrice.tsx) 預設顯示總價。多人時在詳情中顯示總價除以人數的算式，右側金額在懸停或鍵盤聚焦時顯示算式。金額顯示到整數，四捨五入時使用 ≈。單人查詢只顯示一個金額。排序與價格篩選使用總報價。
 - 混艙合計使用兩筆同幣別單程原始報價相加，再計算每人均價。任一報價缺失或幣別不同時合計為 N/A。平台自行提供的分開開票方案，依 `tickets.departing` 與 `tickets.returning` 逐張呈現。選位、加購行李等費用另列。
-- 使用回傳的機場、航廈、機型、椅距、`extensions`、行李政策與方案票規。缺少航廈或比較表欄位時顯示 N/A。碳排放欄位保留於資料層。詳見[機上服務對照](flight-services.md)與[訂票方案文件](https://serpapi.com/google-flights-booking-options)。
-- 詳情與機上服務提示共用 `cabinSummary`。依各班次 `flights[].travel_class` 顯示搭乘艙等，同艙合併，不同艙或部分缺漏時按班號列出。缺值顯示 N/A，不以搜尋條件補值。訂位代碼與票價基礎碼的限制詳見[艙等與票規](fare-rules.md)。
+- 使用回傳的機場、機型、椅距、`extensions`、行李政策與方案票規。缺少比較表欄位時顯示 N/A。碳排放欄位保留於資料層。詳見[機上服務對照](flight-services.md)與[訂票方案文件](https://serpapi.com/google-flights-booking-options)。
+- 航班列表、詳情和旅程時間線共用 `resolveTerminal`。依序採用同日同班的航班動態、資料庫中同日同班的航廈、其他日期的同班航廈、同航司同航線一致的航廈，最後才是[機場與航司的常用航廈](aviationstack.md#資料可信度)。空白和 `N/A` 等占位文字會略過。清單上的班次透過 `/flights/terminals` 按航線批次查詢，收合時也會顯示航廈。登機門與動態仍在選擇或展開後才查。
+- 艙等由 `cabinSummary` 依各班次 `flights[].travel_class` 產生。航班詳情在每段各自標示。行李提示與直飛的機上服務提示顯示整段摘要，同艙合併，不同艙或部分缺漏時按班號列出。缺值顯示 N/A，不以搜尋條件補值。訂位代碼與票價基礎碼的限制詳見[艙等與票規](fare-rules.md)。
 - 航班詳情只取同幣別且有報價的最低價方案，同價時取第一筆。先依整組票價選擇方案，再依方向讀取分開開票的 `departing` 或 `returning`。行李列只顯示隨身和託運條件，含行李加購費。票價與方案名稱保留在比價區。
-- 有訂票報價時，各方案僅使用自己的 `baggage_prices` 和 `extensions`。未列託運時顯示「託運資料未提供」，明確排除才顯示「不含託運行李」。不以共用規定或其他方案補值。沒有可用報價時，詳情才依序讀取方向、全程共用規定和班次資訊。件數、每件限重、總重及費用均依票規保留。
+- 各平台讀取自己的 `baggage_prices` 和 `extensions`。分開開票時各自讀取去回票，額度不同或有一程缺資料時分列。手提和託運分別比較，僅同類單位可直接比較的數值差異標為橘色，未知與「至少」不視為確定差異。沒有可用報價時，詳情才依序讀取方向、全程共用規定和班次資訊。收合的航班卡片不顯示行李。旅程時間線只讀已取得的報價，滑過班次時不另發查詢。
+
+### 行李對照表
+
+- [初始化腳本](../backend/scripts/seed-baggage.mjs)由後端 `postinstall`、`predev`、`prestart` 呼叫。可用 `npm --prefix backend run seed:baggage` 手動執行。資料以版控內的 JSON 為準。檢查欄位、機場國別與規則後，依 `baggage_seed` 的版本雜湊判斷是否需要交易式更新。行李表與星號共用 SQLite 檔案，匯入只改寫行李表。
+- `baggage_airlines` 保存航司、查核日與來源。`baggage_rules` 按航司、艙等、起訖國家或地區、票種展開。預設雙向，`oneWay` 限單向。`pieces` 為件數，`kgEach` 為每件限重，`totalKg` 為合計限重。`baggage_cabins` 另存手提、個人物品、託運限制與航線例外。`baggage_reference` 分開保存兩組比較網站數據。`baggage_airports` 依 [OurAirports](https://ourairports.com/data/) 整理機場代碼及國別，排除停用、缺值或國別有歧義的機場。
+- [後端查表](../backend/src/baggagePolicy.ts)在回傳 SerpApi 搜尋結果時依航班號前綴、機場與實際艙等附上選填的 `baggageGuide`。艙等欄位缺漏時，限查表參考可使用該段搜尋艙等。多航段逐段查表。轉機時需航段相連且所有班次查表結果一致。模擬、搜尋結果明示由其他航司執飛或共掛、查表失敗時不附上規則。沒有額外對外查詢。
+- [前端比對](../frontend/src/utils/baggageGuide.ts)優先保留報價中的重量、付費或排除條款。缺少額度時，比對 `optionTitle` 與完整票種別名，可去除英文艙等前綴。`*` 只用於該航線和艙等不分票種的規則。部分規則限航空公司直售。有銷售班號時依各段完整班號核對。若僅訂票方案的 `marketedAs` 與所選班次不同，保留搜尋航班的艙等限制與已驗證的票種下限，提示核對票面。這時不套用平台票種名稱、不用其他航司的單件限重補全已列出的託運條款，直售限定規則也不適用。已確認免費件數時可用一致的單件限重補公斤數。華航與長榮經濟艙另用 `verifiedFamilies` 核對完整票種集合。只有該航線查齊所有列明票種，且都含免費託運並有一致的每件限重時，才可顯示最低件數與「至少」。不能把單件規格當成免費件數，也不能把總重當成每件重量。票種不明，但該航線與艙等已收錄不含託運的票種時，顯示「無」並標示參考，明細以 `faresWithBags` 列出含託運的票種。沒有任何票種資料才顯示 N/A。詳見[收錄清單](baggage-catalog.md)與[票規來源](fare-rules.md)。
 
 ### 旅程總覽與本機資料
 
@@ -97,7 +106,70 @@
 
 航段標題可編輯機場與日期，來回的機場會同步反向更新。反轉按鈕只交換起訖，去回日期、艙等與時段保留。結果頁改成多航段時先由原行程產生兩段，可新增至四段。單程與來回由第一段起訖還原。
 
-`slots` 依行程順序存放 `all`、`prefer_redeye`、`redeye`、`morning`、`afternoon`、`evening`、`exclude_evening`、`exclude_morning`。各時段以出發機場當地時間 00、06、12、18 時為含起點的分界。前端按該段第一班的起飛時間篩選。「只要紅眼」使用 `redeye` 限定凌晨班次。「盡量紅眼」使用 `prefer_redeye`，保留其他時段，先按是否凌晨起飛分組，再套用使用者選擇的排序方式。任一班次凌晨起飛即顯示月亮圖示。「不要鳥時段」對去程套用 `exclude_evening`（排除 18:00 至午夜前），回程套用 `exclude_morning`（排除 06:00 至中午前）。兩程均保留凌晨時段，並沿用原排序。快速選項見 [journey.ts](../frontend/src/utils/journey.ts)。搜尋草稿存於 `singaway.form.v1`，過期時以預設出發日為基準順延並保留間隔。草稿只包含搜尋條件。
+`slots` 依行程順序存放 `all`、`prefer_redeye`、`redeye`、`morning`、`afternoon`、`evening`、`exclude_evening`、`exclude_morning`。各時段以出發機場當地時間 00、06、12、18 時為含起點的分界。前端按該段第一班的起飛時間篩選。「只要紅眼」使用 `redeye` 限定凌晨班次。「紅眼優先」與來回快速選項「盡量紅眼」使用 `prefer_redeye`，保留其他時段，先按是否凌晨起飛分組，再套用使用者選擇的排序方式。任一班次凌晨起飛即顯示月亮圖示。「避開早班」和「避開晚班」分別對應 `exclude_morning` 與 `exclude_evening`。「不要鳥時段」對去程套用 `exclude_evening`（排除 18:00 至午夜前），回程套用 `exclude_morning`（排除 06:00 至中午前）。兩程均保留凌晨時段，並沿用原排序。快速選項見 [journey.ts](../frontend/src/utils/journey.ts)。搜尋草稿存於 `singaway.form.v1`，過期時以預設出發日為基準順延並保留間隔。草稿只包含搜尋條件。
+
+## 外部 API 依據
+
+欄位名稱、參數和限制一律以下列官方文件為準。回應中出現文件未列的欄位時，不寫入解析程式。文件更新或行為不符時，先核對文件，再改程式與本節。以下內容於 2026-12-23 核對。
+
+| 文件 | 本專案用途 |
+| --- | --- |
+| [SerpApi Google Flights API](https://serpapi.com/google-flights-api) | 搜尋參數、權杖與指定班次 |
+| [Flights Results](https://serpapi.com/google-flights-results) | `best_flights`、`other_flights` 的航班欄位 |
+| [Booking Options](https://serpapi.com/google-flights-booking-options) | 訂票平台、方案、行李與訂票連結 |
+| [Price Insights](https://serpapi.com/google-flights-price-insights) | 最低價、價格水準與常見區間 |
+| [Airports](https://serpapi.com/google-flights-airports) | 起訖城市、國家與圖片。目前未使用，機場名稱取自本機資料 |
+| [AviationStack API](https://docs.apilayer.com/aviationstack/docs/api-documentation) | 班表、航廈與航班動態。參數細節見其 [OpenAPI 1.0.1 規格](https://api.swaggerhub.com/apis/apilayer-863/AviationstackAPI/1.0.1/swagger.json) |
+
+### SerpApi 請求
+
+端點為 `https://serpapi.com/search`（程式使用等效的 `search.json`），`engine` 固定為 `google_flights`。解析與請求集中在 [serpapi.ts](../backend/src/providers/serpapi.ts)。
+
+| 參數 | 官方規則 | 本專案 |
+| --- | --- | --- |
+| `type` | 1 來回（預設）、2 單程、3 多航段 | 依行程類型傳送 |
+| `departure_id`、`arrival_id` | 三碼機場代碼或 `kgmid`，可用逗號分隔多個 | 各傳一個機場代碼，多航段不傳 |
+| `outbound_date`、`return_date` | `YYYY-MM-DD`。來回兩者必填，單程只能有去程，多航段兩者都不能用 | 照規則傳送 |
+| `multi_city_json` | `type` 為 3 時使用，每段含 `departure_id`、`arrival_id`、`date`，`times` 選填 | 不傳 `times`，時段由前端篩選 |
+| `travel_class` | 1 經濟、2 豪經、3 商務、4 頭等 | 整趟只能指定一種，所以混艙拆成兩張單程 |
+| `adults` | 預設 1 | 1 至 9 |
+| `currency`、`hl`、`gl` | 幣別、語言、國家。幣別預設 USD | `hl=zh-tw`、`gl=tw` |
+| `departure_token` | 取得來回的回程或多航段的下一段，不能與 `booking_token` 併用 | 選完前一段後傳送 |
+| `booking_token` | 取得訂票方案。日期與進階篩選參數不再影響結果 | 使用末段的權杖 |
+| `selected_flights_json` | 逐段指定班號、機場與日期。單程只能有 `outbound`，來回須有 `return`。不能與兩種權杖或 `type=3` 併用 | 沒有權杖時使用 |
+| `deep_search` | 結果與瀏覽器上的 Google Flights 一致，但回應較慢。預設 `false` | 未使用，結果可能與網頁不同 |
+| `show_hidden` | 包含「查看更多航班」的結果。預設 `false` | 未使用 |
+| `no_cache` | 參數完全相同的查詢由 SerpApi 快取 1 小時，且不計用量 | 保留預設的快取 |
+
+### SerpApi 回應
+
+| 區塊 | 使用的欄位 | 限制 |
+| --- | --- | --- |
+| 班次 `flights[]` | `departure_airport`、`arrival_airport` 的 `id`、`name`、`time`，以及 `duration`、`airplane`、`airline`、`airline_logo`、`travel_class`、`flight_number`、`legroom`、`extensions`、`plane_and_crew_by` | **沒有航廈、登機門和訂位代碼（RBD）** |
+| 方案 | `price`、`total_duration`、`layovers[]`、`extensions`、`airline_logo`、`departure_token`、`booking_token` | `best_flights` 不一定出現，沒有分組時全部放在 `other_flights` |
+| `carbon_emissions` | `this_flight`、`typical_for_this_route`、`difference_percent` | 前兩者單位為公克 |
+| `price_insights` | `lowest_price`、`price_level`、`typical_price_range` | `price_history` 未使用 |
+| `booking_options[]` | `separate_tickets` 為真時讀 `departing` 與 `returning`，否則讀 `together`。各含 `book_with`、`airline`、`airline_logos`、`marketed_as`、`price`、`local_prices`、`option_title`、`extensions`、`baggage_prices`、`booking_request`、`booking_phone`、`estimated_phone_service_fee` | 有 `post_data` 時必須以 POST 原樣送出，沒有時才用 GET |
+| `baggage_prices` | `together`、`departing`、`returning` | 為文字清單，不保證列出公斤數 |
+
+`plane_and_crew_by` 是實際提供飛機與機組的航空公司，解析後存為 `operatedBy`。它與銷售航空公司不同時，不套用[行李對照表](#行李對照表)。
+
+### AviationStack 請求
+
+基底網址為 `https://api.aviationstack.com/v1/`，以 `access_key` 驗證。本專案使用 `flights` 和 `flightsFuture`。
+
+| 項目 | 官方規則 |
+| --- | --- |
+| 方案 | 即時 `flights` 與機場、航空公司等目錄開放給所有方案。帶 `flight_date` 的歷史查詢、`flightsFuture`、`timetable`、`routes` 需要 Basic 以上 |
+| `flightsFuture` | `iataCode`、`type`、`date` 必填，日期為明天起 365 天內。可用 `airline_iata`、`flight_number` 篩選。沒有目的地參數 |
+| `flights` | 可用 `dep_iata`、`arr_iata`、`airline_iata`、`flight_iata` 篩選。`flight_date` 限最近 12 個月 |
+| 筆數 | `limit` 預設 100。Professional 以下最多 100，以上最多 1000，超過會回傳 403。用 `offset` 換頁 |
+| 頻率 | `timetable` 與 `flightsFuture` 在付費方案為 5 分鐘 200 次，免費方案為 60 秒 1 次。429 可能附 `Retry-After` |
+| 錯誤 | `usage_limit_reached` 為月用量用完，`rate_limit_reached` 為頻率過高，`function_access_restricted` 為方案不支援 |
+| 航廈 | `departure.terminal`、`arrival.terminal` 由上游提供，最多 4 個字元，可能空白 |
+| 共掛 | `flightsFuture` 的篩選優先比對 `codeshared` 內的班號 |
+
+查詢順序、快取與比對方式見[航班動態、航廈與行李來源](aviationstack.md)。
 
 ## 驗證
 
@@ -108,6 +180,17 @@ npm run build
 npm run test:backend
 npm run test:frontend
 ```
+
+| 測試 | 涵蓋範圍 |
+| --- | --- |
+| [serpapi.test.ts](../backend/src/providers/serpapi.test.ts) | 官方欄位的解析，包含碳排放與實際執飛航空公司 |
+| [aviationstack.test.ts](../backend/src/providers/aviationstack.test.ts) | 班表查詢、日期與航線比對、共掛反查 |
+| [terminals.test.ts](../backend/src/terminals.test.ts) | 航廈儲存、同航線推定、過期與查詢次數 |
+| [baggagePolicy.test.ts](../backend/src/baggagePolicy.test.ts) | 行李資料匯入與航線比對 |
+| [flightStars.test.ts](../backend/src/flightStars.test.ts) | 星號儲存與排序 |
+| [前端測試](../frontend/src/utils) | 行李判讀、票規、機上服務、航廈順序、時間檢查與查詢規劃 |
+
+離線測試不呼叫供應商，也不消耗額度。航廈另可用真實金鑰搜尋一條航線，確認清單兩端都有航廈。
 
 使用模擬資料驗收時，先選兩人來回，確認同艙使用全程報價。將回程改為商務艙，確認兩張單程的總價、均價、合計與平台切換，再切回同艙。選含轉機的航班，切換時間線和卡片，確認班次、日期和警示一致。
 

@@ -36,7 +36,7 @@ describe('parseSerpApiSearchResponse', () => {
         {
           flights: [
             {
-              departure_airport: { id: 'TPE', name: '桃園國際機場', time: '2027-01-15 08:50', terminal: 2 },
+              departure_airport: { id: 'TPE', name: '桃園國際機場', time: '2027-01-15 08:50' },
               arrival_airport: { id: 'NRT', name: '成田國際機場', time: '2027-01-15 12:55' },
               duration: 185,
               airplane: 'Boeing 787-10',
@@ -51,7 +51,7 @@ describe('parseSerpApiSearchResponse', () => {
           total_duration: 185,
           carbon_emissions: {
             this_flight: 215000,
-            typical_for_route: 240000,
+            typical_for_this_route: 240000,
             difference_percent: -10,
           },
           price: 12450,
@@ -66,6 +66,7 @@ describe('parseSerpApiSearchResponse', () => {
               arrival_airport: { id: 'HKG', name: '香港國際機場', time: '2027-01-15 09:00' },
               duration: 120,
               airline: 'Cathay Pacific',
+              plane_and_crew_by: 'Cathay Dragon',
               flight_number: 'CX 407',
             },
             {
@@ -102,12 +103,12 @@ describe('parseSerpApiSearchResponse', () => {
 
     const best = result.offers[0];
     assert.equal(best.isBest, true);
-    assert.equal(best.segments[0].originTerminal, '2');
     assert.equal(best.segments[0].travelClass, 'Economy');
-    assert.equal(best.segments[0].destinationTerminal, undefined);
     assert.equal(best.stops, 0);
     assert.equal(best.price, 12450);
     assert.equal(best.departureToken, 'dep_tok_123');
+    assert.equal(best.segments[0].operatedBy, undefined);
+    assert.equal(result.offers[1].segments[0].operatedBy, 'Cathay Dragon');
     assert.deepEqual(best.carbonEmissions, {
       thisFlightKg: 215,
       typicalKg: 240,

@@ -1,9 +1,10 @@
-import { useId, useLayoutEffect, useRef, useState } from 'react';
-import { createPortal } from 'react-dom';
+import { Fragment } from 'react';
+import { HoverInfo } from './HoverInfo';
 import { Armchair, Luggage, MonitorPlay, Plug, Smartphone, Utensils, Wifi } from 'lucide-react';
 import type { FlightOffer } from '../types/flight';
 import { cabinSummary } from '../utils/cabin';
-import { flightServices, type ServiceKind } from '../utils/flightServices';
+import { isPoor, servicesByFlight, type ServiceKind } from '../utils/flightServices';
+import { formatDurationCompact } from '../utils/format';
 
 export const serviceIcons = {
   meal: Utensils,
@@ -15,103 +16,92 @@ export const serviceIcons = {
   luggage: Luggage,
 };
 
+type Service = ReturnType<typeof servicesByFlight>['shared'][number];
+
+function ServiceList({ items }: { items: Service[] }) {
+  return (
+    <ul>
+      {items.map((item) => {
+        const Icon = serviceIcons[item.kinds[0]];
+        return (
+          <li key={item.text} className={isPoor(item.text) ? 'is-poor' : undefined}>
+            {Icon && <Icon size={15} aria-hidden="true" />}
+            <span>{item.text}</span>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
 export function FlightAmenities({ offer, name }: { offer: FlightOffer; name: string }) {
-  const id = useId();
-  const button = useRef<HTMLButtonElement>(null);
-  const panel = useRef<HTMLDivElement>(null);
-  const [open, setOpen] = useState(false);
-  const items = flightServices(offer);
+  const { segments, layovers } = offer;
+  const { flights, shared } = servicesByFlight(offer);
+  const items = [...flights.flat(), ...shared];
   const kinds = (Object.keys(serviceIcons) as ServiceKind[]).filter((kind) =>
     items.some(
       (item) => item.kinds.includes(kind) && !/不含|不供|未提供|^無|^no /i.test(item.text),
     ),
   );
 
-  useLayoutEffect(() => {
-    if (!open || !button.current || !panel.current) return;
-    const anchor = button.current;
-    const tip = panel.current;
-    const rect = anchor.getBoundingClientRect();
-    const above =
-      rect.bottom + tip.offsetHeight + 12 > innerHeight && rect.top > innerHeight - rect.bottom;
-    tip.style.top = Math.max(6, above ? rect.top - tip.offsetHeight : rect.bottom) + 'px';
-    tip.style.left = Math.max(8, Math.min(rect.left - 12, innerWidth - tip.offsetWidth - 8)) + 'px';
-    const dismiss = () => setOpen(false);
-    const outside = (e: Event) => {
-      if (!anchor.contains(e.target as Node) && !tip.contains(e.target as Node)) dismiss();
-    };
-    const escape = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') dismiss();
-    };
-    window.addEventListener('resize', dismiss);
-    document.addEventListener('scroll', outside, true);
-    document.addEventListener('pointerdown', outside);
-    document.addEventListener('keydown', escape);
-    return () => {
-      window.removeEventListener('resize', dismiss);
-      document.removeEventListener('scroll', outside, true);
-      document.removeEventListener('pointerdown', outside);
-      document.removeEventListener('keydown', escape);
-    };
-  }, [open]);
-
   if (!kinds.length) return null;
   return (
-    <div
-      className="amenities"
-      onPointerLeave={(e) => {
-        if (e.pointerType === 'mouse') setOpen(false);
-      }}
-    >
-      <button
-        ref={button}
-        className="amenity-icons"
-        type="button"
-        aria-label={name + ' 機上服務'}
-        aria-describedby={open ? id : undefined}
-        aria-expanded={open}
-        onPointerEnter={(e) => {
-          if (e.pointerType === 'mouse') setOpen(true);
-        }}
-        onFocus={(e) => {
-          if (e.target.matches(':focus-visible')) setOpen(true);
-        }}
-        onBlur={() => setOpen(false)}
-        onClick={(e) => {
-          if (
-            e.detail === 0 ||
-            (e.nativeEvent instanceof PointerEvent && e.nativeEvent.pointerType === 'touch')
-          )
-            setOpen((v) => !v);
-          else setOpen(true);
-        }}
-      >
-        {kinds.map((kind) => {
-          const Icon = serviceIcons[kind];
-          return <Icon key={kind} size={14} aria-hidden="true" />;
-        })}
-      </button>
-      {open &&
-        createPortal(
-          <div className="amenity-tip" id={id} role="tooltip" ref={panel}>
+    <HoverInfo
+      className="amenity-icons"
+      label={name + ' 機上服務'}
+      content={
+        segments.length === 1 ? (
+          <>
             <strong>
-              {name} {cabinSummary(offer.segments)}
+              {name} {cabinSummary(segments)}
             </strong>
-            {items.map((item) => {
-              const Icon = serviceIcons[item.kinds[0]];
+            <ServiceList items={[...flights[0], ...shared]} />
+          </>
+        ) : (
+          <>
+            {segments.map((segment, i) => {
+              const stop = layovers[i];
               return (
-                <div key={item.text}>
-                  {Icon && <Icon size={15} aria-hidden="true" />}
-                  <span>
-                    {item.flights && item.flights + ' · '}
-                    {item.text}
-                  </span>
-                </div>
+                <Fragment key={i}>
+                  <section>
+                    <strong className="leg-tag">第 {i + 1} 段</strong>
+                    {flights[i].length ? (
+                      <ServiceList items={flights[i]} />
+                    ) : (
+                      <p>未提供服務資訊</p>
+                    )}
+                  </section>
+                  {i < segments.length - 1 && (
+                    <div className="amenity-layover">
+                      {segment.destinationCode} 轉機
+                      {!!stop?.durationMinutes && ' ' + formatDurationCompact(stop.durationMinutes)}
+                    </div>
+                  )}
+                </Fragment>
               );
             })}
-          </div>,
-          document.body,
-        )}
-    </div>
+            {!!shared.length && (
+              <section className="amenity-shared">
+                <strong className="leg-tag">全程</strong>
+                <ServiceList items={shared} />
+              </section>
+            )}
+          </>
+        )
+      }
+    >
+      {kinds.map((kind) => {
+        const Icon = serviceIcons[kind];
+        const poor = items.some((item) => item.kinds.includes(kind) && isPoor(item.text));
+        return (
+          <Icon
+            key={kind}
+            className={poor ? 'is-poor' : undefined}
+            size={14}
+            aria-hidden="true"
+          />
+        );
+      })}
+    </HoverInfo>
   );
 }

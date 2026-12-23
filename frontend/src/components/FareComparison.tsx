@@ -7,8 +7,8 @@ import type {
   BookingTicket,
   PriceInsights,
 } from '../types/flight';
-import { serviceText } from '../utils/flightServices';
-import { comparisonBaggage } from '../utils/baggage';
+import { isPoor, serviceText } from '../utils/flightServices';
+import { comparisonBaggage, type BaggageGuides } from '../utils/baggage';
 import { fareTerms } from '../utils/fareTerms';
 import { formatPrice, submitPostBookingLink } from '../utils/format';
 
@@ -26,6 +26,7 @@ interface Props {
   direction?: string;
   fallbackUrl: string | null;
   baggage?: BookingOptionsResponse['baggagePolicies'];
+  guides?: BaggageGuides;
   insights?: PriceInsights | null;
   oneWay: boolean;
   mock: boolean;
@@ -70,6 +71,7 @@ export function FareComparison({
   direction,
   fallbackUrl,
   baggage,
+  guides,
   insights,
   oneWay,
   mock,
@@ -88,13 +90,13 @@ export function FareComparison({
     const translated = (text: string) => text.split(' / ').map(serviceText).join(' / ');
     return {
       票價方案: ticket.optionTitle,
-      ...comparisonBaggage(terms, currency, baggage, side),
+      ...comparisonBaggage(terms, currency, baggage, side, guides, ticket),
       選位規定: translated(terms.seat),
       選位費: terms.seatFee,
       改票: translated(terms.change),
       退票: translated(terms.refund),
       其他條件: translated(terms.other),
-      航班編號: ticket.marketedAs?.join(' / '),
+      銷售班號: ticket.marketedAs?.join(' / '),
       當地報價: ticket.localPrices
         ?.map((p) => p.currency + ' ' + p.price.toLocaleString('zh-TW'))
         .join(' · '),
@@ -229,7 +231,7 @@ export function FareComparison({
             </thead>
             <tbody>
               {labels.map((label) => {
-                const optional = [
+                const optional = label.endsWith('參考') || [
                   '航班編號',
                   '當地報價',
                   '訂票電話',
@@ -242,7 +244,13 @@ export function FareComparison({
                     <th scope="row">{label}</th>
                     {rows.map((row, i) => (
                       <td key={i} className={columns[i].index === focused ? 'highlight' : ''}>
-                        {row[label] || <span className="no-data">N/A</span>}
+                        {row[label] ? (
+                          <span className={isPoor(row[label]) ? 'is-poor' : undefined}>
+                            {row[label]}
+                          </span>
+                        ) : (
+                          <span className="no-data">N/A</span>
+                        )}
                       </td>
                     ))}
                   </tr>

@@ -71,6 +71,11 @@ export function serviceText(value: string) {
     .replace(/^(\d+)(?:st|nd|rd|th) checked bag\s*:\s*/i, '第 $1 件託運行李：');
 }
 
+/** Conditions worse than what most fares or cabins offer. They are shown in a warning colour. */
+export function isPoor(text: string) {
+  return /（較窄）|^(?:無(?=$|（)|另購|需加購|不供|不含|不可退|不可改)/.test(text);
+}
+
 export const servicePatterns = {
   meal: /餐|meal|snack|food/i,
   video: /影音|螢幕|電視|video|entertainment|\btv\b/i,
@@ -118,6 +123,27 @@ export function flightServices(
     flights: numbers.length === segments.length ? '' : numbers.join(' / '),
     kinds: serviceKinds(text),
   }));
+}
+
+const comfort: ServiceKind[] = ['seat', 'power', 'wifi', 'video', 'stream', 'meal'];
+const rank = ({ kinds }: { kinds: ServiceKind[] }) => {
+  const i = comfort.findIndex((kind) => kinds.includes(kind));
+  return i < 0 ? comfort.length : i;
+};
+
+/** Services of each flight in one fixed order, and those stated for the whole itinerary only. */
+export function servicesByFlight(offer: Parameters<typeof flightServices>[0]) {
+  const list = (extensions: string[], segment: Partial<FlightSegment>) =>
+    flightServices({
+      extensions,
+      layovers: offer.layovers,
+      segments: [{ flightNumber: '', extensions: [], ...segment }],
+    })
+      .filter((item) => !item.kinds.includes('luggage'))
+      .sort((a, b) => rank(a) - rank(b));
+  const flights = offer.segments.map((segment) => list([], segment));
+  const listed = new Set(flights.flat().map((item) => item.text));
+  return { flights, shared: list(offer.extensions, {}).filter((item) => !listed.has(item.text)) };
 }
 
 export function terminalLabel(value?: string) {

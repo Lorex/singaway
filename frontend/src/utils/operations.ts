@@ -22,6 +22,7 @@ export interface Operation {
   registration?: string;
   status?: string;
   codeshare?: string;
+  codeshares?: string[];
   live?: {
     latitude: number;
     longitude: number;
@@ -31,46 +32,47 @@ export interface Operation {
   };
 }
 
+export function normalizeFlight(n?: string) {
+  return n
+    ?.replace(/\s/g, '')
+    .toUpperCase()
+    .replace(/^(.{2})0+(?=\d)/, '$1');
+}
+
 export function routeKey(s: FlightSegment) {
   return [
     s.originCode,
     s.destinationCode,
     extractDate(s.departureTime),
-    s.flightNumber
-      .replace(/\s/g, '')
-      .toUpperCase()
-      .replace(/^(.{2})0+(?=\d)/, '$1'),
+    normalizeFlight(s.flightNumber),
+    extractTime(s.departureTime),
   ].join('/');
 }
 
 export function matchFlight(flights: Operation[], s: FlightSegment) {
-  const normalize = (n?: string) =>
-    n
-      ?.replace(/\s/g, '')
-      .toUpperCase()
-      .replace(/^(.{2})0+(?=\d)/, '$1');
-  const id = normalize(s.flightNumber);
+  const id = normalizeFlight(s.flightNumber);
   if (!id) return;
   const same = flights.filter(
     (f) =>
       f.date === extractDate(s.departureTime) &&
       f.departure.iata === s.originCode &&
-      f.arrival.iata === s.destinationCode,
+      f.arrival.iata === s.destinationCode &&
+      (!f.departure.scheduled ||
+        extractTime(f.departure.scheduled) === extractTime(s.departureTime)),
   );
-  const direct = same.filter((f) => normalize(f.flightNumber) === id);
-  const candidates = direct.length ? direct : same.filter((f) => normalize(f.codeshare) === id);
-  const match =
-    candidates.length === 1
-      ? candidates[0]
-      : candidates.find(
-          (f) => extractTime(f.departure.scheduled ?? '') === extractTime(s.departureTime),
-        );
+  const numbers = (f: Operation) =>
+    [f.flightNumber, f.codeshare, ...(f.codeshares ?? [])].map(normalizeFlight);
+  const connected = same.filter((f) => numbers(f).includes(id));
+  const match = connected.find((f) => normalizeFlight(f.flightNumber) === id) ?? connected[0];
   if (!match) return;
-  const linked = match.codeshare && normalize(match.codeshare) !== id ? match.codeshare : undefined;
-  return {
-    ...match,
-    codeshare: linked ?? same.find((f) => normalize(f.codeshare) === id)?.flightNumber,
-  };
+  const codeshares = [
+    ...new Set(connected.flatMap(numbers).filter((n): n is string => !!n && n !== id)),
+  ];
+  return { ...match, codeshare: codeshares[0], codeshares };
+}
+
+export function formatFlightNumber(number: string) {
+  return number.replace(/^(.{2})(\d)/, '$1 $2');
 }
 
 const statuses: Record<string, string> = {
@@ -97,7 +99,6 @@ export function formatOperation(op: Operation) {
     op.status && statuses[op.status],
     times(departure, '起飛'),
     times(arrival, '抵達'),
-    op.codeshare && '共掛 ' + op.codeshare,
     op.registration && '機號 ' + op.registration,
     live && '位置 ' + live.latitude.toFixed(2) + ', ' + live.longitude.toFixed(2),
     live?.altitude != null && '高度 ' + Math.round(live.altitude) + ' m',
@@ -108,7 +109,42 @@ export function formatOperation(op: Operation) {
     .join(' · ');
 }
 
-const jetstar: Record<string, string> = { TPE: '1', KIX: '1', NRT: '3', HKG: '1', NGO: '1' };
+// Only apply airport guidance to known airlines. An unknown designator may be
+// a marketing number for a flight operated from another terminal.
+const kansai: Record<string, string> = {
+  MM: '2',
+  '7C': '2',
+  '9C': '2',
+  AK: '1',
+  D7: '1',
+  GK: '1',
+  VZ: '1',
+  IT: '1',
+  CI: '1',
+  JX: '1',
+  BR: '1',
+  JL: '1',
+  NH: '1',
+  CX: '1',
+  TR: '1',
+  SQ: '1',
+  KE: '1',
+  OZ: '1',
+};
+const japanRoutes = new Set([
+  'KIX',
+  'NRT',
+  'FUK',
+  'OKA',
+  'CTS',
+  'SDJ',
+  'KMJ',
+  'NGO',
+  'HKD',
+  'UKB',
+  'SHI',
+]);
+const jetstar: Record<string, string> = { TPE: '1', NRT: '3', HKG: '1', NGO: '1' };
 const narita: Record<string, [string, string]> = {
   CI: ['2', 'cal'],
   BR: ['1', 'eva'],
@@ -123,6 +159,12 @@ const narita: Record<string, [string, string]> = {
 export function terminalReference(s: FlightSegment, arrival: boolean) {
   const airport = arrival ? s.destinationCode : s.originCode;
   const carrier = s.flightNumber.trim().slice(0, 2).toUpperCase();
+  if (airport === 'KIX' && kansai[carrier]) {
+    return {
+      terminal: kansai[carrier],
+      url: 'https://www.kansai-airport.or.jp/en/flight/airlines',
+    };
+  }
   if (carrier === 'GK' && jetstar[airport])
     return {
       terminal: jetstar[airport],
@@ -133,11 +175,70 @@ export function terminalReference(s: FlightSegment, arrival: boolean) {
     return { terminal, url: 'https://www.narita-airport.jp/en/flight/airline-search/' + id + '/' };
   }
   if (airport === 'TPE') {
-    const terminal = ['LJ', 'MM', 'TR', 'IT', 'CX', 'AK'].includes(carrier)
+    const otherAirport = arrival ? s.originCode : s.destinationCode;
+    if (japanRoutes.has(otherAirport)) {
+      if (carrier === 'JX')
+        return {
+          terminal: '1',
+          url: 'https://www.starlux-airlines.com/zh-TW/check-in-fly/travel-information/airport-and-transportation',
+        };
+      if (carrier === 'CI')
+        return {
+          terminal: '2',
+          url: 'https://www.china-airlines.com/us/zh/prepare-for-the-fly/information/airport-and-vip-lounge.html',
+        };
+    }
+    const terminal = ['LJ', 'MM', 'TR', 'IT', 'CX', 'AK', 'VZ'].includes(carrier)
       ? '1'
       : ['BR', 'JL', 'SQ'].includes(carrier)
         ? '2'
         : undefined;
     if (terminal) return { terminal, url: 'https://web.taoyuan-airport.com/airlines' };
   }
+}
+
+function knownTerminal(value?: string) {
+  const terminal = value?.trim();
+  return terminal && !/^(?:N\/?A|unknown|null|[-—])$/i.test(terminal) ? terminal : undefined;
+}
+
+export interface KnownTerminals {
+  from?: string;
+  to?: string;
+  date: string;
+  sameFlight: boolean;
+  fresh: boolean;
+}
+
+/** The segments whose terminals a collapsed card shows, one entry per flight. */
+export function listedSegments(offers: { segments: FlightSegment[] }[]) {
+  const found = new Map<string, FlightSegment>();
+  for (const { segments } of offers)
+    for (const s of [segments[0], segments.at(-1)])
+      if (s?.departureTime && /^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(normalizeFlight(s.flightNumber) ?? ''))
+        found.set(routeKey(s), s);
+  return found;
+}
+
+export function resolveTerminal(
+  s: FlightSegment,
+  arrival: boolean,
+  board?: { flights: Operation[]; reference?: { date: string; from?: string; to?: string } },
+  stored?: KnownTerminals,
+): { terminal: string; url?: string; date?: string } | undefined {
+  const op = board && matchFlight(board.flights, s);
+  const value =
+    knownTerminal(arrival ? op?.arrival.terminal : op?.departure.terminal) ??
+    knownTerminal(arrival ? s.destinationTerminal : s.originTerminal);
+  if (value) return { terminal: value };
+  const scheduled = knownTerminal(arrival ? stored?.to : stored?.from);
+  if (scheduled && stored?.sameFlight && stored.date === extractDate(s.departureTime))
+    return { terminal: scheduled };
+  const recent = board?.reference;
+  const other = knownTerminal(arrival ? recent?.to : recent?.from);
+  if (other && recent)
+    return { terminal: other, url: 'https://aviationstack.com/', date: recent.date };
+  if (scheduled && stored)
+    return { terminal: scheduled, url: 'https://aviationstack.com/', date: stored.date };
+  return terminalReference(s, arrival);
 }

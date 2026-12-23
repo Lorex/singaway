@@ -1,0 +1,346 @@
+[
+  {
+    "iata": "AC",
+    "name": "加拿大航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.aircanada.com/jp/en/ado/home/book/travel-news-and-updates/baggage-fee-changes.html",
+      "https://www.aircanada.com/ca/en/aco/home/legal/products-and-services.html"
+    ],
+    "notes": "按 2026 年 5 月 14 日後新購一般機票。跨洋航線與北美短程分開核對。",
+    "rules": [
+      {"cabin":"economy","families":["Basic","Standard"],"from":["CA"],"to":["CA","US"],"pieces":0},
+      {"cabin":"economy","families":["Flex"],"from":["CA"],"to":["CA","US"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Basic"],"from":["CA"],"to":["JP","KR","TW","HK","CN","IN","GB","FR","DE","IT","AU"],"pieces":0},
+      {"cabin":"economy","families":["Standard","Flex"],"from":["CA"],"to":["JP","KR","TW","HK","CN","IN","GB","FR","DE","IT","AU"],"pieces":1,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "WS",
+    "name": "西捷航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.westjet.com/en-ca/flights/fees",
+      "https://www.westjet.com/en-ca/flights/our-fares"
+    ],
+    "notes": "限加拿大國內及往返美國，亞洲線另計。",
+    "rules": [
+      {"cabin":"economy","families":["UltraBasic","Econo"],"from":["CA"],"to":["CA","US"],"pieces":0},
+      {"cabin":"economy","families":["EconoFlex"],"from":["CA"],"to":["CA","US"],"pieces":1,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "PD",
+    "name": "波特航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.flyporter.com/en-us/travel-information/baggage/checked-allowance",
+      "https://www.flyporter.com/en-us/book-travel/our-fares-and-fees/our-fare-options"
+    ],
+    "notes": "限 PorterClassic 一般票。",
+    "rules": [
+      {"cabin":"economy","families":["Flexible","Freedom"],"from":["CA"],"to":["CA","US"],"pieces":1,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "TS",
+    "name": "越洋航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.airtransat.com/en-CA/travel-information/fare-options"
+    ],
+    "notes": "僅列加拿大往返指定歐洲國家。保留件數，限重另依訂票說明。",
+    "rules": [
+      {"cabin":"economy","families":["Eco Standard"],"from":["CA"],"to":["GB","FR","PT","IT","ES","NL"],"pieces":1}
+    ]
+  },
+  {
+    "iata": "F8",
+    "name": "Flair Airlines",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://flights.flyflair.com/en-ca/flights-from-vancouver-to-toronto"
+    ],
+    "notes": "航線頁未提供可對照的現行票種完整額度。",
+    "rules": []
+  },
+  {
+    "iata": "AA",
+    "name": "美國航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.aa.com/pubcontent/en_US/travel-info/baggage/checked-baggage-policy.html"
+    ],
+    "notes": "美國國內一般票，不納入會員、信用卡與軍人優惠。",
+    "rules": [
+      {"cabin":"economy","families":["Basic Economy","Main Cabin"],"from":["US"],"to":["US"],"pieces":0},
+      {"cabin":"economy","families":["Main Plus"],"from":["US"],"to":["US"],"pieces":1,"kgEach":23},
+      {"cabin":"first","families":["First","Domestic First"],"from":["US"],"to":["US"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "DL",
+    "name": "達美航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.delta.com/us/en/baggage/overview"
+    ],
+    "notes": "美國國內一般旅客的首件收費票種。",
+    "rules": [
+      {"cabin":"economy","families":["Delta Main","Delta Main Basic","Delta Main Classic"],"from":["US"],"to":["US"],"pieces":0}
+    ]
+  },
+  {
+    "iata": "UA",
+    "name": "聯合航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.united.com/en/US/checked-bag-fee-calculator"
+    ],
+    "notes": "官網採個別行程試算，無法按票種可靠判斷。",
+    "rules": []
+  },
+  {
+    "iata": "AS",
+    "name": "阿拉斯加航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.alaskaair.com/en/first-class-flight-deals"
+    ],
+    "notes": "美國國內頭等艙，僅列明確件數。",
+    "rules": [
+      {"cabin":"first","families":["First Class","First"],"from":["US"],"to":["US"],"pieces":2}
+    ]
+  },
+  {
+    "iata": "HA",
+    "name": "夏威夷航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://news.alaskaair.com/company/alaska-airlines-hawaiian-airlines-transition-to-shared-passenger-service-system-to-deliver-a-more-seamless-guest-experience/"
+    ],
+    "notes": "整合期間不套用其他航空公司代碼的行李規定。",
+    "rules": []
+  },
+  {
+    "iata": "WN",
+    "name": "西南航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.southwest.com/html/customer-service/travel-fees.html"
+    ],
+    "notes": "僅使用有明確兩件免費的美國國內票種。",
+    "rules": [
+      {"cabin":"economy","families":["Choice Extra"],"from":["US"],"to":["US"],"pieces":2}
+    ]
+  },
+  {
+    "iata": "B6",
+    "name": "捷藍航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.jetblue.com/at-the-airport/baggage-information"
+    ],
+    "notes": "限美國國內 Mint 票種。標準重量以官網 50 磅對應值記錄。",
+    "rules": [
+      {"cabin":"business","families":["Mint Base"],"from":["US"],"to":["US"],"pieces":1,"kgEach":22.68},
+      {"cabin":"business","families":["Mint","Mint Flex"],"from":["US"],"to":["US"],"pieces":2,"kgEach":22.68}
+    ]
+  },
+  {
+    "iata": "F9",
+    "name": "邊疆航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://faq.flyfrontier.com/help/bags-seats-general-info-what-are-the-sizes-and-weight-limits-for-bags",
+      "https://www.flyfrontier.com/travel/travel-info/bundle-save"
+    ],
+    "notes": "不同組合有 40 或 50 磅的差異，且部分組合將更名。",
+    "rules": []
+  },
+  {
+    "iata": "G4",
+    "name": "忠實航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.allegiantair.com/baggage-1"
+    ],
+    "notes": "組合加購與單件重量上限無法證明票內免費件數。",
+    "rules": []
+  },
+  {
+    "iata": "SY",
+    "name": "太陽鄉村航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://stories.suncountry.com/post/how-to-book-your-flight-with-sun-country-airlines"
+    ],
+    "notes": "託運服務可在訂票時加購，未核定各票種額度。",
+    "rules": []
+  },
+  {
+    "iata": "XP",
+    "name": "Avelo Airlines",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.aveloair.com/help/checked-bags"
+    ],
+    "notes": "單件一般重量限制不代表票價已含行李。",
+    "rules": []
+  },
+  {
+    "iata": "MX",
+    "name": "Breeze Airways",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.flybreeze.com/support?a=Our-Bundle-Options---id--n5VERvdbTUGFLiW8w2HcHw"
+    ],
+    "notes": "美國國內套裝票種，僅列明確件數。",
+    "rules": [
+      {"cabin":"economy","families":["Nicer","Nicer Bundle"],"from":["US"],"to":["US"],"pieces":1},
+      {"cabin":"economy","families":["Nicest","Nicest Bundle"],"from":["US"],"to":["US"],"pieces":2}
+    ]
+  },
+  {
+    "iata": "Y4",
+    "name": "Volaris",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://cms.volaris.com/en/travel-info/fare-types/"
+    ],
+    "notes": "限墨西哥國內。Flex 可選行李或其他服務，不預設旅客的選項。",
+    "rules": [
+      {"cabin":"economy","families":["Zero"],"from":["MX"],"to":["MX"],"pieces":0},
+      {"cabin":"economy","families":["Plus"],"from":["MX"],"to":["MX"],"pieces":1,"kgEach":25}
+    ]
+  },
+  {
+    "iata": "AM",
+    "name": "墨西哥航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.vuela.aeromexico.com/familias-tarifarias/premier/"
+    ],
+    "notes": "墨西哥國內 Premier 商務票。",
+    "rules": [
+      {"cabin":"business","families":["Premier"],"from":["MX"],"to":["MX"],"pieces":2,"kgEach":32}
+    ]
+  },
+  {
+    "iata": "VB",
+    "name": "Viva Aerobus",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://content.vivaaerobus.com/Upload-VB/legal/Creacion-y-gestion-de-reservas-Viva-Aerobus-GDS-es.pdf#page=5",
+      "https://blog.vivaaerobus.com/que-llevar-en-avion/?noamp=mobile"
+    ],
+    "notes": "墨西哥國內 Smart 額度以重量列示。",
+    "rules": [
+      {"cabin":"economy","families":["Smart"],"from":["MX"],"to":["MX"],"totalKg":25}
+    ]
+  },
+  {
+    "iata": "CM",
+    "name": "巴拿馬航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://help.copaair.com/hc/en-us/articles/360051189074-What-are-the-fare-classes-Copa-Airlines-offers"
+    ],
+    "notes": "限巴拿馬往返列出的國家，委內瑞拉等特例不套用。",
+    "rules": [
+      {"cabin":"economy","families":["Basic"],"from":["PA"],"to":["CO","MX","US","CA","CR","PE","BR","CL","AR"],"pieces":0},
+      {"cabin":"economy","families":["Classic"],"from":["PA"],"to":["CO","MX","US","CA","CR","PE","BR","CL","AR"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Full"],"from":["PA"],"to":["CO","MX","US","CA","CR","PE","BR","CL","AR"],"pieces":2,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "AV",
+    "name": "哥倫比亞航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+      "https://ayuda.avianca.com/hc/en-us/articles/13081204585883-What-is-the-maximum-weight-and-size-for-checked-baggage"
+    ],
+    "notes": "限哥倫比亞國內經濟艙。",
+    "rules": [
+      {"cabin":"economy","families":["Basic","Light"],"from":["CO"],"to":["CO"],"pieces":0},
+      {"cabin":"economy","families":["Classic","Flex"],"from":["CO"],"to":["CO"],"pieces":1,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "LA",
+    "name": "南美航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.latamairlines.com/es/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico",
+      "https://www.latamairlines.com/us/pt/help-center/faq/compras/assistencia/tarifas-passagem-domestico"
+    ],
+    "notes": "限智利境內及巴西境內 LA 班號，其他子公司與離島特殊票種另計。",
+    "rules": [
+      {"cabin":"economy","families":["Basic","Light"],"from":["CL"],"to":["CL"],"pieces":0},
+      {"cabin":"economy","families":["Full"],"from":["CL"],"to":["CL"],"pieces":1,"kgEach":23},
+      {"cabin":"economy","families":["Light"],"from":["BR"],"to":["BR"],"pieces":0},
+      {"cabin":"economy","families":["Standard","Full"],"from":["BR"],"to":["BR"],"pieces":1,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "AR",
+    "name": "阿根廷航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://content.services.aerolineas.com.ar/media/documents/BRANDED_FARES_19MAY2026_IT.pdf#page=1",
+      "https://www.aerolineas.com.ar/condiciones-equipaje"
+    ],
+    "notes": "依 2026 年 5 月票種表。阿根廷國內 Plus 需付費，歐洲線另計。",
+    "rules": [
+      {"cabin":"economy","families":["Base","Plus"],"from":["AR"],"to":["AR"],"pieces":0},
+      {"cabin":"economy","families":["Flex"],"from":["AR"],"to":["AR"],"pieces":1,"kgEach":15},
+      {"cabin":"economy","families":["Plus","Flex"],"from":["AR"],"to":["ES","IT"],"pieces":1,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "H2",
+    "name": "SKY Airline",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.skyairline.com/es/chile/tarifas-y-servicios"
+    ],
+    "notes": "僅智利國內 Standard 和 Max。",
+    "rules": [
+      {"cabin":"economy","families":["Standard","Max"],"from":["CL"],"to":["CL"],"pieces":1,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "AD",
+    "name": "巴西藍色航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.voeazul.com.br/br/pt/sua-viagem/planeje/bagagens"
+    ],
+    "notes": "巴西國內一般 MaisAzul 票，不計會員額外優惠。",
+    "rules": [
+      {"cabin":"economy","families":["MaisAzul"],"from":["BR"],"to":["BR"],"pieces":1,"kgEach":23}
+    ]
+  },
+  {
+    "iata": "G3",
+    "name": "高爾航空",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.voegol.com.br/informacao-legal/taxa-de-servico-opcional/",
+      "https://www.voegol.com.br/pt/informacoes/bagagem-2"
+    ],
+    "notes": "官網列有分時段加購費，尚未核定各票種免費件數。",
+    "rules": []
+  },
+  {
+    "iata": "JA",
+    "name": "JetSMART",
+    "checkedOn": "2026-12-23",
+    "sources": [
+      "https://www.jetsmart.com/cl/es/opcionales/home"
+    ],
+    "notes": "官網分列加購品項和費用，未核定免費額度。",
+    "rules": []
+  }
+]

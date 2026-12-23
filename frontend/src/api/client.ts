@@ -4,9 +4,13 @@ import type {
   BookingOptionsResponse,
   BookingRequest,
   FlightSearchRequest,
+  FlightSegment,
   FlightSearchResponse,
   ProviderStatusResponse,
 } from '../types/flight';
+
+import { normalizeFlight, type KnownTerminals } from '../utils/operations';
+import { extractDate } from '../utils/format';
 
 async function parseErrorMessage(res: Response): Promise<string> {
   try {
@@ -65,6 +69,29 @@ export async function fetchBookingOptions(
     throw new Error(await parseErrorMessage(res));
   }
   return (await res.json()) as BookingOptionsResponse;
+}
+
+export async function fetchTerminals(
+  segments: FlightSegment[],
+  refresh: boolean,
+  signal: AbortSignal,
+): Promise<{ terminals: (KnownTerminals | null)[]; error?: string; retryAfter?: number }> {
+  const res = await fetch('/api/v1/flights/terminals', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    signal,
+    body: JSON.stringify({
+      refresh,
+      flights: segments.map((s) => ({
+        origin: s.originCode,
+        destination: s.destinationCode,
+        date: extractDate(s.departureTime),
+        flightNumber: normalizeFlight(s.flightNumber),
+      })),
+    }),
+  });
+  if (!res.ok) throw new Error(await parseErrorMessage(res));
+  return await res.json();
 }
 
 export async function saveFlightStar(provider: ProviderId, starKey: string, starred: boolean) {

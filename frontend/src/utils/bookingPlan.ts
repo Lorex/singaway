@@ -39,7 +39,11 @@ export function planBooking(
   | undefined {
   const direction =
     base.tripType === 'multi_city'
-      ? undefined
+      ? base.legs?.length === 2
+        ? index === 0
+          ? 'departing'
+          : 'returning'
+        : undefined
       : base.tripType === 'round_trip' && index === 1
         ? 'returning'
         : 'departing';
