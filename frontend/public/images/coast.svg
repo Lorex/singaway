@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 425" width="1600" height="425" preserveAspectRatio="none" fill="none">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#c9eaf0"/><stop offset=".65" stop-color="#fff4d9"/>
+  </linearGradient>
+  <linearGradient id="lake" x2="0" y2="1">
+    <stop stop-color="#9cdad6"/><stop offset="1" stop-color="#3ca6aa"/>
+  </linearGradient>
+  <linearGradient id="blue" x2="0" y2="1">
+    <stop stop-color="#477e97"/><stop offset="1" stop-color="#99c8ca"/>
+  </linearGradient>
+  <pattern id="grain" width="172" height="172" patternUnits="userSpaceOnUse">
+    <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".64" numOctaves="3" stitchTiles="stitch"/></filter>
+    <path d="M0 0H172V172H0Z" filter="url(#noise)" opacity=".48"/>
+  </pattern>
+  <g id="cloud" fill="#fffaf0">
+    <path d="M0 34Q9 30 66 29Q91 22 107 24Q112 13 140 16Q149 3 163 7Q189 -11 212 11Q232 5 241 18Q274 13 288 25Q337 25 358 32Z"/>
+    <path d="M82 40Q175 31 286 39Z"/>
+  </g>
+  <g id="house">
+    <path fill="#ffedd1" d="M2 6H30V20H2z"/>
+    <path fill="#c0b997" d="M22 4H33V20H22z"/>
+    <path fill="#355e66" d="M-2 9 7 0H29L37 9 26 6 22 9Z"/>
+    <path fill="#496c6e" d="M4 11h3v6H4zM9 11h7v6H9zM19 11h1v7h-1zM25 11h6v3h-6Z"/>
+  </g>
+  <g id="village">
+    <use href="#house"/><use href="#house" x="24" y="-6"/><use href="#house" x="71" y="-7"/>
+    <use href="#house" x="48" y="5"/><use href="#house" x="16" y="10"/><use href="#house" x="90" y="5"/>
+    <path fill="#d86e45" d="M45 14 55 5H77L85 14 74 11 70 14ZM-2 9 7 0H29L37 9 26 6 22 9Z"/>
+  </g>
+  <g id="pine" fill="currentColor">
+    <path d="M0 0-6 14-3 13-10 23-6 22-14 35-9 33-18 47-10 44-21 58-3 54-2 65H2L3 54 21 58 10 44 18 47 9 33 14 35 6 22 10 23 3 13 6 14Z"/>
+  </g>
+  <g id="trees">
+    <use href="#pine" transform="translate(0 14) scale(.8)"/><use href="#pine" x="18"/>
+    <use href="#pine" transform="translate(37 16) scale(.75)"/>
+    <use href="#pine" x="53" y="7"/><use href="#pine" transform="translate(73 -9) scale(1.12)"/>
+    <use href="#pine" x="86" y="15"/>
+  </g>
+  <g id="roof">
+    <path d="M-38 0H38V42H-38Z" fill="#bc4230"/>
+    <path d="M-34 15H34V37H-34Z" fill="#f9dfb1"/>
+    <path d="M-28 16H28V37H-28Z" fill="#6e3e32"/>
+    <path stroke="#ef7648" stroke-width="4" d="M-31 14V37M-16 14V37M0 14V37M16 14V37M31 14V37"/>
+    <path stroke="#aa3b2b" stroke-width="2" d="M-50 34H50M-50 30H50M-47 29V37M-41 29V37M41 29V37M47 29V37"/>
+    <path fill="#94382a" d="M-54 11 0 2 54 11 45 22H-45Z"/>
+    <path stroke="#ef9256" stroke-width="3" d="M-45 15H45M-42 19H42"/>
+    <path d="M-71 5Q-46 11-16 -4H16Q46 11 71 5L57 16H-57Z" fill="#173d40"/>
+    <path d="M-71 6Q-42 12 0 -10Q42 12 71 6Q52 15 0 11Q-52 15-71 6Z" fill="#315456"/>
+    <path stroke="#ef995b" stroke-width="2" d="M-72 4Q-69 12 -54 12H54Q69 12 72 4"/>
+    <path d="M-20 12 0 -3 20 12H13L0 3-13 12Z" fill="#f6d49e"/>
+  </g>
+  <g id="blossom">
+    <path fill="currentColor" d="M0 6C-24 18-29 -1-17 -4C-25 -17-4 -16 0 -12C5 -27 20 -21 18 -12C39 -10 31 4 24 4C24 18 6 13 0 6"/>
+    <path fill="#fff2d7" opacity=".78" d="M0-11h5v4h-5zM10 -15h3v3h-3zM-13-5h4v3h-4zM20-5h4v4h-4zM6 4h4v4h-4z"/>
+  </g>
+  <g id="sakura">
+    <use href="#blossom" x="-23" y="14" color="#f49785"/><use href="#blossom" x="12" y="10" color="#e78170"/>
+    <use href="#blossom" x="26" y="-1" color="#ffb09b"/><use href="#blossom" x="-13" y="-6" color="#ffbaa5"/>
+    <use href="#blossom" x="7" y="-15" color="#ffcfb6"/>
+  </g>
+</defs>
+<path fill="url(#sky)" d="M0 0H1600V425H0Z"/>
+<circle cx="1222" cy="123" r="79" fill="#ff8951"/>
+<use href="#cloud" x="-133" y="35" opacity=".76"/>
+<use href="#cloud" transform="translate(477 21) scale(.64 .57)" opacity=".62"/>
+<use href="#cloud" transform="translate(821 87) scale(.65 .76)" opacity=".84"/>
+<use href="#cloud" transform="translate(1194 69) scale(1.28 .95)"/>
+<use href="#cloud" transform="translate(584 182) scale(.97 .91)"/>
+<use href="#cloud" transform="translate(-123 182) scale(1.1 .92)"/>
+<path stroke="#fff8df" stroke-width="3" stroke-linecap="round" d="M1158 118h155m-105 6h195M50 82h100M782 125h130"/>
+<!-- The volcano and its snowfields -->
+<path fill="url(#blue)" d="M680 256Q872 228 978 143L1011 113 1021 109 1055 74 1062 75 1074 71 1098 73 1107 80 1122 96 1136 103C1200 167 1293 221 1410 253Z"/>
+<path fill="#39758c" opacity=".55" d="M1074 82 1050 132 1026 155 1045 146 966 225 1020 186 1083 105 1069 152 1088 126 1099 165 1097 129 1158 210 1141 161 1153 180 1142 142 1211 200 1160 142 1249 203 1100 81Z"/>
+<path fill="#fffaf0" d="M890 199 951 163 981 140 1011 113 1021 109 1055 74 1062 75 1074 71 1098 73 1107 80 1122 96 1136 103 1174 138 1227 176 1178 151 1157 135 1170 152 1134 128 1118 110 1132 146 1105 113 1096 96 1104 135 1093 120 1085 102 1074 134 1066 138 1073 110 1059 119 1021 174 1042 131 1023 145 1048 106 995 164 1008 139 977 165 979 159 953 178 963 165Z"/>
+<path fill="#c5e1de" d="M995 135 1058 77 1044 100 1035 104 1019 125 1022 115ZM1078 77 1083 78 1066 107ZM1100 80 1141 118 1119 104Z"/>
+<use href="#cloud" transform="translate(1130 162) scale(.69 .42)" opacity=".75"/>
+<path d="M0 218 53 196 91 207 130 232 222 254 327 255 414 245 465 249 550 233 597 215 624 221 699 203 744 199 791 217 846 210 905 185 967 214 1045 191 1124 220 1218 181 1269 191 1348 161 1433 195 1600 119V295H0Z" fill="#80baba"/>
+<path d="M0 234 46 216 149 246 222 275 433 274 554 252 626 249 678 229 736 212 790 232 849 234 921 214 964 193 1014 203 1042 223 1123 230 1185 210 1246 183 1280 174 1310 182 1398 207 1542 163 1600 119V300H0Z" fill="#438e91"/>
+<path d="M0 261 81 247 141 269 325 286 554 269 722 253 775 236 843 247 892 245 972 224 1079 246 1136 234 1212 196 1268 186 1304 195 1439 205 1600 155V319H0Z" fill="#236369"/>
+<path fill="url(#lake)" d="M0 276H576L690 265 829 263 911 250H1237V425H0Z"/>
+<path d="m695 265 206-12 169 1-124 4-101 8H737L582 283l-110-5zM840 280h155l-91 3-18 3H770ZM99 293h312l-162 5H105Z" fill="#fff5d6"/>
+<path stroke="#fffbdf" stroke-width="2.5" stroke-linecap="round" d="M1061 272h78m-248 18h70m-298-6h62m-155 6h44m336-24h53M236 277h175m-317 37h104"/>
+<g transform="translate(814 252)" fill="#fff9e7"><path d="M0 27 16 -6V27ZM19 26V3L30 26Z"/><path d="M-3 29H34L28 33H3Z" fill="#25545d"/></g>
+<use href="#village" transform="translate(916 240) scale(.47)"/><use href="#village" transform="translate(991 236) scale(.65)"/>
+<use href="#trees" color="#1e5151" transform="translate(1214 164) scale(1.1)"/>
+<path d="M931 325 1143 260 1214 216 1267 213 1348 193 1427 173 1600 137V425H929Z" fill="#205354"/>
+<use href="#village" transform="translate(1092 242) scale(1.2)"/><use href="#village" x="1184" y="221"/>
+<use href="#village" transform="translate(1246 234) scale(1.55)"/>
+<!-- Five-story pagoda -->
+<g transform="translate(1390 122) scale(1.03)">
+ <path fill="#273f40" d="M0-105 3-85 2-74 6-72 2-69 6-65 3-62 3-30 11-11 -11-11-3-30-3-62-6-65-2-69-6-72-2-74-3-85Z"/>
+ <path stroke="#394647" stroke-width="3" d="M-7-59H7M-7-55H7M-7-51H7M-7-47H7M-7-43H7M-7-39H7M-7-35H7M-7-31H7M-7-27H7"/>
+ <path fill="#304f4e" d="M-51 4Q-9 -13 -5 -26H5Q9 -13 51 4Z"/>
+ <use href="#roof" transform="scale(.9)"/>
+ <use href="#roof" transform="translate(0 32) scale(.99)"/>
+ <use href="#roof" transform="translate(0 65) scale(1.06)"/>
+ <use href="#roof" transform="translate(0 100) scale(1.15)"/>
+ <use href="#roof" transform="translate(0 138) scale(1.25)"/>
+</g>
+<use href="#trees" color="#163f42" transform="translate(1460 112) scale(1.89)"/>
+<use href="#trees" color="#194945" transform="translate(1271 219) scale(1.55)"/>
+<use href="#trees" color="#2c7161" transform="translate(1150 253) scale(1.45)"/>
+<use href="#trees" color="#1c615f" transform="translate(-125 166) scale(1.8)"/>
+<use href="#trees" color="#114747" transform="translate(-69 228) scale(1.6)"/>
+<path fill="#103f40" d="m0 239 54 46 60 28 185 59 866-32 183-61 140-79 112-16v241H0Z"/>
+<path fill="#153438" d="m1600 155-21 80-59 3-58 37-68 9 69-18 54-38 4-48 6 43 40-5zM0 292l98 16L0 258Z"/>
+<g>
+<use href="#sakura" x="1562" y="144"/><use href="#sakura" x="1597" y="104"/>
+<use href="#sakura" transform="translate(1490 198) scale(1.38)"/><use href="#sakura" x="1548" y="176"/>
+<use href="#sakura" x="1446" y="231"/><use href="#sakura" x="1564" y="222"/>
+<use href="#sakura" transform="translate(1602 246) scale(1.7)"/>
+<use href="#sakura" transform="translate(1466 299) scale(1.75)"/>
+<use href="#sakura" transform="translate(1529 289) scale(1.3)"/>
+<use href="#sakura" transform="translate(1581 360) scale(1.56)"/>
+<use href="#sakura" transform="translate(21 260) scale(1.28)"/>
+<use href="#sakura" x="90" y="291"/><use href="#sakura" transform="translate(17 340) scale(1.85)"/>
+</g>
+<!-- Jet and flight path -->
+<path d="M655 176C710 166 817 97 765 93C716 89 739 213 900 76" stroke="#256463" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="7 9"/>
+<path transform="translate(934 53) rotate(-34) scale(1.09)" fill="#124e4f" d="M34 0Q32 -5 20 -5H7L-13 -29H-20L-10 -5-25 -4-33 -12H-37L-33 0-37 12H-33L-25 4-10 5-20 29H-13L7 5H20Q32 5 34 0"/>
+<path fill="url(#grain)" opacity=".45" style="mix-blend-mode:multiply" d="M0 0H1600V425H0Z"/>
+</svg>

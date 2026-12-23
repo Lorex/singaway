@@ -1,174 +1,137 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
-import { MapPin, Search } from 'lucide-react';
+import { PlaneLanding, PlaneTakeoff } from 'lucide-react';
 import { fetchAirports } from '../api/client';
 import type { Airport } from '../types/flight';
+import { getCityNameZh } from '../utils/format';
 
-interface AirportInputProps {
+interface Props {
   id: string;
-  label: string;
   code: string;
-  displayLabel: string;
-  onSelect: (airport: Airport) => void;
-  placeholder?: string;
+  destination?: boolean;
+  onSelect: (code: string) => void;
 }
 
-export function AirportInput({
-  id,
-  label,
-  code,
-  displayLabel,
-  onSelect,
-  placeholder,
-}: AirportInputProps) {
-  const [open, setOpen] = useState(false);
-  const [query, setQuery] = useState(displayLabel);
+export function AirportInput({ id, code, destination, onSelect }: Props) {
+  const [query, setQuery] = useState<string | null>(null);
   const [results, setResults] = useState<Airport[]>([]);
-  const [loading, setLoading] = useState(false);
-  const [activeIndex, setActiveIndex] = useState(0);
-  const containerRef = useRef<HTMLDivElement | null>(null);
-  const isEditingRef = useRef(false);
+  const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
+  const [index, setIndex] = useState(0);
+  const input = useRef<HTMLInputElement>(null);
+  const open = query !== null;
+  const label = destination ? '目的地' : '出發地';
+  const Icon = destination ? PlaneLanding : PlaneTakeoff;
 
   useEffect(() => {
-    if (!isEditingRef.current) {
-      setQuery(displayLabel);
-    }
-  }, [displayLabel]);
-
-  useEffect(() => {
-    function handleOutsideClick(event: MouseEvent) {
-      if (containerRef.current && !containerRef.current.contains(event.target as Node)) {
-        setOpen(false);
-        isEditingRef.current = false;
-        setQuery(displayLabel);
-      }
-    }
-    document.addEventListener('mousedown', handleOutsideClick);
-    return () => document.removeEventListener('mousedown', handleOutsideClick);
-  }, [displayLabel]);
-
-  useEffect(() => {
-    if (!open) return;
+    if (query === null) return;
     let cancelled = false;
-    const searchTerm = isEditingRef.current ? query : '';
-    const timer = window.setTimeout(async () => {
-      setLoading(true);
-      try {
-        const list = await fetchAirports(searchTerm);
-        if (!cancelled) {
-          setResults(list);
-          setActiveIndex(0);
+    const timer = setTimeout(
+      async () => {
+        try {
+          const airports = await fetchAirports(query);
+          if (cancelled) return;
+          setResults(airports);
+          setStatus('ready');
+        } catch {
+          if (!cancelled) setStatus('error');
         }
-      } catch {
-        if (!cancelled) {
-          setResults([]);
-        }
-      } finally {
-        if (!cancelled) {
-          setLoading(false);
-        }
-      }
-    }, 140);
-
+      },
+      query ? 140 : 0,
+    );
     return () => {
+      clearTimeout(timer);
       cancelled = true;
-      window.clearTimeout(timer);
     };
-  }, [open, query]);
+  }, [query]);
 
-  const handleSelect = (airport: Airport) => {
-    isEditingRef.current = false;
-    setQuery(`${airport.cityZh} (${airport.code})`);
-    setOpen(false);
-    onSelect(airport);
+  useEffect(() => {
+    if (open && results.length)
+      document.getElementById(id + '-options')?.scrollIntoView({ block: 'nearest' });
+  }, [open, results, id]);
+
+  const search = (term: string) => {
+    if (term === query) return;
+    setQuery(term);
+    setResults([]);
+    setStatus('loading');
+    setIndex(0);
   };
-
-  const handleKeyDown = (event: KeyboardEvent<HTMLInputElement>) => {
-    if (!open && (event.key === 'ArrowDown' || event.key === 'Enter')) {
-      setOpen(true);
-      return;
+  const select = (airport: Airport) => {
+    onSelect(airport.code);
+    input.current?.blur();
+  };
+  const handleKeys = (e: KeyboardEvent<HTMLInputElement>) => {
+    if (e.nativeEvent.isComposing) return;
+    if (e.key === 'Escape') input.current?.blur();
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (results[index]) select(results[index]);
     }
-
-    if (event.key === 'Escape') {
-      setOpen(false);
-      isEditingRef.current = false;
-      setQuery(displayLabel);
-      return;
-    }
-
-    if (!results.length) return;
-
-    if (event.key === 'ArrowDown') {
-      event.preventDefault();
-      setActiveIndex((prev) => (prev + 1) % results.length);
-    } else if (event.key === 'ArrowUp') {
-      event.preventDefault();
-      setActiveIndex((prev) => (prev - 1 + results.length) % results.length);
-    } else if (event.key === 'Enter') {
-      event.preventDefault();
-      handleSelect(results[activeIndex]);
+    if (results.length && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
+      e.preventDefault();
+      const next = (index + (e.key === 'ArrowDown' ? 1 : -1) + results.length) % results.length;
+      setIndex(next);
+      document.getElementById(id + '-' + next)?.scrollIntoView({ block: 'nearest' });
     }
   };
 
   return (
-    <div className="airport-field" ref={containerRef}>
-      <label className="field-label" htmlFor={id}>
-        {label}
-      </label>
-      <div className={`airport-input-box ${open ? 'is-open' : ''}`}>
-        <span className="iata-pill">{code}</span>
+    <div className={destination ? 'airport destination' : 'airport'}>
+      <label className="field">
+        <span className="field-label">
+          <Icon size={17} />
+          {label}
+        </span>
+        {!open && (
+          <span className="field-value">
+            <span className="city">{getCityNameZh(code)}</span> <small>{code}</small>
+          </span>
+        )}
         <input
+          ref={input}
           id={id}
           type="text"
-          className="airport-text-input"
-          value={query}
-          placeholder={placeholder ?? '輸入城市或代碼'}
           autoComplete="off"
-          onFocus={() => {
-            setOpen(true);
-            isEditingRef.current = false;
-          }}
-          onChange={(e) => {
-            isEditingRef.current = true;
-            setQuery(e.target.value);
-            setOpen(true);
-          }}
-          onKeyDown={handleKeyDown}
+          role="combobox"
+          aria-label={label}
+          aria-expanded={open}
+          aria-controls={id + '-options'}
+          aria-activedescendant={open && results.length ? id + '-' + index : undefined}
+          placeholder="城市或代碼"
+          value={query ?? getCityNameZh(code) + ' ' + code}
+          onFocus={() => search('')}
+          onBlur={() => setQuery(null)}
+          onChange={(e) => search(e.target.value)}
+          onKeyDown={handleKeys}
         />
-        <Search size={15} className="airport-input-icon" aria-hidden="true" />
-      </div>
-
+      </label>
       {open && (
-        <ul className="airport-dropdown" role="listbox" aria-label={`${label}機場清單`}>
-          {loading ? (
-            <li className="airport-dropdown-empty">搜尋機場中...</li>
-          ) : results.length === 0 ? (
-            <li className="airport-dropdown-empty">找不到符合的機場，可輸入如 TPE、NRT、東京</li>
-          ) : (
-            results.map((airport, idx) => (
-              <li
-                key={airport.code}
-                role="option"
-                aria-selected={idx === activeIndex}
-                className={`airport-option ${idx === activeIndex ? 'is-active' : ''}`}
-                onMouseEnter={() => setActiveIndex(idx)}
-                onMouseDown={(e) => {
-                  e.preventDefault();
-                  handleSelect(airport);
-                }}
-              >
-                <MapPin size={14} className="airport-option-pin" aria-hidden="true" />
-                <div className="airport-option-text">
-                  <span className="airport-option-city">
-                    {airport.cityZh} · {airport.countryZh}
-                  </span>
-                  <span className="airport-option-name">
-                    {airport.nameZh} ({airport.cityEn})
-                  </span>
-                </div>
-                <span className="airport-option-code">{airport.code}</span>
-              </li>
-            ))
+        <ul id={id + '-options'} className="popover airports" role="listbox" aria-label={label}>
+          {!results.length && (
+            <li>
+              {status === 'loading'
+                ? '搜尋中…'
+                : status === 'error'
+                  ? '無法載入機場，請稍後重試'
+                  : '找不到機場，請改用城市名或機場代碼'}
+            </li>
           )}
+          {results.map((a, i) => (
+            <li
+              key={a.code}
+              role="option"
+              id={id + '-' + i}
+              aria-selected={i === index}
+              onMouseDown={(e) => e.preventDefault()}
+              onMouseMove={() => setIndex(i)}
+              onClick={() => select(a)}
+            >
+              <div>
+                {a.cityZh} · {a.countryZh}
+                <small>{a.nameZh}</small>
+              </div>
+              <b>{a.code}</b>
+            </li>
+          ))}
         </ul>
       )}
     </div>

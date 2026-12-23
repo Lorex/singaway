@@ -5,3 +5,7 @@ node_modules/
 dist/
 .vite/
 *.log
+
+# Local flight stars and SQLite journal files
+/backend/data/*.sqlite
+/backend/data/*.sqlite-*

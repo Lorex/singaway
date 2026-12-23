@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 import {
   parseSerpApiBookingOptionsResponse,
+  bookingParameters,
   parseSerpApiSearchResponse,
   type RawSerpApiBookingOptionsResponse,
   type RawSerpApiSearchResponse,
@@ -35,7 +36,7 @@ describe('parseSerpApiSearchResponse', () => {
         {
           flights: [
             {
-              departure_airport: { id: 'TPE', name: '桃園國際機場', time: '2027-01-15 08:50' },
+              departure_airport: { id: 'TPE', name: '桃園國際機場', time: '2027-01-15 08:50', terminal: 2 },
               arrival_airport: { id: 'NRT', name: '成田國際機場', time: '2027-01-15 12:55' },
               duration: 185,
               airplane: 'Boeing 787-10',
@@ -89,6 +90,8 @@ describe('parseSerpApiSearchResponse', () => {
 
     assert.equal(result.meta.provider, 'serpapi');
     assert.equal(result.meta.step, 'outbound');
+    assert.equal(result.meta.legIndex, 0);
+    assert.equal(result.meta.totalLegs, 2);
     assert.equal(result.meta.googleFlightsUrl, 'https://www.google.com/travel/flights?q=tpe-nrt');
     assert.deepEqual(result.priceInsights, {
       lowestPrice: 11200,
@@ -99,6 +102,8 @@ describe('parseSerpApiSearchResponse', () => {
 
     const best = result.offers[0];
     assert.equal(best.isBest, true);
+    assert.equal(best.segments[0].originTerminal, '2');
+    assert.equal(best.segments[0].destinationTerminal, undefined);
     assert.equal(best.stops, 0);
     assert.equal(best.price, 12450);
     assert.equal(best.departureToken, 'dep_tok_123');
@@ -114,6 +119,53 @@ describe('parseSerpApiSearchResponse', () => {
     assert.equal(other.layovers.length, 1);
     assert.equal(other.layovers[0].airportCode, 'HKG');
     assert.equal(other.bookingToken, 'book_tok_456');
+  });
+
+  it('parses multi_city leg metadata and segment fallbacks accurately', () => {
+    const multiParams: FlightSearchParams = {
+      origin: 'TPE',
+      destination: 'NRT',
+      outboundDate: '2027-01-15',
+      tripType: 'multi_city',
+      legs: [
+        { origin: 'TPE', destination: 'NRT', date: '2027-01-15' },
+        { origin: 'NRT', destination: 'KIX', date: '2027-01-18' },
+        { origin: 'KIX', destination: 'TPE', date: '2027-01-22' },
+      ],
+      legIndex: 1,
+      adults: 1,
+      cabinClass: 'economy',
+      currency: 'TWD',
+      provider: 'serpapi',
+      departureToken: 'dep_leg0',
+    };
+
+    const raw: RawSerpApiSearchResponse = {
+      best_flights: [
+        {
+          flights: [
+            {
+              departure_airport: { time: '2027-01-18 10:00' },
+              arrival_airport: { time: '2027-01-18 11:25' },
+              duration: 85,
+              airline: 'ANA',
+              flight_number: 'NH 95',
+            },
+          ],
+          total_duration: 85,
+          price: 15800,
+          departure_token: 'dep_leg1',
+        },
+      ],
+    };
+
+    const result = parseSerpApiSearchResponse(raw, multiParams);
+    assert.equal(result.meta.legIndex, 1);
+    assert.equal(result.meta.totalLegs, 3);
+    assert.equal(result.meta.step, 'return');
+    assert.equal(result.offers[0].segments[0].originCode, 'NRT');
+    assert.equal(result.offers[0].segments[0].destinationCode, 'KIX');
+    assert.equal(result.offers[0].departureToken, 'dep_leg1');
   });
 
   it('returns empty offers with notice when SerpApi reports no results', () => {
@@ -182,5 +234,80 @@ describe('parseSerpApiBookingOptionsResponse', () => {
     assert.equal(result.options[2].bookWith, 'EVA Air');
     assert.equal(result.options[2].isAirline, true);
     assert.equal(result.options[2].postData, 'u=abc');
+  });
+});
+
+describe('booking fare details', () => {
+  it('keeps fare rules, seller metadata and route-level baggage policies separate', () => {
+    const data = parseSerpApiBookingOptionsResponse({
+      baggage_prices: { together: ['1st checked bag: 99-187'], returning: ['No checked bags'] },
+      price_insights: { lowest_price: 188, price_level: 'low' },
+      booking_options: [
+        { together: {
+          book_with: 'BA', option_title: 'Economy Plus', price: 199,
+          baggage_prices: ['1st checked bag up to 23 kg free'],
+          extensions: ['Seat selection for a fee', 'No refunds', 'No refunds'],
+          marketed_as: ['BA 303'], airline_logos: ['https://example.org/ba.png'],
+          local_prices: [{ currency: 'EUR', price: 173 }, { currency: 'TWD' }],
+          booking_phone: '123456', estimated_phone_service_fee: 0,
+        } },
+        { book_with: 'BA', price: 188, option_title: 'Basic', extensions: ['No refunds'] },
+      ],
+    }, 'USD');
+    assert.equal(data.priceInsights?.lowestPrice, 188);
+    assert.deepEqual(data.baggagePolicies?.returning, ['No checked bags']);
+    assert.equal(data.options[0].optionTitle, 'Basic');
+    assert.deepEqual(data.options[0].baggagePrices, []);
+    const plus = data.options[1];
+    assert.equal(plus.optionTitle, 'Economy Plus');
+    assert.equal(plus.bookingPhone, '123456');
+    assert.equal(plus.estimatedPhoneServiceFee, 0);
+    assert.deepEqual(plus.marketedAs, ['BA 303']);
+    assert.deepEqual(plus.localPrices, [{ currency: 'EUR', price: 173 }]);
+    assert.deepEqual(plus.extensions, ['Seat selection for a fee', 'No refunds']);
+    assert.deepEqual(plus.baggagePrices, ['1st checked bag up to 23 kg free']);
+  });
+
+  it('does not combine different ticket policies or report a partial price as the total', () => {
+    const { options } = parseSerpApiBookingOptionsResponse({
+      booking_options: [{
+        departing: { book_with: 'A', price: 100, baggage_prices: ['20 kg'], booking_request: {url: 'https://example.org/a'} },
+        returning: { book_with: 'B', baggage_prices: ['30 kg'], booking_request: {url: 'https://example.org/b', post_data: 'id=2'} },
+      }],
+    }, 'TWD');
+    assert.equal(options[0].price, null);
+    assert.deepEqual(options[0].baggagePrices, []);
+    assert.deepEqual(options[0].tickets?.departing?.baggagePrices, ['20 kg']);
+    assert.deepEqual(options[0].tickets?.returning?.baggagePrices, ['30 kg']);
+    assert.equal(options[0].tickets?.returning?.postData, 'id=2');
+  });
+});
+
+describe('bookingParameters', () => {
+  const outbound = [
+    { flight_number: 'GK14', departure_id: 'TPE', arrival_id: 'NRT', date: '2027-01-15' },
+  ];
+  const inbound = [
+    { flight_number: 'IT203', departure_id: 'NRT', arrival_id: 'TPE', date: '2027-01-20' },
+  ];
+  it('pins either a round trip or one-way without adding conflicting search parameters', () => {
+    for (const round of [true, false]) {
+      const selectedFlights = round ? { outbound, return: inbound } : { outbound };
+      const query = bookingParameters({
+        ...sampleParams, selectedFlights, tripType: round ? 'round_trip' : 'one_way',
+      });
+      assert.equal(query.get('type'), round ? '1' : '2');
+      assert.deepEqual(JSON.parse(query.get('selected_flights_json')!), selectedFlights);
+      assert.equal(query.get('travel_class'), '1');
+      for (const param of ['booking_token', 'departure_token', 'multi_city_json', 'outbound_date']) {
+        assert.equal(query.has(param), false);
+      }
+    }
+  });
+  it('keeps regular booking requests on the token path', () => {
+    const query = bookingParameters({ ...sampleParams, bookingToken: 'book' });
+    assert.equal(query.get('booking_token'), 'book');
+    assert.equal(query.get('return_date'), sampleParams.returnDate);
+    assert.equal(query.has('selected_flights_json'), false);
   });
 });

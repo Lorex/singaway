@@ -1,5 +1,6 @@
 import {
   type BookingOption,
+  type BookingTicket,
   type BookingOptionsParams,
   type BookingOptionsResponse,
   type CabinClass,
@@ -9,6 +10,7 @@ import {
   type FlightSearchResponse,
   type FlightSegment,
   type Layover,
+  type MultiCityLeg,
   type PriceInsights,
   ProviderError,
 } from './types.js';
@@ -23,12 +25,15 @@ const TRAVEL_CLASS_MAP: Record<CabinClass, string> = {
 };
 
 interface RawAirport {
+  terminal?: string | number;
   id?: string;
   name?: string;
   time?: string;
 }
 
 interface RawFlightSegment {
+  departure_terminal?: string | number;
+  arrival_terminal?: string | number;
   departure_airport?: RawAirport;
   arrival_airport?: RawAirport;
   duration?: number;
@@ -84,6 +89,13 @@ export interface RawSerpApiSearchResponse {
 }
 
 interface RawBookingLeg {
+  option_title?: string;
+  extensions?: string[];
+  airline_logos?: string[];
+  marketed_as?: string[];
+  local_prices?: { currency?: string; price?: number }[];
+  booking_phone?: string;
+  estimated_phone_service_fee?: number;
   book_with?: string;
   airline?: boolean;
   price?: number;
@@ -94,19 +106,11 @@ interface RawBookingLeg {
   };
 }
 
-interface RawBookingOptionItem {
+interface RawBookingOptionItem extends RawBookingLeg {
   separate_tickets?: boolean;
   together?: RawBookingLeg;
   departing?: RawBookingLeg;
   returning?: RawBookingLeg;
-  book_with?: string;
-  airline?: boolean;
-  price?: number;
-  baggage_prices?: string[];
-  booking_request?: {
-    url?: string;
-    post_data?: string;
-  };
 }
 
 export interface RawSerpApiBookingOptionsResponse {
@@ -115,6 +119,8 @@ export interface RawSerpApiBookingOptionsResponse {
     google_flights_url?: string;
   };
   booking_options?: RawBookingOptionItem[];
+  baggage_prices?: { together?: string[]; departing?: string[]; returning?: string[] };
+  price_insights?: RawPriceInsights;
 }
 
 function normalizePrice(value: unknown): number | null {
@@ -162,24 +168,44 @@ function normalizePriceInsights(raw?: RawPriceInsights): PriceInsights | null {
   };
 }
 
+function encodeMultiCityJson(legs: MultiCityLeg[]): string {
+  return JSON.stringify(
+    legs.map((leg) => ({
+      departure_id: leg.origin,
+      arrival_id: leg.destination,
+      date: leg.date,
+    })),
+  );
+}
+
 function normalizeFlightItem(
   item: RawFlightItem,
   isBest: boolean,
   index: number,
   params: FlightSearchParams,
+  legIndex: number,
   googleFlightsUrl: string | null,
 ): FlightOffer {
+  const activeLeg = params.tripType === 'multi_city' ? params.legs?.[legIndex] : undefined;
+  const fallbackOrigin =
+    activeLeg?.origin ?? (params.tripType === 'round_trip' && legIndex > 0 ? params.destination : params.origin);
+  const fallbackDestination =
+    activeLeg?.destination ?? (params.tripType === 'round_trip' && legIndex > 0 ? params.origin : params.destination);
+  const fallbackDate = activeLeg?.date ?? params.outboundDate;
+
   const segments: FlightSegment[] = (item.flights ?? []).map((seg) => ({
     airline: seg.airline ?? '未知航空',
     airlineLogo: seg.airline_logo,
     flightNumber: seg.flight_number ?? '',
     airplane: seg.airplane,
     travelClass: seg.travel_class,
-    originCode: seg.departure_airport?.id ?? params.origin,
+    originCode: seg.departure_airport?.id ?? fallbackOrigin,
     originName: seg.departure_airport?.name ?? '',
+    originTerminal: (seg.departure_airport?.terminal ?? seg.departure_terminal)?.toString(),
     departureTime: seg.departure_airport?.time ?? '',
-    destinationCode: seg.arrival_airport?.id ?? params.destination,
+    destinationCode: seg.arrival_airport?.id ?? fallbackDestination,
     destinationName: seg.arrival_airport?.name ?? '',
+    destinationTerminal: (seg.arrival_airport?.terminal ?? seg.arrival_terminal)?.toString(),
     arrivalTime: seg.arrival_airport?.time ?? '',
     durationMinutes: typeof seg.duration === 'number' ? seg.duration : 0,
     legroom: seg.legroom,
@@ -202,7 +228,7 @@ function normalizeFlightItem(
 
   const firstSeg = segments[0];
   const keyFlightNo = firstSeg?.flightNumber.replace(/\s+/g, '') || `opt${index}`;
-  const depKey = firstSeg?.departureTime.replace(/\D+/g, '') || params.outboundDate.replace(/-/g, '');
+  const depKey = firstSeg?.departureTime.replace(/\D+/g, '') || fallbackDate.replace(/-/g, '');
   const groupPrefix = isBest ? 'best' : 'other';
 
   const totalDuration =
@@ -212,7 +238,7 @@ function normalizeFlightItem(
         layovers.reduce((sum, l) => sum + l.durationMinutes, 0);
 
   return {
-    id: `serpapi_${groupPrefix}_${index}_${keyFlightNo}_${depKey}`,
+    id: `serpapi_leg${legIndex}_${groupPrefix}_${index}_${keyFlightNo}_${depKey}`,
     provider: 'serpapi',
     isBest,
     price: normalizePrice(item.price),
@@ -236,7 +262,14 @@ export function parseSerpApiSearchResponse(
   params: FlightSearchParams,
 ): FlightSearchResponse {
   const googleFlightsUrl = raw.search_metadata?.google_flights_url ?? null;
-  const step: 'outbound' | 'return' = params.departureToken ? 'return' : 'outbound';
+  const totalLegs =
+    params.tripType === 'multi_city'
+      ? params.legs?.length ?? 2
+      : params.tripType === 'round_trip'
+        ? 2
+        : 1;
+  const legIndex = params.legIndex ?? (params.departureToken ? 1 : 0);
+  const step: 'outbound' | 'return' = legIndex > 0 ? 'return' : 'outbound';
   const fetchedAt = new Date().toISOString();
 
   if (raw.error) {
@@ -249,6 +282,8 @@ export function parseSerpApiSearchResponse(
           currency: params.currency,
           tripType: params.tripType,
           step,
+          legIndex,
+          totalLegs,
           googleFlightsUrl,
           notice: '查無符合條件的航班，請調整日期或鄰近機場再試。',
         },
@@ -261,10 +296,10 @@ export function parseSerpApiSearchResponse(
   }
 
   const bestOffers = (raw.best_flights ?? []).map((item, idx) =>
-    normalizeFlightItem(item, true, idx, params, googleFlightsUrl),
+    normalizeFlightItem(item, true, idx, params, legIndex, googleFlightsUrl),
   );
   const otherOffers = (raw.other_flights ?? []).map((item, idx) =>
-    normalizeFlightItem(item, false, idx, params, googleFlightsUrl),
+    normalizeFlightItem(item, false, idx, params, legIndex, googleFlightsUrl),
   );
 
   const offers = [...bestOffers, ...otherOffers];
@@ -277,6 +312,8 @@ export function parseSerpApiSearchResponse(
       currency: params.currency,
       tripType: params.tripType,
       step,
+      legIndex,
+      totalLegs,
       googleFlightsUrl,
       notice:
         offers.length === 0
@@ -288,11 +325,35 @@ export function parseSerpApiSearchResponse(
   };
 }
 
-function normalizeBaggageList(value: unknown): string[] {
-  if (!Array.isArray(value)) {
-    return [];
-  }
-  return value.filter((item): item is string => typeof item === 'string' && item.trim().length > 0);
+function textList(value: unknown): string[] {
+  if (!Array.isArray(value)) return [];
+  const strings = value.filter((item): item is string => typeof item === 'string');
+  return [...new Set(strings.map((item) => item.trim()).filter(Boolean))];
+}
+
+function normalizeTicket(leg: RawBookingLeg, currency: string, fallback: string | null): BookingTicket {
+  const link = leg.booking_request;
+  return {
+    bookWith: leg.book_with?.trim() || 'N/A',
+    isAirline: Boolean(leg.airline),
+    price: normalizePrice(leg.price),
+    currency,
+    optionTitle: leg.option_title?.trim() || undefined,
+    baggagePrices: textList(leg.baggage_prices),
+    extensions: textList(leg.extensions),
+    marketedAs: textList(leg.marketed_as),
+    logos: textList(leg.airline_logos),
+    localPrices: Array.isArray(leg.local_prices)
+      ? leg.local_prices.flatMap((item) => {
+          const price = normalizePrice(item?.price);
+          return item?.currency && price !== null ? [{ currency: item.currency, price }] : [];
+        })
+      : [],
+    bookingPhone: leg.booking_phone?.trim() || undefined,
+    estimatedPhoneServiceFee: normalizePrice(leg.estimated_phone_service_fee),
+    bookingUrl: link?.url || (leg.booking_phone ? null : fallback),
+    postData: link?.url ? link.post_data ?? null : null,
+  };
 }
 
 export function parseSerpApiBookingOptionsResponse(
@@ -322,63 +383,26 @@ export function parseSerpApiBookingOptionsResponse(
   const options: BookingOption[] = [];
 
   for (const item of raw.booking_options ?? []) {
-    if (item.together) {
+    if (!item.together && (item.departing || item.returning)) {
+      const departing = item.departing && normalizeTicket(item.departing, currency, null);
+      const returning = item.returning && normalizeTicket(item.returning, currency, null);
+      const names = [departing?.bookWith, returning?.bookWith].filter(Boolean);
+      // A single ticket price cannot stand in for the entire itinerary.
+      const price = departing?.price != null && returning?.price != null
+        ? departing.price + returning.price
+        : normalizePrice(item.price);
       options.push({
-        bookWith: item.together.book_with ?? '未知平台',
-        isAirline: Boolean(item.together.airline),
-        price: normalizePrice(item.together.price),
-        currency,
-        baggagePrices: normalizeBaggageList(item.together.baggage_prices),
-        separateTickets: false,
-        bookingUrl: item.together.booking_request?.url ?? googleFlightsUrl,
-        postData: item.together.booking_request?.post_data ?? null,
-      });
-      continue;
-    }
-
-    if (item.departing || item.returning) {
-      const dep = item.departing;
-      const ret = item.returning;
-      const names = [dep?.book_with, ret?.book_with].filter(
-        (v): v is string => typeof v === 'string' && v.trim().length > 0,
-      );
-      const uniqueNames = Array.from(new Set(names));
-      const depPrice = normalizePrice(dep?.price);
-      const retPrice = normalizePrice(ret?.price);
-      const totalPrice =
-        depPrice !== null && retPrice !== null
-          ? depPrice + retPrice
-          : depPrice ?? retPrice;
-      const baggage = Array.from(
-        new Set([
-          ...normalizeBaggageList(dep?.baggage_prices),
-          ...normalizeBaggageList(ret?.baggage_prices),
-        ]),
-      );
-
-      options.push({
-        bookWith: uniqueNames.join(' + ') || '分開開票',
-        isAirline: Boolean(dep?.airline && (!ret || ret.airline)),
-        price: totalPrice,
-        currency,
-        baggagePrices: baggage,
+        ...normalizeTicket(item, currency, googleFlightsUrl),
+        bookWith: [...new Set(names)].join(' + '),
+        isAirline: Boolean(departing?.isAirline && returning?.isAirline),
+        price,
         separateTickets: true,
-        bookingUrl: dep?.booking_request?.url ?? ret?.booking_request?.url ?? googleFlightsUrl,
-        postData: dep?.booking_request?.post_data ?? ret?.booking_request?.post_data ?? null,
+        tickets: { departing, returning },
       });
-      continue;
-    }
-
-    if (item.book_with) {
+    } else {
       options.push({
-        bookWith: item.book_with,
-        isAirline: Boolean(item.airline),
-        price: normalizePrice(item.price),
-        currency,
-        baggagePrices: normalizeBaggageList(item.baggage_prices),
+        ...normalizeTicket(item.together ?? item, currency, googleFlightsUrl),
         separateTickets: Boolean(item.separate_tickets),
-        bookingUrl: item.booking_request?.url ?? googleFlightsUrl,
-        postData: item.booking_request?.post_data ?? null,
       });
     }
   }
@@ -398,6 +422,12 @@ export function parseSerpApiBookingOptionsResponse(
       currency,
       googleFlightsUrl,
     },
+    baggagePolicies: {
+      together: textList(raw.baggage_prices?.together),
+      departing: textList(raw.baggage_prices?.departing),
+      returning: textList(raw.baggage_prices?.returning),
+    },
+    priceInsights: normalizePriceInsights(raw.price_insights),
     options,
   };
 }
@@ -452,13 +482,20 @@ export async function searchSerpApiFlights(
 
   const url = new URL(SERPAPI_ENDPOINT);
   url.searchParams.set('engine', 'google_flights');
-  url.searchParams.set('departure_id', params.origin);
-  url.searchParams.set('arrival_id', params.destination);
-  url.searchParams.set('outbound_date', params.outboundDate);
-  url.searchParams.set('type', params.tripType === 'round_trip' ? '1' : '2');
-  if (params.tripType === 'round_trip' && params.returnDate) {
-    url.searchParams.set('return_date', params.returnDate);
+
+  if (params.tripType === 'multi_city' && params.legs && params.legs.length >= 2) {
+    url.searchParams.set('type', '3');
+    url.searchParams.set('multi_city_json', encodeMultiCityJson(params.legs));
+  } else {
+    url.searchParams.set('departure_id', params.origin);
+    url.searchParams.set('arrival_id', params.destination);
+    url.searchParams.set('outbound_date', params.outboundDate);
+    url.searchParams.set('type', params.tripType === 'round_trip' ? '1' : '2');
+    if (params.tripType === 'round_trip' && params.returnDate) {
+      url.searchParams.set('return_date', params.returnDate);
+    }
   }
+
   url.searchParams.set('adults', String(params.adults));
   url.searchParams.set('travel_class', TRAVEL_CLASS_MAP[params.cabinClass]);
   url.searchParams.set('currency', params.currency);
@@ -483,21 +520,39 @@ export async function fetchSerpApiBookingOptions(
 
   const url = new URL(SERPAPI_ENDPOINT);
   url.searchParams.set('engine', 'google_flights');
-  url.searchParams.set('booking_token', params.bookingToken);
-  url.searchParams.set('departure_id', params.origin);
-  url.searchParams.set('arrival_id', params.destination);
-  url.searchParams.set('outbound_date', params.outboundDate);
-  url.searchParams.set('type', params.tripType === 'round_trip' ? '1' : '2');
-  if (params.tripType === 'round_trip' && params.returnDate) {
-    url.searchParams.set('return_date', params.returnDate);
-  }
-  url.searchParams.set('adults', String(params.adults));
-  url.searchParams.set('travel_class', TRAVEL_CLASS_MAP[params.cabinClass]);
-  url.searchParams.set('currency', params.currency);
-  url.searchParams.set('hl', 'zh-tw');
-  url.searchParams.set('gl', 'tw');
-  url.searchParams.set('api_key', apiKey);
+  for (const [name, value] of bookingParameters(params)) url.searchParams.set(name, value);
 
+  url.searchParams.set('api_key', apiKey);
   const raw = await fetchSerpApiJson<RawSerpApiBookingOptionsResponse>(url);
   return parseSerpApiBookingOptionsResponse(raw, params.currency);
+}
+
+export function bookingParameters(params: BookingOptionsParams) {
+  const query = new URLSearchParams();
+  if (params.selectedFlights) {
+    query.set('type', params.tripType === 'round_trip' ? '1' : '2');
+    query.set('selected_flights_json', JSON.stringify(params.selectedFlights));
+  } else {
+    if (!params.bookingToken) throw new ProviderError('缺少訂票權杖', 400, 'MISSING_TOKEN');
+    query.set('booking_token', params.bookingToken);
+
+    if (params.tripType === 'multi_city' && params.legs && params.legs.length >= 2) {
+      query.set('type', '3');
+      query.set('multi_city_json', encodeMultiCityJson(params.legs));
+    } else {
+      query.set('departure_id', params.origin);
+      query.set('arrival_id', params.destination);
+      query.set('outbound_date', params.outboundDate);
+      query.set('type', params.tripType === 'round_trip' ? '1' : '2');
+      if (params.tripType === 'round_trip' && params.returnDate) {
+        query.set('return_date', params.returnDate);
+      }
+    }
+  }
+  query.set('adults', String(params.adults));
+  query.set('travel_class', TRAVEL_CLASS_MAP[params.cabinClass]);
+  query.set('currency', params.currency);
+  query.set('hl', 'zh-tw');
+  query.set('gl', 'tw');
+  return query;
 }

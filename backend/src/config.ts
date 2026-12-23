@@ -16,4 +16,5 @@ export const config = {
   port: Number.isFinite(parsedPort) && parsedPort > 0 ? parsedPort : 3001,
   cacheTtlSeconds: Number.isFinite(parsedTtl) && parsedTtl > 0 ? parsedTtl : 600,
   serpApiKey: process.env.SERPAPI_KEY?.trim() ?? '',
+  aviationStackKey: process.env.AVIATIONSTACK_KEY?.trim() ?? '',
 };

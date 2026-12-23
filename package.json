@@ -9,6 +9,7 @@
     "dev:backend": "npm --prefix backend run dev",
     "dev:frontend": "npm --prefix frontend run dev",
     "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test:frontend": "cd backend && node --import tsx --test ../frontend/src/utils/*.test.ts",
     "test:backend": "npm --prefix backend test"
   },
   "devDependencies": {

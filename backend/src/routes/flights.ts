@@ -1,5 +1,8 @@
+import { randomUUID } from 'node:crypto';
+import { openFlightStars, rankStarredFlights, starKeyPattern } from '../flightStars.js';
 import { Router, type Request, type Response } from 'express';
 import { z } from 'zod';
+import { flightBoard } from '../providers/aviationstack.js';
 import { config } from '../config.js';
 import { TtlCache } from '../cache/ttlCache.js';
 import { searchAirports } from '../data/airports.js';
@@ -19,13 +22,21 @@ const bookingCache = new TtlCache<BookingOptionsResponse>(config.cacheTtlSeconds
 const dateRegex = /^\d{4}-\d{2}-\d{2}$/;
 const airportRegex = /^[A-Za-z]{3}$/;
 
+const multiCityLegSchema = z.object({
+  origin: z.string().trim().regex(airportRegex, '航段出發地須為 3 碼 IATA 機場代碼'),
+  destination: z.string().trim().regex(airportRegex, '航段目的地須為 3 碼 IATA 機場代碼'),
+  date: z.string().trim().regex(dateRegex, '航段日期格式須為 YYYY-MM-DD'),
+});
+
 const flightSearchSchema = z
   .object({
-    origin: z.string().trim().regex(airportRegex, '出發地須為 3 碼 IATA 機場代碼'),
-    destination: z.string().trim().regex(airportRegex, '目的地須為 3 碼 IATA 機場代碼'),
-    outboundDate: z.string().trim().regex(dateRegex, '出發日期格式須為 YYYY-MM-DD'),
+    origin: z.string().trim().regex(airportRegex, '出發地須為 3 碼 IATA 機場代碼').optional(),
+    destination: z.string().trim().regex(airportRegex, '目的地須為 3 碼 IATA 機場代碼').optional(),
+    outboundDate: z.string().trim().regex(dateRegex, '出發日期格式須為 YYYY-MM-DD').optional(),
     returnDate: z.string().trim().regex(dateRegex, '回程日期格式須為 YYYY-MM-DD').optional(),
-    tripType: z.enum(['one_way', 'round_trip']).default('round_trip'),
+    tripType: z.enum(['one_way', 'round_trip', 'multi_city']).default('round_trip'),
+    legs: z.array(multiCityLegSchema).min(2).max(4).optional(),
+    legIndex: z.number().int().min(0).max(3).optional(),
     adults: z.number().int().min(1).max(9).default(1),
     cabinClass: z
       .enum(['economy', 'premium_economy', 'business', 'first'])
@@ -40,6 +51,41 @@ const flightSearchSchema = z
     departureToken: z.string().trim().min(1).optional(),
   })
   .superRefine((data, ctx) => {
+    if (data.tripType === 'multi_city') {
+      if (!data.legs || data.legs.length < 2) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          message: '多航段查詢至少需要 2 個航段',
+          path: ['legs'],
+        });
+        return;
+      }
+      data.legs.forEach((leg, idx) => {
+        if (leg.origin.toUpperCase() === leg.destination.toUpperCase()) {
+          ctx.addIssue({
+            code: z.ZodIssueCode.custom,
+            message: `第 ${idx + 1} 航段出發地與目的地不可相同`,
+            path: ['legs', idx, 'destination'],
+          });
+        }
+        if (idx > 0 && leg.date < data.legs![idx - 1].date) {
+          ctx.addIssue({
+            code: z.ZodIssueCode.custom,
+            message: `第 ${idx + 1} 航段日期不可早於前一段`,
+            path: ['legs', idx, 'date'],
+          });
+        }
+      });
+      return;
+    }
+
+    if (!data.origin || !data.destination || !data.outboundDate) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        message: '請提供出發地、目的地與出發日期',
+      });
+      return;
+    }
     if (data.origin.toUpperCase() === data.destination.toUpperCase()) {
       ctx.addIssue({
         code: z.ZodIssueCode.custom,
@@ -64,25 +110,86 @@ const flightSearchSchema = z
     }
   });
 
-const bookingOptionsSchema = z.object({
-  bookingToken: z.string().trim().min(1, '缺少 bookingToken'),
-  origin: z.string().trim().regex(airportRegex, '出發地須為 3 碼 IATA 機場代碼'),
-  destination: z.string().trim().regex(airportRegex, '目的地須為 3 碼 IATA 機場代碼'),
-  outboundDate: z.string().trim().regex(dateRegex, '出發日期格式須為 YYYY-MM-DD'),
-  returnDate: z.string().trim().regex(dateRegex, '回程日期格式須為 YYYY-MM-DD').optional(),
-  tripType: z.enum(['one_way', 'round_trip']).default('one_way'),
-  adults: z.number().int().min(1).max(9).default(1),
-  cabinClass: z
-    .enum(['economy', 'premium_economy', 'business', 'first'])
-    .default('economy'),
-  currency: z
-    .string()
-    .trim()
-    .toUpperCase()
-    .regex(/^[A-Z]{3}$/)
-    .default('TWD'),
-  provider: z.enum(['serpapi', 'mock']).optional(),
-});
+const pinnedLeg = z
+  .array(
+    z.object({
+      flight_number: z.string().regex(/^[A-Z0-9]{2}\d{1,4}$/),
+      departure_id: z.string().regex(/^[A-Z]{3}$/),
+      arrival_id: z.string().regex(/^[A-Z]{3}$/),
+      date: z.string().regex(dateRegex),
+    }),
+  )
+  .min(1)
+  .refine(
+    (segments) =>
+      segments.every(
+        (s, i) =>
+          s.departure_id !== s.arrival_id &&
+          (!i || (segments[i - 1].arrival_id === s.departure_id && segments[i - 1].date <= s.date)),
+      ),
+    '航班機場或日期不連續',
+  );
+
+const bookingOptionsSchema = z
+  .object({
+    bookingToken: z.string().trim().min(1).optional(),
+    selectedFlights: z.object({ outbound: pinnedLeg, return: pinnedLeg.optional() }).optional(),
+    origin: z.string().trim().regex(airportRegex, '出發地須為 3 碼 IATA 機場代碼').optional(),
+    destination: z.string().trim().regex(airportRegex, '目的地須為 3 碼 IATA 機場代碼').optional(),
+    outboundDate: z.string().trim().regex(dateRegex, '出發日期格式須為 YYYY-MM-DD').optional(),
+    returnDate: z.string().trim().regex(dateRegex, '回程日期格式須為 YYYY-MM-DD').optional(),
+    tripType: z.enum(['one_way', 'round_trip', 'multi_city']).default('one_way'),
+    legs: z.array(multiCityLegSchema).min(2).max(4).optional(),
+    adults: z.number().int().min(1).max(9).default(1),
+    cabinClass: z.enum(['economy', 'premium_economy', 'business', 'first']).default('economy'),
+    currency: z
+      .string()
+      .trim()
+      .toUpperCase()
+      .regex(/^[A-Z]{3}$/)
+      .default('TWD'),
+    provider: z.enum(['serpapi', 'mock']).optional(),
+  })
+  .superRefine((data, ctx) => {
+    const pinned = data.selectedFlights;
+    if (!!pinned === !!data.bookingToken) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, message: '請提供訂票權杖或指定航班，限擇一' });
+      return;
+    }
+    if (
+      pinned &&
+      (data.provider !== 'serpapi' ||
+        data.tripType === 'multi_city' ||
+        !!pinned.return !== (data.tripType === 'round_trip') ||
+        pinned.outbound[0]?.departure_id !== data.origin ||
+        pinned.outbound.at(-1)?.arrival_id !== data.destination ||
+        pinned.outbound[0]?.date !== data.outboundDate ||
+        (pinned.return &&
+          (pinned.return[0]?.departure_id !== data.destination ||
+            pinned.return.at(-1)?.arrival_id !== data.origin ||
+            pinned.return[0]?.date !== data.returnDate ||
+            pinned.return[0]?.date < (pinned.outbound.at(-1)?.date ?? ''))))
+    ) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, message: '指定航班與行程不符' });
+      return;
+    }
+    if (data.tripType === 'multi_city') {
+      if (!data.legs || data.legs.length < 2) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          message: '多航段訂票比較缺少航段資訊',
+          path: ['legs'],
+        });
+      }
+      return;
+    }
+    if (!data.origin || !data.destination || !data.outboundDate) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        message: '請提供出發地、目的地與出發日期',
+      });
+    }
+  });
 
 function combinedCacheStats() {
   const s = searchCache.stats();
@@ -123,6 +230,77 @@ flightsRouter.get('/airports', (req: Request, res: Response) => {
   res.json({ airports: results });
 });
 
+flightsRouter.post('/flights/operations', async (req, res) => {
+  const input = multiCityLegSchema.extend({
+    flightNumber: z.string().trim().toUpperCase().regex(/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/),
+  }).safeParse(req.body);
+  if (!input.success) {
+    res.status(400).json({ error: '請提供起訖機場、日期及航班號' });
+    return;
+  }
+  const { origin, destination, date, flightNumber } = input.data;
+  const result = await flightBoard({
+    origin: origin.toUpperCase(), destination: destination.toUpperCase(), date, flightNumber,
+  }, config.aviationStackKey);
+  if ('error' in result) {
+    res.status(result.retryAfter ? 429 : 503).json(result);
+    return;
+  }
+  res.json(result);
+});
+
+let stars: ReturnType<typeof openFlightStars> | undefined;
+function starStore() {
+  return (stars ??= openFlightStars());
+}
+
+function starProfile(req: Request) {
+  return req.headers.cookie?.match(/(?:^|;\s*)singaway_stars=([a-f0-9-]{36})(?:;|$)/)?.[1];
+}
+
+const starSchema = z.object({
+  provider: z.enum(['mock', 'serpapi']),
+  starKey: z.string().max(256).regex(starKeyPattern),
+  starred: z.boolean(),
+});
+
+flightsRouter.put('/flights/star', (req, res) => {
+  const parsed = starSchema.safeParse(req.body);
+  if (!parsed.success) {
+    res.status(400).json({ error: '請提供有效的航班編號與星號狀態' });
+    return;
+  }
+  const { provider, starKey, starred } = parsed.data;
+  const profile = starProfile(req) ?? randomUUID();
+  try {
+    starStore().set(profile, provider, starKey, starred);
+    res.cookie('singaway_stars', profile, {
+      httpOnly: true, sameSite: 'lax', maxAge: 365 * 24 * 60 * 60 * 1000,
+    });
+    res.status(204).end();
+  } catch {
+    res.status(503).json({ error: '無法儲存星號，請稍後重試' });
+  }
+});
+
+function sendSearch(req: Request, res: Response, data: FlightSearchResponse, cached: boolean) {
+  const profile = starProfile(req);
+  let saved = new Set<string>();
+  let starError = false;
+  if (profile) {
+    try {
+      saved = starStore().list(profile, data.meta.provider);
+    } catch {
+      starError = true;
+    }
+  }
+  res.set('Cache-Control', 'private, no-store').json({
+    ...data,
+    meta: { ...data.meta, cached, starError },
+    offers: rankStarredFlights(data.offers, saved),
+  });
+}
+
 flightsRouter.post('/flights/search', async (req: Request, res: Response) => {
   const parsed = flightSearchSchema.safeParse(req.body);
   if (!parsed.success) {
@@ -135,12 +313,23 @@ flightsRouter.post('/flights/search', async (req: Request, res: Response) => {
 
   const input = parsed.data;
   const provider = input.provider ?? (config.serpApiKey ? 'serpapi' : 'mock');
+  const normalizedLegs =
+    input.tripType === 'multi_city' && input.legs
+      ? input.legs.map((l) => ({
+          origin: l.origin.toUpperCase(),
+          destination: l.destination.toUpperCase(),
+          date: l.date,
+        }))
+      : undefined;
+
   const params = {
-    origin: input.origin.toUpperCase(),
-    destination: input.destination.toUpperCase(),
-    outboundDate: input.outboundDate,
+    origin: (normalizedLegs?.[0]?.origin ?? input.origin ?? '').toUpperCase(),
+    destination: (normalizedLegs?.[0]?.destination ?? input.destination ?? '').toUpperCase(),
+    outboundDate: normalizedLegs?.[0]?.date ?? input.outboundDate ?? '',
     returnDate: input.tripType === 'round_trip' ? input.returnDate : undefined,
     tripType: input.tripType,
+    legs: normalizedLegs,
+    legIndex: input.legIndex ?? (input.departureToken ? 1 : 0),
     adults: input.adults,
     cabinClass: input.cabinClass,
     currency: input.currency.toUpperCase(),
@@ -151,11 +340,13 @@ flightsRouter.post('/flights/search', async (req: Request, res: Response) => {
   const cacheKey = JSON.stringify([
     'search',
     params.provider,
+    params.tripType,
     params.origin,
     params.destination,
     params.outboundDate,
     params.returnDate ?? '',
-    params.tripType,
+    params.legs ?? [],
+    params.legIndex,
     params.adults,
     params.cabinClass,
     params.currency,
@@ -164,13 +355,7 @@ flightsRouter.post('/flights/search', async (req: Request, res: Response) => {
 
   const cached = searchCache.get(cacheKey);
   if (cached) {
-    res.json({
-      ...cached,
-      meta: {
-        ...cached.meta,
-        cached: true,
-      },
-    });
+    sendSearch(req, res, cached, true);
     return;
   }
 
@@ -181,7 +366,7 @@ flightsRouter.post('/flights/search', async (req: Request, res: Response) => {
         : searchMockFlights(params);
 
     searchCache.set(cacheKey, result);
-    res.json(result);
+    sendSearch(req, res, result, false);
   } catch (err) {
     if (err instanceof ProviderError) {
       res.status(err.statusCode).json({ error: err.message, code: err.code });
@@ -203,13 +388,24 @@ flightsRouter.post('/flights/booking-options', async (req: Request, res: Respons
 
   const input = parsed.data;
   const provider = input.provider ?? (config.serpApiKey ? 'serpapi' : 'mock');
+  const normalizedLegs =
+    input.tripType === 'multi_city' && input.legs
+      ? input.legs.map((l) => ({
+          origin: l.origin.toUpperCase(),
+          destination: l.destination.toUpperCase(),
+          date: l.date,
+        }))
+      : undefined;
+
   const params = {
     bookingToken: input.bookingToken,
-    origin: input.origin.toUpperCase(),
-    destination: input.destination.toUpperCase(),
-    outboundDate: input.outboundDate,
+    selectedFlights: input.selectedFlights,
+    origin: (normalizedLegs?.[0]?.origin ?? input.origin ?? '').toUpperCase(),
+    destination: (normalizedLegs?.[0]?.destination ?? input.destination ?? '').toUpperCase(),
+    outboundDate: normalizedLegs?.[0]?.date ?? input.outboundDate ?? '',
     returnDate: input.tripType === 'round_trip' ? input.returnDate : undefined,
     tripType: input.tripType,
+    legs: normalizedLegs,
     adults: input.adults,
     cabinClass: input.cabinClass,
     currency: input.currency.toUpperCase(),
@@ -220,6 +416,15 @@ flightsRouter.post('/flights/booking-options', async (req: Request, res: Respons
     'booking',
     params.provider,
     params.bookingToken,
+    params.selectedFlights,
+    params.tripType,
+    params.origin,
+    params.destination,
+    params.outboundDate,
+    params.returnDate,
+    params.legs,
+    params.adults,
+    params.cabinClass,
     params.currency,
   ]);
 

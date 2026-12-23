@@ -1,7 +1,13 @@
-export type TripType = 'one_way' | 'round_trip';
+export type TripType = 'one_way' | 'round_trip' | 'multi_city';
 export type CabinClass = 'economy' | 'premium_economy' | 'business' | 'first';
 export type ProviderId = 'serpapi' | 'mock';
 export type SortOption = 'price' | 'duration' | 'best' | 'departure';
+
+export interface MultiCityLeg {
+  origin: string;
+  destination: string;
+  date: string;
+}
 
 export interface Airport {
   code: string;
@@ -27,11 +33,13 @@ export interface ProviderStatusResponse {
 }
 
 export interface FlightSearchRequest {
-  origin: string;
-  destination: string;
-  outboundDate: string;
+  origin?: string;
+  destination?: string;
+  outboundDate?: string;
   returnDate?: string;
   tripType: TripType;
+  legs?: MultiCityLeg[];
+  legIndex?: number;
   adults: number;
   cabinClass: CabinClass;
   currency: string;
@@ -47,9 +55,11 @@ export interface FlightSegment {
   travelClass?: string;
   originCode: string;
   originName: string;
+  originTerminal?: string;
   departureTime: string;
   destinationCode: string;
   destinationName: string;
+  destinationTerminal?: string;
   arrivalTime: string;
   durationMinutes: number;
   legroom?: string;
@@ -70,6 +80,8 @@ export interface CarbonEmissions {
 }
 
 export interface FlightOffer {
+  starKey?: string | null;
+  starred?: boolean;
   id: string;
   provider: ProviderId;
   isBest: boolean;
@@ -102,25 +114,41 @@ export interface FlightSearchResponse {
     currency: string;
     tripType: TripType;
     step: 'outbound' | 'return';
+    legIndex: number;
+    totalLegs: number;
     googleFlightsUrl: string | null;
     notice?: string;
+    starError?: boolean;
   };
   priceInsights: PriceInsights | null;
   offers: FlightOffer[];
 }
 
-export interface BookingOption {
+export interface BookingTicket {
+  optionTitle?: string;
+  extensions?: string[];
+  marketedAs?: string[];
+  logos?: string[];
+  localPrices?: { currency: string; price: number }[];
+  bookingPhone?: string;
+  estimatedPhoneServiceFee?: number | null;
   bookWith: string;
   isAirline: boolean;
   price: number | null;
   currency: string;
   baggagePrices: string[];
-  separateTickets: boolean;
   bookingUrl: string | null;
   postData: string | null;
 }
 
+export interface BookingOption extends BookingTicket {
+  separateTickets: boolean;
+  tickets?: { departing?: BookingTicket; returning?: BookingTicket };
+}
+
 export interface BookingOptionsResponse {
+  baggagePolicies?: { together: string[]; departing: string[]; returning: string[] };
+  priceInsights?: PriceInsights | null;
   meta: {
     provider: ProviderId;
     cached: boolean;
@@ -130,3 +158,19 @@ export interface BookingOptionsResponse {
   };
   options: BookingOption[];
 }
+
+export interface PinnedSegment {
+  flight_number: string;
+  departure_id: string;
+  arrival_id: string;
+  date: string;
+}
+
+export type BookingRequest = FlightSearchRequest &
+  (
+    | { bookingToken: string; selectedFlights?: never }
+    | {
+        selectedFlights: { outbound: PinnedSegment[]; return?: PinnedSegment[] };
+        bookingToken?: never;
+      }
+  );

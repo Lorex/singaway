@@ -1,6 +1,8 @@
 import type {
   Airport,
+  ProviderId,
   BookingOptionsResponse,
+  BookingRequest,
   FlightSearchRequest,
   FlightSearchResponse,
   ProviderStatusResponse,
@@ -18,8 +20,11 @@ async function parseErrorMessage(res: Response): Promise<string> {
   return `請求失敗（HTTP ${res.status}）`;
 }
 
-export async function fetchProviderStatus(): Promise<ProviderStatusResponse> {
-  const res = await fetch('/api/v1/providers/status');
+export async function fetchProviderStatus(signal?: AbortSignal): Promise<ProviderStatusResponse> {
+  const res = await fetch('/api/v1/providers/status', {
+    cache: 'no-store',
+    signal: AbortSignal.any([...(signal ? [signal] : []), AbortSignal.timeout(5000)]),
+  });
   if (!res.ok) {
     throw new Error(await parseErrorMessage(res));
   }
@@ -49,7 +54,7 @@ export async function searchFlights(payload: FlightSearchRequest): Promise<Fligh
 }
 
 export async function fetchBookingOptions(
-  payload: FlightSearchRequest & { bookingToken: string },
+  payload: BookingRequest,
 ): Promise<BookingOptionsResponse> {
   const res = await fetch('/api/v1/flights/booking-options', {
     method: 'POST',
@@ -60,4 +65,13 @@ export async function fetchBookingOptions(
     throw new Error(await parseErrorMessage(res));
   }
   return (await res.json()) as BookingOptionsResponse;
+}
+
+export async function saveFlightStar(provider: ProviderId, starKey: string, starred: boolean) {
+  const res = await fetch('/api/v1/flights/star', {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ provider, starKey, starred }),
+  });
+  if (!res.ok) throw new Error(await parseErrorMessage(res));
 }

@@ -52,9 +52,9 @@ function addMinutesToTime(dateStr: string, hour: number, minute: number, addMins
   return `${yyyy}-${mm}-${dd} ${hh}:${min}`;
 }
 
-function formatGoogleFlightsFallback(params: FlightSearchParams): string {
-  const query = `${params.origin} to ${params.destination} on ${params.outboundDate}`;
-  return `https://www.google.com/travel/flights?q=${encodeURIComponent(query)}&curr=${encodeURIComponent(params.currency)}`;
+function formatGoogleFlightsFallback(origin: string, destination: string, date: string, currency: string): string {
+  const query = `${origin} to ${destination} on ${date}`;
+  return `https://www.google.com/travel/flights?q=${encodeURIComponent(query)}&curr=${encodeURIComponent(currency)}`;
 }
 
 interface MockTemplate {
@@ -209,49 +209,89 @@ const TEMPLATES: MockTemplate[] = [
 ];
 
 export function searchMockFlights(params: FlightSearchParams): FlightSearchResponse {
-  const isReturnStep = Boolean(params.departureToken);
-  const effectiveOrigin = isReturnStep ? params.destination : params.origin;
-  const effectiveDestination = isReturnStep ? params.origin : params.destination;
-  const effectiveDate = isReturnStep && params.returnDate ? params.returnDate : params.outboundDate;
+  const totalLegs =
+    params.tripType === 'multi_city'
+      ? params.legs?.length ?? 2
+      : params.tripType === 'round_trip'
+        ? 2
+        : 1;
+  const legIndex = Math.min(
+    Math.max(0, params.legIndex ?? (params.departureToken ? 1 : 0)),
+    totalLegs - 1,
+  );
+  const isFinalLeg = legIndex === totalLegs - 1;
+  const isSubsequentLeg = legIndex > 0;
+
+  let effectiveOrigin = params.origin;
+  let effectiveDestination = params.destination;
+  let effectiveDate = params.outboundDate;
+
+  if (params.tripType === 'multi_city' && params.legs && params.legs[legIndex]) {
+    effectiveOrigin = params.legs[legIndex].origin;
+    effectiveDestination = params.legs[legIndex].destination;
+    effectiveDate = params.legs[legIndex].date;
+  } else if (params.tripType === 'round_trip' && isSubsequentLeg) {
+    effectiveOrigin = params.destination;
+    effectiveDestination = params.origin;
+    effectiveDate = params.returnDate ?? params.outboundDate;
+  }
 
   const originAirport = findAirport(effectiveOrigin);
   const destinationAirport = findAirport(effectiveDestination);
   const originName = originAirport?.nameZh ?? effectiveOrigin;
   const destinationName = destinationAirport?.nameZh ?? effectiveDestination;
 
-  const seed = hashSeed(`${effectiveOrigin}-${effectiveDestination}-${effectiveDate}-${params.currency}`);
-  const tripMultiplier = params.tripType === 'round_trip' ? 1.0 : 0.62;
+  const seed = hashSeed(`${effectiveOrigin}-${effectiveDestination}-${effectiveDate}-${legIndex}-${params.currency}`);
+  const tripMultiplier =
+    params.tripType === 'multi_city'
+      ? 1.0 + (totalLegs - 2) * 0.28
+      : params.tripType === 'round_trip'
+        ? 1.0
+        : 0.62;
   const cabinMultiplier = CABIN_MULTIPLIER[params.cabinClass] ?? 1;
-  const fallbackUrl = formatGoogleFlightsFallback(params);
+  const fallbackUrl = formatGoogleFlightsFallback(
+    effectiveOrigin,
+    effectiveDestination,
+    effectiveDate,
+    params.currency,
+  );
 
   const offers: FlightOffer[] = TEMPLATES.map((tpl, idx) => {
-    const jitter = ((seed + idx * 173) % 1400) - 500;
+    const jitter = ((seed + idx * 173 + legIndex * 97) % 1400) - 500;
     const rawTwd = Math.max(4200, (tpl.baseTwd + jitter) * tripMultiplier * cabinMultiplier * params.adults);
     const price = convertFromTwd(rawTwd, params.currency);
 
-    const depTime = addMinutesToTime(effectiveDate, tpl.depHour, tpl.depMin, 0);
+    const depHourShifted = (tpl.depHour + legIndex * 2) % 24;
+    const depTime = addMinutesToTime(effectiveDate, depHourShifted, tpl.depMin, 0);
+    const flightNoDisplay =
+      legIndex === 0
+        ? tpl.flightNo
+        : tpl.flightNo.replace(/\d+$/, (n) => String(Number(n) + legIndex));
     const isStop = Boolean(tpl.layoverCode && tpl.secondFlightNo && tpl.secondDurationMins && tpl.layoverMins);
 
+    const tokenPayload = `mock_${params.tripType}_leg${legIndex}_${tpl.code}_${idx}_${price}`;
+    const departureToken = !isFinalLeg ? `dep_${tokenPayload}` : null;
+    const bookingToken = isFinalLeg ? `book_${tokenPayload}` : null;
+
     if (isStop) {
-      const firstArr = addMinutesToTime(effectiveDate, tpl.depHour, tpl.depMin, tpl.durationMins);
+      const firstArr = addMinutesToTime(effectiveDate, depHourShifted, tpl.depMin, tpl.durationMins);
       const secondDep = addMinutesToTime(
         effectiveDate,
-        tpl.depHour,
+        depHourShifted,
         tpl.depMin,
         tpl.durationMins + tpl.layoverMins!,
       );
       const finalArr = addMinutesToTime(
         effectiveDate,
-        tpl.depHour,
+        depHourShifted,
         tpl.depMin,
         tpl.durationMins + tpl.layoverMins! + tpl.secondDurationMins!,
       );
       const totalDuration = tpl.durationMins + tpl.layoverMins! + tpl.secondDurationMins!;
       const typicalCarbon = 310;
 
-      const tokenPayload = `mock_${params.tripType}_${isReturnStep ? 'ret' : 'out'}_${tpl.code}_${idx}_${price}`;
       return {
-        id: `mock_${effectiveOrigin}_${effectiveDestination}_${effectiveDate}_${tpl.flightNo.replace(/\s+/g, '')}`,
+        id: `mock_leg${legIndex}_${effectiveOrigin}_${effectiveDestination}_${effectiveDate}_${flightNoDisplay.replace(/\s+/g, '')}`,
         provider: 'mock',
         isBest: tpl.isBest,
         price,
@@ -263,7 +303,7 @@ export function searchMockFlights(params: FlightSearchParams): FlightSearchRespo
         segments: [
           {
             airline: tpl.airline,
-            flightNumber: tpl.flightNo,
+            flightNumber: flightNoDisplay,
             airplane: tpl.airplane,
             travelClass: params.cabinClass,
             originCode: effectiveOrigin,
@@ -306,18 +346,17 @@ export function searchMockFlights(params: FlightSearchParams): FlightSearchRespo
           differencePercent: tpl.carbonDiff,
         },
         extensions: tpl.extensions,
-        departureToken: params.tripType === 'round_trip' && !isReturnStep ? `dep_${tokenPayload}` : null,
-        bookingToken: params.tripType === 'one_way' || isReturnStep ? `book_${tokenPayload}` : null,
+        departureToken,
+        bookingToken,
         bookingUrl: fallbackUrl,
       };
     }
 
-    const arrTime = addMinutesToTime(effectiveDate, tpl.depHour, tpl.depMin, tpl.durationMins);
+    const arrTime = addMinutesToTime(effectiveDate, depHourShifted, tpl.depMin, tpl.durationMins);
     const typicalCarbon = 240;
-    const tokenPayload = `mock_${params.tripType}_${isReturnStep ? 'ret' : 'out'}_${tpl.code}_${idx}_${price}`;
 
     return {
-      id: `mock_${effectiveOrigin}_${effectiveDestination}_${effectiveDate}_${tpl.flightNo.replace(/\s+/g, '')}`,
+      id: `mock_leg${legIndex}_${effectiveOrigin}_${effectiveDestination}_${effectiveDate}_${flightNoDisplay.replace(/\s+/g, '')}`,
       provider: 'mock',
       isBest: tpl.isBest,
       price,
@@ -329,7 +368,7 @@ export function searchMockFlights(params: FlightSearchParams): FlightSearchRespo
       segments: [
         {
           airline: tpl.airline,
-          flightNumber: tpl.flightNo,
+          flightNumber: flightNoDisplay,
           airplane: tpl.airplane,
           travelClass: params.cabinClass,
           originCode: effectiveOrigin,
@@ -350,8 +389,8 @@ export function searchMockFlights(params: FlightSearchParams): FlightSearchRespo
         differencePercent: tpl.carbonDiff,
       },
       extensions: tpl.extensions,
-      departureToken: params.tripType === 'round_trip' && !isReturnStep ? `dep_${tokenPayload}` : null,
-      bookingToken: params.tripType === 'one_way' || isReturnStep ? `book_${tokenPayload}` : null,
+      departureToken,
+      bookingToken,
       bookingUrl: fallbackUrl,
     };
   });
@@ -380,7 +419,9 @@ export function searchMockFlights(params: FlightSearchParams): FlightSearchRespo
       fetchedAt: new Date().toISOString(),
       currency: params.currency,
       tripType: params.tripType,
-      step: isReturnStep ? 'return' : 'outbound',
+      step: isSubsequentLeg ? 'return' : 'outbound',
+      legIndex,
+      totalLegs,
       googleFlightsUrl: fallbackUrl,
       notice: '目前顯示模擬資料（不消耗 SerpApi 查詢額度）。',
     },
@@ -394,7 +435,7 @@ export function searchMockFlights(params: FlightSearchParams): FlightSearchRespo
 }
 
 export function fetchMockBookingOptions(params: BookingOptionsParams): BookingOptionsResponse {
-  const tokenParts = params.bookingToken.split('_');
+  const tokenParts = (params.bookingToken ?? '').split('_');
   const lastNumber = Number(tokenParts[tokenParts.length - 1]);
   const basePrice =
     Number.isFinite(lastNumber) && lastNumber > 0
@@ -406,12 +447,16 @@ export function fetchMockBookingOptions(params: BookingOptionsParams): BookingOp
       ? Math.round(val / 10) * 10
       : Math.round(val);
 
-  const query = `${params.origin} to ${params.destination} on ${params.outboundDate}`;
-  const googleFlightsUrl = `https://www.google.com/travel/flights?q=${encodeURIComponent(query)}&curr=${encodeURIComponent(params.currency)}`;
+  const firstOrigin = params.legs?.[0]?.origin ?? params.origin;
+  const firstDest = params.legs?.[0]?.destination ?? params.destination;
+  const firstDate = params.legs?.[0]?.date ?? params.outboundDate;
+  const googleFlightsUrl = formatGoogleFlightsFallback(firstOrigin, firstDest, firstDate, params.currency);
 
   const options: BookingOption[] = [
     {
       bookWith: '航空公司官網',
+      optionTitle: '標準票',
+      extensions: ['免費選位', '改票需付費', '不可退票', '含機上餐點'],
       isAirline: true,
       price: round(basePrice),
       currency: params.currency,
@@ -422,16 +467,20 @@ export function fetchMockBookingOptions(params: BookingOptionsParams): BookingOp
     },
     {
       bookWith: 'Trip.com',
+      optionTitle: '輕量票',
+      extensions: ['選位需付費', '不可退票', '不可改票'],
       isAirline: false,
       price: round(basePrice * 0.985),
       currency: params.currency,
-      baggagePrices: ['含 1 件隨身行李', '託運行李須於結帳確認'],
+      baggagePrices: ['含 1 件隨身行李', '第 1 件託運行李（20 kg）：' + convertFromTwd(1200, params.currency)],
       separateTickets: false,
       bookingUrl: googleFlightsUrl,
       postData: null,
     },
     {
       bookWith: 'Agoda Flights',
+      optionTitle: '基本票',
+      extensions: ['選位費：' + convertFromTwd(350, params.currency), '可付費退票'],
       isAirline: false,
       price: round(basePrice * 1.015),
       currency: params.currency,

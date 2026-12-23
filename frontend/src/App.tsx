@@ -1,453 +1,460 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
-  AlertCircle,
-  ArrowLeft,
-  Compass,
-  PlaneTakeoff,
-  ShieldCheck,
+  ArrowRight,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  Clock3,
+  Globe2,
+  Heart,
+  History,
+  Plane,
+  Settings2,
+  X,
 } from 'lucide-react';
-import { fetchProviderStatus, searchFlights } from './api/client';
-import { FilterSidebar, type AirlineOption, type StopFilter } from './components/FilterSidebar';
-import { FlightCard } from './components/FlightCard';
-import { PriceInsightsBar } from './components/PriceInsightsBar';
-import { SearchForm, type SearchFormValues } from './components/SearchForm';
-import type {
-  FlightOffer,
-  FlightSearchRequest,
-  FlightSearchResponse,
-  ProviderId,
-  ProviderStatusResponse,
-  SortOption,
-} from './types/flight';
-import { addDaysToIso, extractTime, formatDuration, formatPrice } from './utils/format';
+import { fetchProviderStatus } from './api/client';
+import { SearchForm, cabins, tripNames, type SearchFormValues } from './components/SearchForm';
+import { restoreSearch } from './utils/journey';
+import { Results } from './components/Results';
+import type { ProviderId } from './types/flight';
+import { addDaysToDate, addDaysToIso, getCityNameZh } from './utils/format';
 
-const INITIAL_FORM: SearchFormValues = {
+const destinations = [
+  { code: 'NRT', image: 'tokyo', country: '日本', duration: '3 小時 15 分' },
+  { code: 'ICN', image: 'seoul', country: '韓國', duration: '2 小時 35 分' },
+  { code: 'KIX', image: 'osaka', country: '日本', duration: '2 小時 45 分' },
+  { code: 'BKK', image: 'bangkok', country: '泰國', duration: '3 小時 50 分' },
+  { code: 'SIN', image: 'singapore', country: '新加坡', duration: '4 小時 40 分' },
+];
+
+const routes = [
+  { name: '日本雙城', stops: ['TPE', 'NRT', 'KIX', 'TPE'], days: [0, 3, 7] },
+  { name: '韓國雙城', stops: ['TPE', 'ICN', 'PUS', 'TPE'], days: [0, 3, 6] },
+  { name: '東京轉機到札幌', stops: ['TPE', 'NRT', 'CTS'], days: [0, 0] },
+];
+
+function plan(route: (typeof routes)[number], start: string) {
+  return route.days.map((days, i) => ({
+    origin: route.stops[i],
+    destination: route.stops[i + 1],
+    date: addDaysToDate(start, days),
+  }));
+}
+
+const start = addDaysToIso(14);
+const initial: SearchFormValues = {
   origin: 'TPE',
-  originLabel: '台北 (TPE)',
   destination: 'NRT',
-  destinationLabel: '東京 (NRT)',
-  outboundDate: addDaysToIso(14),
-  returnDate: addDaysToIso(19),
+  outboundDate: start,
+  returnDate: addDaysToDate(start, 5),
   tripType: 'round_trip',
+  multiLegs: plan(routes[0], start),
   adults: 1,
   cabinClass: 'economy',
   currency: 'TWD',
+  direct: false,
 };
 
-export function App() {
-  const [providerStatus, setProviderStatus] = useState<ProviderStatusResponse | null>(null);
-  const [provider, setProvider] = useState<ProviderId>('mock');
-  const [formValues, setFormValues] = useState<SearchFormValues>(INITIAL_FORM);
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  const [searchResult, setSearchResult] = useState<FlightSearchResponse | null>(null);
-  const [lastRequest, setLastRequest] = useState<FlightSearchRequest | null>(null);
-  const [outboundResultCache, setOutboundResultCache] = useState<FlightSearchResponse | null>(null);
-  const [selectedOutbound, setSelectedOutbound] = useState<FlightOffer | null>(null);
+function useLocalList<T>(key: string) {
+  const [items, setItems] = useState<T[]>(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(key) ?? '[]');
+      if (Array.isArray(saved)) return saved;
+    } catch {
+      /* Storage may be unavailable in private browsing. */
+    }
+    return [];
+  });
+  const save = (next: T[]) => {
+    setItems(next);
+    try {
+      localStorage.setItem(key, JSON.stringify(next));
+    } catch {
+      /* Keep in memory. */
+    }
+  };
+  return [items, save] as const;
+}
 
-  const [sortBy, setSortBy] = useState<SortOption>('price');
-  const [stopFilter, setStopFilter] = useState<StopFilter>('all');
-  const [selectedAirlines, setSelectedAirlines] = useState<string[]>([]);
-  const [maxPrice, setMaxPrice] = useState<number | null>(null);
+const menus = { history: '搜尋紀錄', favorites: '我的收藏', settings: '搜尋設定' };
+
+export function App() {
+  const [choice, setProvider] = useState<ProviderId | null>(null);
+  const [defaultProvider, setDefaultProvider] = useState<ProviderId>('mock');
+  const [live, setLive] = useState(false);
+  const [providerState, setProviderState] = useState<'checking' | 'ready' | 'failed'>('checking');
+  const [statusVersion, setStatusVersion] = useState(0);
+  const provider = live ? (choice ?? defaultProvider) : 'mock';
+  const refreshStatus = () => setStatusVersion((v) => v + 1);
+  const [values, setValues] = useState<SearchFormValues>(() => {
+    try {
+      return restoreSearch(localStorage.getItem('singaway.form.v1'), initial, addDaysToIso(0));
+    } catch {
+      return initial;
+    }
+  });
+  useEffect(() => {
+    try {
+      localStorage.setItem('singaway.form.v1', JSON.stringify(values));
+    } catch {
+      /* The current session still works without storage. */
+    }
+  }, [values]);
+  const [search, setSearch] = useState<{ values: SearchFormValues; provider: ProviderId } | null>(
+    null,
+  );
+  const [history, saveHistory] = useLocalList<SearchFormValues>('singaway.searches.v1');
+  const [favorites, saveFavorites] = useLocalList<string>('singaway.destinations.v1');
+  const [menu, setMenu] = useState<keyof typeof menus | null>(null);
+  const [first, setFirst] = useState(0);
 
   useEffect(() => {
-    let active = true;
-    fetchProviderStatus()
-      .then((status) => {
-        if (!active) return;
-        setProviderStatus(status);
-        setProvider(status.defaultProvider);
-      })
-      .catch(() => {
-        if (!active) return;
-        setProviderStatus(null);
-      });
+    const controller = new AbortController();
+    let timer: number | undefined;
+    setProviderState('checking');
+    async function check(attempt: number) {
+      try {
+        const status = await fetchProviderStatus(controller.signal);
+        if (controller.signal.aborted) return;
+        setDefaultProvider(status.defaultProvider);
+        setLive(status.providers.serpapi.configured);
+        setProviderState('ready');
+      } catch {
+        if (controller.signal.aborted) return;
+        if (attempt < 2) timer = window.setTimeout(() => check(attempt + 1), 600 * (attempt + 1));
+        else setProviderState('failed');
+      }
+    }
+    check(0);
     return () => {
-      active = false;
+      controller.abort();
+      window.clearTimeout(timer);
     };
-  }, []);
+  }, [statusVersion]);
 
-  const resetFilters = () => {
-    setStopFilter('all');
-    setSelectedAirlines([]);
-    setMaxPrice(null);
-  };
-
-  const executeSearch = async (
-    values: SearchFormValues,
-    overrideProvider?: ProviderId,
-    departureToken?: string,
-  ) => {
-    const activeProvider = overrideProvider ?? provider;
-    const payload: FlightSearchRequest = {
-      origin: values.origin,
-      destination: values.destination,
-      outboundDate: values.outboundDate,
-      returnDate: values.tripType === 'round_trip' ? values.returnDate : undefined,
-      tripType: values.tripType,
-      adults: values.adults,
-      cabinClass: values.cabinClass,
-      currency: values.currency,
-      provider: activeProvider,
-      departureToken,
-    };
-
-    setLoading(true);
-    setError(null);
-
-    try {
-      const response = await searchFlights(payload);
-      setSearchResult(response);
-      setLastRequest(payload);
-      resetFilters();
-      if (!departureToken) {
-        setOutboundResultCache(response);
-        setSelectedOutbound(null);
-      }
-    } catch (err) {
-      setError(err instanceof Error ? err.message : '查詢機票時發生錯誤');
-    } finally {
-      setLoading(false);
+  useEffect(() => {
+    if (!menu) return;
+    function outside(e: PointerEvent) {
+      if (!(e.target as Element).closest('.utilities')) setMenu(null);
     }
-  };
-
-  const handleFormChange = (patch: Partial<SearchFormValues>) => {
-    setFormValues((prev) => ({ ...prev, ...patch }));
-  };
-
-  const handleSwap = () => {
-    setFormValues((prev) => ({
-      ...prev,
-      origin: prev.destination,
-      originLabel: prev.destinationLabel,
-      destination: prev.origin,
-      destinationLabel: prev.originLabel,
-    }));
-  };
-
-  const handleQuickRoute = (
-    origin: string,
-    originLabel: string,
-    destination: string,
-    destinationLabel: string,
-  ) => {
-    const nextValues = {
-      ...formValues,
-      origin,
-      originLabel,
-      destination,
-      destinationLabel,
-    };
-    setFormValues(nextValues);
-    void executeSearch(nextValues);
-  };
-
-  const handleSelectOutbound = (offer: FlightOffer) => {
-    if (!offer.departureToken) return;
-    setSelectedOutbound(offer);
-    void executeSearch(formValues, provider, offer.departureToken);
-  };
-
-  const handleBackToOutbound = () => {
-    if (outboundResultCache && lastRequest) {
-      setSearchResult(outboundResultCache);
-      setLastRequest({ ...lastRequest, departureToken: undefined });
-      setSelectedOutbound(null);
-      resetFilters();
+    function escape(e: KeyboardEvent) {
+      if (e.key === 'Escape') setMenu(null);
     }
-  };
-
-  const offers = searchResult?.offers ?? [];
-
-  const priceBounds = useMemo(() => {
-    const prices = offers.map((o) => o.price).filter((p): p is number => p !== null);
-    if (prices.length === 0) return null;
-    return {
-      min: Math.min(...prices),
-      max: Math.max(...prices),
+    document.addEventListener('pointerdown', outside);
+    document.addEventListener('keydown', escape);
+    return () => {
+      document.removeEventListener('pointerdown', outside);
+      document.removeEventListener('keydown', escape);
     };
-  }, [offers]);
+  }, [menu]);
 
-  const airlineOptions = useMemo<AirlineOption[]>(() => {
-    const map = new Map<string, { lowestPrice: number | null; count: number }>();
-    for (const offer of offers) {
-      for (const airline of offer.airlines) {
-        const prev = map.get(airline) ?? { lowestPrice: null, count: 0 };
-        const nextLowest =
-          offer.price === null
-            ? prev.lowestPrice
-            : prev.lowestPrice === null
-              ? offer.price
-              : Math.min(prev.lowestPrice, offer.price);
-        map.set(airline, { lowestPrice: nextLowest, count: prev.count + 1 });
-      }
-    }
-    return Array.from(map.entries())
-      .map(([name, info]) => ({ name, ...info }))
-      .sort((a, b) => (a.lowestPrice ?? Infinity) - (b.lowestPrice ?? Infinity));
-  }, [offers]);
+  function openForm(next: SearchFormValues) {
+    setValues(next);
+    setSearch(null);
+    setMenu(null);
+    window.scrollTo(0, 0);
+  }
 
-  const filteredAndSortedOffers = useMemo(() => {
-    const filtered = offers.filter((offer) => {
-      if (stopFilter === 'direct' && offer.stops !== 0) return false;
-      if (stopFilter === 'one_stop' && offer.stops > 1) return false;
-      if (
-        selectedAirlines.length > 0 &&
-        !offer.airlines.some((name) => selectedAirlines.includes(name))
-      ) {
-        return false;
-      }
-      if (maxPrice !== null && offer.price !== null && offer.price > maxPrice) {
-        return false;
-      }
-      return true;
-    });
-
-    return [...filtered].sort((a, b) => {
-      if (sortBy === 'best') {
-        if (a.isBest !== b.isBest) return a.isBest ? -1 : 1;
-        return (a.price ?? Infinity) - (b.price ?? Infinity);
-      }
-      if (sortBy === 'duration') {
-        return a.totalDurationMinutes - b.totalDurationMinutes;
-      }
-      if (sortBy === 'departure') {
-        const tA = a.segments[0]?.departureTime ?? '';
-        const tB = b.segments[0]?.departureTime ?? '';
-        return tA.localeCompare(tB);
-      }
-      return (a.price ?? Infinity) - (b.price ?? Infinity);
-    });
-  }, [offers, stopFilter, selectedAirlines, maxPrice, sortBy]);
-
-  const hasActiveFilters =
-    stopFilter !== 'all' || selectedAirlines.length > 0 || maxPrice !== null;
-
-  const toggleAirline = (airline: string) => {
-    setSelectedAirlines((prev) =>
-      prev.includes(airline) ? prev.filter((item) => item !== airline) : [...prev, airline],
+  function submit(next: SearchFormValues, source = provider) {
+    setValues(next);
+    setProvider(source);
+    setMenu(null);
+    setSearch({ values: next, provider: source });
+    saveHistory(
+      [next, ...history.filter((item) => JSON.stringify(item) !== JSON.stringify(next))].slice(
+        0,
+        8,
+      ),
     );
-  };
+    window.scrollTo(0, 0);
+  }
 
-  const serpApiConfigured = providerStatus?.providers.serpapi.configured ?? false;
+  function quickSearch(code: string) {
+    const next = { ...values, origin: 'TPE', destination: code, tripType: 'round_trip' as const };
+    if (next.outboundDate < addDaysToIso(0)) openForm(next);
+    else submit(next);
+  }
+
+  function toggleFavorite(code: string) {
+    saveFavorites(
+      favorites.includes(code) ? favorites.filter((c) => c !== code) : [...favorites, code],
+    );
+  }
 
   return (
-    <div className="app-shell">
-      <header className="site-header">
-        <div className="brand-lockup">
-          <div className="brand-mark" aria-hidden="true">
-            <PlaneTakeoff size={19} />
-          </div>
-          <div>
-            <div className="brand-title">
-              高歌離席 <span>SINGAWAY</span>
-            </div>
-            <p className="brand-subtitle">即時機票查詢與跨平台票價比較</p>
-          </div>
-        </div>
-
-        <div className="provider-switcher" role="group" aria-label="資料來源切換">
+    <>
+      <header className="masthead">
+        <div className="wrap">
           <button
-            type="button"
-            className={`provider-pill ${provider === 'serpapi' ? 'is-active is-live' : ''}`}
-            disabled={!serpApiConfigured}
-            title={serpApiConfigured ? '使用 SerpApi 即時查詢 Google Flights' : '後端尚未設定 SERPAPI_KEY'}
-            onClick={() => setProvider('serpapi')}
+            className="brand"
+            onClick={() => openForm(values)}
+            aria-label="高歌離席 SingAway 首頁"
           >
-            <span className="status-dot" />
-            SerpApi 即時
+            <img src="/mark.svg" width="44" height="44" alt="" />
+            高歌離席 <em>SingAway</em>
           </button>
-          <button
-            type="button"
-            className={`provider-pill ${provider === 'mock' ? 'is-active is-mock' : ''}`}
-            onClick={() => setProvider('mock')}
-          >
-            <span className="status-dot" />
-            Mock 模擬
-          </button>
-        </div>
-      </header>
-
-      <main className="main-container">
-        <section className="hero-search-section">
-          <div className="hero-headline">
-            <h1>下一段啟程，先看清楚真實票價。</h1>
-            <p>
-              整合 Google Flights 與多家訂票平台報價，相同查詢條件自動快取{' '}
-              {providerStatus ? Math.round(providerStatus.cache.ttlSeconds / 60) : 10} 分鐘保護額度。
-            </p>
-          </div>
-
-          <SearchForm
-            values={formValues}
-            loading={loading}
-            onChange={handleFormChange}
-            onSwap={handleSwap}
-            onSubmit={() => void executeSearch(formValues)}
-            onQuickRoute={handleQuickRoute}
-          />
-        </section>
-
-        {error && (
-          <div className="error-banner" role="alert">
-            <AlertCircle size={18} aria-hidden="true" />
-            <div className="error-content">
-              <strong>查詢未完成</strong>
-              <p>{error}</p>
-            </div>
-            {provider === 'serpapi' && (
+          <nav className="utilities" aria-label="個人工具">
+            {(
+              [
+                ['history', History],
+                ['favorites', Heart],
+                ['settings', Globe2],
+              ] as const
+            ).map(([name, Icon]) => (
               <button
-                type="button"
-                className="error-fallback-btn"
+                key={name}
+                aria-expanded={menu === name}
+                aria-label={menus[name]}
                 onClick={() => {
-                  setProvider('mock');
-                  void executeSearch(formValues, 'mock');
+                  if (name === 'settings' && menu !== name) refreshStatus();
+                  setMenu(menu === name ? null : name);
                 }}
               >
-                改用 Mock 模擬預覽
-              </button>
-            )}
-          </div>
-        )}
-
-        {searchResult && lastRequest && selectedOutbound && searchResult.meta.step === 'return' && (
-          <div className="outbound-banner">
-            <div className="outbound-banner-info">
-              <span className="step-pill">步驟 2 / 2 · 選擇回程</span>
-              <strong>
-                已選去程：{selectedOutbound.airlines[0]}（
-                {extractTime(selectedOutbound.segments[0]?.departureTime ?? '')} →{' '}
-                {extractTime(
-                  selectedOutbound.segments[selectedOutbound.segments.length - 1]?.arrivalTime ?? '',
+                <Icon size={19} />
+                {name === 'settings' ? (
+                  <>
+                    {values.currency}
+                    <ChevronDown size={15} />
+                  </>
+                ) : (
+                  <span>{menus[name]}</span>
                 )}
-                ，{formatDuration(selectedOutbound.totalDurationMinutes)}）
-              </strong>
-              <span className="outbound-banner-price tabular">
-                {formatPrice(selectedOutbound.price, selectedOutbound.currency)}
-              </span>
-            </div>
-            <button type="button" className="back-outbound-btn" onClick={handleBackToOutbound}>
-              <ArrowLeft size={14} aria-hidden="true" />
-              返回重選去程
-            </button>
-          </div>
-        )}
-
-        {loading && (
-          <section className="loading-state" aria-live="polite">
-            {[0, 1, 2, 3].map((item) => (
-              <div key={item} className="skeleton-card">
-                <div className="skeleton-line short" />
-                <div className="skeleton-line long" />
-                <div className="skeleton-line medium" />
-              </div>
+              </button>
             ))}
-          </section>
-        )}
-
-        {!loading && searchResult && lastRequest && (
-          <section className="results-section">
-            <PriceInsightsBar
-              meta={searchResult.meta}
-              priceInsights={searchResult.priceInsights}
-              totalOffers={offers.length}
-              filteredCount={filteredAndSortedOffers.length}
-            />
-
-            {searchResult.meta.notice && (
-              <div className="notice-line">
-                <ShieldCheck size={14} aria-hidden="true" />
-                <span>{searchResult.meta.notice}</span>
-              </div>
-            )}
-
-            {offers.length > 0 ? (
-              <div className="results-layout">
-                <FilterSidebar
-                  currency={searchResult.meta.currency}
-                  stopFilter={stopFilter}
-                  onStopFilterChange={setStopFilter}
-                  airlines={airlineOptions}
-                  selectedAirlines={selectedAirlines}
-                  onToggleAirline={toggleAirline}
-                  priceBounds={priceBounds}
-                  maxPrice={maxPrice}
-                  onMaxPriceChange={setMaxPrice}
-                  hasActiveFilters={hasActiveFilters}
-                  onReset={resetFilters}
-                />
-
-                <div className="results-list-col">
-                  <div className="sort-toolbar">
-                    <span className="sort-label">排序方式</span>
-                    <div className="sort-pills" role="tablist" aria-label="排序選項">
-                      {(
-                        [
-                          { id: 'price', label: '最低票價' },
-                          { id: 'duration', label: '最短飛時' },
-                          { id: 'best', label: '推薦排序' },
-                          { id: 'departure', label: '最早出發' },
-                        ] as const
-                      ).map((opt) => (
-                        <button
-                          key={opt.id}
-                          type="button"
-                          role="tab"
-                          aria-selected={sortBy === opt.id}
-                          className={`sort-pill ${sortBy === opt.id ? 'is-active' : ''}`}
-                          onClick={() => setSortBy(opt.id)}
-                        >
-                          {opt.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-
-                  {filteredAndSortedOffers.length > 0 ? (
-                    <div className="flight-cards-stack">
-                      {filteredAndSortedOffers.map((offer, idx) => (
-                        <FlightCard
-                          key={offer.id}
-                          offer={offer}
-                          index={idx}
-                          searchRequest={lastRequest}
-                          step={searchResult.meta.step}
-                          onSelectOutbound={handleSelectOutbound}
-                        />
-                      ))}
-                    </div>
-                  ) : (
-                    <div className="empty-state-box">
-                      <p>目前篩選條件下沒有符合的航班。</p>
-                      <button type="button" className="stub-secondary-btn" onClick={resetFilters}>
-                        清除篩選條件
+            {menu && (
+              <section className="popover tools">
+                <header>
+                  <h2>{menus[menu]}</h2>
+                  <button className="icon" aria-label="關閉" onClick={() => setMenu(null)}>
+                    <X size={18} />
+                  </button>
+                </header>
+                {menu === 'settings' && (
+                  <>
+                    <label>
+                      <Globe2 size={17} />
+                      顯示幣別
+                      <select
+                        value={values.currency}
+                        onChange={(e) => openForm({ ...values, currency: e.target.value })}
+                      >
+                        {['TWD', 'USD', 'JPY', 'HKD', 'SGD', 'EUR'].map((c) => (
+                          <option key={c}>{c}</option>
+                        ))}
+                      </select>
+                    </label>
+                    <label>
+                      <Settings2 size={17} />
+                      票價來源
+                      <select
+                        value={provider}
+                        onChange={(e) => {
+                          setProvider(e.target.value as ProviderId);
+                          openForm(values);
+                        }}
+                      >
+                        <option value="serpapi" disabled={!live}>
+                          即時票價
+                        </option>
+                        <option value="mock">模擬票價</option>
+                      </select>
+                    </label>
+                    <p role="status">
+                      {providerState === 'failed'
+                        ? '無法確認票價來源，請檢查後端連線。'
+                        : providerState === 'checking' && !live
+                          ? '正在確認即時票價是否可用…'
+                          : !live
+                            ? '後端尚未設定 SerpApi 金鑰，目前僅提供模擬票價。'
+                            : '設定會套用到下一次搜尋。'}
+                    </p>
+                    {(providerState === 'failed' || (!live && providerState === 'ready')) && (
+                      <button className="text-action" type="button" onClick={refreshStatus}>
+                        重新檢查
                       </button>
-                    </div>
-                  )}
-                </div>
-              </div>
-            ) : (
-              <div className="empty-state-box">
-                <p>{searchResult.meta.notice ?? '查無航班，請調整搜尋條件後再試。'}</p>
-              </div>
+                    )}
+                  </>
+                )}
+                {menu === 'favorites' && (
+                  <>
+                    {!favorites.length && <p>點選目的地照片上的愛心，就能在這裡快速搜尋。</p>}
+                    {destinations
+                      .filter((d) => favorites.includes(d.code))
+                      .map((d) => (
+                        <div className="saved" key={d.code}>
+                          <button onClick={() => quickSearch(d.code)}>
+                            <img src={'/images/' + d.image + '.jpg'} alt="" />
+                            {getCityNameZh(d.code)} · {d.code}
+                          </button>
+                          <button
+                            className="icon"
+                            aria-label="取消收藏"
+                            onClick={() => toggleFavorite(d.code)}
+                          >
+                            <Heart size={19} fill="currentColor" />
+                          </button>
+                        </div>
+                      ))}
+                  </>
+                )}
+                {menu === 'history' && (
+                  <>
+                    {!history.length && <p>搜尋過的航線會保留在這台裝置上。</p>}
+                    {history.map((item, i) => {
+                      const multi = item.tripType === 'multi_city';
+                      return (
+                        <button className="history" key={i} onClick={() => openForm(item)}>
+                          <strong>
+                            {multi
+                              ? item.multiLegs
+                                  .map((l) => l.origin + '–' + l.destination)
+                                  .join(' · ')
+                              : getCityNameZh(item.origin) +
+                                ' → ' +
+                                getCityNameZh(item.destination)}
+                          </strong>
+                          <small>
+                            {tripNames[item.tripType]} ·{' '}
+                            {multi ? item.multiLegs[0].date : item.outboundDate}
+                            {item.tripType === 'round_trip' && ' – ' + item.returnDate} ·{' '}
+                            {item.adults} 人 · {cabins[item.cabinClass]}
+                            {item.returnCabinClass && '／' + cabins[item.returnCabinClass]}
+                          </small>
+                        </button>
+                      );
+                    })}
+                    {history.length > 0 && (
+                      <button className="text-action" onClick={() => saveHistory([])}>
+                        清除搜尋紀錄
+                      </button>
+                    )}
+                  </>
+                )}
+              </section>
             )}
-          </section>
-        )}
-
-        {!loading && !searchResult && !error && (
-          <section className="welcome-empty-state">
-            <Compass size={26} className="welcome-icon" aria-hidden="true" />
-            <div>
-              <h2>準備好查詢你的下一張機票</h2>
-              <p>
-                上方已自動載入{' '}
-                {provider === 'serpapi' ? 'SerpApi 即時查詢模式' : 'Mock 模擬資料模式'}。開發與調整介面時可先切換至{' '}
-                <strong>Mock 模擬</strong>，確認條件後再切回 <strong>SerpApi 即時</strong> 節省每月免費額度。
-              </p>
+          </nav>
+        </div>
+      </header>
+      {search ? (
+        <Results
+          key={search.provider}
+          onUpdate={(next) => submit(next, search.provider)}
+          initial={search.values}
+          provider={search.provider}
+          onEdit={() => openForm(values)}
+          onMock={() => submit(values, 'mock')}
+        />
+      ) : (
+        <main>
+          <section className="hero">
+            <div className="wrap intro">
+              <h1>
+                下一站，
+                <span>
+                  想去哪裡
+                  <svg viewBox="0 0 220 16" aria-hidden="true">
+                    <path d="M3 13Q94 -5 216 7Q223 9 214 11Q110 6 7 16Z" />
+                  </svg>
+                </span>
+                ？
+              </h1>
+              <p>搜尋航班、比較票價，輕鬆規劃每一段旅程。</p>
             </div>
           </section>
-        )}
-      </main>
-    </div>
+          <div className="wrap home">
+            <SearchForm
+              values={values}
+              onChange={(patch) => setValues({ ...values, ...patch })}
+              onSubmit={() => submit(values)}
+            />
+            <section className="explore">
+              <header>
+                <h2>熱門目的地</h2>
+                <span>台北出發 · 來回</span>
+                <div>
+                  <button
+                    className="icon"
+                    aria-label="上一個目的地"
+                    onClick={() =>
+                      setFirst((first + destinations.length - 1) % destinations.length)
+                    }
+                  >
+                    <ChevronLeft size={19} />
+                  </button>
+                  <button
+                    className="icon"
+                    aria-label="下一個目的地"
+                    onClick={() => setFirst((first + 1) % destinations.length)}
+                  >
+                    <ChevronRight size={19} />
+                  </button>
+                </div>
+              </header>
+              <div className="destinations">
+                {[...destinations.slice(first), ...destinations.slice(0, first)]
+                  .slice(0, 4)
+                  .map((d) => {
+                    const saved = favorites.includes(d.code);
+                    const name = getCityNameZh(d.code);
+                    return (
+                      <article className="place" key={d.code}>
+                        <button
+                          className="place-link"
+                          aria-label={'搜尋台北往返' + name + '的航班'}
+                          onClick={() => quickSearch(d.code)}
+                        >
+                          <div className="photo">
+                            <img src={'/images/' + d.image + '.jpg'} alt="" className={d.image} />
+                          </div>
+                          <div className="place-title">
+                            <strong>{name}</strong>
+                            <span>
+                              {d.country} · {d.code}
+                            </span>
+                            <ArrowRight size={18} />
+                          </div>
+                          <small>
+                            <Clock3 size={14} />
+                            直飛約 {d.duration}
+                          </small>
+                        </button>
+                        <button
+                          className="icon save"
+                          aria-label={(saved ? '取消收藏' : '收藏') + name}
+                          aria-pressed={saved}
+                          onClick={() => toggleFavorite(d.code)}
+                        >
+                          <Heart size={19} fill={saved ? 'currentColor' : 'none'} />
+                        </button>
+                      </article>
+                    );
+                  })}
+              </div>
+            </section>
+            <section className="ideas">
+              <h2>多航段靈感</h2>
+              {routes.map((route) => (
+                <button
+                  key={route.name}
+                  onClick={() =>
+                    openForm({
+                      ...values,
+                      tripType: 'multi_city',
+                      returnCabinClass: undefined,
+                      multiLegs: plan(route, values.outboundDate),
+                    })
+                  }
+                >
+                  <Plane size={19} />
+                  <strong>{route.name}</strong>
+                  <span>{route.stops.map(getCityNameZh).join(' → ')}</span>
+                  <ArrowRight size={18} />
+                </button>
+              ))}
+            </section>
+          </div>
+        </main>
+      )}
+    </>
   );
 }
