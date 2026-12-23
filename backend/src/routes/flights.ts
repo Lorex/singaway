@@ -6,7 +6,7 @@ import { z } from 'zod';
 import { flightBoard, refreshTerminals } from '../providers/aviationstack.js';
 import { terminalStore } from '../terminals.js';
 import { config } from '../config.js';
-import { TtlCache } from '../cache/ttlCache.js';
+import { openStoredCache } from '../cache/storedCache.js';
 import { airportPositions, searchAirports } from '../data/airports.js';
 import { fetchMockBookingOptions, searchMockFlights } from '../providers/mock.js';
 import { fetchSerpApiBookingOptions, searchSerpApiFlights } from '../providers/serpapi.js';
@@ -19,12 +19,13 @@ import {
 
 export const flightsRouter = Router();
 
-const searchCache = new TtlCache<FlightSearchResponse>(config.cacheTtlSeconds);
-const bookingCache = new TtlCache<BookingOptionsResponse>(config.cacheTtlSeconds);
+const cache = openStoredCache(config.cacheTtlSeconds);
 let policies: ReturnType<typeof openBaggagePolicy> | undefined;
 
 const dateRegex = /^\d{4}-\d{2}-\d{2}$/;
 const airportRegex = /^[A-Za-z]{3}$/;
+// Google Flights finds nothing when either end has many more airports than this.
+const airportListRegex = /^[A-Za-z]{3}(,[A-Za-z]{3}){0,9}$/;
 
 const multiCityLegSchema = z.object({
   origin: z.string().trim().regex(airportRegex, '航段出發地須為 3 碼 IATA 機場代碼'),
@@ -34,8 +35,16 @@ const multiCityLegSchema = z.object({
 
 const flightSearchSchema = z
   .object({
-    origin: z.string().trim().regex(airportRegex, '出發地須為 3 碼 IATA 機場代碼').optional(),
-    destination: z.string().trim().regex(airportRegex, '目的地須為 3 碼 IATA 機場代碼').optional(),
+    origin: z
+      .string()
+      .trim()
+      .regex(airportListRegex, '出發地須為 3 碼 IATA 機場代碼，多座以逗號分隔，最多 10 座')
+      .optional(),
+    destination: z
+      .string()
+      .trim()
+      .regex(airportListRegex, '目的地須為 3 碼 IATA 機場代碼，多座以逗號分隔，最多 10 座')
+      .optional(),
     outboundDate: z.string().trim().regex(dateRegex, '出發日期格式須為 YYYY-MM-DD').optional(),
     returnDate: z.string().trim().regex(dateRegex, '回程日期格式須為 YYYY-MM-DD').optional(),
     tripType: z.enum(['one_way', 'round_trip', 'multi_city']).default('round_trip'),
@@ -90,7 +99,8 @@ const flightSearchSchema = z
       });
       return;
     }
-    if (data.origin.toUpperCase() === data.destination.toUpperCase()) {
+    const from = data.origin.toUpperCase().split(',');
+    if (data.destination.toUpperCase().split(',').some((code) => from.includes(code))) {
       ctx.addIssue({
         code: z.ZodIssueCode.custom,
         message: '出發地與目的地不可相同',
@@ -195,17 +205,6 @@ const bookingOptionsSchema = z
     }
   });
 
-function combinedCacheStats() {
-  const s = searchCache.stats();
-  const b = bookingCache.stats();
-  return {
-    size: s.size + b.size,
-    hits: s.hits + b.hits,
-    misses: s.misses + b.misses,
-    ttlSeconds: config.cacheTtlSeconds,
-  };
-}
-
 flightsRouter.get('/health', (_req: Request, res: Response) => {
   res.json({ status: 'ok', timestamp: new Date().toISOString() });
 });
@@ -224,7 +223,7 @@ flightsRouter.get('/providers/status', (_req: Request, res: Response) => {
         label: 'Mock 模擬資料',
       },
     },
-    cache: combinedCacheStats(),
+    cache: cache.stats(),
   });
 });
 
@@ -420,7 +419,7 @@ flightsRouter.post('/flights/search', async (req: Request, res: Response) => {
     params.departureToken ?? '',
   ]);
 
-  const cached = searchCache.get(cacheKey);
+  const cached = cache.get<FlightSearchResponse>(cacheKey);
   if (cached) {
     sendSearch(req, res, cached, true, params.cabinClass);
     return;
@@ -432,7 +431,7 @@ flightsRouter.post('/flights/search', async (req: Request, res: Response) => {
         ? await searchSerpApiFlights(params, config.serpApiKey)
         : searchMockFlights(params);
 
-    searchCache.set(cacheKey, result);
+    cache.set(cacheKey, result);
     sendSearch(req, res, result, false, params.cabinClass);
   } catch (err) {
     if (err instanceof ProviderError) {
@@ -495,7 +494,7 @@ flightsRouter.post('/flights/booking-options', async (req: Request, res: Respons
     params.currency,
   ]);
 
-  const cached = bookingCache.get(cacheKey);
+  const cached = cache.get<BookingOptionsResponse>(cacheKey);
   if (cached) {
     res.json({
       ...cached,
@@ -513,7 +512,7 @@ flightsRouter.post('/flights/booking-options', async (req: Request, res: Respons
         ? await fetchSerpApiBookingOptions(params, config.serpApiKey)
         : fetchMockBookingOptions(params);
 
-    bookingCache.set(cacheKey, result);
+    cache.set(cacheKey, result);
     res.json(result);
   } catch (err) {
     if (err instanceof ProviderError) {

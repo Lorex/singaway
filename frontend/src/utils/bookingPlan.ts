@@ -4,6 +4,7 @@ import type {
   FlightSearchRequest,
   PinnedSegment,
 } from '../types/flight';
+import { flownRoute, isWide } from './flightPlan';
 import { extractDate } from './format';
 
 function pin(offer?: FlightOffer): PinnedSegment[] | undefined {
@@ -50,7 +51,9 @@ export function planBooking(
   const token =
     offer.bookingToken ||
     (base.tripType !== 'one_way' && selected[index] === offer && selected.at(-1)?.bookingToken);
-  if (token) return { request: { ...base, bookingToken: token }, direction };
+  // Only the first leg can still be a search of a whole area, and this flight settles its airports.
+  const route = isWide(base) ? flownRoute(offer) : {};
+  if (token) return { request: { ...base, ...route, bookingToken: token }, direction };
   if (base.provider !== 'serpapi') return;
   const current = pin(offer);
   if (!current) return;

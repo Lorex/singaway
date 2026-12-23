@@ -13,6 +13,7 @@ import { fetchAirportPositions, type AirportPosition } from '../api/client';
 import { regions } from '../data/regions';
 import type { TripType } from '../types/flight';
 import { getAirportNameZh } from '../utils/format';
+import { isArea, placeCodes, placeName, shortAirport as shortName } from '../utils/places';
 import {
   changeType,
   clickAirport,
@@ -42,10 +43,12 @@ interface Props {
 const endNames = { origin: '出發地', destination: '目的地' };
 const main = new Set(regions.flatMap((r) => r.main));
 const known = new Set(regions.flatMap((r) => r.codes));
-const shortName = (code: string) => getAirportNameZh(code).replace(/\s*機場/, '');
 /** An airliner from above, pointing up, centred on 0,0. */
 const planeShape =
   'M9 4v-2l-8-5V-8.5c0-.83-.45-1.5-1-1.5s-1 .67-1 1.5V-3l-8 5v2l8-2.5V7l-2 1.5V10l3-.9 3 .9V8.5L1 7V1.5z';
+/** Longitudes count from the Atlantic, so that the Pacific is not split. */
+const unsplit = (places: Place[]) =>
+  places.map(({ lon, lat }) => ({ lat, lon: lon < -30 ? lon + 360 : lon }));
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ease = (t: number) => 1 - (1 - Math.min(1, Math.max(0, t))) ** 3;
 
@@ -90,7 +93,8 @@ export default function WorldMap({
   const lines = places ? tripLines(trip, (code) => places.get(code)).filter((l) => !redrawn(l.index)) : [];
   const stops = routeStops(draft);
   const kept = legs.flatMap((l, i) => (redrawn(i) ? [] : [l.origin, l.destination]));
-  const codes = [...new Set(draft.from ? [draft.from, ...kept] : kept)];
+  // An area has no pin of its own.
+  const codes = [...new Set(draft.from ? [draft.from, ...kept] : kept)].filter((c) => !isArea(c));
   /** Pins stand on the outer side, away from the route. */
   const isLeft = (code: string) => {
     const lon = (c: string) => places?.get(c)?.lon ?? 0;
@@ -232,12 +236,15 @@ export default function WorldMap({
       duration: animate && !reducedMotion() ? 900 : 0,
     });
   }
-  const showTrip = (animate = true) =>
-    fit(shape.current.lines.flatMap((l) => l.points), 4.4, animate);
+  const showTrip = (animate = true) => {
+    const { lines, legs, places } = shape.current;
+    if (lines.length) return fit(lines.flatMap((l) => l.points), 4.4, animate);
+    // Without a line, as with an area at one end, show the airports themselves.
+    const ends = legs.flatMap((l) => [...placeCodes(l.origin), ...placeCodes(l.destination)]);
+    fit(unsplit(ends.flatMap((code) => places?.get(code) ?? [])), 4.4, animate);
+  };
   function showRegion(list: string[]) {
-    // Longitudes count from the Atlantic, so that the Pacific is not split.
-    const shown = list.flatMap((code) => places?.get(code) ?? []);
-    fit(shown.map(({ lon, lat }) => ({ lat, lon: lon < -30 ? lon + 360 : lon })), 6);
+    fit(unsplit(list.flatMap((code) => places?.get(code) ?? [])), 6);
   }
 
   // Hide the dots and names under the pins. The map stays where it is while a route is drawn.
@@ -532,7 +539,8 @@ export default function WorldMap({
                   <span>
                     {code ? (
                       <>
-                        <strong>{getAirportNameZh(code)}</strong> {code}
+                        <strong>{placeName(code)}</strong>{' '}
+                        {isArea(code) ? placeCodes(code).length + ' 座機場' : code}
                       </>
                     ) : (
                       '尚未選擇'

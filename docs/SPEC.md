@@ -13,7 +13,7 @@
 | `SERPAPI_KEY` | 空字串 | 留空或省略時預設使用 mock。任何非空文字都會啟用 SerpApi，包含佔位文字。金鑰只由後端讀取。 |
 | `AVIATIONSTACK_KEY` | 空字串 | 在後端啟用 AviationStack 航班補充資料。變更金鑰後重新啟動後端，金鑰不會傳至前端。 |
 | `PORT` | 3001 | 變更後同步調整 [Vite 代理](../frontend/vite.config.ts) 的目標。預設將 `/api` 轉至 `http://127.0.0.1:3001`。 |
-| `CACHE_TTL_SECONDS` | 600 | 搜尋和訂票方案各有獨立的記憶體快取，程序重啟時清空。 |
+| `CACHE_TTL_SECONDS` | 900 | 搜尋、各地最低價和訂票方案的快取秒數。存在 `singaway.sqlite` 的 `search_cache`，重新啟動後仍可沿用。[讀寫失敗](../backend/src/cache/storedCache.ts)時直接查詢供應商。 |
 
 ## HTTP API
 
@@ -56,6 +56,58 @@
 - 航線畫在地圖上方的 SVG，隨地圖的 `move` 事件更新。[worldMap.ts](../frontend/src/utils/worldMap.ts) 以大圓航線加上少量弧度計算路徑，同一對機場的去回程分在兩側。
 - 地圖點選規則在 [routeDraft.ts](../frontend/src/utils/routeDraft.ts)。完成後由 [journey.ts](../frontend/src/utils/journey.ts) 的 `applyRoute()` 套用：沿用原有日期並切換行程類型，多航段新增的航段為前一段加 3 天，只有一段時改為單程。
 
+### 整區搜尋
+
+地區只存在於前端。表單以 `@` 開頭的代碼儲存地區，例如 `@JP`、`@kansai`、`@city-TYO`，送出查詢前才換成機場清單。後端只接受機場代碼。
+
+| 檔案 | 內容 |
+| --- | --- |
+| [countryAirports.json](../frontend/src/data/countryAirports.json) | 234 個國家與屬地的機場，分為整區搜尋使用的與其他小型機場，由 [build-areas.ts](../backend/scripts/build-areas.ts) 產生 |
+| [areas.ts](../frontend/src/data/areas.ts) | 人工整理的地區、多機場城市、別名，以及輸入前顯示的捷徑 |
+| [visaFree.ts](../frontend/src/data/visaFree.ts) | 依洲別分組的免簽國、停留天數，以及是否須先申請旅行許可 |
+| [places.ts](../frontend/src/utils/places.ts) | 地區的搜尋、名稱與兩端重疊的處理 |
+| [flightPlan.ts](../frontend/src/utils/flightPlan.ts) | 分批查詢，以及去回程是否分開查 |
+| [areaSearch.ts](../frontend/src/utils/areaSearch.ts) | 合併各批結果與單一機場的補查、查詢進度、各機場最低價 |
+
+- `airports.json` 或 `regions.ts` 變更後，在 `backend/` 執行 `npx tsx scripts/build-areas.ts`。國家收錄常用機場與大型機場，不足 7 座時以中型機場補足。只有一座機場的國家不當成地區，搜尋時直接使用該機場。
+- 免簽國依[外交部領事事務局公告](https://www.boca.gov.tw/fp-37-220-9f130-1.html)的免簽證部分整理，目前為 2026-12-17 版，須人工更新並同步修改 `visaSource.updated`。關島、塞班等地歸在大洋洲，賽普勒斯與格陵蘭依公告歸在歐洲。沒有機場的安道爾、教廷、摩納哥、聖馬利諾、列支敦斯登不列入。菲律賓的免簽至 2027-06-30，北馬其頓至 2030-03-31。
+- `POST /flights/search` 的 `origin` 和 `destination` 可用逗號分隔多座機場，每端最多 10 座，兩端不得重複。`multi_city` 的 `legs` 與訂票查詢仍只接受單一機場。
+- 台灣出發或抵達的整區搜尋會略去只飛國內線的台東、金門、南竿和北竿，另一端也在台灣時除外。
+
+#### 分批查詢
+
+- `splitSearch()` 切分機場較多的一端。熱門機場（[regions.ts](../frontend/src/data/regions.ts) 的 `main`）每批 5 座，其他每批 10 座。航線不超過 40 條且機場不超過 10 座時，一次查完。
+- 同時最多 6 個查詢，結果陸續合併。失敗的批次可單獨重試。
+- 在清單上方點選一座機場時，另外完整查詢該機場，把整區查詢漏掉的航班補進清單。該區只有 3 座以下機場時略過。
+- 一次查多座機場時，清單只讀取已儲存的航廈，不逐條航線查詢班表，以免耗盡 AviationStack 額度。選定或展開的航班仍會查詢。
+
+#### 不同機場進出
+
+國外一端有多座機場的來回，預設將去程與回程各自以單程查詢整區，因此可任意搭配進出機場。`hasOpenJaw()` 判斷是否適用，表單的 `sameAirport` 為 `true` 時停用。
+
+選好兩段後，[OneTicketFare.tsx](../frontend/src/components/OneTicketFare.tsx) 以同樣的機場與日期查詢同一張票的最低價，與兩張單程的合計比較。進出機場不同時以 `multi_city` 查詢，相同時以 `round_trip` 查詢。去回程艙等不同時略過。
+
+停用時以來回票查詢整區。選定去程後，回程與訂票查詢都改用該航班的實際起訖機場。
+
+#### 實測依據
+
+2026-12-23 以 [Google Flights API](https://serpapi.com/google-flights-api) 實測，文件沒有說明以下限制：
+
+- 每端 10 座機場正常，11 座以上回傳空白結果。每次最多回傳 300 筆航班。
+- 省略 `show_hidden` 時會漏掉多數航班。桃園到名古屋從 9 班增為 37 班。
+- 台灣到日本 20 座機場的來回票，每批 10 座時有 5 座的最低價偏高，熱門機場改為每批 5 座後全部正確。加上 `deep_search` 後，廣島、青森和松山等轉機為主的機場仍可能偏高，因此點選機場時補查。
+- 以多航段查詢整區時，第二段只回傳與第一段相同的機場，無法用來比較不同機場進出。
+- 短程的兩張單程與同一張票價格相近，長程則是同一張票便宜許多。以下為桃園出發、2027-01-15 去 01-20 回的最低價（TWD）：
+
+| 進／出 | 兩張單程 | 同一張票 |
+| --- | --- | --- |
+| 大阪關西／東京成田 | 9,543 | 9,543 |
+| 首爾仁川／釜山 | 7,687 | 7,986 |
+| 巴黎戴高樂／羅馬 | 28,778 | 24,053 |
+| 洛杉磯／舊金山 | 34,861 | 25,735 |
+
+[Google Travel Explore](https://serpapi.com/google-travel-explore-api) 每國只需一次查詢，但不採用：近期沒有人查過的日期只回傳少數地點的報價，約 10 秒後重查才補上一部分，另有三分之一以上的地點始終沒有報價。
+
 ### 搜尋範例
 
 ```json
@@ -73,7 +125,7 @@
 }
 ```
 
-- `one_way` 省略回程日期。來回的回程日期不得早於去程。機場使用三碼 IATA 代碼。
+- `one_way` 省略回程日期。來回的回程日期不得早於去程。機場使用三碼 IATA 代碼，多座機場見[整區搜尋](#整區搜尋)。
 - `multi_city` 改用 `legs` 陣列，每項包含 `origin`、`destination`、`date`。限 2 至 4 段，日期依序且可同日，同一段的起訖機場必須不同。
 - `adults` 為 1 至 9 的整數。前端提供 TWD、USD、JPY、HKD、SGD、EUR。資料來源可選 `mock` 或 `serpapi`。
 - `cabinClass` 依經濟、豪華經濟、商務、頭等艙分為 `economy`、`premium_economy`、`business`、`first`，對應 [Google Flights API](https://serpapi.com/google-flights-api) 的 `travel_class` 1 至 4。
@@ -152,7 +204,7 @@
 | 參數 | 官方規則 | 本專案 |
 | --- | --- | --- |
 | `type` | 1 來回（預設）、2 單程、3 多航段 | 依行程類型傳送 |
-| `departure_id`、`arrival_id` | 三碼機場代碼或 `kgmid`，可用逗號分隔多個 | 各傳一個機場代碼，多航段不傳 |
+| `departure_id`、`arrival_id` | 三碼機場代碼或 `kgmid`，可用逗號分隔多個 | 單程與來回可傳 1 至 10 個機場代碼，多航段不傳 |
 | `outbound_date`、`return_date` | `YYYY-MM-DD`。來回兩者必填，單程只能有去程，多航段兩者都不能用 | 照規則傳送 |
 | `multi_city_json` | `type` 為 3 時使用，每段含 `departure_id`、`arrival_id`、`date`，`times` 選填 | 不傳 `times`，時段由前端篩選 |
 | `travel_class` | 1 經濟、2 豪經、3 商務、4 頭等 | 整趟只能指定一種，所以混艙拆成兩張單程 |
@@ -162,7 +214,8 @@
 | `booking_token` | 取得訂票方案。日期與進階篩選參數不再影響結果 | 使用末段的權杖 |
 | `selected_flights_json` | 逐段指定班號、機場與日期。單程只能有 `outbound`，來回須有 `return`。不能與兩種權杖或 `type=3` 併用 | 沒有權杖時使用 |
 | `deep_search` | 結果與瀏覽器上的 Google Flights 一致，但回應較慢。預設 `false` | 未使用，結果可能與網頁不同 |
-| `show_hidden` | 包含「查看更多航班」的結果。預設 `false` | 未使用 |
+| `show_hidden` | 包含「查看更多航班」的結果。預設 `false` | 固定為 `true` |
+| `deep_search` | 結果與瀏覽器相同，但回應較慢。預設 `false` | 任一端有多座機場時為 `true` |
 | `no_cache` | 參數完全相同的查詢由 SerpApi 快取 1 小時，且不計用量 | 保留預設的快取 |
 
 ### SerpApi 回應

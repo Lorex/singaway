@@ -5,6 +5,7 @@ import type { SearchFormValues } from './SearchForm';
 import type { MultiCityLeg } from '../types/flight';
 import { addDaysToIso } from '../utils/format';
 import { editLeg } from '../utils/journey';
+import { routeCodes } from '../utils/places';
 import type { RouteEnd } from '../utils/routeDraft';
 
 const WorldMap = lazy(() => import('./WorldMap'));
@@ -41,7 +42,7 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
   const returning = roundTrip && index === 1;
   const turn = <T,>(route: { origin: T; destination: T }) =>
     returning ? { origin: route.destination, destination: route.origin } : route;
-  const invalid = leg.origin === leg.destination;
+  const invalid = !routeCodes(leg.origin, leg.destination);
   return (
     <dialog
       ref={dialog}
@@ -68,6 +69,7 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
           <AirportInput
             id="edit-origin"
             code={leg.origin}
+            areas={!multi}
             onSelect={(origin) => change({ ...leg, origin })}
             onOpenMap={() => setMap(returning ? 'destination' : 'origin')}
           />
@@ -83,6 +85,7 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
             id="edit-destination"
             destination
             code={leg.destination}
+            areas={!multi}
             onSelect={(destination) => change({ ...leg, destination })}
             onOpenMap={() => setMap(returning ? 'origin' : 'destination')}
           />

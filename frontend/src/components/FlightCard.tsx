@@ -7,6 +7,7 @@ import { terminalLabel } from '../utils/flightServices';
 import { FlightDetails } from './FlightDetails';
 import { evaluateLegGap } from '../utils/timelineValidation';
 import type { FlightOffer } from '../types/flight';
+import { shortAirport } from '../utils/places';
 import {
   extractTime,
   formatDurationCompact,
@@ -23,6 +24,8 @@ interface FlightCardProps {
   previous?: FlightOffer;
   previousDestination?: string;
   fallbackOrigin: string;
+  /** Ends to name, where the list covers several airports. */
+  named?: { origin: boolean; destination: boolean };
   isSelected: boolean;
   starred: boolean;
   starDisabled?: boolean;
@@ -64,6 +67,7 @@ export function FlightCard({
   previous,
   previousDestination,
   fallbackOrigin,
+  named,
   isSelected,
   starred,
   starDisabled,
@@ -144,6 +148,7 @@ export function FlightCard({
           <small
             title={(firstSeg?.originName || '') + ' · 出發航廈 ' + originTerminal}
           >
+            {named?.origin && firstSeg && <b>{shortAirport(firstSeg.originCode)}</b>}
             {firstSeg?.originCode}
             <span aria-label="出發航廈" title={from?.url && '常用航廈，請以當日公告為準'}>
               {originTerminal}
@@ -165,6 +170,7 @@ export function FlightCard({
               (lastSeg?.destinationName || '') + ' · 抵達航廈 ' + destinationTerminal
             }
           >
+            {named?.destination && lastSeg && <b>{shortAirport(lastSeg.destinationCode)}</b>}
             {lastSeg?.destinationCode}
             <span aria-label="抵達航廈" title={to?.url && '常用航廈，請以當日公告為準'}>
               {destinationTerminal}

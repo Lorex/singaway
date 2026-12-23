@@ -17,6 +17,7 @@ import {
 } from '../utils/format';
 import { useOperations } from './FlightOperations';
 import { terminalLabel } from '../utils/flightServices';
+import { placeName } from '../utils/places';
 import {
   evaluateInternalLayover,
   evaluateLegGap,
@@ -231,8 +232,8 @@ export function ItineraryTimeline({ columns, activeLegIndex, onSelectLegToEdit }
             >
               <span className="summary-number">{i + 1}</span>
               <strong>
-                {getAirportNameZh(first?.originCode || origin)} →{' '}
-                {getAirportNameZh(last?.destinationCode || destination)}
+                {placeName(first?.originCode || origin)} →{' '}
+                {placeName(last?.destinationCode || destination)}
               </strong>
               <span className="summary-date">
                 {formatDateShortWithWeekday(

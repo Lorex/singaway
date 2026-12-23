@@ -12,8 +12,14 @@ const wait = (seconds: number, signal: AbortSignal) =>
     });
   });
 
-/** Fill in the terminals of every listed flight, one route at a time. */
-export function useTerminals(offers: FlightOffer[]) {
+/** The most flights the server accepts in one request. */
+const perRequest = 300;
+
+/**
+ * Fill in the terminals of every listed flight, one route at a time. A list with many routes shows
+ * the stored terminals only, because each route would cost a schedule request.
+ */
+export function useTerminals(offers: FlightOffer[], storedOnly: boolean) {
   const [known, setKnown] = useState<Record<string, KnownTerminals>>({});
   const [pending, setPending] = useState<ReadonlySet<string>>(new Set());
   const listed = useMemo(() => listedSegments(offers), [offers]);
@@ -35,7 +41,10 @@ export function useTerminals(offers: FlightOffer[]) {
     }
     async function run() {
       const all = [...listed];
-      const { found } = await load(all, false);
+      const found = new Map<string, KnownTerminals | null>();
+      for (let i = 0; i < all.length; i += perRequest)
+        for (const entry of (await load(all.slice(i, i + perRequest), false)).found) found.set(...entry);
+      if (storedOnly || signal.aborted) return;
       const routes = new Map<string, [string, FlightSegment][]>();
       for (const entry of all) {
         if (found.get(entry[0])?.fresh) continue;
@@ -64,6 +73,6 @@ export function useTerminals(offers: FlightOffer[]) {
       });
     return () => request.abort();
     // The signature covers the flights; a new array with the same flights needs no request.
-  }, [signature]);
+  }, [signature, storedOnly]);
   return { known, pending };
 }

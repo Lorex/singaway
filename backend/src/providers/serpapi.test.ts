@@ -8,6 +8,7 @@ import {
   type RawSerpApiSearchResponse,
 } from './serpapi.js';
 import type { FlightSearchParams } from './types.js';
+import { searchSerpApiFlights } from './serpapi.js';
 
 const sampleParams: FlightSearchParams = {
   origin: 'TPE',
@@ -313,4 +314,20 @@ describe('bookingParameters', () => {
     assert.equal(query.get('return_date'), sampleParams.returnDate);
     assert.equal(query.has('selected_flights_json'), false);
   });
+});
+
+it('asks for every flight, and searches deeper between several airports', async (t) => {
+  const asked: URLSearchParams[] = [];
+  t.mock.method(globalThis, 'fetch', async (url: URL) => {
+    asked.push(new URL(url).searchParams);
+    return Response.json({ best_flights: [], other_flights: [] });
+  });
+  const params: FlightSearchParams = {
+    origin: 'TPE', destination: 'KIX', outboundDate: '2027-01-15', tripType: 'one_way', adults: 1,
+    cabinClass: 'economy', currency: 'TWD', provider: 'serpapi',
+  };
+  await searchSerpApiFlights(params, 'key');
+  await searchSerpApiFlights({ ...params, origin: 'TPE,KHH' }, 'key');
+  assert.deepEqual(asked.map((a) => [a.get('show_hidden'), a.get('deep_search')]), [['true', null], ['true', 'true']]);
+  assert.equal(asked[1].get('departure_id'), 'TPE,KHH');
 });

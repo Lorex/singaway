@@ -525,7 +525,7 @@ small {
 }
 .airport-panel {
   top: calc(100% + 8px);
-  width: min(600px, calc(100vw - 32px));
+  width: min(660px, calc(100vw - 32px));
   max-height: min(420px, 60vh);
   overflow: auto;
   padding: 10px;
@@ -636,6 +636,35 @@ small {
   background: var(--teal);
   color: white;
 }
+.area-places {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+.area-places > span {
+  margin-right: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.area-places button {
+  padding: 6px 12px;
+  border: 1px solid #b9d8d1;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--deep);
+}
+.area-places button:hover {
+  border-color: var(--teal);
+  background: var(--mint);
+}
+.area-places button[aria-pressed='true'] {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: white;
+}
 .city-row,
 .airport-row {
   display: flex;
@@ -672,6 +701,70 @@ small {
 .airport-row b {
   width: 36px;
   text-align: right;
+}
+.area-places small {
+  margin-left: 5px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.area-places i {
+  font-style: normal;
+  color: #b34a10;
+}
+.area-places button[aria-pressed='true'] :is(small, i) {
+  color: white;
+}
+.area-places .whole {
+  background: var(--mint);
+}
+.visa-places {
+  margin-top: 14px;
+}
+.visa-places h3 {
+  margin: 0;
+  font-size: 15px;
+}
+.visa-places .area-places {
+  margin-top: 7px;
+}
+.visa-places p,
+.visa-note {
+  margin: 7px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.visa-note {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.visa-note a {
+  color: var(--teal);
+  text-decoration: underline;
+}
+.place-options {
+  display: flex;
+  flex-direction: column;
+}
+.place-options .last {
+  order: 1;
+}
+.area-row {
+  padding-left: 12px;
+}
+.area-row svg {
+  color: var(--teal);
+}
+.area-row em {
+  flex: none;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #f0f4f3;
+  font-size: 13px;
+  font-style: normal;
+  color: var(--muted);
 }
 .airport-row[aria-selected='true'] {
   background: var(--mint);

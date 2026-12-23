@@ -10,11 +10,11 @@ dotenv.config({ path: rootEnvPath });
 dotenv.config({ path: localEnvPath });
 
 const parsedPort = Number(process.env.PORT ?? 3001);
-const parsedTtl = Number(process.env.CACHE_TTL_SECONDS ?? 600);
+const parsedTtl = Number(process.env.CACHE_TTL_SECONDS ?? 900);
 
 export const config = {
   port: Number.isFinite(parsedPort) && parsedPort > 0 ? parsedPort : 3001,
-  cacheTtlSeconds: Number.isFinite(parsedTtl) && parsedTtl > 0 ? parsedTtl : 600,
+  cacheTtlSeconds: Number.isFinite(parsedTtl) && parsedTtl > 0 ? parsedTtl : 900,
   serpApiKey: process.env.SERPAPI_KEY?.trim() ?? '',
   aviationStackKey: process.env.AVIATIONSTACK_KEY?.trim() ?? '',
 };

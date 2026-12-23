@@ -19,16 +19,28 @@ import {
   UserRound,
 } from 'lucide-react';
 import type { CabinClass, FlightOffer, ProviderId } from '../types/flight';
-import { changeCabin, planSearch, ticketTotal } from '../utils/flightPlan';
+import {
+  asOneTicket,
+  changeCabin,
+  flownRoute,
+  hasOpenJaw,
+  isWide,
+  mixedCabins,
+  planSearch,
+  ticketTotal,
+} from '../utils/flightPlan';
 import { useFlightStars } from './useFlightStars';
 import { useFlightBoard } from './useFlightBoard';
-import { formatDateShortWithWeekday, getAirportNameZh } from '../utils/format';
+import { formatDateShortWithWeekday } from '../utils/format';
+import { placeName } from '../utils/places';
+import { AreaStatus } from './AreaResults';
 import { tripNames, type SearchFormValues } from './SearchForm';
 import { cabins } from '../utils/cabin';
 import { FlightOperations } from './FlightOperations';
 import { BookingQuotes } from './BookingQuotes';
 import { FilterBar } from './FilterBar';
 import { ItineraryTimeline } from './ItineraryTimeline';
+import { OneTicketFare } from './OneTicketFare';
 import { ItineraryComparePanel } from './ItineraryComparePanel';
 
 interface Props {
@@ -74,11 +86,21 @@ function CabinPicker({
 
 export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) {
   const { tripType, adults, cabinClass } = initial;
-  const { legs, requests, split } = useMemo(
+  const { legs, requests: planned, split, openJaw } = useMemo(
     () => planSearch(initial, provider),
     [initial, provider],
   );
-  const { columns: results, selected, select, refresh } = useFlightBoard(requests, split);
+  const { columns: results, requests, selected, select, refresh, lookCloser } = useFlightBoard(
+    planned,
+    split,
+    openJaw,
+  );
+  const wide = isWide(planned[0]);
+  const wideEnds = planned.map(({ origin, destination }) => ({
+    origin: !!origin?.includes(','),
+    destination: !!destination?.includes(','),
+  }));
+  const oneTicket = openJaw ? asOneTicket(initial, selected) : undefined;
   const listed = useMemo(
     () => (provider === 'serpapi' ? results.flatMap((r) => r.data?.offers ?? []) : []),
     [provider, ...results.map((r) => r.data)],
@@ -120,6 +142,10 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
 
   const columns = legs.map((item, i) => ({
     ...item,
+    // The way back from an area starts at the airport of the chosen flight.
+    ...(wide && !openJaw && i && selected[0]
+      ? { origin: flownRoute(selected[0]).destination, destination: flownRoute(selected[0]).origin }
+      : {}),
     label:
       tripType === 'round_trip'
         ? i
@@ -177,7 +203,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
           </label>
           <CabinPicker
             label="全程艙等"
-            value={split ? 'mixed' : cabinClass}
+            value={mixedCabins(initial) ? 'mixed' : cabinClass}
             onChange={(value) => onUpdate(changeCabin(initial, value))}
           />
           {tripType === 'round_trip' && (
@@ -197,6 +223,22 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                   <option key={k}>{k}</option>
                 ))}
                 <option value="reset">清除時段</option>
+              </select>
+              <ChevronDown size={14} />
+            </label>
+          )}
+          {hasOpenJaw(initial) && (
+            <label className="board-choice">
+              <ArrowLeftRight size={15} />
+              <select
+                aria-label="回程機場"
+                value={initial.sameAirport ? 'same' : 'any'}
+                onChange={(e) =>
+                  onUpdate({ ...initial, sameAirport: e.target.value === 'same' })
+                }
+              >
+                <option value="any">可不同機場進出</option>
+                <option value="same">同機場來回</option>
               </select>
               <ChevronDown size={14} />
             </label>
@@ -237,11 +279,11 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
         />
       )}
       <BookingQuotes requests={requests} selected={selected} results={results}>
-        <FlightOperations selected={selected} listed={listed}>
+        <FlightOperations selected={selected} listed={listed} manyRoutes={wide}>
           <div className="planner">
             <div className="leg-board" ref={board} aria-label="各航段航班">
               {columns.map(({ label, selectedOffer: offer, ...leg }, i) => {
-                const { data, at, enabled, error, retry, key } = results[i];
+                const { data, at, enabled, error, retry, key, progress } = results[i];
                 // Several legs are searched as one ticket, so one leg can leave all of them empty.
                 const noTicket = tripType === 'multi_city' && !i && data?.offers.length === 0;
                 const stuck = results.slice(0, i).findIndex((r) => r.data?.offers.length === 0);
@@ -288,7 +330,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                       </div>
                       <div className="leg-route">
                         <h2>
-                          {getAirportNameZh(leg.origin)} → {getAirportNameZh(leg.destination)}{' '}
+                          {placeName(leg.origin)} → {placeName(leg.destination)}{' '}
                           <Pencil size={13} aria-hidden="true" />
                         </h2>
                         {tripType === 'round_trip' && (
@@ -305,8 +347,19 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                       stars={stars}
                       starUnavailable={data?.meta.starError}
                       previous={prev?.selectedOffer}
-                      previousDestination={prev?.destination}
+                      previousDestination={openJaw ? undefined : prev?.destination}
                       offers={data?.offers}
+                      areas={progress && wideEnds[i]}
+                      onAirport={progress && ((ends) => lookCloser(i, ends))}
+                      status={
+                        progress && (
+                          <AreaStatus
+                            {...progress}
+                            both={wideEnds[i].origin && wideEnds[i].destination}
+                            found={data?.offers}
+                          />
+                        )
+                      }
                       leg={leg}
                       direct={initial.direct}
                       slot={initial.slots?.[i] ?? 'all'}
@@ -400,6 +453,14 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                           })),
                           index: ticket,
                           onSelect: setTicket,
+                          oneTicket: oneTicket && (
+                            <OneTicketFare
+                              values={oneTicket}
+                              provider={provider}
+                              separate={ticketTotal(chosen)}
+                              onOpen={() => onUpdate(oneTicket)}
+                            />
+                          ),
                         }
                       : undefined
                   }

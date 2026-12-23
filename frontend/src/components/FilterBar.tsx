@@ -10,9 +10,16 @@ import {
 } from '../utils/format';
 import type { useFlightStars } from './useFlightStars';
 import { FlightCard } from './FlightCard';
+import { AirportChips } from './AreaResults';
+import { flownRoute } from '../utils/flightPlan';
 
 interface Props {
   offers?: FlightOffer[];
+  /** Which ends are a whole area, to choose among their airports. */
+  areas?: { origin: boolean; destination: boolean };
+  /** Called with the airports chosen among them. */
+  onAirport?: (ends: { origin: string; destination: string }) => void;
+  status?: ReactNode;
   stars: ReturnType<typeof useFlightStars>;
   starUnavailable?: boolean;
   searchKey: string;
@@ -29,10 +36,16 @@ interface Props {
   onSelect: (offer: FlightOffer) => void;
 }
 
+/** A popular route has hundreds of flights, too many to draw at once. */
+const cardsAtOnce = 40;
+
 export function FilterBar({
   previous,
   previousDestination,
   offers = [],
+  areas,
+  onAirport,
+  status,
   stars,
   starUnavailable,
   searchKey,
@@ -55,21 +68,29 @@ export function FilterBar({
   const limit = limitSetting?.key === searchKey ? limitSetting.value : null;
   const setLimit = (value: number | null) => setLimitSetting({ key: searchKey, value });
   const list = useRef<HTMLDivElement>(null);
+  const [shown, setShown] = useState(cardsAtOnce);
   const loaded = offers.length > 0;
+  const [ends, setEnds] = useState({ key: searchKey, origin: '', destination: '' });
+  const chosenEnds = ends.key === searchKey ? ends : { origin: '', destination: '' };
   const airlines = Array.from(new Set(offers.flatMap((o) => o.airlines)));
   const airline = airlines.includes(airlineSetting) ? airlineSetting : '';
   useEffect(() => {
     if (list.current) list.current.scrollTop = 0;
-  }, [searchKey, loaded, stops, airline, slot, limit, sort]);
+    setShown(cardsAtOnce);
+  }, [searchKey, loaded, stops, airline, slot, limit, sort, chosenEnds.origin, chosenEnds.destination]);
 
   const prices = offers.flatMap((o) => (o.price === null ? [] : [o.price]));
   const min = Math.min(...prices);
   const max = Math.max(...prices);
   const departureSlot = (o: FlightOffer) =>
     getDepartureTimeSlot(o.segments[0]?.departureTime ?? '');
+  const flies = (o: FlightOffer) =>
+    (!chosenEnds.origin || flownRoute(o).origin === chosenEnds.origin) &&
+    (!chosenEnds.destination || flownRoute(o).destination === chosenEnds.destination);
   const visible = offers
     .filter(
       (o) =>
+        flies(o) &&
         (stops === 'all' || o.stops <= (stops === 'direct' ? 0 : 1)) &&
         (!airline || o.airlines.includes(airline)) &&
         (limit === null || (o.price !== null && o.price <= limit)) &&
@@ -97,6 +118,7 @@ export function FilterBar({
     setAirline('');
     setSlot('all');
     setLimit(null);
+    setEnds({ key: searchKey, origin: '', destination: '' });
   }
   const filtered = stops !== 'all' || airline || slot !== 'all' || limit !== null;
   return (
@@ -194,6 +216,27 @@ export function FilterBar({
           </div>
         </div>
       )}
+      {loaded &&
+        (['origin', 'destination'] as const).map(
+          (end) =>
+            areas?.[end] && (
+              <AirportChips
+                key={end}
+                end={end}
+                offers={offers}
+                value={chosenEnds[end]}
+                used={
+                  previous && flownRoute(previous)[end === 'origin' ? 'destination' : 'origin']
+                }
+                onChange={(code) => {
+                  const next = { ...chosenEnds, key: searchKey, [end]: code };
+                  setEnds(next);
+                  onAirport?.(next);
+                }}
+              />
+            ),
+        )}
+      {status}
       <div
         className="flight-list"
         ref={list}
@@ -211,7 +254,7 @@ export function FilterBar({
                 </button>
               </div>
             )}
-        {visible.map((o) => (
+        {visible.filter((o, i) => i < shown || o.id === selected?.id).map((o) => (
           <FlightCard
             key={searchKey + o.id}
             offer={o}
@@ -222,11 +265,17 @@ export function FilterBar({
             previous={previous}
             previousDestination={previousDestination}
             fallbackOrigin={leg.origin}
+            named={areas}
             isSelected={selected?.id === o.id}
             lowest={o.price === lowest}
             onSelect={onSelect}
           />
         ))}
+        {visible.length > shown && (
+          <button className="text-action more-flights" onClick={() => setShown(shown + cardsAtOnce)}>
+            再顯示 {Math.min(cardsAtOnce, visible.length - shown)} 班，共 {visible.length} 班
+          </button>
+        )}
       </div>
     </>
   );

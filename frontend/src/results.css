@@ -641,6 +641,61 @@ p.error {
   width: 5px;
   height: 5px;
 }
+.airport-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  max-height: 156px;
+  margin-bottom: 8px;
+  padding: 0 1px 2px;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.airport-chips button {
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: white;
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.airport-chips b {
+  color: var(--ink);
+}
+.airport-chips button:hover {
+  border-color: var(--teal);
+}
+.airport-chips button[aria-pressed='true'] {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: white;
+}
+.airport-chips button[aria-pressed='true'] b {
+  color: white;
+}
+.airport-chips .fold {
+  border-color: transparent;
+  background: none;
+  color: var(--teal);
+}
+.more-flights {
+  display: block;
+  margin: 10px auto;
+}
+.area-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  margin: 0;
+  padding: 0 2px 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.area-status .text-action {
+  font-size: 13px;
+}
 .extra-filters {
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
@@ -890,6 +945,16 @@ p.error {
 }
 .flight-endpoint small span {
   font-size: 11px;
+}
+.flight-endpoint small:has(b) {
+  flex-wrap: wrap;
+}
+.flight-endpoint small b {
+  flex: 0 0 100%;
+  overflow: hidden;
+  max-width: 7em;
+  text-overflow: ellipsis;
+  color: var(--ink);
 }
 .dk-path-middle i {
   position: relative;
@@ -1489,6 +1554,21 @@ p.error {
 }
 .total strong {
   font-size: 20px;
+}
+.one-ticket {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 8px 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #f1f4f3;
+  font-size: 13px;
+}
+.one-ticket.cheaper {
+  background: #e3f3ee;
+  color: var(--teal);
 }
 .ticket-tabs {
   display: grid;

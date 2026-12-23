@@ -1,4 +1,5 @@
 import type { TripType } from '../types/flight';
+import { isArea } from './places';
 import type { MapLeg } from './worldMap';
 
 export type RouteEnd = 'origin' | 'destination';
@@ -38,7 +39,10 @@ export function changeType(draft: RouteDraft, tripType: TripType): RouteDraft {
   const from = draft.focus.kind === 'trip' ? draft.from : undefined;
   return {
     tripType,
-    legs: draft.legs.slice(0, 1),
+    // Several legs run between single airports, so a leg to an area cannot be carried on.
+    legs: draft.legs
+      .slice(0, 1)
+      .filter((l) => tripType !== 'multi_city' || !(isArea(l.origin) || isArea(l.destination))),
     focus: { kind: 'trip' },
     from,
     extending: tripType === 'multi_city',

@@ -18,7 +18,8 @@ import { cabins } from './utils/cabin';
 import { restoreSearch } from './utils/journey';
 import { Results } from './components/Results';
 import type { ProviderId } from './types/flight';
-import { addDaysToDate, addDaysToIso, getAirportNameZh, getCityNameZh } from './utils/format';
+import { addDaysToDate, addDaysToIso, getCityNameZh } from './utils/format';
+import { placeName } from './utils/places';
 
 const destinations = [
   { code: 'NRT', image: 'tokyo', country: '日本', duration: '3 小時 15 分' },
@@ -310,9 +311,9 @@ export function App() {
                               ? item.multiLegs
                                   .map((l) => l.origin + '–' + l.destination)
                                   .join(' · ')
-                              : getAirportNameZh(item.origin) +
+                              : placeName(item.origin) +
                                 ' → ' +
-                                getAirportNameZh(item.destination)}
+                                placeName(item.destination)}
                           </strong>
                           <small>
                             {tripNames[item.tripType]} ·{' '}

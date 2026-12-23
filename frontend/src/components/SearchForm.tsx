@@ -15,11 +15,13 @@ import type { CabinClass, MultiCityLeg, TripType } from '../types/flight';
 import { addDaysToDate, addDaysToIso } from '../utils/format';
 import { cabins } from '../utils/cabin';
 import { applyRoute } from '../utils/journey';
+import { isArea, routeCodes } from '../utils/places';
 import type { Focus, RouteEnd } from '../utils/routeDraft';
 import { AirportInput } from './AirportInput';
 import { DepartureSlots } from './DepartureSlots';
 import type { TimeSlot } from '../utils/format';
 import { Dates } from './Dates';
+import { hasOpenJaw } from '../utils/flightPlan';
 
 const WorldMap = lazy(() => import('./WorldMap'));
 
@@ -35,6 +37,8 @@ export interface SearchFormValues {
   returnCabinClass?: CabinClass;
   currency: string;
   direct: boolean;
+  /** Fly back from the airport of arrival, on one ticket, when searching an area. */
+  sameAirport?: boolean;
   slots?: TimeSlot[];
 }
 
@@ -56,7 +60,9 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
   // From the first leg of several, the whole trip is drawn. From a later leg, only that leg.
   const openMap = (leg: number, end: RouteEnd) => {
     if (multi) setMap(leg ? { kind: 'leg', leg } : { kind: 'trip' });
-    else setMap(end === 'origin' ? { kind: 'trip' } : { kind: 'end', leg, end });
+    // The map has single airports only. An area at the other end stays as it is.
+    else if (end === 'origin' && !isArea(destination)) setMap({ kind: 'trip' });
+    else setMap({ kind: 'end', leg, end });
   };
   const change = (patch: Partial<SearchFormValues>) => {
     setError('');
@@ -114,10 +120,10 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
       aria-label="搜尋機票"
       onSubmit={(e) => {
         e.preventDefault();
-        const invalid = legs.findIndex((l) => l.origin === l.destination);
+        const invalid = legs.findIndex((l) => !routeCodes(l.origin, l.destination));
         if (invalid !== -1)
           return setError(
-            (multi ? '第 ' + (invalid + 1) + ' 段的' : '') + '出發地和目的地不能相同，請更換機場。',
+            (multi ? '第 ' + (invalid + 1) + ' 段的' : '') + '出發地和目的地不能相同，請更換其中一個。',
           );
         if (legs.some((l) => l.date < today)) return setError('出發日期已過，請重新選擇日期。');
         onSubmit();
@@ -200,6 +206,16 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
             />
             只看直飛
           </label>
+          {hasOpenJaw(values) && (
+            <label className="direct">
+              <input
+                type="checkbox"
+                checked={!values.sameAirport}
+                onChange={(e) => change({ sameAirport: !e.target.checked })}
+              />
+              可不同機場進出
+            </label>
+          )}
         </div>
       </div>
       <div className={multi ? 'plan-grid' : undefined}>
@@ -210,6 +226,7 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
               <AirportInput
                 id={'origin-' + i}
                 code={leg.origin}
+                areas={!multi}
                 onSelect={(origin) => update(i, { origin })}
                 onOpenMap={() => openMap(i, 'origin')}
               />
@@ -225,6 +242,7 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
                 id={'destination-' + i}
                 destination
                 code={leg.destination}
+                areas={!multi}
                 onSelect={(destination) => update(i, { destination })}
                 onOpenMap={() => openMap(i, 'destination')}
               />

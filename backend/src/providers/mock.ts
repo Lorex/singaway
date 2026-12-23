@@ -209,6 +209,21 @@ const TEMPLATES: MockTemplate[] = [
 ];
 
 export function searchMockFlights(params: FlightSearchParams): FlightSearchResponse {
+  const origins = params.origin.split(',');
+  const destinations = params.destination.split(',');
+  if (origins.length * destinations.length === 1) return searchMockRoute(params);
+  // A few flights for each route of an area.
+  const routes = origins.flatMap((origin) =>
+    destinations.map((destination) => searchMockRoute({ ...params, origin, destination })),
+  );
+  return {
+    ...routes[0],
+    priceInsights: null,
+    offers: routes.flatMap(({ offers }, i) => offers.filter((_, j) => (i + j) % 3 === 0)),
+  };
+}
+
+function searchMockRoute(params: FlightSearchParams): FlightSearchResponse {
   const totalLegs =
     params.tripType === 'multi_city'
       ? params.legs?.length ?? 2

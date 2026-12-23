@@ -2,7 +2,7 @@ import { HoverInfo } from './HoverInfo';
 import { BaggageInfo } from './BaggageInfo';
 import { cabins } from '../utils/cabin';
 import { FarePrice } from './FarePrice';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import {
   ChevronRight,
   ExternalLink,
@@ -27,6 +27,8 @@ interface Props {
     total: number | null;
     tickets: { label: string; cabin: string; price: number | null }[];
     onSelect: (index: number) => void;
+    /** The same journey bought as one ticket. */
+    oneTicket?: ReactNode;
   };
 }
 
@@ -179,6 +181,7 @@ export function ItineraryComparePanel({ base, finalOffer, insights, split }: Pro
           ))}
         </div>
       )}
+      {split?.oneTicket}
       <div className="dk-modal-body">
         {loading ? (
           <div className="dk-dock-loading">

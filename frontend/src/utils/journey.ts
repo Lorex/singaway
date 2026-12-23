@@ -1,6 +1,7 @@
 import type { MultiCityLeg, TripType } from '../types/flight';
 import type { SearchFormValues } from '../components/SearchForm';
 import { addDaysToDate, getDayOffset, type TimeSlot } from './format';
+import { findArea, placeCodes, routeCodes } from './places';
 import type { MapLeg } from './worldMap';
 
 export const periods: Record<TimeSlot, string> = {
@@ -31,6 +32,15 @@ export function slotChange(values: SearchFormValues, index: number, slot: TimeSl
   return { ...values, slots };
 }
 
+/** Several legs are planned between single airports, so an area gives way to its best known one. */
+function mainAirports({ origin, destination }: MapLeg): MapLeg {
+  const codes = routeCodes(origin, destination);
+  return {
+    origin: (codes?.from ?? placeCodes(origin))[0],
+    destination: (codes?.to ?? placeCodes(destination))[0],
+  };
+}
+
 export function switchTrip(v: SearchFormValues, tripType: TripType): SearchFormValues {
   if (v.tripType === tripType) return v;
   const multi = v.tripType === 'multi_city';
@@ -40,7 +50,10 @@ export function switchTrip(v: SearchFormValues, tripType: TripType): SearchFormV
     date: outboundDate,
   } = multi
     ? v.multiLegs[0]
-    : { origin: v.origin, destination: v.destination, date: v.outboundDate };
+    : {
+        ...(tripType === 'multi_city' ? mainAirports(v) : v),
+        date: v.outboundDate,
+      };
   const returnDate = multi ? v.multiLegs.at(-1)!.date : v.returnDate;
   const multiLegs =
     tripType === 'multi_city'
@@ -105,10 +118,11 @@ export function restoreSearch(raw: string | null, defaults: SearchFormValues, to
     const date = (s: string) =>
       typeof s === 'string' && /^\d{4}-\d\d-\d\d$/.test(s) && Number.isFinite(Date.parse(s));
     const code = (s: string) => typeof s === 'string' && /^[A-Z]{3}$/.test(s);
+    const place = (s: string) => code(s) || (typeof s === 'string' && !!findArea(s));
     const cabin = (s: string) => ['economy', 'premium_economy', 'business', 'first'].includes(s);
     if (
-      !code(v.origin) ||
-      !code(v.destination) ||
+      !place(v.origin) ||
+      !place(v.destination) ||
       !date(v.outboundDate) ||
       !date(v.returnDate) ||
       v.outboundDate > v.returnDate ||

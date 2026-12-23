@@ -189,6 +189,8 @@ function normalizeFlightItem(
     activeLeg?.origin ?? (params.tripType === 'round_trip' && legIndex > 0 ? params.destination : params.origin);
   const fallbackDestination =
     activeLeg?.destination ?? (params.tripType === 'round_trip' && legIndex > 0 ? params.origin : params.destination);
+  // A list of airports does not tell which one this flight uses.
+  const single = (codes: string) => (codes.includes(',') ? '' : codes);
   const fallbackDate = activeLeg?.date ?? params.outboundDate;
 
   const segments: FlightSegment[] = (item.flights ?? []).map((seg) => ({
@@ -198,10 +200,10 @@ function normalizeFlightItem(
     flightNumber: seg.flight_number ?? '',
     airplane: seg.airplane,
     travelClass: seg.travel_class,
-    originCode: seg.departure_airport?.id ?? fallbackOrigin,
+    originCode: seg.departure_airport?.id ?? single(fallbackOrigin),
     originName: seg.departure_airport?.name ?? '',
     departureTime: seg.departure_airport?.time ?? '',
-    destinationCode: seg.arrival_airport?.id ?? fallbackDestination,
+    destinationCode: seg.arrival_airport?.id ?? single(fallbackDestination),
     destinationName: seg.arrival_airport?.name ?? '',
     arrivalTime: seg.arrival_airport?.time ?? '',
     durationMinutes: typeof seg.duration === 'number' ? seg.duration : 0,
@@ -235,7 +237,8 @@ function normalizeFlightItem(
         layovers.reduce((sum, l) => sum + l.durationMinutes, 0);
 
   return {
-    id: `serpapi_leg${legIndex}_${groupPrefix}_${index}_${keyFlightNo}_${depKey}`,
+    // The route keeps the ids apart when the searches of an area are shown as one list.
+    id: `serpapi_leg${legIndex}_${groupPrefix}_${index}_${keyFlightNo}_${depKey}_${firstSeg?.originCode ?? ''}${segments.at(-1)?.destinationCode ?? ''}`,
     provider: 'serpapi',
     isBest,
     price: normalizePrice(item.price),
@@ -444,7 +447,7 @@ async function fetchSerpApiJson<T>(url: URL): Promise<T> {
   try {
     res = await fetch(url, {
       method: 'GET',
-      signal: AbortSignal.timeout(25000),
+      signal: AbortSignal.timeout(60000),
     });
   } catch (err) {
     const detail = err instanceof Error ? err.message : '網路連線異常';
@@ -498,6 +501,10 @@ export async function searchSerpApiFlights(
   url.searchParams.set('currency', params.currency);
   url.searchParams.set('hl', 'zh-tw');
   url.searchParams.set('gl', 'tw');
+  // Without this, Google leaves out most flights, and with several airports even the cheapest ones.
+  url.searchParams.set('show_hidden', 'true');
+  // Finds more connections between many airports. It is slower, but costs the same.
+  if (/,/.test(params.origin + params.destination)) url.searchParams.set('deep_search', 'true');
   if (params.departureToken) {
     url.searchParams.set('departure_token', params.departureToken);
   }

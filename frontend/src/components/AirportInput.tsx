@@ -1,14 +1,17 @@
 import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
-import { Building2, Plane, PlaneLanding, PlaneTakeoff } from 'lucide-react';
+import { Building2, MapPinned, Plane, PlaneLanding, PlaneTakeoff } from 'lucide-react';
 import { fetchAirports } from '../api/client';
 import type { Airport } from '../types/flight';
-import { getAirportNameZh } from '../utils/format';
 import { groupByCity, matchedPart } from '../utils/airports';
+import { areaDetail, findArea, placeName, searchAreas } from '../utils/places';
 import { AirportBrowser } from './AirportBrowser';
 
 interface Props {
   id: string;
+  /** An airport code or the id of an area. */
   code: string;
+  /** Offer whole countries and regions too. */
+  areas?: boolean;
   destination?: boolean;
   onSelect: (code: string) => void;
   onOpenMap: () => void;
@@ -27,7 +30,7 @@ function Match({ text, query }: { text: string; query: string }) {
   );
 }
 
-export function AirportInput({ id, code, destination, onSelect, onOpenMap }: Props) {
+export function AirportInput({ id, code, areas, destination, onSelect, onOpenMap }: Props) {
   const [query, setQuery] = useState<string | null>(null);
   const [results, setResults] = useState<Airport[]>([]);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
@@ -39,6 +42,17 @@ export function AirportInput({ id, code, destination, onSelect, onOpenMap }: Pro
   const open = query !== null;
   const term = query?.trim() ?? '';
   const label = destination ? '目的地' : '出發地';
+  const area = findArea(code);
+  const value = area ? area.name : placeName(code) + ' ' + code;
+  // Three letters may be an airport code, which then comes first. Wait for the answer to tell.
+  const isCode = /^[a-z]{3}$/i.test(term);
+  const found = areas && term && !(isCode && status === 'loading') ? searchAreas(term) : [];
+  const codeFirst = isCode && results[0]?.code === term.toUpperCase();
+  const options = codeFirst
+    ? [...results.map((a) => a.code), ...found.map((a) => a.id)]
+    : [...found.map((a) => a.id), ...results.map((a) => a.code)];
+  const areaStart = codeFirst ? results.length : 0;
+  const airportStart = codeFirst ? 0 : found.length;
   const Icon = destination ? PlaneLanding : PlaneTakeoff;
 
   useEffect(() => {
@@ -88,11 +102,11 @@ export function AirportInput({ id, code, destination, onSelect, onOpenMap }: Pro
     if (e.nativeEvent.isComposing) return;
     if (e.key === 'Enter') {
       e.preventDefault();
-      if (results[index]) select(results[index].code);
+      if (options[index]) select(options[index]);
     }
-    if (results.length && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
+    if (options.length && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
       e.preventDefault();
-      const next = (index + (e.key === 'ArrowDown' ? 1 : -1) + results.length) % results.length;
+      const next = (index + (e.key === 'ArrowDown' ? 1 : -1) + options.length) % options.length;
       setIndex(next);
       document.getElementById(id + '-' + next)?.scrollIntoView({ block: 'nearest' });
     }
@@ -116,7 +130,8 @@ export function AirportInput({ id, code, destination, onSelect, onOpenMap }: Pro
         </span>
         {!open && (
           <span className="field-value">
-            <span className="city">{getAirportNameZh(code)}</span> <small>{code}</small>
+            <span className="city">{placeName(code)}</span>{' '}
+            <small>{area ? area.codes.length + ' 座機場' : code}</small>
           </span>
         )}
         <input
@@ -128,9 +143,9 @@ export function AirportInput({ id, code, destination, onSelect, onOpenMap }: Pro
           aria-label={label}
           aria-expanded={open}
           aria-controls={id + '-options'}
-          aria-activedescendant={term && results.length ? id + '-' + index : undefined}
-          placeholder="城市、機場或代碼"
-          value={query ?? getAirportNameZh(code) + ' ' + code}
+          aria-activedescendant={term && options.length ? id + '-' + index : undefined}
+          placeholder={areas ? '國家、城市或機場' : '城市、機場或代碼'}
+          value={query ?? value}
           onFocus={() => {
             if (!open) search('');
           }}
@@ -153,6 +168,7 @@ export function AirportInput({ id, code, destination, onSelect, onOpenMap }: Pro
           {!term ? (
             <AirportBrowser
               code={code}
+              areas={areas}
               fallback={destination ? '日韓' : '台灣'}
               onSelect={select}
               onOpenMap={() => {
@@ -160,7 +176,7 @@ export function AirportInput({ id, code, destination, onSelect, onOpenMap }: Pro
                 onOpenMap();
               }}
             />
-          ) : !results.length ? (
+          ) : !options.length ? (
             <p className="airport-status" role="status">
               {status === 'loading'
                 ? '搜尋中…'
@@ -169,7 +185,31 @@ export function AirportInput({ id, code, destination, onSelect, onOpenMap }: Pro
                   : '找不到機場，請改用中英文城市名、機場名或代碼'}
             </p>
           ) : (
-            <div role="listbox" aria-label={label}>
+            <div role="listbox" aria-label={label} className="place-options">
+              {found.length > 0 && (
+                <div role="group" aria-label="整區搜尋" className={codeFirst ? 'last' : undefined}>
+                  {found.map((a, i) => (
+                    <div
+                      key={a.id}
+                      className="airport-row area-row"
+                      role="option"
+                      id={id + '-' + (areaStart + i)}
+                      aria-selected={areaStart + i === index}
+                      onMouseMove={() => setIndex(areaStart + i)}
+                      onClick={() => select(a.id)}
+                    >
+                      <MapPinned size={17} aria-hidden="true" />
+                      <span>
+                        <strong>
+                          <Match text={a.name} query={term} />
+                        </strong>
+                        <small>{areaDetail(a)}</small>
+                      </span>
+                      <em>{a.kind}</em>
+                    </div>
+                  ))}
+                </div>
+              )}
               {groupByCity(results).map((city) => (
                 <div role="group" key={city.key} aria-label={city.cityZh + '，' + city.countryZh}>
                   <div className="city-row" aria-hidden="true">
@@ -178,7 +218,9 @@ export function AirportInput({ id, code, destination, onSelect, onOpenMap }: Pro
                       <Match text={city.cityZh} query={term} />，{city.countryZh}
                     </span>
                   </div>
-                  {city.airports.map(({ airport: a, index: i }) => (
+                  {city.airports.map(({ airport: a, index: position }) => {
+                    const i = airportStart + position;
+                    return (
                     <div
                       key={a.code}
                       className="airport-row"
@@ -204,7 +246,8 @@ export function AirportInput({ id, code, destination, onSelect, onOpenMap }: Pro
                         <Match text={a.code} query={term} />
                       </b>
                     </div>
-                  ))}
+                    );
+                  })}
                 </div>
               ))}
             </div>
