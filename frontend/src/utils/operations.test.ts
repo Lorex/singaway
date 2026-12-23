@@ -80,10 +80,7 @@ it('maps ticket marketing hints by segment and skips ambiguous or identical flig
     { marketedAs: ['CI 110', 'AA 123', 'JL 5127'] },
     { marketedAs: ['AA 124', 'JL 5128'] },
     {
-      tickets: {
-        departing: { marketedAs: ['JL 5126', 'AA123'] },
-        returning: { marketedAs: ['JL 5128'] },
-      },
+      tickets: [{ marketedAs: ['JL 5126', 'AA123'] }, { marketedAs: ['JL 5128'] }],
     },
   ] as BookingOption[]);
   assert.deepEqual([...hints.get(routeKey(s))!], ['JL5126']);

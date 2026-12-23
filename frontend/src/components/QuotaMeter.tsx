@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { useTip } from './useTip';
 import { fetchQuotas } from '../api/client';
 import { quotaLevel, type Quota } from '../utils/quota';
 
@@ -19,13 +20,16 @@ export function QuotaMeter() {
     }, minute);
     return () => clearInterval(timer);
   }, [refresh]);
+  const { anchor, open, tip, description } = useTip<HTMLButtonElement, HTMLElement>(!!quotas.length);
   if (!quotas.length) return null;
   return (
     <div className="quota">
       <button
         type="button"
         aria-label="API 剩餘額度"
-        aria-describedby="quota-details"
+        ref={anchor}
+        aria-expanded={open}
+        aria-describedby={description}
         onPointerEnter={refresh}
         onFocus={refresh}
       >
@@ -33,7 +37,7 @@ export function QuotaMeter() {
           <Bar key={q.id} quota={q} />
         ))}
       </button>
-      <section className="popover quota-details" id="quota-details" role="tooltip">
+      {open && <section {...tip} className="popover quota-details">
         <h2>API 剩餘額度</h2>
         {quotas.map((q) => (
           <div key={q.id}>
@@ -51,7 +55,7 @@ export function QuotaMeter() {
             {q.renews && <small>{q.renews.replace(/-/g, '/')} 重新計算</small>}
           </div>
         ))}
-      </section>
+      </section>}
     </div>
   );
 }

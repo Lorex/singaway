@@ -40,7 +40,7 @@ export function FlightAmenities({ offer, name }: { offer: FlightOffer; name: str
   const items = [...flights.flat(), ...shared];
   const kinds = (Object.keys(serviceIcons) as ServiceKind[]).filter((kind) =>
     items.some(
-      (item) => item.kinds.includes(kind) && !/不含|不供|未提供|^無|^no /i.test(item.text),
+      (item) => item.kinds.includes(kind) && !/不含|不供|^未提供|^無|^no /i.test(item.text),
     ),
   );
 
@@ -59,7 +59,7 @@ export function FlightAmenities({ offer, name }: { offer: FlightOffer; name: str
           </>
         ) : (
           <>
-            {segments.map((segment, i) => {
+            {flights.some((items) => items.length > 0) && segments.map((segment, i) => {
               const stop = layovers[i];
               return (
                 <Fragment key={i}>
@@ -68,7 +68,7 @@ export function FlightAmenities({ offer, name }: { offer: FlightOffer; name: str
                     {flights[i].length ? (
                       <ServiceList items={flights[i]} />
                     ) : (
-                      <p>未提供服務資訊</p>
+                      <p>{shared.length ? '僅列全程共通服務' : '未提供服務資訊'}</p>
                     )}
                   </section>
                   {i < segments.length - 1 && (

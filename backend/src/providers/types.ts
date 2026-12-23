@@ -188,7 +188,8 @@ export interface BookingTicket {
 
 export interface BookingOption extends BookingTicket {
   separateTickets: boolean;
-  tickets?: { departing?: BookingTicket; returning?: BookingTicket };
+  /** One per leg of the trip when each is bought on its own. */
+  tickets?: (BookingTicket | null)[];
 }
 
 export interface BookingOptionsResponse {

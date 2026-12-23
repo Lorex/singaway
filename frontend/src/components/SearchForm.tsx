@@ -2,24 +2,22 @@ import { lazy, Suspense, useState } from 'react';
 import {
   ArrowLeftRight,
   ArrowRight,
-  Armchair,
-  ChevronDown,
   Map as MapIcon,
   Plus,
   Route,
   Search,
-  UserRound,
   X,
 } from 'lucide-react';
 import type { CabinClass, MultiCityLeg, TripType } from '../types/flight';
 import { addDaysToDate, addDaysToIso } from '../utils/format';
 import { cabins } from '../utils/cabin';
 import { applyRoute } from '../utils/journey';
-import { isArea, routeCodes } from '../utils/places';
+import { isArea, routeProblem } from '../utils/places';
 import type { Focus, RouteEnd } from '../utils/routeDraft';
 import { AirportInput } from './AirportInput';
 import { DepartureSlots } from './DepartureSlots';
 import type { TimeSlot } from '../utils/format';
+import { CabinMenu, PassengerMenu } from './TravelMenus';
 import { Dates } from './Dates';
 import { hasOpenJaw } from '../utils/flightPlan';
 
@@ -120,10 +118,11 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
       aria-label="搜尋機票"
       onSubmit={(e) => {
         e.preventDefault();
-        const invalid = legs.findIndex((l) => !routeCodes(l.origin, l.destination));
+        const issues = legs.map((l) => routeProblem(l.origin, l.destination));
+        const invalid = issues.findIndex(Boolean);
         if (invalid !== -1)
           return setError(
-            (multi ? '第 ' + (invalid + 1) + ' 段的' : '') + '出發地和目的地不能相同，請更換其中一個。',
+            (multi ? '第 ' + (invalid + 1) + ' 段，' : '') + issues[invalid],
           );
         if (legs.some((l) => l.date < today)) return setError('出發日期已過，請重新選擇日期。');
         onSubmit();
@@ -156,48 +155,18 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
             ))}
           </div>
           <button type="button" className="map-button" onClick={() => setMap({ kind: 'trip' })}>
-            <MapIcon size={17} aria-hidden="true" />
+            <MapIcon size={16} aria-hidden="true" />
             點地圖
           </button>
         </div>
         <div className="preferences">
-          <label className="choice">
-            <UserRound size={17} />
-            <select
-              value={values.adults}
-              aria-label="乘客人數"
-              onChange={(e) => change({ adults: Number(e.target.value) })}
-            >
-              {Array.from({ length: 9 }, (_, i) => (
-                <option key={i} value={i + 1}>
-                  {i + 1} 位成人
-                </option>
-              ))}
-            </select>
-            <ChevronDown size={15} />
-          </label>
-          <label className="choice">
-            <Armchair size={17} />
-            <select
-              value={values.returnCabinClass ? 'mixed' : values.cabinClass}
-              aria-label="艙等"
-              onChange={(e) =>
-                change({ cabinClass: e.target.value as CabinClass, returnCabinClass: undefined })
-              }
-            >
-              {values.returnCabinClass && (
-                <option disabled value="mixed">
-                  去 {cabins[values.cabinClass]}／回 {cabins[values.returnCabinClass]}
-                </option>
-              )}
-              {Object.entries(cabins).map(([value, name]) => (
-                <option key={value} value={value}>
-                  {name}
-                </option>
-              ))}
-            </select>
-            <ChevronDown size={15} />
-          </label>
+          <PassengerMenu value={values.adults} onChange={(adults) => change({ adults })} />
+          <CabinMenu
+            label="艙等" value={values.cabinClass}
+            mixed={values.returnCabinClass &&
+              '去程 ' + cabins[values.cabinClass] + '／回程 ' + cabins[values.returnCabinClass]}
+            onChange={(cabinClass) => change({ cabinClass, returnCabinClass: undefined })}
+          />
           <label className="direct">
             <input
               type="checkbox"
@@ -234,6 +203,7 @@ export function SearchForm({ values, onChange, onSubmit }: Props) {
                 type="button"
                 className="swap icon"
                 aria-label="互換出發地與目的地"
+                disabled={leg.origin === leg.destination}
                 onClick={() => update(i, { origin: leg.destination, destination: leg.origin })}
               >
                 <ArrowLeftRight size={18} />

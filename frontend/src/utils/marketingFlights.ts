@@ -23,10 +23,8 @@ export function marketingFlights(itinerary: (FlightOffer | undefined)[], options
   const all = itinerary.every(Boolean) ? itinerary.flatMap((o) => o!.segments) : undefined;
   for (const option of options) {
     if (!option.tickets) add(all, option.marketedAs);
-    else if (itinerary.length === 2) {
-      add(itinerary[0]?.segments, option.tickets.departing?.marketedAs);
-      add(itinerary[1]?.segments, option.tickets.returning?.marketedAs);
-    }
+    else if (itinerary.length === option.tickets.length)
+      option.tickets.forEach((ticket, i) => add(itinerary[i]?.segments, ticket?.marketedAs));
   }
   return result;
 }

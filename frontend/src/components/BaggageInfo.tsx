@@ -14,12 +14,14 @@ export function BaggageInfo({
   carry,
   checked,
   guide,
-  status = 'N/A',
+  handLabel,
+  status = '未提供',
 }: {
   title: string;
   carry: string;
   checked: string;
   guide?: QuoteGuide;
+  handLabel?: string;
   status?: string;
 }) {
   const details = referenceFields(guide);
@@ -30,27 +32,27 @@ export function BaggageInfo({
     {
       icon: Backpack,
       title: '個人物品',
-      value: details.personalAllowance || (carry === '僅含個人物品' ? '已含' : 'N/A'),
+      value: details.personalAllowance || (carry === '僅含個人物品' ? '已含' : '未提供'),
       detail: details.personalSize,
     },
     {
       icon: Luggage,
       title: '手提行李',
-      value: hand,
+      value: handLabel ?? hand,
       detail: dimensions(guide?.carryCm, guide?.carryLinearCm),
-      terms: (hand === '另購' || hand === 'N/A' || carry.includes('、')) && carry,
+      terms: (handLabel === '依航段' || hand === '需加購' || hand === '未提供' || carry.includes('、')) && carry,
     },
     {
       icon: BaggageClaim,
       title: '託運行李',
       value: checkedLabel,
-      detail: hold !== '無' && details.size,
+      detail: hold !== '不含' && details.size,
       terms: others
         ? [others, details.fee && '加購首件 ' + details.fee].filter(Boolean).join('。')
         : checked.startsWith('依票種含')
         ? cabinAllowance(guide)?.detail
         : checked
-          ? (['另購', '依航段', 'N/A'].includes(hold) || checked.includes('、')) &&
+          ? (['需加購', '依航段', '未提供'].includes(hold) || checked.includes('、')) &&
             checked.replace('（參考）', '')
           : [details.fee && '首件 ' + details.fee, guide?.secondBag && '第二件 ' + guide.secondBag]
               .filter(Boolean)

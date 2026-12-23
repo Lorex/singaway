@@ -10,18 +10,18 @@ it('uses the returned cabin, including Class suffixes, without assigning a booki
     ['Business Class', '商務艙'],
     ['First Class', '頭等艙'],
     ['商務艙', '商務艙'],
-    [' ', '艙等 N/A'],
+    [' ', '艙等未提供'],
   ]) {
     assert.equal(cabinSummary([{ flightNumber, travelClass }]), label);
   }
-  assert.equal(cabinSummary([{ flightNumber }]), '艙等 N/A');
+  assert.equal(cabinSummary([{ flightNumber }]), '艙等未提供');
 });
 
 it('shows a shared cabin once and names each flight for mixed or incomplete cabins', () => {
   const first = { flightNumber: 'CX 407', travelClass: 'Premium Economy' };
   const second = { flightNumber: 'CX 504' };
   assert.equal(cabinSummary([first, { ...second, travelClass: 'premium_economy' }]), '豪華經濟艙');
-  assert.equal(cabinSummary([first, second]), 'CX 407 豪華經濟艙 · CX 504 N/A');
+  assert.equal(cabinSummary([first, second]), 'CX 407 豪華經濟艙 · CX 504 未提供');
   assert.equal(
     cabinSummary([first, { ...second, travelClass: 'Economy' }]),
     'CX 407 豪華經濟艙 · CX 504 經濟艙',

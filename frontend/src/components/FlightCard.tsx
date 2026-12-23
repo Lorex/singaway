@@ -1,9 +1,8 @@
-import { useOperations } from './FlightOperations';
+import { AirportCode } from './AirportCode';
 import { fareFormula } from './FarePrice';
 import { useRef, useState } from 'react';
 import { MoonStar, Star, Check, ChevronDown, ChevronUp } from 'lucide-react';
 import { FlightAmenities } from './FlightAmenities';
-import { terminalLabel, terminalName } from '../utils/flightServices';
 import { FlightDetails } from './FlightDetails';
 import { evaluateLegGap } from '../utils/timelineValidation';
 import type { FlightOffer } from '../types/flight';
@@ -24,8 +23,7 @@ interface FlightCardProps {
   previous?: FlightOffer;
   previousDestination?: string;
   fallbackOrigin: string;
-  /** Ends to name, where the list covers several airports. */
-  named?: { origin: boolean; destination: boolean };
+  showAirportNames: boolean;
   isSelected: boolean;
   starred: boolean;
   starDisabled?: boolean;
@@ -67,7 +65,7 @@ export function FlightCard({
   previous,
   previousDestination,
   fallbackOrigin,
-  named,
+  showAirportNames,
   isSelected,
   starred,
   starDisabled,
@@ -84,13 +82,6 @@ export function FlightCard({
     evaluateLegGap(previous, offer, previousDestination, fallbackOrigin);
   const firstSeg = offer.segments[0];
   const lastSeg = offer.segments[offer.segments.length - 1];
-  const { terminal, terminalPending } = useOperations();
-  const from = firstSeg && terminal(firstSeg);
-  const to = lastSeg && terminal(lastSeg, true);
-  const label = (entry: typeof from, seg?: typeof firstSeg) =>
-    !entry && seg && terminalPending(seg) ? '…' : terminalLabel(entry?.terminal);
-  const originTerminal = label(from, firstSeg);
-  const destinationTerminal = label(to, lastSeg);
   const depTime = firstSeg ? extractTime(firstSeg.departureTime) : '--:--';
   const arrTime = lastSeg ? extractTime(lastSeg.arrivalTime) : '--:--';
   const dayOffset =
@@ -102,6 +93,9 @@ export function FlightCard({
     .join('/');
 
   const name = offer.airlines.map(shortAirlineName).join(' / ');
+  const fare = formatPrice(offer.price, offer.currency);
+  const origin = showAirportNames && firstSeg ? shortAirport(firstSeg.originCode) : '';
+  const destination = showAirportNames && lastSeg ? shortAirport(lastSeg.destinationCode) : '';
   const stop =
     offer.stops === 0
       ? '直飛'
@@ -115,12 +109,12 @@ export function FlightCard({
         <AirlineLogo offer={offer} />
         <div className="carrier-info">
           <div className="carrier-title">
+            {offer.segments.some((s) => getDepartureTimeSlot(s.departureTime) === 'redeye') && (
+              <span className="red-eye" title="紅眼班機 · 凌晨 00:00–05:59 起飛">
+                <MoonStar role="img" aria-label="紅眼班機" size={15} />
+              </span>
+            )}
             <span className="dk-airline-name" title={offer.airlines.join(' / ')}>
-              {offer.segments.some((s) => getDepartureTimeSlot(s.departureTime) === 'redeye') && (
-                <span className="red-eye" title="紅眼班機 · 凌晨 00:00–05:59 起飛">
-                  <MoonStar role="img" aria-label="紅眼班機" size={15} />
-                </span>
-              )}
               {name || flightNumbers}
             </span>
             {offer.starKey && (
@@ -145,14 +139,9 @@ export function FlightCard({
       <div className="dk-flight-path">
         <div className="flight-endpoint">
           <strong>{depTime}</strong>
-          <small
-            title={(firstSeg?.originName || '') + ' · 出發' + terminalName(originTerminal)}
-          >
-            {named?.origin && firstSeg && <b>{shortAirport(firstSeg.originCode)}</b>}
-            {firstSeg?.originCode}
-            <span aria-label="出發航廈" title={from?.usual ? '常用航廈，請以當日公告為準' : undefined}>
-              {originTerminal}
-            </span>
+          <small title={firstSeg?.originName}>
+            {origin && <b>{origin}</b>}
+            {firstSeg && <AirportCode segment={firstSeg} />}
           </small>
         </div>
         <div className="dk-path-middle">
@@ -165,26 +154,19 @@ export function FlightCard({
             {arrTime}
             {dayOffset > 0 && <sup>+{dayOffset}</sup>}
           </strong>
-          <small
-            title={
-              (lastSeg?.destinationName || '') + ' · 抵達' + terminalName(destinationTerminal)
-            }
-          >
-            {named?.destination && lastSeg && <b>{shortAirport(lastSeg.destinationCode)}</b>}
-            {lastSeg?.destinationCode}
-            <span aria-label="抵達航廈" title={to?.usual ? '常用航廈，請以當日公告為準' : undefined}>
-              {destinationTerminal}
-            </span>
+          <small title={lastSeg?.destinationName}>
+            {destination && <b>{destination}</b>}
+            {lastSeg && <AirportCode segment={lastSeg} arrival />}
           </small>
         </div>
       </div>
       <span className={lowest ? 'price lowest' : 'price'} title={lowest ? '本段最低價' : undefined}>
-        <strong>{formatPrice(offer.price, offer.currency)}</strong>
+        <strong>{fare}</strong>
       </span>
       <button
         className="choose"
         aria-pressed={isSelected}
-        aria-label={`選擇 ${name} ${flightNumbers} ${depTime} 至 ${arrTime} ${formatPrice(offer.price, offer.currency)}`}
+        aria-label={`選擇 ${name} ${flightNumbers} ${origin}${depTime} 至 ${destination}${arrTime} ${dayOffset > 0 ? `加 ${dayOffset} 天 ` : ''}${fare}`}
         onClick={() => onSelect(offer)}
       >
         {isSelected ? (
@@ -210,7 +192,7 @@ export function FlightCard({
           }
         }}
       >
-        詳情{detailsOpen ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+        詳情{detailsOpen ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
       </button>
       {gap && gap.severity !== 'ok' && <div className={'gap ' + gap.severity}>{gap.message}</div>}
       {detailsOpen && (

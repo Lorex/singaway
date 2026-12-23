@@ -27,10 +27,12 @@ export function areaDetail({ codes }: Area, shown = 4) {
   return names.join('、') + (names.length < codes.length ? ` 等 ${codes.length} 座機場` : '');
 }
 
-/**
- * The airports at both ends. Where one area lies in the other, as with 東京 and 日本, the larger
- * one leaves out the smaller. Undefined when nothing is left to fly between.
- */
+const cities = new Map(areas.filter((a) => a.id.startsWith('@city-'))
+  .flatMap((a) => a.codes.map((code) => [code, a.id] as const)));
+export const cityOf = (code: string) => cities.get(code) ?? code;
+export const canFly = (from: string, to: string) => cityOf(from) !== cityOf(to);
+
+/** Keep shared airports on both sides. Only pairs, never entire countries, are excluded. */
 export function routeCodes(origin: string, destination: string) {
   let from = placeCodes(origin);
   let to = placeCodes(destination);
@@ -41,9 +43,26 @@ export function routeCodes(origin: string, destination: string) {
     return useful.length ? useful : codes;
   };
   [from, to] = [abroad(from, to), abroad(to, from)];
-  if (from.length > to.length) from = from.filter((code) => !to.includes(code));
-  else to = to.filter((code) => !from.includes(code));
-  return from.length && to.length ? { from, to } : undefined;
+  if (from.some((a) => to.some((b) => canFly(a, b)))) return { from, to };
+}
+
+export function routeProblem(origin: string, destination: string) {
+  if (routeCodes(origin, destination)) return;
+  if (origin === destination && !isArea(origin))
+    return '出發地和目的地是同一座機場，請更換其中一個。';
+  const names = origin === destination ? placeName(origin) + '的機場' :
+    placeName(origin) + '和' + placeName(destination);
+  return names + '都在同一座城市，請更換其中一個。';
+}
+
+export function mainAirports({ origin, destination }: { origin: string; destination: string }) {
+  const { from, to } = routeCodes(origin, destination) ??
+    { from: placeCodes(origin), to: placeCodes(destination) };
+  for (const a of from) {
+    const b = to.find((code) => canFly(a, code));
+    if (b) return { origin: a, destination: b };
+  }
+  return { origin: from[0], destination: to[0] };
 }
 
 const plain = (text: string) =>

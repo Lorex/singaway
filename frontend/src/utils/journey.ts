@@ -1,10 +1,11 @@
 import type { MultiCityLeg, TripType } from '../types/flight';
 import type { SearchFormValues } from '../components/SearchForm';
-import { addDaysToDate, getDayOffset, type TimeSlot } from './format';
-import { findArea, placeCodes, routeCodes } from './places';
+import { addDaysToDate, getDayOffset, type NamedSlot, type TimeSlot } from './format';
+import { findArea, mainAirports } from './places';
+import { customRange, timeRange } from './ranges';
 import type { MapLeg } from './worldMap';
 
-export const periods: Record<TimeSlot, string> = {
+export const periods: Record<NamedSlot, string> = {
   all: '不限時段',
   redeye: '凌晨 00:00–05:59',
   morning: '早上 06:00–11:59',
@@ -14,6 +15,10 @@ export const periods: Record<TimeSlot, string> = {
   exclude_morning: '避開早班 06:00–11:59',
   exclude_evening: '避開晚班 18:00–23:59',
 };
+const isNamed = (slot: string): slot is NamedSlot => Object.hasOwn(periods, slot);
+export function slotName(slot: TimeSlot) {
+  return isNamed(slot) ? periods[slot] : timeRange(...customRange(slot)!);
+}
 export const presets: Record<string, TimeSlot[]> = {
   午去午回: ['afternoon', 'afternoon'],
   午去晚回: ['afternoon', 'evening'],
@@ -30,15 +35,6 @@ export function slotChange(values: SearchFormValues, index: number, slot: TimeSl
     (_, i) => (i === index ? slot : (values.slots?.[i] ?? 'all')),
   );
   return { ...values, slots };
-}
-
-/** Several legs are planned between single airports, so an area gives way to its best known one. */
-function mainAirports({ origin, destination }: MapLeg): MapLeg {
-  const codes = routeCodes(origin, destination);
-  return {
-    origin: (codes?.from ?? placeCodes(origin))[0],
-    destination: (codes?.to ?? placeCodes(destination))[0],
-  };
 }
 
 export function switchTrip(v: SearchFormValues, tripType: TripType): SearchFormValues {
@@ -144,7 +140,7 @@ export function restoreSearch(raw: string | null, defaults: SearchFormValues, to
           !date(l.date) ||
           (i > 0 && l.date < v.multiLegs[i - 1].date),
       ) ||
-      (v.slots && (!Array.isArray(v.slots) || v.slots.some((s) => !Object.hasOwn(periods, s))))
+      (v.slots && (!Array.isArray(v.slots) || v.slots.some((s) => !isNamed(s) && !customRange(String(s)))))
     )
       return defaults;
     if (v.outboundDate < today) {

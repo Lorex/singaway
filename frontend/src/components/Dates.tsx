@@ -1,11 +1,13 @@
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { usePopup } from './usePopup';
+import { useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { CalendarDays, ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { monthDays, monthStart, openingMonth, tripDays, tripRange } from '../utils/calendar';
-import { addDaysToIso, formatDateShortWithWeekday } from '../utils/format';
+import { addDaysToDate, addDaysToIso, formatDateShortWithWeekday } from '../utils/format';
 
 interface Props {
   date: string;
   min?: string;
+  max?: string;
   end?: string;
   onSelect: (date: string, returning: boolean) => void;
 }
@@ -17,61 +19,69 @@ const watchScreen = (update: () => void) => {
   return () => wideScreen.removeEventListener('change', update);
 };
 
-export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
+export function Dates({ date, end, min = addDaysToIso(0), max, onSelect }: Props) {
   const [part, setPart] = useState<0 | 1 | null>(null);
   const [month, setMonth] = useState(monthStart(date));
   const [hover, setHover] = useState<string>();
-  const [fromLeft, setFromLeft] = useState(false);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const calendar = useRef<HTMLElement>(null);
   const months = useSyncExternalStore(watchScreen, () => wideScreen.matches) ? 2 : 1;
-  const container = useRef<HTMLDivElement>(null);
+  const [focusedDay, setFocusedDay] = useState(date);
+  const [moveTo, setMoveTo] = useState<string>();
   const returning = part === 1;
   const earliest = returning ? date : min;
   const values = end ? [date, end] : [date];
+  const startDay = month < earliest ? earliest : month;
+  const tabDay = focusedDay >= startDay && focusedDay < monthStart(month, months)
+    ? focusedDay : startDay;
   const labels = end ? ['去程日期', '回程日期'] : ['出發日期'];
   const { from, to } = tripRange(date, end, returning, hover);
 
-  useEffect(() => {
-    if (part === null) return;
-    container.current?.querySelector('.calendar')?.scrollIntoView({ block: 'nearest' });
-    const outside = (e: PointerEvent) => {
-      if (!container.current?.contains(e.target as Node)) setPart(null);
-    };
-    document.addEventListener('pointerdown', outside);
-    return () => document.removeEventListener('pointerdown', outside);
-  }, [part, month]);
+  const close = () => {
+    setPart(null);
+    trigger.current?.focus({ preventScroll: true });
+  };
+  usePopup(part !== null, trigger, calendar, () => setPart(null), 'end');
+  useLayoutEffect(() => {
+    if (!moveTo) return;
+    calendar.current?.querySelector<HTMLButtonElement>('[aria-label="' + moveTo + '"]')?.focus();
+    setMoveTo(undefined);
+  }, [moveTo]);
 
-  function open(next: 0 | 1) {
+  function open(next: 0 | 1, button: HTMLButtonElement) {
+    trigger.current = button;
     setHover(undefined);
+    setFocusedDay(values[next]);
     setMonth(openingMonth(values[next], date, months));
-    // The calendar lines up with the right edge of the field unless it would leave the screen.
-    setFromLeft(container.current!.getBoundingClientRect().right < 690);
     setPart(part === next ? null : next);
+  }
+
+  function moveDay(day: string, offset: number) {
+    const next = addDaysToDate(day, offset);
+    if (next < earliest || (max && next > max)) return;
+    if (next < month || next >= monthStart(month, months)) setMonth(monthStart(next));
+    setMoveTo(next);
   }
 
   function choose(day: string) {
     onSelect(day, returning);
     setHover(undefined);
-    setPart(!returning && end ? 1 : null);
+    if (!returning && end) setPart(1);
+    else close();
   }
 
   return (
-    <div
-      className="dates"
-      ref={container}
-      onBlur={(e) => {
-        if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setPart(null);
-      }}
-      onKeyDown={(e) => {
-        if (e.key === 'Escape') setPart(null);
-      }}
-    >
+    <div className="dates">
       {values.map((day, i) => (
         <button
           key={i}
           type="button"
           className="field"
           aria-expanded={part === i}
-          onClick={() => open(i === 0 ? 0 : 1)}
+          onClick={(e) => {
+            open(i === 0 ? 0 : 1, e.currentTarget);
+            if (!e.detail) setMoveTo(day);
+          }}
         >
           <span className="field-label">
             <CalendarDays size={17} />
@@ -85,7 +95,7 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
       ))}
       {part !== null && (
         <section
-          className={'popover calendar' + (fromLeft ? ' from-left' : '')}
+          popover="manual" ref={calendar} className="popover calendar"
           aria-label="日期選擇"
         >
           <div className="calendar-heading">
@@ -94,7 +104,7 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
             <button
               type="button"
               className="icon"
-              onClick={() => setPart(null)}
+              onClick={close}
               aria-label="關閉日曆"
             >
               <X size={18} />
@@ -114,6 +124,7 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
               type="button"
               className="icon"
               aria-label="下個月"
+              disabled={!!max && monthStart(month, months) > max}
               onClick={() => setMonth(monthStart(month, 1))}
             >
               <ChevronRight size={18} />
@@ -134,9 +145,16 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
                     <button
                       type="button"
                       key={day}
+                      tabIndex={day === tabDay ? 0 : -1}
                       aria-label={day}
                       aria-pressed={values.includes(day)}
-                      disabled={day < earliest}
+                      disabled={day < earliest || (!!max && day > max)}
+                      onKeyDown={(event) => {
+                        const offset = { ArrowLeft: -1, ArrowRight: 1, ArrowDown: 7, ArrowUp: -7 }[event.key];
+                        if (!offset) return;
+                        event.preventDefault();
+                        moveDay(day, offset);
+                      }}
                       className={[
                         day >= from && day <= to && 'within',
                         day === from && 'first',
@@ -147,7 +165,7 @@ export function Dates({ date, end, min = addDaysToIso(0), onSelect }: Props) {
                       onPointerEnter={(e) => {
                         if (e.pointerType === 'mouse') setHover(day);
                       }}
-                      onFocus={() => setHover(day)}
+                      onFocus={() => { setFocusedDay(day); setHover(day); }}
                       onClick={() => choose(day)}
                     >
                       {i + 1}

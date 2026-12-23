@@ -1,8 +1,10 @@
 import { marketingFlights } from '../utils/marketingFlights';
 import { routeKey } from '../utils/operations';
 import { planBooking } from '../utils/bookingPlan';
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-import { fetchBookingOptions } from '../api/client';
+import { flightIdentity } from '../utils/flightPlan';
+import { findWholeTrip, soldTogether, type WholeTrip } from '../utils/wholeTrip';
+import { createContext, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { fetchBookingOptions, searchFlights } from '../api/client';
 import type {
   BookingOptionsResponse,
   FlightOffer,
@@ -16,18 +18,24 @@ type QuoteSource = {
   selected: (FlightOffer | undefined)[];
   results: { data?: FlightSearchResponse }[];
   requests: FlightSearchRequest[];
+  whole?: WholeState;
 };
+/** `null` when the chosen flights are booked one by one. */
+type WholeState = WholeTrip | 'pending' | null;
 const Quotes = createContext<QuoteSource | null>(null);
 
 export function BookingQuotes({
   requests,
   results,
   selected,
+  together,
   children,
 }: {
   requests: FlightSearchRequest[];
   selected: (FlightOffer | undefined)[];
   results: { data?: FlightSearchResponse }[];
+  /** Searches of the whole trip, one per leg, when `requests` are independent one-way searches. */
+  together?: FlightSearchRequest[];
   children: ReactNode;
 }) {
   // Scope requests to this search. The detail cards and the sidebar share even
@@ -52,20 +60,51 @@ export function BookingQuotes({
       return pending;
     };
   }, []);
+  const [trips, setTrips] = useState<Record<string, WholeTrip | null>>({});
+  const running = useRef(new Set<string>());
+  const chosen = selected.filter((o): o is FlightOffer => !!o);
+  const tripKey = together && chosen.length === together.length
+    ? JSON.stringify([together, chosen.map(flightIdentity)]) : '';
+  useEffect(() => {
+    if (!tripKey || !together || tripKey in trips || running.current.has(tripKey)) return;
+    running.current.add(tripKey);
+    // Look up each leg meanwhile, so that its platforms are ready if the whole trip is not sold as one.
+    chosen.forEach((offer, i) => {
+      const plan = planBooking(requests[i], selected, offer, i, false);
+      if (plan) lookup(JSON.stringify(plan.request)).catch(() => {});
+    });
+    findWholeTrip(together, chosen, searchFlights)
+      .then(async (trip) =>
+        trip && soldTogether((await lookup(JSON.stringify(trip.request))).options) ? trip : null)
+      .catch(() => null)
+      .then((trip) => {
+        running.current.delete(tripKey);
+        setTrips((previous) => ({ ...previous, [tripKey]: trip }));
+      });
+  }, [tripKey, trips, lookup]);
+  const whole = !tripKey ? undefined : tripKey in trips ? trips[tripKey] : 'pending';
   return (
-    <Quotes.Provider value={{ lookup, ready, selected, results, requests }}>
+    <Quotes.Provider value={{ lookup, ready, selected, results, requests, whole }}>
       {children}
     </Quotes.Provider>
   );
 }
 
+export const useWholeTrip = () => useContext(Quotes)?.whole;
+
+/** The whole trip replaces the one-way quotes of the chosen flights only. */
+const wholeRequest = (whole?: WholeState) =>
+  whole && whole !== 'pending' ? whole.request : undefined;
+
 export function useBookingQuotes(offer: FlightOffer, allowPreview = false, cachedOnly = false) {
   const source = useContext(Quotes);
   const lookup = source?.lookup;
   const index = source?.results.findIndex((r) => r.data?.offers.includes(offer)) ?? -1;
+  const waiting = source?.whole === 'pending' && source.selected[index] === offer;
   const plan =
-    source && index >= 0
-      ? planBooking(source.requests[index], source.selected, offer, index, allowPreview)
+    source && index >= 0 && !waiting
+      ? planBooking(source.requests[index], source.selected, offer, index, allowPreview,
+          wholeRequest(source.whole))
       : undefined;
   const key = plan && JSON.stringify(plan.request);
   const quotes = key ? source?.ready.get(key) : undefined;
@@ -100,9 +139,10 @@ export function useBookingQuotes(offer: FlightOffer, allowPreview = false, cache
     preview: plan?.preview,
     oneWay: plan?.request.tripType === 'one_way',
     direction: plan?.direction,
+    leg: plan?.request.tripType === 'one_way' ? 0 : Math.max(index, 0),
     quotes,
     error,
-    loading: Boolean(!cachedOnly && key && lookup && !quotes && !error),
+    loading: !cachedOnly && (waiting || Boolean(key && lookup && !quotes && !error)),
   };
 }
 
@@ -114,7 +154,8 @@ export function useMarketingFlights(offers: FlightOffer[]) {
   for (const offer of new Set(offers)) {
     const i = source.results.findIndex((r) => r.data?.offers.includes(offer));
     if (i < 0) continue;
-    const plan = planBooking(source.requests[i], source.selected, offer, i, true);
+    const plan = planBooking(source.requests[i], source.selected, offer, i, true,
+      wholeRequest(source.whole));
     if (!plan) continue;
     const quote = source.ready.get(JSON.stringify(plan.request));
     if (!quote) continue;

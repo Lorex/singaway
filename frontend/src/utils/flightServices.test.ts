@@ -14,7 +14,7 @@ it('distinguishes streaming on a personal device from on-demand video and live T
   for (const [raw, label, kind] of [
     ['Stream media to your device', '自備裝置串流影音', 'stream'],
     ['On-demand video', '隨選影音', 'video'],
-    ['Wi-Fi', 'Wi-Fi（費用 N/A）', 'wifi'],
+    ['Wi-Fi', 'Wi-Fi（費用未提供）', 'wifi'],
     ['Live TV', '直播電視', 'video'],
     ['In-seat USB outlet', '座椅 USB 插座', 'power'],
     ['Wi‑Fi for a fee', '付費 Wi-Fi', 'wifi'],
@@ -75,7 +75,10 @@ it('shows terminals only from supplied values', () => {
   assert.equal(terminalLabel('Terminal 1'), 'T1');
   assert.equal(terminalLabel('T2'), 'T2');
   assert.equal(terminalLabel('I'), 'I');
-  assert.equal(terminalLabel(undefined), 'N/A');
+  for (const missing of [undefined, 'N/A', 'Terminal N/A', '—', 'unknown']) {
+    assert.equal(terminalLabel(missing), '未提供');
+    assert.equal(terminalName(terminalLabel(missing)), '航廈未提供');
+  }
   // An airport without terminal numbers is not missing data.
   assert.equal(terminalLabel('M'), '');
   assert.equal(terminalName(terminalLabel('I')), '國際線航廈');
@@ -83,8 +86,47 @@ it('shows terminals only from supplied values', () => {
 });
 
 it('marks only below-average conditions', () => {
-  for (const text of ['椅距 74 公分（較窄）', '無', '無（參考）', '另購', '不供餐', '不可退票'])
+  for (const text of ['椅距 74 公分（較窄）', '不含', '無（參考）', '需加購', '不供餐', '不可退票'])
     assert.equal(isPoor(text), true, text);
-  for (const text of ['椅距 79 公分（一般）', '付費 Wi-Fi', 'N/A', '1 × 23 kg', '免費選位', '無憂飛'])
+  for (const text of ['椅距 79 公分（一般）', '付費 Wi-Fi', '未提供', '1 × 23 kg', '免費選位', '無憂飛'])
     assert.equal(isPoor(text), false, text);
+});
+
+it('translates outlet variants without treating partial availability as a seat type', () => {
+  for (const [text, expected] of [
+    ['Some seats with power outlet', '部分座位提供電源插座'],
+    ['Some seats with USB outlets', '部分座位提供 USB 插座'],
+    ['Some seats with power & USB outlets', '部分座位提供電源與 USB 插座'],
+    ['In-seat power and USB outlet', '座椅電源與 USB 插座'],
+    ['Power & USB outlets', '座椅電源與 USB 插座'],
+    ['USB outlet', '座椅 USB 插座'],
+  ]) {
+    assert.equal(serviceText(text), expected);
+    for (const value of [text, expected]) assert.deepEqual(serviceKinds(value), ['power']);
+  }
+});
+
+it('distinguishes seat types and recognizes their icons before and after translation', () => {
+  for (const [text, expected] of [
+    ['Extra reclining seat', '加大傾斜座椅'],
+    ['Angled flat seat', '斜躺平座椅'],
+    ['Standard recliner seat', '標準可後傾座椅'],
+    ['Lie-flat seat', '可平躺座椅'],
+  ]) {
+    assert.equal(serviceText(text), expected);
+    for (const value of [text, expected]) assert.deepEqual(serviceKinds(value), ['seat']);
+  }
+});
+
+it('moves identical translated services and legroom to the shared row only', () => {
+  const { shared, flights } = servicesByFlight({
+    extensions: ['Free Wi-Fi'],
+    segments: [
+      { flightNumber: 'A', extensions: ['Free Wi-Fi'], legroom: '31 in' },
+      { flightNumber: 'B', extensions: ['Free Wi-Fi', 'Live TV'], legroom: '31 in' },
+    ],
+    layovers: [],
+  });
+  assert.deepEqual(shared.map((item) => item.text), ['椅距 31 英吋', '免費 Wi-Fi']);
+  assert.deepEqual(flights.map((items) => items.map((item) => item.text)), [[], ['直播電視']]);
 });

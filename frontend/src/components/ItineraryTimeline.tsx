@@ -1,30 +1,29 @@
-import { BaggageInfo } from './BaggageInfo';
-import { HoverInfo } from './HoverInfo';
-import { useBookingQuotes } from './BookingQuotes';
-import { baggageSummary } from '../utils/baggage';
-import { cabinSummary } from '../utils/cabin';
 import { Fragment, useState } from 'react';
-import { AlertTriangle, CalendarDays, ChevronDown, ChevronUp, Clock3 } from 'lucide-react';
+import { AlertTriangle, ChevronDown, ChevronUp, Info } from 'lucide-react';
 import type { FlightOffer, FlightSegment, Layover, MultiCityLeg } from '../types/flight';
+import { baggageSummary, itineraryBaggage } from '../utils/baggage';
+import { cabinSummary } from '../utils/cabin';
+import { isPoor } from '../utils/flightServices';
 import {
   extractDate,
   extractTime,
   formatDateShortWithWeekday,
-  formatDuration,
-  getAirportNameZh,
+  formatDurationCompact,
   getDayOffset,
   shortAirlineName,
 } from '../utils/format';
-import { useOperations } from './FlightOperations';
-import { terminalLabel } from '../utils/flightServices';
-import { placeName } from '../utils/places';
+import { placeName, shortAirport } from '../utils/places';
 import {
   evaluateInternalLayover,
   evaluateLegGap,
   formatGapDuration,
-  formatShortDateTime,
   type LegGapAssessment,
 } from '../utils/timelineValidation';
+import { AirportCode } from './AirportCode';
+import { BaggageInfo } from './BaggageInfo';
+import { useBookingQuotes } from './BookingQuotes';
+import { useOperations } from './FlightOperations';
+import { HoverInfo } from './HoverInfo';
 
 interface Column extends MultiCityLeg {
   label: string;
@@ -37,156 +36,185 @@ interface Props {
   onSelectLegToEdit: (index: number) => void;
 }
 
-function TimelinePoint({
-  segment,
-  arrival = false,
-}: {
-  segment: FlightSegment;
-  arrival?: boolean;
-}) {
-  const code = arrival ? segment.destinationCode : segment.originCode;
-  const airport = getAirportNameZh(code);
-  const terminal = useOperations().terminal(segment, arrival);
-  const dateTime = arrival ? segment.arrivalTime : segment.departureTime;
-  const [date, time] = formatShortDateTime(dateTime).split(' ');
-  return (
-    <span className={arrival ? 'timeline-point arrival' : 'timeline-point'}>
-      <span
-        className="timeline-place"
-        title={arrival ? segment.destinationName : segment.originName}
-      >
-        {airport !== code && <strong>{airport}</strong>}
-        <span>
-          {code}
-          {terminal && ' ' + terminalLabel(terminal.terminal)}
-        </span>
-      </span>
-      <time aria-label={(arrival ? '抵達 ' : '出發 ') + dateTime}>
-        {date} <b>{time}</b>
-      </time>
-    </span>
-  );
-}
-
-function TimelineFlight({
-  offer,
-  segment,
-  label,
-  onSelect,
-}: {
-  offer: FlightOffer;
-  segment: FlightSegment;
-  label: string;
-  onSelect: () => void;
-}) {
-  // Reuse the selected quote only. Hovering must never initiate a paid request.
-  const { quotes, direction } = useBookingQuotes(offer, false, true);
-  const bags = baggageSummary(offer, quotes, direction);
-  const title = [label, segment.flightNumber, cabinSummary([segment])].filter(Boolean).join(' · ');
-  return (
-    <HoverInfo
-      className="summary-segment"
-      buttonClassName="summary summary-segment"
-      tipClassName="route-baggage-tip"
-      label={[
-        label,
-        segment.originCode + ' → ' + segment.destinationCode,
-        segment.flightNumber,
-        '切換航班',
-      ].join(' ')}
-      onActivate={onSelect}
-      content={<BaggageInfo title={title} {...bags} />}
-    >
-      <TimelinePoint segment={segment} />
-      <span className="timeline-link timeline-flight">
-        <span>
-          {shortAirlineName(segment.airline)} {segment.flightNumber}
-        </span>
-        <span>{formatDuration(segment.durationMinutes)}</span>
-      </span>
-      <TimelinePoint segment={segment} arrival />
-    </HoverInfo>
-  );
-}
-
-function TimelinePause({
-  gap,
-  layover,
-  change,
-}: {
-  gap?: LegGapAssessment;
-  layover?: Layover;
-  change?: boolean;
-}) {
-  const warning = gap
-    ? gap.severity !== 'ok' && gap.message
-    : layover && evaluateInternalLayover(layover).message;
-  const duration = gap ? gap.gapMinutes : layover?.durationMinutes;
-  const Icon = gap ? CalendarDays : Clock3;
-  const label = gap
-    ? gap.sameAirport
-      ? '停留'
-      : '地面銜接'
-    : change
-      ? '換機場'
-      : layover?.overnight
-        ? '過夜轉機'
-        : '轉機';
-  return (
-    <div className={`timeline-link timeline-pause ${gap ? 'timeline-stay' : 'timeline-transfer'}`}>
-      {warning ? (
-        <span className={'gap ' + (gap?.severity ?? 'warning')}>
-          <AlertTriangle size={14} aria-hidden="true" />
-          {warning}
-        </span>
-      ) : (
-        <span>
-          <Icon size={14} aria-hidden="true" />
-          {label} {duration == null ? 'N/A' : formatGapDuration(duration)}
-        </span>
-      )}
-    </div>
-  );
-}
-
-function CompactTime({ date, value }: { date: string; value: string }) {
+function FlightTime({ date, value }: { date: string; value: string }) {
   const offset = getDayOffset(date, value);
   return (
     <time aria-label={value}>
       {extractTime(value)}
-      {offset !== 0 && (
-        <sup>
-          {offset > 0 && '+'}
-          {offset}
-        </sup>
-      )}
+      {offset !== 0 && <sup>{offset > 0 && '+'}{offset}</sup>}
     </time>
   );
 }
 
-function CompactFlights({ offer, gap }: { offer: FlightOffer; gap?: LegGapAssessment }) {
-  const date = offer.segments[0].departureTime;
+function Endpoint({ segment, arrival = false, compact }: {
+  segment: FlightSegment;
+  arrival?: boolean;
+  compact: boolean;
+}) {
+  const code = arrival ? segment.destinationCode : segment.originCode;
+  const name = shortAirport(code);
+  return (
+    <span className="track-row summary-end" title={arrival ? segment.destinationName : segment.originName}>
+      <FlightTime
+        date={segment.departureTime}
+        value={arrival ? segment.arrivalTime : segment.departureTime}
+      />
+      <span className="summary-place">
+        {name !== code && <strong>{name}</strong>}
+        {compact ? (
+          <small>{code}{!arrival && ' · ' + segment.flightNumber}</small>
+        ) : (
+          <AirportCode segment={segment} arrival={arrival} />
+        )}
+      </span>
+    </span>
+  );
+}
+
+function Pause({ gap, layover, change, compact }: {
+  gap?: LegGapAssessment;
+  layover?: Layover;
+  change?: boolean;
+  compact?: boolean;
+}) {
+  const warning = gap
+    ? gap.severity !== 'ok' && gap.message
+    : layover && evaluateInternalLayover(layover).message;
+  if (compact && !warning) return null;
+  const duration = gap ? gap.gapMinutes : layover?.durationMinutes;
+  const kind = gap ? '當地停留' :
+    (layover?.overnight ? '過夜' : '') + (change ? '換機場轉機' : '轉機');
+  if (warning) {
+    return (
+      <span className={'gap ' + (gap?.severity ?? 'warning')}>
+        <AlertTriangle size={14} aria-hidden="true" />
+        {change && '換機場 · '}{layover?.overnight && '過夜 · '}{warning}
+      </span>
+    );
+  }
+  return (
+    <span className="timeline-pause">
+      {kind} {duration == null ? '未提供' : formatGapDuration(duration).replaceAll(' ', '')}
+    </span>
+  );
+}
+
+function SummaryFlight({ segment, compact, mixed }: {
+  segment: FlightSegment;
+  compact: boolean;
+  mixed: boolean;
+}) {
+  const { lookup } = useOperations();
+  const plane = (lookup(segment)?.aircraft || segment.airplane)?.trim().replace(/^(Airbus|Boeing)\s+/i, '');
   return (
     <>
-      {gap && gap.severity !== 'ok' && <span className={'gap ' + gap.severity}>{gap.message}</span>}
-      {offer.segments.map((segment, j) => {
-        const layover = offer.layovers[j - 1];
-        const warning = layover && evaluateInternalLayover(layover).message;
-        return (
-          <Fragment key={j}>
-            {warning && <span className="gap warning">{warning}</span>}
-            <span className="summary-flight" title={segment.airline}>
-              <b>{segment.flightNumber || 'N/A'}</b>
-              <span>
-                {segment.originCode} <CompactTime date={date} value={segment.departureTime} />
-                {' → '}
-                {segment.destinationCode} <CompactTime date={date} value={segment.arrivalTime} />
-              </span>
-            </span>
-          </Fragment>
-        );
-      })}
+      <Endpoint segment={segment} compact={compact} />
+      {!compact && (
+        <span className="track-row summary-carrier">
+          <span>{formatDurationCompact(segment.durationMinutes)}</span>
+          <span>
+            <span>{shortAirlineName(segment.airline)} {segment.flightNumber}</span>
+            {plane && !/^(?:N\/?A|unknown|[-—])$/i.test(plane) && <span>· {plane}</span>}
+            {mixed && <span>· {cabinSummary([segment])}</span>}
+          </span>
+        </span>
+      )}
+      <Endpoint segment={segment} compact={compact} arrival />
     </>
+  );
+}
+
+function legDate(column: Column) {
+  return extractDate(column.selectedOffer?.segments[0]?.departureTime ?? '') || column.date;
+}
+
+function SummaryLeg({ column, previous, active, expanded, mixed, onSelect }: {
+  column: Column;
+  previous?: Column;
+  active: boolean;
+  expanded: boolean;
+  mixed: boolean;
+  onSelect: () => void;
+}) {
+  const { label, origin, destination, selectedOffer: offer } = column;
+  const segments = offer?.segments ?? [];
+  const first = segments[0];
+  const date = legDate(column);
+  const previousDay = previous?.selectedOffer?.segments.at(-1)?.departureTime;
+  const showDate = !previous || date !== (previousDay ? extractDate(previousDay) : legDate(previous));
+  const gap = previous?.selectedOffer && offer
+    ? evaluateLegGap(previous.selectedOffer, offer, previous.destination, origin)
+    : undefined;
+  return (
+    <>
+      {gap && <Pause gap={gap} compact={!expanded} />}
+      <button
+        type="button"
+        className={expanded ? 'summary' : 'summary summary-compact'}
+        aria-current={active ? 'step' : undefined}
+        title={offer ? '改選' + label + '航班' : '選擇' + label + '航班'}
+        onClick={onSelect}
+      >
+        <span className="track-row summary-head">
+          <b>{label}</b>
+          <span>
+            {showDate && <time dateTime={date}>{formatDateShortWithWeekday(date)}</time>}
+            {!first && <span>{active ? '選擇中' : '尚未選擇'}</span>}
+          </span>
+        </span>
+        {!first && (
+          <strong className="summary-pending">{placeName(origin)} → {placeName(destination)}</strong>
+        )}
+        {segments.map((s, j) => {
+          const prev = segments[j - 1];
+          const day = extractDate(s.departureTime) || date;
+          const newDay = prev && day !== extractDate(prev.departureTime);
+          return (
+            <Fragment key={j}>
+              {prev && (
+                <Pause
+                  layover={offer?.layovers[j - 1]}
+                  change={prev.destinationCode !== s.originCode}
+                  compact={!expanded}
+                />
+              )}
+              {newDay && (
+                <time className="summary-date" dateTime={day}>{formatDateShortWithWeekday(day)}</time>
+              )}
+              <SummaryFlight segment={s} mixed={mixed} compact={!expanded} />
+            </Fragment>
+          );
+        })}
+      </button>
+    </>
+  );
+}
+
+function BagRow({ offer, label }: { offer: FlightOffer; label: string }) {
+  // Only observe quotes already requested by the flight list or booking panel.
+  const { quotes, direction, leg } = useBookingQuotes(offer, false, true);
+  const bags = baggageSummary(offer, quotes, direction, leg);
+  const { hand, personal, hold } = itineraryBaggage(bags);
+  const title = [label, offer.segments.map((s) => s.flightNumber).join(' / '),
+    cabinSummary(offer.segments)].filter(Boolean).join(' · ');
+  return (
+    <tr>
+      <th scope="row">
+        <HoverInfo
+          className="summary-bag"
+          tipClassName="route-baggage-tip"
+          label={label + '行李規定'}
+          content={<BaggageInfo title={title} handLabel={hand} {...bags} />}
+        >
+          {label} <Info size={14} aria-hidden="true" />
+        </HoverInfo>
+      </th>
+      <td className={isPoor(hand) ? 'is-poor' : undefined} colSpan={personal === null ? 2 : 1}>
+        {hand}
+      </td>
+      {personal !== null && <td className={isPoor(personal) ? 'is-poor' : undefined}>{personal}</td>}
+      <td className={isPoor(hold) ? 'is-poor' : undefined}>{hold}</td>
+    </tr>
   );
 }
 
@@ -194,82 +222,62 @@ export function ItineraryTimeline({ columns, activeLegIndex, onSelectLegToEdit }
   const [expanded, setExpanded] = useState(true);
   const Chevron = expanded ? ChevronUp : ChevronDown;
   const minutes = columns.reduce((sum, c) => sum + (c.selectedOffer?.totalDurationMinutes ?? 0), 0);
-  const flights = columns.reduce((sum, c) => sum + (c.selectedOffer?.segments.length ?? 0), 0);
+  const segments = columns.flatMap((c) => c.selectedOffer?.segments ?? []);
+  const mixed = new Set(segments.map((s) => cabinSummary([s]))).size > 1;
   return (
-    <section className={flights >= 4 ? 'timeline dense' : 'timeline'}>
-      <header>
-        <h2>旅程總覽</h2>
-        {expanded && minutes > 0 ? (
-          <small title="各航段合計，含轉機時間，不含航段間停留">{formatDuration(minutes)}</small>
-        ) : (
-          <small>{columns.length} 段</small>
-        )}
-        {flights > 0 && (
-          <button
-            className="text-action timeline-toggle"
-            aria-expanded={expanded}
-            onClick={() => setExpanded(!expanded)}
-          >
-            {expanded ? '收合' : '展開'} <Chevron size={14} aria-hidden="true" />
-          </button>
-        )}
-      </header>
-      {columns.map(({ label, origin, destination, date, selectedOffer: offer }, i) => {
-        const previous = columns[i - 1];
-        const gap =
-          previous?.selectedOffer && offer
-            ? evaluateLegGap(previous.selectedOffer, offer, previous.destination, origin)
-            : undefined;
-        if (!expanded || !offer?.segments.length) {
-          const first = offer?.segments[0];
-          const last = offer?.segments.at(-1);
-          return (
+    <>
+      <section aria-label="旅程總覽" className="sidebar-panel timeline">
+        <header className="panel-heading">
+          <h2>旅程總覽</h2>
+          {expanded && minutes > 0 ? (
+            <small title="各航段合計，含轉機時間，不含航段間停留">{formatDurationCompact(minutes)}</small>
+          ) : (
+            <small>{columns.length} 段</small>
+          )}
+          {segments.length > 0 && (
             <button
-              key={i}
-              className={offer ? 'summary selected-leg' : 'summary pending-leg'}
-              aria-current={i === activeLegIndex ? 'step' : undefined}
-              onClick={() => onSelectLegToEdit(i)}
+              className="text-action timeline-toggle"
+              aria-expanded={expanded}
+              onClick={() => setExpanded(!expanded)}
             >
-              <span className="summary-number">{i + 1}</span>
-              <strong>
-                {placeName(first?.originCode || origin)} →{' '}
-                {placeName(last?.destinationCode || destination)}
-              </strong>
-              <span className="summary-date">
-                {formatDateShortWithWeekday(
-                  first ? extractDate(first.departureTime) || date : date,
-                )}
-              </span>
-              {offer?.segments.length ? (
-                <CompactFlights offer={offer} gap={gap} />
-              ) : (
-                <span className="compact-time">{i === activeLegIndex ? '選擇中' : '尚未選擇'}</span>
-              )}
+              {expanded ? '收合' : '展開'} <Chevron size={16} aria-hidden="true" />
             </button>
-          );
-        }
-        return (
-          <Fragment key={i}>
-            {gap && <TimelinePause gap={gap} />}
-            {offer.segments.map((segment, j) => (
-              <Fragment key={j}>
-                {j > 0 && (
-                  <TimelinePause
-                    layover={offer.layovers[j - 1]}
-                    change={offer.segments[j - 1].destinationCode !== segment.originCode}
-                  />
-                )}
-                <TimelineFlight
-                  label={label}
-                  offer={offer}
-                  segment={segment}
-                  onSelect={() => onSelectLegToEdit(i)}
-                />
-              </Fragment>
-            ))}
-          </Fragment>
-        );
-      })}
-    </section>
+          )}
+        </header>
+        <div className="journey-track">
+          {columns.map((column, i) => (
+            <SummaryLeg
+              key={i}
+              column={column}
+              previous={columns[i - 1]}
+              active={i === activeLegIndex}
+              expanded={expanded}
+              mixed={mixed}
+              onSelect={() => onSelectLegToEdit(i)}
+            />
+          ))}
+        </div>
+      </section>
+      {segments.length > 0 && (
+        <section className="sidebar-panel" aria-label="行李">
+          <header className="panel-heading"><h2>行李</h2></header>
+          <table className="summary-bags" aria-label="各航段行李額度">
+            <thead>
+              <tr>
+                <th scope="col" aria-label="航段" />
+                <th scope="col">手提</th>
+                <th scope="col" title="個人物品">隨身</th>
+                <th scope="col">託運</th>
+              </tr>
+            </thead>
+            <tbody>
+              {columns.map(({ selectedOffer, label }) => selectedOffer && (
+                <BagRow key={label} label={label} offer={selectedOffer} />
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
+    </>
   );
 }

@@ -505,7 +505,7 @@ flightsRouter.post('/flights/booking-options', async (req: Request, res: Respons
   };
 
   const cacheKey = JSON.stringify([
-    'booking',
+    'booking-2',
     params.provider,
     params.bookingToken,
     params.selectedFlights,

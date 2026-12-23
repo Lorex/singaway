@@ -2,7 +2,7 @@ import '../results.css';
 import { LegEditor } from './LegEditor';
 import { switchTrip, slotChange, presets } from '../utils/journey';
 import type { TripType } from '../types/flight';
-import { useMemo, useRef, useState } from 'react';
+import { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   ArrowLeftRight,
@@ -11,12 +11,10 @@ import {
   Route,
   Clock3,
   ArrowRight,
-  Armchair,
+  CalendarDays,
   Check,
-  ChevronDown,
   LoaderCircle,
   Plane,
-  UserRound,
 } from 'lucide-react';
 import type { CabinClass, FlightOffer, ProviderId } from '../types/flight';
 import {
@@ -38,9 +36,11 @@ import { tripNames, type SearchFormValues } from './SearchForm';
 import { cabins } from '../utils/cabin';
 import { FlightOperations } from './FlightOperations';
 import { BookingQuotes } from './BookingQuotes';
-import { FilterBar } from './FilterBar';
+import { compareAirports } from '../utils/airportComparison';
+import { FilterBar, type FilterSettings } from './FilterBar';
+import { CabinMenu, PassengerMenu } from './TravelMenus';
+import { FilterMenu } from './FilterMenu';
 import { ItineraryTimeline } from './ItineraryTimeline';
-import { OneTicketFare } from './OneTicketFare';
 import { ItineraryComparePanel } from './ItineraryComparePanel';
 
 interface Props {
@@ -51,36 +51,13 @@ interface Props {
   onMock: () => void;
 }
 
-function CabinPicker({
-  label,
-  value,
-  onChange,
-}: {
-  label: string;
-  value: CabinClass | 'mixed';
-  onChange: (value: CabinClass) => void;
-}) {
+function LegPlace({ name }: { name: string }) {
+  if (!name.endsWith('機場')) return <span>{name}</span>;
   return (
-    <label className="board-choice">
-      <Armchair size={15} />
-      <select
-        aria-label={label}
-        value={value}
-        onChange={(e) => onChange(e.target.value as CabinClass)}
-      >
-        {value === 'mixed' && (
-          <option disabled value="mixed">
-            混合艙等
-          </option>
-        )}
-        {Object.entries(cabins).map(([key, text]) => (
-          <option key={key} value={key}>
-            {text}
-          </option>
-        ))}
-      </select>
-      <ChevronDown size={14} />
-    </label>
+    <span>
+      {name.slice(0, -2)}
+      <span className="leg-suffix">機場</span>
+    </span>
   );
 }
 
@@ -90,17 +67,44 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
     () => planSearch(initial, provider),
     [initial, provider],
   );
-  const { columns: results, requests, selected, select, refresh, lookCloser } = useFlightBoard(
+  const {
+    columns: results, requests, selected, select, refresh, lookCloser,
+    routeKeys,
+  } = useFlightBoard(
     planned,
     split,
     openJaw,
   );
+  const [settings, setSettings] = useState<Record<number, FilterSettings & {
+    key: string;
+    route: string;
+  }>>({});
+  const filters = results.map(({ key }, i) => {
+    const saved = settings[i];
+    const route = routeKeys[i];
+    const defaults: FilterSettings = {
+      stops: initial.direct ? 'direct' : 'all', sort: 'price', airline: '',
+      ends: { origin: '', destination: '' }, limit: { min: null, max: null },
+    };
+    return {
+      ...defaults, ...saved, key, route,
+      airline: saved && (saved.route === route || results[i].data?.offers.some(
+        (offer) => offer.airlines.includes(saved.airline),
+      )) ? saved.airline : '',
+      // A price range is denominated in the currency of this exact quote.
+      limit: saved?.key === key ? saved.limit : defaults.limit,
+      ends: saved?.route === route ? saved.ends : defaults.ends,
+      slot: initial.slots?.[i] ?? 'all',
+    };
+  });
   const wide = isWide(planned[0]);
   const wideEnds = planned.map(({ origin, destination }) => ({
     origin: !!origin?.includes(','),
     destination: !!destination?.includes(','),
   }));
-  const oneTicket = openJaw ? asOneTicket(initial, selected) : undefined;
+  // Flights chosen one way at a time are booked as one trip whenever they share a cabin.
+  const trip = split ? asOneTicket(initial, selected) : undefined;
+  const together = trip && planSearch(trip, provider).requests;
   const listed = useMemo(
     () => (provider === 'serpapi' ? results.flatMap((r) => r.data?.offers ?? []) : []),
     [provider, ...results.map((r) => r.data)],
@@ -112,6 +116,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
   const sidebar = useRef<HTMLElement>(null);
   const [editing, setEditing] = useState<number | null>(null);
   const [ticket, setTicket] = useState(0);
+  const [move, setMove] = useState(false);
   const index = selected.findIndex((o) => !o);
   const complete = index < 0;
   const chosen = selected.filter((o): o is FlightOffer => !!o);
@@ -130,14 +135,39 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
     if (split) {
       const other = i === 0 ? 1 : 0;
       if (!selected[other]) showLeg(other);
-      else showSidebar();
+      else setMove(true);
     } else if (i + 1 < legs.length) showLeg(i + 1);
-    else showSidebar();
+    else setMove(true);
   }
 
   function showSidebar() {
     sidebar.current?.scrollIntoView({ block: 'nearest', inline: 'end' });
     sidebar.current?.focus({ preventScroll: true });
+  }
+
+  useLayoutEffect(() => {
+    if (!move) return;
+    showSidebar();
+    // On short screens show the price comparison without hiding it below the timeline.
+    const panel = sidebar.current;
+    const comparison = panel?.querySelector<HTMLElement>('.compare');
+    comparison?.focus({ preventScroll: true });
+    if (panel && comparison && panel.scrollHeight > panel.clientHeight) {
+      panel.scrollTop += comparison.getBoundingClientRect().top - panel.getBoundingClientRect().top;
+    }
+    setMove(false);
+  }, [move]);
+
+  const lost = results.findIndex((r) => r.lost);
+  useLayoutEffect(() => {
+    if (lost >= 0) showLeg(lost);
+  }, [lost]);
+
+  function comparisonSide(i: number) {
+    return {
+      request: requests[i], filter: filters[i], selected: selected[i]!,
+      offers: results[i].data?.offers,
+    };
   }
 
   const columns = legs.map((item, i) => ({
@@ -165,83 +195,46 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
             <ArrowLeft size={17} />
             修改搜尋
           </button>
-          <label className="board-choice trip-picker">
-            <Route size={15} />
-            <select
-              aria-label="行程類型"
-              value={tripType}
-              onChange={(e) => onUpdate(switchTrip(initial, e.target.value as TripType))}
-            >
-              {Object.entries(tripNames).map(([id, name]) => (
-                <option key={id} value={id}>
-                  {name}
-                </option>
-              ))}
-            </select>
-            <ChevronDown size={14} />
-          </label>
+          <FilterMenu<TripType>
+            label="行程類型" icon={Route} chosen={tripType}
+            choices={(Object.keys(tripNames) as TripType[]).map((value) => ({ value, text: tripNames[value] }))}
+            onChoose={(type) => onUpdate(switchTrip(initial, type))}
+          />
           {tripType === 'multi_city' && legs.length < 4 && (
             <button className="text-action" onClick={() => setEditing(legs.length)}>
               <Plus size={15} />
               新增航段
             </button>
           )}
-          <label className="board-choice">
-            <UserRound size={15} />
-            <select
-              value={adults}
-              aria-label="乘客人數"
-              onChange={(e) => onUpdate({ ...initial, adults: Number(e.target.value) })}
-            >
-              {Array.from({ length: 9 }, (_, i) => (
-                <option key={i} value={i + 1}>
-                  {i + 1} 位成人
-                </option>
-              ))}
-            </select>
-            <ChevronDown size={14} />
-          </label>
-          <CabinPicker
-            label="全程艙等"
-            value={mixedCabins(initial) ? 'mixed' : cabinClass}
+          <PassengerMenu value={adults} onChange={(adults) => onUpdate({ ...initial, adults })} />
+          <CabinMenu
+            label="全程艙等" value={cabinClass}
+            mixed={mixedCabins(initial) ? '混合艙等' : undefined}
             onChange={(value) => onUpdate(changeCabin(initial, value))}
           />
           {tripType === 'round_trip' && (
-            <label className="board-choice preset-picker">
-              <Clock3 size={15} />
-              <select
-                aria-label="快速時段"
-                value={
-                  Object.keys(presets).find((name) =>
-                    presets[name].every((v, i) => initial.slots?.[i] === v),
-                  ) ?? ''
-                }
-                onChange={(e) => onUpdate({ ...initial, slots: presets[e.target.value] ?? [] })}
-              >
-                <option value="">快速時段</option>
-                {Object.keys(presets).map((k) => (
-                  <option key={k}>{k}</option>
-                ))}
-                <option value="reset">清除時段</option>
-              </select>
-              <ChevronDown size={14} />
-            </label>
+            <FilterMenu
+              label="快速時段" icon={Clock3}
+              chosen={Object.keys(presets).find((name) =>
+                presets[name].every((v, i) => initial.slots?.[i] === v),
+              ) ?? ''}
+              choices={[
+                { value: '', text: '快速時段' },
+                ...Object.keys(presets).map((name) => ({ value: name, text: name })),
+                { value: 'reset', text: '清除時段' },
+              ]}
+              onChoose={(value) => onUpdate({ ...initial, slots: presets[value] ?? [] })}
+            />
           )}
           {hasOpenJaw(initial) && (
-            <label className="board-choice">
-              <ArrowLeftRight size={15} />
-              <select
-                aria-label="回程機場"
-                value={initial.sameAirport ? 'same' : 'any'}
-                onChange={(e) =>
-                  onUpdate({ ...initial, sameAirport: e.target.value === 'same' })
-                }
-              >
-                <option value="any">可不同機場進出</option>
-                <option value="same">同機場來回</option>
-              </select>
-              <ChevronDown size={14} />
-            </label>
+            <FilterMenu
+              label="回程機場" icon={ArrowLeftRight} chosen={initial.sameAirport ? 'same' : 'any'}
+              choices={[
+                { value: 'any', text: '可不同機場進出' },
+                { value: 'same', text: '同機場來回' },
+              ]}
+              onChoose={(value) => onUpdate({ ...initial, sameAirport: value === 'same' })}
+            />
           )}
           {starError && (
             <div className="error star-error" role="alert">
@@ -250,7 +243,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
           )}
           <small>
             {provider === 'mock' ? '模擬資料' : 'Google Flights'} · {initial.currency}{' '}
-            {split ? '各段單程價 · 分開開票' : '全程參考價'}
+            {split ? '單程分開查價' : tripType === 'one_way' ? '全程參考價' : '合併查價 · 全程參考價'}
           </small>
         </header>
         <div className="board-info">
@@ -278,7 +271,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
           }}
         />
       )}
-      <BookingQuotes requests={requests} selected={selected} results={results}>
+      <BookingQuotes requests={requests} selected={selected} results={results} together={together}>
         <FlightOperations selected={selected} listed={listed}>
           <div className="planner">
             <div className="leg-board" ref={board} aria-label="各航段航班">
@@ -289,6 +282,9 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                 const stuck = results.slice(0, i).findIndex((r) => r.data?.offers.length === 0);
                 const active = index === i;
                 const prev = columns[i - 1];
+                const route = wide && offer ? flownRoute(offer) : leg;
+                const origin = placeName(route.origin);
+                const destination = placeName(route.destination);
                 return (
                   <section
                     key={i}
@@ -301,9 +297,10 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                       <button
                         className="edit-leg"
                         aria-label={'修改' + label + '航線與日期'}
+                        title={`修改${placeName(leg.origin)} → ${placeName(leg.destination)}的航線與日期`}
                         onClick={() => setEditing(i)}
                       ></button>
-                      {i === 0 && tripType !== 'multi_city' && (
+                      {i === 0 && tripType !== 'multi_city' && initial.origin !== initial.destination && (
                         <button
                           className={
                             'reverse-legs icon ' + (tripType === 'one_way' ? 'single' : '')
@@ -318,30 +315,37 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                             })
                           }
                         >
-                          <ArrowLeftRight size={16} />
+                          <ArrowLeftRight size={18} />
                         </button>
                       )}
-                      <div className="leg-meta">
-                        <b>
-                          {offer && <Check size={14} />}
-                          {label}
-                        </b>
+                      <b className="leg-label">
+                        {offer && <Check size={14} />}
+                        {label}
+                      </b>
+                      <h2 aria-label={origin + ' → ' + destination}>
+                        <LegPlace name={origin} />
+                        <span className="leg-direction" aria-hidden="true">
+                          <Plane size={18} />
+                        </span>
+                        <LegPlace name={destination} />
+                        <Pencil size={15} aria-hidden="true" />
+                      </h2>
+                      <time className="leg-day" dateTime={leg.date}>
+                        <CalendarDays size={16} aria-hidden="true" />
                         {formatDateShortWithWeekday(leg.date)}
-                      </div>
-                      <div className="leg-route">
-                        <h2>
-                          {placeName(leg.origin)} → {placeName(leg.destination)}{' '}
-                          <Pencil size={13} aria-hidden="true" />
-                        </h2>
-                        {tripType === 'round_trip' && (
-                          <CabinPicker
-                            label={label + '艙等'}
-                            value={requests[i].cabinClass}
-                            onChange={(value) => onUpdate(changeCabin(initial, value, i))}
-                          />
-                        )}
-                      </div>
+                      </time>
+                      {tripType === 'round_trip' && (
+                        <CabinMenu
+                          label={label + '艙等'} segment value={requests[i].cabinClass}
+                          onChange={(value) => onUpdate(changeCabin(initial, value, i))}
+                        />
+                      )}
                     </header>
+                    {results[i].lost && (
+                      <p className="missing-flight" role="alert">
+                        換成 {initial.currency} 後找不到原本的{label}航班，請重新選擇。
+                      </p>
+                    )}
                     <FilterBar
                       searchKey={key}
                       stars={stars}
@@ -350,6 +354,8 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                       previousDestination={openJaw ? undefined : prev?.destination}
                       offers={data?.offers}
                       areas={progress && wideEnds[i]}
+                      remaining={!progress?.waiting || progress.closer ? progress?.remaining : undefined}
+                      showAirportNames={wide}
                       onAirport={progress && ((ends) => lookCloser(i, ends))}
                       status={
                         progress && (
@@ -361,26 +367,32 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                         )
                       }
                       leg={leg}
-                      direct={initial.direct}
-                      slot={initial.slots?.[i] ?? 'all'}
+                      filters={filters[i]}
+                      sort={filters[i].sort}
+                      ends={filters[i].ends}
+                      change={(patch) => setSettings((old) => ({
+                        ...old, [i]: { ...filters[i], ...patch },
+                      }))}
                       setSlot={(slot) => onUpdate(slotChange(initial, i, slot))}
                       adults={adults}
                       selected={offer}
                       onSelect={(chosen) => choose(i, chosen)}
                     >
                       {data ? (
-                        <div className="empty">
+                        <div className="empty" role="status">
                           {noTicket ? (
                             <>
-                              <p>找不到能一次買齊這 {legs.length} 段的機票</p>
+                              <p>這 {legs.length} 段合併查價時沒有報價</p>
                               <small>
                                 {'各段分開可能仍有航班。請調整其中一段的日期或機場，或改用單程逐段查詢。'}
                               </small>
                             </>
                           ) : (
-                            <p>{data.meta.notice ?? '找不到符合條件的航班'}</p>
+                            <p>{progress?.remaining?.size
+                              ? '目前查到的航線沒有航班，可點選機場補查。'
+                              : data.meta.notice ?? '找不到符合條件的航班'}</p>
                           )}
-                          {at && !data.offers.length && (
+                          {at && !data.offers.length && !progress?.remaining?.size && (
                             <small>
                               {at.toLocaleTimeString('zh-TW', { hour12: false })} 查詢完成
                             </small>
@@ -390,7 +402,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                           </button>
                         </div>
                       ) : !enabled ? (
-                        <div className="waiting">
+                        <div className="waiting" role="status">
                           <Plane size={23} />
                           <p>
                             {stuck < 0
@@ -438,7 +450,8 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
               />
               {complete && current ? (
                 <ItineraryComparePanel
-                  key={results[fareIndex].key + current.id}
+                  key={JSON.stringify(columns.map((c, i) => [results[i].key, c.selectedOffer?.id]))}
+                  flights={chosen}
                   base={requests[fareIndex]}
                   finalOffer={current}
                   insights={results[fareIndex].data?.priceInsights}
@@ -446,29 +459,25 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                     split
                       ? {
                           total: ticketTotal(chosen),
-                          tickets: chosen.map((o, i) => ({
+                          tickets: chosen.map((_, i) => ({
                             label: columns[i].label,
-                            price: o.price,
                             cabin: cabins[requests[i].cabinClass],
                           })),
                           index: ticket,
                           onSelect: setTicket,
-                          oneTicket: oneTicket && (
-                            <OneTicketFare
-                              values={oneTicket}
-                              provider={provider}
-                              separate={ticketTotal(chosen)}
-                              onOpen={() => onUpdate(oneTicket)}
-                            />
-                          ),
+                          comparison: openJaw
+                            ? compareAirports(comparisonSide(0), comparisonSide(1))
+                            : null,
                         }
                       : undefined
                   }
                 />
               ) : (
-                <section className="pending-price">
-                  <h2>票價比較</h2>
-                  <p>選完所有航段後，這裡會顯示各平台票價與行李資訊。</p>
+                <section className="sidebar-panel pending-price" aria-label="票價比較">
+                  <header className="panel-heading">
+                    <h2>票價比較</h2>
+                  </header>
+                  <p>選完航班後即可比價、訂票。</p>
                 </section>
               )}
             </aside>

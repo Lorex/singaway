@@ -97,13 +97,13 @@ it('names areas and airports, and lists the airports of small areas in full', ()
   assert.match(areaDetail(findArea('@JP')!), / 等 \d+ 座機場$/);
 });
 
-it('leaves out the airports that both ends share', () => {
-  assert.equal(routeCodes('@JP', '@JP'), undefined);
+it('keeps shared airports for the batch planner, rejects routes with no valid pair', () => {
+  assert.deepEqual(routeCodes('@JP', '@JP')?.from, placeCodes('@JP'));
   assert.equal(routeCodes('TPE', 'TPE'), undefined);
-  assert.ok(!routeCodes('TPE', '@TW')!.to.includes('TPE'));
+  assert.ok(routeCodes('TPE', '@TW')!.to.includes('TPE'));
   const { from, to } = routeCodes('@JP', '@city-TYO')!;
   assert.deepEqual(to, ['NRT', 'HND']);
-  assert.ok(!from.includes('NRT') && from.includes('KIX'));
+  assert.ok(from.includes('NRT') && from.includes('KIX'));
 });
 
 it('covers every pair of airports with searches of few enough at each end', () => {
@@ -168,7 +168,7 @@ it('keeps an area between one-way and round trips, and takes its main airport fo
   );
   const legs = [{ origin: 'TPE', destination: '@JP' }];
   const draft = { tripType: 'round_trip', legs, focus: { kind: 'trip' } } as const;
-  assert.deepEqual(changeType({ ...draft, legs }, 'multi_city').legs, []);
+  assert.deepEqual(changeType({ ...draft, legs }, 'multi_city').legs, [{ origin: 'TPE', destination: 'NRT' }]);
   assert.deepEqual(changeType({ ...draft, legs }, 'one_way').legs, legs);
 });
 
@@ -204,8 +204,9 @@ it('searches both ways of an area on their own, unless the airport must be the s
   assert.equal(planSearch({ ...round, destination: 'LHR' }, 'serpapi').openJaw, false);
 });
 
-it('turns two chosen flights into one ticket', () => {
+it('builds a combined search only for matching cabins', () => {
   const round = { ...trip, tripType: 'round_trip' as const, origin: '@TW', destination: '@JP' };
+  assert.equal(asOneTicket({ ...round, returnCabinClass: 'business' }, [offer('TPE', 'KIX', 1), offer('NRT', 'TPE', 1)]), undefined);
   const jaw = asOneTicket(round, [offer('TPE', 'KIX', 1), offer('NRT', 'TPE', 1)])!;
   assert.equal(jaw.tripType, 'multi_city');
   assert.deepEqual(jaw.multiLegs.map((l) => l.origin + l.destination), ['TPEKIX', 'NRTTPE']);

@@ -1,11 +1,23 @@
+import { matchesLeg, stopLimits, type LegFilter } from '../utils/airportComparison';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { RotateCcw, SlidersHorizontal } from 'lucide-react';
+import { RotateCcw } from 'lucide-react';
 import type { FlightOffer, MultiCityLeg, SortOption } from '../types/flight';
-import { periods } from '../utils/journey';
+import { periods, slotName } from '../utils/journey';
+import { priceSteps } from '../utils/priceSteps';
+import {
+  day,
+  priceBounds,
+  priceLabel,
+  slotRange,
+  timeRange,
+  toSlot,
+  type PriceLimit,
+} from '../utils/ranges';
+import { FilterMenu } from './FilterMenu';
 import {
   formatPrice,
   getDepartureTimeSlot,
-  matchesDepartureSlot,
+  type NamedSlot,
   type TimeSlot,
 } from '../utils/format';
 import type { useFlightStars } from './useFlightStars';
@@ -17,6 +29,8 @@ interface Props {
   offers?: FlightOffer[];
   /** Which ends are a whole area, to choose among their airports. */
   areas?: { origin: boolean; destination: boolean };
+  remaining?: Set<string>;
+  showAirportNames: boolean;
   /** Called with the airports chosen among them. */
   onAirport?: (ends: { origin: string; destination: string }) => void;
   status?: ReactNode;
@@ -27,14 +41,31 @@ interface Props {
   previous?: FlightOffer;
   previousDestination?: string;
   leg: MultiCityLeg;
-  direct: boolean;
+  filters: LegFilter;
+  sort: SortOption;
+  ends: { origin: string; destination: string };
+  change: (patch: Partial<FilterSettings>) => void;
   adults: number;
-  slot: TimeSlot;
   setSlot: (v: TimeSlot) => void;
   selected?: FlightOffer;
-
   onSelect: (offer: FlightOffer) => void;
 }
+
+type StopLimit = LegFilter['stops'];
+export interface FilterSettings {
+  stops: StopLimit;
+  airline: string;
+  sort: SortOption;
+  ends: { origin: string; destination: string };
+  limit: PriceLimit;
+}
+const sorts: Record<SortOption, string> = {
+  price: '價格最低',
+  duration: '飛行時間最短',
+  departure: '最早出發',
+  best: '推薦優先',
+};
+const noLimit: PriceLimit = { min: null, max: null };
 
 /** A popular route has hundreds of flights, too many to draw at once. */
 const cardsAtOnce = 40;
@@ -44,6 +75,8 @@ export function FilterBar({
   previousDestination,
   offers = [],
   areas,
+  remaining,
+  showAirportNames,
   onAirport,
   status,
   stars,
@@ -51,51 +84,50 @@ export function FilterBar({
   searchKey,
   children,
   leg,
-  direct,
+  filters,
+  sort,
+  ends: chosenEnds,
+  change,
   adults,
-  slot,
   setSlot,
   selected,
-
   onSelect,
 }: Props) {
-  const [open, setOpen] = useState(false);
-  const [stops, setStops] = useState(direct ? 'direct' : 'all');
-  const [airlineSetting, setAirline] = useState('');
-  const [sort, setSort] = useState<SortOption>('price');
-
-  const [limitSetting, setLimitSetting] = useState<{ key: string; value: number | null }>();
-  const limit = limitSetting?.key === searchKey ? limitSetting.value : null;
-  const setLimit = (value: number | null) => setLimitSetting({ key: searchKey, value });
+  const { stops, airline, slot, limit } = filters;
+  const setLimit = (value: PriceLimit) => change({ limit: value });
   const list = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(cardsAtOnce);
   const loaded = offers.length > 0;
-  const [ends, setEnds] = useState({ key: searchKey, origin: '', destination: '' });
-  const chosenEnds = ends.key === searchKey ? ends : { origin: '', destination: '' };
   const airlines = Array.from(new Set(offers.flatMap((o) => o.airlines)));
-  const airline = airlines.includes(airlineSetting) ? airlineSetting : '';
+  if (airline && !airlines.includes(airline)) airlines.push(airline);
   useEffect(() => {
     if (list.current) list.current.scrollTop = 0;
     setShown(cardsAtOnce);
-  }, [searchKey, loaded, stops, airline, slot, limit, sort, chosenEnds.origin, chosenEnds.destination]);
+  }, [searchKey, loaded, stops, airline, slot, limit.min, limit.max, sort, chosenEnds.origin, chosenEnds.destination]);
 
   const prices = offers.flatMap((o) => (o.price === null ? [] : [o.price]));
-  const min = Math.min(...prices);
-  const max = Math.max(...prices);
+  const bounds = prices.length ? priceBounds(prices) : { min: 0, max: 0, step: 1 };
+  const priced = limit.min !== null || limit.max !== null;
+  const currency = offers[0]?.currency ?? 'TWD';
+  // A price beside an option should respect all filters except that option's own group.
+  const withoutAirline = { ...filters, airline: '' };
+  const matching = offers.filter((o) => matchesLeg(o, withoutAirline));
+  const fromHere = (o: FlightOffer) =>
+    !chosenEnds.origin || flownRoute(o).origin === chosenEnds.origin;
+  const toThere = (o: FlightOffer) =>
+    !chosenEnds.destination || flownRoute(o).destination === chosenEnds.destination;
+  const byAirline = (o: FlightOffer) => !airline || o.airlines.includes(airline);
+  const routes = matching.filter((o) => fromHere(o) && toThere(o));
+  const airlineFare = (name: string) => {
+    const flights = routes.filter((o) => o.airlines.includes(name));
+    if (!flights.length) return '無符合航班';
+    const price = Math.min(...flights.map((o) => o.price ?? Infinity));
+    return Number.isFinite(price) ? formatPrice(price, currency) : '未提供';
+  };
   const departureSlot = (o: FlightOffer) =>
     getDepartureTimeSlot(o.segments[0]?.departureTime ?? '');
-  const flies = (o: FlightOffer) =>
-    (!chosenEnds.origin || flownRoute(o).origin === chosenEnds.origin) &&
-    (!chosenEnds.destination || flownRoute(o).destination === chosenEnds.destination);
-  const visible = offers
-    .filter(
-      (o) =>
-        flies(o) &&
-        (stops === 'all' || o.stops <= (stops === 'direct' ? 0 : 1)) &&
-        (!airline || o.airlines.includes(airline)) &&
-        (limit === null || (o.price !== null && o.price <= limit)) &&
-        matchesDepartureSlot(slot, departureSlot(o)),
-    )
+  const visible = routes
+    .filter(byAirline)
     .sort((a, b) => {
       const pinned = Number(stars.isStarred(b)) - Number(stars.isStarred(a));
       if (pinned) return pinned;
@@ -113,110 +145,104 @@ export function FilterBar({
       return (a.price ?? Infinity) - (b.price ?? Infinity);
     });
   const lowest = Math.min(...visible.map((o) => o.price ?? Infinity));
+  const cards = visible.filter((o, i) => i < shown || o.id === selected?.id);
   function reset() {
-    setStops('all');
-    setAirline('');
+    change({ stops: 'all', airline: '', limit: noLimit, ends: { origin: '', destination: '' } });
     setSlot('all');
-    setLimit(null);
-    setEnds({ key: searchKey, origin: '', destination: '' });
   }
-  const filtered = stops !== 'all' || airline || slot !== 'all' || limit !== null;
+  const filtered = stops !== 'all' || airline || slot !== 'all' || priced;
   return (
     <>
       <div className="filters" role="group" aria-label="篩選與排序">
-        <select
-          aria-label="出發時段"
-          value={slot}
-          onChange={(e) => setSlot(e.target.value as TimeSlot)}
-        >
-          {Object.entries(periods).map(([k, n]) => (
-            <option value={k} key={k}>
-              {n}
-            </option>
-          ))}
-        </select>
-        <select
-          aria-label="排序方式"
-          value={sort}
-          onChange={(e) => setSort(e.target.value as SortOption)}
-        >
-          <option value="price">價格最低</option>
-          <option value="duration">飛行時間最短</option>
-          <option value="departure">最早出發</option>
-          <option value="best">推薦優先</option>
-        </select>
-
-        <button
-          type="button"
-          aria-label="更多篩選條件"
-          title="轉機、航空公司與票價"
-          aria-expanded={open}
-          className={filtered ? 'more-filters active' : 'more-filters'}
-          onClick={() => setOpen(!open)}
-        >
-          <SlidersHorizontal size={16} />
-          {filtered && <i />}
-        </button>
+        <FilterMenu
+          label="出發時段"
+          text={slotName(slot)}
+          active={slot !== 'all'}
+          choices={Object.entries(periods).map(([value, text]) => ({
+            value: value as NamedSlot,
+            text,
+          }))}
+          chosen={slot as NamedSlot}
+          onChoose={setSlot}
+          custom={{
+            range: slotRange(slot),
+            bounds: { min: 0, max: day, step: 30 },
+            format: ([from, to]) => timeRange(from, to),
+            onRange: ([from, to]) => setSlot(toSlot(from, to)),
+          }}
+        />
+        <FilterMenu
+          label="轉機次數"
+          text={stopLimits[stops]}
+          active={stops !== 'all'}
+          choices={(Object.keys(stopLimits) as StopLimit[]).map((value) => ({
+            value,
+            text: stopLimits[value],
+          }))}
+          chosen={stops}
+          onChoose={(stops) => change({ stops })}
+        />
+        <FilterMenu
+          label="航空公司"
+          text={airline || '所有航空公司'}
+          active={!!airline}
+          disabled={!loaded}
+          choices={[
+            { value: '', text: '所有航空公司' },
+            ...airlines.map((name) => ({
+              value: name,
+              text: name,
+              note: airlineFare(name),
+            })),
+          ]}
+          chosen={airline}
+          onChoose={(airline) => change({ airline })}
+        />
+        <FilterMenu
+          label="票價"
+          text={priceLabel(limit, currency)}
+          active={priced}
+          disabled={!prices.length}
+          choices={[
+            { value: 0, text: '不限票價' },
+            ...priceSteps(prices).map((max) => ({
+              value: max,
+              text: priceLabel({ min: null, max }, currency),
+            })),
+          ]}
+          chosen={limit.min === null ? (limit.max ?? 0) : undefined}
+          onChoose={(max) => setLimit({ min: null, max: max || null })}
+          custom={{
+            range: [
+              Math.max(limit.min ?? bounds.min, bounds.min),
+              Math.min(limit.max ?? bounds.max, bounds.max),
+            ],
+            bounds,
+            format: ([min, max]) => priceLabel({ min, max }, currency),
+            onRange: ([min, max]) =>
+              setLimit({
+                min: min > bounds.min ? min : null,
+                max: max < bounds.max ? max : null,
+              }),
+          }}
+        />
+        <FilterMenu
+          label="排序方式"
+          text={sorts[sort]}
+          choices={(Object.keys(sorts) as SortOption[]).map((value) => ({
+            value,
+            text: sorts[value],
+          }))}
+          chosen={sort}
+          onChoose={(sort) => change({ sort })}
+        />
+        {filtered && (
+          <button type="button" className="clear-filters" aria-label="清除篩選" title="清除篩選" onClick={reset}>
+            <RotateCcw size={15} />
+          </button>
+        )}
       </div>
-      {open && (
-        <div className="extra-filters">
-          <select aria-label="轉機次數" value={stops} onChange={(e) => setStops(e.target.value)}>
-            <option value="all">不限轉機</option>
-            <option value="direct">只看直飛</option>
-            <option value="one">最多轉機一次</option>
-          </select>
-          <select
-            disabled={!loaded}
-            aria-label="航空公司"
-            value={airline}
-            onChange={(e) => setAirline(e.target.value)}
-          >
-            <option value="">所有航空公司</option>
-            {airlines.map((a) => (
-              <option key={a} value={a}>
-                {a} ·{' '}
-                {formatPrice(
-                  offers
-                    .filter((o) => o.airlines.includes(a))
-                    .reduce<number | null>(
-                      (best, o) => (o.price === null ? best : Math.min(best ?? Infinity, o.price)),
-                      null,
-                    ),
-                  offers[0].currency,
-                )}
-              </option>
-            ))}
-          </select>
-          <div className="limits">
-            {' '}
-            {min < max && (
-              <label>
-                票價上限
-                <input
-                  type="range"
-                  aria-label="票價上限"
-                  min={min}
-                  max={max}
-                  value={limit ?? max}
-                  onChange={(e) => setLimit(+e.target.value)}
-                />
-                <span>{formatPrice(limit ?? max, offers[0].currency)}</span>
-              </label>
-            )}
-            {filtered && (
-              <button
-                className="text-action"
-                aria-label="清除篩選"
-                title="清除篩選"
-                onClick={reset}
-              >
-                <RotateCcw size={15} />
-              </button>
-            )}
-          </div>
-        </div>
-      )}
-      {loaded &&
+      {(loaded || !!remaining?.size || !!chosenEnds.origin || !!chosenEnds.destination) &&
         (['origin', 'destination'] as const).map(
           (end) =>
             areas?.[end] && (
@@ -224,14 +250,17 @@ export function FilterBar({
                 key={end}
                 end={end}
                 offers={offers}
+                matching={matching.filter(byAirline).filter(end === 'origin' ? toThere : fromHere)}
                 value={chosenEnds[end]}
+                opposite={chosenEnds[end === 'origin' ? 'destination' : 'origin']}
+                remaining={remaining}
                 used={
                   previous && flownRoute(previous)[end === 'origin' ? 'destination' : 'origin']
                 }
                 onChange={(code) => {
-                  const next = { ...chosenEnds, key: searchKey, [end]: code };
-                  setEnds(next);
-                  onAirport?.(next);
+                  const next = { ...chosenEnds, [end]: code };
+                  change({ ends: next });
+                  if (code) onAirport?.(next);
                 }}
               />
             ),
@@ -246,7 +275,7 @@ export function FilterBar({
         {!loaded
           ? children
           : !visible.length && (
-              <div className="empty">
+              <div className="empty" role="status">
                 沒有符合條件的航班
                 <br />
                 <button className="text-action" onClick={reset}>
@@ -254,7 +283,7 @@ export function FilterBar({
                 </button>
               </div>
             )}
-        {visible.filter((o, i) => i < shown || o.id === selected?.id).map((o) => (
+        {cards.map((o) => (
           <FlightCard
             key={searchKey + o.id}
             offer={o}
@@ -265,15 +294,15 @@ export function FilterBar({
             previous={previous}
             previousDestination={previousDestination}
             fallbackOrigin={leg.origin}
-            named={areas}
+            showAirportNames={showAirportNames}
             isSelected={selected?.id === o.id}
             lowest={o.price === lowest}
             onSelect={onSelect}
           />
         ))}
-        {visible.length > shown && (
+        {visible.length > cards.length && (
           <button className="text-action more-flights" onClick={() => setShown(shown + cardsAtOnce)}>
-            再顯示 {Math.min(cardsAtOnce, visible.length - shown)} 班，共 {visible.length} 班
+            再顯示 {Math.min(cardsAtOnce, visible.length - cards.length)} 班，共 {visible.length} 班
           </button>
         )}
       </div>

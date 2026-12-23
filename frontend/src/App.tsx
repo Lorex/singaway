@@ -1,4 +1,6 @@
-import { useEffect, useState } from 'react';
+import { FilterMenu } from './components/FilterMenu';
+import { usePopup } from './components/usePopup';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import {
   ArrowRight,
   ChevronDown,
@@ -135,20 +137,16 @@ export function App() {
     };
   }, [statusVersion]);
 
-  useEffect(() => {
-    if (!menu) return;
-    function outside(e: PointerEvent) {
-      if (!(e.target as Element).closest('.utilities')) setMenu(null);
-    }
-    function escape(e: KeyboardEvent) {
-      if (e.key === 'Escape') setMenu(null);
-    }
-    document.addEventListener('pointerdown', outside);
-    document.addEventListener('keydown', escape);
-    return () => {
-      document.removeEventListener('pointerdown', outside);
-      document.removeEventListener('keydown', escape);
-    };
+  const tools = useRef<HTMLElement>(null);
+  const opener = useRef<HTMLButtonElement>(null);
+  function closeTools() {
+    setMenu(null);
+    opener.current?.focus({ preventScroll: true });
+  }
+  usePopup(!!menu, opener, tools, () => setMenu(null), 'end');
+  useLayoutEffect(() => {
+    // The shared panel follows all utility buttons in DOM order.
+    if (menu) tools.current?.querySelector('button')?.focus({ preventScroll: true });
   }, [menu]);
 
   function openForm(next: SearchFormValues) {
@@ -207,8 +205,10 @@ export function App() {
               <button
                 key={name}
                 aria-expanded={menu === name}
+                aria-controls={menu === name ? 'personal-tools' : undefined}
                 aria-label={menus[name]}
-                onClick={() => {
+                onClick={(event) => {
+                  opener.current = event.currentTarget;
                   if (name === 'settings' && menu !== name) refreshStatus();
                   setMenu(menu === name ? null : name);
                 }}
@@ -217,7 +217,7 @@ export function App() {
                 {name === 'settings' ? (
                   <>
                     {values.currency}
-                    <ChevronDown size={15} />
+                    <ChevronDown className="choice-arrow" size={16} aria-hidden="true" />
                   </>
                 ) : (
                   <span>{menus[name]}</span>
@@ -226,43 +226,59 @@ export function App() {
             ))}
             <QuotaMeter />
             {menu && (
-              <section className="popover tools">
+              <section id="personal-tools" ref={tools} popover="manual" className="popover tools" aria-label={menus[menu]}>
                 <header>
                   <h2>{menus[menu]}</h2>
-                  <button className="icon" aria-label="關閉" onClick={() => setMenu(null)}>
+                  <button
+                    className="icon"
+                    aria-label="關閉"
+                    onClick={closeTools}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Tab' && e.shiftKey) {
+                        e.preventDefault();
+                        closeTools();
+                      }
+                    }}
+                  >
                     <X size={18} />
                   </button>
                 </header>
                 {menu === 'settings' && (
                   <>
-                    <label>
-                      <Globe2 size={17} />
-                      顯示幣別
-                      <select
-                        value={values.currency}
-                        onChange={(e) => openForm({ ...values, currency: e.target.value })}
-                      >
-                        {['TWD', 'USD', 'JPY', 'HKD', 'SGD', 'EUR'].map((c) => (
-                          <option key={c}>{c}</option>
-                        ))}
-                      </select>
-                    </label>
-                    <label>
-                      <Settings2 size={17} />
-                      票價來源
-                      <select
-                        value={provider}
-                        onChange={(e) => {
-                          setProvider(e.target.value as ProviderId);
+                    <div className="setting">
+                      <Globe2 size={16} /> 顯示幣別
+                      <FilterMenu
+                        label="顯示幣別" chosen={values.currency}
+                        describedBy={search ? 'currency-notice' : undefined}
+                        choices={['TWD', 'USD', 'JPY', 'HKD', 'SGD', 'EUR'].map((value) => ({ value, text: value }))}
+                        onChoose={(currency) => {
+                          const next = { ...values, currency };
+                          closeTools();
+                          if (search) submit(next, search.provider);
+                          else openForm(next);
+                        }}
+                      />
+                    </div>
+                    {search && (
+                      <p id="currency-notice">
+                        換幣會重新查價並重設票價區間。其他篩選會保留，查到原班次時會自動選回。
+                      </p>
+                    )}
+                    <div className="setting">
+                      <Settings2 size={16} /> 票價來源
+                      <FilterMenu<ProviderId>
+                        label="票價來源" chosen={provider}
+                        choices={[
+                          { value: 'serpapi', text: '即時票價', disabled: !live },
+                          { value: 'mock', text: '模擬票價' },
+                        ]}
+                        onChoose={(value) => {
+                          setProvider(value);
+                          closeTools();
                           openForm(values);
                         }}
-                      >
-                        <option value="serpapi" disabled={!live}>
-                          即時票價
-                        </option>
-                        <option value="mock">模擬票價</option>
-                      </select>
-                    </label>
+                      />
+                    </div>
                     <p role="status">
                       {providerState === 'failed'
                         ? '無法確認票價來源，請檢查後端連線。'
@@ -270,7 +286,9 @@ export function App() {
                           ? '正在確認即時票價是否可用…'
                           : !live
                             ? '後端尚未設定 SerpApi 金鑰，目前僅提供模擬票價。'
-                            : '設定會套用到下一次搜尋。'}
+                            : search
+                              ? '切換票價來源會回到搜尋首頁。'
+                              : '設定會套用到下一次搜尋。'}
                     </p>
                     {(providerState === 'failed' || (!live && providerState === 'ready')) && (
                       <button className="text-action" type="button" onClick={refreshStatus}>
@@ -319,8 +337,8 @@ export function App() {
                           </strong>
                           <small>
                             {tripNames[item.tripType]} ·{' '}
-                            {multi ? item.multiLegs[0].date : item.outboundDate}
-                            {item.tripType === 'round_trip' && ' – ' + item.returnDate} ·{' '}
+                            {multi ? item.multiLegs[0].date.replaceAll('-', '/') : item.outboundDate.replaceAll('-', '/')}
+                            {item.tripType === 'round_trip' && ' – ' + item.returnDate.replaceAll('-', '/')} ·{' '}
                             {item.adults} 人 · {cabins[item.cabinClass]}
                             {item.returnCabinClass && '／' + cabins[item.returnCabinClass]}
                           </small>

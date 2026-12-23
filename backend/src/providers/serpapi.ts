@@ -109,7 +109,22 @@ interface RawBookingOptionItem extends RawBookingLeg {
   together?: RawBookingLeg;
   departing?: RawBookingLeg;
   returning?: RawBookingLeg;
+  /** Separate tickets of a multi-city trip: `flight_1`, `flight_2` and so on. */
+  [flight: `flight_${number}`]: RawBookingLeg | undefined;
 }
+
+/** One entry per ticket in flying order, or nothing when the option is a single ticket. */
+function separateLegs(item: RawBookingOptionItem): (RawBookingLeg | undefined)[] {
+  if (item.together && !item.separate_tickets) return [];
+  if (item.departing || item.returning) return [item.departing, item.returning];
+  const legs: RawBookingLeg[] = [];
+  for (let leg = item.flight_1; leg; leg = item[`flight_${legs.length + 1}`]) legs.push(leg);
+  return legs;
+}
+
+/** Without its own link or number an offer only leads to Google Flights, which quotes other sellers. */
+const bookable = ({ tickets, ...option }: BookingOption): boolean =>
+  (tickets ?? [option]).every((ticket) => ticket?.bookingUrl || ticket?.bookingPhone);
 
 export interface RawSerpApiBookingOptionsResponse {
   error?: string;
@@ -331,7 +346,7 @@ function textList(value: unknown): string[] {
   return [...new Set(strings.map((item) => item.trim()).filter(Boolean))];
 }
 
-function normalizeTicket(leg: RawBookingLeg, currency: string, fallback: string | null): BookingTicket {
+function normalizeTicket(leg: RawBookingLeg, currency: string): BookingTicket {
   const link = leg.booking_request;
   return {
     bookWith: leg.book_with?.trim() || 'N/A',
@@ -351,7 +366,7 @@ function normalizeTicket(leg: RawBookingLeg, currency: string, fallback: string 
       : [],
     bookingPhone: leg.booking_phone?.trim() || undefined,
     estimatedPhoneServiceFee: normalizePrice(leg.estimated_phone_service_fee),
-    bookingUrl: link?.url || (leg.booking_phone ? null : fallback),
+    bookingUrl: link?.url || null,
     postData: link?.url ? link.post_data ?? null : null,
   };
 }
@@ -383,28 +398,25 @@ export function parseSerpApiBookingOptionsResponse(
   const options: BookingOption[] = [];
 
   for (const item of raw.booking_options ?? []) {
-    if (!item.together && (item.departing || item.returning)) {
-      const departing = item.departing && normalizeTicket(item.departing, currency, null);
-      const returning = item.returning && normalizeTicket(item.returning, currency, null);
-      const names = [departing?.bookWith, returning?.bookWith].filter(Boolean);
-      // A single ticket price cannot stand in for the entire itinerary.
-      const price = departing?.price != null && returning?.price != null
-        ? departing.price + returning.price
-        : normalizePrice(item.price);
-      options.push({
-        ...normalizeTicket(item, currency, googleFlightsUrl),
-        bookWith: [...new Set(names)].join(' + '),
-        isAirline: Boolean(departing?.isAirline && returning?.isAirline),
-        price,
-        separateTickets: true,
-        tickets: { departing, returning },
-      });
-    } else {
-      options.push({
-        ...normalizeTicket(item.together ?? item, currency, googleFlightsUrl),
-        separateTickets: Boolean(item.separate_tickets),
-      });
+    const legs = separateLegs(item);
+    const whole = normalizeTicket(item.together ?? item, currency);
+    if (!legs.length) {
+      options.push({ ...whole, separateTickets: Boolean(item.separate_tickets) });
+      continue;
     }
+    const tickets = legs.map((leg) => (leg ? normalizeTicket(leg, currency) : null));
+    const prices = tickets.map((ticket) => ticket?.price ?? null);
+    options.push({
+      ...whole,
+      bookWith: [...new Set(tickets.flatMap((ticket) => ticket?.bookWith ?? []))].join(' + '),
+      isAirline: tickets.every((ticket) => ticket?.isAirline),
+      // A single ticket price cannot stand in for the entire itinerary.
+      price: prices.every((price) => price !== null)
+        ? prices.reduce<number>((sum, price) => sum + price!, 0)
+        : whole.price,
+      separateTickets: true,
+      tickets,
+    });
   }
 
   options.sort((a, b) => {
@@ -428,7 +440,7 @@ export function parseSerpApiBookingOptionsResponse(
       returning: textList(raw.baggage_prices?.returning),
     },
     priceInsights: normalizePriceInsights(raw.price_insights),
-    options,
+    options: options.filter(bookable),
   };
 }
 

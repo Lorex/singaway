@@ -1,3 +1,4 @@
+import { useModal } from './useModal';
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeftRight, Minus, Plus, Undo2, X } from 'lucide-react';
 import {
@@ -13,7 +14,7 @@ import { fetchAirportPositions, type AirportPosition } from '../api/client';
 import { regions } from '../data/regions';
 import type { TripType } from '../types/flight';
 import { getAirportNameZh } from '../utils/format';
-import { isArea, placeCodes, placeName, shortAirport as shortName } from '../utils/places';
+import { isArea, placeCodes, routeProblem, placeName, shortAirport as shortName } from '../utils/places';
 import {
   changeType,
   clickAirport,
@@ -60,7 +61,7 @@ export default function WorldMap({
   onApply,
   onClose,
 }: Props) {
-  const dialog = useRef<HTMLDialogElement>(null);
+  const dialog = useModal();
   const container = useRef<HTMLDivElement>(null);
   const overlay = useRef<HTMLDivElement>(null);
   const panel = useRef<HTMLDivElement>(null);
@@ -108,6 +109,7 @@ export default function WorldMap({
       : draft.from
         ? { origin: draft.from, destination: undefined }
         : legs[focus.leg];
+  const problem = legs.map((l) => routeProblem(l.origin, l.destination)).find(Boolean);
   const choosing = focus.kind === 'end' ? focus.end : from ? 'destination' : 'origin';
 
   const shape = useRef({ trip, lines, codes, hover, from, focus, legs, places });
@@ -119,8 +121,6 @@ export default function WorldMap({
   };
 
   useEffect(() => {
-    const node = dialog.current!;
-    node.showModal();
     const request = new AbortController();
     fetchAirportPositions(request.signal)
       .then((airports) => {
@@ -219,7 +219,6 @@ export default function WorldMap({
     return () => {
       request.abort();
       map.current?.remove();
-      node.close();
     };
   }, []);
 
@@ -400,7 +399,7 @@ export default function WorldMap({
     <dialog
       ref={dialog}
       className="map-dialog"
-      aria-label="在地圖上安排航線"
+      aria-labelledby="map-title"
       onCancel={onClose}
       onClick={(e) => {
         if (e.target === dialog.current) onClose();
@@ -466,6 +465,7 @@ export default function WorldMap({
         </p>
       )}
       <div ref={panel} className="map-route">
+        <h2 id="map-title">在地圖上安排航線</h2>
         {only === undefined && (
           <div className="trip-tabs" role="group" aria-label="行程類型">
             {(Object.keys(tripNames) as TripType[]).map((type) => (
@@ -553,7 +553,7 @@ export default function WorldMap({
               type="button"
               className="icon map-swap"
               aria-label="互換出發地與目的地"
-              disabled={!ends.origin || !ends.destination}
+              disabled={!ends.origin || !ends.destination || ends.origin === ends.destination}
               onClick={() => {
                 const index = 'leg' in focus ? focus.leg : 0;
                 const turned = legs.map((l, i) =>
@@ -566,6 +566,7 @@ export default function WorldMap({
             </button>
           </div>
         )}
+        {problem && !draft.from && <small role="alert">{problem}</small>}
       </div>
       <button type="button" className="icon map-close" aria-label="關閉地圖" onClick={onClose}>
         <X size={20} />
@@ -620,7 +621,7 @@ export default function WorldMap({
           <button
             type="button"
             className="primary"
-            disabled={!legs.length || !!draft.from}
+            disabled={!legs.length || !!draft.from || !!problem}
             onClick={() => {
               onApply(legs, tripType);
               onClose();

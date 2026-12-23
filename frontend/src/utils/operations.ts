@@ -82,7 +82,7 @@ const statuses: Record<string, string> = {
   cancelled: '已取消',
   incident: '異常',
   diverted: '轉降',
-  unknown: '狀態 N/A',
+  unknown: '狀態未提供',
 };
 
 export function formatOperation(op: Operation) {

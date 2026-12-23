@@ -59,7 +59,7 @@ export function comparisonBaggage(
       carry: baggageText(ticket.carry || common.carry, currency),
       checked: baggageText(checked.checked, currency).replace(
         /^(?:最低票種)?不含(?:免費)?託運行李(?=$|（參考）$)/,
-        '無',
+        '不含',
       ),
       weight: checked.weight,
       bagFee: checked.bagFee,
@@ -79,7 +79,7 @@ export function comparisonBaggage(
   function field(key: keyof ReturnType<typeof forLeg>) {
     const first = parts[0].value[key];
     if (parts.every((part) => part.value[key] === first)) return first;
-    return parts.map(({ label, value }) => label + ' ' + (value[key] || 'N/A')).join(' ／ ');
+    return parts.map(({ label, value }) => label + ' ' + (value[key] || '未提供')).join(' ／ ');
   }
   return {
     隨身行李: field('carry'),
@@ -93,7 +93,7 @@ export function comparisonBaggage(
   };
 }
 
-function ticketBaggage(ticket?: BookingTicket, candidate?: BaggageGuide) {
+function ticketBaggage(ticket?: BookingTicket | null, candidate?: BaggageGuide) {
   if (!ticket) return { checked: '', carry: '' };
   const terms = fareTerms(ticket);
   const guide = eligibleGuide(candidate, ticket);
@@ -103,56 +103,16 @@ function ticketBaggage(ticket?: BookingTicket, candidate?: BaggageGuide) {
   return { checked, carry: carry === checked ? '' : carry, ...(guide && { guide }) };
 }
 
-// Compare like units only. A missing weight or a range between fares isn't a confirmed discrepancy.
-export function allowanceDiffers(values: string[]) {
-  const known = values.filter((v) => !v.includes('–'));
-  const counts = known.map((v) => v.match(/^(\d+) (?:件|×)/)?.[1]).filter(Boolean);
-  const weights = known.filter((v) => v.includes('kg'));
-  const perPiece = weights.filter((v) => v.includes('×'));
-  const totals = weights.filter((v) => !v.includes('×')).map((v) => v.split('共 ').at(-1));
-  return [counts, perPiece, totals].some((group) => new Set(group).size > 1);
-}
-
-export function vendorBaggage(option: BookingOption, trip: TripType, guides: BaggageGuides = {}) {
-  function leg(label: string, ticket?: BookingTicket, candidate?: BaggageGuide) {
-    const { carry, checked, guide } = ticketBaggage(ticket, candidate);
-    return {
-      ...compactBaggage(carry, checked, guide),
-      label,
-      details: [{ label, carry, checked, guide }],
-    };
-  }
-  const multi = trip === 'multi_city';
-  if (trip === 'one_way' && !option.tickets) return [leg('單程', option, guides.departing)];
-  const labels = multi ? ['第 1 段', '第 2 段'] : ['去程', '回程'];
-  const legs =
-    multi && guides.multi?.length && !option.tickets
-      ? guides.multi.map((guide, i) => leg('第 ' + (i + 1) + ' 段', option, guide))
-      : (['departing', 'returning'] as const).map((dir, i) =>
-          leg(
-            labels[i],
-            option.tickets ? option.tickets[dir] : option,
-            guides.multi?.length === 2 ? guides.multi[i] : guides[dir],
-          ),
-        );
-  const [first] = legs;
-  if (legs.every((item) => item.hand === first.hand && item.hold === first.hold)) {
-    return [
-      {
-        ...first,
-        label: multi ? '全程' : '來回',
-        reference: legs.some((item) => item.reference),
-        details: legs.flatMap((item) => item.details),
-      },
-    ];
-  }
-  return legs;
-}
+export const legNames = (trip: TripType, count: number) =>
+  trip === 'multi_city'
+    ? Array.from({ length: count }, (_, i) => '第 ' + (i + 1) + ' 段')
+    : ['去程', '回程'];
 
 export function baggageSummary(
   offer: Pick<FlightOffer, 'currency' | 'extensions' | 'segments' | 'baggageGuide'>,
   quotes?: BookingOptionsResponse,
   direction?: Direction,
+  leg = direction === 'returning' ? 1 : 0,
 ) {
   const { currency } = offer;
   const terms = (baggagePrices: string[] = []) => fareTerms({ currency, baggagePrices });
@@ -163,7 +123,7 @@ export function baggageSummary(
     return option.price < (best?.price ?? Infinity) ? option : best;
   }, undefined);
   if (lowest) {
-    const ticket = lowest.tickets ? direction && lowest.tickets[direction] : lowest;
+    const ticket = lowest.tickets ? lowest.tickets[leg] : lowest;
     return ticketBaggage(ticket, offer.baggageGuide);
   }
 
@@ -190,4 +150,33 @@ export function baggageSummary(
   const carry = describe('carry');
   const guide = eligibleGuide(offer.baggageGuide);
   return { checked, carry: carry === checked ? '' : carry, ...(guide && { guide }) };
+}
+
+/** Cabin bag and personal item are separate columns unless they draw on one allowance. */
+export function itineraryBaggage({ carry, checked, guide }: ReturnType<typeof baggageSummary>) {
+  const compact = compactBaggage(carry, checked, guide);
+  const hand = carry.includes(' ／ ') ? '依航段' : compact.hand;
+  const { hold } = compact;
+  const { personalItem, personalPieces, personalKg, carryTotalKg } = guide ?? {};
+  const onlyPersonal = carry === '僅含個人物品';
+  const noPersonal = personalItem === 'none' || personalPieces === 0;
+  const hasPersonal = personalItem || personalPieces;
+  // A total for multiple cabin bags alone does not establish a personal item allowance.
+  const combined = !noPersonal && !personalKg && hasPersonal && carryTotalKg &&
+    (hand === carryTotalKg + ' kg' || hand.endsWith('共 ' + carryTotalKg + ' kg') ||
+      (hand === '未提供' && personalItem === 'shared'));
+  if (combined) {
+    const counts = guide?.carryPieces === 1 && personalPieces === 1 ? '各 1 件，' : '';
+    return { hand: counts + '合計 ' + carryTotalKg + ' kg', personal: null, hold };
+  }
+  let personal = '未提供';
+  if (onlyPersonal && !personalPieces && !personalKg) personal = '已含';
+  else if (noPersonal) personal = '不含';
+  else if (personalItem === 'shared' && !onlyPersonal) personal = '共用額度';
+  else if (guide) {
+    // Skip the redundant "可攜帶" next to an explicit piece or weight allowance.
+    const limits = personalPieces || personalKg ? { ...guide, personalItem: undefined } : guide;
+    personal = referenceFields(limits).personalAllowance || '未提供';
+  }
+  return { hand, personal, hold };
 }

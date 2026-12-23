@@ -5,15 +5,22 @@ const names: Record<string, string> = {
   'on-demand video': '隨選影音',
   'live tv': '直播電視',
   'wi-fi for a fee': '付費 Wi-Fi',
-  'wi-fi': 'Wi-Fi（費用 N/A）',
+  'wi-fi': 'Wi-Fi（費用未提供）',
   'free wi-fi': '免費 Wi-Fi',
-  'in-seat power & usb outlets': '座椅電源與 USB 插座',
-  'in-seat power outlet': '座椅電源插座',
-  'in-seat power': '座椅電源',
-  'in-seat usb outlet': '座椅 USB 插座',
   'individual suite': '獨立套房',
   'lie flat seat': '可平躺座椅',
-  'checked baggage for a fee': '託運行李另計',
+  'fully flat seat': '可平躺座椅',
+  'angled flat seat': '斜躺平座椅',
+  'extra reclining seat': '加大傾斜座椅',
+  'standard recliner seat': '標準可後傾座椅',
+  'recliner seat': '可後傾座椅',
+  'economy light': '輕省經濟艙',
+  'basic economy': '基本經濟艙',
+  'economy': '經濟艙',
+  'premium economy': '豪華經濟艙',
+  'business class': '商務艙',
+  'first class': '頭等艙',
+  'checked baggage for a fee': '託運行李需加購',
   'bag and fare conditions depend on the return flight': '行李與票價條件依回程航班而定',
   'no refunds': '不可退票',
   'ticket changes for a fee': '改票需付費',
@@ -23,6 +30,10 @@ const names: Record<string, string> = {
   'checked bag not included': '不含託運行李',
   'no checked baggage': '不含託運行李',
   'carry-on only': '僅含隨身行李',
+  'no free checked bags': '不含免費託運行李',
+  'no free carry-on': '不含免費手提行李',
+  'carry-on bag not included': '不含手提行李',
+  'carry-on for a fee': '手提行李需加購',
   'no carry-on': '不含隨身行李',
   'no checked bags': '不含託運行李',
   'meal provided': '提供餐點',
@@ -35,7 +46,20 @@ export function serviceText(value: string) {
   const key = text
     .toLowerCase()
     .replace(/[‐‑–]/g, '-')
-    .replace(/wi fi|wifi/g, 'wi-fi');
+    .replace(/wi fi|wifi/g, 'wi-fi')
+    .replace(/^(lie|fully|angled)-flat /, '$1 flat ')
+    .replace(/ seats$/, ' seat');
+  if (/^(?:n\/?a|unknown|[-—])$/i.test(key)) return '未提供';
+  const outlet = key.match(
+    /^(some seats? with |in[- ]seat )?(power|usb)(?: outlets?)?(?:\s*(?:&|and|\+)\s*(power|usb))?(?: outlets?)?$/,
+  );
+  if (outlet) {
+    const where = outlet[1]?.startsWith('some') ? '部分座位提供' : '座椅';
+    const kind = outlet[3] ? '電源與 USB' : outlet[2] === 'usb' ? 'USB' : '電源';
+    if (key === 'in-seat power') return '座椅電源';
+    if (kind === 'USB') return where + ' USB 插座';
+    return where + kind + (kind.endsWith('USB') ? ' 插座' : '插座');
+  }
   if (Object.hasOwn(names, key)) return names[key];
   const seat = key.match(/^(?:(above|below) )?average legroom(?:\s*[(（](.*)[)）])?$/);
   if (seat) {
@@ -80,9 +104,9 @@ export const servicePatterns = {
   meal: /餐|meal|snack|food/i,
   video: /影音|螢幕|電視|video|entertainment|\btv\b/i,
   stream: /串流|stream.*device/i,
-  power: /電源|充電|插座|usb|power outlet/i,
+  power: /電源|充電|插座|usb|\bpower\b/i,
   wifi: /wi[-‑ ]?fi/i,
-  seat: /套房|平躺|座位|椅距|legroom|lie.flat/i,
+  seat: /套房|平躺|躺平|傾斜|後傾|座位(?!提供)|椅距|legroom|(?:lie|fully|angled).flat|reclin(?:er|ing) seat/i,
   luggage: /行李|[託托]運|baggage|bags?\b|carry-on/i,
 };
 export type ServiceKind = keyof typeof servicePatterns;
@@ -131,7 +155,7 @@ const rank = ({ kinds }: { kinds: ServiceKind[] }) => {
   return i < 0 ? comfort.length : i;
 };
 
-/** Services of each flight in one fixed order, and those stated for the whole itinerary only. */
+/** Separate common and itinerary-wide services from the differences between flights. */
 export function servicesByFlight(offer: Parameters<typeof flightServices>[0]) {
   const list = (extensions: string[], segment: Partial<FlightSegment>) =>
     flightServices({
@@ -143,15 +167,24 @@ export function servicesByFlight(offer: Parameters<typeof flightServices>[0]) {
       .sort((a, b) => rank(a) - rank(b));
   const flights = offer.segments.map((segment) => list([], segment));
   const listed = new Set(flights.flat().map((item) => item.text));
-  return { flights, shared: list(offer.extensions, {}).filter((item) => !listed.has(item.text)) };
+  const shared = list(offer.extensions, {}).filter((item) => !listed.has(item.text));
+  if (flights.length < 2) return { flights, shared };
+  const common = flights[0].filter(({ text }) =>
+    flights.every((items) => items.some((item) => item.text === text)),
+  );
+  const names = new Set(common.map((item) => item.text));
+  return {
+    flights: flights.map((items) => items.filter((item) => !names.has(item.text))),
+    shared: [...common, ...shared].sort((a, b) => rank(a) - rank(b)),
+  };
 }
 
 export function terminalLabel(value?: string) {
-  if (!value?.trim()) return 'N/A';
-  const label = value
+  const label = (value ?? '')
     .trim()
     .replace(/^Terminal\s*/i, '')
     .replace(/^第?\s*(\d+)\s*航[站廈]$/, '$1');
+  if (!label || /^(?:n\/?a|unknown|null|[-—])$/i.test(label)) return '未提供';
   // The airport has no terminal numbers, so the airport code says it all.
   if (/^(?:M|MAIN)$/i.test(label)) return '';
   return /^\d+[a-z]?$/i.test(label) ? 'T' + label : label;
@@ -159,7 +192,7 @@ export function terminalLabel(value?: string) {
 
 const terminalNames: Record<string, string> = {
   '': '此機場的班表未標示航廈編號',
-  'N/A': '航廈尚無資料',
+  '未提供': '航廈未提供',
   '…': '航廈查詢中',
   I: '國際線航廈',
   D: '國內線航廈',

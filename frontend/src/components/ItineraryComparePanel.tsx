@@ -1,267 +1,238 @@
-import { HoverInfo } from './HoverInfo';
-import { BaggageInfo } from './BaggageInfo';
-import { cabins } from '../utils/cabin';
+import { bookingDisplay } from '../utils/bookingDisplay';
+import { serviceText } from '../utils/flightServices';
 import { FarePrice } from './FarePrice';
-import { useState, type ReactNode } from 'react';
-import {
-  ChevronRight,
-  ExternalLink,
-  Loader2,
-  Columns2,
-  CircleX,
-  Luggage,
-  BaggageClaim,
-} from 'lucide-react';
-import { allowanceDiffers, vendorBaggage } from '../utils/baggage';
-import type { FlightOffer, FlightSearchRequest, PriceInsights } from '../types/flight';
-import { useBookingQuotes } from './BookingQuotes';
+import { useState } from 'react';
+import { AirportComparison } from './AirportComparison';
+import type { compareAirports } from '../utils/airportComparison';
+import { ExternalLink, Loader2, Columns2 } from 'lucide-react';
+import { legNames } from '../utils/baggage';
+import type { BookingOption, FlightOffer, FlightSearchRequest, PriceInsights } from '../types/flight';
+import { useBookingQuotes, useWholeTrip } from './BookingQuotes';
 import { FareComparison, openBooking } from './FareComparison';
-import { formatPrice } from '../utils/format';
+import { formatPrice, getAirlineInitials } from '../utils/format';
 
 interface Props {
   base: FlightSearchRequest;
   finalOffer: FlightOffer;
+  flights: FlightOffer[];
   insights?: PriceInsights | null;
   split?: {
     index: number;
     total: number | null;
-    tickets: { label: string; cabin: string; price: number | null }[];
+    tickets: { label: string; cabin: string }[];
     onSelect: (index: number) => void;
-    /** The same journey bought as one ticket. */
-    oneTicket?: ReactNode;
+    comparison: ReturnType<typeof compareAirports>;
   };
 }
 
-function BagValue({ value, changed }: { value: string; changed: boolean }) {
-  if (value === '無' || value === '另購') {
-    return (
-      <span className="no-bag">
-        <CircleX size={13} aria-hidden="true" />
-        {value === '另購' ? '需加購' : value}
-      </span>
-    );
-  }
-  if (value === 'N/A') return <span className="bag-unknown">未提供</span>;
-  return <span className={changed ? 'bag-difference' : undefined}>{value}</span>;
+function SellerLogo({ option }: { option: BookingOption }) {
+  const [failed, setFailed] = useState(false);
+  const url = option.logos?.[0];
+  return url && !failed ? (
+    <img className="vendor-logo" src={url} alt="" onError={() => setFailed(true)} />
+  ) : (
+    <span className="vendor-logo" aria-hidden="true">{getAirlineInitials(option.bookWith)}</span>
+  );
 }
 
-function VendorBags({
-  legs,
-  direction,
-}: {
-  legs: ReturnType<typeof vendorBaggage>;
+function BookingList({ options, minimum, direction, adults, mock, onCompare }: {
+  options: BookingOption[];
+  minimum: number;
   direction?: string;
+  adults: number;
+  mock: boolean;
+  onCompare: (index: number) => void;
 }) {
-  const separate = legs.length > 1;
-  const reference = legs.some((leg) => leg.reference);
-  const handDiff = allowanceDiffers(legs.map((leg) => leg.hand));
-  const holdDiff = allowanceDiffers(legs.map((leg) => leg.hold));
+  const action = mock ? '查看航線' : '前往訂票';
   return (
-    <div className={'vendor-bags' + (separate ? ' by-leg' : '')}>
-      {separate && (
-        <div className="bag-columns" aria-hidden="true">
-          <span>{reference ? '行李參考' : '航段'}</span>
-          <span>
-            <Luggage size={14} />
-            手提
-          </span>
-          <span>
-            <BaggageClaim size={14} />
-            託運
-          </span>
-        </div>
-      )}
-      {legs.map(({ hand, hold, label, details }) => {
+    <ul className="vendors" aria-label={(direction ?? '') + '訂票平台'}>
+      {options.map((opt, i) => {
+        const cheapest = minimum === opt.price;
+        const official = opt.isAirline && opt.bookWith !== '航空公司官網';
+        const detailsOnly = !!opt.tickets || !opt.bookingUrl;
+        const label = [
+          opt.bookWith, official && '官網', opt.optionTitle && serviceText(opt.optionTitle),
+          cheapest && '最低', formatPrice(opt.price, opt.currency),
+        ].filter(Boolean).join(' ');
         return (
-          <HoverInfo
-            key={label}
-            className="vendor-leg"
-            tipClassName="route-baggage-tip"
-            label={(direction || label) + '行李，手提 ' + hand + '，託運 ' + hold}
-            content={details.map(({ label: part, carry, checked, guide }) => (
-              <BaggageInfo
-                key={part}
-                title={[
-                  direction || part,
-                  guide?.flightNumbers?.join(' / '),
-                  guide && cabins[guide.cabin],
-                ]
-                  .filter(Boolean)
-                  .join(' ')}
-                carry={carry}
-                checked={checked}
-                guide={guide}
-              />
-            ))}
-          >
-            <strong>{direction || label}</strong>
-            <span>
-              {!separate && <Luggage size={14} aria-hidden="true" />}
-              <BagValue value={hand} changed={handDiff} />
-            </span>
-            <span>
-              {!separate && <BaggageClaim size={14} aria-hidden="true" />}
-              <BagValue value={hold} changed={holdDiff} />
-            </span>
-            {!separate && reference && <small>參考</small>}
-          </HoverInfo>
+          <li key={opt.bookWith + i}>
+            <button
+              type="button"
+              className="dk-vendor-btn"
+              aria-label={label + ' ' + (detailsOnly ? '方案與費用' : action)}
+              aria-haspopup={detailsOnly ? 'dialog' : undefined}
+              title={detailsOnly ? '方案與費用' : action}
+              onClick={() => detailsOnly ? onCompare(i) : openBooking(opt, null)}
+            >
+              <SellerLogo option={opt} />
+              <span className="vendor-name">
+                <span>{opt.bookWith}</span>
+                {official && <small className="official">官網</small>}
+                {cheapest && <small className="dk-badge">最低</small>}
+                {opt.optionTitle && <small className="vendor-plan">{serviceText(opt.optionTitle)}</small>}
+                {opt.separateTickets && <small className="is-warn">分開開票</small>}
+              </span>
+              <span className="vendor-price">
+                <FarePrice price={opt.price} currency={opt.currency} adults={adults} />
+                {detailsOnly ? <Columns2 size={15} /> : <ExternalLink size={14} />}
+              </span>
+            </button>
+            {opt.tickets && (
+              <div className="ticket-links">
+                {opt.tickets.map((ticket, leg) => ticket?.bookingUrl && (
+                  <button key={leg} type="button" onClick={() => openBooking(ticket, null)}>
+                    {opt.tickets?.length === 2 ? (leg ? '回程' : '去程') : '第 ' + (leg + 1) + ' 段'}
+                    {' '}{ticket.bookWith} <ExternalLink size={14} />
+                  </button>
+                ))}
+              </div>
+            )}
+          </li>
         );
       })}
+    </ul>
+  );
+}
+
+function TicketTabs({ separate }: { separate: NonNullable<Props['split']> }) {
+  return (
+    <div className="ticket-tabs" role="tablist" aria-label="訂票航段">
+      {separate.tickets.map(({ label, cabin }, i) => (
+        <button
+          type="button"
+          key={label}
+          id={'ticket-' + i}
+          role="tab"
+          aria-selected={i === separate.index}
+          aria-controls="ticket-options"
+          tabIndex={i === separate.index ? 0 : -1}
+          onClick={() => separate.onSelect(i)}
+          onKeyDown={(event) => {
+            const target = { ArrowLeft: 1 - i, ArrowRight: 1 - i, Home: 0, End: 1 }[event.key];
+            if (target === undefined) return;
+            event.preventDefault();
+            document.getElementById('ticket-' + target)?.focus();
+            separate.onSelect(target);
+          }}
+        >
+          {label}<span>{cabin}</span>
+        </button>
+      ))}
     </div>
   );
 }
 
-export function ItineraryComparePanel({ base, finalOffer, insights, split }: Props) {
+export function ItineraryComparePanel({ base, finalOffer, flights, insights, split }: Props) {
+  const found = useWholeTrip();
+  const whole = found && found !== 'pending' ? found : undefined;
+  // Without a quote of the whole trip each leg has its own platforms.
+  const separate = split && !found ? split : undefined;
+  const direction = separate?.tickets[separate.index].label;
+  const tripType = whole?.request.tripType ?? base.tripType;
+  // The whole trip was searched one way at a time, so its legs keep those names.
+  const labels = whole && split ? split.tickets.map(({ label }) => label) : undefined;
+  const total = whole?.price ?? (split ? split.total : finalOffer.price);
   const { loading, error, quotes, guides } = useBookingQuotes(finalOffer);
   const [focused, setFocused] = useState<number | null>(null);
-  const options = quotes?.options ?? [];
+  const { options, minimum } = bookingDisplay(
+    quotes?.options ?? [], (separate ? [finalOffer] : flights).flatMap((f) => f.segments), !!whole,
+  );
   const fallbackUrl = quotes?.meta.googleFlightsUrl ?? finalOffer.bookingUrl;
-  const lowestOptionPrice = options.length > 0 ? options[0].price : null;
 
   return (
-    <section className="compare" aria-live="polite">
-      <div className="compare-heading">
-        <h2>票價比較</h2>
-        {!loading && !error && (
-          <button onClick={() => setFocused(-1)}>
-            <Columns2 size={14} />
-            方案與費用
-          </button>
-        )}
-      </div>
-      {focused !== null && (
-        <FareComparison
-          options={
-            options.length
-              ? options
-              : [
-                  {
-                    bookWith: finalOffer.airlines.join(' / ') || 'N/A',
-                    isAirline: false,
-                    price: finalOffer.price,
-                    currency: finalOffer.currency,
-                    baggagePrices: [],
-                    separateTickets: false,
-                    bookingUrl: fallbackUrl,
-                    postData: null,
-                    extensions: finalOffer.extensions,
-                  },
-                ]
-          }
-          focused={focused}
-          adults={base.adults}
-          insights={quotes?.priceInsights ?? insights}
-          baggage={options.length ? undefined : quotes?.baggagePolicies}
-          guides={guides}
-          oneWay={base.tripType === 'one_way'}
-          fallbackUrl={fallbackUrl}
-          direction={split?.tickets[split.index].label}
-          mock={base.provider === 'mock'}
-          onClose={() => setFocused(null)}
-        />
-      )}
-      <div className="total">
-        {split ? '分開開票合計' : '全程參考總價'}
-        <FarePrice
-          standalone
-          price={split ? split.total : finalOffer.price}
+    <>
+      <section className="sidebar-panel compare" aria-label="票價比較" tabIndex={-1} aria-live="polite">
+        <header className="panel-heading">
+          <h2>票價比較</h2>
+        </header>
+        <AirportComparison
+          value={split?.comparison}
+          total={total}
           currency={finalOffer.currency}
           adults={base.adults}
         />
-      </div>
-      {split && (
-        <div className="ticket-tabs" role="group" aria-label="分段比價">
-          {split.tickets.map(({ label, price, cabin }, i) => (
-            <button key={label} aria-pressed={i === split.index} onClick={() => split.onSelect(i)}>
-              <span>
-                {label} · {cabin}
-              </span>
-              <FarePrice price={price} currency={finalOffer.currency} adults={base.adults} />
+      </section>
+      <section className="sidebar-panel booking" aria-label="訂票去">
+        <header className="panel-heading">
+          <h2>訂票去</h2>
+          {!loading && !error && (
+            <button className="text-action" aria-haspopup="dialog" onClick={() => setFocused(-1)}>
+              <Columns2 size={14} />
+              方案與費用
             </button>
-          ))}
-        </div>
-      )}
-      {split?.oneTicket}
-      <div className="dk-modal-body">
-        {loading ? (
-          <div className="dk-dock-loading">
-            <Loader2 size={15} className="spin" aria-hidden="true" />
-            正在取得各訂票平台報價...
-          </div>
-        ) : error ? (
-          <div className="dk-dock-error">
-            <span>{error}</span>
-            {fallbackUrl && (
-              <a
-                href={fallbackUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="dk-dock-link"
-              >
-                前往 Google Flights 查看 <ExternalLink size={12} />
-              </a>
-            )}
-          </div>
-        ) : options.length > 0 ? (
-          <ul className="vendors">
-            {options.map((opt, i) => {
-              const cheapest = lowestOptionPrice !== null && opt.price === lowestOptionPrice;
-              const detailsOnly = opt.tickets || !opt.bookingUrl;
-              const action = detailsOnly
-                ? '方案與費用'
-                : base.provider === 'mock'
-                  ? '查看航線'
-                  : '前往訂票';
-              return (
-                <li key={opt.bookWith + i}>
-                  <button
-                    className="vendor-name"
-                    onClick={() => setFocused(i)}
-                    title={opt.bookWith + ' 方案與費用'}
-                  >
-                    <span>
-                      {opt.bookWith}
-                      {opt.optionTitle && <small>{opt.optionTitle}</small>}
-                    </span>
-                    {opt.separateTickets && <small className="is-warn">分開開票</small>}
-                    {cheapest && <small className="dk-badge">最低</small>}
-                    <ChevronRight size={14} />
-                  </button>
-                  <button
-                    className="dk-vendor-btn"
-                    aria-label={
-                      opt.bookWith + ' ' + formatPrice(opt.price, opt.currency) + ' ' + action
-                    }
-                    title={base.adults === 1 ? action : undefined}
-                    onClick={() => (detailsOnly ? setFocused(i) : openBooking(opt, fallbackUrl))}
-                  >
-                    <FarePrice price={opt.price} currency={opt.currency} adults={base.adults} />
-                    {detailsOnly ? <ChevronRight size={13} /> : <ExternalLink size={13} />}
-                  </button>
-                  <VendorBags
-                    legs={vendorBaggage(opt, base.tripType, guides)}
-                    direction={split?.tickets[split.index].label}
-                  />
-                </li>
-              );
-            })}
-          </ul>
-        ) : (
-          <div className="dk-dock-error">
-            <span>訂票平台報價 N/A</span>
-            {fallbackUrl && (
-              <a
-                href={fallbackUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="dk-dock-link"
-              >
-                前往 Google Flights 檢視 <ExternalLink size={12} />
-              </a>
-            )}
-          </div>
+          )}
+        </header>
+        {focused !== null && (
+          <FareComparison
+            options={
+              options.length
+                ? options
+                : [
+                    {
+                      bookWith: finalOffer.airlines.join(' / ') || '未提供',
+                      isAirline: false,
+                      price: finalOffer.price,
+                      currency: finalOffer.currency,
+                      baggagePrices: [],
+                      separateTickets: false,
+                      bookingUrl: fallbackUrl,
+                      postData: null,
+                      extensions: finalOffer.extensions,
+                    },
+                  ]
+            }
+            focused={focused}
+            adults={base.adults}
+            insights={quotes?.priceInsights ?? (whole ? undefined : insights)}
+            baggage={options.length ? undefined : quotes?.baggagePolicies}
+            guides={guides}
+            oneWay={tripType === 'one_way'}
+            legs={labels ?? legNames(tripType, base.legs?.length ?? 2)}
+            fallbackUrl={fallbackUrl}
+            direction={direction}
+            mock={base.provider === 'mock'}
+            onClose={() => setFocused(null)}
+          />
         )}
-      </div>
-    </section>
+        {separate && <TicketTabs separate={separate} />}
+        <div
+          id="ticket-options"
+          role={separate ? 'tabpanel' : undefined}
+          aria-labelledby={separate ? 'ticket-' + separate.index : undefined}
+          aria-busy={loading}
+        >
+          {loading ? (
+            <div className="dk-dock-loading" role="status">
+              <Loader2 size={15} className="spin" aria-hidden="true" />
+              正在查詢各平台票價…
+            </div>
+          ) : error || !options.length ? (
+            <div className="dk-dock-error" role={error ? 'alert' : 'status'}>
+              <span>{error || '訂票平台未提供報價'}</span>
+              {fallbackUrl && (
+                <a
+                  href={fallbackUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="dk-dock-link"
+                >
+                  前往 Google Flights 查看 <ExternalLink size={12} />
+                </a>
+              )}
+            </div>
+          ) : (
+            <BookingList
+              key={direction}
+              options={options}
+              minimum={minimum}
+              direction={direction}
+              adults={base.adults}
+              mock={base.provider === 'mock'}
+              onCompare={setFocused}
+            />
+          )}
+        </div>
+      </section>
+    </>
   );
 }

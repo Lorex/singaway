@@ -37,15 +37,6 @@ export function parseLocalDateTimeMs(datetime: string): number | null {
   return Number.isNaN(parsed) ? null : parsed;
 }
 
-export function formatShortDateTime(datetime: string): string {
-  if (!datetime) return '--/-- --:--';
-  const match = datetime.trim().match(/^\d{4}-(\d{2})-(\d{2})[ T](\d{2}:\d{2})/);
-  if (match) {
-    return `${match[1]}/${match[2]} ${match[3]}`;
-  }
-  return datetime;
-}
-
 export function formatGapDuration(minutes: number): string {
   const safe = Math.max(0, Math.round(minutes));
   const days = Math.floor(safe / 1440);
@@ -81,7 +72,7 @@ export function evaluateLegGap(
       sameAirport,
       fromAirport,
       toAirport,
-      message: sameAirport ? '無法計算間隔時間' : `地面銜接 ${fromAirport} → ${toAirport}`,
+      message: sameAirport ? '無法計算間隔時間' : `當地停留 ${fromAirport} → ${toAirport}`,
     };
   }
 
@@ -145,7 +136,7 @@ export function evaluateLegGap(
     sameAirport,
     fromAirport,
     toAirport,
-    message: `${sameAirport ? '轉機／停留' : `地面銜接 ${fromAirport}→${toAirport}`} · ${formatGapDuration(gapMinutes)}`,
+    message: `${sameAirport ? '轉機／停留' : `當地停留 ${fromAirport}→${toAirport}`} · ${formatGapDuration(gapMinutes)}`,
   };
 }
 

@@ -141,7 +141,7 @@ export function faresWithBags(checked: string, guide?: BaggageGuide) {
     // Published names often come in pairs. Drop the English ones when each has a Chinese name.
     const local = names.filter((name) => /\p{Script=Han}/u.test(name));
     const shown = local.length * 2 === names.length ? local : names;
-    return shown.join('、') + (allowance === 'N/A' ? '有含' : '含 ' + allowance);
+    return shown.join('、') + (allowance === '未提供' ? '有含' : '含 ' + allowance);
   }).join('，');
 }
 
@@ -244,7 +244,7 @@ export function referenceFields(guide?: BaggageGuide) {
 }
 
 function compact(count?: number, kg?: string, total = false) {
-  if (!kg) return count ? count + ' 件' : 'N/A';
+  if (!kg) return count ? count + ' 件' : '未提供';
   if (total) return count && count > 1 ? count + ' 件共 ' + kg : kg;
   return count ? count + ' × ' + kg : kg;
 }
@@ -257,11 +257,11 @@ function weight(text: string) {
 
 function excluded(text: string) {
   if (/不含|未含|沒有|^無|^no |not included|僅含個人物品|^0\s*(?:件|checked|carry)/i.test(text))
-    return '無';
+    return '不含';
   if (
     /加購|另付|需付費|另計|付費|for a fee|(?:[$€£¥]|TWD|USD|EUR|JPY|HKD)\s*\d|\d+\s*元/i.test(text)
   )
-    return '另購';
+    return '需加購';
 }
 
 export function compactBaggage(carry: string, checked: string, guide?: BaggageGuide) {
@@ -270,14 +270,14 @@ export function compactBaggage(carry: string, checked: string, guide?: BaggageGu
   const standard = guide?.carryKgEach ?? guide?.carryTotalKg;
   const canUse = !!(count || carryWeight || guide?.carryPieces || guide?.carryIncluded === 'yes');
   const sameCount = !count || !guide?.carryPieces || guide.carryPieces === count;
-  const restriction = excluded(carry) ?? (!carry && guide?.carryPieces === 0 ? '無' : undefined);
+  const restriction = excluded(carry) ?? (!carry && guide?.carryPieces === 0 ? '不含' : undefined);
   const useKg = !restriction && canUse && sameCount && !carryWeight && standard;
   const summary = compact(
     count ?? (canUse && !carryWeight ? guide?.carryPieces : undefined),
     carryWeight ?? (useKg ? standard + ' kg' : undefined),
     /總重|合計|combined|total/i.test(carry) || (!!useKg && !!guide?.carryTotalKg),
   );
-  const hand = restriction ?? (summary === 'N/A' && carry === '含隨身行李' ? '已含' : summary);
+  const hand = restriction ?? (summary === '未提供' && carry === '含隨身行李' ? '已含' : summary);
   const included = checked.split(/、第\s*[2-9]\s*件/)[0];
   const range = included.match(/^依票種含 (?:(\d+(?:–\d+)?) 件)?/);
   const checkedCount =
@@ -294,6 +294,6 @@ export function compactBaggage(carry: string, checked: string, guide?: BaggageGu
         ? range[1] + (rangeWeight ? ' × ' + rangeWeight : ' 件')
         : (rangeWeight ?? '依票種')
       : hold,
-    reference: !!useKg || (!carry && hand !== 'N/A') || checked.includes('（參考）'),
+    reference: !!useKg || (!carry && hand !== '未提供') || checked.includes('（參考）'),
   };
 }

@@ -35,9 +35,13 @@ export function planBooking(
   offer: FlightOffer,
   index: number,
   allowPreview: boolean,
+  /** Quote of both chosen one-way flights together. */
+  whole?: BookingRequest,
 ):
   | { request: BookingRequest; direction?: 'departing' | 'returning'; preview?: boolean }
   | undefined {
+  if (whole && selected[index] === offer)
+    return { request: whole, direction: index ? 'returning' : 'departing' };
   const direction =
     base.tripType === 'multi_city'
       ? base.legs?.length === 2

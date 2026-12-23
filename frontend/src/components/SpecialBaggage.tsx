@@ -1,53 +1,84 @@
 import { useEffect, useState } from 'react';
 import { ChevronDown, ExternalLink } from 'lucide-react';
 import { fetchSpecialBaggage } from '../api/client';
-import type { CabinClass, FlightSegment, SpecialBaggage as Policy } from '../types/flight';
-import { specialGroups } from '../utils/specialBaggage';
+import type { FlightOffer, SpecialBaggage as Policy } from '../types/flight';
+import { cabinOf } from '../utils/cabin';
+import { policyKey, specialGroups } from '../utils/specialBaggage';
 
-/** Infant, sports, overweight and similar rules. Loaded only when opened. */
-export function SpecialBaggage({
-  segment,
-  leg,
-  cabin,
-}: {
-  segment: FlightSegment;
-  /** Its number, when the journey has several flights. */
-  leg?: number;
-  cabin: CabinClass;
+type Part = { index: number; query: Parameters<typeof fetchSpecialBaggage>[0] };
+type Answer = Policy | null | 'error';
+
+export function SpecialBaggage({ offer }: { offer: FlightOffer }) {
+  const carriers = new Map<string, Part[]>();
+  offer.segments.forEach((seg, index) => {
+    const carrier = seg.flightNumber.replace(/\s/g, '').slice(0, 2).toUpperCase();
+    const query = {
+      carrier,
+      origin: seg.originCode,
+      destination: seg.destinationCode,
+      cabin: cabinOf(seg.travelClass) ?? offer.baggageGuide?.cabin ?? 'economy',
+    };
+    const key = JSON.stringify([carrier, seg.airline, seg.operatedBy]);
+    carriers.set(key, [...(carriers.get(key) ?? []), { index, query }]);
+  });
+  return Array.from(carriers, ([carrier, parts]) => (
+    <CarrierPolicy
+      key={carrier + JSON.stringify(parts)}
+      airline={offer.segments[parts[0].index].airline}
+      parts={parts}
+      connecting={offer.segments.length > 1}
+    />
+  ));
+}
+
+function CarrierPolicy({ airline, parts, connecting }: {
+  airline: string;
+  parts: Part[];
+  connecting: boolean;
 }) {
-  const [open, setOpen] = useState(false);
-  const [policy, setPolicy] = useState<Policy | null>();
-  const [error, setError] = useState(false);
-  const carrier = segment.flightNumber.replace(/\s/g, '').slice(0, 2).toUpperCase();
-  const { originCode: origin, destinationCode: destination } = segment;
+  const [opened, setOpened] = useState(false);
+  const [answers, setAnswers] = useState<Answer[]>();
+  // The parent keys this component by the full set of routes and cabins.
+  const [queries] = useState(() => parts.map((part) => part.query));
   useEffect(() => {
-    if (!open) return;
+    if (!opened || answers) return;
     const request = new AbortController();
-    setPolicy(undefined);
-    setError(false);
-    fetchSpecialBaggage({ carrier, origin, destination, cabin }, request.signal)
-      .then(setPolicy)
-      .catch(() => {
-        if (!request.signal.aborted) setError(true);
-      });
+    Promise.all(queries.map((q) =>
+      fetchSpecialBaggage(q, request.signal).catch(() => 'error' as const),
+    )).then((data) => {
+      if (!request.signal.aborted) setAnswers(data);
+    });
     return () => request.abort();
-  }, [open, carrier, origin, destination, cabin]);
-  const status = error
-    ? '特殊行李規定讀取失敗，請稍後再試。'
-    : policy === undefined
-      ? '讀取中…'
-      : !policy?.rules.length && '尚未收錄這家航空公司的特殊行李規定。';
-  return (
-    <details className="special-bags" onToggle={(e) => setOpen(e.currentTarget.open)}>
+  }, [opened, answers, queries]);
+
+  const groups = new Map<string, { legs: number[]; answer?: Answer }>();
+  parts.forEach(({ index }, i) => {
+    const answer = answers?.[i];
+    const key = !answers ? 'pending' : answer && answer !== 'error' ? policyKey(answer) : String(i);
+    const group = groups.get(key) ?? { legs: [], answer };
+    group.legs.push(index + 1);
+    groups.set(key, group);
+  });
+  return Array.from(groups.values(), ({ legs, answer }) => (
+    <details
+      key={legs[0]}
+      className="special-bags"
+      onToggle={(e) => {
+        if (e.currentTarget.open) {
+          if (answer === 'error') setAnswers(undefined);
+          setOpened(true);
+        }
+      }}
+    >
       <summary>
-        {leg && <span className="leg-tag">第 {leg} 段</span>}
-        {segment.airline} 特殊行李規定
-        <ChevronDown size={15} aria-hidden="true" />
+        {connecting && <span className="leg-tag">第 {legs.join('、')} 段</span>}
+        {airline} 特殊行李規定
+        <ChevronDown size={16} aria-hidden="true" />
       </summary>
-      {open && status && <p>{status}</p>}
-      {open &&
-        policy &&
-        specialGroups(policy.rules).map(({ label, rules }) => (
+      {answer === undefined ? <p>讀取中…</p> :
+        answer === 'error' ? <p>特殊行李規定讀取失敗，請重新展開。</p> :
+        !answer?.rules.length ? <p>尚未收錄這家航空公司的特殊行李規定。</p> :
+        specialGroups(answer.rules).map(({ label, rules }) => (
           <section key={label}>
             <h4>{label}</h4>
             {rules.map((rule, i) => (
@@ -65,5 +96,5 @@ export function SpecialBaggage({
           </section>
         ))}
     </details>
-  );
+  ));
 }

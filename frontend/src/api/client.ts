@@ -17,10 +17,9 @@ import type { Quota } from '../utils/quota';
 
 async function parseErrorMessage(res: Response): Promise<string> {
   try {
-    const data = (await res.json()) as { error?: string };
-    if (data?.error) {
-      return data.error;
-    }
+    const data = (await res.json()) as { error?: string | { message?: string } };
+    const message = typeof data?.error === 'string' ? data.error : data?.error?.message;
+    if (typeof message === 'string' && message.trim()) return message;
   } catch {
     // ignore JSON parse failure
   }
@@ -81,7 +80,25 @@ export async function fetchAirportPositions(signal: AbortSignal): Promise<Airpor
   return ((await res.json()) as { airports: AirportPosition[] }).airports;
 }
 
+// Area batches, single-ticket comparisons and requests still finishing after navigation
+// share the same six slots. Transfer a released slot directly to the next waiter.
+export const searchConcurrency = 6;
+let freeSlots = searchConcurrency;
+const waiters: (() => void)[] = [];
+
 export async function searchFlights(payload: FlightSearchRequest): Promise<FlightSearchResponse> {
+  if (freeSlots) freeSlots--;
+  else await new Promise<void>((resolve) => waiters.push(resolve));
+  try {
+    return await fetchFlights(payload);
+  } finally {
+    const next = waiters.shift();
+    if (next) next();
+    else freeSlots++;
+  }
+}
+
+async function fetchFlights(payload: FlightSearchRequest): Promise<FlightSearchResponse> {
   const res = await fetch('/api/v1/flights/search', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },

@@ -1,7 +1,8 @@
 import { it } from 'node:test';
 import assert from 'node:assert/strict';
 import { editLeg, restoreSearch, switchTrip, slotChange, presets } from './journey';
-import { getDepartureTimeSlot, matchesDepartureSlot } from './format';
+import { getDepartureTimeSlot } from './format';
+import { matchesDepartureSlot } from './ranges';
 import type { SearchFormValues } from '../components/SearchForm';
 
 const trip: SearchFormValues = {
@@ -37,7 +38,7 @@ it('excludes only evening departures outbound and morning departures inbound', (
   const restored = restoreSearch(JSON.stringify(draft), trip, '2026-12-23');
   const times = ['00:00', '05:59', '06:00', '11:59', '12:00', '17:59', '18:00', '23:59'];
   const visible = restored.slots?.map((slot) =>
-    times.filter((time) => matchesDepartureSlot(slot, getDepartureTimeSlot(time))),
+    times.filter((time) => matchesDepartureSlot(slot, time)),
   );
   assert.deepEqual(visible, [
     ['00:00', '05:59', '06:00', '11:59', '12:00', '17:59'],
@@ -66,6 +67,10 @@ it('restores travel preferences, handles broken storage and shifts expired dates
   assert.equal(restored.returnDate, '2027-01-08');
   assert.deepEqual(restored.slots, ['redeye', 'redeye']);
   assert.equal(restoreSearch('{', trip, '2026-12-23'), trip);
+  const custom = { ...trip, slots: ['09:00-13:30', 'all'] };
+  assert.deepEqual(restoreSearch(JSON.stringify(custom), trip, '2026-12-23').slots, custom.slots);
+  const broken = JSON.stringify({ ...trip, slots: ['13:30-09:00'] });
+  assert.equal(restoreSearch(broken, trip, '2026-12-23'), trip);
 });
 
 it('preserves separate preferred and strict red-eye choices in the search draft', () => {

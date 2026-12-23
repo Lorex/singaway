@@ -1,4 +1,4 @@
-import type { SpecialBaggageRule } from '../types/flight';
+import type { SpecialBaggageRule, SpecialBaggage } from '../types/flight';
 
 // The order is what most travellers look for first.
 const labels: Record<string, string> = {
@@ -33,4 +33,12 @@ export function specialGroups(rules: SpecialBaggageRule[]) {
   return [...groups]
     .sort(([a], [b]) => order.indexOf(a) - order.indexOf(b))
     .map(([key, list]) => ({ label: labels[key], rules: list }));
+}
+
+/** Compare the actual clauses, including scope, dates, fees and sources, independent of order. */
+export function policyKey(policy: SpecialBaggage) {
+  const rules = policy.rules.map(({ category, title, text, fee, families, effectiveFrom, source }) =>
+    JSON.stringify([category, title, text, fee, families?.slice().sort(), effectiveFrom, source]),
+  );
+  return JSON.stringify([policy.carrier, policy.policy, policy.notes, rules.sort()]);
 }

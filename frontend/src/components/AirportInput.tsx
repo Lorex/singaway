@@ -1,9 +1,10 @@
-import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { Building2, MapPinned, Plane, PlaneLanding, PlaneTakeoff } from 'lucide-react';
 import { fetchAirports } from '../api/client';
 import type { Airport } from '../types/flight';
 import { groupByCity, matchedPart } from '../utils/airports';
 import { areaDetail, findArea, placeName, searchAreas } from '../utils/places';
+import { usePopup } from './usePopup';
 import { AirportBrowser } from './AirportBrowser';
 
 interface Props {
@@ -35,9 +36,8 @@ export function AirportInput({ id, code, areas, destination, onSelect, onOpenMap
   const [results, setResults] = useState<Airport[]>([]);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
   const [index, setIndex] = useState(0);
-  const [shift, setShift] = useState(0);
+  const wasOpen = useRef(false);
   const input = useRef<HTMLInputElement>(null);
-  const container = useRef<HTMLDivElement>(null);
   const panel = useRef<HTMLDivElement>(null);
   const open = query !== null;
   const term = query?.trim() ?? '';
@@ -74,14 +74,7 @@ export function AirportInput({ id, code, areas, destination, onSelect, onOpenMap
     };
   }, [term]);
 
-  // The panel is wider than the field, so slide it back when it would leave the screen.
-  useLayoutEffect(() => {
-    if (!open) return;
-    const { left } = container.current!.getBoundingClientRect();
-    const room = document.documentElement.clientWidth - panel.current!.offsetWidth - 16;
-    setShift(Math.max(16, Math.min(left, room)) - left);
-    panel.current!.scrollIntoView({ block: 'nearest' });
-  }, [open]);
+  usePopup(open, input, panel, () => setQuery(null));
 
   const search = (text: string) => {
     if (text === query) return;
@@ -92,7 +85,7 @@ export function AirportInput({ id, code, areas, destination, onSelect, onOpenMap
   };
   const close = () => {
     setQuery(null);
-    input.current?.blur();
+    input.current?.focus({ preventScroll: true });
   };
   const select = (next: string) => {
     onSelect(next);
@@ -100,6 +93,11 @@ export function AirportInput({ id, code, areas, destination, onSelect, onOpenMap
   };
   const handleKeys = (e: KeyboardEvent<HTMLInputElement>) => {
     if (e.nativeEvent.isComposing) return;
+    if (!open && ['Enter', 'ArrowDown', ' '].includes(e.key)) {
+      e.preventDefault();
+      search('');
+      return;
+    }
     if (e.key === 'Enter') {
       e.preventDefault();
       if (options[index]) select(options[index]);
@@ -113,16 +111,7 @@ export function AirportInput({ id, code, areas, destination, onSelect, onOpenMap
   };
 
   return (
-    <div
-      ref={container}
-      className={destination ? 'airport destination' : 'airport'}
-      onBlur={(e) => {
-        if (!e.currentTarget.contains(e.relatedTarget)) setQuery(null);
-      }}
-      onKeyDown={(e) => {
-        if (open && e.key === 'Escape') close();
-      }}
-    >
+    <div className={destination ? 'airport destination' : 'airport'}>
       <label className={open ? 'field open' : 'field'}>
         <span className="field-label">
           <Icon size={17} />
@@ -142,10 +131,15 @@ export function AirportInput({ id, code, areas, destination, onSelect, onOpenMap
           role="combobox"
           aria-label={label}
           aria-expanded={open}
-          aria-controls={id + '-options'}
+          aria-controls={open ? id + '-options' : undefined}
           aria-activedescendant={term && options.length ? id + '-' + index : undefined}
           placeholder={areas ? '國家、城市或機場' : '城市、機場或代碼'}
           value={query ?? value}
+          onPointerDown={() => { wasOpen.current = open; }}
+          onClick={() => {
+            if (wasOpen.current && !term) close();
+            else if (!open) search('');
+          }}
           onFocus={() => {
             if (!open) search('');
           }}
@@ -159,7 +153,7 @@ export function AirportInput({ id, code, areas, destination, onSelect, onOpenMap
           id={id + '-options'}
           className="popover airport-panel"
           tabIndex={-1}
-          style={{ left: shift }}
+          popover="manual"
           // Keep typing possible after a click on a tab or a result.
           onMouseDown={(e) => {
             if (e.target !== e.currentTarget) e.preventDefault();

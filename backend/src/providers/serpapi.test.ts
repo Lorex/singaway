@@ -215,6 +215,7 @@ describe('parseSerpApiBookingOptionsResponse', () => {
             airline: true,
             price: 5200,
             baggage_prices: ['Carry-on only'],
+            booking_request: { url: 'https://tigerair.example' },
           },
         },
         {
@@ -222,7 +223,10 @@ describe('parseSerpApiBookingOptionsResponse', () => {
           airline: false,
           price: 11800,
           baggage_prices: ['1 free carry-on'],
+          booking_request: { url: 'https://trip.example' },
         },
+        // The cheapest one, but nowhere to book it.
+        { book_with: 'ly.com', price: 9000 },
       ],
     };
 
@@ -234,7 +238,7 @@ describe('parseSerpApiBookingOptionsResponse', () => {
     assert.equal(result.options[0].separateTickets, true);
     assert.equal(result.options[1].bookWith, 'Trip.com');
     assert.equal(result.options[1].price, 11800);
-    assert.equal(result.options[1].bookingUrl, 'https://www.google.com/travel/flights/booking');
+    assert.equal(result.options[1].bookingUrl, 'https://trip.example');
     assert.equal(result.options[2].bookWith, 'EVA Air');
     assert.equal(result.options[2].isAirline, true);
     assert.equal(result.options[2].postData, 'u=abc');
@@ -255,7 +259,7 @@ describe('booking fare details', () => {
           local_prices: [{ currency: 'EUR', price: 173 }, { currency: 'TWD' }],
           booking_phone: '123456', estimated_phone_service_fee: 0,
         } },
-        { book_with: 'BA', price: 188, option_title: 'Basic', extensions: ['No refunds'] },
+        { book_with: 'BA', price: 188, option_title: 'Basic', extensions: ['No refunds'], booking_request: { url: 'https://example.org/ba' } },
       ],
     }, 'USD');
     assert.equal(data.priceInsights?.lowestPrice, 188);
@@ -281,9 +285,27 @@ describe('booking fare details', () => {
     }, 'TWD');
     assert.equal(options[0].price, null);
     assert.deepEqual(options[0].baggagePrices, []);
-    assert.deepEqual(options[0].tickets?.departing?.baggagePrices, ['20 kg']);
-    assert.deepEqual(options[0].tickets?.returning?.baggagePrices, ['30 kg']);
-    assert.equal(options[0].tickets?.returning?.postData, 'id=2');
+    assert.deepEqual(options[0].tickets?.[0]?.baggagePrices, ['20 kg']);
+    assert.deepEqual(options[0].tickets?.[1]?.baggagePrices, ['30 kg']);
+    assert.equal(options[0].tickets?.[1]?.postData, 'id=2');
+  });
+
+  it('keeps the price and link of every ticket of a multi-city trip', () => {
+    const flight = (book_with: string, price: number, link = true) => ({
+      book_with, price, ...(link && { booking_request: { url: 'https://example.org/clk', post_data: 'u=' + book_with } }),
+    });
+    const together = (price: number) => ({ book_with: 'x', price, marketed_as: ['IT 792', 'SL 391'] });
+    const { options } = parseSerpApiBookingOptionsResponse({
+      booking_options: [
+        { separate_tickets: true, together: together(21006), flight_1: flight('ly.com', 7772), flight_2: flight('Agoda', 13234) },
+        { separate_tickets: true, together: together(26681), flight_1: flight('Jetstar', 10726), flight_2: flight('HK Express', 10804), flight_3: flight('HK Express', 5151) },
+        { separate_tickets: true, together: together(100), flight_1: flight('A', 50), flight_2: flight('B', 50, false) },
+      ],
+    }, 'TWD');
+    assert.deepEqual(options.map((o) => [o.bookWith, o.price, o.tickets?.map((t) => [t?.price, t?.postData])]), [
+      ['ly.com + Agoda', 21006, [[7772, 'u=ly.com'], [13234, 'u=Agoda']]],
+      ['Jetstar + HK Express', 26681, [[10726, 'u=Jetstar'], [10804, 'u=HK Express'], [5151, 'u=HK Express']]],
+    ]);
   });
 });
 

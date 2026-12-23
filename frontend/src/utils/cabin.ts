@@ -16,14 +16,16 @@ export function cabinOf(value = ''): CabinClass | undefined {
 
 function cabinName(value?: string) {
   const cabin = cabinOf(value);
-  return cabin ? cabins[cabin] : value?.trim() || 'N/A';
+  if (cabin) return cabins[cabin];
+  const raw = value?.trim();
+  return !raw || /^(?:n\/?a|unknown|[-—])$/i.test(raw) ? '未提供' : raw;
 }
 
 // A connecting flight can differ from the requested cabin, even on a single ticket.
 export function cabinSummary(segments: Pick<FlightSegment, 'travelClass' | 'flightNumber'>[]) {
   const labels = segments.map((s) => cabinName(s.travelClass));
   if (new Set(labels).size <= 1) {
-    return labels[0] && labels[0] !== 'N/A' ? labels[0] : '艙等 N/A';
+    return labels[0] && labels[0] !== '未提供' ? labels[0] : '艙等未提供';
   }
   return segments.map((s, i) => s.flightNumber + ' ' + labels[i]).join(' · ');
 }

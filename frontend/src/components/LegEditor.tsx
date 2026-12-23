@@ -1,11 +1,13 @@
-import { lazy, Suspense, useEffect, useRef, useState } from 'react';
+import { useModal } from './useModal';
+import { lazy, Suspense, useState } from 'react';
 import { ArrowLeftRight, X } from 'lucide-react';
+import { Dates } from './Dates';
 import { AirportInput } from './AirportInput';
 import type { SearchFormValues } from './SearchForm';
 import type { MultiCityLeg } from '../types/flight';
 import { addDaysToIso } from '../utils/format';
 import { editLeg } from '../utils/journey';
-import { routeCodes } from '../utils/places';
+import { routeProblem } from '../utils/places';
 import type { RouteEnd } from '../utils/routeDraft';
 
 const WorldMap = lazy(() => import('./WorldMap'));
@@ -20,7 +22,7 @@ interface Props {
 }
 
 export function LegEditor({ values, legs, index, label, onClose, onSave }: Props) {
-  const dialog = useRef<HTMLDialogElement>(null);
+  const dialog = useModal();
   const [leg, change] = useState(
     legs[index] ?? {
       origin: legs.at(-1)!.destination,
@@ -31,18 +33,13 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
   const multi = values.tripType === 'multi_city';
   const min = legs[index - 1]?.date ?? addDaysToIso(0);
   const max = legs[index + 1]?.date;
-  useEffect(() => {
-    const el = dialog.current!;
-    el.showModal();
-    return () => el.close();
-  }, []);
   const [map, setMap] = useState<RouteEnd>();
   const roundTrip = values.tripType === 'round_trip';
   // The map shows a round trip from the way out, so the way back is turned around for it.
   const returning = roundTrip && index === 1;
   const turn = <T,>(route: { origin: T; destination: T }) =>
     returning ? { origin: route.destination, destination: route.origin } : route;
-  const invalid = !routeCodes(leg.origin, leg.destination);
+  const invalid = routeProblem(leg.origin, leg.destination);
   return (
     <dialog
       ref={dialog}
@@ -77,6 +74,7 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
             type="button"
             className="swap icon"
             aria-label="互換出發地與目的地"
+            disabled={leg.origin === leg.destination}
             onClick={() => change({ ...leg, origin: leg.destination, destination: leg.origin })}
           >
             <ArrowLeftRight size={17} />
@@ -90,19 +88,9 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
             onOpenMap={() => setMap(returning ? 'origin' : 'destination')}
           />
         </div>
-        <label className="leg-date">
-          出發日期
-          <input
-            required
-            type="date"
-            value={leg.date}
-            min={min}
-            max={max}
-            onChange={(e) => change({ ...leg, date: e.target.value })}
-          />
-        </label>
+        <Dates date={leg.date} min={min} max={max} onSelect={(date) => change({ ...leg, date })} />
         {invalid ? (
-          <p role="alert">出發地和目的地不能相同</p>
+          <p role="alert">{invalid}</p>
         ) : (
           values.tripType === 'round_trip' && (
             <p>修改起訖機場會同步更新{index ? '去程' : '回程'}航線。</p>
@@ -124,7 +112,7 @@ export function LegEditor({ values, legs, index, label, onClose, onSave }: Props
               移除此段
             </button>
           )}
-          <button type="submit" className="primary" disabled={invalid}>
+          <button type="submit" className="primary" disabled={!!invalid}>
             套用變更
           </button>
         </footer>

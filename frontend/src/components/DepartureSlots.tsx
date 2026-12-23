@@ -1,5 +1,6 @@
-import { Clock3, MoonStar, ChevronDown } from 'lucide-react';
-import { periods, presets, slotChange } from '../utils/journey';
+import { Clock3, MoonStar } from 'lucide-react';
+import { FilterMenu } from './FilterMenu';
+import { periods, presets, slotChange, slotName } from '../utils/journey';
 import type { TimeSlot } from '../utils/format';
 import type { SearchFormValues } from './SearchForm';
 
@@ -36,22 +37,18 @@ export function DepartureSlots({
         const current = values.slots?.[i] ?? 'all';
         const Icon = current === 'redeye' || current === 'prefer_redeye' ? MoonStar : Clock3;
         return (
-          <label key={i} className="choice">
-            <Icon size={15} />
-            {label}
-            <select
-              aria-label={label + '時段'}
-              value={current}
-              onChange={(e) => onChange(slotChange(values, i, e.target.value as TimeSlot))}
-            >
-              {Object.entries(periods).map(([k, n]) => (
-                <option value={k} key={k}>
-                  {n}
-                </option>
-              ))}
-            </select>
-            <ChevronDown size={13} />
-          </label>
+          <FilterMenu<TimeSlot>
+            key={i}
+            icon={Icon}
+            prefix={label}
+            label={label + '時段'}
+            chosen={current}
+            choices={[
+              ...(!Object.hasOwn(periods, current) ? [{ value: current, text: slotName(current) }] : []),
+              ...Object.entries(periods).map(([value, text]) => ({ value: value as TimeSlot, text })),
+            ]}
+            onChoose={(slot) => onChange(slotChange(values, i, slot))}
+          />
         );
       })}
       {values.tripType === 'round_trip' && (

@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { searchFlights } from '../api/client';
+import { searchConcurrency, searchFlights } from '../api/client';
 import type { FlightOffer, FlightSearchRequest, FlightSearchResponse } from '../types/flight';
-import { flightIdentity, flownRoute, isWide, longerEnd, splitSearch } from '../utils/flightPlan';
-import { addOffers, mergeSearches, type AreaProgress } from '../utils/areaSearch';
+import { flightIdentity, serviceIdentity, flownRoute, isWide } from '../utils/flightPlan';
+import { addOffers, areaPlan, areaQueue, closerSearch, mergeSearches, type AirportEnds, type AreaProgress } from '../utils/areaSearch';
+import { searchBudget } from '../utils/overlap';
 
 interface Result {
   data?: FlightSearchResponse;
@@ -15,13 +16,13 @@ interface Choice {
   key: string;
   id: string;
   identity: string;
+  service?: string;
+  currency: string;
+  route: string;
 }
 
-/** Searches of an area under way at the same time. The next one is sent when one is answered. */
-const partsAtOnce = 6;
-
-/** With no more airports than this, the search of an area finds every cheap flight by itself. */
-const fewAirports = 3;
+const filterRoute = (plan: FlightSearchRequest) =>
+  JSON.stringify({ ...plan, currency: undefined });
 
 /** `openJaw` searches the way back from the whole area too, instead of the airport of arrival. */
 export function useFlightBoard(planned: FlightSearchRequest[], split: boolean, openJaw = false) {
@@ -29,7 +30,7 @@ export function useFlightBoard(planned: FlightSearchRequest[], split: boolean, o
   const [choices, setChoices] = useState<Choice[]>([]);
   const running = useRef(new Set<string>());
   /** Airports chosen in the list of an area. */
-  const [near, setNear] = useState<Record<string, string[]>>({});
+  const [near, setNear] = useState<Record<string, AirportEnds[]>>({});
   const forget = (keys: string[]) =>
     setResults((prev) =>
       Object.fromEntries(Object.entries(prev).filter(([key]) => !keys.includes(key))),
@@ -43,36 +44,38 @@ export function useFlightBoard(planned: FlightSearchRequest[], split: boolean, o
       ? JSON.stringify(split ? plan : { ...plan, legIndex: 0 })
       : '',
   );
-  const areas = useMemo(
-    () =>
-      areaKeys.map((areaKey) => {
-        if (!areaKey) return;
-        const whole: FlightSearchRequest = JSON.parse(areaKey);
-        const all = splitSearch(whole);
-        // Searches of many airports leave out some flights. Choosing one airport looks up all of
-        // its own, and these stay in the list whichever airport is chosen next.
-        const end = longerEnd(whole);
-        const closer = whole[end]!.split(',').length > fewAirports ? (near[areaKey] ?? []) : [];
-        const own = closer.map((code) => ({
-          code,
-          keys: splitSearch({ ...whole, [end]: code }).map((part) => JSON.stringify(part)),
-        }));
-        return { all, own, keys: all.map((part) => JSON.stringify(part)) };
-      }),
-    [areaKeys.join('\n'), near],
+  // Airport refinements belong to the route, even when its currency changes.
+  const routeKeys = planned.map(filterRoute);
+  const plans = useMemo(
+    () => areaKeys.map((key) => key ? areaPlan(JSON.parse(key)) : undefined),
+    [areaKeys.join('\n')],
   );
-  const merged = useMemo(
-    () =>
-      areas.map((area) => {
-        if (!area) return;
-        const all = mergeSearches(area.all, area.keys.map((key) => results[key]));
-        const more = area.own.flatMap(({ keys }) =>
-          keys.flatMap((key) => results[key]?.data?.offers ?? []),
-        );
-        return { ...all, data: all.data && addOffers(all.data, more) };
-      }),
-    [areas, results],
-  );
+  const areas = useMemo(() => plans.map((plan, i) => {
+    if (!plan) return;
+    const queue = areaQueue(plan, results);
+    const capped = queue.size === searchBudget;
+    const own = (near[routeKeys[i]] ?? []).map((ends) => ({
+      code: ends.origin && ends.destination ? ends.origin + ' → ' + ends.destination :
+        ends.origin || ends.destination,
+      parts: closerSearch(plan.whole, ends),
+    }));
+    const automatic = [...queue.keys()];
+    if (plan.routes) {
+      for (const { parts } of own)
+        for (const part of parts) queue.set(JSON.stringify(part), part);
+    }
+    const keys = [...queue.keys()];
+    const merged = mergeSearches([...queue.values()], keys.map((key) => results[key]), plan.routes, capped);
+    const refinements = own.map(({ code, parts }) => ({
+      code, keys: parts.map((part) => JSON.stringify(part)),
+    }));
+    // On non-overlapping routes refinements never affect the original batch count.
+    if (!plan.routes && merged.data) {
+      const more = refinements.flatMap(({ keys }) => keys.flatMap((key) => results[key]?.data?.offers ?? []));
+      merged.data = addOffers(merged.data, more);
+    }
+    return { keys, automatic, own: refinements, merged };
+  }), [plans, near, results]);
 
   const pending: string[] = [];
   const selected: (FlightOffer | undefined)[] = [];
@@ -102,20 +105,24 @@ export function useFlightBoard(planned: FlightSearchRequest[], split: boolean, o
     if (active) pending.push(...keys.filter((k) => !results[k]));
     const looking = area?.own.filter((o) => o.keys.some((k) => !results[k])) ?? [];
     pending.push(...looking.flatMap((o) => o.keys.filter((k) => !results[k])));
-    const result = !active ? undefined : area ? merged[i] : results[key];
+    const result = !active ? undefined : area ? area.merged : results[key];
     const data = result?.data;
     const choice = choices[i];
-    const offer = choice
+    const repricing = choice && choice.currency !== plan.currency && choice.route === routeKeys[i];
+    const exact = choice && (!repricing || choice.service)
       ? data?.offers.find((o) =>
           key === choice.key ? o.id === choice.id : flightIdentity(o) === choice.identity,
         )
       : undefined;
+    const offer = exact ?? (repricing && choice.service
+      ? data?.offers.find((o) => serviceIdentity(o) === choice.service)
+      : undefined);
     selected.push(offer);
     const failed = keys.filter((k) => results[k]?.error);
     const progress: (AreaProgress & { retry: () => void }) | undefined =
-      merged[i]
+      area
         ? {
-            ...merged[i]!.progress,
+            ...area.merged.progress,
             closer: looking[0]?.code,
             retry: () => forget(failed),
           }
@@ -126,6 +133,8 @@ export function useFlightBoard(planned: FlightSearchRequest[], split: boolean, o
       at: result?.at,
       offer,
       enabled,
+      lost: repricing && active && !offer && !!data && !progress?.waiting &&
+        !progress?.closer && !progress?.failure,
       progress,
       error: missingToken ? '這班航班無法接續查詢，請改選前一段航班。' : result?.error,
       retry: missingToken ? undefined : () => forget(area ? failed : [key]),
@@ -138,10 +147,10 @@ export function useFlightBoard(planned: FlightSearchRequest[], split: boolean, o
     if (!pending.length) return;
     const timer = setTimeout(() => {
       // Single routes go first, so that the way back does not wait for the rest of an area.
-      const parts = new Set(areas.flatMap((area) => area?.keys ?? []));
+      const parts = new Set(areas.flatMap((area) => area?.automatic ?? []));
       for (const key of [...pending].sort((a, b) => +parts.has(a) - +parts.has(b))) {
         if (running.current.has(key)) continue;
-        if (parts.has(key) && running.current.size >= partsAtOnce) break;
+        if (running.current.size >= searchConcurrency) break;
         running.current.add(key);
         searchFlights(JSON.parse(key))
           .then((data) => setResults((prev) => ({ ...prev, [key]: { data, at: new Date() } })))
@@ -165,19 +174,26 @@ export function useFlightBoard(planned: FlightSearchRequest[], split: boolean, o
     if (selected[i] === offer) return;
     // Flights back from an area belong to the airport of the first flight.
     const next = split && (openJaw || !wide || i) ? [...choices] : choices.slice(0, i);
-    next[i] = { key: columns[i].key, id: offer.id, identity: flightIdentity(offer) };
+    next[i] = {
+      key: columns[i].key, id: offer.id, identity: flightIdentity(offer),
+      service: serviceIdentity(offer), currency: planned[i].currency, route: routeKeys[i],
+    };
     setChoices(next);
   }
   /** Search every leg again, even when the trip is one that was looked up before. */
   const refresh = () => setResults({});
   /** Look up all flights of the airport that is chosen in the list of an area. */
-  function lookCloser(i: number, ends: { origin: string; destination: string }) {
-    const code = ends[longerEnd(planned[i])];
-    if (code)
-      setNear((prev) => ({
-        ...prev,
-        [areaKeys[i]]: [...new Set([...(prev[areaKeys[i]] ?? []), code])],
-      }));
+  function lookCloser(i: number, ends: AirportEnds) {
+    if (!closerSearch(planned[i], ends).length) return;
+    setNear((prev) => {
+      const key = routeKeys[i];
+      const seen = prev[key] ?? [];
+      return seen.some((e) => e.origin === ends.origin && e.destination === ends.destination)
+        ? prev : { ...prev, [key]: [...seen, ends] };
+    });
   }
-  return { columns, requests, selected, select, refresh, lookCloser };
+  return {
+    columns, requests, selected, select, refresh, lookCloser,
+    routeKeys,
+  };
 }

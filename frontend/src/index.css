@@ -7,7 +7,19 @@
   --line: #dce4e2;
   --paper: #f9faf8;
   --orange: #fb8045;
-  --lift: 0 12px 40px #163d3514, 0 2px 6px #163d3509;
+  --control-height: 36px;
+  --chip-height: 34px;
+  --control-radius: 9px;
+  --panel-radius: 16px;
+  --panel-gap: 8px;
+  --panel-padding: 10px;
+  --outline: #cad7d5;
+  --hover: #f0f4f3;
+  --focus: #b54f0f;
+  --caution: #974511;
+  --danger: #ad2938;
+  --night: #5049a2;
+  --lift: 0 10px 36px #14362f21, 0 2px 6px #163d3509;
   font-family:
     'Helvetica Neue', Arial, 'PingFang TC', 'Noto Sans TC', 'Noto Sans CJK TC',
     'Microsoft JhengHei', sans-serif;
@@ -16,6 +28,12 @@
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
   font-variant-numeric: tabular-nums;
+}
+@media (pointer: coarse), (max-width: 640px) {
+  :root {
+    --control-height: 44px;
+    --chip-height: 44px;
+  }
 }
 * {
   box-sizing: border-box;
@@ -27,12 +45,15 @@ p,
 ul {
   margin: 0;
 }
+b,
+strong {
+  font-weight: 700;
+}
 body {
   min-width: 320px;
 }
 button,
-input,
-select {
+input {
   font: inherit;
   color: inherit;
   background: none;
@@ -41,7 +62,6 @@ select {
   min-width: 0;
 }
 button,
-select,
 input[type='checkbox'],
 input[type='range'] {
   cursor: pointer;
@@ -49,7 +69,6 @@ input[type='range'] {
 }
 button,
 a,
-.choice,
 .direct,
 .icon,
 .field-label,
@@ -67,21 +86,22 @@ a {
     background-color 0.16s,
     border-color 0.16s;
 }
-button:hover,
+button:where(:enabled:hover),
 a,
 .text-action {
   color: var(--teal);
 }
 button:disabled {
   opacity: 0.48;
-  cursor: default;
+  cursor: not-allowed;
 }
+summary:focus-visible,
+.field:has(input:focus-visible),
 button:focus-visible,
-select:focus-visible,
 a:focus-visible,
 input:focus-visible {
-  outline: 3px solid #e78041;
-  outline-offset: 3px;
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
 }
 svg {
   flex: none;
@@ -101,8 +121,8 @@ small {
   margin-inline: auto;
 }
 .icon {
-  width: 36px;
-  height: 36px;
+  width: var(--control-height);
+  height: var(--control-height);
   flex: none;
   border-radius: 50%;
   background: white;
@@ -112,12 +132,155 @@ small {
   color: var(--deep);
 }
 .popover {
-  position: absolute;
-  z-index: 10;
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: var(--panel-padding);
+  color: var(--ink);
   background: white;
   border: 1px solid var(--line);
-  border-radius: 16px;
-  box-shadow: 0 10px 36px #14362f26;
+  border-radius: var(--panel-radius);
+  box-shadow: var(--lift);
+  max-width: var(--available-width);
+  max-height: var(--available-height);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  text-align: left;
+}
+.popover :focus-visible {
+  outline-offset: -2px;
+}
+.filter-menu {
+  position: relative;
+  min-width: 0;
+  display: flex;
+}
+.filter-choice {
+  min-height: var(--control-height);
+  max-width: 100%;
+  padding-inline: 10px;
+  gap: 5px;
+  border: 1px solid var(--outline);
+  border-radius: var(--control-radius);
+  color: var(--deep);
+  background: white;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+}
+.filter-choice span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.filter-choice .choice-prefix {
+  color: var(--muted);
+  flex: none;
+}
+.filter-choice:where(:enabled:hover, [aria-expanded='true']) {
+  border-color: var(--teal);
+  background: var(--hover);
+}
+button[aria-expanded='true'] .choice-arrow {
+  transform: rotate(180deg);
+}
+:is(.filters, .departure-slots) .filter-choice {
+  padding-inline: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+}
+:is(.filters, .departure-slots) .filter-choice:is(.active, :enabled:hover, [aria-expanded='true']) {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+:is(.filters, .departure-slots) .filter-choice:not(.active):hover {
+  text-decoration-style: dotted;
+}
+.filter-panel {
+  width: max-content;
+  min-width: min(184px, var(--available-width));
+  max-height: min(420px, var(--available-height));
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.filter-panel.wide {
+  width: 380px;
+}
+.filter-choices {
+  display: grid;
+  gap: 4px;
+}
+.wide .filter-choices {
+  grid-template-columns: repeat(auto-fit, minmax(min(156px, 100%), 1fr));
+}
+.filter-choices button {
+  min-height: var(--control-height);
+  padding: 6px 10px;
+  border-radius: var(--control-radius);
+  justify-content: flex-start;
+  gap: 6px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.filter-choices button > span {
+  margin-right: auto;
+}
+/* The checkmark gets its own column so selecting an airline never shifts its fare. */
+.filter-choices:has(small) button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 16px;
+}
+.filter-choices:has(small) svg {
+  grid-column: 3;
+}
+.filter-choices small {
+  color: var(--muted);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.filter-choices button:enabled:hover {
+  background: var(--hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.filter-choices button[aria-selected='true'] {
+  background: var(--mint);
+  color: var(--deep);
+  font-weight: 700;
+}
+.filter-choice:disabled,
+.filter-choices button:disabled {
+  opacity: 1;
+  color: var(--muted);
+  background: var(--paper);
+}
+dialog {
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  box-shadow: var(--lift);
+  color: var(--ink);
+  padding: 0;
+}
+dialog::backdrop {
+  background: #0a202566;
+}
+/* Optical correction for bold CJK headings beside smaller controls. */
+:is(.tools, .leg-editor, .panel-heading) h2 {
+  position: relative;
+  top: 2px;
+}
+dialog h2, .tools h2 {
+  font-size: 19px;
+}
+.icon > svg {
+  width: 18px;
+  height: 18px;
 }
 .masthead {
   position: relative;
@@ -146,7 +309,6 @@ small {
     italic 800 21px/1 Arial,
     sans-serif;
   letter-spacing: -1px;
-  margin-top: 4px;
 }
 .utilities {
   gap: 30px;
@@ -155,7 +317,7 @@ small {
   font-size: 15px;
 }
 .utilities > button {
-  height: 42px;
+  height: max(42px, var(--control-height));
 }
 .utilities > button[aria-expanded='true'] {
   color: var(--teal);
@@ -183,7 +345,7 @@ small {
   grid-template-columns: 100%;
   width: 44px;
   padding: 0;
-  height: 42px;
+  height: max(42px, var(--control-height));
 }
 .quota-bar {
   display: block;
@@ -199,20 +361,14 @@ small {
   background: var(--teal);
 }
 .quota-bar.low i {
-  background: #b3261e;
+  background: var(--danger);
 }
 .quota-details {
-  display: none;
-  top: calc(100% + 7px);
-  right: 0;
-  width: 250px;
-  padding: 16px 18px;
-  font-size: 14px;
-}
-.quota:hover .quota-details,
-.quota:focus-within .quota-details {
   display: grid;
   gap: 14px;
+  width: 270px;
+  padding: 16px;
+  font-size: 14px;
 }
 .quota-details h2 {
   font-size: 15px;
@@ -231,40 +387,31 @@ small {
   color: var(--muted);
 }
 .tools {
-  top: calc(100% + 7px);
-  right: 0;
   width: min(350px, 90vw);
-  max-height: 70vh;
-  overflow: auto;
-  padding: 18px 22px;
+  padding: 16px 20px;
 }
 .tools header,
 .saved,
-.tools label,
+.setting,
 .calendar-heading,
 .explore header,
 .multi-actions,
 .results-top,
-.limits,
-.timeline header,
+.panel-heading,
 .total {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
 }
-.tools h2,
-.timeline h2 {
+.panel-heading h2 {
   font-size: 19px;
 }
-.tools label {
+.setting {
   margin-top: 15px;
 }
-.tools label select {
+.setting .filter-menu {
   margin-left: auto;
-  padding: 8px 12px;
-  border-radius: 7px;
-  background: var(--paper);
 }
 .tools p,
 .history small {
@@ -275,6 +422,9 @@ small {
 .tools p,
 .tools .text-action {
   margin-top: 15px;
+}
+.tools .text-action {
+  padding-inline: 0;
 }
 .saved,
 .history {
@@ -357,6 +507,7 @@ small {
   align-items: center;
 }
 .search-options {
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 12px;
   margin-bottom: 21px;
@@ -366,65 +517,43 @@ small {
   align-items: center;
   gap: 12px;
 }
-.trip-row .map-button {
-  min-height: 45px;
-  padding: 0 16px;
-  border-radius: 12px;
-  font-size: 15px;
-  font-weight: 600;
-}
 .trip-tabs {
   gap: 3px;
   border-radius: 12px;
   padding: 4px;
-  background: #f0f4f3;
+  background: var(--hover);
 }
 .trip-tabs button {
+  white-space: nowrap;
   font-size: 15px;
   font-weight: 600;
-  min-height: 37px;
+  min-height: var(--control-height);
   padding: 0 17px;
   color: #526668;
-  border-radius: 9px;
-}
-.trip-tabs button[aria-pressed='true'] {
-  background: var(--teal);
-  color: white;
+  border-radius: var(--control-radius);
 }
 .trip-tabs button[aria-pressed='false']:hover {
   background: #e1eae7;
 }
 .preferences {
-  gap: 24px;
-  font-size: 15px;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
   font-weight: 500;
 }
-.choice {
-  position: relative;
-  gap: 6px;
-}
-.choice svg:last-child {
-  margin-left: -23px;
-  pointer-events: none;
-}
-.choice select {
-  appearance: none;
-  padding: 7px 22px 7px 0;
-  field-sizing: content;
-}
-.choice:hover,
 .direct:hover {
   color: var(--teal);
 }
 .direct {
+  min-height: var(--control-height);
   cursor: pointer;
   padding-left: 23px;
   border-left: 1px solid var(--line);
 }
 .direct input {
   margin: 0;
-  width: 17px;
-  height: 17px;
+  width: 18px;
+  height: 18px;
 }
 .journey-row {
   align-items: stretch;
@@ -460,7 +589,7 @@ small {
   flex-direction: column;
   gap: 5px;
   cursor: pointer;
-  border: 1px solid #cad7d5;
+  border: 1px solid var(--outline);
   width: 100%;
   height: 85px;
   border-radius: 13px;
@@ -529,16 +658,16 @@ small {
   outline: none;
   cursor: pointer;
 }
-.airport input:focus {
+.airport .open input {
   opacity: 1;
   cursor: text;
 }
-.airport .field:focus-within {
+.airport .field.open {
   padding-bottom: 36px;
 }
 .swap {
   z-index: 2;
-  border: 1px solid #cad7d5;
+  border: 1px solid var(--outline);
   position: absolute;
   top: 50%;
   left: 50%;
@@ -553,11 +682,12 @@ small {
 .choose {
   background: var(--teal);
   color: white;
-  border-radius: 12px;
+  border-radius: var(--control-radius);
+  min-height: var(--control-height);
   font-weight: 700;
 }
-.primary:hover,
-.choose:hover {
+.primary:enabled:hover,
+.choose:enabled:hover {
   background: var(--deep);
   color: white;
 }
@@ -581,11 +711,8 @@ small {
   visibility: hidden;
 }
 .airport-panel {
-  top: calc(100% + 8px);
   width: min(660px, calc(100vw - 32px));
-  max-height: min(420px, 60vh);
-  overflow: auto;
-  padding: 10px;
+  max-height: min(480px, var(--available-height));
 }
 .airport-status {
   padding: 14px;
@@ -606,7 +733,8 @@ small {
 }
 .region-tabs button {
   flex: none;
-  padding: 9px 10px;
+  min-height: var(--control-height);
+  padding: 7px 10px;
   font-size: 15px;
   font-weight: 500;
   border-bottom: 2px solid transparent;
@@ -620,15 +748,16 @@ small {
   font-weight: 700;
 }
 .map-button {
+  min-height: var(--control-height);
   flex: none;
   display: flex;
   align-items: center;
   gap: 6px;
   padding: 7px 11px;
-  border: 1px solid #cad7d5;
-  border-radius: 9px;
+  border: 1px solid var(--outline);
+  border-radius: var(--control-radius);
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--teal);
 }
 .map-button:hover {
@@ -644,7 +773,7 @@ small {
   display: block;
   padding: 9px 12px;
   border: 1px solid #b9d8d1;
-  border-radius: 9px;
+  border-radius: var(--control-radius);
   background: var(--mint);
   text-align: left;
 }
@@ -661,10 +790,6 @@ small {
 .main-places button:hover {
   border-color: var(--teal);
 }
-.main-places button[aria-pressed='true'] {
-  background: var(--teal);
-  border-color: var(--teal);
-}
 .main-places button[aria-pressed='true'] * {
   color: white;
 }
@@ -674,13 +799,14 @@ small {
   gap: 2px;
   margin-top: 10px;
   padding: 8px;
-  border-radius: 9px;
+  border-radius: var(--control-radius);
   background: #f1f6f5;
 }
 .region-places button {
+  min-height: var(--control-height);
   justify-content: start;
   padding: 8px;
-  border-radius: 7px;
+  border-radius: var(--control-radius);
   font-size: 14px;
   line-height: 1.35;
   text-align: left;
@@ -688,10 +814,6 @@ small {
 .region-places button:hover {
   background: white;
   color: var(--teal);
-}
-.region-places button[aria-pressed='true'] {
-  background: var(--teal);
-  color: white;
 }
 .area-places {
   display: flex;
@@ -706,7 +828,8 @@ small {
   color: var(--muted);
 }
 .area-places button {
-  padding: 6px 12px;
+  min-height: var(--chip-height);
+  padding: 5px 12px;
   border: 1px solid #b9d8d1;
   border-radius: 999px;
   font-size: 14px;
@@ -717,10 +840,22 @@ small {
   border-color: var(--teal);
   background: var(--mint);
 }
-.area-places button[aria-pressed='true'] {
-  background: var(--teal);
+:is(.trip-tabs, .main-places, .region-places, .area-places, .airport-chips, .time-presets) button[aria-pressed='true'] {
   border-color: var(--teal);
+  background: var(--teal);
   color: white;
+}
+:is(.main-places, .region-places, .area-places, .airport-chips, .time-presets) button[aria-pressed='true']::before {
+  content: '';
+  width: 5px;
+  height: 10px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-1px) rotate(45deg);
+}
+.main-places button[aria-pressed='true']::before {
+  float: right;
+  margin: 6px 1px 0 5px;
 }
 .city-row,
 .airport-row {
@@ -739,9 +874,14 @@ small {
   color: #8fa09f;
 }
 .airport-row {
+  min-height: var(--control-height);
   padding-left: 38px;
-  border-radius: 9px;
+  border-radius: var(--control-radius);
   cursor: pointer;
+}
+.airport-row:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .airport-row > span {
   flex: 1;
@@ -818,13 +958,14 @@ small {
   flex: none;
   padding: 3px 9px;
   border-radius: 999px;
-  background: #f0f4f3;
+  background: var(--hover);
   font-size: 13px;
   font-style: normal;
   color: var(--muted);
 }
 .airport-row[aria-selected='true'] {
   background: var(--mint);
+  box-shadow: inset 3px 0 var(--teal);
 }
 .airport-panel mark {
   background: none;
@@ -837,16 +978,8 @@ small {
   max-width: none;
   max-height: none;
   margin: auto;
-  padding: 0;
-  border: 0;
-  border-radius: 18px;
   background: #d3e8e8;
-  color: var(--ink);
-  box-shadow: 0 24px 80px #0a202559;
   overflow: hidden;
-}
-.map-dialog::backdrop {
-  background: #0a202580;
 }
 .map-canvas {
   position: absolute;
@@ -858,7 +991,7 @@ small {
   opacity: 1;
 }
 .map-canvas .maplibregl-canvas:focus-visible {
-  outline: 3px solid var(--teal);
+  outline: 2px solid var(--focus);
   outline-offset: -3px;
 }
 .map-route {
@@ -869,14 +1002,22 @@ small {
   width: min(520px, calc(100% - 88px));
   border-radius: 14px;
   background: white;
-  box-shadow: 0 6px 24px #14362f2e;
+  box-shadow: var(--lift);
+}
+.map-route [role='alert'] {
+  display: block;
+  padding: 0 14px 12px;
+  color: var(--danger);
+}
+.map-route h2 {
+  margin: 12px 16px 0;
 }
 .map-route .trip-tabs {
   margin: 10px 12px 0;
 }
 .map-route .trip-tabs button {
   flex: 1;
-  min-height: 34px;
+  min-height: var(--control-height);
 }
 .map-legs {
   display: flex;
@@ -886,6 +1027,7 @@ small {
   padding: 6px 8px 0;
 }
 .map-legs button {
+  min-height: var(--control-height);
   flex: none;
   padding: 6px 12px;
   border-radius: 8px;
@@ -960,7 +1102,7 @@ small {
   top: calc(50% - 16px);
   width: 32px;
   height: 32px;
-  border: 1px solid #cad7d5;
+  border: 1px solid var(--outline);
   border-radius: 50%;
   background: white;
   color: var(--teal);
@@ -1030,12 +1172,10 @@ small {
   z-index: 2;
   border-radius: 12px;
   background: white;
-  box-shadow: 0 6px 24px #14362f2e;
+  box-shadow: var(--lift);
 }
 .map-close {
   top: 16px;
-  width: 44px;
-  height: 44px;
 }
 .map-zoom {
   bottom: 78px;
@@ -1045,7 +1185,7 @@ small {
 .map-zoom .icon {
   border-radius: 0;
   width: 44px;
-  height: 42px;
+  height: max(42px, var(--control-height));
 }
 .map-zoom .icon + .icon {
   border-top: 1px solid var(--line);
@@ -1067,7 +1207,7 @@ small {
   padding: 0 6px;
   border-radius: 12px;
   background: white;
-  box-shadow: 0 6px 24px #14362f2e;
+  box-shadow: var(--lift);
 }
 .map-bar .region-tabs button {
   min-height: 44px;
@@ -1079,12 +1219,12 @@ small {
   gap: 8px;
 }
 .map-undo {
-  min-height: 44px;
+  min-height: var(--control-height);
   padding: 0 14px;
-  border-radius: 12px;
+  border-radius: var(--control-radius);
   background: white;
   font-weight: 500;
-  box-shadow: 0 6px 24px #14362f2e;
+  box-shadow: var(--lift);
 }
 .map-actions button:disabled {
   background: #edf2f1;
@@ -1092,9 +1232,8 @@ small {
   cursor: default;
 }
 .map-bar .primary {
-  min-height: 44px;
   padding: 0 26px;
-  box-shadow: 0 6px 24px #14362f2e;
+  box-shadow: var(--lift);
 }
 .map-status {
   position: absolute;
@@ -1174,7 +1313,7 @@ small {
 .map-pin span,
 .map-tip span {
   display: block;
-  border-radius: 9px;
+  border-radius: var(--control-radius);
   padding: 5px 10px;
   font-size: 14px;
 }
@@ -1239,14 +1378,8 @@ small {
   }
 }
 .calendar {
-  top: calc(100% + 8px);
-  right: 0;
-  width: min(344px, 90vw);
-  padding: 14px 16px;
-}
-.calendar.from-left {
-  right: auto;
-  left: 0;
+  width: 360px;
+  padding: 14px;
 }
 .calendar-heading {
   color: var(--teal);
@@ -1277,7 +1410,7 @@ small {
 }
 .calendar-months > div > strong {
   display: block;
-  line-height: 36px;
+  line-height: var(--control-height);
   text-align: center;
 }
 .calendar-grid {
@@ -1292,8 +1425,8 @@ small {
   color: var(--muted);
 }
 .calendar-grid button {
-  height: 37px;
-  border-radius: 7px;
+  height: var(--control-height);
+  border-radius: var(--control-radius);
   font-size: 15px;
 }
 .calendar-grid button:enabled:hover {
@@ -1485,8 +1618,7 @@ small {
   .trip-tabs button {
     padding-inline: 12px;
   }
-  .preferences,
-  .choice select {
+  .preferences {
     font-size: 14px;
   }
   .preferences {
@@ -1548,10 +1680,10 @@ small {
     display: none;
   }
   .utilities {
-    gap: 12px;
+    gap: 5px;
   }
   .utilities > button {
-    min-width: 32px;
+    min-width: var(--control-height);
   }
   .hero {
     min-height: 225px;
@@ -1600,7 +1732,7 @@ small {
     gap: 22px;
   }
   .direct {
-    margin-left: auto;
+    margin-left: 0;
   }
   .journey-row.multi {
     grid-template-columns: 1fr 36px;
@@ -1630,11 +1762,8 @@ small {
     bottom: 7px;
     font-size: 16px;
   }
-  .airport .field:focus-within {
+  .airport .field.open {
     padding-bottom: 30px;
-  }
-  .calendar {
-    width: min(100%, 350px);
   }
   .explore,
   .ideas {
@@ -1704,27 +1833,12 @@ small {
   .preferences {
     gap: 9px;
   }
-  .choice {
-    gap: 3px;
-  }
-  .choice > svg:first-child {
-    width: 15px;
-  }
-  .choice svg:last-child {
-    margin-left: -18px;
-  }
-  .choice select {
-    padding-right: 17px;
-  }
   .direct {
     padding: 0;
     border: none;
     gap: 5px;
   }
-  .direct input {
-    width: 15px;
-    height: 15px;
-  }
+
   .search-button {
     min-height: 52px;
     font-size: 17px;
@@ -1785,11 +1899,7 @@ small {
   }
 }
 @media (max-width: 375px) {
-  .choice > svg:first-child {
-    display: none;
-  }
-  .preferences,
-  .choice select {
+  .preferences {
     font-size: 13px;
   }
   .field-value {

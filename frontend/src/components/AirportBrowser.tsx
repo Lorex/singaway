@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Globe } from 'lucide-react';
+import { Map as MapIcon } from 'lucide-react';
 import { shortcuts } from '../data/areas';
 import { placeParts, regions } from '../data/regions';
 import { visaFree, visaSource } from '../data/visaFree';
@@ -37,8 +37,8 @@ export function AirportBrowser({ code, areas, fallback, onSelect, onOpenMap }: P
           ))}
         </div>
         <button type="button" className="map-button" onClick={onOpenMap}>
-          <Globe size={16} aria-hidden="true" />
-          世界地圖
+          <MapIcon size={16} aria-hidden="true" />
+          點地圖
         </button>
       </div>
       {region ? (

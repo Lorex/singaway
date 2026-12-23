@@ -42,10 +42,10 @@ it('keeps pieces, combined limits and paid add-ons distinct in compact labels', 
   assert.equal(display.reference, true);
   assert.equal(compactBaggage('', '託運總重 15 kg').hold, '15 kg');
   assert.equal(compactBaggage('', '含 2 件免費託運行李，總重 30 kg（參考）').hold, '2 件共 30 kg');
-  assert.equal(compactBaggage('', '第 1 件託運行李（20 kg） 另付 TWD 900').hold, '另購');
-  assert.equal(compactBaggage('不含隨身行李', '不含託運行李', guide).hand, '無');
+  assert.equal(compactBaggage('', '第 1 件託運行李（20 kg） 另付 TWD 900').hold, '需加購');
+  assert.equal(compactBaggage('不含隨身行李', '不含託運行李', guide).hand, '不含');
   assert.equal(compactBaggage('含 1 件隨身行李 8 kg', '', guide).hand, '1 × 8 kg');
-  assert.equal(compactBaggage('', '').hold, 'N/A');
+  assert.equal(compactBaggage('', '').hold, '未提供');
   assert.equal(referenceFields(guide).personal, '40 × 30 × 10 cm');
 });
 
@@ -85,11 +85,11 @@ it('shows the range of a cabin only for a complete fare family set and defers to
   assert.equal(lookup(), '1–2 × 23 kg');
   assert.equal(lookup([], '標準'), '2 × 23 kg');
   assert.equal(lookup(['1st checked bag free']), '1 × 23 kg');
-  assert.equal(lookup(['No free checked bags']), '無');
-  assert.equal(lookup(['1st checked bag: 100']), '另購');
-  assert.equal(lookup([], undefined, { ...ci, rules: ci.rules.slice(1) }), 'N/A');
+  assert.equal(lookup(['No free checked bags']), '不含');
+  assert.equal(lookup(['1st checked bag: 100']), '需加購');
+  assert.equal(lookup([], undefined, { ...ci, rules: ci.rules.slice(1) }), '未提供');
   const zero = ci.rules.map((r, i) => (i ? r : { ...r, pieces: 0, kgEach: null! }));
-  assert.equal(lookup([], undefined, { ...ci, rules: zero }), '無');
+  assert.equal(lookup([], undefined, { ...ci, rules: zero }), '不含');
 });
 
 it('answers by cabin alone for uniform, pooled, booking-class and mixed allowances', () => {
@@ -106,10 +106,10 @@ it('answers by cabin alone for uniform, pooled, booking-class and mixed allowanc
   });
   assert.equal(hold([rule('A', 2, 23, null), rule('B', 2, 23, null)]), '2 × 23 kg');
   assert.equal(hold([rule('A', null, null, 20), rule('B', null, null, 30)]), '20–30 kg');
-  assert.equal(hold([rule('A', 0, null, null), rule('B', null, null, 20)]), '無');
-  assert.equal(hold([rule('A', 0, null, null), rule('B', 0, null, null)]), '無');
+  assert.equal(hold([rule('A', 0, null, null), rule('B', null, null, 20)]), '不含');
+  assert.equal(hold([rule('A', 0, null, null), rule('B', 0, null, null)]), '不含');
   assert.equal(hold([rule('A', 1, 23, null), rule('B', 2, 32, null)]), '1–2 件');
-  assert.equal(hold([rule('A', 1, 23, null), rule('B', null, null, 30)]), 'N/A');
+  assert.equal(hold([rule('A', 1, 23, null), rule('B', null, null, 30)]), '未提供');
   const classes = [
     { ...rule('Y', 2, 23, null), rbd: true },
     { ...rule('V', 1, 23, null), rbd: true },
@@ -154,7 +154,7 @@ it('states no checked bag when the lowest fare has none, and names the fares tha
   const lookup = (g: BaggageGuide, baggagePrices: string[] = [], optionTitle?: string) =>
     checkedAllowance(fareTerms({ ...ticket, baggagePrices }), g, { ...ticket, optionTitle }).checked;
   const unknown = lookup(uo);
-  assert.equal(compactBaggage('', unknown, uo).hold, '無');
+  assert.equal(compactBaggage('', unknown, uo).hold, '不含');
   assert.equal(faresWithBags(unknown, uo), '隨心飛含 1 × 20 kg，無憂飛含 1 × 32 kg');
   // A named fare or the seller's own terms decide on their own.
   assert.equal(compactBaggage('', lookup(uo, [], 'Essential'), uo).hold, '1 × 20 kg');
@@ -162,7 +162,7 @@ it('states no checked bag when the lowest fare has none, and names the fares tha
   const seller = baggageText(lookup(uo, ['1st checked bag free']), 'TWD');
   assert.equal(compactBaggage('', seller, uo).hold, '1 件');
   // Nothing published is still unknown.
-  assert.equal(compactBaggage('', lookup({ ...uo, rules: [] })).hold, 'N/A');
+  assert.equal(compactBaggage('', lookup({ ...uo, rules: [] })).hold, '未提供');
   const promo = { ...uo, rules: uo.rules.slice(0, 1) };
   assert.equal(faresWithBags(lookup(promo), promo), '其他票種請核對票面');
   // With one name for each fare known, its translations are left out.

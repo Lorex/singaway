@@ -6,8 +6,10 @@ import type {
   ProviderId,
 } from '../types/flight';
 import type { SearchFormValues } from '../components/SearchForm';
-import { regions } from '../data/regions';
+import { airportsPerSearch, busy, overlaps, sharesAirport, splitOverlap } from './overlap';
 import { countryOf, isArea, placeCodes, routeCodes } from './places';
+
+export { airportsPerSearch } from './overlap';
 
 export function mixedCabins(values: SearchFormValues) {
   return (
@@ -17,13 +19,13 @@ export function mixedCabins(values: SearchFormValues) {
   );
 }
 
-/** Whether a round trip has an area abroad, to arrive in one city and leave from another. */
-export const hasOpenJaw = ({ tripType, origin, destination }: SearchFormValues) =>
-  tripType === 'round_trip' &&
-  [origin, destination].some((place) => {
-    const codes = placeCodes(place);
-    return codes.length > 1 && countryOf(codes[0]) !== 'TW';
-  });
+export function hasOpenJaw({ tripType, origin, destination }: SearchFormValues) {
+  if (tripType !== 'round_trip') return false;
+  const from = placeCodes(origin);
+  const to = placeCodes(destination);
+  return [from, to].some((codes) => codes.length > 1 && countryOf(codes[0]) !== 'TW') ||
+    ((from.length > 1 || to.length > 1) && sharesAirport({ origin: from.join(), destination: to.join() }));
+}
 
 export function planSearch(values: SearchFormValues, provider: ProviderId) {
   const {
@@ -83,10 +85,7 @@ export function planSearch(values: SearchFormValues, provider: ProviderId) {
   return { legs, requests, split, openJaw };
 }
 
-/**
- * The same journey as one ticket between the airports of the chosen flights. Far away this is
- * often much cheaper than a ticket for each way, close by it rarely is.
- */
+/** A combined search can still return separate tickets. */
 export function asOneTicket(
   values: SearchFormValues,
   [out, back]: (FlightOffer | undefined)[],
@@ -105,15 +104,12 @@ export function asOneTicket(
   };
 }
 
-/** Google Flights finds nothing at all when either end has more airports than this. */
-export const airportsPerSearch = 10;
 
 /** Whether either end is a list of airports. */
 export function isWide({ origin, destination }: FlightSearchRequest) {
   return !!origin?.includes(',') || !!destination?.includes(',');
 }
 
-const busy = new Set(regions.flatMap((r) => r.main));
 /** An answer holds 300 flights. Beyond about this many routes, cheap flights are left out. */
 const routesPerSearch = 40;
 
@@ -128,6 +124,7 @@ export const longerEnd = ({ origin = '', destination = '' }: FlightSearchRequest
 
 /** The searches that together cover every airport at both ends, the busiest airports first. */
 export function splitSearch(request: FlightSearchRequest): FlightSearchRequest[] {
+  if (request.origin && request.destination && overlaps(request)) return splitOverlap(request);
   if (!isWide(request)) return [request];
   const end = longerEnd(request);
   const other = end === 'origin' ? 'destination' : 'origin';
@@ -191,4 +188,15 @@ export function ticketTotal(offers: Pick<FlightOffer, 'currency' | 'price'>[]) {
   if (!offers.length) return null;
   if (offers.some((o) => o.price === null || o.currency !== offers[0].currency)) return null;
   return offers.reduce((sum, o) => sum + o.price!, 0);
+}
+
+// Repricing may adjust the times or tokens. Match every connection by local service date.
+export function serviceIdentity(offer: FlightOffer) {
+  if (!offer.segments.length || offer.segments.some((s) => !s.flightNumber?.trim())) return;
+  return JSON.stringify(offer.segments.map((s) => [
+    s.flightNumber.replace(/\s/g, '').toUpperCase(),
+    s.departureTime.slice(0, 10),
+    s.originCode,
+    s.destinationCode,
+  ]));
 }

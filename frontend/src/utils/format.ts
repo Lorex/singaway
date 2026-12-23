@@ -1,7 +1,10 @@
 import airportNames from '../data/airportNames.json';
 
 type DeparturePeriod = 'morning' | 'afternoon' | 'evening' | 'redeye';
-export type TimeSlot = DeparturePeriod | 'all' | 'prefer_redeye' | 'exclude_evening' | 'exclude_morning';
+export type NamedSlot = DeparturePeriod | 'all' | 'prefer_redeye' | 'exclude_evening' | 'exclude_morning';
+/** A range that the user set, such as 09:00-13:30. */
+export type CustomSlot = `${number}:${number}-${number}:${number}`;
+export type TimeSlot = NamedSlot | CustomSlot;
 
 /** City and short airport name. The airport is left out where it is the city followed by 機場. */
 const names: Record<string, string> = airportNames;
@@ -22,7 +25,7 @@ export function getAirportNameZh(code: string): string {
 
 export function formatPrice(price: number | null, currency: string): string {
   if (price === null) {
-    return 'N/A';
+    return '未提供';
   }
   try {
     return new Intl.NumberFormat('zh-TW', {
@@ -45,12 +48,7 @@ export function formatDuration(minutes: number): string {
 }
 
 export function formatDurationCompact(minutes: number): string {
-  const safe = Math.max(0, Math.round(minutes));
-  const h = Math.floor(safe / 60);
-  const m = safe % 60;
-  if (h === 0) return `${m}m`;
-  if (m === 0) return `${h}h`;
-  return `${h}h ${m}m`;
+  return formatDuration(minutes).replaceAll(' ', '');
 }
 
 export function getTimeOfDayRange(
@@ -72,14 +70,6 @@ export function getTimeOfDayRange(
     endPct,
     wrapsMidnight: arr < dep,
   };
-}
-
-export function matchesDepartureSlot(slot: TimeSlot, period: DeparturePeriod | null) {
-  if (slot === 'all' || slot === 'prefer_redeye') return true;
-  if (!period) return false;
-  if (slot === 'exclude_evening') return period !== 'evening';
-  if (slot === 'exclude_morning') return period !== 'morning';
-  return period === slot;
 }
 
 export function getDepartureTimeSlot(datetime: string): DeparturePeriod | null {
