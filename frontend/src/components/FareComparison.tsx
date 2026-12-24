@@ -1,3 +1,4 @@
+import { fareRows } from '../utils/fareRows';
 import { useModal } from './useModal';
 import { FarePrice } from './FarePrice';
 import { useLayoutEffect, useRef, useState } from 'react';
@@ -25,6 +26,7 @@ interface Props {
   focused: number;
   adults: number;
   direction?: string;
+  route: string;
   fallbackUrl: string | null;
   baggage?: BookingOptionsResponse['baggagePolicies'];
   guides?: BaggageGuides;
@@ -65,6 +67,7 @@ export function FareComparison({
   focused,
   adults,
   direction,
+  route,
   fallbackUrl,
   baggage,
   guides,
@@ -106,7 +109,15 @@ export function FareComparison({
           : formatPrice(ticket.estimatedPhoneServiceFee, currency),
     };
   });
-  const labels = Object.keys(rows[0] ?? {}) as (keyof (typeof rows)[number])[];
+  const fields = fareRows(rows);
+  const [hideSame, setHideSame] = useState(false);
+  const shown = fields.filter((field) => !hideSame || !field.identical);
+  // A single leg of a split ticket must never be marked cheaper than a whole itinerary.
+  const comparable = columns.every(({ leg, ticket }) =>
+    leg === undefined && ticket.currency === currency,
+  );
+  const lowest = comparable && options.length > 1
+    ? Math.min(...options.map((opt) => opt.price ?? Infinity)) : null;
   useLayoutEffect(() => {
     const table = scroller.current!;
     const target = table.querySelector<HTMLElement>('[data-option="' + focused + '"]');
@@ -148,7 +159,7 @@ export function FareComparison({
             <h2 id="fare-heading">{direction}方案與費用</h2>
             <p>
               {mock && '模擬資料 · '}
-              {currency} · 票價未加計自選服務
+              {route} · {currency} · {adults} 人 · 未加計自選服務
             </p>
           </div>
           <div className="fare-nav">
@@ -171,6 +182,16 @@ export function FareComparison({
             <X size={18} />
           </button>
         </header>
+        <div className="fare-tools">
+          <span>{options.length} 個方案</span>
+          {columns.length > 1 && fields.some((field) => field.identical) && (
+            <label>
+              <input type="checkbox" checked={hideSame} onChange={(e) => setHideSame(e.target.checked)} />
+              隱藏相同項目
+            </label>
+          )}
+          {navigation.next && <span className="fare-more">向右捲動查看更多</span>}
+        </div>
         <div className="fare-scroll" ref={scroller} tabIndex={0} aria-label="各票價方案">
           <table>
             <thead>
@@ -203,6 +224,7 @@ export function FareComparison({
                           />
                         ))}
                         {ticket.bookWith}
+                        {ticket.price !== null && ticket.price === lowest && <small className="dk-badge">最低</small>}
                       </div>
                       {(options[index].separateTickets || split) && (
                         <small>{direction ? direction + ' · ' : ''}分開開票</small>
@@ -227,31 +249,38 @@ export function FareComparison({
               </tr>
             </thead>
             <tbody>
-              {labels.map((label) => {
-                if (!rows.some((row) => row[label] && row[label] !== '未提供')) return null;
-                return (
-                  <tr key={label}>
-                    <th scope="row">{label}</th>
-                    {rows.map((row, i) => (
-                      <td
-                        key={i}
-                        className={[
-                          columns[i].index === focused && 'highlight',
-                          /費|報價/.test(label) && 'amount',
-                        ].filter(Boolean).join(' ')}
-                      >
-                        {row[label] && row[label] !== '未提供' ? (
-                          <span className={isPoor(row[label]) ? 'is-poor' : undefined}>
-                            {row[label]}
-                          </span>
-                        ) : (
-                          <span className="no-data">未提供</span>
-                        )}
-                      </td>
-                    ))}
-                  </tr>
-                );
-              })}
+              {shown.length === 0 && (
+                <tr>
+                  <th scope="row">票規</th>
+                  <td colSpan={columns.length}>
+                    <span role="status">
+                      {fields.length ? '已列出的項目都相同，可取消勾選查看。' : '平台未提供可比較的項目。'}
+                    </span>
+                  </td>
+                </tr>
+              )}
+              {shown.map(({ label, values }) => (
+                <tr key={label}>
+                  <th scope="row">{label.replace('隨身行李', '手提行李')}</th>
+                  {values.map((value, i) => (
+                    <td
+                      key={i}
+                      className={[
+                        columns[i].index === focused && 'highlight',
+                        /費|報價/.test(label) && 'amount',
+                      ].filter(Boolean).join(' ')}
+                    >
+                      {value !== '未提供' ? (
+                        <span className={isPoor(value) ? 'is-poor' : undefined}>
+                          {value}
+                        </span>
+                      ) : (
+                        <span className="no-data">未提供</span>
+                      )}
+                    </td>
+                  ))}
+                </tr>
+              ))}
             </tbody>
           </table>
         </div>
@@ -268,7 +297,7 @@ export function FareComparison({
                 '（' + { low: '偏低', typical: '一般', high: '偏高' }[insights.priceLevel] + '）'}
             </span>
           )}
-          <span>僅列出至少一個方案有提供資料的項目</span>
+          <span>「未提供」代表平台未列明，請核對票面。</span>
         </footer>
       </section>
     </dialog>

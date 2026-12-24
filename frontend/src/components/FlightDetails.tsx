@@ -90,7 +90,7 @@ function Connection({ offer, index }: { offer: FlightOffer; index: number }) {
 }
 
 function Baggage({ offer }: { offer: FlightOffer }) {
-  const { quotes, loading, error, direction, leg } = useBookingQuotes(offer, true);
+  const { quotes, loading, error, direction, leg, preview } = useBookingQuotes(offer, true);
   const { carry, checked, guide } = baggageSummary(offer, quotes, direction, leg);
   const { hand, hold } = compactBaggage(carry, checked, guide);
   const status = loading ? '查詢中…' : error ? '票規查詢失敗' : '未提供';
@@ -99,12 +99,14 @@ function Baggage({ offer }: { offer: FlightOffer }) {
     <HoverInfo
       className="route-baggage"
       label={'手提 ' + hand + '，託運 ' + checkedLabel}
+      title={preview ? '行李額度 · 單程預查' : '行李額度'}
+      context={[
+        offer.airlines.map(shortAirlineName).join(' / '),
+        offer.segments.map((s) => s.flightNumber).join(' / '),
+        cabinSummary(offer.segments),
+      ].filter(Boolean).join(' · ')}
       content={
         <BaggageInfo
-          title={[
-            offer.airlines.map(shortAirlineName).join(' / '),
-            cabinSummary(offer.segments),
-          ].join(' ')}
           carry={carry}
           checked={checked}
           guide={guide}
@@ -150,6 +152,9 @@ function FlightNumbers({
     <span className="route-numbers">
       {showAirline && <span>{shortAirlineName(segment.airline)} </span>}
       <b>{segment.flightNumber}</b>
+      {segment.operatedBy && segment.operatedBy !== segment.airline && (
+        <small>實際執飛 {segment.operatedBy}</small>
+      )}
       <OtherNumbers label="共掛" numbers={codeshares} />
       <OtherNumbers label="銷售" numbers={marketing} />
     </span>
@@ -199,6 +204,7 @@ function FlightDetailContent({ offer }: { offer: FlightOffer }) {
                 <div className="route-heading">
                   {connecting && <b className="leg-tag">第 {i + 1} 段</b>}
                   <FlightNumbers segment={segment} showAirline={offer.airlines.length > 1} />
+                  {i === 0 && offer.isBest && <small className="dk-badge">供應商推薦行程</small>}
                 </div>
                 <div className="route-path">
                   <AirportStop segment={segment} start={start} operation={op} />

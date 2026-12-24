@@ -47,19 +47,20 @@ export function FlightAmenities({ offer, name }: { offer: FlightOffer; name: str
     <HoverInfo
       className="amenity-icons"
       label={name + ' 機上服務'}
+      title="機上服務"
+      context={[name, segments.length === 1 && segments[0].flightNumber, cabinSummary(segments)]
+        .filter(Boolean).join(' · ')}
       content={
         segments.length === 1 ? (
-          <>
-            <strong>
-              {name} {cabinSummary(segments)}
-            </strong>
-            <ServiceList items={[...flights[0], ...shared]} />
-          </>
+          <ServiceList items={[...flights[0], ...shared]} />
         ) : (
           <>
-            {flights.some((items) => items.length > 0) && flights.map((items, i) => (
+            {flights.map((items, i) => (
               <section key={i}>
-                <strong className="leg-tag">第 {i + 1} 段</strong>
+                <div className="tip-leg">
+                  <b>{segments[i].flightNumber || '第 ' + (i + 1) + ' 段'}</b>
+                  <span>{segments[i].originCode} → {segments[i].destinationCode}</span>
+                </div>
                 {items.length ? (
                   <ServiceList items={items} />
                 ) : (
@@ -69,7 +70,7 @@ export function FlightAmenities({ offer, name }: { offer: FlightOffer; name: str
             ))}
             {!!shared.length && (
               <section>
-                <strong className="leg-tag">全程</strong>
+                <div className="tip-leg"><b>全程</b></div>
                 <ServiceList items={shared} />
               </section>
             )}

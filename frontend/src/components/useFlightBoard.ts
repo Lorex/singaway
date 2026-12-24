@@ -3,7 +3,7 @@ import { searchConcurrency, searchFlights } from '../api/client';
 import type { FlightOffer, FlightSearchRequest, FlightSearchResponse } from '../types/flight';
 import { flightIdentity, serviceIdentity, flownRoute, isWide } from '../utils/flightPlan';
 import { addOffers, areaPlan, areaQueue, closerSearch, mergeSearches, type AirportEnds, type AreaProgress } from '../utils/areaSearch';
-import { searchBudget } from '../utils/overlap';
+import { searchBudget, sharesAirport } from '../utils/overlap';
 
 interface Result {
   data?: FlightSearchResponse;
@@ -55,8 +55,8 @@ export function useFlightBoard(planned: FlightSearchRequest[], split: boolean, o
     const queue = areaQueue(plan, results);
     const capped = queue.size === searchBudget;
     const own = (near[routeKeys[i]] ?? []).map((ends) => ({
-      code: ends.origin && ends.destination ? ends.origin + ' → ' + ends.destination :
-        ends.origin || ends.destination,
+      code: ends.origin.includes(',') ? ends.destination : ends.destination.includes(',') ? ends.origin :
+        [ends.origin, ends.destination].filter(Boolean).join(' → '),
       parts: closerSearch(plan.whole, ends),
     }));
     const automatic = [...queue.keys()];
@@ -183,7 +183,11 @@ export function useFlightBoard(planned: FlightSearchRequest[], split: boolean, o
   /** Search every leg again, even when the trip is one that was looked up before. */
   const refresh = () => setResults({});
   /** Look up all flights of the airport that is chosen in the list of an area. */
-  function lookCloser(i: number, ends: AirportEnds) {
+  function lookCloser(i: number, end: keyof AirportEnds, code: string, opposite: string[]) {
+    // Only refine the newly added airport. Group the other side into the existing
+    // overlap batches, using stable keys regardless of the order of selection.
+    const other = sharesAirport(planned[i]) ? [...opposite].sort().join(',') : '';
+    const ends = end === 'origin' ? { origin: code, destination: other } : { origin: other, destination: code };
     if (!closerSearch(planned[i], ends).length) return;
     setNear((prev) => {
       const key = routeKeys[i];

@@ -30,14 +30,14 @@ import {
 import { useFlightStars } from './useFlightStars';
 import { useFlightBoard } from './useFlightBoard';
 import { formatDateShortWithWeekday } from '../utils/format';
-import { placeName } from '../utils/places';
+import { placeName, shortAirport } from '../utils/places';
 import { AreaStatus } from './AreaResults';
 import { tripNames, type SearchFormValues } from './SearchForm';
 import { cabins } from '../utils/cabin';
 import { FlightOperations } from './FlightOperations';
 import { BookingQuotes } from './BookingQuotes';
 import { compareAirports } from '../utils/airportComparison';
-import { FilterBar, type FilterSettings } from './FilterBar';
+import { allAirports, FilterBar, type FilterSettings } from './FilterBar';
 import { CabinMenu, PassengerMenu } from './TravelMenus';
 import { FilterMenu } from './FilterMenu';
 import { ItineraryTimeline } from './ItineraryTimeline';
@@ -51,14 +51,10 @@ interface Props {
   onMock: () => void;
 }
 
-function LegPlace({ name }: { name: string }) {
-  if (!name.endsWith('機場')) return <span>{name}</span>;
-  return (
-    <span>
-      {name.slice(0, -2)}
-      <span className="leg-suffix">機場</span>
-    </span>
-  );
+function LegPlace({ code }: { code: string }) {
+  const name = placeName(code);
+  if (!/^[A-Z]{3}$/.test(code) || name === code) return <span>{name}</span>;
+  return <span>{shortAirport(code)}<small className="leg-code">{code}</small></span>;
 }
 
 export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) {
@@ -84,7 +80,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
     const route = routeKeys[i];
     const defaults: FilterSettings = {
       stops: initial.direct ? 'direct' : 'all', sort: 'price', airline: '',
-      ends: { origin: '', destination: '' }, limit: { min: null, max: null },
+      ends: allAirports, limit: { min: null, max: null },
     };
     return {
       ...defaults, ...saved, key, route,
@@ -241,13 +237,10 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
               {starError}
             </div>
           )}
-          <small>
-            {provider === 'mock' ? '模擬資料' : 'Google Flights'} · {initial.currency}{' '}
-            {split ? '單程分開查價' : tripType === 'one_way' ? '全程參考價' : '合併查價 · 全程參考價'}
-          </small>
+          {provider === 'mock' && <small>模擬資料</small>}
         </header>
         <div className="board-info">
-          <h1>選擇航班</h1>
+          <h1>{complete ? '核對行程' : '選擇' + columns[index].label + '航班'}</h1>
           <span role="status">
             已選 {chosen.length} / {legs.length} 段
           </span>
@@ -255,6 +248,11 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
           <button className="text-action open-summary" onClick={showSidebar}>
             旅程與票價 <ArrowRight size={16} />
           </button>
+          {complete && (
+            <button className="text-action open-comparison" onClick={() => setMove(true)}>
+              查看票價 <ArrowRight size={16} />
+            </button>
+          )}
         </div>
       </div>
       {editing !== null && (
@@ -323,11 +321,11 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                         {label}
                       </b>
                       <h2 aria-label={origin + ' → ' + destination}>
-                        <LegPlace name={origin} />
+                        <LegPlace code={route.origin} />
                         <span className="leg-direction" aria-hidden="true">
                           <Plane size={18} />
                         </span>
-                        <LegPlace name={destination} />
+                        <LegPlace code={route.destination} />
                         <Pencil size={15} aria-hidden="true" />
                       </h2>
                       <time className="leg-day" dateTime={leg.date}>
@@ -356,7 +354,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                       areas={progress && wideEnds[i]}
                       remaining={!progress?.waiting || progress.closer ? progress?.remaining : undefined}
                       showAirportNames={wide}
-                      onAirport={progress && ((ends) => lookCloser(i, ends))}
+                      onAirport={progress && ((end, code, opposite) => lookCloser(i, end, code, opposite))}
                       status={
                         progress && (
                           <AreaStatus
@@ -476,7 +474,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
                   <header className="panel-heading">
                     <h2>票價比較</h2>
                   </header>
-                  <p>選完航班後即可比價、訂票。</p>
+                  <p>請先選擇{columns[index]?.label}航班。選完所有航段後可比較總價與訂票方案。</p>
                 </section>
               )}
             </aside>

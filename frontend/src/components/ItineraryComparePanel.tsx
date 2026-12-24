@@ -137,6 +137,11 @@ export function ItineraryComparePanel({ base, finalOffer, flights, insights, spl
   const { options, minimum } = bookingDisplay(
     quotes?.options ?? [], (separate ? [finalOffer] : flights).flatMap((f) => f.segments), !!whole,
   );
+  const route = (separate ? [finalOffer] : flights)
+    .map((flight) => [flight.segments[0]?.originCode, flight.segments.at(-1)?.destinationCode]
+      .filter(Boolean).join(' → '))
+    .filter(Boolean).join('、');
+  const fetched = quotes?.meta.fetchedAt ? new Date(quotes.meta.fetchedAt) : null;
   const fallbackUrl = quotes?.meta.googleFlightsUrl ?? finalOffer.bookingUrl;
 
   return (
@@ -144,7 +149,11 @@ export function ItineraryComparePanel({ base, finalOffer, flights, insights, spl
       <section className="sidebar-panel compare" aria-label="票價比較" tabIndex={-1} aria-live="polite">
         <header className="panel-heading">
           <h2>票價比較</h2>
+          <small>{finalOffer.currency} · {base.adults} 人</small>
         </header>
+        {split && found === 'pending' && (
+          <p className="panel-caption">正在確認全程報價…</p>
+        )}
         <AirportComparison
           value={split?.comparison}
           total={total}
@@ -152,9 +161,9 @@ export function ItineraryComparePanel({ base, finalOffer, flights, insights, spl
           adults={base.adults}
         />
       </section>
-      <section className="sidebar-panel booking" aria-label="訂票去">
+      <section className="sidebar-panel booking" aria-label="訂票平台">
         <header className="panel-heading">
-          <h2>訂票去</h2>
+          <h2>訂票平台</h2>
           {!loading && !error && (
             <button className="text-action" aria-haspopup="dialog" onClick={() => setFocused(-1)}>
               <Columns2 size={14} />
@@ -190,6 +199,7 @@ export function ItineraryComparePanel({ base, finalOffer, flights, insights, spl
             legs={labels ?? legNames(tripType, base.legs?.length ?? 2)}
             fallbackUrl={fallbackUrl}
             direction={direction}
+            route={route}
             mock={base.provider === 'mock'}
             onClose={() => setFocused(null)}
           />
@@ -221,15 +231,28 @@ export function ItineraryComparePanel({ base, finalOffer, flights, insights, spl
               )}
             </div>
           ) : (
-            <BookingList
-              key={direction}
-              options={options}
-              minimum={minimum}
-              direction={direction}
-              adults={base.adults}
-              mock={base.provider === 'mock'}
-              onCompare={setFocused}
-            />
+            <>
+              <p className="panel-caption platform-context">
+                <b>{route}</b>
+                <span>{direction ?? '全程'} · {base.adults} 人報價</span>
+                {fetched && Number.isFinite(fetched.getTime()) && (
+                  <time dateTime={fetched.toISOString()}>
+                    {fetched.toLocaleString('zh-TW', {
+                      month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false,
+                    })} {quotes?.meta.cached ? '快取' : '查詢'}
+                  </time>
+                )}
+              </p>
+              <BookingList
+                key={direction}
+                options={options}
+                minimum={minimum}
+                direction={direction}
+                adults={base.adults}
+                mock={base.provider === 'mock'}
+                onCompare={setFocused}
+              />
+            </>
           )}
         </div>
       </section>

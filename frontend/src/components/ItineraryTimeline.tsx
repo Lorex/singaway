@@ -80,7 +80,7 @@ function Pause({ gap, layover, change, compact }: {
   const warning = gap
     ? gap.severity !== 'ok' && gap.message
     : layover && evaluateInternalLayover(layover).message;
-  if (compact && !warning) return null;
+  if (compact && !warning && !change) return null;
   const duration = gap ? gap.gapMinutes : layover?.durationMinutes;
   const kind = gap ? '當地停留' :
     (layover?.overnight ? '過夜' : '') + (change ? '換機場轉機' : '轉機');
@@ -88,6 +88,8 @@ function Pause({ gap, layover, change, compact }: {
     return (
       <span className={'gap ' + (gap?.severity ?? 'warning')}>
         <AlertTriangle size={14} aria-hidden="true" />
+        {gap?.kind === 'conflict' && !gap.sameAirport && gap.fromAirport && gap.toAirport &&
+          `${gap.fromAirport} → ${gap.toAirport} · `}
         {change && '換機場 · '}{layover?.overnight && '過夜 · '}{warning}
       </span>
     );
@@ -105,7 +107,9 @@ function SummaryFlight({ segment, compact, mixed }: {
   mixed: boolean;
 }) {
   const { lookup } = useOperations();
-  const plane = (lookup(segment)?.aircraft || segment.airplane)?.trim().replace(/^(Airbus|Boeing)\s+/i, '');
+  const plane = (lookup(segment)?.aircraft || segment.airplane)?.trim()
+    .replace(/^(7[0-8]7)\b/, 'Boeing $1')
+    .replace(/^(A(?:220|3\d{2}))\b/i, 'Airbus $1');
   return (
     <span className="track-flight">
       <Endpoint segment={segment} compact={compact} />
@@ -204,7 +208,9 @@ function BagRow({ offer, label }: { offer: FlightOffer; label: string }) {
           className="summary-bag"
           tipClassName="route-baggage-tip"
           label={label + '行李規定'}
-          content={<BaggageInfo title={title} handLabel={hand} {...bags} />}
+          title="行李額度"
+          context={title}
+          content={<BaggageInfo handLabel={hand} {...bags} />}
         >
           {label} <Info size={14} aria-hidden="true" />
         </HoverInfo>
@@ -244,6 +250,7 @@ export function ItineraryTimeline({ columns, activeLegIndex, onSelectLegToEdit }
             </button>
           )}
         </header>
+        {!segments.length && <p className="panel-caption">選取航班後，在這裡核對轉機和停留時間。</p>}
         <div className="journey-track">
           {columns.map((column, i) => (
             <SummaryLeg
@@ -266,7 +273,7 @@ export function ItineraryTimeline({ columns, activeLegIndex, onSelectLegToEdit }
               <tr>
                 <th scope="col" aria-label="航段" />
                 <th scope="col">手提</th>
-                <th scope="col" title="個人物品">隨身</th>
+                <th scope="col" title="個人物品">個人物品</th>
                 <th scope="col">託運</th>
               </tr>
             </thead>

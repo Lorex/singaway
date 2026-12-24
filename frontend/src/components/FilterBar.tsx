@@ -1,6 +1,6 @@
 import { matchesLeg, stopLimits, type LegFilter } from '../utils/airportComparison';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { RotateCcw } from 'lucide-react';
+import { ChevronDown, RotateCcw } from 'lucide-react';
 import type { FlightOffer, MultiCityLeg, SortOption } from '../types/flight';
 import { periods, slotName } from '../utils/journey';
 import { priceSteps } from '../utils/priceSteps';
@@ -24,6 +24,7 @@ import type { useFlightStars } from './useFlightStars';
 import { FlightCard } from './FlightCard';
 import { AirportChips } from './AreaResults';
 import { flownRoute } from '../utils/flightPlan';
+import type { AirportEnds } from '../utils/areaSearch';
 
 interface Props {
   offers?: FlightOffer[];
@@ -32,7 +33,7 @@ interface Props {
   remaining?: Set<string>;
   showAirportNames: boolean;
   /** Called with the airports chosen among them. */
-  onAirport?: (ends: { origin: string; destination: string }) => void;
+  onAirport?: (end: keyof AirportEnds, code: string, opposite: string[]) => void;
   status?: ReactNode;
   stars: ReturnType<typeof useFlightStars>;
   starUnavailable?: boolean;
@@ -43,7 +44,7 @@ interface Props {
   leg: MultiCityLeg;
   filters: LegFilter;
   sort: SortOption;
-  ends: { origin: string; destination: string };
+  ends: FilterSettings['ends'];
   change: (patch: Partial<FilterSettings>) => void;
   adults: number;
   setSlot: (v: TimeSlot) => void;
@@ -56,9 +57,10 @@ export interface FilterSettings {
   stops: StopLimit;
   airline: string;
   sort: SortOption;
-  ends: { origin: string; destination: string };
+  ends: Record<keyof AirportEnds, string[]>;
   limit: PriceLimit;
 }
+export const allAirports: FilterSettings['ends'] = { origin: [], destination: [] };
 const sorts: Record<SortOption, string> = {
   price: '價格最低',
   duration: '飛行時間最短',
@@ -97,6 +99,7 @@ export function FilterBar({
   const setLimit = (value: PriceLimit) => change({ limit: value });
   const list = useRef<HTMLDivElement>(null);
   const end = useRef<HTMLDivElement>(null);
+  const [expanded, setExpanded] = useState(true);
   const [shown, setShown] = useState(cardsAtOnce);
   const loaded = offers.length > 0;
   const airlines = Array.from(new Set(offers.flatMap((o) => o.airlines)));
@@ -107,7 +110,7 @@ export function FilterBar({
   }, [searchKey, loaded, stops, airline, slot, limit.min, limit.max, sort, chosenEnds.origin, chosenEnds.destination]);
 
   const choosable = (areas?.origin || areas?.destination) &&
-    (loaded || !!remaining?.size || !!chosenEnds.origin || !!chosenEnds.destination);
+    (loaded || !!remaining?.size || !!chosenEnds.origin.length || !!chosenEnds.destination.length);
   const prices = offers.flatMap((o) => (o.price === null ? [] : [o.price]));
   const bounds = prices.length ? priceBounds(prices) : { min: 0, max: 0, step: 1 };
   const priced = limit.min !== null || limit.max !== null;
@@ -116,9 +119,9 @@ export function FilterBar({
   const withoutAirline = { ...filters, airline: '' };
   const matching = offers.filter((o) => matchesLeg(o, withoutAirline));
   const fromHere = (o: FlightOffer) =>
-    !chosenEnds.origin || flownRoute(o).origin === chosenEnds.origin;
+    !chosenEnds.origin.length || chosenEnds.origin.includes(flownRoute(o).origin);
   const toThere = (o: FlightOffer) =>
-    !chosenEnds.destination || flownRoute(o).destination === chosenEnds.destination;
+    !chosenEnds.destination.length || chosenEnds.destination.includes(flownRoute(o).destination);
   const byAirline = (o: FlightOffer) => !airline || o.airlines.includes(airline);
   const routes = matching.filter((o) => fromHere(o) && toThere(o));
   const airlineFare = (name: string) => {
@@ -160,15 +163,30 @@ export function FilterBar({
     return () => observer.disconnect();
   }, [more, shown]);
   function reset() {
-    change({ stops: 'all', airline: '', limit: noLimit, ends: { origin: '', destination: '' } });
+    change({ stops: 'all', airline: '', limit: noLimit, ends: allAirports });
     setSlot('all');
   }
-  const filtered = stops !== 'all' || airline || slot !== 'all' || priced;
+  const applied = stops !== 'all' || airline || slot !== 'all' || priced ||
+    chosenEnds.origin.length || chosenEnds.destination.length;
   return (
     <>
       <div className="leg-settings">
-        <div className="setting-row">
-          {choosable && <span className="setting-label">篩選</span>}
+        <div className="filter-heading">
+          <span className="setting-label">篩選<span className="filter-extra">與排序</span></span>
+          <div className="filter-actions">
+            <button type="button" className="clear-filters" disabled={!applied} aria-label="重設篩選條件" onClick={reset}>
+              <RotateCcw size={14} aria-hidden="true" />重設
+            </button>
+            <button
+              type="button"
+              className="filter-toggle"
+              aria-label={expanded ? '收合篩選與排序' : '展開篩選與排序'}
+              aria-expanded={expanded}
+              onClick={() => setExpanded(!expanded)}
+            >
+              <ChevronDown size={17} aria-hidden="true" />
+            </button>
+          </div>
           <div className="filters" role="group" aria-label="篩選與排序">
             <FilterMenu
               label="出發時段"
@@ -252,11 +270,6 @@ export function FilterBar({
               chosen={sort}
               onChoose={(sort) => change({ sort })}
             />
-            {filtered && (
-              <button type="button" className="clear-filters" aria-label="清除篩選" title="清除篩選" onClick={reset}>
-                <RotateCcw size={15} />
-              </button>
-            )}
           </div>
         </div>
         {choosable &&
@@ -276,9 +289,11 @@ export function FilterBar({
                       previous && flownRoute(previous)[end === 'origin' ? 'destination' : 'origin']
                     }
                     onChange={(code) => {
-                      const next = { ...chosenEnds, [end]: code };
-                      change({ ends: next });
-                      if (code) onAirport?.(next);
+                      const current = chosenEnds[end];
+                      const add = !!code && !current.includes(code);
+                      const next = !code ? [] : add ? [...current, code] : current.filter((c) => c !== code);
+                      change({ ends: { ...chosenEnds, [end]: next } });
+                      if (add) onAirport?.(end, code, chosenEnds[end === 'origin' ? 'destination' : 'origin']);
                     }}
                   />
                 </div>

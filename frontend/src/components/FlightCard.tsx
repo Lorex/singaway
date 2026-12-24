@@ -90,16 +90,19 @@ export function FlightCard({
 
   const numbers = offer.segments.map((s) => s.flightNumber).filter(Boolean);
   const flightNumbers = numbers.join('/');
-  const compactNumbers = offer.airlines.length > 1 || numbers.length > 2;
+  const codes = numbers.map(formatFlightNumber);
 
   const name = offer.airlines.map(shortAirlineName).join(' / ');
   const fare = formatPrice(offer.price, offer.currency);
   const origin = showAirportNames && firstSeg ? shortAirport(firstSeg.originCode) : '';
   const destination = showAirportNames && lastSeg ? shortAirport(lastSeg.destinationCode) : '';
+  const changesAirport = offer.segments.some((s, i) =>
+    i > 0 && s.originCode !== offer.segments[i - 1].destinationCode,
+  );
   const stop =
     offer.stops === 0
       ? '直飛'
-      : offer.stops === 1 && offer.layovers[0]
+      : !changesAirport && offer.stops === 1 && offer.layovers[0]
         ? '經 ' + offer.layovers[0].airportCode
         : '轉機 ' + offer.stops + ' 次';
 
@@ -117,19 +120,6 @@ export function FlightCard({
             <span className="dk-airline-name" title={offer.airlines.join(' / ')}>
               {name || flightNumbers}
             </span>
-            {name && flightNumbers && (
-              <span className="carrier-numbers" title={flightNumbers}>
-                {formatFlightNumber(numbers[0])}
-                {numbers.length > 1 && (
-                  <>
-                    {!compactNumbers && (
-                      <span className="next-number"> / {formatFlightNumber(numbers[1])}</span>
-                    )}
-                    <span className="more-numbers"> +{numbers.length - 1}</span>
-                  </>
-                )}
-              </span>
-            )}
             {offer.starKey && (
               <button
                 type="button"
@@ -146,7 +136,20 @@ export function FlightCard({
               </button>
             )}
           </div>
-          <FlightAmenities offer={offer} name={name || flightNumbers} />
+          <div className={codes.length > 2 ? 'carrier-meta many-flights' : 'carrier-meta'}>
+            {name && codes.length > 0 && (
+              <span className="carrier-numbers" title={codes.join(' / ')}>
+                {codes[0]}
+                {codes.length > 1 && (
+                  <>
+                    <span className="following-flights"> / {codes.slice(1).join(' / ')}</span>
+                    <span className="flight-count"> 等 {codes.length} 班</span>
+                  </>
+                )}
+              </span>
+            )}
+            <FlightAmenities offer={offer} name={name || flightNumbers} />
+          </div>
         </div>
       </div>
       <div className="dk-flight-path">
@@ -160,12 +163,16 @@ export function FlightCard({
         <div className="dk-path-middle">
           <span>{formatDurationCompact(offer.totalDurationMinutes)}</span>
           <i aria-hidden="true" />
-          <span className={offer.stops === 0 ? 'is-direct' : 'is-stop'}>{stop}</span>
+          <span className={offer.stops === 0 ? 'is-direct' : 'is-stop'}>
+            {changesAirport ? <b className="airport-change">{stop} · 換機場</b> : stop}
+          </span>
         </div>
         <div className="flight-endpoint">
           <strong>
             {arrTime}
-            {dayOffset > 0 && <sup>+{dayOffset}</sup>}
+            {dayOffset > 0 && (
+              <sup title={dayOffset === 1 ? '隔天抵達' : dayOffset + ' 天後抵達'}>+{dayOffset}</sup>
+            )}
           </strong>
           <small title={lastSeg?.destinationName}>
             {destination && <b>{destination}</b>}

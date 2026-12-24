@@ -10,14 +10,12 @@ import {
 } from '../utils/baggageGuide';
 
 export function BaggageInfo({
-  title,
   carry,
   checked,
   guide,
   handLabel,
   status = '未提供',
 }: {
-  title: string;
   carry: string;
   checked: string;
   guide?: QuoteGuide;
@@ -63,13 +61,17 @@ export function BaggageInfo({
   ];
   return (
     <section className="bag-info">
-      <strong>{title}</strong>
       {rows.map(({ icon: Icon, title, value, detail, fares, terms }) => (
         <div className="bag-rule" key={title}>
           <Icon size={15} aria-hidden="true" />
           <span>{title}</span>
           <b className={isPoor(value) ? 'is-poor' : undefined}>{value}</b>
           {detail && <small>{detail}</small>}
+          {!!fares?.length && (
+            <small className="fare-terms-label">
+              {checked.startsWith('依票種含') ? '各票種額度' : '其他票種的託運額度'}
+            </small>
+          )}
           {fares?.map(({ name, allowance }) => (
             <small className="bag-fare" key={name}>
               <span>{name}</span>

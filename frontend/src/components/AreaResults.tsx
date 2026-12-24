@@ -1,12 +1,12 @@
 import { useLayoutEffect, useRef, useState } from 'react';
-import { LoaderCircle } from 'lucide-react';
+import { ChevronDown, LoaderCircle } from 'lucide-react';
 import type { FlightOffer } from '../types/flight';
 import { airportFares, type AreaProgress } from '../utils/areaSearch';
 import { flownRoute } from '../utils/flightPlan';
 import { formatPrice } from '../utils/format';
 import { canFly, shortAirport } from '../utils/places';
 
-/** The airports found in an area with their lowest fares. Choosing one narrows the list. */
+/** Show the best fare per airport for any of the airports selected at the other end. */
 export function AirportChips({
   end,
   offers,
@@ -20,10 +20,10 @@ export function AirportChips({
   end: 'origin' | 'destination';
   offers: FlightOffer[];
   matching: FlightOffer[];
-  value: string;
+  value: string[];
   /** The airport of the flight chosen for the other way. */
   used?: string;
-  opposite: string;
+  opposite: string[];
   remaining?: Set<string>;
   onChange: (code: string) => void;
 }) {
@@ -32,7 +32,7 @@ export function AirportChips({
   const [width, setWidth] = useState(0);
   useLayoutEffect(() => {
     const observer = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width));
-    observer.observe(row.current!);
+    observer.observe(row.current!.parentElement!);
     return () => observer.disconnect();
   }, []);
 
@@ -42,21 +42,22 @@ export function AirportChips({
   for (const pair of remaining ?? []) {
     const [a, b] = [pair.slice(0, 3), pair.slice(3)];
     const other = end === 'origin' ? b : a;
-    if (!opposite || opposite === other) pending.add(end === 'origin' ? a : b);
+    if (!opposite.length || opposite.includes(other)) pending.add(end === 'origin' ? a : b);
   }
   const available = new Set(fares.map(({ code }) => code));
-  const codes = new Set([...offers.map((o) => flownRoute(o)[end]), ...pending, value]);
+  const codes = new Set([...offers.map((o) => flownRoute(o)[end]), ...pending, ...value]);
   for (const code of codes) {
-    if (code && !available.has(code) && (!opposite || canFly(code, opposite)))
+    if (code && !available.has(code) &&
+        (value.includes(code) || !opposite.length || opposite.some((other) => canFly(code, other))))
       fares.push({ code, price: null });
   }
-  // Keep the chosen airport and the outbound match in view even on a phone.
-  const others = fares.filter(({ code }) => code !== value && code !== used);
+  // Keep all selected airports and the outbound match visible when folded.
+  const others = fares.filter(({ code }) => !value.includes(code) && code !== used);
   // Leave room for the outbound label alongside the price.
-  const budget = width < 420 ? 3 : width < 600 ? 4 : width < 900 ? 5 : 6;
+  const budget = width < 320 ? 2 : width < 420 ? 3 : width < 600 ? 4 : width < 900 ? 5 : 6;
   const limit = used && available.has(used) && width < 1050 ? budget - 1 : budget;
-  const hidden = fares.length > limit + 1 ? fares.length - limit : 0;
-  const more = new Set(others.slice(others.length - hidden));
+  const pinned = fares.length - others.length;
+  const more = new Set(others.slice(Math.max(0, limit - pinned)));
 
   function chip({ code, price }: (typeof fares)[number]) {
     const note = available.has(code) ? '未提供' : pending.has(code) ? '待補查' : '無符合航班';
@@ -64,8 +65,8 @@ export function AirportChips({
       <button
         type="button"
         key={code}
-        aria-pressed={code === value}
-        onClick={() => onChange(code === value ? '' : code)}
+        aria-pressed={value.includes(code)}
+        onClick={() => onChange(code)}
       >
         <b>{shortAirport(code)}</b>
         {code === used && (end === 'origin' ? '（去程抵達）' : '（去程出發）')}{' '}
@@ -74,33 +75,29 @@ export function AirportChips({
     );
   }
 
-  // A single keyed list keeps focus when a newly selected airport moves up.
-  const buttons = fares.filter((fare) => !more.has(fare)).map(chip);
-  if (more.size) {
-    buttons.push(
-      <button
-        key="fold"
-        type="button"
-        className="fold"
-        aria-expanded={open}
-        onClick={() => setOpen(!open)}
-      >
-        {open ? '收合' : `還有 ${more.size} 座`}
-      </button>,
-    );
-    if (open) buttons.push(...Array.from(more, chip));
-  }
+  const label = end === 'origin' ? '出發機場' : '抵達機場';
   return (
-    <div
-      ref={row}
-      className="airport-chips"
-      role="group"
-      aria-label={end === 'origin' ? '出發機場' : '抵達機場'}
-    >
-      <button type="button" aria-pressed={!value} onClick={() => onChange('')}>
-        <b>全部</b>
-      </button>
-      {buttons}
+    <div className="airport-picker" role="group" aria-label={label}>
+      <div className="airport-chips" ref={row}>
+        <button type="button" aria-pressed={!value.length} onClick={() => onChange('')}>
+          <b>全部</b>
+        </button>
+        {fares.filter((fare) => open || !more.has(fare)).map(chip)}
+      </div>
+      {more.size > 0 && (
+        <button
+          type="button"
+          className="fold"
+          aria-label={(open ? '收合' : '展開更多') + label}
+          aria-expanded={open}
+          onClick={() => {
+            if (row.current) row.current.scrollTop = 0;
+            setOpen(!open);
+          }}
+        >
+          <ChevronDown size={17} aria-hidden="true" />
+        </button>
+      )}
     </div>
   );
 }
