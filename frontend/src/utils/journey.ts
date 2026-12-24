@@ -3,6 +3,7 @@ import type { SearchFormValues } from '../components/SearchForm';
 import { addDaysToDate, getDayOffset, type NamedSlot, type TimeSlot } from './format';
 import { findArea, mainAirports } from './places';
 import { customRange, timeRange } from './ranges';
+import { carrierLimits } from './carriers';
 import type { MapLeg } from './worldMap';
 
 export const periods: Record<NamedSlot, string> = {
@@ -140,6 +141,7 @@ export function restoreSearch(raw: string | null, defaults: SearchFormValues, to
           !date(l.date) ||
           (i > 0 && l.date < v.multiLegs[i - 1].date),
       ) ||
+      (v.carriers !== undefined && !Object.hasOwn(carrierLimits, v.carriers)) ||
       (v.slots && (!Array.isArray(v.slots) || v.slots.some((s) => !isNamed(s) && !customRange(String(s)))))
     )
       return defaults;

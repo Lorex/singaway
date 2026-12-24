@@ -1,5 +1,6 @@
 import type { FlightOffer, FlightSearchRequest } from '../types/flight';
 import { flownRoute } from './flightPlan';
+import { matchesCarriers, type CarrierLimit } from './carriers';
 import { matchesDepartureSlot, withinPrice, type PriceLimit } from './ranges';
 import { extractDate, type TimeSlot } from './format';
 import { countryOf, shortAirport } from './places';
@@ -7,6 +8,7 @@ import { countryOf, shortAirport } from './places';
 export interface LegFilter {
   stops: 'all' | 'direct' | 'one';
   airline: string;
+  carriers: CarrierLimit;
   limit: PriceLimit;
   slot: TimeSlot;
 }
@@ -14,6 +16,7 @@ export interface LegFilter {
 export function matchesLeg(o: FlightOffer, f: LegFilter) {
   return (f.stops === 'all' || o.stops <= (f.stops === 'direct' ? 0 : 1)) &&
     (!f.airline || o.airlines.includes(f.airline)) &&
+    matchesCarriers(o, f.carriers) &&
     withinPrice(o.price, f.limit) &&
     matchesDepartureSlot(f.slot, o.segments[0]?.departureTime ?? '');
 }

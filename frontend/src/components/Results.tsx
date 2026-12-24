@@ -10,6 +10,7 @@ import {
   Pencil,
   Route,
   Clock3,
+  TicketsPlane,
   ArrowRight,
   CalendarDays,
   Check,
@@ -40,6 +41,7 @@ import { compareAirports } from '../utils/airportComparison';
 import { allAirports, FilterBar, type FilterSettings } from './FilterBar';
 import { CabinMenu, PassengerMenu } from './TravelMenus';
 import { FilterMenu } from './FilterMenu';
+import { carrierLimits, type CarrierLimit } from '../utils/carriers';
 import { ItineraryTimeline } from './ItineraryTimeline';
 import { ItineraryComparePanel } from './ItineraryComparePanel';
 
@@ -80,6 +82,7 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
     const route = routeKeys[i];
     const defaults: FilterSettings = {
       stops: initial.direct ? 'direct' : 'all', sort: 'price', airline: '',
+      carriers: initial.carriers ?? 'any',
       ends: allAirports, limit: { min: null, max: null },
     };
     return {
@@ -93,6 +96,8 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
       slot: initial.slots?.[i] ?? 'all',
     };
   });
+  const carriers = filters.every((f) => f.carriers === filters[0].carriers)
+    ? filters[0].carriers : undefined;
   const wide = isWide(planned[0]);
   const wideEnds = planned.map(({ origin, destination }) => ({
     origin: !!origin?.includes(','),
@@ -232,6 +237,17 @@ export function Results({ initial, provider, onEdit, onMock, onUpdate }: Props) 
               onChoose={(value) => onUpdate({ ...initial, sameAirport: value === 'same' })}
             />
           )}
+          <FilterMenu<CarrierLimit>
+            label="廉價航空" icon={TicketsPlane} chosen={carriers}
+            text={carriers ? undefined : '廉航依航段'}
+            choices={(Object.keys(carrierLimits) as CarrierLimit[]).map((value) => ({ value, text: carrierLimits[value] }))}
+            onChoose={(value) => {
+              setSettings(Object.fromEntries(
+                filters.map((f, i) => [i, { ...f, airline: '', carriers: value }]),
+              ));
+              onUpdate({ ...initial, carriers: value });
+            }}
+          />
           {starError && (
             <div className="error star-error" role="alert">
               {starError}

@@ -1,4 +1,5 @@
 import { randomUUID } from 'node:crypto';
+import { openAirlineTypes } from '../airlineTypes.js';
 import { openBaggagePolicy } from '../baggagePolicy.js';
 import { openFlightStars, rankStarredFlights, starKeyPattern } from '../flightStars.js';
 import { Router, type Request, type Response } from 'express';
@@ -22,6 +23,7 @@ export const flightsRouter = Router();
 
 const cache = openStoredCache(config.cacheTtlSeconds);
 let policies: ReturnType<typeof openBaggagePolicy> | undefined;
+let airlineTypes: ReturnType<typeof openAirlineTypes> | undefined;
 
 const dateRegex = /^\d{4}-\d{2}-\d{2}$/;
 const airportRegex = /^[A-Za-z]{3}$/;
@@ -377,6 +379,12 @@ function sendSearch(
     }
   }
   const offers = rankStarredFlights(data.offers, saved);
+  try {
+    const types = (airlineTypes ??= openAirlineTypes());
+    for (const offer of offers) offer.lowCost = types.lowCost(offer);
+  } catch {
+    console.warn('[SingAway] 廉航資料無法讀取，無法依廉航篩選');
+  }
   if (data.meta.provider === 'serpapi') {
     try {
       const store = (policies ??= openBaggagePolicy());

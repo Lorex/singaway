@@ -17,9 +17,9 @@ const trip = {
 };
 const meta = { provider: 'serpapi', currency: 'TWD', cached: true, fetchedAt: new Date().toISOString() };
 const airports = { TPE: '桃園國際機場', GMP: '金浦國際機場', ICN: '仁川國際機場' };
-function flight(id, from, to, date, price) {
+function flight(id, from, to, date, price, lowCost = 'none') {
   return {
-    id, provider: 'serpapi', price, currency: 'TWD', starKey: id, bookingToken: id,
+    id, provider: 'serpapi', price, lowCost, currency: 'TWD', starKey: id, bookingToken: id,
     totalDurationMinutes: 150, stops: 0, airlines: ['測試航空'], layovers: [], extensions: ['Carbon emissions: 90 kg CO2'],
     carbonEmissions: { thisFlightKg: 90, typicalKg: 100, differencePercent: -10 },
     segments: [{
@@ -301,5 +301,43 @@ test('multi-select airports, update opposite prices, fold rows and reuse refinem
   await page.waitForTimeout(250);
   assert.equal(queries.length, before);
   assert.equal(new Set(queries).size, queries.length);
+  assert.deepEqual(errors, []);
+});
+
+test('low-cost limits apply to every leg from the toolbar and to one leg from its airlines', async (t) => {
+  const kinds = ['all', 'none', 'some'];
+  const { page, requests, errors } = await openResults(t, trip, (path, body) => {
+    if (path !== '/flights/search' || body.tripType !== 'one_way') return fixture(path, body);
+    const [from, to] = body.outboundDate === outboundDate ? ['TPE', 'GMP'] : ['ICN', 'TPE'];
+    return { meta, offers: kinds.map((kind, i) =>
+      flight('ZZ ' + (30 + i), from, to, body.outboundDate, 6000 + i * 1000, kind)) };
+  });
+  const toolbar = page.getByRole('button', { name: /^廉價航空/ });
+  const cards = (i) => page.locator('.leg').nth(i).locator('article');
+  const airlines = (i) => page.locator('.leg').nth(i).getByRole('button', { name: /^航空公司/ });
+  const pick = async (menu, name) => {
+    await menu.click();
+    await page.getByRole('option', { name }).click();
+  };
+  await cards(1).first().waitFor();
+  const before = requests.length;
+  assert.match(await toolbar.innerText(), /廉航皆可/);
+  await pick(toolbar, '不要廉航');
+  for (const i of [0, 1]) {
+    assert.equal(await cards(i).count(), 1);
+    assert.match(await cards(i).innerText(), /7,000/);
+    assert.match(await airlines(i).innerText(), /不要廉航/);
+  }
+  await airlines(1).click();
+  assert.match(await page.getByRole('option', { name: /只要廉航/ }).innerText(), /6,000/);
+  await page.getByRole('option', { name: /只要廉航/ }).click();
+  assert.match(await cards(1).innerText(), /6,000/);
+  assert.match(await cards(0).innerText(), /7,000/);
+  assert.match(await toolbar.innerText(), /廉航依航段/);
+  await page.locator('.leg').nth(1).locator('.clear-filters').click();
+  assert.equal(await cards(1).count(), 3);
+  await pick(toolbar, '廉航皆可');
+  assert.equal(await cards(0).count(), 3);
+  assert.equal(requests.slice(before).filter((path) => path === '/flights/search').length, 0);
   assert.deepEqual(errors, []);
 });

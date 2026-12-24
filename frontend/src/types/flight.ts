@@ -148,6 +148,8 @@ export interface BaggageGuide {
 
 export interface FlightOffer {
   baggageGuide?: BaggageGuide;
+  /** Whether low-cost airlines fly the whole trip, a part of it or none of it. */
+  lowCost?: 'all' | 'some' | 'none';
   starKey?: string | null;
   starred?: boolean;
   id: string;

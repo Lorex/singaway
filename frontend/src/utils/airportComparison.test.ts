@@ -15,7 +15,7 @@ function flight(origin: string, destination: string, price: number | null, date 
 }
 
 const filter: LegFilter = {
-  slot: 'all', airline: '', stops: 'all', limit: { min: null, max: null },
+  slot: 'all', airline: '', carriers: 'any', stops: 'all', limit: { min: null, max: null },
 };
 const request: FlightSearchRequest = {
   adults: 2, tripType: 'one_way', currency: 'TWD', provider: 'mock',
@@ -62,6 +62,7 @@ it('does not estimate a missing side or a missing fare, even when a selection ha
 it('applies the same time, stop, airline and budget filters to each candidate', () => {
   for (const extra of [
     { slot: '08:30-12:00' as const }, { airline: 'B' },
+    { carriers: 'low' as const },
     { limit: { min: null, max: 2000 } },
   ]) {
     assert.equal(compareAirports(out, { ...back, filter: { ...filter, ...extra } })?.open, null);

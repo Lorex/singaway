@@ -17,6 +17,7 @@ import type { Focus, RouteEnd } from '../utils/routeDraft';
 import { AirportInput } from './AirportInput';
 import { DepartureSlots } from './DepartureSlots';
 import type { TimeSlot } from '../utils/format';
+import type { CarrierLimit } from '../utils/carriers';
 import { CabinMenu, PassengerMenu } from './TravelMenus';
 import { Dates } from './Dates';
 import { hasOpenJaw } from '../utils/flightPlan';
@@ -38,6 +39,7 @@ export interface SearchFormValues {
   /** Fly back from the airport of arrival, on one ticket, when searching an area. */
   sameAirport?: boolean;
   slots?: TimeSlot[];
+  carriers?: CarrierLimit;
 }
 
 export const tripNames = { round_trip: '來回', one_way: '單程', multi_city: '多航段' };

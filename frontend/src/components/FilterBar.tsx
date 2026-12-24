@@ -14,6 +14,7 @@ import {
   type PriceLimit,
 } from '../utils/ranges';
 import { FilterMenu } from './FilterMenu';
+import { carrierLimits, matchesCarriers, type CarrierLimit } from '../utils/carriers';
 import {
   formatPrice,
   getDepartureTimeSlot,
@@ -56,6 +57,7 @@ type StopLimit = LegFilter['stops'];
 export interface FilterSettings {
   stops: StopLimit;
   airline: string;
+  carriers: CarrierLimit;
   sort: SortOption;
   ends: Record<keyof AirportEnds, string[]>;
   limit: PriceLimit;
@@ -95,7 +97,7 @@ export function FilterBar({
   selected,
   onSelect,
 }: Props) {
-  const { stops, airline, slot, limit } = filters;
+  const { stops, airline, carriers, slot, limit } = filters;
   const setLimit = (value: PriceLimit) => change({ limit: value });
   const list = useRef<HTMLDivElement>(null);
   const end = useRef<HTMLDivElement>(null);
@@ -107,7 +109,7 @@ export function FilterBar({
   useEffect(() => {
     if (list.current) list.current.scrollTop = 0;
     setShown(cardsAtOnce);
-  }, [searchKey, loaded, stops, airline, slot, limit.min, limit.max, sort, chosenEnds.origin, chosenEnds.destination]);
+  }, [searchKey, loaded, stops, airline, carriers, slot, limit.min, limit.max, sort, chosenEnds.origin, chosenEnds.destination]);
 
   const choosable = (areas?.origin || areas?.destination) &&
     (loaded || !!remaining?.size || !!chosenEnds.origin.length || !!chosenEnds.destination.length);
@@ -116,16 +118,17 @@ export function FilterBar({
   const priced = limit.min !== null || limit.max !== null;
   const currency = offers[0]?.currency ?? 'TWD';
   // A price beside an option should respect all filters except that option's own group.
-  const withoutAirline = { ...filters, airline: '' };
+  const withoutAirline = { ...filters, airline: '', carriers: 'any' as const };
   const matching = offers.filter((o) => matchesLeg(o, withoutAirline));
   const fromHere = (o: FlightOffer) =>
     !chosenEnds.origin.length || chosenEnds.origin.includes(flownRoute(o).origin);
   const toThere = (o: FlightOffer) =>
     !chosenEnds.destination.length || chosenEnds.destination.includes(flownRoute(o).destination);
-  const byAirline = (o: FlightOffer) => !airline || o.airlines.includes(airline);
+  const byAirline = (o: FlightOffer) =>
+    (!airline || o.airlines.includes(airline)) && matchesCarriers(o, carriers);
   const routes = matching.filter((o) => fromHere(o) && toThere(o));
-  const airlineFare = (name: string) => {
-    const flights = routes.filter((o) => o.airlines.includes(name));
+  const lowestFare = (fits: (o: FlightOffer) => boolean) => {
+    const flights = routes.filter(fits);
     if (!flights.length) return '無符合航班';
     const price = Math.min(...flights.map((o) => o.price ?? Infinity));
     return Number.isFinite(price) ? formatPrice(price, currency) : '未提供';
@@ -163,10 +166,10 @@ export function FilterBar({
     return () => observer.disconnect();
   }, [more, shown]);
   function reset() {
-    change({ stops: 'all', airline: '', limit: noLimit, ends: allAirports });
+    change({ stops: 'all', airline: '', carriers: 'any', limit: noLimit, ends: allAirports });
     setSlot('all');
   }
-  const applied = stops !== 'all' || airline || slot !== 'all' || priced ||
+  const applied = stops !== 'all' || airline || carriers !== 'any' || slot !== 'all' || priced ||
     chosenEnds.origin.length || chosenEnds.destination.length;
   return (
     <>
@@ -218,19 +221,26 @@ export function FilterBar({
             />
             <FilterMenu
               label="航空公司"
-              text={airline || '所有航空公司'}
-              active={!!airline}
+              text={airline || (carriers === 'any' ? '所有航空公司' : carrierLimits[carriers])}
+              active={!!airline || carriers !== 'any'}
               disabled={!loaded}
               choices={[
-                { value: '', text: '所有航空公司' },
+                { value: '@any', text: '所有航空公司' },
+                ...(['full', 'low'] as const).map((limit) => ({
+                  value: '@' + limit,
+                  text: carrierLimits[limit],
+                  note: lowestFare((o) => matchesCarriers(o, limit)),
+                })),
                 ...airlines.map((name) => ({
                   value: name,
                   text: name,
-                  note: airlineFare(name),
+                  note: lowestFare((o) => o.airlines.includes(name)),
                 })),
               ]}
-              chosen={airline}
-              onChoose={(airline) => change({ airline })}
+              chosen={airline || '@' + carriers}
+              onChoose={(value) => change(value.startsWith('@')
+                ? { airline: '', carriers: value.slice(1) as CarrierLimit }
+                : { airline: value, carriers: 'any' })}
             />
             <FilterMenu
               label="票價"

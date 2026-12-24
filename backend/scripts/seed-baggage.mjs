@@ -67,11 +67,24 @@ const reference = z
       .strict(),
   )
   .parse(JSON.parse(readFileSync(join(data, 'baggage-reference.json'), 'utf8')));
+// Low-cost or not, for every airline. No flight API tells them apart.
+const types = z
+  .object({
+    checkedOn: z.string().date(),
+    airlines: z.record(
+      z.string().regex(/^(?=.*[A-Z])[A-Z0-9]{2}$/),
+      z.object({ nameEn: z.string().min(1), lowCost: z.boolean(), note: z.string().min(1).optional(), source: z.string().url() }).strict(),
+    ),
+  })
+  .strict()
+  .parse(JSON.parse(readFileSync(join(data, 'airline-types.json'), 'utf8')));
+const untyped = entries.filter(({ iata }) => !types.airlines[iata]).map(({ iata }) => iata);
+if (untyped.length) throw new Error('airline-types.json 缺少 ' + untyped.join('、'));
 
 // Raise this when the tables change, so that an older file is rebuilt.
-const layout = 2;
+const layout = 3;
 const version = createHash('sha256')
-  .update(JSON.stringify([layout, entries, countries, regions, reference]))
+  .update(JSON.stringify([layout, entries, countries, regions, reference, types]))
   .digest('hex');
 const tables = `
   DROP TABLE IF EXISTS baggage_rules;
@@ -83,6 +96,11 @@ const tables = `
   DROP TABLE IF EXISTS baggage_reference;
   DROP TABLE IF EXISTS baggage_airports;
   DROP TABLE IF EXISTS baggage_airlines;
+  DROP TABLE IF EXISTS airline_types;
+  CREATE TABLE airline_types (
+    iata TEXT PRIMARY KEY, name_en TEXT NOT NULL, low_cost INTEGER NOT NULL CHECK (low_cost IN (0, 1)),
+    note TEXT, source TEXT NOT NULL, checked_on TEXT NOT NULL
+  ) WITHOUT ROWID;
   CREATE TABLE baggage_airlines (
     iata TEXT PRIMARY KEY, name TEXT NOT NULL, name_en TEXT NOT NULL, country TEXT NOT NULL,
     website TEXT, status TEXT NOT NULL, follows TEXT REFERENCES baggage_airlines(iata),
@@ -149,6 +167,9 @@ export function seedBaggage(filename = join(data, 'singaway.sqlite')) {
       if (db.prepare('SELECT 1 FROM baggage_seed WHERE version = ?').get(version)) return;
       db.exec(tables + 'DELETE FROM baggage_seed;');
 
+      const insertType = db.prepare('INSERT INTO airline_types VALUES (?, ?, ?, ?, ?, ?)');
+      for (const [code, { nameEn, lowCost, note, source }] of Object.entries(types.airlines))
+        insertType.run(code, nameEn, Number(lowCost), note ?? null, source, types.checkedOn);
       const insertReference = db.prepare('INSERT INTO baggage_reference VALUES (?, ?, ?)');
       for (const [code, row] of Object.entries(reference))
         insertReference.run(code, json(row.travelLote), json(row.bagFacts));
@@ -268,7 +289,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   seedBaggage(process.argv[2]);
   const total = (key) => entries.reduce((n, a) => n + a[key].length, 0);
   console.log(
-    `行李資料已就緒，收錄 ${entries.length} 家航空公司，` +
+    `廉航資料已就緒，${Object.values(types.airlines).filter((a) => a.lowCost).length} 家廉航。` +
+      `行李資料已就緒，收錄 ${entries.length} 家航空公司，` +
       `${total('checked')} 條託運、${total('carry')} 條手提、${total('special')} 條特殊規則。`,
   );
 }
