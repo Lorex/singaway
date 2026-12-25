@@ -1,7 +1,5 @@
 # SingAway 技術規格
 
-[航班結果頁設計與驗收](results-ux.md)
-
 ## 本機開發
 
 首次安裝、設定金鑰與啟動請見[安裝指南](installation.md)。
@@ -333,7 +331,7 @@ npm run test:frontend
 npm --prefix frontend run test:results
 ```
 
-[結果頁瀏覽器測試](../frontend/tests/results.test.mjs)由 `test:results` 建置前端後執行。需有本機 Chrome，或設定 `CHROME_PATH` 指向相容的 Chromium 執行檔。`playwright-core` 攔截頁面請求，從建置目錄與固定測試資料回應，阻擋其他來源。無須開發伺服器、API 金鑰或真實快取。驗收範圍與限制見[航班結果頁設計與驗收](results-ux.md)。
+[結果頁瀏覽器測試](../frontend/tests/results.test.mjs)由 `test:results` 建置前端後執行。需有本機 Chrome，或設定 `CHROME_PATH` 指向相容的 Chromium 執行檔。`playwright-core` 攔截頁面請求，從建置目錄與固定測試資料回應，阻擋其他來源。無須開發伺服器、API 金鑰或真實快取。
 
 | 測試 | 涵蓋範圍 |
 | --- | --- |

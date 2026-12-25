@@ -11,7 +11,7 @@
     "https://aiq.com.mx/aerolineas-comerciales.php",
     "https://es.wikipedia.org/wiki/TAR_Aerol%C3%ADneas"
   ],
-  "notes": "第三方資料：墨西哥克雷塔羅的區域航空（原名 TAR Aerolíneas，公司名 Link Conexión Aérea），只飛國內線，機型為 50 人座 ERJ-145。官網封鎖本次查詢所在地區，無法讀取，行李額度全部取自訂票平台 Alternative Airlines，頁面沒有標示更新日期，也沒有分票種。出發前請向航空公司確認。",
+  "notes": "第三方資料：墨西哥克雷塔羅的區域航空（原名 TAR Aerolíneas，公司名 Link Conexión Aérea），只飛國內線，機型為 50 人座 ERJ-145。官網封鎖查詢所在地區，無法讀取，行李額度全部取自訂票平台 Alternative Airlines，頁面沒有標示更新日期，也沒有分票種。出發前請向航空公司確認。",
   "checked": [
     {
       "cabin": "economy",
@@ -86,8 +86,7 @@
     }
   ],
   "gaps": [
-    "官網 tarmexico.com 以 CloudFront 封鎖本次查詢所在地區（HTTP 403），未繞過，因此沒有任何官方行李資料。",
-    "本次搜尋額度已用完，無法用搜尋摘要核對官網內容。",
+    "官網 tarmexico.com 以 CloudFront 封鎖查詢所在地區（HTTP 403），因此沒有任何官方行李資料。",
     "查不到現行票種名稱。訂票平台寫只賣單一標準經濟艙票價，但該頁仍寫有 24 個航點（西班牙文維基百科現列 13 個），內容可能過時，無法確認是否另有不含託運的票種，因此未填 familySets。",
     "查不到嬰兒、超大、運動器材、樂器、行動電源與寵物的規定，以及各項費用。"
   ]

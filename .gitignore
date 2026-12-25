@@ -1,11 +1,53 @@
-.env
-.env.*
-!.env.example
+# 相依套件與建置結果
 node_modules/
 dist/
 .vite/
-*.log
+*.tsbuildinfo
 
-# Local flight stars, baggage policies and SQLite journal files
-/backend/data/*.sqlite
-/backend/data/*.sqlite-*
+# 金鑰與本機設定
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 執行時產生的 SQLite（星號、快取，以及由 JSON 匯入的行李資料）
+*.sqlite
+*.sqlite-*
+
+# AI 工具的指示、設定與工作檔
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+GEMINI.md
+.agents/
+.aider*
+.claude/
+.codex/
+.cursor/
+.cursorrules
+.gemini/
+.github/copilot-instructions.md
+.github/modernize/
+.mcp.json
+.playwright-cli/
+.playwright-mcp/
+.windsurf/
+
+# 作業與暫存檔
+handover/
+scratch/
+tmp/
+*.bak
+*.log
+*.tmp
+coverage/
+playwright-report/
+test-results/
+
+# 編輯器與作業系統
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
