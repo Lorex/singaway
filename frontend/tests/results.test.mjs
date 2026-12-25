@@ -142,6 +142,11 @@ test('offline results, open jaw, previews, comparison and narrow columns', async
   await first.locator('.dk-detail-btn').click();
   await first.locator('.dk-detail-drawer').waitFor();
   assert.match(await first.innerText(), /Airbus A321/);
+  const seatMap = first.getByRole('link', { name: 'ZZ 10 座位圖' });
+  assert.match(await seatMap.getAttribute('href'), /^https:\/\/seatmaps\.com\/zh-TW\/\?s=/);
+  const [popup] = await Promise.all([page.context().waitForEvent('page'), seatMap.click()]);
+  await popup.close();
+  assert.equal(page.url(), origin + '/');
   const emissions = /碳排|二氧化碳|排放量|CO[2₂]|emissions|carbon|90 kg/i;
   assert.doesNotMatch(await first.innerText(), emissions);
   await first.locator('.amenity-icons').tap();

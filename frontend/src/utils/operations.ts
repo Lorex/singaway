@@ -71,6 +71,15 @@ export function matchFlight(flights: Operation[], s: FlightSegment) {
   return { ...match, codeshare: codeshares[0], codeshares };
 }
 
+/** Opens SeatMaps.com's own route search. Its `s` parameter is Base64 over UTF-16LE JSON, hence the zero bytes. */
+export function seatMapUrl({ flightNumber, departureTime, originCode, destinationCode }: FlightSegment) {
+  const airline = normalizeFlight(flightNumber)?.match(/^([A-Z0-9]{2})\d{1,4}$/)?.[1];
+  const date = extractDate(departureTime);
+  if (!airline || !date || !originCode || !destinationCode) return undefined;
+  const search = JSON.stringify({ airline, date, from: originCode, to: destinationCode, count: 1 });
+  return 'https://seatmaps.com/zh-TW/?' + new URLSearchParams({ s: btoa(search.replace(/./g, '$&\0')) });
+}
+
 export function formatFlightNumber(number: string) {
   return number.replace(/^(.{2})(\d)/, '$1 $2');
 }

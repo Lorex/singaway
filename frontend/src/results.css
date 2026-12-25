@@ -1499,6 +1499,22 @@ p.error {
   color: var(--teal);
   margin-top: 3px;
 }
+/* The padding enlarges the target without moving the row. */
+.service-items a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 4px;
+  margin: -6px -4px;
+  color: var(--teal);
+  font-weight: 600;
+}
+.service-items a:hover {
+  text-decoration: underline;
+}
+.service-items a svg {
+  margin-top: 0;
+}
 .flight-status {
   color: var(--muted);
   font-size: 13px;

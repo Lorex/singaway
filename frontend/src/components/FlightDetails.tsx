@@ -1,8 +1,9 @@
-import { formatFlightNumber, formatOperation, type Operation } from '../utils/operations';
-import { useEffect } from 'react';
+import { formatFlightNumber, formatOperation, seatMapUrl, type Operation } from '../utils/operations';
+import { useEffect, type MouseEvent } from 'react';
 import {
   BaggageClaim,
   Clock3,
+  ExternalLink,
   Luggage,
   Plane,
   TicketsPlane,
@@ -27,6 +28,17 @@ import { useOperations } from './FlightOperations';
 import { useBookingQuotes } from './BookingQuotes';
 import { isBaggageRule } from '../utils/fareTerms';
 import { evaluateInternalLayover } from '../utils/timelineValidation';
+
+/** A plain click opens a small window beside the results. Phones ignore the size and open a tab. */
+function openSeatMap(event: MouseEvent<HTMLAnchorElement>) {
+  if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+  event.preventDefault();
+  const width = Math.min(1280, screen.availWidth);
+  const height = Math.min(960, screen.availHeight);
+  const left = Math.max(0, window.screenX + window.outerWidth - width);
+  window.open(event.currentTarget.href, '_blank',
+    `popup,noreferrer,width=${width},height=${height},left=${left},top=${window.screenY}`);
+}
 
 function LocalTime({ start, value }: { start: string; value: string }) {
   const offset = getDayOffset(start, value);
@@ -197,6 +209,7 @@ function FlightDetailContent({ offer }: { offer: FlightOffer }) {
           const op = lookup(segment);
           const plane = op?.aircraft || segment.airplane;
           const info = op && formatOperation(op);
+          const seatMap = offer.provider === 'serpapi' && seatMapUrl(segment);
           const services = visible(connecting ? flights[i] : [...flights[i], ...shared]);
           return (
             <li key={i}>
@@ -218,6 +231,13 @@ function FlightDetailContent({ offer }: { offer: FlightOffer }) {
                   <div className="service-items">
                     <span><TicketsPlane size={16} aria-hidden="true" />{cabinSummary([segment])}</span>
                     {plane && <span><Plane size={16} aria-hidden="true" />{plane}</span>}
+                    {seatMap && (
+                      <a href={seatMap} target="_blank" rel="noreferrer" onClick={openSeatMap}
+                        aria-label={segment.flightNumber + ' 座位圖'}>
+                        座位圖
+                        <ExternalLink size={13} aria-hidden="true" />
+                      </a>
+                    )}
                   </div>
                   {!!services.length && (
                     <div className="service-items"><ServiceItems items={services} /></div>

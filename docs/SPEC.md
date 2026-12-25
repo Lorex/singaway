@@ -193,6 +193,14 @@
 - 航班詳情只取同幣別且有報價的最低價方案，同價時取第一筆。先依整組票價選擇方案，再依航段讀取分開開票的 `tickets`。行李列只顯示隨身和託運條件，含行李加購費。票價與方案名稱保留在比價區。
 - 各平台讀取自己的 `baggage_prices` 和 `extensions`。分開開票時各自讀取去回票，額度不同或有一程缺資料時分列。手提和託運分別比較，僅同類單位可直接比較的數值差異標為橘色，未知與票種間的範圍不視為確定差異。沒有可用報價時，詳情才依序讀取方向、全程共用規定和班次資訊。收合的航班卡片不顯示行李。側欄的行李表格只讀已取得的報價，不另發查詢。
 
+### 座位圖
+
+航班詳情以 `seatMapUrl()` 開啟 [SeatMaps.com](https://seatmaps.com/zh-TW/) 的航線搜尋，結果列出該航空公司當天的班次，點班次的機型即可開啟對應布局。網址參數 `s` 是 JSON 先轉 UTF-16LE 再做 Base64，欄位為 `airline`、`date`、`from`、`to`、`count`。用一般 Base64 編碼會查不到結果。格式取自該站首頁程式，並非公開文件，對方改版時可能失效。
+
+點擊時以 `window.open()` 開啟小視窗，手機則開新分頁。系統不預先查詢是否收錄，模擬資料不顯示連結。
+
+其[使用條款](https://seatmaps.com/terms-of-service/)禁止以程式擷取內容或用 iframe 嵌入網頁。依班號直達座位圖或在站內顯示，需使用[官方 API](https://dev.seatmaps.com/)：`POST /api/v1/flight/features/plane`，以班號、日期、起訖機場和艙等查詢，`seatmapLink` 可嵌入 iframe。金鑰須向 SeatMaps.com 業務申請。
+
 ### 廉航分類
 
 SerpApi 與 AviationStack 都沒有廉航欄位，因此用 [airline-types.json](../backend/data/airline-types.json) 記錄 618 個航空公司代碼是否為廉航，每筆附來源，有爭議的另附 `note`。`npm run seed:baggage` 與行李資料一起匯入 SQLite 的 `airline_types`，新環境安裝後就有。新增 `data/airlines` 的代碼時也要補上分類，否則匯入會失敗。

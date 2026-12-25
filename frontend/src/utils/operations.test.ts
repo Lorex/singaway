@@ -9,6 +9,7 @@ import {
   resolveTerminal,
   routeKey,
   listedSegments,
+  seatMapUrl,
 } from './operations';
 import { serviceText } from './flightServices';
 import { fareTerms } from './fareTerms';
@@ -124,4 +125,15 @@ it('requests the first and last flight of each offer once', () => {
   const listed = [...listedSegments([{ segments: [via, last] }, { segments: [via] }, { segments: [direct] }]).values()];
   assert.equal(listed.length, 3);
   assert.equal(listedSegments([{ segments: [{ ...s, flightNumber: '' }] }]).size, 0);
+});
+
+it('searches the seat map by airline, date and route only when all are known', () => {
+  const url = new URL(seatMapUrl(s)!);
+  assert.equal(url.origin + url.pathname, 'https://seatmaps.com/zh-TW/');
+  assert.deepEqual(JSON.parse(Buffer.from(url.searchParams.get('s')!, 'base64').toString('utf16le')), {
+    airline: 'CI', date: '2026-12-25', from: 'TPE', to: 'FUK', count: 1,
+  });
+  assert.equal(seatMapUrl({ ...s, flightNumber: '' }), undefined);
+  assert.equal(seatMapUrl({ ...s, departureTime: '' }), undefined);
+  assert.equal(seatMapUrl({ ...s, destinationCode: '' }), undefined);
 });
