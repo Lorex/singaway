@@ -70,7 +70,7 @@ const flightSearchSchema = z
     if (data.tripType === 'multi_city') {
       if (!data.legs || data.legs.length < 2) {
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: 'custom',
           message: '多航段查詢至少需要 2 個航段',
           path: ['legs'],
         });
@@ -79,14 +79,14 @@ const flightSearchSchema = z
       data.legs.forEach((leg, idx) => {
         if (leg.origin.toUpperCase() === leg.destination.toUpperCase()) {
           ctx.addIssue({
-            code: z.ZodIssueCode.custom,
+            code: 'custom',
             message: `第 ${idx + 1} 航段出發地與目的地不可相同`,
             path: ['legs', idx, 'destination'],
           });
         }
         if (idx > 0 && leg.date < data.legs![idx - 1].date) {
           ctx.addIssue({
-            code: z.ZodIssueCode.custom,
+            code: 'custom',
             message: `第 ${idx + 1} 航段日期不可早於前一段`,
             path: ['legs', idx, 'date'],
           });
@@ -97,7 +97,7 @@ const flightSearchSchema = z
 
     if (!data.origin || !data.destination || !data.outboundDate) {
       ctx.addIssue({
-        code: z.ZodIssueCode.custom,
+        code: 'custom',
         message: '請提供出發地、目的地與出發日期',
       });
       return;
@@ -105,7 +105,7 @@ const flightSearchSchema = z
     const from = data.origin.toUpperCase().split(',');
     if (data.destination.toUpperCase().split(',').some((code) => from.includes(code))) {
       ctx.addIssue({
-        code: z.ZodIssueCode.custom,
+        code: 'custom',
         message: '出發地與目的地不可相同',
         path: ['destination'],
       });
@@ -113,13 +113,13 @@ const flightSearchSchema = z
     if (data.tripType === 'round_trip') {
       if (!data.returnDate) {
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: 'custom',
           message: '來回機票必須提供回程日期',
           path: ['returnDate'],
         });
       } else if (data.returnDate < data.outboundDate) {
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: 'custom',
           message: '回程日期不可早於出發日期',
           path: ['returnDate'],
         });
@@ -170,7 +170,7 @@ const bookingOptionsSchema = z
   .superRefine((data, ctx) => {
     const pinned = data.selectedFlights;
     if (!!pinned === !!data.bookingToken) {
-      ctx.addIssue({ code: z.ZodIssueCode.custom, message: '請提供訂票權杖或指定航班，限擇一' });
+      ctx.addIssue({ code: 'custom', message: '請提供訂票權杖或指定航班，限擇一' });
       return;
     }
     if (
@@ -187,13 +187,13 @@ const bookingOptionsSchema = z
             pinned.return[0]?.date !== data.returnDate ||
             pinned.return[0]?.date < (pinned.outbound.at(-1)?.date ?? ''))))
     ) {
-      ctx.addIssue({ code: z.ZodIssueCode.custom, message: '指定航班與行程不符' });
+      ctx.addIssue({ code: 'custom', message: '指定航班與行程不符' });
       return;
     }
     if (data.tripType === 'multi_city') {
       if (!data.legs || data.legs.length < 2) {
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: 'custom',
           message: '多航段訂票比較缺少航段資訊',
           path: ['legs'],
         });
@@ -202,7 +202,7 @@ const bookingOptionsSchema = z
     }
     if (!data.origin || !data.destination || !data.outboundDate) {
       ctx.addIssue({
-        code: z.ZodIssueCode.custom,
+        code: 'custom',
         message: '請提供出發地、目的地與出發日期',
       });
     }
